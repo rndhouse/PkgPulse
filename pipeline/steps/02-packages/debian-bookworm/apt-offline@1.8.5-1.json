@@ -1,0 +1,8 @@
+{
+  "package_id": "apt-offline@1.8.5-1",
+  "homepage": "https://github.com/rickysarraf/apt-offline",
+  "maintainer": "Ritesh Raj Sarraf <rrs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c0ad8879e213c30fb55fb17c61e20058d9353c8de870df193d60ed0ba6059f2c",
+  "raw_entry": "Package: apt-offline\nVersion: 1.8.5-1\nInstalled-Size: 247\nMaintainer: Ritesh Raj Sarraf <rrs@debian.org>\nArchitecture: all\nDepends: python3:any, apt, less, python3-magic\nRecommends: debian-archive-keyring, python3-debianbts, python3-apt\nDescription: offline APT package manager\nHomepage: https://github.com/rickysarraf/apt-offline\nDescription-md5: 7487fa218999d3466bc1f427d657de2f\nTag: admin::package-management, implemented-in::shell,\n interface::commandline, protocol::ftp, protocol::http, role::program,\n scope::utility, suite::debian, use::downloading,\n works-with::software:package\nSection: admin\nPriority: optional\nFilename: pool/main/a/apt-offline/apt-offline_1.8.5-1_all.deb\nSize: 53896\nMD5sum: 6f86c45a3abc914a282411679a925302\nSHA256: c0ad8879e213c30fb55fb17c61e20058d9353c8de870df193d60ed0ba6059f2c"
+}

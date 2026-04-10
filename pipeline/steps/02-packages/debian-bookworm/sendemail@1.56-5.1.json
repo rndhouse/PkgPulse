@@ -1,0 +1,8 @@
+{
+  "package_id": "sendemail@1.56-5.1",
+  "homepage": "http://www.caspian.dotconf.net/menu/Software/SendEmail/",
+  "maintainer": "Alejandro Garrido Mota <alejandro@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ca505f6a34e18543b392dc1e651e57ab556e0bdeebbd32832bed85aeadf2192e",
+  "raw_entry": "Package: sendemail\nVersion: 1.56-5.1\nInstalled-Size: 107\nMaintainer: Alejandro Garrido Mota <alejandro@debian.org>\nArchitecture: all\nDepends: perl:any, libio-socket-inet6-perl\nSuggests: libio-socket-ssl-perl, libnet-ssleay-perl\nDescription: lightweight, command line SMTP email client\nHomepage: http://www.caspian.dotconf.net/menu/Software/SendEmail/\nDescription-md5: 3b15c5b87101f930c45507b7f0fb3a6a\nTag: implemented-in::perl, interface::commandline, interface::shell,\n mail::smtp, mail::user-agent, network::client, protocol::smtp,\n protocol::ssl, role::program, use::transmission, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/s/sendemail/sendemail_1.56-5.1_all.deb\nSize: 32384\nMD5sum: f216205543438934967f9ce468e99aa4\nSHA256: ca505f6a34e18543b392dc1e651e57ab556e0bdeebbd32832bed85aeadf2192e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "dracut-squash@059-4",
+  "homepage": "https://github.com/dracutdevs/dracut/wiki/",
+  "maintainer": "Thomas Lange <lange@debian.org>",
+  "original_maintainer": null,
+  "sha256": "36a0e15b9abeb6532034d071420321d52eedec4c4eaabd64e0a73e083277b6fa",
+  "raw_entry": "Package: dracut-squash\nSource: dracut\nVersion: 059-4\nInstalled-Size: 22\nMaintainer: Thomas Lange <lange@debian.org>\nArchitecture: all\nReplaces: dracut-core (<< 050-1)\nDepends: dracut-core, squashfs-tools\nBreaks: dracut-core (<< 050-1)\nDescription: dracut is an event driven initramfs infrastructure (squashfs modules)\nHomepage: https://github.com/dracutdevs/dracut/wiki/\nDescription-md5: 85a5b251b3f335a51a518f8d85951f68\nSection: utils\nPriority: optional\nFilename: pool/main/d/dracut/dracut-squash_059-4_all.deb\nSize: 6908\nMD5sum: 5d83ff66a7deffe4caede11771908081\nSHA256: 36a0e15b9abeb6532034d071420321d52eedec4c4eaabd64e0a73e083277b6fa"
+}

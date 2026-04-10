@@ -1,0 +1,8 @@
+{
+  "package_id": "clang-tools-19@1:19.1.7-3~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5188563c2e08cba6e8e5d253e03bfc0a01e112eba1d8939f97d2e6ce35218491",
+  "raw_entry": "Package: clang-tools-19\nSource: llvm-toolchain-19\nVersion: 1:19.1.7-3~deb12u1\nInstalled-Size: 43561\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.36), libclang-cpp19 (>= 1:19.1.7), libclang1-19 (>= 1:19.1.6), libgcc-s1 (>= 3.3), libllvm19, libstdc++6 (>= 11), libxml2 (>= 2.7.4), libz3-4 (>= 4.8.12), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4), clang-19 (= 1:19.1.7-3~deb12u1), python3\nDescription: clang-based tools for C/C++ developments\nHomepage: https://www.llvm.org/\nDescription-md5: da24a5a87f39211c1ff10f03f06e0a3c\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-19/clang-tools-19_19.1.7-3~deb12u1_amd64.deb\nSize: 8926424\nMD5sum: 686397be2c487db6ad07c9720686f237\nSHA256: 5188563c2e08cba6e8e5d253e03bfc0a01e112eba1d8939f97d2e6ce35218491"
+}

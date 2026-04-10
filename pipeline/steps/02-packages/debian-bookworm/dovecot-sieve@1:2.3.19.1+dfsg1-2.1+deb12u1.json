@@ -1,0 +1,8 @@
+{
+  "package_id": "dovecot-sieve@1:2.3.19.1+dfsg1-2.1+deb12u1",
+  "homepage": "https://dovecot.org/",
+  "maintainer": "Dovecot Maintainers <dovecot@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a0c2240be114d84432ba4be75cb81ff8d1a51a9756de51f21dcb045544dd3b6d",
+  "raw_entry": "Package: dovecot-sieve\nSource: dovecot\nVersion: 1:2.3.19.1+dfsg1-2.1+deb12u1\nInstalled-Size: 2539\nMaintainer: Dovecot Maintainers <dovecot@packages.debian.org>\nArchitecture: amd64\nReplaces: dovecot-core (<= 1:2.2.13-6), dovecot-imapd (<< 1:2.2.26.0-1~)\nDepends: dovecot-core (= 1:2.3.19.1+dfsg1-2.1+deb12u1), ucf, libc6 (>= 2.34)\nBreaks: dovecot-core (<= 1:2.2.13-6), dovecot-imapd (<< 1:2.2.26.0-1~)\nDescription: secure POP3/IMAP server - Sieve filters support\nHomepage: https://dovecot.org/\nDescription-md5: 70234206edc75d829fdb3617a653da24\nTag: implemented-in::c, mail::delivery-agent, mail::filters, role::plugin,\n role::program, use::filtering, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/d/dovecot/dovecot-sieve_2.3.19.1+dfsg1-2.1+deb12u1_amd64.deb\nSize: 1703272\nMD5sum: f7869005d522e651bffd66cbb0e26d53\nSHA256: a0c2240be114d84432ba4be75cb81ff8d1a51a9756de51f21dcb045544dd3b6d"
+}

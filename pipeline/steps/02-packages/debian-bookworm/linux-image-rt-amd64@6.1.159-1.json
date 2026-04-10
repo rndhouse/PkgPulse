@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-rt-amd64@6.1.159-1",
+  "homepage": "https://www.kernel.org/",
+  "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d2e3fb08c0f40c3103c06ac291184bbb4dd59c555e692c85a988174c7a56fc31",
+  "raw_entry": "Package: linux-image-rt-amd64\nSource: linux-signed-amd64 (6.1.159+1)\nVersion: 6.1.159-1\nInstalled-Size: 13\nMaintainer: Debian Kernel Team <debian-kernel@lists.debian.org>\nArchitecture: amd64\nProvides: linux-latest-modules-6.1.0-42-rt-amd64, virtualbox-guest-modules, wireguard-modules (= 1.0.0)\nDepends: linux-image-6.1.0-42-rt-amd64 (= 6.1.159-1)\nDescription: Linux for 64-bit PCs (meta-package)\nHomepage: https://www.kernel.org/\nBuilt-Using: linux (= 6.1.159-1)\nDescription-md5: 6a25122b463a5515998ee600e16b3daf\nSection: kernel\nPriority: optional\nFilename: pool/main/l/linux-signed-amd64/linux-image-rt-amd64_6.1.159-1_amd64.deb\nSize: 1480\nMD5sum: 6eb5cdcbb465c6240b6f376b361ac9d9\nSHA256: d2e3fb08c0f40c3103c06ac291184bbb4dd59c555e692c85a988174c7a56fc31"
+}

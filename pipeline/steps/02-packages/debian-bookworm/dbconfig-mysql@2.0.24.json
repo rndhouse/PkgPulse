@@ -1,0 +1,8 @@
+{
+  "package_id": "dbconfig-mysql@2.0.24",
+  "homepage": null,
+  "maintainer": "Paul Gevers <elbrus@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7d48f45a1b910f1276957c8e3409bbf19cd2de74aefa98faf79ce14095dd9d36",
+  "raw_entry": "Package: dbconfig-mysql\nSource: dbconfig-common\nVersion: 2.0.24\nInstalled-Size: 9\nMaintainer: Paul Gevers <elbrus@debian.org>\nArchitecture: all\nDepends: dbconfig-common (= 2.0.24), default-mysql-client | virtual-mysql-client\nSuggests: default-mysql-server | virtual-mysql-server\nConflicts: dbconfig-no-thanks\nDescription: dbconfig-common MySQL/MariaDB support\nDescription-md5: 4248687ebe9cb0e9aeec4708e9f12e41\nTag: admin::configuring, admin::package-management, protocol::db:mysql,\n role::metapackage, role::program, works-with::db\nSection: admin\nPriority: optional\nFilename: pool/main/d/dbconfig-common/dbconfig-mysql_2.0.24_all.deb\nSize: 1092\nMD5sum: fe22633868105af0ac1a3b2c96572495\nSHA256: 7d48f45a1b910f1276957c8e3409bbf19cd2de74aefa98faf79ce14095dd9d36"
+}

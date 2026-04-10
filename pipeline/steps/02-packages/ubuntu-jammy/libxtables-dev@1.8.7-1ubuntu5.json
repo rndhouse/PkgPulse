@@ -1,0 +1,8 @@
+{
+  "package_id": "libxtables-dev@1.8.7-1ubuntu5",
+  "homepage": "https://www.netfilter.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "sha256": "32e759acbffec3c02b6e73b9d8a548265efb9261ceb3b08e86d8a728d2e76dfe",
+  "raw_entry": "Package: libxtables-dev\nArchitecture: amd64\nVersion: 1.8.7-1ubuntu5\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: iptables\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 69\nDepends: libxtables12 (= 1.8.7-1ubuntu5)\nBreaks: iptables-dev (<< 1.6.0-3)\nReplaces: iptables-dev (<< 1.6.0-3)\nFilename: pool/main/i/iptables/libxtables-dev_1.8.7-1ubuntu5_amd64.deb\nSize: 9902\nMD5sum: e13583fb20e1f809bf97704ff9aba57a\nSHA1: 8d9de6636c76d8d550cd042c6af71700893af1ba\nSHA256: 32e759acbffec3c02b6e73b9d8a548265efb9261ceb3b08e86d8a728d2e76dfe\nSHA512: 297055d68d9535b3c2fa4df21b762257b6dca58fc17fe9223eef805c33b2aadd31c1a27669c691aabfe6536be62fd5009f430d7bd90c9e2e39bdaa7329c9243b\nHomepage: https://www.netfilter.org/\nDescription: netfilter xtables library -- development files\nDescription-md5: 704795211bb04c8e97ee8de3b1fb0f51"
+}

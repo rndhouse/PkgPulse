@@ -1,0 +1,8 @@
+{
+  "package_id": "libdbi1@0.9.0-6",
+  "homepage": "https://libdbi.sourceforge.net/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "fbfbd47be65c731e3ff4fa59d10419866ec7d19c221e5f422ee4716ddd11996e",
+  "raw_entry": "Package: libdbi1\nSource: libdbi\nVersion: 0.9.0-6\nInstalled-Size: 93\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14)\nBreaks: libapache2-mod-log-sql-dbi (<= 1.100-11), libdbd-freetds (<< 0.9.0-2), libdbd-mysql (<< 0.9.0-2), libdbd-pgsql (<< 0.9.0-2), libdbd-sqlite (<< 0.9.0-2), libdbd-sqlite3 (<< 0.9.0-2)\nDescription: DB Independent Abstraction Layer for C -- shared library\nMulti-Arch: same\nHomepage: https://libdbi.sourceforge.net/\nDescription-md5: 68fb04da0e97eaa776bc3ae20156b39c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libd/libdbi/libdbi1_0.9.0-6_amd64.deb\nSize: 28916\nMD5sum: 6e7cf41ac4b0256fb8b4125f3caaab15\nSHA256: fbfbd47be65c731e3ff4fa59d10419866ec7d19c221e5f422ee4716ddd11996e"
+}

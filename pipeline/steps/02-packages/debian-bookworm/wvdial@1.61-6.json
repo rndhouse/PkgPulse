@@ -1,0 +1,8 @@
+{
+  "package_id": "wvdial@1.61-6",
+  "homepage": "http://alumnit.ca/wiki/index.php?page=WvDial",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8764eaa846826ad4f9c7b009972a99d67a6ad0b8434d452cbd80f12504d41d77",
+  "raw_entry": "Package: wvdial\nVersion: 1.61-6\nInstalled-Size: 250\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: debconf (>= 0.5.00) | cdebconf, ppp (>= 2.3.0), debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.33), libstdc++6 (>= 5), libuniconf4.6, libwvstreams4.6-base, libwvstreams4.6-extras\nDescription: intelligent Point-to-Point Protocol dialer\nHomepage: http://alumnit.ca/wiki/index.php?page=WvDial\nDescription-md5: b8c710144089a3a3df81edb2de8f846f\nTag: hardware::detection, interface::commandline, network::client,\n role::program, use::configuring, use::dialing\nSection: comm\nPriority: optional\nFilename: pool/main/w/wvdial/wvdial_1.61-6_amd64.deb\nSize: 95224\nMD5sum: 6922b014caf130c3a891dc5a21e3a7e9\nSHA256: 8764eaa846826ad4f9c7b009972a99d67a6ad0b8434d452cbd80f12504d41d77"
+}

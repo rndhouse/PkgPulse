@@ -1,0 +1,8 @@
+{
+  "package_id": "p7zip-full@16.02+dfsg-8",
+  "homepage": "http://p7zip.sourceforge.net/",
+  "maintainer": "Robert Luberda <robert@debian.org>",
+  "original_maintainer": null,
+  "sha256": "874c425cf9852356fdae688586c31dfc657d082094208b5a8cc6721e20738cc5",
+  "raw_entry": "Package: p7zip-full\nSource: p7zip\nVersion: 16.02+dfsg-8\nInstalled-Size: 4664\nMaintainer: Robert Luberda <robert@debian.org>\nArchitecture: amd64\nReplaces: p7zip (<< 15.09+dfsg-3~)\nDepends: p7zip (= 16.02+dfsg-8), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)\nSuggests: p7zip-rar\nBreaks: p7zip (<< 15.09+dfsg-3~)\nDescription: 7z and 7za file archivers with high compression ratio\nMulti-Arch: foreign\nHomepage: http://p7zip.sourceforge.net/\nDescription-md5: fc8c37a9a6d36c9a9277427ce669f01b\nTag: admin::file-distribution, implemented-in::c++, interface::commandline,\n role::program, scope::utility, use::checking, use::compressing,\n works-with-format::tar, works-with-format::zip, works-with::archive,\n works-with::file\nSection: utils\nPriority: optional\nFilename: pool/main/p/p7zip/p7zip-full_16.02+dfsg-8_amd64.deb\nSize: 1183304\nMD5sum: f4b54cface80b87e39b1d7f692315af0\nSHA256: 874c425cf9852356fdae688586c31dfc657d082094208b5a8cc6721e20738cc5"
+}

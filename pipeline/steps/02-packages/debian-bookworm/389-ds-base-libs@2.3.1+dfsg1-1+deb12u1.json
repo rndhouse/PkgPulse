@@ -1,0 +1,8 @@
+{
+  "package_id": "389-ds-base-libs@2.3.1+dfsg1-1+deb12u1",
+  "homepage": "https://directory.fedoraproject.org",
+  "maintainer": "Debian FreeIPA Team <pkg-freeipa-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "ab819febd0502088ed74d1d731f319e6b6ead3f712da7671224c7b22e0ec6e31",
+  "raw_entry": "Package: 389-ds-base-libs\nSource: 389-ds-base\nVersion: 2.3.1+dfsg1-1+deb12u1\nInstalled-Size: 3811\nMaintainer: Debian FreeIPA Team <pkg-freeipa-devel@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: 389-ds-base (<< 1.3.6.7-5), 389-ds-base-dev (<< 1.3.6.7-4), libsvrcore0\nDepends: libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libcrack2 (>= 2.8.12), libgcc-s1 (>= 3.3), libjson-c5 (>= 0.15), libkrb5-3 (>= 1.6.dfsg.2), libldap-2.5-0 (>= 2.5.4), libnspr4 (>= 2:4.10.9), libnss3 (>= 2:3.66), libpcre2-8-0 (>= 10.22), libssl3 (>= 3.0.0), zlib1g (>= 1:1.1.4), libjemalloc2\nBreaks: 389-ds-base (<< 1.3.6.7-5), 389-ds-base-dev (<< 1.3.6.7-4), libsvrcore0\nDescription: 389 Directory Server suite - libraries\nMulti-Arch: same\nHomepage: https://directory.fedoraproject.org\nDescription-md5: d2ef365214ac1295f734f49594c9b579\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/3/389-ds-base/389-ds-base-libs_2.3.1+dfsg1-1+deb12u1_amd64.deb\nSize: 1099192\nMD5sum: 18727fdaeed8c19df33b1db63c0024b9\nSHA256: ab819febd0502088ed74d1d731f319e6b6ead3f712da7671224c7b22e0ec6e31"
+}

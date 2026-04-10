@@ -1,0 +1,8 @@
+{
+  "package_id": "vagrant@2.3.4+dfsg-1+deb12u1",
+  "homepage": "https://www.vagrantup.com",
+  "maintainer": "Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "83822d62ed8f0e55152ac98839878a940aecb980571a2b428fe5e5d8fae9cab0",
+  "raw_entry": "Package: vagrant\nVersion: 2.3.4+dfsg-1+deb12u1\nInstalled-Size: 4211\nMaintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: libarchive-tools, curl, openssh-client, rsync, ruby, ruby-bcrypt-pbkdf, ruby-childprocess, ruby-ed25519, ruby-erubi, ruby-googleapis-common-protos-types, ruby-grpc, ruby-i18n, ruby-listen, ruby-log4r, ruby-mime-types, ruby-net-ssh, ruby-net-sftp, ruby-net-scp, ruby-rexml, ruby-zip, ruby-vagrant-cloud, ruby-ipaddr\nRecommends: vagrant-libvirt\nSuggests: virtualbox (>= 4.0)\nBreaks: virtualbox (>= 7.1)\nDescription: Tool for building and distributing virtualized development environments\nHomepage: https://www.vagrantup.com\nDescription-md5: aeaa276f3844f8ad6c87b93eb0f56ea5\nTag: admin::virtualization, implemented-in::ruby, interface::commandline,\n role::program\nSection: admin\nPriority: optional\nFilename: pool/main/v/vagrant/vagrant_2.3.4+dfsg-1+deb12u1_all.deb\nSize: 620016\nMD5sum: d604e842ad0a7a5dbed86154e9f43907\nSHA256: 83822d62ed8f0e55152ac98839878a940aecb980571a2b428fe5e5d8fae9cab0"
+}

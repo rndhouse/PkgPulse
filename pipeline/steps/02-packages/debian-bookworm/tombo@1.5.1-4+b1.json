@@ -1,0 +1,8 @@
+{
+  "package_id": "tombo@1.5.1-4+b1",
+  "homepage": "https://github.com/nanoporetech/tombo",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "28a95bcac0e4e0986ddf93e117dfa650790e907443bb3127de1f1ee274d9afa6",
+  "raw_entry": "Package: tombo\nSource: tombo (1.5.1-4)\nVersion: 1.5.1-4+b1\nInstalled-Size: 1419\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.29), cython3, python3 (<< 3.12), python3 (>= 3.11~), python3-mappy, python3-numpy, python3-pkg-resources, python3-scipy, python3-tqdm, python3:any, python3-h5py\nRecommends: python3-pyfaidx, python3-rpy2\nDescription: identification of modified nucleotides from raw nanopore sequencing data\nHomepage: https://github.com/nanoporetech/tombo\nDescription-md5: 84c504e484d17c5f8775246805197485\nSection: science\nPriority: optional\nFilename: pool/main/t/tombo/tombo_1.5.1-4+b1_amd64.deb\nSize: 428252\nMD5sum: 80e2e1ce086c9641b0f0f49a523c400a\nSHA256: 28a95bcac0e4e0986ddf93e117dfa650790e907443bb3127de1f1ee274d9afa6"
+}

@@ -1,0 +1,66 @@
+{
+  "requested_owner": "languagemachines",
+  "package_count": 22,
+  "canonical_repo_count": 5,
+  "sample_repo_slugs": [
+    "LanguageMachines/ticcutils",
+    "languagemachines/frog",
+    "languagemachines/mbt",
+    "languagemachines/timbl",
+    "languagemachines/ucto"
+  ],
+  "sample_package_ids": [
+    "frog@0.20-2+b3",
+    "frogdata@0.18-2",
+    "libfrog-dev@0.20-2+b3",
+    "libfrog2@0.20-2+b3",
+    "libmbt-dev@3.6-3",
+    "libmbt1@3.6-3",
+    "libmbtserver-dev@0.14-2",
+    "libmbtserver1@0.14-2",
+    "libticcutils-dev@0.24-2+b3",
+    "libticcutils8@0.24-2+b3",
+    "libtimbl-dev@6.5-3",
+    "libtimbl4@6.5-3",
+    "libtimblserver-dev@1.14-3",
+    "libtimblserver4@1.14-3",
+    "libucto-dev@0.21.1-2+b3",
+    "libucto5@0.21.1-2+b3",
+    "mbt@3.6-3",
+    "mbtserver@0.14-2",
+    "timbl@6.5-3",
+    "timblserver@1.14-3"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0002",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stderr.txt",
+  "batch_elapsed_ms": 211855,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "LanguageMachines",
+      "responsive_steward_kind": "academic",
+      "suggested_responsive_steward_slug": "languagemachines",
+      "suggested_primary_github_owner": "languagemachines",
+      "suggested_github_owner_aliases": [
+        "languagemachines"
+      ],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": ""
+    }
+  }
+}

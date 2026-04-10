@@ -1,0 +1,8 @@
+{
+  "package_id": "rusersd@0.17-12",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d91b276b059180ead3b5ead0d484a96cf533ce78d8ef491075771e76ffd4121c",
+  "raw_entry": "Package: rusersd\nSource: netkit-rusers\nVersion: 0.17-12\nInstalled-Size: 43\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: rpcbind | portmap, openbsd-inetd | inet-superserver, libc6 (>= 2.34), libtirpc3 (>= 1.0.2)\nDescription: Logged in users server\nDescription-md5: 7e7257b73a1544846657c9e06bd4af29\nTag: interface::daemon, network::server, role::program, use::monitor,\n works-with::people\nSection: net\nPriority: optional\nFilename: pool/main/n/netkit-rusers/rusersd_0.17-12_amd64.deb\nSize: 11608\nMD5sum: fcbb9429f97a4084e9b5510fd72df725\nSHA256: d91b276b059180ead3b5ead0d484a96cf533ce78d8ef491075771e76ffd4121c"
+}

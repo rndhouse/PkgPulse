@@ -1,0 +1,8 @@
+{
+  "package_id": "software-properties-gtk@0.99.30-4.1~deb12u1",
+  "homepage": null,
+  "maintainer": "Julian Andres Klode <jak@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2d7b122388abb138b09c0605d618e07fb48ca0e18806bd900cd5b56efc1d3fc4",
+  "raw_entry": "Package: software-properties-gtk\nSource: software-properties\nVersion: 0.99.30-4.1~deb12u1\nInstalled-Size: 438\nMaintainer: Julian Andres Klode <jak@debian.org>\nArchitecture: all\nDepends: gir1.2-goa-1.0 (>= 3.27.92), gir1.2-gtk-3.0, gir1.2-handy-1, libgtk3-perl, python3, python3-dateutil, python3-distro-info, python3-gi, python3-software-properties (= 0.99.30-4.1~deb12u1), software-properties-common, dconf-gsettings-backend | gsettings-backend, python3:any\nRecommends: gnome-keyring, gnome-session-bin | xfce4-session | mate-session-manager\nSuggests: gnome-software\nDescription: manage the repositories that you install software from (GTK)\nDescription-md5: cc4f5af2cfc8f0fec9817875143de4d6\nTag: admin::configuring, admin::package-management, implemented-in::python,\n interface::graphical, interface::x11, role::program,\n scope::application, uitoolkit::gtk, use::configuring, x11::application\nSection: admin\nPriority: optional\nFilename: pool/main/s/software-properties/software-properties-gtk_0.99.30-4.1~deb12u1_all.deb\nSize: 65596\nMD5sum: 772231862657f8a81ed158c0110a4e82\nSHA256: 2d7b122388abb138b09c0605d618e07fb48ca0e18806bd900cd5b56efc1d3fc4"
+}

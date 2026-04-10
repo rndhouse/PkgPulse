@@ -1,0 +1,8 @@
+{
+  "package_id": "libgles-dev@1.4.0-1",
+  "homepage": "https://gitlab.freedesktop.org/glvnd/libglvnd",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "sha256": "3d0736ef74706d83fdfdab26f0841c902d43d3653c908dae23d6489751ba3b76",
+  "raw_entry": "Package: libgles-dev\nArchitecture: amd64\nVersion: 1.4.0-1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: libglvnd\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 701\nDepends: libegl-dev, libgl-dev, libgles1 (= 1.4.0-1), libgles2 (= 1.4.0-1)\nBreaks: libgles2-mesa-dev (<< 19.3.0~rc6-1), libglvnd-dev (<< 1.3.0-1)\nReplaces: libgles2-mesa-dev (<< 19.3.0~rc6-1), libglvnd-dev (<< 1.3.0-1)\nFilename: pool/main/libg/libglvnd/libgles-dev_1.4.0-1_amd64.deb\nSize: 49434\nMD5sum: d9ac115ca222dfded55edca3c263ce4b\nSHA1: a232e0429e8f5f2c90a40b0eec7d443809db2413\nSHA256: 3d0736ef74706d83fdfdab26f0841c902d43d3653c908dae23d6489751ba3b76\nSHA512: 4655accbd043cabbbfb3305259f4dedc47441ac0af0f9a2d48bb05755c410dec2b03bc6a4ff8a2e49341a88d2732468c0f085f843ce2b4fa2989921fdd21d565\nHomepage: https://gitlab.freedesktop.org/glvnd/libglvnd\nDescription: Vendor neutral GL dispatch library -- GLES development files\nDescription-md5: e21bc133ca4c253a97b322d7cff4e696"
+}

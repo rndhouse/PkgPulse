@@ -1,0 +1,8 @@
+{
+  "package_id": "binutils-hppa-linux-gnu@2.40-2",
+  "homepage": "https://www.gnu.org/software/binutils/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9dc29063850311b2fe3605a931e687ee18fb98680d71f1f03070f4a6fdfcf13e",
+  "raw_entry": "Package: binutils-hppa-linux-gnu\nSource: binutils\nVersion: 2.40-2\nInstalled-Size: 4804\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nDepends: binutils-common (= 2.40-2), libbinutils (>= 2.39.50), libc6 (>= 2.34), libjansson4 (>= 2.14), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: binutils-doc (= 2.40-2)\nBreaks: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nDescription: GNU binary utilities, for hppa-linux-gnu target\nMulti-Arch: allowed\nHomepage: https://www.gnu.org/software/binutils/\nDescription-md5: 0349a5ffa8e7cc3126545ca4fa04a5cf\nSection: devel\nPriority: optional\nFilename: pool/main/b/binutils/binutils-hppa-linux-gnu_2.40-2_amd64.deb\nSize: 1232120\nMD5sum: 3cb272b2c4ecf29fef18b2999f61dc56\nSHA256: 9dc29063850311b2fe3605a931e687ee18fb98680d71f1f03070f4a6fdfcf13e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libhugs-network-bundled@98.200609.21-6+b1",
+  "homepage": "https://www.haskell.org/hugs/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7edb28032cd47bc275dc9a4ebecf9e0b067f1e8216d24147414d8a71cc32b3e8",
+  "raw_entry": "Package: libhugs-network-bundled\nSource: hugs98 (98.200609.21-6)\nVersion: 98.200609.21-6+b1\nInstalled-Size: 185\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nProvides: libhugs-network\nDepends: libc6 (>= 2.14), hugs (= 98.200609.21-6+b1), libhugs-base, libhugs-parsec\nConflicts: libhugs-network\nDescription: Networking-related facilities\nHomepage: https://www.haskell.org/hugs/\nDescription-md5: 39a57aa083c261b850283a9dcee85746\nTag: devel::lang:haskell, devel::library, implemented-in::haskell,\n protocol::ip, protocol::ipv6, protocol::tcp, protocol::udp,\n role::devel-lib, role::program\nSection: haskell\nPriority: optional\nFilename: pool/main/h/hugs98/libhugs-network-bundled_98.200609.21-6+b1_amd64.deb\nSize: 36812\nMD5sum: b128e68b0bcd588e191b79d28f4fdb14\nSHA256: 7edb28032cd47bc275dc9a4ebecf9e0b067f1e8216d24147414d8a71cc32b3e8"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-distutils@3.10.4-0ubuntu1",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Matthias Klose <doko@debian.org>",
+  "sha256": "5564aab3ba550e0daf7bb4d045e8bd7c7de6ed82eb6bc529e5dbc6e19fa7ebac",
+  "raw_entry": "Package: python3-distutils\nArchitecture: all\nVersion: 3.10.4-0ubuntu1\nMulti-Arch: foreign\nPriority: optional\nSection: python\nSource: python3-stdlib-extensions\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Matthias Klose <doko@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 675\nProvides: python3.10-distutils\nDepends: python3:any (>= 3.10.1-0~), python3:any (<< 3.11), python3-lib2to3 (= 3.10.4-0ubuntu1)\nBreaks: libpython3.10-stdlib (<< 3.10.0~b1), libpython3.6-stdlib (<< 3.6.5~rc1-3), libpython3.7-stdlib (<< 3.7.0~b2-2), libpython3.8-stdlib (<< 3.8.0~b2-5)\nReplaces: libpython3.6-stdlib (<< 3.6.4~rc1-2), libpython3.7-stdlib (<< 3.7.0~a3-2)\nFilename: pool/main/p/python3-stdlib-extensions/python3-distutils_3.10.4-0ubuntu1_all.deb\nSize: 137710\nMD5sum: 48bf4e87695106a42dea346c8cca2d20\nSHA1: f0d3d1ccf10912e98f70fe4c0947bdeb827571c6\nSHA256: 5564aab3ba550e0daf7bb4d045e8bd7c7de6ed82eb6bc529e5dbc6e19fa7ebac\nSHA512: 1c6a0d259202c569ff03b375b9611205db77f89e7962349a9bded7e4566b30224cc13a2978211c93cb1e8ffa898df6b2f8ecf808d139d2feb0f3f8bdf040fc58\nDescription: distutils package for Python 3.x\nTask: server-minimal, cloud-image, ubuntustudio-photography, ubuntustudio-graphics, ubuntustudio-publishing\nDescription-md5: 5c4d15af3278d80c67612e780bc236c4"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "logcheck@1.4.2+deb12u1",
+  "homepage": null,
+  "maintainer": "Debian logcheck Team <logcheck@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "438d38ccc9e5bc8b4d8201196e909a4b12d1e816ba47048bd960056a47d7f48a",
+  "raw_entry": "Package: logcheck\nVersion: 1.4.2+deb12u1\nInstalled-Size: 110\nMaintainer: Debian logcheck Team <logcheck@packages.debian.org>\nArchitecture: all\nDepends: adduser, lockfile-progs, default-mta | mail-transport-agent, mime-construct, cron | cron-daemon, logtail\nRecommends: logcheck-database (>= 1.4.2+deb12u1)\nSuggests: rsyslog | system-log-daemon\nEnhances: rsyslog, system-log-daemon, systemd\nDescription: check the system log for unusual entries\nDescription-md5: 99ef742d80b81f7128d270bdb5b5c7df\nTag: admin::logging, implemented-in::shell, interface::daemon,\n network::server, role::program, scope::utility, security::log-analyzer,\n use::monitor, works-with::logfile, works-with::mail\nSection: admin\nPriority: optional\nFilename: pool/main/l/logcheck/logcheck_1.4.2+deb12u1_all.deb\nSize: 27652\nMD5sum: d708c25e7c431966e8a9da73ab0536ab\nSHA256: 438d38ccc9e5bc8b4d8201196e909a4b12d1e816ba47048bd960056a47d7f48a"
+}

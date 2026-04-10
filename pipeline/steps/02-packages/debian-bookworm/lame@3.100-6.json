@@ -1,0 +1,8 @@
+{
+  "package_id": "lame@3.100-6",
+  "homepage": "https://lame.sourceforge.io/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "786ba06d2f222661e1f09b610de7b18c60f411a373d4fd3f595ec890f062089e",
+  "raw_entry": "Package: lame\nVersion: 3.100-6\nInstalled-Size: 353\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libmp3lame0 (>= 3.100), libsndfile1 (>= 1.0.20), libtinfo6 (>= 6)\nSuggests: lame-doc\nDescription: MP3 encoding library (frontend)\nHomepage: https://lame.sourceforge.io/\nDescription-md5: 649ecb033583c1c3e720aad9c3376ab9\nTag: interface::commandline, role::program, uitoolkit::ncurses,\n works-with-format::mp3, works-with-format::oggvorbis,\n works-with-format::wav, works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/l/lame/lame_3.100-6_amd64.deb\nSize: 281868\nMD5sum: 38bad82845bbf4239457c8d3586c84e7\nSHA256: 786ba06d2f222661e1f09b610de7b18c60f411a373d4fd3f595ec890f062089e"
+}

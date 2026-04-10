@@ -1,0 +1,8 @@
+{
+  "package_id": "librpm9@4.18.0+dfsg-1+deb12u1",
+  "homepage": "https://rpm.org/",
+  "maintainer": "RPM packaging team <team+pkg-rpm@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "669cb59fd024448125adbcd826bdeec84af78b9b45d8060343f77f1d77df5fa2",
+  "raw_entry": "Package: librpm9\nSource: rpm\nVersion: 4.18.0+dfsg-1+deb12u1\nInstalled-Size: 2030\nMaintainer: RPM packaging team <team+pkg-rpm@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcap2 (>= 1:2.10), liblua5.3-0, libpopt0 (>= 1.14), librpmio9 (= 4.18.0+dfsg-1+deb12u1), libsqlite3-0 (>= 3.7.15)\nRecommends: rpm-common (= 4.18.0+dfsg-1+deb12u1)\nDescription: RPM shared library\nHomepage: https://rpm.org/\nDescription-md5: 43dcb3c7127ac155f80bce6eb02448dc\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/r/rpm/librpm9_4.18.0+dfsg-1+deb12u1_amd64.deb\nSize: 1720244\nMD5sum: efdb739d5e8ffa6de65fc560911854be\nSHA256: 669cb59fd024448125adbcd826bdeec84af78b9b45d8060343f77f1d77df5fa2"
+}

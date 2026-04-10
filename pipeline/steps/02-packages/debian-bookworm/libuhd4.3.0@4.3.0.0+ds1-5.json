@@ -1,0 +1,8 @@
+{
+  "package_id": "libuhd4.3.0@4.3.0.0+ds1-5",
+  "homepage": "https://www.ettus.com/sdr-software/uhd-usrp-hardware-driver/",
+  "maintainer": "A. Maitland Bottoms <bottoms@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4558ac88e89ca927c40f07a3f703754f3f4c74ca530c3c347ca570c00e613ab3",
+  "raw_entry": "Package: libuhd4.3.0\nSource: uhd\nVersion: 4.3.0.0+ds1-5\nInstalled-Size: 13871\nMaintainer: A. Maitland Bottoms <bottoms@debian.org>\nArchitecture: amd64\nDepends: libboost-chrono1.74.0 (>= 1.74.0+ds1), libboost-filesystem1.74.0 (>= 1.74.0+ds1), libboost-serialization1.74.0 (>= 1.74.0+ds1), libboost-thread1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpython3.11 (>= 3.11.0), libstdc++6 (>= 12), libusb-1.0-0 (>= 2:1.0.22)\nSuggests: uhd-host\nBreaks: libuhd3.15.0 (<< 4)\nDescription: universal hardware driver for Ettus Research products - library\nMulti-Arch: same\nHomepage: https://www.ettus.com/sdr-software/uhd-usrp-hardware-driver/\nDescription-md5: 2d35e5079b207b2c09a1467241fa97f6\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/u/uhd/libuhd4.3.0_4.3.0.0+ds1-5_amd64.deb\nSize: 3445184\nMD5sum: b7e06901b81cb5bee61684e3c951c777\nSHA256: 4558ac88e89ca927c40f07a3f703754f3f4c74ca530c3c347ca570c00e613ab3"
+}

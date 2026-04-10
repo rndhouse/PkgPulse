@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-certbot-apache@2.1.0-2",
+  "homepage": "https://letsencrypt.org/",
+  "maintainer": "Debian Let's Encrypt <team+letsencrypt@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9b76b3225d4329800f0bbf212aa6f0bef8aad273f2b549c79ece3c2123112c94",
+  "raw_entry": "Package: python3-certbot-apache\nSource: python-certbot-apache\nVersion: 2.1.0-2\nInstalled-Size: 325\nMaintainer: Debian Let's Encrypt <team+letsencrypt@tracker.debian.org>\nArchitecture: all\nReplaces: python-letsencrypt-apache\nDepends: apache2, certbot, python3-certbot-abi-2 (>= 2.1), python3-acme, python3-augeas, python3-certbot, python3-pkg-resources, python3:any\nSuggests: python-certbot-apache-doc\nBreaks: python-letsencrypt-apache\nDescription: Apache plugin for Certbot\nHomepage: https://letsencrypt.org/\nDescription-md5: 30ce999e68e8586fa200da41d3a2a49f\nSection: python\nPriority: optional\nFilename: pool/main/p/python-certbot-apache/python3-certbot-apache_2.1.0-2_all.deb\nSize: 64288\nMD5sum: 1077408f2ef24d495f9853640055d913\nSHA256: 9b76b3225d4329800f0bbf212aa6f0bef8aad273f2b549c79ece3c2123112c94"
+}

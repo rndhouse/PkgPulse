@@ -1,0 +1,73 @@
+{
+  "requested_owner": "haskell",
+  "package_count": 47,
+  "canonical_repo_count": 14,
+  "sample_repo_slugs": [
+    "haskell/HTTP",
+    "haskell/aeson",
+    "haskell/base16-bytestring",
+    "haskell/base64-bytestring",
+    "haskell/criterion",
+    "haskell/hackage-security",
+    "haskell/haskell-mode",
+    "haskell/network",
+    "haskell/network-bsd",
+    "haskell/network-uri",
+    "haskell/primitive",
+    "haskell/statistics",
+    "haskell/test-framework",
+    "haskell/vector"
+  ],
+  "sample_package_ids": [
+    "elpa-haskell-mode@17.2-5",
+    "haskell-mode@17.2-5",
+    "libghc-aeson-dev@2.0.3.0-1+b5",
+    "libghc-aeson-doc@2.0.3.0-1",
+    "libghc-aeson-prof@2.0.3.0-1+b5",
+    "libghc-attoparsec-iso8601-dev@1.0.2.1-1+b2",
+    "libghc-attoparsec-iso8601-doc@1.0.2.1-1",
+    "libghc-attoparsec-iso8601-prof@1.0.2.1-1+b2",
+    "libghc-base16-bytestring-dev@1.0.2.0-1+b3",
+    "libghc-base16-bytestring-doc@1.0.2.0-1",
+    "libghc-base16-bytestring-prof@1.0.2.0-1+b3",
+    "libghc-base64-bytestring-dev@1.2.1.0-1+b1",
+    "libghc-base64-bytestring-doc@1.2.1.0-1",
+    "libghc-base64-bytestring-prof@1.2.1.0-1+b1",
+    "libghc-criterion-measurement-dev@0.1.4.0-1+b2",
+    "libghc-criterion-measurement-doc@0.1.4.0-1",
+    "libghc-criterion-measurement-prof@0.1.4.0-1+b2",
+    "libghc-hackage-security-dev@0.6.2.2-1",
+    "libghc-hackage-security-doc@0.6.2.2-1",
+    "libghc-hackage-security-prof@0.6.2.2-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stderr.txt",
+  "batch_elapsed_ms": 283289,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unclear",
+      "confidence": "medium",
+      "recommended_registry_action": "no_registry_change",
+      "responsive_steward_name": "Haskell",
+      "responsive_steward_kind": "project_org",
+      "suggested_responsive_steward_slug": "haskell",
+      "suggested_primary_github_owner": "haskell",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "This is a broad project namespace, but the evidence does not show a clearly governed steward."
+    }
+  }
+}

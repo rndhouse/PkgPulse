@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-h5py-mpi@3.7.0-8",
+  "homepage": "https://www.h5py.org/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8cef890e183f8707bac0e3711fbd9899d1f2ccafc5eef907924ef8e49f5476e2",
+  "raw_entry": "Package: python3-h5py-mpi\nSource: h5py\nVersion: 3.7.0-8\nInstalled-Size: 3816\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: python3 (<< 3.12), python3 (>= 3.11~), python3-mpi4py (>= 3.0.3), python3-numpy (>= 1:1.22.0), python3-numpy-abi9, python3:any, libc6 (>= 2.14), libhdf5-openmpi-103-1 (>= 1.10.7), libhdf5-openmpi-hl-100 (>= 1.10.2), liblzf1 (>= 1.5), libopenmpi3 (>= 4.1.4), python3-h5py-serial\nSuggests: python3-h5py, python-h5py-doc\nDescription: general-purpose Python interface to hdf5 (Python 3 MPI)\nHomepage: https://www.h5py.org/\nDescription-md5: 584c350250e98bc9ad355fb3a21312a9\nSection: python\nPriority: optional\nFilename: pool/main/h/h5py/python3-h5py-mpi_3.7.0-8_amd64.deb\nSize: 806368\nMD5sum: f7a65e5bae99384fe8594e5b7397c385\nSHA256: 8cef890e183f8707bac0e3711fbd9899d1f2ccafc5eef907924ef8e49f5476e2"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libglx-mesa0@22.3.6-1+deb12u1",
+  "homepage": "https://mesa3d.org/",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6d0da356b1aaf73f85233773bb41506cc84e4744aedc69ef1db92848956de621",
+  "raw_entry": "Package: libglx-mesa0\nSource: mesa\nVersion: 22.3.6-1+deb12u1\nInstalled-Size: 518\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nProvides: libglx-vendor\nDepends: libc6 (>= 2.34), libdrm2 (>= 2.4.75), libexpat1 (>= 2.0.1), libglapi-mesa (= 22.3.6-1+deb12u1), libx11-6 (>= 2:1.4.99.1), libx11-xcb1 (>= 2:1.8.4), libxcb-dri2-0 (>= 1.8), libxcb-dri3-0 (>= 1.13), libxcb-glx0 (>= 1.8), libxcb-present0, libxcb-randr0, libxcb-shm0, libxcb-sync1, libxcb-xfixes0, libxcb1 (>= 1.9.2), libxext6, libxfixes3, libxshmfence1, libxxf86vm1, libgl1-mesa-dri\nBreaks: glx-diversions (<< 0.8.4~), libopengl-perl (<< 0.6704+dfsg-2)\nDescription: free implementation of the OpenGL API -- GLX vendor library\nMulti-Arch: same\nHomepage: https://mesa3d.org/\nDescription-md5: 553ff9489ccb9f6bdae31dc8c33ac85b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/mesa/libglx-mesa0_22.3.6-1+deb12u1_amd64.deb\nSize: 147392\nMD5sum: 058fc29f79126cffcef7483d543b6a3c\nSHA256: 6d0da356b1aaf73f85233773bb41506cc84e4744aedc69ef1db92848956de621"
+}

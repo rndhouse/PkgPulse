@@ -1,0 +1,8 @@
+{
+  "package_id": "starlink-table-java@4.1.3-1",
+  "homepage": "https://github.com/Starlink/starjava/tree/master/table",
+  "maintainer": "Debian Astro Team <debian-astro-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "68123ff7595d0379c60e8f4630727f27b3d54f573f0128bbcaffb810d50e6b2a",
+  "raw_entry": "Package: starlink-table-java\nSource: starjava-table\nVersion: 4.1.3-1\nInstalled-Size: 647\nMaintainer: Debian Astro Team <debian-astro-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: starlink-util-java (>= 1.0+2022.09.23~), libcds-healpix-java, libvecmath-java, starlink-connect-java, starlink-pal-java\nRecommends: starlink-cdf-java, starlink-ecsv-java, starlink-fits-java, starlink-votable-java\nBreaks: starlink-cdf-java (<< 1.0+2021.01.10~), starlink-dpac-java (<< 1.0+2021.01.08~), starlink-fits-java (<< 0.1+2022.04.12~), starlink-topcat-java (<< 4.8.4~), starlink-ttools-java (<< 3.4.4~), starlink-votable-java (<< 2.0+2022.01.28~)\nDescription: Starlink Tables Infrastructure Library\nHomepage: https://github.com/Starlink/starjava/tree/master/table\nDescription-md5: 2bcdde66eb18086b27ef7258dccacda6\nSection: java\nPriority: optional\nFilename: pool/main/s/starjava-table/starlink-table-java_4.1.3-1_all.deb\nSize: 590340\nMD5sum: 3c46ce5107167d68d5f6b92970280c7c\nSHA256: 68123ff7595d0379c60e8f4630727f27b3d54f573f0128bbcaffb810d50e6b2a"
+}

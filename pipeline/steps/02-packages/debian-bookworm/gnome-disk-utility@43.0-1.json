@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-disk-utility@43.0-1",
+  "homepage": "https://wiki.gnome.org/Apps/Disks",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "39f4cbc4a5aa12844c004706edae49d88a3ab320c8cfd76c5ae9674060e7a381",
+  "raw_entry": "Package: gnome-disk-utility\nVersion: 43.0-1\nInstalled-Size: 6949\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: udisks2 (>= 2.7.6), dconf-gsettings-backend | gsettings-backend, libatk1.0-0 (>= 1.12.4), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libcanberra-gtk3-0 (>= 0.25), libdvdread8 (>= 4.2.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.43.2), libgtk-3-0 (>= 3.21.5), libhandy-1-0 (>= 1.5.0), liblzma5 (>= 5.1.1alpha+20120614), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.18.0), libpangocairo-1.0-0 (>= 1.14.0), libpwquality1 (>= 1.1.0), libsecret-1-0 (>= 0.7), libsystemd0 (>= 209), libudisks2-0 (>= 2.7.6)\nBreaks: gnome-settings-daemon (<< 3.24)\nDescription: manage and configure disk drives and media\nHomepage: https://wiki.gnome.org/Apps/Disks\nDescription-md5: 8bbfe121f73fcddf9e0a9c15f0e8afd8\nTag: admin::filesystem, hardware::storage, hardware::storage:cd,\n hardware::storage:dvd, implemented-in::c, interface::graphical,\n interface::x11, role::program, uitoolkit::gtk\nSection: admin\nPriority: optional\nFilename: pool/main/g/gnome-disk-utility/gnome-disk-utility_43.0-1_amd64.deb\nSize: 1003124\nMD5sum: ea064f25618c93e0e2c3b204f2d0359f\nSHA256: 39f4cbc4a5aa12844c004706edae49d88a3ab320c8cfd76c5ae9674060e7a381"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "scim-gtk-immodule@1.4.18+git20211204-0.1",
+  "homepage": "https://github.com/scim-im/scim",
+  "maintainer": "Rolf Leggewie <foss@rolf.leggewie.biz>",
+  "original_maintainer": null,
+  "sha256": "5a867e909c0c9a48419f014822e798f775bb28ea96a28ec7e5e05c2cb08617d3",
+  "raw_entry": "Package: scim-gtk-immodule\nSource: scim\nVersion: 1.4.18+git20211204-0.1\nInstalled-Size: 303\nMaintainer: Rolf Leggewie <foss@rolf.leggewie.biz>\nArchitecture: amd64\nReplaces: scim-gtk2-immodule\nProvides: scim-gtk-immodule, scim-gtk2-immodule\nDepends: scim (= 1.4.18+git20211204-0.1), scim-im-agent (= 1.4.18+git20211204-0.1), libc6 (>= 2.15), libglib2.0-0 (>= 2.16.0), libgtk-3-0 (>= 3.0.0), libgtk-4-1 (>= 4.3.1), libgtk2.0-0 (>= 2.24.0), libpango-1.0-0 (>= 1.14.0), libx11-6\nEnhances: scim\nConflicts: scim-gtk-immodule, scim-gtk2-immodule\nDescription: GTK+ input method module, with SCIM as the input backend\nMulti-Arch: same\nHomepage: https://github.com/scim-im/scim\nDescription-md5: 2d5302706c9538f8c859dc6f8b6a6443\nTag: uitoolkit::gtk\nSection: utils\nPriority: optional\nFilename: pool/main/s/scim/scim-gtk-immodule_1.4.18+git20211204-0.1_amd64.deb\nSize: 61188\nMD5sum: 5d9846ad92faf960aa4fc8f29653b616\nSHA256: 5a867e909c0c9a48419f014822e798f775bb28ea96a28ec7e5e05c2cb08617d3"
+}

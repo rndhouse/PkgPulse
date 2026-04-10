@@ -1,0 +1,8 @@
+{
+  "package_id": "ypbind-mt@2.7.2-2+b1",
+  "homepage": "http://www.linux-nis.org/",
+  "maintainer": "Francesco Paolo Lovergine <frankie@debian.org>",
+  "original_maintainer": null,
+  "sha256": "cb062ff7dfc3d0e284cfdfa8b04551a8f1b79559ee72feaf13dded29d873d50b",
+  "raw_entry": "Package: ypbind-mt\nSource: ypbind-mt (2.7.2-2)\nVersion: 2.7.2-2+b1\nInstalled-Size: 126\nMaintainer: Francesco Paolo Lovergine <frankie@debian.org>\nArchitecture: amd64\nReplaces: nis (<< 3.18)\nProvides: nis-client\nDepends: libc6 (>= 2.34), libnsl2 (>= 1.0.2), libsystemd0, libtirpc3 (>= 1.0.2), rpcbind | portmap, hostname (>= 2.98)\nRecommends: nscd | unscd, yp-tools, libnss-nis\nConflicts: nis (<< 3.18)\nDescription: Client daemon for working with Network Information System (NIS)\nHomepage: http://www.linux-nis.org/\nDescription-md5: fbf01d5d35d122f033c9914ea81298a9\nSection: net\nPriority: optional\nFilename: pool/main/y/ypbind-mt/ypbind-mt_2.7.2-2+b1_amd64.deb\nSize: 39928\nMD5sum: a421cfb639ca59175554a9b4b0a6d0eb\nSHA256: cb062ff7dfc3d0e284cfdfa8b04551a8f1b79559ee72feaf13dded29d873d50b"
+}

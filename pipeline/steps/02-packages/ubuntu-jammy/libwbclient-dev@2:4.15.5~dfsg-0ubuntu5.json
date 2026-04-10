@@ -1,0 +1,8 @@
+{
+  "package_id": "libwbclient-dev@2:4.15.5~dfsg-0ubuntu5",
+  "homepage": "http://www.samba.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "sha256": "1cd13c52222ff699d690053f3faddd3fd3c36797522d816be24db8cd959f553c",
+  "raw_entry": "Package: libwbclient-dev\nArchitecture: amd64\nVersion: 2:4.15.5~dfsg-0ubuntu5\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: samba\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 212\nPre-Depends: dpkg (>= 1.15.6~)\nDepends: libwbclient0 (= 2:4.15.5~dfsg-0ubuntu5)\nBreaks: samba-dev (<< 2:4.11), samba-libs (<< 2:4.11.0+dfsg-1~)\nReplaces: samba-dev (<< 2:4.11)\nFilename: pool/main/s/samba/libwbclient-dev_4.15.5~dfsg-0ubuntu5_amd64.deb\nSize: 16100\nMD5sum: db7835a26c3f11a77ed5e8d2ba8c14e8\nSHA1: 410cf74a5d7830f890e027e45401cba4089cb8fc\nSHA256: 1cd13c52222ff699d690053f3faddd3fd3c36797522d816be24db8cd959f553c\nSHA512: 375437e13a155e971708e00cb010892b312a7994d6aea1dc3775c208adf6a7236511fd203c896e2cf4dc526611c0e3cd38a1b37b68baf5d20aa288f4c3aa7c62\nHomepage: http://www.samba.org\nDescription: Samba winbind client library - development files\nDescription-md5: 2fd42f0ef62fe1cc8cfee6fb03d4b884"
+}

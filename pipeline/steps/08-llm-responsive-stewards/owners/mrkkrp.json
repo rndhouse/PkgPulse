@@ -1,0 +1,65 @@
+{
+  "requested_owner": "mrkkrp",
+  "package_count": 17,
+  "canonical_repo_count": 9,
+  "sample_repo_slugs": [
+    "mrkkrp/ace-popup-menu",
+    "mrkkrp/avy-menu",
+    "mrkkrp/char-menu",
+    "mrkkrp/megaparsec",
+    "mrkkrp/parser-combinators",
+    "mrkkrp/path-io",
+    "mrkkrp/text-metrics",
+    "mrkkrp/vimish-fold",
+    "mrkkrp/zzz-to-char"
+  ],
+  "sample_package_ids": [
+    "elpa-ace-popup-menu@0.2.1-3",
+    "elpa-avy-menu@0.1.1-3",
+    "elpa-char-menu@0.1.1-3",
+    "elpa-vimish-fold@0.2.3-5",
+    "elpa-zzz-to-char@0.1.3-3",
+    "libghc-megaparsec-dev@9.2.2-1",
+    "libghc-megaparsec-doc@9.2.2-1",
+    "libghc-megaparsec-prof@9.2.2-1",
+    "libghc-parser-combinators-dev@1.3.0-1+b2",
+    "libghc-parser-combinators-doc@1.3.0-1",
+    "libghc-parser-combinators-prof@1.3.0-1+b2",
+    "libghc-path-io-dev@1.7.0-1+b4",
+    "libghc-path-io-doc@1.7.0-1",
+    "libghc-path-io-prof@1.7.0-1+b4",
+    "libghc-text-metrics-dev@0.3.2-1+b1",
+    "libghc-text-metrics-doc@0.3.2-1",
+    "libghc-text-metrics-prof@0.3.2-1+b1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unlikely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "no_registry_change",
+      "responsive_steward_name": "mrkkrp",
+      "responsive_steward_kind": "other",
+      "suggested_responsive_steward_slug": "mrkkrp",
+      "suggested_primary_github_owner": "mrkkrp",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Personal namespace; no institutional steward is evident."
+    }
+  }
+}

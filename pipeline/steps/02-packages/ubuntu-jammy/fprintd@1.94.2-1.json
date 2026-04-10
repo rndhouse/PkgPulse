@@ -1,0 +1,8 @@
+{
+  "package_id": "fprintd@1.94.2-1",
+  "homepage": "https://www.freedesktop.org/wiki/Software/fprint/fprintd",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "FingerForce Team <fingerforce-devel@lists.alioth.debian.org>",
+  "sha256": "4d70f6744384e43550780dd06811f73a9cdddda1549255d98d9455ce874ba28c",
+  "raw_entry": "Package: fprintd\nArchitecture: amd64\nVersion: 1.94.2-1\nMulti-Arch: foreign\nPriority: extra\nSection: misc\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: FingerForce Team <fingerforce-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 668\nDepends: dbus, policykit-1, libc6 (>= 2.34), libfprint-2-2 (>= 1:1.94.1), libglib2.0-0 (>= 2.56), libpolkit-gobject-1-0 (>= 0.99)\nFilename: pool/main/f/fprintd/fprintd_1.94.2-1_amd64.deb\nSize: 98318\nMD5sum: a5db4d6abfeb6630e35dec941b331561\nSHA1: fbbda86469ecc5b5584c55edb5862d01770911ae\nSHA256: 4d70f6744384e43550780dd06811f73a9cdddda1549255d98d9455ce874ba28c\nSHA512: 9f5fb07cacb4d7efb48c2011d7f0bceea3d31a56c638399e29347ec4e6acc6a856bf697d00e4aabdb9b173ac09bcb4f73b1f71b450c471ce4553a0d8585a5c56\nHomepage: https://www.freedesktop.org/wiki/Software/fprint/fprintd\nDescription: D-Bus daemon for fingerprint reader access\nTask: ubuntu-desktop-minimal, ubuntu-desktop\nDescription-md5: d85e9a892deac7c7145320b8e32f9192"
+}

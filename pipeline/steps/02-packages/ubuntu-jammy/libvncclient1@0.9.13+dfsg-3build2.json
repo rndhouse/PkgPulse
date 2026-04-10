@@ -1,0 +1,8 @@
+{
+  "package_id": "libvncclient1@0.9.13+dfsg-3build2",
+  "homepage": "http://libvnc.github.io",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Remote Maintainers <debian-remote@lists.debian.org>",
+  "sha256": "89bc387979bd677887af3e8378c5d1538085252c87d70cf8fb7b9e16e88442c3",
+  "raw_entry": "Package: libvncclient1\nArchitecture: amd64\nVersion: 0.9.13+dfsg-3build2\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: libvncserver\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 190\nDepends: libc6 (>= 2.33), libgcrypt20 (>= 1.9.0), libgnutls30 (>= 3.7.2), libjpeg8 (>= 8c), liblzo2-2 (>= 2.02), libsasl2-2 (>= 2.1.27+dfsg2), zlib1g (>= 1:1.1.4)\nBreaks: libvncserver0 (<< 0.9.9+dfsg-3)\nReplaces: libvncserver0 (<< 0.9.9+dfsg-3)\nFilename: pool/main/libv/libvncserver/libvncclient1_0.9.13+dfsg-3build2_amd64.deb\nSize: 70148\nMD5sum: f547e937ed44925a084afaa5411a6f1f\nSHA1: f261aa28640d590aa2054a940365758837c92d93\nSHA256: 89bc387979bd677887af3e8378c5d1538085252c87d70cf8fb7b9e16e88442c3\nSHA512: a8035f3e4ba6a9374332b49033995e14defac6397a18fe4babd0db97ebb8b5cf5cce30223d20f1b9e4a86a497b277c43a51c65521229b47d9fa33621be7ed9ca\nHomepage: http://libvnc.github.io\nDescription: API to write one's own VNC server - client library\nTask: ubuntu-desktop, ubuntu-desktop-raspi, kubuntu-desktop, kubuntu-full, lubuntu-desktop, ubuntustudio-desktop, ubuntukylin-desktop\nDescription-md5: de0d2f1b9e2b35d757b74d91c86a7280"
+}

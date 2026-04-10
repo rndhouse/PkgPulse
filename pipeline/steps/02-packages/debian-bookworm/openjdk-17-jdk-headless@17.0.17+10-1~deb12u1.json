@@ -1,0 +1,8 @@
+{
+  "package_id": "openjdk-17-jdk-headless@17.0.17+10-1~deb12u1",
+  "homepage": "https://openjdk.java.net/",
+  "maintainer": "OpenJDK Team <openjdk-17@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c334a78e503434f58065b5de006d8f9f8c91729afa997a50f1d0b7f79b02a334",
+  "raw_entry": "Package: openjdk-17-jdk-headless\nSource: openjdk-17\nVersion: 17.0.17+10-1~deb12u1\nInstalled-Size: 76951\nMaintainer: OpenJDK Team <openjdk-17@packages.debian.org>\nArchitecture: amd64\nReplaces: openjdk-17-jre-headless (<< 17~10)\nProvides: java-compiler, java-sdk-headless (= 17), java10-sdk-headless, java11-sdk-headless, java12-sdk-headless, java13-sdk-headless, java14-sdk-headless, java15-sdk-headless, java16-sdk-headless, java17-sdk-headless, java2-sdk-headless, java5-sdk-headless, java6-sdk-headless, java7-sdk-headless, java8-sdk-headless, java9-sdk-headless\nDepends: openjdk-17-jre-headless (= 17.0.17+10-1~deb12u1), libc6 (>= 2.34), zlib1g (>= 1:1.1.4)\nSuggests: openjdk-17-demo, openjdk-17-source\nBreaks: openjdk-17-jre-headless (<< 17~10)\nDescription: OpenJDK Development Kit (JDK) (headless)\nMulti-Arch: same\nHomepage: https://openjdk.java.net/\nDescription-md5: 494a52f34d707a832270d6d51a78f511\nSection: java\nPriority: optional\nFilename: pool/main/o/openjdk-17/openjdk-17-jdk-headless_17.0.17+10-1~deb12u1_amd64.deb\nSize: 71609524\nMD5sum: 616da19e9b9ed8dfc952bd7d9cee42d2\nSHA256: c334a78e503434f58065b5de006d8f9f8c91729afa997a50f1d0b7f79b02a334"
+}

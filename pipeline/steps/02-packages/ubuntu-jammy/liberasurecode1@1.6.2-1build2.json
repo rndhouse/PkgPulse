@@ -1,0 +1,8 @@
+{
+  "package_id": "liberasurecode1@1.6.2-1build2",
+  "homepage": "https://github.com/openstack/liberasurecode",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "sha256": "1c16b6c4e4b664260d0059878f03b88c932997c1c22c64b74896ec93d8601048",
+  "raw_entry": "Package: liberasurecode1\nArchitecture: amd64\nVersion: 1.6.2-1build2\nMulti-Arch: same\nPriority: extra\nSection: libs\nSource: liberasurecode\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 161\nDepends: libc6 (>= 2.34), zlib1g (>= 1:1.1.4)\nSuggests: libisal2, libjerasure2 (>= 2.0.0+2017.04.10.git.de1739cc84)\nBreaks: liberasurecode0\nReplaces: liberasurecode0\nFilename: pool/main/libe/liberasurecode/liberasurecode1_1.6.2-1build2_amd64.deb\nSize: 43334\nMD5sum: 8d73c066820aa458ae7d119852065109\nSHA1: 9ab0229622c521ecad15489dcf088feee5aad7b4\nSHA256: 1c16b6c4e4b664260d0059878f03b88c932997c1c22c64b74896ec93d8601048\nSHA512: 017a776e5a765bd741a7ab0e2aae047b94651f44bddf99e97dd89d31b133d1ea20068c7f995edfeb65588a37f1a3c881389999771851bd35cf32dce38e43f12a\nHomepage: https://github.com/openstack/liberasurecode\nDescription: support of multiple erasure code backends - shared library\nDescription-md5: 3dca7acc4e8a6c946dd42ab4f1a445a6"
+}

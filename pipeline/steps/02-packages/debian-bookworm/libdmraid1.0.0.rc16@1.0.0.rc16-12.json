@@ -1,0 +1,8 @@
+{
+  "package_id": "libdmraid1.0.0.rc16@1.0.0.rc16-12",
+  "homepage": "http://people.redhat.com/~heinzm/sw/dmraid/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1a63ba656e53cc2fc3b94d608c8872bcb94cffe31e2565ea182076f9e2575871",
+  "raw_entry": "Package: libdmraid1.0.0.rc16\nSource: dmraid\nVersion: 1.0.0.rc16-12\nInstalled-Size: 250\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: libdmraid1.0.0.rc15 (<< 1.0.0.rc16-1)\nDepends: libc6 (>= 2.33), libdevmapper1.02.1 (>= 2:1.02.97)\nDescription: Device-Mapper Software RAID support tool - shared library\nMulti-Arch: same\nHomepage: http://people.redhat.com/~heinzm/sw/dmraid/\nDescription-md5: 46a093f4e6b08aef038639f58de18e32\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dmraid/libdmraid1.0.0.rc16_1.0.0.rc16-12_amd64.deb\nSize: 103052\nMD5sum: 8030ffca4991b6c2b8a7e1ef409a380a\nSHA256: 1a63ba656e53cc2fc3b94d608c8872bcb94cffe31e2565ea182076f9e2575871"
+}

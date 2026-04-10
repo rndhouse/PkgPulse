@@ -1,0 +1,8 @@
+{
+  "package_id": "ksshaskpass@4:5.27.5-2",
+  "homepage": "https://invent.kde.org/plasma/ksshaskpass",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f176752efb4d7211046d9939ec75e249edd1559c491a7f8b3b7cf78f40dd3aed",
+  "raw_entry": "Package: ksshaskpass\nVersion: 4:5.27.5-2\nInstalled-Size: 242\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nProvides: ssh-askpass\nDepends: openssh-client, libc6 (>= 2.34), libkf5coreaddons5 (>= 5.102.0~), libkf5i18n5 (>= 5.102.0~), libkf5wallet-bin, libkf5wallet5 (>= 5.102.0~), libkf5widgetsaddons5 (>= 5.102.0~), libqt5core5a (>= 5.15.2~), libqt5widgets5 (>= 5.15.2~), libstdc++6 (>= 4.1.1)\nRecommends: kwalletmanager\nDescription: interactively prompt users for a passphrase for ssh-add\nHomepage: https://invent.kde.org/plasma/ksshaskpass\nDescription-md5: 5a5fcda815c7ea67693439fb55de3daf\nTag: implemented-in::c++, interface::commandline, interface::graphical,\n interface::x11, role::program, scope::utility,\n security::authentication, suite::kde, uitoolkit::qt, x11::application\nSection: utils\nPriority: optional\nFilename: pool/main/k/ksshaskpass/ksshaskpass_5.27.5-2_amd64.deb\nSize: 28008\nMD5sum: 7ee8066dd33321e713eee46aa8d6f46b\nSHA256: f176752efb4d7211046d9939ec75e249edd1559c491a7f8b3b7cf78f40dd3aed"
+}

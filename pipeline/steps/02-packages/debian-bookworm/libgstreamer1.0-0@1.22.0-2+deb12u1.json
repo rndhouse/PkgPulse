@@ -1,0 +1,8 @@
+{
+  "package_id": "libgstreamer1.0-0@1.22.0-2+deb12u1",
+  "homepage": "https://gstreamer.freedesktop.org",
+  "maintainer": "Maintainers of GStreamer packages <gstreamer1.0@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "97fa34146e892871db0b60b70494b238519c5ae906ddbdd31c39a5a77b5e5499",
+  "raw_entry": "Package: libgstreamer1.0-0\nSource: gstreamer1.0\nVersion: 1.22.0-2+deb12u1\nInstalled-Size: 4418\nMaintainer: Maintainers of GStreamer packages <gstreamer1.0@packages.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcap2 (>= 1:2.10), libdw1 (>= 0.126), libglib2.0-0 (>= 2.70.0), libunwind8, libcap2-bin\nSuggests: gstreamer1.0-tools\nBreaks: gstreamer1.0-plugins-bad (<< 1.11.1), gstreamer1.0-plugins-base (<< 1.8.0), libgstreamer-plugins-bad1.0-0 (<< 1.13.1)\nDescription: Core GStreamer libraries and elements\nMulti-Arch: same\nHomepage: https://gstreamer.freedesktop.org\nDescription-md5: f08b5d59945781d0a8d4897e45d5a847\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gstreamer1.0/libgstreamer1.0-0_1.22.0-2+deb12u1_amd64.deb\nSize: 1169664\nMD5sum: e4544f104c0ace5f35db834469f60bb9\nSHA256: 97fa34146e892871db0b60b70494b238519c5ae906ddbdd31c39a5a77b5e5499"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "php-league-flysystem@1.1.10-1",
+  "homepage": "https://flysystem.thephpleague.com/",
+  "maintainer": "Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a656d59844471d783ad085e18adf267e1fa65c94bca30bddafdb51e778ccdc45",
+  "raw_entry": "Package: php-league-flysystem\nVersion: 1.1.10-1\nInstalled-Size: 189\nMaintainer: Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>\nArchitecture: all\nDepends: php-common, php-league-mime-type-detection (>= 1.3), php-league-mime-type-detection (<< 2~~)\nSuggests: php-league-flysystem-eventable-filesystem, php-league-flysystem-rackspace, php-league-flysystem-azure, php-league-flysystem-webdav, php-league-flysystem-aws-s3-v2, php-league-flysystem-aws-s3-v3, php-spatie-flysystem-dropbox, php-srmklive-flysystem-dropbox-v2, php-league-flysystem-cached-adapter, php-league-flysystem-sftp, php-league-flysystem-ziparchive\nBreaks: php-league-flysystem-sftp (<< 1.0.6~~)\nDescription: filesystem abstraction offering one API to many filesystems\nHomepage: https://flysystem.thephpleague.com/\nDescription-md5: 102f259106eac5b7ed14e9d3bcba80ba\nSection: php\nPriority: optional\nFilename: pool/main/p/php-league-flysystem/php-league-flysystem_1.1.10-1_all.deb\nSize: 31508\nMD5sum: 8f1491c189888d5ede5ad0099cbc9704\nSHA256: a656d59844471d783ad085e18adf267e1fa65c94bca30bddafdb51e778ccdc45"
+}

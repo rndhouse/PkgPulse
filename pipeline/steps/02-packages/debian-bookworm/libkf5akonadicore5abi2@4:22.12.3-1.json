@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5akonadicore5abi2@4:22.12.3-1",
+  "homepage": "https://invent.kde.org/pim/akonadi",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "657839dc8ede8d994bb06a1ab7c5cd093044ad4c1c18ef57f45a37124beefd74",
+  "raw_entry": "Package: libkf5akonadicore5abi2\nSource: akonadi\nVersion: 4:22.12.3-1\nInstalled-Size: 2264\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: libkf5akonadicore5\nProvides: libkf5akonadicore5-22.12\nDepends: libkf5akonadi-data (= 4:22.12.3-1), kio, libc6 (>= 2.14), libgcc-s1 (>= 3.0), libkf5akonadiprivate5-22.12, libkf5akonadiprivate5abi2 (>= 4:22.12.3), libkf5configcore5 (>= 5.99.0~), libkf5coreaddons5 (>= 5.99.0~), libkf5i18n5 (>= 5.99.0~), libkf5iconthemes5 (>= 5.99.0~), libkf5itemmodels5 (>= 5.99.0~), libkf5kiocore5 (>= 5.99.0~), libqt5core5a (>= 5.15.2~), libqt5dbus5 (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~), libqt5network5 (>= 5.15.2~), libqt5widgets5 (>= 5.15.2~), libstdc++6 (>= 11)\nRecommends: libkf5akonadiwidgets5abi1 (= 4:22.12.3-1)\nBreaks: libkf5akonadicore5\nDescription: Akonadi core library\nMulti-Arch: same\nHomepage: https://invent.kde.org/pim/akonadi\nDescription-md5: 7eaca65bf97daa5f493d62c080313159\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/a/akonadi/libkf5akonadicore5abi2_22.12.3-1_amd64.deb\nSize: 655048\nMD5sum: 47c7754abceff1cf6057b4dd397c14c4\nSHA256: 657839dc8ede8d994bb06a1ab7c5cd093044ad4c1c18ef57f45a37124beefd74"
+}

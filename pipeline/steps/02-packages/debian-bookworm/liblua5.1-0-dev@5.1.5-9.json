@@ -1,0 +1,8 @@
+{
+  "package_id": "liblua5.1-0-dev@5.1.5-9",
+  "homepage": "http://www.lua.org",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a12855ac37e94f43d7d6b03098b4e4ff5740d04fd0f67313de8185644dd2c56a",
+  "raw_entry": "Package: liblua5.1-0-dev\nSource: lua5.1\nVersion: 5.1.5-9\nInstalled-Size: 825\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nProvides: liblua5.1-dev\nDepends: liblua5.1-0 (= 5.1.5-9), libc6-dev | libc-dev, libreadline-dev\nRecommends: pkg-config, libtool, libtool-bin\nConflicts: liblua5.1-dev\nDescription: Development files for the Lua language version 5.1\nMulti-Arch: same\nHomepage: http://www.lua.org\nDescription-md5: 883de8c555030d5626a244d06f1d320d\nTag: devel::lang:lua, devel::library, implemented-in::c, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/lua5.1/liblua5.1-0-dev_5.1.5-9_amd64.deb\nSize: 134736\nMD5sum: 512de3d460f811c7a677450cd3b75c83\nSHA256: a12855ac37e94f43d7d6b03098b4e4ff5740d04fd0f67313de8185644dd2c56a"
+}

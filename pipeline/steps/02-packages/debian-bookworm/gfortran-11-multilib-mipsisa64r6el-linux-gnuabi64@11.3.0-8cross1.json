@@ -1,0 +1,8 @@
+{
+  "package_id": "gfortran-11-multilib-mipsisa64r6el-linux-gnuabi64@11.3.0-8cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "99af745fd173de8f9c0af0829a9114ad731bc0ca8a98c1aaf40a471f53608841",
+  "raw_entry": "Package: gfortran-11-multilib-mipsisa64r6el-linux-gnuabi64\nSource: gcc-11-cross-mipsen (5+c3)\nVersion: 11.3.0-8cross1\nInstalled-Size: 6\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-11-mipsisa64r6el-linux-gnuabi64-base (= 11.3.0-8cross1), gfortran-11-mipsisa64r6el-linux-gnuabi64 (= 11.3.0-8cross1), gcc-11-multilib-mipsisa64r6el-linux-gnuabi64 (= 11.3.0-8cross1), lib32gfortran-11-dev-mips64r6el-cross (>= 11.3.0-8cross1), libn32gfortran-11-dev-mips64r6el-cross (>= 11.3.0-8cross1)\nDescription: GNU Fortran compiler (multilib support) (cross compiler for mips64r6el architecture)\nMulti-Arch: foreign\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-11 (= 11.3.0-8)\nDescription-md5: e704867ef88c606c7480017ecf3015f0\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-11-cross-mipsen/gfortran-11-multilib-mipsisa64r6el-linux-gnuabi64_11.3.0-8cross1_amd64.deb\nSize: 1164\nMD5sum: b4a75da535facd9e2ab3ed982fcb10b2\nSHA256: 99af745fd173de8f9c0af0829a9114ad731bc0ca8a98c1aaf40a471f53608841"
+}

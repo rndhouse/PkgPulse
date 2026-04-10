@@ -1,0 +1,8 @@
+{
+  "package_id": "mew-beta-bin@7.0.50~6.8+0.20221129-4",
+  "homepage": "https://www.mew.org/",
+  "maintainer": "Tatsuya Kinoshita <tats@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b8d5a167ec9344afb0b5aabce4df14cd5c31267cb7d9413138fa90c43f5d7063",
+  "raw_entry": "Package: mew-beta-bin\nSource: mew-beta\nVersion: 7.0.50~6.8+0.20221129-4\nInstalled-Size: 160\nMaintainer: Tatsuya Kinoshita <tats@debian.org>\nArchitecture: amd64\nReplaces: mew-bin\nProvides: mail-reader, mew-bin, pinentry\nDepends: libc6 (>= 2.34), zlib1g (>= 1:1.1.4)\nRecommends: stunnel4 | stunnel, ca-certificates, ruby, ruby-sqlite3\nSuggests: hyperestraier\nEnhances: gnupg-agent, mew-beta\nConflicts: mew-bin\nDescription: external commands for Mew (development version)\nHomepage: https://www.mew.org/\nDescription-md5: 2a8e0c6e55ff34bd8c6ba7e95c3c2c07\nTag: interface::commandline, mail::user-agent, role::program,\n security::cryptography, suite::emacs, use::converting, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/m/mew-beta/mew-beta-bin_7.0.50~6.8+0.20221129-4_amd64.deb\nSize: 44400\nMD5sum: d7c928708aaa7a3df94bff9fc2772d06\nSHA256: b8d5a167ec9344afb0b5aabce4df14cd5c31267cb7d9413138fa90c43f5d7063"
+}

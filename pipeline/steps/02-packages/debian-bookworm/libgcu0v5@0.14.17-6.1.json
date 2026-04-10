@@ -1,0 +1,8 @@
+{
+  "package_id": "libgcu0v5@0.14.17-6.1",
+  "homepage": "http://www.nongnu.org/gchemutils/",
+  "maintainer": "Debichem Team <debichem-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b65aed5ca0ee5fc7ab62b0f9dc6e2429e2088634a3a9449e2fcc26938e89d6ba",
+  "raw_entry": "Package: libgcu0v5\nSource: gnome-chemistry-utils\nVersion: 0.14.17-6.1\nInstalled-Size: 4481\nMaintainer: Debichem Team <debichem-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: gchempaint (<< 0.10), libgcu0\nDepends: bodr (>= 5), chemical-mime-data, dconf-gsettings-backend | gsettings-backend, gnumeric (>= 1.12.50), libc6 (>= 2.33), libcairo2 (>= 1.6.0), libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libgl1, libglib2.0-0 (>= 2.41.1), libgoffice-0.10-10 (>= 0.10.12), libgsf-1-114 (>= 1.14.9), libgtk-3-0 (>= 3.19.12), libopenbabel7 (>= 3.1.1+dfsg), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libstdc++6 (>= 11), libx11-6, libxml2 (>= 2.7.4)\nSuggests: gchempaint, gcrystal, gcu-bin\nConflicts: libgcu0\nDescription: GNOME chemistry utils (library)\nHomepage: http://www.nongnu.org/gchemutils/\nDescription-md5: 91603e5262e54605eddeb43bcdbb4781\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gnome-chemistry-utils/libgcu0v5_0.14.17-6.1_amd64.deb\nSize: 964360\nMD5sum: d3416dd57e7410d40d37164d8c7f7031\nSHA256: b65aed5ca0ee5fc7ab62b0f9dc6e2429e2088634a3a9449e2fcc26938e89d6ba"
+}

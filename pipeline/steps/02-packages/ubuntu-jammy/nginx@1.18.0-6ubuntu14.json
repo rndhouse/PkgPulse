@@ -1,0 +1,8 @@
+{
+  "package_id": "nginx@1.18.0-6ubuntu14",
+  "homepage": "https://nginx.net",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>",
+  "sha256": "a7408f7ce51117543ccf42dfd21c0065f214250986d162fc053ee790bd6a386e",
+  "raw_entry": "Package: nginx\nArchitecture: amd64\nVersion: 1.18.0-6ubuntu14\nPriority: optional\nSection: web\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 48\nDepends: nginx-core (<< 1.18.0-6ubuntu14.1~) | nginx-full (<< 1.18.0-6ubuntu14.1~) | nginx-light (<< 1.18.0-6ubuntu14.1~) | nginx-extras (<< 1.18.0-6ubuntu14.1~), nginx-core (>= 1.18.0-6ubuntu14) | nginx-full (>= 1.18.0-6ubuntu14) | nginx-light (>= 1.18.0-6ubuntu14) | nginx-extras (>= 1.18.0-6ubuntu14)\nBreaks: libnginx-mod-http-lua (<< 1.18.0-6ubuntu5)\nFilename: pool/main/n/nginx/nginx_1.18.0-6ubuntu14_amd64.deb\nSize: 3884\nMD5sum: a87d97c1546b3cdf48fc705efd14a414\nSHA1: 64d4cee238fe7ffefc34f211a7a02f85627c9b3e\nSHA256: a7408f7ce51117543ccf42dfd21c0065f214250986d162fc053ee790bd6a386e\nSHA512: 59425c26fded38ff92440b65f131bfd0f051d1a87082faedabead517516ac492eed810abc9e8ef7fbf5ca10a79f3bbd769346d572deb9411a45bd0bbe4706c8c\nHomepage: https://nginx.net\nDescription: small, powerful, scalable web/proxy server\nDescription-md5: 902443ddbee17249123a068e7ca7c6d8"
+}

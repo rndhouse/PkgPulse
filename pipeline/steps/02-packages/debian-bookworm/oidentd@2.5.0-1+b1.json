@@ -1,0 +1,8 @@
+{
+  "package_id": "oidentd@2.5.0-1+b1",
+  "homepage": "https://oidentd.janikrabe.com/",
+  "maintainer": "Magnus Holmgren <holmgren@debian.org>",
+  "original_maintainer": null,
+  "sha256": "38f38aef85ac9dd1606e13f55580bb23a30b98824b1681c1b3024b4116d38a57",
+  "raw_entry": "Package: oidentd\nSource: oidentd (2.5.0-1)\nVersion: 2.5.0-1+b1\nInstalled-Size: 151\nMaintainer: Magnus Holmgren <holmgren@debian.org>\nArchitecture: amd64\nReplaces: ident-server\nProvides: ident-server\nDepends: libc6 (>= 2.34), libnetfilter-conntrack3 (>= 1.0.1), netbase, adduser, iproute2, lsb-base (>= 3.0-6)\nConflicts: ident-server, logcheck-database (<= 1.3.3)\nDescription: replacement ident daemon\nHomepage: https://oidentd.janikrabe.com/\nDescription-md5: 65a257a29a6dffd112177197d356192b\nTag: interface::daemon, network::server, protocol::ident, protocol::ipv6,\n role::program\nSection: net\nPriority: optional\nFilename: pool/main/o/oidentd/oidentd_2.5.0-1+b1_amd64.deb\nSize: 58480\nMD5sum: 4413a46790abf403805fcfbf05c2ee5e\nSHA256: 38f38aef85ac9dd1606e13f55580bb23a30b98824b1681c1b3024b4116d38a57"
+}

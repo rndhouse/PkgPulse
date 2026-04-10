@@ -1,0 +1,8 @@
+{
+  "package_id": "libdbd-pgsql@0.9.0-11",
+  "homepage": "http://libdbi.sourceforge.net/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "98dd221710c245223da0e8722b337dc006e9cf1de95e64dd9ea704c9ceb0cd0d",
+  "raw_entry": "Package: libdbd-pgsql\nSource: libdbi-drivers\nVersion: 0.9.0-11\nInstalled-Size: 292\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.8), libdbi1 (>= 0.8.4), libpq5 (>= 8.3~rc2-1+b1)\nDescription: PostgreSQL database server driver for libdbi\nMulti-Arch: same\nHomepage: http://libdbi.sourceforge.net/\nDescription-md5: fe889b22a31ff8978490eec7cfd7eec3\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libd/libdbi-drivers/libdbd-pgsql_0.9.0-11_amd64.deb\nSize: 151040\nMD5sum: 090718763684544c05f3a744c4eec967\nSHA256: 98dd221710c245223da0e8722b337dc006e9cf1de95e64dd9ea704c9ceb0cd0d"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "med-pharmacy@3.8.1",
+  "homepage": null,
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b12c47fefe4c12162a1f297004939f68a0294ec6a2b3d6c1db1ae3d239f2861e",
+  "raw_entry": "Package: med-pharmacy\nSource: debian-med\nVersion: 3.8.1\nInstalled-Size: 30\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nDepends: med-config (= 3.8.1), med-tasks (= 3.8.1)\nRecommends: chemtool, r-cran-dosefinding, r-cran-rpact\nSuggests: raccoon\nDescription: Debian Med packages for pharmaceutical research\nDescription-md5: a6a251a43e16bad5eb9cee0b86a6c125\nTag: field::biology, field::chemistry, role::metapackage, suite::debian\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-med/med-pharmacy_3.8.1_all.deb\nSize: 9008\nMD5sum: d26805850f58bbbe14d6c1ba34e78fd6\nSHA256: b12c47fefe4c12162a1f297004939f68a0294ec6a2b3d6c1db1ae3d239f2861e"
+}

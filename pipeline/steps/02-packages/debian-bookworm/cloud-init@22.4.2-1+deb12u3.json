@@ -1,0 +1,8 @@
+{
+  "package_id": "cloud-init@22.4.2-1+deb12u3",
+  "homepage": "https://launchpad.net/cloud-init",
+  "maintainer": "Debian Cloud Team <debian-cloud@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d20411105dd4e7b9ad5410bddaace3b47bd258f10dd63e99b1ad3a996a268af8",
+  "raw_entry": "Package: cloud-init\nVersion: 22.4.2-1+deb12u3\nInstalled-Size: 2709\nMaintainer: Debian Cloud Team <debian-cloud@lists.debian.org>\nArchitecture: all\nReplaces: cloud-init-22.4.2\nDepends: eject, fdisk | util-linux (<< 2.29.2-3~), gdisk, isc-dhcp-client, locales, lsb-base, lsb-release, procps, python3-configobj, python3-jinja2, python3-jsonpatch, python3-jsonschema, python3-netifaces, python3-oauthlib, python3-requests, python3-serial, python3-yaml, python3:any\nRecommends: cloud-guest-utils, eatmydata, sudo\nSuggests: btrfs-progs, e2fsprogs, xfsprogs\nConflicts: cloud-init-22.4.2\nDescription: initialization system for infrastructure cloud instances\nHomepage: https://launchpad.net/cloud-init\nDescription-md5: 7a24c8b28bb6e73e97d38e2f4129f075\nSection: admin\nPriority: optional\nFilename: pool/main/c/cloud-init/cloud-init_22.4.2-1+deb12u3_all.deb\nSize: 588804\nMD5sum: a1ffd20278e4b9bc4d627423318a151d\nSHA256: d20411105dd4e7b9ad5410bddaace3b47bd258f10dd63e99b1ad3a996a268af8"
+}

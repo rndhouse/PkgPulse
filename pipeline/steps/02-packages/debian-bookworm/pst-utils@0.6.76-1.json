@@ -1,0 +1,8 @@
+{
+  "package_id": "pst-utils@0.6.76-1",
+  "homepage": "https://www.five-ten-sg.com/libpst/",
+  "maintainer": "Paul Wise <pabs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b4aef1b7651b877358dd010771056973cd2d8179fdbfb2a81f7dd3657277b577",
+  "raw_entry": "Package: pst-utils\nSource: libpst\nVersion: 0.6.76-1\nInstalled-Size: 218\nMaintainer: Paul Wise <pabs@debian.org>\nArchitecture: amd64\nReplaces: readpst (<= 0.5.3-1)\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libgd3 (>= 2.1.0~alpha~), libglib2.0-0 (>= 2.12.0), libgsf-1-114 (>= 1.14.8), libpst4 (>= 0.6.74), libstdc++6 (>= 5.2)\nSuggests: mb2md\nBreaks: readpst (<= 0.5.3-1)\nDescription: tools for reading Microsoft Outlook PST files\nMulti-Arch: foreign\nHomepage: https://www.five-ten-sg.com/libpst/\nDescription-md5: 18527b620917d30a8a69424496959525\nTag: implemented-in::c, interface::commandline, mail::TODO, role::program,\n use::converting, works-with-format::TODO, works-with::mail\nSection: utils\nPriority: optional\nFilename: pool/main/libp/libpst/pst-utils_0.6.76-1_amd64.deb\nSize: 78080\nMD5sum: fa521fe397326131c8ff313465493e9e\nSHA256: b4aef1b7651b877358dd010771056973cd2d8179fdbfb2a81f7dd3657277b577"
+}

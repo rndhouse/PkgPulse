@@ -1,0 +1,8 @@
+{
+  "package_id": "libnetcdf-mpi-dev@1:4.9.0-1+b1",
+  "homepage": "http://www.unidata.ucar.edu/software/netcdf/",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "64297374a7c78e36b38ce8d8bce70125710c2d414993228472246f2286afaa15",
+  "raw_entry": "Package: libnetcdf-mpi-dev\nSource: netcdf-parallel (1:4.9.0-1)\nVersion: 1:4.9.0-1+b1\nInstalled-Size: 237\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nDepends: libnetcdf-mpi-19 (= 1:4.9.0-1+b1), libhdf5-mpi-dev, pkg-config\nSuggests: netcdf-bin, netcdf-doc\nDescription: creation, access, and sharing of array-oriented scientific data\nMulti-Arch: same\nHomepage: http://www.unidata.ucar.edu/software/netcdf/\nDescription-md5: f5762b06d6f3c4ec071c7868de8d7e05\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/n/netcdf-parallel/libnetcdf-mpi-dev_4.9.0-1+b1_amd64.deb\nSize: 89496\nMD5sum: ef7b560a52410cedca82002bd1c6071b\nSHA256: 64297374a7c78e36b38ce8d8bce70125710c2d414993228472246f2286afaa15"
+}

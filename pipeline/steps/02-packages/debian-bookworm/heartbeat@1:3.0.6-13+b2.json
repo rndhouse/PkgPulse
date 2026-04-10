@@ -1,0 +1,8 @@
+{
+  "package_id": "heartbeat@1:3.0.6-13+b2",
+  "homepage": "http://www.linux-ha.org/",
+  "maintainer": "Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "05c038a5702d40490d07099068cf5030f3c0f77501258e992a12c6f7ca051eed",
+  "raw_entry": "Package: heartbeat\nSource: heartbeat (1:3.0.6-13)\nVersion: 1:3.0.6-13+b2\nInstalled-Size: 1332\nMaintainer: Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: cluster-messaging-framework\nDepends: adduser, cluster-glue, gawk, iproute2, inetutils-ping | iputils-ping | ping, libpam-runtime, libxml2-utils, psmisc, resource-agents, python3 (<< 3.12), python3 (>= 3.11~), python3:any, libc6 (>= 2.34), libglib2.0-0 (>= 2.16.0), libheartbeat2 (>= 1:3.0.6), libpils2, libplumb2, libplumbgpl2, libstonith1\nRecommends: iptables, logrotate, pacemaker, rsyslog | system-log-daemon\nDescription: Subsystem for High-Availability Linux\nHomepage: http://www.linux-ha.org/\nDescription-md5: ddb086c6c9251076ab28140d4a3653ba\nTag: implemented-in::python, interface::daemon, network::hiavailability,\n role::program, scope::utility\nSection: admin\nPriority: optional\nFilename: pool/main/h/heartbeat/heartbeat_3.0.6-13+b2_amd64.deb\nSize: 316348\nMD5sum: 8cf30dfa3b34ec7a490474d3a4e9fcce\nSHA256: 05c038a5702d40490d07099068cf5030f3c0f77501258e992a12c6f7ca051eed"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libnetcdf-dev@1:4.9.0-3+b1",
+  "homepage": "http://www.unidata.ucar.edu/software/netcdf/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1da6c865826e972f2fcc7c006d0477d28568d7d4516d04e4f89c24beaed99807",
+  "raw_entry": "Package: libnetcdf-dev\nSource: netcdf (1:4.9.0-3)\nVersion: 1:4.9.0-3+b1\nInstalled-Size: 264\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: netcdf-bin (<< 1:4.3.3.1)\nDepends: libnetcdf19 (= 1:4.9.0-3+b1), libcurl4-gnutls-dev | libcurl-ssl-dev, libhdf5-dev, libxml2-dev\nRecommends: pkg-config\nSuggests: netcdf-bin, netcdf-doc\nBreaks: netcdf-bin (<< 1:4.3.3.1)\nDescription: creation, access, and sharing of scientific data\nHomepage: http://www.unidata.ucar.edu/software/netcdf/\nDescription-md5: a69d0426580d27f5d4f055305e9c725e\nTag: devel::lang:c, devel::library, implemented-in::c, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/n/netcdf/libnetcdf-dev_4.9.0-3+b1_amd64.deb\nSize: 113432\nMD5sum: cd45b7949862d45f07582e71673a6914\nSHA256: 1da6c865826e972f2fcc7c006d0477d28568d7d4516d04e4f89c24beaed99807"
+}

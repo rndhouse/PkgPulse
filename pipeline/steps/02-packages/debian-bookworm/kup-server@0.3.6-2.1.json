@@ -1,0 +1,8 @@
+{
+  "package_id": "kup-server@0.3.6-2.1",
+  "homepage": "https://git.kernel.org/cgit/utils/kup/kup.git/",
+  "maintainer": "Ben Hutchings <ben@decadent.org.uk>",
+  "original_maintainer": null,
+  "sha256": "6f75397b3b74d20bc988a6b295839508ab14b9574d0a93bfe87824ee636de14f",
+  "raw_entry": "Package: kup-server\nSource: kup\nVersion: 0.3.6-2.1\nInstalled-Size: 70\nMaintainer: Ben Hutchings <ben@decadent.org.uk>\nArchitecture: all\nDepends: libbsd-resource-perl, libconfig-simple-perl, git, gnupg, lsb-base, openssh-server | ssh-server, perl:any\nRecommends: pigz, xz-utils\nDescription: kernel.org upload server\nHomepage: https://git.kernel.org/cgit/utils/kup/kup.git/\nDescription-md5: eafdbeb2e62271530fe77d7709bb6ef7\nTag: interface::daemon, network::server, protocol::ssh, role::program\nSection: net\nPriority: optional\nFilename: pool/main/k/kup/kup-server_0.3.6-2.1_all.deb\nSize: 17068\nMD5sum: d3a371fc2adc76149de9586914f957e6\nSHA256: 6f75397b3b74d20bc988a6b295839508ab14b9574d0a93bfe87824ee636de14f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "debmake@4.4.0-1",
+  "homepage": "https://salsa.debian.org/debian/debmake",
+  "maintainer": "Osamu Aoki <osamu@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9ee7e75f0a3b5c14073f9e4278629642ab448ba5a3679de669422ef72a34ae49",
+  "raw_entry": "Package: debmake\nVersion: 4.4.0-1\nInstalled-Size: 495\nMaintainer: Osamu Aoki <osamu@debian.org>\nArchitecture: all\nDepends: devscripts, dpkg-dev, python3-debian, rsync, python3:any\nRecommends: build-essential, strace, wget | curl\nSuggests: autotools-dev, ccache, cmake, debmake-doc, dgit, dh-autoreconf, dh-python, eatmydata, gem2deb, git, git-buildpackage, gitk, javahelper, lintian, mc, quilt, rpm2cpio, sbuild\nDescription: helper script to make the Debian source package\nMulti-Arch: foreign\nHomepage: https://salsa.debian.org/debian/debmake\nDescription-md5: a81e6db0dc9a6698a80c55e15f3761dc\nSection: devel\nPriority: optional\nFilename: pool/main/d/debmake/debmake_4.4.0-1_all.deb\nSize: 80352\nMD5sum: 85145da005f20fa7956e2563a0f2a746\nSHA256: 9ee7e75f0a3b5c14073f9e4278629642ab448ba5a3679de669422ef72a34ae49"
+}

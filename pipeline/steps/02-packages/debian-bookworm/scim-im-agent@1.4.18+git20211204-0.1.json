@@ -1,0 +1,8 @@
+{
+  "package_id": "scim-im-agent@1.4.18+git20211204-0.1",
+  "homepage": "https://github.com/scim-im/scim",
+  "maintainer": "Rolf Leggewie <foss@rolf.leggewie.biz>",
+  "original_maintainer": null,
+  "sha256": "f9ebb41e06f591d3803cf9752e3768408a1500a2f26d2693f5d53dab028d1f98",
+  "raw_entry": "Package: scim-im-agent\nSource: scim\nVersion: 1.4.18+git20211204-0.1\nInstalled-Size: 234\nMaintainer: Rolf Leggewie <foss@rolf.leggewie.biz>\nArchitecture: amd64\nProvides: scim-bridge-agent\nDepends: scim-modules-socket (= 1.4.18+git20211204-0.1), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libscim8v5 (>= 1.4), libstdc++6 (>= 11)\nEnhances: scim\nConflicts: scim-bridge-agent\nDescription: IM agent for SCIM platform\nMulti-Arch: foreign\nHomepage: https://github.com/scim-im/scim\nDescription-md5: 5b4db507bf7433206fb1a63bfbf8ce2f\nSection: utils\nPriority: optional\nFilename: pool/main/s/scim/scim-im-agent_1.4.18+git20211204-0.1_amd64.deb\nSize: 76624\nMD5sum: a1a88fb2184d3e5d306c140f304fde6e\nSHA256: f9ebb41e06f591d3803cf9752e3768408a1500a2f26d2693f5d53dab028d1f98"
+}

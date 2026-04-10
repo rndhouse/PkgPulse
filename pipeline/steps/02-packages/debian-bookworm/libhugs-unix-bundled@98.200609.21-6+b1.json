@@ -1,0 +1,8 @@
+{
+  "package_id": "libhugs-unix-bundled@98.200609.21-6+b1",
+  "homepage": "https://www.haskell.org/hugs/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9ac36f9f51af63e759f09b44243493b7e8acca610aa40c4533ac04a7d547ec4c",
+  "raw_entry": "Package: libhugs-unix-bundled\nSource: hugs98 (98.200609.21-6)\nVersion: 98.200609.21-6+b1\nInstalled-Size: 327\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nProvides: libhugs-unix\nDepends: libc6 (>= 2.34), hugs (= 98.200609.21-6+b1), libhugs-base\nConflicts: libhugs-unix\nDescription: POSIX functionality\nHomepage: https://www.haskell.org/hugs/\nDescription-md5: fa5e73b63a0f8ac96398b4c707fa2065\nTag: devel::lang:haskell, devel::library, implemented-in::c,\n implemented-in::haskell, role::devel-lib\nSection: haskell\nPriority: optional\nFilename: pool/main/h/hugs98/libhugs-unix-bundled_98.200609.21-6+b1_amd64.deb\nSize: 40448\nMD5sum: e89b8647ae0e193d7d251fdd31096ba7\nSHA256: 9ac36f9f51af63e759f09b44243493b7e8acca610aa40c4533ac04a7d547ec4c"
+}

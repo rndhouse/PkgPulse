@@ -1,0 +1,8 @@
+{
+  "package_id": "notion@4.0.2+dfsg-6+b1",
+  "homepage": "https://www.notionwm.net",
+  "maintainer": "Dima Kogan <dkogan@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ac851325127a6541be5e51ee4ab744f3d8a2b4bc53b522b2bc1d1006177e7df5",
+  "raw_entry": "Package: notion\nSource: notion (4.0.2+dfsg-6)\nVersion: 4.0.2+dfsg-6+b1\nInstalled-Size: 1509\nMaintainer: Dima Kogan <dkogan@debian.org>\nArchitecture: amd64\nReplaces: particleman\nProvides: notion-api-4.0.2+dfsg, x-window-manager\nDepends: libc6 (>= 2.34), libice6 (>= 1:1.0.0), liblua5.3-0, libreadline8 (>= 6.0), libsm6, libx11-6, libxext6, libxft2 (>> 2.1.1), libxinerama1 (>= 2:1.1.4), libxrandr2 (>= 2:1.2.0), xterm | x-terminal-emulator, x11-utils, menu (>= 2.1.9)\nRecommends: xfonts-75dpi | xfonts-75dpi-transcoded | xfonts-100dpi | xfonts-100dpi-transcoded\nSuggests: wmdocker\nDescription: tiling tabbed window manager designed for keyboard users\nHomepage: https://www.notionwm.net\nDescription-md5: 09e7f6a1881d70d8ecd78d22041a49b7\nTag: implemented-in::c, interface::graphical, interface::x11, role::program,\n uitoolkit::xlib, x11::window-manager\nSection: x11\nPriority: optional\nFilename: pool/main/n/notion/notion_4.0.2+dfsg-6+b1_amd64.deb\nSize: 417700\nMD5sum: 63778b8c9643725a1e940707a2bbface\nSHA256: ac851325127a6541be5e51ee4ab744f3d8a2b4bc53b522b2bc1d1006177e7df5"
+}

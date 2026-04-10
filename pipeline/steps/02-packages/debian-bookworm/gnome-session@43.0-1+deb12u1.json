@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-session@43.0-1+deb12u1",
+  "homepage": null,
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a4aecb27e141668431ed542368581c9ca41912df9e5934d553e477ca877b5dd7",
+  "raw_entry": "Package: gnome-session\nVersion: 43.0-1+deb12u1\nInstalled-Size: 128\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: gnome-session-bin (<< 3.37.0-2~)\nProvides: x-session-manager\nDepends: gnome-session-bin (<< 44~), gnome-session-bin (>= 43.0-1+deb12u1), gnome-session-common (= 43.0-1+deb12u1), gnome-settings-daemon (>= 3.37.0), gnome-shell (>= 3.37.91), xdg-desktop-portal-gnome | xdg-desktop-portal-backend\nSuggests: desktop-base, gnome-keyring\nBreaks: gnome-initial-setup (<< 3.37.90), gnome-session-bin (<< 3.37.0-2~)\nDescription: GNOME Session Manager - GNOME 3 session\nDescription-md5: 7cfb8372c3ddbf9bd501f540d336a524\nTag: interface::daemon, interface::graphical, interface::x11,\n network::server, role::program, suite::gnome, uitoolkit::gtk,\n x11::application\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gnome-session/gnome-session_43.0-1+deb12u1_all.deb\nSize: 25212\nMD5sum: ae89c0ffdf5094e5ffca81a05ccac58d\nSHA256: a4aecb27e141668431ed542368581c9ca41912df9e5934d553e477ca877b5dd7"
+}

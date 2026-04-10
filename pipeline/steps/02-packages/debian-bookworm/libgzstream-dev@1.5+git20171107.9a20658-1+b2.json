@@ -1,0 +1,8 @@
+{
+  "package_id": "libgzstream-dev@1.5+git20171107.9a20658-1+b2",
+  "homepage": "https://www.cs.unc.edu/Research/compgeom/gzstream/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "92d4654f104dfb605e62239673475d2299543c1c4badb3faae68dc0cb315a7e4",
+  "raw_entry": "Package: libgzstream-dev\nSource: libgzstream (1.5+git20171107.9a20658-1)\nVersion: 1.5+git20171107.9a20658-1+b2\nInstalled-Size: 32\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libxdmf-dev (<< 2.1.dfsg.1-14)\nDepends: libgzstream0 (= 1.5+git20171107.9a20658-1+b2)\nBreaks: libxdmf-dev (<< 2.1.dfsg.1-14)\nDescription: provide functionality of zlib C-library in a C++ iostream (development)\nMulti-Arch: same\nHomepage: https://www.cs.unc.edu/Research/compgeom/gzstream/\nDescription-md5: 0d5f3f1844758d871482cc179322016c\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libg/libgzstream/libgzstream-dev_1.5+git20171107.9a20658-1+b2_amd64.deb\nSize: 7384\nMD5sum: afb8b3b277331ba31911823d84239d2c\nSHA256: 92d4654f104dfb605e62239673475d2299543c1c4badb3faae68dc0cb315a7e4"
+}

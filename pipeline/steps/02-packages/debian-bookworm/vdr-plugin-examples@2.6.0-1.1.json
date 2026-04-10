@@ -1,0 +1,8 @@
+{
+  "package_id": "vdr-plugin-examples@2.6.0-1.1",
+  "homepage": "http://www.tvdr.de/",
+  "maintainer": "Debian VDR Team <pkg-vdr-dvb-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "99b0542c14c83901021356d6b52fc65e610cdc90e2ebb6a0df534c0b2fdb2412",
+  "raw_entry": "Package: vdr-plugin-examples\nSource: vdr\nVersion: 2.6.0-1.1\nInstalled-Size: 549\nMaintainer: Debian VDR Team <pkg-vdr-dvb-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: vdr (<< 2.0.1-1)\nDepends: libc6 (>= 2.33), libgcc-s1 (>= 3.0), libncursesw6 (>= 6), libstdc++6 (>= 5), libtinfo6 (>= 6), vdr (= 2.6.0-1.1)\nEnhances: vdr\nBreaks: vdr (<< 2.0.1-1)\nDescription: Plugins for vdr to show some possible features\nHomepage: http://www.tvdr.de/\nDescription-md5: 8f3199d59bb8914ace94fac531711ba9\nTag: devel::examples, hardware::video, role::plugin, role::program,\n uitoolkit::ncurses, use::playing, use::storing, works-with::audio,\n works-with::video\nSection: video\nPriority: optional\nFilename: pool/main/v/vdr/vdr-plugin-examples_2.6.0-1.1_amd64.deb\nSize: 243996\nMD5sum: 004ae595a1fc60b83ddd04c4c267d72b\nSHA256: 99b0542c14c83901021356d6b52fc65e610cdc90e2ebb6a0df534c0b2fdb2412"
+}

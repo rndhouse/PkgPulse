@@ -1,0 +1,8 @@
+{
+  "package_id": "libcolorhug-dev@1.4.6-2.2",
+  "homepage": "https://www.freedesktop.org/software/colord/",
+  "maintainer": "Christopher James Halse Rogers <raof@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "c967fff884bc06691d1eb52db046eb5b639c6b91fe70b2b62a1a7780ce906a8d",
+  "raw_entry": "Package: libcolorhug-dev\nSource: colord\nVersion: 1.4.6-2.2\nInstalled-Size: 367\nMaintainer: Christopher James Halse Rogers <raof@ubuntu.com>\nArchitecture: amd64\nReplaces: colorhug-client (<< 0.2.0-3)\nDepends: gir1.2-colorhug-1.0 (= 1.4.6-2.2), libcolord-dev, libcolorhug2 (= 1.4.6-2.2), libglib2.0-dev, libgusb-dev (>= 0.2.7)\nBreaks: colorhug-client (<< 0.2.0-3)\nDescription: library to access the ColorHug colourimeter -- development files\nMulti-Arch: same\nHomepage: https://www.freedesktop.org/software/colord/\nDescription-md5: 2b848b49bfa0ae456fb4d9fe1028bea1\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/colord/libcolorhug-dev_1.4.6-2.2_amd64.deb\nSize: 32696\nMD5sum: 95eebd6cbda0e62f9e6c3bbaf0db9835\nSHA256: c967fff884bc06691d1eb52db046eb5b639c6b91fe70b2b62a1a7780ce906a8d"
+}

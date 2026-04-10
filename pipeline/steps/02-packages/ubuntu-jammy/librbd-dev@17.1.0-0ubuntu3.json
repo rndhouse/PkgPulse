@@ -1,0 +1,8 @@
+{
+  "package_id": "librbd-dev@17.1.0-0ubuntu3",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "sha256": "365015eb0cef25c8cc1214ca3256f6705dedf8e54f16662d10da56939fbe3ce2",
+  "raw_entry": "Package: librbd-dev\nArchitecture: amd64\nVersion: 17.1.0-0ubuntu3\nPriority: optional\nSection: libdevel\nSource: ceph\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 187\nDepends: librados-dev, librbd1 (= 17.1.0-0ubuntu3)\nConflicts: librbd1-dev\nReplaces: librbd1-dev\nFilename: pool/main/c/ceph/librbd-dev_17.1.0-0ubuntu3_amd64.deb\nSize: 29182\nMD5sum: 22deceb543f481459667aa0402fcc0ea\nSHA1: df68774d7b713940eb621ff844d6f8d9eb5dd665\nSHA256: 365015eb0cef25c8cc1214ca3256f6705dedf8e54f16662d10da56939fbe3ce2\nSHA512: ffcc45cbbcc927eed5bcdd5914a67867a02218d6ac8c64a9dc2baf303d27667e1560038468d47b15878efbfed30348a52e73e33cca4c5a1047a5e9b6b7b0d57b\nHomepage: http://ceph.com/\nDescription: RADOS block device client library (development files)\nDescription-md5: 5a3f9d05f90eae572a3f0c323daf1cab"
+}

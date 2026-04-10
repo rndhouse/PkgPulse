@@ -1,0 +1,8 @@
+{
+  "package_id": "connman-vpn@1.41-3",
+  "homepage": "https://git.kernel.org/pub/scm/network/connman/connman.git",
+  "maintainer": "Vignesh Raman <vignesh.raman@collabora.com>",
+  "original_maintainer": null,
+  "sha256": "5496b586b9121bbf170cac45b578026a304d5c2dd736d97bc3bf14ea35eca194",
+  "raw_entry": "Package: connman-vpn\nSource: connman\nVersion: 1.41-3\nInstalled-Size: 541\nMaintainer: Vignesh Raman <vignesh.raman@collabora.com>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libdbus-1-3 (>= 1.9.14), libglib2.0-0 (>= 2.31.8), libgnutls30 (>= 3.7.5), libmnl0 (>= 1.0.3-4~), libopenconnect5 (>= 8.01)\nRecommends: connman (= 1.41-3), xl2tpd\nBreaks: ppp (>= 2.4.9-2~), ppp (<< 2.4.9-1+~)\nDescription: Intel Connection Manager daemon - VPN daemon\nHomepage: https://git.kernel.org/pub/scm/network/connman/connman.git\nDescription-md5: 22b15eb188a536d912595f4ff4e0d24e\nSection: net\nPriority: optional\nFilename: pool/main/c/connman/connman-vpn_1.41-3_amd64.deb\nSize: 151876\nMD5sum: 113c464befa73c2c31f9f44c939f4bc7\nSHA256: 5496b586b9121bbf170cac45b578026a304d5c2dd736d97bc3bf14ea35eca194"
+}

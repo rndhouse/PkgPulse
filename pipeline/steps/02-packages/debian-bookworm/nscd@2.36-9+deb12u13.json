@@ -1,0 +1,8 @@
+{
+  "package_id": "nscd@2.36-9+deb12u13",
+  "homepage": "https://www.gnu.org/software/libc/libc.html",
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8b440198e58fe45437184b23258545d94111bdf02da650c9c5f8eaa9f3c54eb7",
+  "raw_entry": "Package: nscd\nSource: glibc\nVersion: 2.36-9+deb12u13\nInstalled-Size: 247\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: amd64\nDepends: lsb-base (>= 3.0-6), libaudit1 (>= 1:2.2.1), libc6 (>> 2.36), libc6 (<< 2.37), libcap2 (>= 1:2.10), libselinux1 (>= 3.1~)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: GNU C Library: Name Service Cache Daemon\nMulti-Arch: foreign\nHomepage: https://www.gnu.org/software/libc/libc.html\nDescription-md5: e8172254ec0df735a3e44c0f557100bc\nTag: interface::daemon, network::server, protocol::dns, role::program,\n suite::gnu, use::proxying\nSection: admin\nPriority: optional\nFilename: pool/main/g/glibc/nscd_2.36-9+deb12u13_amd64.deb\nSize: 104120\nMD5sum: eef54f59ada734936bff210550b5b8f3\nSHA256: 8b440198e58fe45437184b23258545d94111bdf02da650c9c5f8eaa9f3c54eb7"
+}

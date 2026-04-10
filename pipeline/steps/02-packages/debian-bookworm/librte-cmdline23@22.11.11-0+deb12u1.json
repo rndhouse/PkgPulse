@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-cmdline23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/api/cmdline_8h.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "97ab14c06392385555ed93b1680252f6d2b0fba796eec46d7ad63d47bd7f7e5e",
+  "raw_entry": "Package: librte-cmdline23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 71\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 17.08), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 18.05), librte-net23 (>= 22.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-cmdline runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/api/cmdline_8h.html\nDescription-md5: d1d31d557aedb8b87066af8e68b6ea21\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-cmdline23_22.11.11-0+deb12u1_amd64.deb\nSize: 26780\nMD5sum: 209f07246e9d3f367e05d0285f28898d\nSHA256: 97ab14c06392385555ed93b1680252f6d2b0fba796eec46d7ad63d47bd7f7e5e"
+}

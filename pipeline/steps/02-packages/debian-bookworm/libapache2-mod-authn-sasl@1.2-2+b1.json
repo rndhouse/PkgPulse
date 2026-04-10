@@ -1,0 +1,8 @@
+{
+  "package_id": "libapache2-mod-authn-sasl@1.2-2+b1",
+  "homepage": "http://mod-authn-sasl.sourceforge.net/",
+  "maintainer": "Ulises Vitulli <dererk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f39ff9d4d7a6d24ba601c9dbd977a7dc0f76b9513762f7f8bc21191419e4331b",
+  "raw_entry": "Package: libapache2-mod-authn-sasl\nSource: libapache2-mod-authn-sasl (1.2-2)\nVersion: 1.2-2+b1\nInstalled-Size: 119\nMaintainer: Ulises Vitulli <dererk@debian.org>\nArchitecture: amd64\nDepends: libapr1 (>= 1.2.7), libc6 (>= 2.4), libsasl2-2 (>= 2.1.27+dfsg), sasl2-bin, apache2-api-20120211\nDescription: SASL authentication backend provider for Apache\nHomepage: http://mod-authn-sasl.sourceforge.net/\nDescription-md5: 4e47a2bfb812cb5fbceccba6d3ac246c\nTag: role::shared-lib, security::authentication, suite::apache\nSection: httpd\nPriority: optional\nFilename: pool/main/liba/libapache2-mod-authn-sasl/libapache2-mod-authn-sasl_1.2-2+b1_amd64.deb\nSize: 38688\nMD5sum: 5794a5e1acd76b6c5d8a39fdd685da1f\nSHA256: f39ff9d4d7a6d24ba601c9dbd977a7dc0f76b9513762f7f8bc21191419e4331b"
+}

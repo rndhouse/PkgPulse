@@ -1,0 +1,8 @@
+{
+  "package_id": "libpbbam2.1.0@2.1.0+dfsg-2",
+  "homepage": "https://pbbam.readthedocs.org/en/latest/index.html",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "372d8ade642933a6cab53a43efbbae17d90218dd8f2e0d7ca0afb92eed2fae3c",
+  "raw_entry": "Package: libpbbam2.1.0\nSource: pbbam\nVersion: 2.1.0+dfsg-2\nInstalled-Size: 2810\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libgcc-s1 (>= 3.0), libhts3 (>= 1.10), libpbcopper2.0.0 (>= 2.0.0+dfsg), libstdc++6 (>= 11), zlib1g (>= 1:1.2.3.3)\nBreaks: libpbbam (<< 2.1.0+dfsg-2)\nDescription: Pacific Biosciences binary alignment/map (BAM) library\nMulti-Arch: same\nHomepage: https://pbbam.readthedocs.org/en/latest/index.html\nDescription-md5: c3737d26939fa535670a0bb022994c7f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/pbbam/libpbbam2.1.0_2.1.0+dfsg-2_amd64.deb\nSize: 762244\nMD5sum: 861f3ee325d865c6e98e613db60401ae\nSHA256: 372d8ade642933a6cab53a43efbbae17d90218dd8f2e0d7ca0afb92eed2fae3c"
+}

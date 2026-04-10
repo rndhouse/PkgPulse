@@ -1,0 +1,8 @@
+{
+  "package_id": "doomsday@2.3.1+ds1-1+b2",
+  "homepage": "https://www.dengine.net",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3dbab91bb007c992674a5baccf7116c2a55b48dd7b990984484e2b1376960e06",
+  "raw_entry": "Package: doomsday\nSource: doomsday (2.3.1+ds1-1)\nVersion: 2.3.1+ds1-1+b2\nInstalled-Size: 6365\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: boom-engine, doom-engine, heretic-engine, hexen-engine\nDepends: doomsday-common (>= 2.3.1+ds1-1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.4.0) | libqt5gui5-gles (>= 5.4.0), libqt5network5 (>= 5.0.2), libqt5widgets5 (>= 5.0.2), libsdl2-2.0-0 (>= 2.0.12), libsdl2-mixer-2.0-0 (>= 2.6.0), libstdc++6 (>= 11), doomsday-data (>= 2.3.1+ds1-1), doomsday-data (<< 2.3.1+ds1-1.1~), doomsday-common (<< 2.3.1+ds1-1.1~)\nRecommends: fluid-soundfont-gm\nDescription: enhanced version of the legendary DOOM game\nHomepage: https://www.dengine.net\nDescription-md5: 00fdae866631bd888d704cc248368a0a\nTag: game::fps, interface::graphical, interface::x11, role::program,\n uitoolkit::ncurses, uitoolkit::qt, uitoolkit::sdl, use::gameplaying,\n x11::application\nSection: games\nPriority: optional\nFilename: pool/main/d/doomsday/doomsday_2.3.1+ds1-1+b2_amd64.deb\nSize: 1909416\nMD5sum: 2fa606af0c302b62122cdcdbfa503a54\nSHA256: 3dbab91bb007c992674a5baccf7116c2a55b48dd7b990984484e2b1376960e06"
+}

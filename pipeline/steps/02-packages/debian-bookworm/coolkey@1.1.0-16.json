@@ -1,0 +1,8 @@
+{
+  "package_id": "coolkey@1.1.0-16",
+  "homepage": "http://directory.fedoraproject.org/wiki/CoolKey",
+  "maintainer": "A. Maitland Bottoms <bottoms@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d58313964abcc8f96ded4249de8a0578d725307eb9d6186b265cc6302d2ce5f9",
+  "raw_entry": "Package: coolkey\nVersion: 1.1.0-16\nInstalled-Size: 442\nMaintainer: A. Maitland Bottoms <bottoms@debian.org>\nArchitecture: amd64\nDepends: libckyapplet1 (= 1.1.0-16), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2), zlib1g (>= 1:1.1.4), libpcsclite1\nRecommends: libnss3-tools, epiphany-extensions\nDescription: Smart Card PKCS #11 cryptographic module\nHomepage: http://directory.fedoraproject.org/wiki/CoolKey\nDescription-md5: 43a9268aeee5bdafc146420e3c8611fe\nTag: hardware::storage, implemented-in::c, role::program, role::shared-lib,\n security::authentication, security::cryptography, use::driver\nSection: admin\nPriority: optional\nFilename: pool/main/c/coolkey/coolkey_1.1.0-16_amd64.deb\nSize: 90536\nMD5sum: 7bbb89d4eef07943d7062aef50e84399\nSHA256: d58313964abcc8f96ded4249de8a0578d725307eb9d6186b265cc6302d2ce5f9"
+}

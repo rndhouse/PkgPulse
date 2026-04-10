@@ -1,0 +1,8 @@
+{
+  "package_id": "erlang-runtime-tools@1:25.2.3+dfsg-1+deb12u3",
+  "homepage": "http://www.erlang.org/",
+  "maintainer": "Debian Erlang Packagers <pkg-erlang-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1ee7daf0196199870cd9b349625c922d83a7f1944ab47f0e802641162a8fb85e",
+  "raw_entry": "Package: erlang-runtime-tools\nSource: erlang\nVersion: 1:25.2.3+dfsg-1+deb12u3\nInstalled-Size: 413\nMaintainer: Debian Erlang Packagers <pkg-erlang-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: erlang (<< 1:25.2.3+dfsg-1+deb12u3), erlang-base (<< 1:25.2.3+dfsg-1+deb12u3), erlang-base-hipe, erlang-dev (<< 1:25.2.3+dfsg-1+deb12u3), erlang-doc (>> 1:25.2.3+dfsg-999), erlang-doc (<< 1:25.2.3+dfsg), erlang-examples (<< 1:25.2.3+dfsg-1+deb12u3), erlang-manpages (<= 1:11.b.1-2), erlang-mode (<< 1:12.b.1-dfsg-2), erlang-nox (<< 1:25.2.3+dfsg-1+deb12u3), erlang-src (<< 1:25.2.3+dfsg-1+deb12u3), erlang-x11 (<< 1:25.2.3+dfsg-1+deb12u3)\nDepends: erlang-base (= 1:25.2.3+dfsg-1+deb12u3), erlang-mnesia (= 1:25.2.3+dfsg-1+deb12u3), libc6 (>= 2.14)\nSuggests: erlang, erlang-manpages, erlang-doc\nDescription: Erlang/OTP runtime tracing/debugging tools\nMulti-Arch: allowed\nHomepage: http://www.erlang.org/\nDescription-md5: a0448be753203ae3013367e215bb963c\nTag: devel::TODO, devel::debugger, devel::testing-qa\nSection: interpreters\nPriority: optional\nFilename: pool/main/e/erlang/erlang-runtime-tools_25.2.3+dfsg-1+deb12u3_amd64.deb\nSize: 229728\nMD5sum: adcb874550b07bf125b888872ff4089c\nSHA256: 1ee7daf0196199870cd9b349625c922d83a7f1944ab47f0e802641162a8fb85e"
+}

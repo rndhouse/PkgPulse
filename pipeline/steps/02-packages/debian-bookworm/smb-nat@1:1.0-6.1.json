@@ -1,0 +1,8 @@
+{
+  "package_id": "smb-nat@1:1.0-6.1",
+  "homepage": "http://www.tux.org/pub/security/secnet/tools/nat10/",
+  "maintainer": "Javier Fernandez-Sanguino Peña <jfs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "75f101cd1c7131b16d8b13413ccd58954d2de5807b7be86f1436e6ab7e2c5b12",
+  "raw_entry": "Package: smb-nat\nSource: nat\nVersion: 1:1.0-6.1\nInstalled-Size: 170\nMaintainer: Javier Fernandez-Sanguino Peña <jfs@debian.org>\nArchitecture: amd64\nReplaces: nat\nProvides: nat\nDepends: libc6 (>= 2.33)\nConflicts: nat\nDescription: Netbios Auditing Tool\nHomepage: http://www.tux.org/pub/security/secnet/tools/nat10/\nDescription-md5: ae0a43e75deff6d9f4fbca242f4b558b\nTag: interface::commandline, network::client, network::scanner,\n protocol::smb, role::program, use::scanning\nSection: admin\nPriority: optional\nFilename: pool/main/n/nat/smb-nat_1.0-6.1_amd64.deb\nSize: 50568\nMD5sum: 5e6376d5a5be3c60c2fb9bf12dc2a3f8\nSHA256: 75f101cd1c7131b16d8b13413ccd58954d2de5807b7be86f1436e6ab7e2c5b12"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "xserver-xorg-input-mtrack@0.3.1-1+b4",
+  "homepage": "https://github.com/BlueDragonX/xf86-input-mtrack",
+  "maintainer": "Nobuhiro Iwamatsu <iwamatsu@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f84a74e5d3fe131c196bec4584f9681db5090200b63b461c28c8705f4bc4f1f9",
+  "raw_entry": "Package: xserver-xorg-input-mtrack\nSource: xf86-input-mtrack (0.3.1-1)\nVersion: 0.3.1-1+b4\nInstalled-Size: 75\nMaintainer: Nobuhiro Iwamatsu <iwamatsu@debian.org>\nArchitecture: amd64\nProvides: xorg-driver-input\nDepends: libc6 (>= 2.4), libmtdev1 (>= 1.0.11), xorg-input-abi-24, xserver-xorg-core (>= 2:21.1.1)\nConflicts: xserver-xorg-input-multitouch\nDescription: Multitouch X input driver\nHomepage: https://github.com/BlueDragonX/xf86-input-mtrack\nDescription-md5: bc940452779b159f95ae8b76ed85a15e\nTag: hardware::input, implemented-in::c, role::shared-lib, use::driver,\n x11::library\nSection: x11\nPriority: optional\nFilename: pool/main/x/xf86-input-mtrack/xserver-xorg-input-mtrack_0.3.1-1+b4_amd64.deb\nSize: 22960\nMD5sum: b41f437aa6ca30a907f56373b3ec1926\nSHA256: f84a74e5d3fe131c196bec4584f9681db5090200b63b461c28c8705f4bc4f1f9"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-sec@1.2.0-2",
+  "homepage": "https://github.com/brunoos/luasec",
+  "maintainer": "Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "395c7ae9a2059d7db5c4e84d58ab2022a9976668b96ab172dbf4b8dd699a6bfc",
+  "raw_entry": "Package: lua-sec\nVersion: 1.2.0-2\nInstalled-Size: 328\nMaintainer: Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: lua5.1-sec, lua5.2-sec, lua5.3-sec, lua5.4-sec\nDepends: lua-socket (>= 3.1.0), libc6 (>= 2.4), libssl3 (>= 3.0.0)\nDescription: SSL socket library for the Lua language\nMulti-Arch: same\nHomepage: https://github.com/brunoos/luasec\nDescription-md5: 3648c2861866ca62351ebf260465c479\nLua-Versions: 5.1 5.2 5.3 5.4\nSection: interpreters\nPriority: optional\nFilename: pool/main/l/lua-sec/lua-sec_1.2.0-2_amd64.deb\nSize: 37312\nMD5sum: 2e97502456375789565105e16c8b9d87\nSHA256: 395c7ae9a2059d7db5c4e84d58ab2022a9976668b96ab172dbf4b8dd699a6bfc"
+}

@@ -1,0 +1,61 @@
+{
+  "requested_owner": "yesodweb",
+  "package_count": 48,
+  "canonical_repo_count": 6,
+  "sample_repo_slugs": [
+    "yesodweb/Shelly.hs",
+    "yesodweb/authenticate",
+    "yesodweb/clientsession",
+    "yesodweb/css-text",
+    "yesodweb/haskell-xss-sanitize",
+    "yesodweb/wai"
+  ],
+  "sample_package_ids": [
+    "libghc-authenticate-dev@1.3.5.1-1+b4",
+    "libghc-authenticate-doc@1.3.5.1-1",
+    "libghc-authenticate-oauth-dev@1.7-1+b3",
+    "libghc-authenticate-oauth-doc@1.7-1",
+    "libghc-authenticate-oauth-prof@1.7-1+b3",
+    "libghc-authenticate-prof@1.3.5.1-1+b4",
+    "libghc-auto-update-dev@0.1.6-2+b2",
+    "libghc-auto-update-doc@0.1.6-2",
+    "libghc-auto-update-prof@0.1.6-2+b2",
+    "libghc-clientsession-dev@0.9.1.2-7+b2",
+    "libghc-clientsession-doc@0.9.1.2-7",
+    "libghc-clientsession-prof@0.9.1.2-7+b2",
+    "libghc-css-text-dev@0.1.3.0-5+b1",
+    "libghc-css-text-doc@0.1.3.0-5",
+    "libghc-css-text-prof@0.1.3.0-5+b1",
+    "libghc-mime-types-dev@0.1.1.0-1",
+    "libghc-mime-types-doc@0.1.1.0-1",
+    "libghc-mime-types-prof@0.1.1.0-1",
+    "libghc-shelly-dev@1.10.0-1+b3",
+    "libghc-shelly-doc@1.10.0-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-prompt.txt",
+  "registry_path": "pipeline/institutions.json",
+  "result_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-result.json",
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "likely_institutional_owner": false,
+      "confidence": "medium",
+      "recommended_registry_action": "no_registry_change",
+      "institution_name": "Yesod Web",
+      "institution_kind": "unknown",
+      "suggested_institution_slug": "",
+      "suggested_primary_github_owner": "yesodweb",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_institution_slug": "",
+      "rationale": "`yesodweb` is a framework/project namespace associated with the Yesod ecosystem, not a clearly separate institution."
+    }
+  }
+}

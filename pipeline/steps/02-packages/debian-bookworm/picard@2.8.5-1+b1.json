@@ -1,0 +1,8 @@
+{
+  "package_id": "picard@2.8.5-1+b1",
+  "homepage": "https://picard.musicbrainz.org/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7d60893ea1b9300eeed17bf75c41db3aa286b1e1735422667226ff036fed5eff",
+  "raw_entry": "Package: picard\nSource: picard (2.8.5-1)\nVersion: 2.8.5-1+b1\nInstalled-Size: 8596\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nDepends: python3 (<< 3.12), python3 (>= 3.11~), python3-dateutil, python3-fasteners, python3-jwt, python3-libdiscid, python3-markdown, python3-mutagen, python3-pyqt5, python3-yaml, python3:any, libc6 (>= 2.4), libchromaprint-tools\nRecommends: python3-pyqt5.qtmultimedia, libqt5multimedia5-plugins\nSuggests: hicolor-icon-theme\nDescription: Next-Generation MusicBrainz audio files tagger\nHomepage: https://picard.musicbrainz.org/\nDescription-md5: 60376330ff6f72c884fe95e026c80dbe\nTag: implemented-in::python, interface::graphical, interface::x11,\n role::program, scope::application, uitoolkit::qt, use::organizing,\n works-with::audio, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/p/picard/picard_2.8.5-1+b1_amd64.deb\nSize: 1422084\nMD5sum: 782cfacb038a4a5fddc45ef934f5a85f\nSHA256: 7d60893ea1b9300eeed17bf75c41db3aa286b1e1735422667226ff036fed5eff"
+}

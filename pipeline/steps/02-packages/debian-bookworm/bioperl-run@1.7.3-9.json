@@ -1,0 +1,8 @@
+{
+  "package_id": "bioperl-run@1.7.3-9",
+  "homepage": "https://metacpan.org/release/BioPerl-Run",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "38e044bf99449c8c54cf82786d775f7263124504767b2939890fd68a189ffb23",
+  "raw_entry": "Package: bioperl-run\nVersion: 1.7.3-9\nInstalled-Size: 93\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nDepends: perl:any, bioperl (>= 1.7.4), libbio-perl-run-perl (= 1.7.3-9), libbio-tools-run-alignment-clustalw-perl, libbio-featureio-perl, libbio-cluster-perl, libtest-requiresinternet-perl, libbio-eutilities-perl, libbio-tools-run-remoteblast-perl, libsoap-lite-perl, default-jdk-headless, hyphy-pt | hyphy-mpi\nRecommends: amap-align, bedtools, ncbi-blast+-legacy, bowtie, bwa, clustalw, emboss, exonerate, hmmer, infernal, kalign, maq, mafft, muscle, ncoils, phylip, phyml, primer3, probalign, probcons, raxml, samtools, sim4, t-coffee, tigr-glimmer, wise, lagan, pal2nal, pftools\nSuggests: gmap, fasta3, trnascan-se\nDescription: BioPerl wrappers: scripts\nHomepage: https://metacpan.org/release/BioPerl-Run\nDescription-md5: 7ae0a3a7ce278987fe66fde47a91ee2f\nTag: field::biology, field::biology:bioinformatics, implemented-in::perl,\n interface::commandline, role::program\nSection: science\nPriority: optional\nFilename: pool/main/b/bioperl-run/bioperl-run_1.7.3-9_all.deb\nSize: 40556\nMD5sum: 3f537a76dbd5fae673fcfb43bd34c6d8\nSHA256: 38e044bf99449c8c54cf82786d775f7263124504767b2939890fd68a189ffb23"
+}

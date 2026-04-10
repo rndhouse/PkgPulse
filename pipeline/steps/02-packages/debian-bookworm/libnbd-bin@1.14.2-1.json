@@ -1,0 +1,8 @@
+{
+  "package_id": "libnbd-bin@1.14.2-1",
+  "homepage": "https://github.com/libguestfs/libnbd",
+  "maintainer": "Hilko Bengen <bengen@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5ff45a2dd463cab00ac91c7e2747e2373ce8031f90d6f50e0e95edae470453dc",
+  "raw_entry": "Package: libnbd-bin\nSource: libnbd\nVersion: 1.14.2-1\nInstalled-Size: 188\nMaintainer: Hilko Bengen <bengen@debian.org>\nArchitecture: amd64\nReplaces: nbdfuse (<< 1.4.0)\nProvides: nbdfuse\nDepends: libc6 (>= 2.34), libfuse3-3 (>= 3.12.0), libnbd0 (>= 1.8.0)\nConflicts: nbdfuse (<< 1.4.0)\nDescription: Utilities using the Network Block Device client library\nHomepage: https://github.com/libguestfs/libnbd\nDescription-md5: c4d0828eadd8a75283f0a15d9a0d0771\nSection: utils\nPriority: optional\nFilename: pool/main/libn/libnbd/libnbd-bin_1.14.2-1_amd64.deb\nSize: 61132\nMD5sum: e290af788a4c782a73bdcb5805c699b5\nSHA256: 5ff45a2dd463cab00ac91c7e2747e2373ce8031f90d6f50e0e95edae470453dc"
+}

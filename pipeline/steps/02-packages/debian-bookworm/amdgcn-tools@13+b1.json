@@ -1,0 +1,8 @@
+{
+  "package_id": "amdgcn-tools@13+b1",
+  "homepage": null,
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "141e8d111fdbbd8834d2d7ad229deef10f155b67b4355970fbb03cc0cd47fab5",
+  "raw_entry": "Package: amdgcn-tools\nSource: amdgcn-tools (13)\nVersion: 13+b1\nInstalled-Size: 20\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nReplaces: gcc-10-offload-amdgcn (<< 10.2.1-6), gcc-11-offload-amdgcn (<< 11-20210110-0), gcc-snapshot (<< 1:20210110-0~)\nDepends: llvm-13, lld-13\nBreaks: gcc-10-offload-amdgcn (<< 10.2.1-6), gcc-11-offload-amdgcn (<< 11-20210110-0), gcc-snapshot (<< 1:20210110-0~)\nDescription: linker tools for the amdgcn architecture\nDescription-md5: 6772d97a613191b1bf7c8b99061efe8f\nSection: devel\nPriority: optional\nFilename: pool/main/a/amdgcn-tools/amdgcn-tools_13+b1_amd64.deb\nSize: 2752\nMD5sum: 5816212b26fe5aa177f29aa6c5ddfe5d\nSHA256: 141e8d111fdbbd8834d2d7ad229deef10f155b67b4355970fbb03cc0cd47fab5"
+}

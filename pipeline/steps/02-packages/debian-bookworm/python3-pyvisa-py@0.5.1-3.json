@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-pyvisa-py@0.5.1-3",
+  "homepage": "https://github.com/pyvisa/pyvisa-py",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b956a3cc3841f36606e587551bc72f26b38e5e39a281de4f501f2ae20a93eb1d",
+  "raw_entry": "Package: python3-pyvisa-py\nSource: pyvisa-py\nVersion: 0.5.1-3\nInstalled-Size: 252\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nDepends: python3-importlib-metadata | python3 (>> 3.8), python3-pyvisa, python3-typing-extensions, python3:any\nRecommends: python3-serial, python3-usb\nBreaks: python3-pyvisa (<< 1.11)\nDescription: Backend that implements a large part of the VISA in pure Python 3\nHomepage: https://github.com/pyvisa/pyvisa-py\nDescription-md5: eb70821c7f682f2d0108cc6a901e1996\nSection: python\nPriority: optional\nFilename: pool/main/p/pyvisa-py/python3-pyvisa-py_0.5.1-3_all.deb\nSize: 43612\nMD5sum: c762df1c92c20f08f0e9e35859752ce9\nSHA256: b956a3cc3841f36606e587551bc72f26b38e5e39a281de4f501f2ae20a93eb1d"
+}

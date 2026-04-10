@@ -1,0 +1,8 @@
+{
+  "package_id": "remctl-server@3.18-1+b7",
+  "homepage": "https://www.eyrie.org/~eagle/software/remctl/",
+  "maintainer": "Russ Allbery <rra@debian.org>",
+  "original_maintainer": null,
+  "sha256": "aef38b2de1ecbba980e8df9c6e48fea1e4f9adcba358557235ccf4964f5b545b",
+  "raw_entry": "Package: remctl-server\nSource: remctl (3.18-1)\nVersion: 3.18-1+b7\nInstalled-Size: 251\nMaintainer: Russ Allbery <rra@debian.org>\nArchitecture: amd64\nDepends: netbase (>= 4.31), update-inetd | inet-superserver, libc6 (>= 2.34), libevent-2.1-7 (>= 2.1.8-stable), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.6.dfsg.2), libpcre2-8-0 (>= 10.22), libsystemd0\nRecommends: openbsd-inetd | inet-superserver, tcpd\nDescription: Server for Kerberos-authenticated command execution\nMulti-Arch: foreign\nHomepage: https://www.eyrie.org/~eagle/software/remctl/\nDescription-md5: 257dcaa873396308d41f247d9cb1bc08\nTag: implemented-in::c, interface::daemon, network::server,\n protocol::kerberos, role::program, security::authentication,\n security::cryptography\nSection: net\nPriority: optional\nFilename: pool/main/r/remctl/remctl-server_3.18-1+b7_amd64.deb\nSize: 106928\nMD5sum: 21bb46960db0bb63f02e988ffe726383\nSHA256: aef38b2de1ecbba980e8df9c6e48fea1e4f9adcba358557235ccf4964f5b545b"
+}

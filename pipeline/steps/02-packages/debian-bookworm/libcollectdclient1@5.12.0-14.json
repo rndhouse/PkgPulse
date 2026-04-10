@@ -1,0 +1,8 @@
+{
+  "package_id": "libcollectdclient1@5.12.0-14",
+  "homepage": "https://collectd.org/",
+  "maintainer": "Collectd Packaging Team <team+collectd@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "68c71e302dc942edc872abdffc772523f66dc34ef71c5f77595654a37e781c8c",
+  "raw_entry": "Package: libcollectdclient1\nSource: collectd\nVersion: 5.12.0-14\nInstalled-Size: 157\nMaintainer: Collectd Packaging Team <team+collectd@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libgcrypt20 (>= 1.10.0)\nSuggests: collectd\nDescription: client library for collectd's control interface\nHomepage: https://collectd.org/\nDescription-md5: d7728be60ea0a78c5c3ec23914fc235c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/collectd/libcollectdclient1_5.12.0-14_amd64.deb\nSize: 94200\nMD5sum: a13bdffa7bb813ebb38e539f99241f42\nSHA256: 68c71e302dc942edc872abdffc772523f66dc34ef71c5f77595654a37e781c8c"
+}

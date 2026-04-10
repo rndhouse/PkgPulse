@@ -1,0 +1,8 @@
+{
+  "package_id": "libglu1-mesa@9.0.2-1.1",
+  "homepage": null,
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8f81a5fd51c1c35719757f05968b205b0c93ecc80c091781d8bfb5326eb95142",
+  "raw_entry": "Package: libglu1-mesa\nSource: libglu\nVersion: 9.0.2-1.1\nInstalled-Size: 478\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nReplaces: libglu1\nProvides: libglu1\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libopengl0, libstdc++6 (>= 5)\nConflicts: libglu1, mesag3 (<< 5.0.0-1), xlibmesa3\nDescription: Mesa OpenGL utility library (GLU)\nMulti-Arch: same\nDescription-md5: 2479dddf6e2110db8dadaf1c564ba1d9\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libg/libglu/libglu1-mesa_9.0.2-1.1_amd64.deb\nSize: 178084\nMD5sum: 8aff62f034afad241ffa70e44a852d32\nSHA256: 8f81a5fd51c1c35719757f05968b205b0c93ecc80c091781d8bfb5326eb95142"
+}

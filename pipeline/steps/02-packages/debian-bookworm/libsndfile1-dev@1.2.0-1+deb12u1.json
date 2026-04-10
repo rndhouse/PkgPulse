@@ -1,0 +1,8 @@
+{
+  "package_id": "libsndfile1-dev@1.2.0-1+deb12u1",
+  "homepage": "http://www.mega-nerd.com/libsndfile/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "38c53a04054f6100bcb1a386778017daf435b19b08f8471f9c4b09383a7218be",
+  "raw_entry": "Package: libsndfile1-dev\nSource: libsndfile\nVersion: 1.2.0-1+deb12u1\nInstalled-Size: 1981\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nReplaces: libsndfile-dev\nProvides: libsndfile-dev\nDepends: libflac-dev, libmpg123-dev, libopus-dev, libsndfile1 (= 1.2.0-1+deb12u1), libvorbis-dev, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)\nRecommends: pkg-config\nConflicts: libsndfile-dev, libsndfile0-dev\nDescription: Development files for libsndfile; a library for reading/writing audio files\nMulti-Arch: same\nHomepage: http://www.mega-nerd.com/libsndfile/\nDescription-md5: 7ff7eba6e64514219e2a1e52dcdffde5\nTag: devel::lang:c, devel::library, implemented-in::c, role::devel-lib,\n role::program, works-with-format::wav, works-with::audio\nSection: libdevel\nPriority: optional\nFilename: pool/main/libs/libsndfile/libsndfile1-dev_1.2.0-1+deb12u1_amd64.deb\nSize: 342720\nMD5sum: 0e269bcb73e5831a04f69de2dcc24dc9\nSHA256: 38c53a04054f6100bcb1a386778017daf435b19b08f8471f9c4b09383a7218be"
+}

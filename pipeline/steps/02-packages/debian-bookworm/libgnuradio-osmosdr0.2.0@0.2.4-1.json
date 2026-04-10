@@ -1,0 +1,8 @@
+{
+  "package_id": "libgnuradio-osmosdr0.2.0@0.2.4-1",
+  "homepage": "http://sdr.osmocom.org/trac/wiki/GrOsmoSDR",
+  "maintainer": "A. Maitland Bottoms <bottoms@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d10dbb1232b468ea5560c0eda2c84d220cdc89dbb20ca60e370510625276fc09",
+  "raw_entry": "Package: libgnuradio-osmosdr0.2.0\nSource: gr-osmosdr\nVersion: 0.2.4-1\nInstalled-Size: 1106\nMaintainer: A. Maitland Bottoms <bottoms@debian.org>\nArchitecture: amd64\nDepends: libairspy0 (>= 1.0.10), libairspyhf1 (>= 1.6.8), libbladerf2 (>= 0.2022.11), libboost-chrono1.74.0 (>= 1.74.0), libboost-thread1.74.0 (>= 1.74.0), libc6 (>= 2.34), libfreesrp0, libgcc-s1 (>= 3.0), libgnuradio-blocks3.10.5 (>= 3.10.5.0), libgnuradio-funcube3.10.0 (>= 3.10.0~rc3), libgnuradio-iqbalance3.9.0 (>= 0.38.2), libgnuradio-pmt3.10.5 (>= 3.10.5.0), libgnuradio-runtime3.10.5 (>= 3.10.5.0), libgnuradio-uhd3.10.5 (>= 3.10.5.0), libhackrf0 (>= 2022.09.1), librtlsdr0 (>= 0.6.0), libsoapysdr0.8 (>= 0.8.1), libstdc++6 (>= 12), libuhd4.3.0 (>= 4.3.0.0+ds1), libvolk2.5 (>= 2.5.2), libxtrx0 (>= 0.0.1+git20191219.98458ce)\nDescription: Gnuradio blocks from the OsmoSDR project - library\nMulti-Arch: same\nHomepage: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR\nDescription-md5: 40c3a4d110ae193958f314775fa66656\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gr-osmosdr/libgnuradio-osmosdr0.2.0_0.2.4-1_amd64.deb\nSize: 306536\nMD5sum: 7809261c8c76b7b978a22246f5780b5b\nSHA256: d10dbb1232b468ea5560c0eda2c84d220cdc89dbb20ca60e370510625276fc09"
+}

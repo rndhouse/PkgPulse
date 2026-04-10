@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-slurm@22.05.8-4+deb12u3",
+  "homepage": "http://slurm.schedmd.com",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e612c3aac5516af79ab39aa5a7f04570d9bc95207b620f4a754d463faf489fc8",
+  "raw_entry": "Package: libpam-slurm\nSource: slurm-wlm\nVersion: 22.05.8-4+deb12u3\nInstalled-Size: 85\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libslurm38 (>= 2.6.2)\nDescription: PAM module to authenticate using the Slurm resource manager\nHomepage: http://slurm.schedmd.com\nDescription-md5: 035a8fde10a3e36e6768e0962da94426\nTag: role::shared-lib, security::authentication\nSection: admin\nPriority: optional\nFilename: pool/main/s/slurm-wlm/libpam-slurm_22.05.8-4+deb12u3_amd64.deb\nSize: 20780\nMD5sum: 8fb7c05f20c079485e38ac8d65c2947a\nSHA256: e612c3aac5516af79ab39aa5a7f04570d9bc95207b620f4a754d463faf489fc8"
+}

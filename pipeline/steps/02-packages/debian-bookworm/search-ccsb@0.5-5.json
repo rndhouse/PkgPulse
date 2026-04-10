@@ -1,0 +1,8 @@
+{
+  "package_id": "search-ccsb@0.5-5",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e496f3f28fae9e0f244d483cf70eedeea4cd7d0ab86ecea26679cb662c2fdf95",
+  "raw_entry": "Package: search-ccsb\nVersion: 0.5-5\nInstalled-Size: 40\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nReplaces: search-ccsb-el\nProvides: search-ccsb-el\nDepends: perl:any, libwww-perl (>= 5.47-1), emacsen-common\nConflicts: search-ccsb-el\nDescription: BibTeX search tool\nDescription-md5: 2bcbae3ddc85c98591818375fd58e26b\nTag: implemented-in::lisp, implemented-in::perl, interface::commandline,\n protocol::http, role::plugin, role::program, suite::emacs,\n use::searching, works-with-format::html, works-with-format::tex,\n works-with::text\nSection: tex\nPriority: optional\nFilename: pool/main/s/search-ccsb/search-ccsb_0.5-5_all.deb\nSize: 8488\nMD5sum: d4e29e95d2464479a6f44927647329ef\nSHA256: e496f3f28fae9e0f244d483cf70eedeea4cd7d0ab86ecea26679cb662c2fdf95"
+}

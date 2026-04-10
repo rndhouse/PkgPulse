@@ -1,0 +1,8 @@
+{
+  "package_id": "conntrack@1:1.4.7-1+b2",
+  "homepage": "https://conntrack-tools.netfilter.org/",
+  "maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9827d60b60c1b5673e97f34db48d9db79e9f9ef807ee998320f6dafc80711e82",
+  "raw_entry": "Package: conntrack\nSource: conntrack-tools (1:1.4.7-1)\nVersion: 1:1.4.7-1+b2\nInstalled-Size: 117\nMaintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libmnl0 (>= 1.0.3-4~), libnetfilter-conntrack3 (>= 1.0.9)\nSuggests: nftables\nDescription: Program to modify the conntrack tables\nHomepage: https://conntrack-tools.netfilter.org/\nDescription-md5: c67acdc90314fa52663a0a06fd01d1b6\nTag: admin::monitoring, implemented-in::c, interface::commandline,\n network::firewall, protocol::ip, role::program, security::firewall,\n use::monitor\nSection: net\nPriority: optional\nFilename: pool/main/c/conntrack-tools/conntrack_1.4.7-1+b2_amd64.deb\nSize: 35240\nMD5sum: c4ca833446889b9734f4d1fdc40419e2\nSHA256: 9827d60b60c1b5673e97f34db48d9db79e9f9ef807ee998320f6dafc80711e82"
+}

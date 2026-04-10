@@ -1,0 +1,8 @@
+{
+  "package_id": "libpcp3@6.0.3-1.1",
+  "homepage": "https://pcp.io",
+  "maintainer": "PCP Development Team <pcp@groups.io>",
+  "original_maintainer": null,
+  "sha256": "64b3dfcf4d59883701c5b5bd8e663b08e56eb4ed81d7df48470a2e2bbdda4737",
+  "raw_entry": "Package: libpcp3\nSource: pcp\nVersion: 6.0.3-1.1\nInstalled-Size: 843\nMaintainer: PCP Development Team <pcp@groups.io>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), liblzma5 (>= 5.1.1alpha+20120614), libsasl2-2 (>= 2.1.28+dfsg), libssl3 (>= 3.0.0), libsystemd0, pcp-conf (= 6.0.3-1.1)\nConflicts: pgpool2\nBreaks: libpcp3-dev (<< 2.8.5), pcp (<< 2.8.0)\nDescription: Performance Co-Pilot library\nHomepage: https://pcp.io\nDescription-md5: 1ea3c2bd9feab4e5d9b74b4d788b00a3\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/pcp/libpcp3_6.0.3-1.1_amd64.deb\nSize: 400236\nMD5sum: 09b2317135f12877e9e57763042ab0fc\nSHA256: 64b3dfcf4d59883701c5b5bd8e663b08e56eb4ed81d7df48470a2e2bbdda4737"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libmpfr6@4.1.0-3build3",
+  "homepage": "https://www.mpfr.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "ffdc36247e5fc96ba3fca5a9448856c9327e93631ce5646acd9fffd286d10de3",
+  "raw_entry": "Package: libmpfr6\nArchitecture: amd64\nVersion: 4.1.0-3build3\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: mpfr4\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 3405\nDepends: libc6 (>= 2.14), libgmp10 (>= 2:6.2.1+dfsg)\nBreaks: libgmp3 (<< 4.1.4-3), libmpc3 (<< 1.1.0-1~)\nFilename: pool/main/m/mpfr4/libmpfr6_4.1.0-3build3_amd64.deb\nSize: 1424734\nMD5sum: d660dfcf471227e1bcb71994b60a5810\nSHA1: c36b59d2973d911c2e5aeba9cbf578d6b4c2619e\nSHA256: ffdc36247e5fc96ba3fca5a9448856c9327e93631ce5646acd9fffd286d10de3\nSHA512: 849842b0fc7df64913002b3869abe4480bcd6eb3099fe18f7a7713fab688b1a7b4220e38de2ab9fe93cfd2dfdae94ea6347838418a23f385d89e5d8c760488cd\nHomepage: https://www.mpfr.org/\nDescription: multiple precision floating-point computation\nTask: server-minimal, ubuntu-desktop-minimal, ubuntu-desktop, cloud-image, ubuntu-desktop-raspi, ubuntu-wsl, server, ubuntu-server-raspi, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 97d2af3ed9ac83dc3fdaf77a6b27a294\nBuild-Essential: yes"
+}

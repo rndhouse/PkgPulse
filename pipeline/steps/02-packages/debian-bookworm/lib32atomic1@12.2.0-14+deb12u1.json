@@ -1,0 +1,8 @@
+{
+  "package_id": "lib32atomic1@12.2.0-14+deb12u1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7de7b79a4ae8891a0c0dc2a116d27be878bbb7e3048c1ded5134f8e2c3eda57b",
+  "raw_entry": "Package: lib32atomic1\nSource: gcc-12\nVersion: 12.2.0-14+deb12u1\nInstalled-Size: 39\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-12-base (= 12.2.0-14+deb12u1), libc6-i386 (>= 2.1.3)\nConflicts: libc6-i386 (<< 2.9-22)\nDescription: support library providing __atomic built-in functions (32bit)\nHomepage: http://gcc.gnu.org/\nDescription-md5: 4b9cd7e59833a54167ec848b4c3d9e48\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gcc-12/lib32atomic1_12.2.0-14+deb12u1_amd64.deb\nSize: 7732\nMD5sum: e3d38ac7a0c3e26a5394e57f081502d4\nSHA256: 7de7b79a4ae8891a0c0dc2a116d27be878bbb7e3048c1ded5134f8e2c3eda57b"
+}

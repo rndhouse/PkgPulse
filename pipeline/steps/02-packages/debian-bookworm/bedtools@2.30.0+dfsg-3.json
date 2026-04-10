@@ -1,0 +1,8 @@
+{
+  "package_id": "bedtools@2.30.0+dfsg-3",
+  "homepage": "https://github.com/arq5x/bedtools2",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "edabfbb7c5ee2c6a520ee9a977c5b5934ad332aadb52f1b38d2095ef1505ce13",
+  "raw_entry": "Package: bedtools\nVersion: 2.30.0+dfsg-3\nInstalled-Size: 2045\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: filo\nProvides: filo\nDepends: libbz2-1.0, libc6 (>= 2.34), libgcc-s1 (>= 3.0), liblzma5 (>= 5.1.1alpha+20120614), libstdc++6 (>= 11), zlib1g (>= 1:1.2.0)\nConflicts: filo\nDescription: suite of utilities for comparing genomic features\nHomepage: https://github.com/arq5x/bedtools2\nDescription-md5: 58af131119baf6930c142074f356e7c9\nTag: field::biology, field::biology:bioinformatics, implemented-in::c++,\n interface::commandline, role::program, scope::suite, use::analysing,\n use::comparing, use::converting, use::filtering,\n works-with::biological-sequence\nSection: science\nPriority: optional\nFilename: pool/main/b/bedtools/bedtools_2.30.0+dfsg-3_amd64.deb\nSize: 664696\nMD5sum: db257d6f5c1efc87b7428c01ee181195\nSHA256: edabfbb7c5ee2c6a520ee9a977c5b5934ad332aadb52f1b38d2095ef1505ce13"
+}

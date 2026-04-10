@@ -1,0 +1,8 @@
+{
+  "package_id": "tar@1.34+dfsg-1build3",
+  "homepage": "https://www.gnu.org/software/tar/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Janos Lenart <ocsi@debian.org>",
+  "sha256": "d6e4ef9e5793a271764209047ebb78970404b035fd1490cb513302744cfe9a25",
+  "raw_entry": "Package: tar\nArchitecture: amd64\nVersion: 1.34+dfsg-1build3\nMulti-Arch: foreign\nPriority: required\nEssential: yes\nSection: utils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Janos Lenart <ocsi@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 956\nPre-Depends: libacl1 (>= 2.2.23), libc6 (>= 2.34), libselinux1 (>= 3.1~)\nSuggests: bzip2, ncompress, xz-utils, tar-scripts, tar-doc\nConflicts: cpio (<= 2.4.2-38)\nBreaks: dpkg-dev (<< 1.14.26)\nReplaces: cpio (<< 2.4.2-39)\nFilename: pool/main/t/tar/tar_1.34+dfsg-1build3_amd64.deb\nSize: 294890\nMD5sum: 17404f7ff3a169067e480e6674e7b1d9\nSHA1: 2fedbfb9513b203219269459646dd6b18973b535\nSHA256: d6e4ef9e5793a271764209047ebb78970404b035fd1490cb513302744cfe9a25\nSHA512: 699477fad44eac1d64c1b783fc9ded2294ba038f86208a5680eff729534d0cd878339820847781d54b250efa151678ed33a277a7d40cd0dd512d4714d4806e01\nHomepage: https://www.gnu.org/software/tar/\nDescription: GNU version of the tar archiving utility\nTask: minimal, server-minimal\nDescription-md5: 48033bf96442788d1f697785773ad9bb"
+}

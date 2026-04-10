@@ -1,0 +1,8 @@
+{
+  "package_id": "libslang2-modules@2.3.3-3",
+  "homepage": "http://www.jedsoft.org/slang/",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ed378a7830bd36dab347ff674bf0610e41444559764490cbaebc25231bd561f1",
+  "raw_entry": "Package: libslang2-modules\nSource: slang2\nVersion: 2.3.3-3\nInstalled-Size: 583\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nReplaces: slang-histogram\nProvides: slang-histogram\nDepends: libc6 (>= 2.34), libonig5 (>= 6.8.1), libpng16-16 (>= 1.6.2-1), zlib1g (>= 1:1.1.4)\nConflicts: slang-histogram\nDescription: Shared modules for S-Lang language\nMulti-Arch: same\nHomepage: http://www.jedsoft.org/slang/\nDescription-md5: 1e964ad8c008b4e87762d66b0066a7b5\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/slang2/libslang2-modules_2.3.3-3_amd64.deb\nSize: 155860\nMD5sum: 869013f8c9e40abc87bd74015d4a5872\nSHA256: ed378a7830bd36dab347ff674bf0610e41444559764490cbaebc25231bd561f1"
+}

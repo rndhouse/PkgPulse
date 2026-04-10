@@ -1,0 +1,8 @@
+{
+  "package_id": "xserver-xorg-legacy@2:21.1.7-3+deb12u11",
+  "homepage": "https://www.x.org/",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a2e764643453dc9de30ae38390c0df5a63fd76ef887c5d7fa26af59dcf83642d",
+  "raw_entry": "Package: xserver-xorg-legacy\nSource: xorg-server\nVersion: 2:21.1.7-3+deb12u11\nInstalled-Size: 2475\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nReplaces: x11-common (<< 1:7.7+10~), xserver-xorg-core (<< 2:1.17.2-3~)\nDepends: xserver-common (>= 2:21.1.7-3+deb12u11), libc6 (>= 2.34), debconf (>= 0.5) | debconf-2.0\nBreaks: x11-common (<< 1:7.7+10~), xserver-xorg-core (<< 2:1.17.2-3~)\nDescription: setuid root Xorg server wrapper\nHomepage: https://www.x.org/\nDescription-md5: a49fa8443df84effdf1fd36e26ad0f94\nSection: x11\nPriority: optional\nFilename: pool/main/x/xorg-server/xserver-xorg-legacy_21.1.7-3+deb12u11_amd64.deb\nSize: 2388832\nMD5sum: 11183f5fc94224c28e1ba0958d5062e5\nSHA256: a2e764643453dc9de30ae38390c0df5a63fd76ef887c5d7fa26af59dcf83642d"
+}

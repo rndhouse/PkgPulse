@@ -1,0 +1,8 @@
+{
+  "package_id": "flamerobin@0.9.6.ds.1-2",
+  "homepage": "http://www.flamerobin.org/",
+  "maintainer": "Damyan Ivanov <dmn@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e506d6e540af107b1c71c888df9ca70a88117caa6a5fdc2e71899e51b00a601b",
+  "raw_entry": "Package: flamerobin\nVersion: 0.9.6.ds.1-2\nInstalled-Size: 6200\nMaintainer: Damyan Ivanov <dmn@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libfbclient2 (>= 2.5.0.25784~ReleaseCandidate1.ds2), libgcc-s1 (>= 3.0), libstdc++6 (>= 11), libwxbase3.2-1 (>= 3.2.1+dfsg), libwxgtk3.2-1 (>= 3.2.1+dfsg-2)\nPre-Depends: dpkg (>= 1.17.14)\nSuggests: firebird3.0-server\nDescription: graphical database administration tool for Firebird DBMS\nHomepage: http://www.flamerobin.org/\nDescription-md5: f5b4a2f4483fdacf3c634ac6540eb3cf\nTag: devel::lang:sql, implemented-in::c++, role::program,\n uitoolkit::wxwidgets, works-with::db\nSection: database\nPriority: optional\nFilename: pool/main/f/flamerobin/flamerobin_0.9.6.ds.1-2_amd64.deb\nSize: 1487940\nMD5sum: 92aaf524973339ba26331a242953c480\nSHA256: e506d6e540af107b1c71c888df9ca70a88117caa6a5fdc2e71899e51b00a601b"
+}

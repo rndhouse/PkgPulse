@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-github-kubernetes-gengo-dev@0.0~git20210915.39e73c8-2",
+  "homepage": "https://github.com/kubernetes/gengo",
+  "maintainer": "Debian Go Packaging Team <pkg-go-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "654e82cd096d8d156a58f68522f2cbc90c5e1977257d6c9399cf22fb626a342a",
+  "raw_entry": "Package: golang-github-kubernetes-gengo-dev\nSource: golang-github-kubernetes-gengo\nVersion: 0.0~git20210915.39e73c8-2\nInstalled-Size: 936\nMaintainer: Debian Go Packaging Team <pkg-go-maintainers@lists.alioth.debian.org>\nArchitecture: all\nProvides: golang-k8s-gengo-dev (= 0.0~git20210915.39e73c8-2)\nDepends: golang-go, golang-glog-dev, golang-github-davecgh-go-spew-dev, golang-github-kr-pretty-dev, golang-github-gogo-protobuf-dev, golang-github-google-go-cmp-dev, golang-github-spf13-pflag-dev, golang-gopkg-check.v1-dev, golang-golang-x-tools-dev, golang-k8s-klog-dev, golang-k8s-sigs-yaml-dev\nDescription: library for generating code based on Go files\nHomepage: https://github.com/kubernetes/gengo\nDescription-md5: e697d931da37309a2e41695ee1c40f54\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-github-kubernetes-gengo/golang-github-kubernetes-gengo-dev_0.0~git20210915.39e73c8-2_all.deb\nSize: 82004\nMD5sum: 789f1912ad980b85b98e21443f85541d\nSHA256: 654e82cd096d8d156a58f68522f2cbc90c5e1977257d6c9399cf22fb626a342a"
+}

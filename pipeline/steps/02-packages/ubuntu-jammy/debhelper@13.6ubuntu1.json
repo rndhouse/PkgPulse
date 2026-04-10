@@ -1,0 +1,8 @@
+{
+  "package_id": "debhelper@13.6ubuntu1",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debhelper Maintainers <debhelper@packages.debian.org>",
+  "sha256": "7ef0cf040c9d3ac9e3a5ae75068f02b4e62fded074fc2498c433c90e27fffad5",
+  "raw_entry": "Package: debhelper\nArchitecture: all\nVersion: 13.6ubuntu1\nMulti-Arch: foreign\nPriority: optional\nSection: devel\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debhelper Maintainers <debhelper@packages.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1521\nProvides: debhelper-compat (= 9), debhelper-compat (= 10), debhelper-compat (= 11), debhelper-compat (= 12), debhelper-compat (= 13), dh-sequence-dwz, dh-sequence-elf-tools, dh-sequence-installinitramfs, dh-sequence-single-binary, dh-sequence-systemd\nDepends: autotools-dev, dh-autoreconf (>= 17~), dh-strip-nondeterminism (>= 0.028~), dpkg (>= 1.18.0~), dpkg-dev (>= 1.18.2~), debugedit, dwz (>= 0.12.20190711), file (>= 3.23), libdpkg-perl (>= 1.17.14), man-db, libdebhelper-perl (= 13.6ubuntu1), po-debconf, awk, perl:any\nSuggests: dh-make\nBreaks: cmake (<< 3.9~), meson (<< 0.40.0~)\nFilename: pool/main/d/debhelper/debhelper_13.6ubuntu1_all.deb\nSize: 923308\nMD5sum: 6a3a0da1f7d0829ded2458a79b8f9beb\nSHA1: 38028bf2d4d94a362dea0312a998594792cb29da\nSHA256: 7ef0cf040c9d3ac9e3a5ae75068f02b4e62fded074fc2498c433c90e27fffad5\nSHA512: d26249995bf772d29e35b22c1673824ff70900f179d478dd6cec9039b9ec9a51d9db0239c0a0e72f6b78cbceec2590e1b5962db6a7aa2abdab4bb6af8e8bac0c\nDescription: helper programs for debian/rules\nDescription-md5: c3d35229c1ce392f77324206e097b92e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libunwind-13@1:13.0.1-11+b2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2c99a019ad68d05e81467f867a981c1ca74db36ea4946c4df27d9b96ede25d50",
+  "raw_entry": "Package: libunwind-13\nSource: llvm-toolchain-13 (1:13.0.1-11)\nVersion: 1:13.0.1-11+b2\nInstalled-Size: 88\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libunwind-x.y\nProvides: libunwind-x.y\nDepends: libc6 (>= 2.34)\nConflicts: libunwind-x.y\nDescription: production-quality unwinder\nMulti-Arch: same\nHomepage: https://www.llvm.org/\nDescription-md5: 70dd0c847cdef69a0ce9c2191d54b77e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-13/libunwind-13_13.0.1-11+b2_amd64.deb\nSize: 40260\nMD5sum: 44a8e38cd253eb764f750f5ac8f13922\nSHA256: 2c99a019ad68d05e81467f867a981c1ca74db36ea4946c4df27d9b96ede25d50"
+}

@@ -1,0 +1,103 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "results": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "confidence": {
+            "enum": [
+              "low",
+              "medium",
+              "high"
+            ],
+            "type": "string"
+          },
+          "existing_registry_responsive_steward_slug": {
+            "type": "string"
+          },
+          "rationale": {
+            "type": "string"
+          },
+          "recommended_registry_action": {
+            "enum": [
+              "add_new_responsive_steward",
+              "add_alias_to_existing_responsive_steward",
+              "no_registry_change",
+              "unclear"
+            ],
+            "type": "string"
+          },
+          "requested_owner": {
+            "type": "string"
+          },
+          "responsive_steward_kind": {
+            "enum": [
+              "corporation",
+              "foundation",
+              "government",
+              "academic",
+              "nonprofit",
+              "consortium",
+              "project_org",
+              "community_org",
+              "standards_body",
+              "other",
+              "unknown"
+            ],
+            "type": "string"
+          },
+          "responsive_steward_name": {
+            "type": "string"
+          },
+          "responsiveness_assessment": {
+            "enum": [
+              "likely_responsive",
+              "unclear",
+              "unlikely_responsive"
+            ],
+            "type": "string"
+          },
+          "suggested_domains": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "suggested_github_owner_aliases": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "suggested_primary_github_owner": {
+            "type": "string"
+          },
+          "suggested_responsive_steward_slug": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "requested_owner",
+          "responsiveness_assessment",
+          "confidence",
+          "recommended_registry_action",
+          "responsive_steward_name",
+          "responsive_steward_kind",
+          "suggested_responsive_steward_slug",
+          "suggested_primary_github_owner",
+          "suggested_github_owner_aliases",
+          "suggested_domains",
+          "existing_registry_responsive_steward_slug",
+          "rationale"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "results"
+  ],
+  "type": "object"
+}

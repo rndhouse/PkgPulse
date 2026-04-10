@@ -1,0 +1,8 @@
+{
+  "package_id": "pyspf-milter@3.0.4-2",
+  "homepage": "https://launchpad.net/spf-engine",
+  "maintainer": "Scott Kitterman <scott@kitterman.com>",
+  "original_maintainer": null,
+  "sha256": "6fe60812590a65bf83d145b9f0c812c2b294dda9f9a25e0f9d5ebe24da8e90a8",
+  "raw_entry": "Package: pyspf-milter\nSource: spf-engine\nVersion: 3.0.4-2\nInstalled-Size: 48\nMaintainer: Scott Kitterman <scott@kitterman.com>\nArchitecture: all\nDepends: python3:any, postfix | sendmail, adduser, python3-milter, python3-spf-engine (= 3.0.4-2), python3-pkg-resources\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: Modern milter for SPF checking\nHomepage: https://launchpad.net/spf-engine\nDescription-md5: ac95859bcaddda93a8a59d2aac7cece3\nSection: mail\nPriority: optional\nFilename: pool/main/s/spf-engine/pyspf-milter_3.0.4-2_all.deb\nSize: 20568\nMD5sum: b9b10c09f8a0723a70e15aa49148b7b3\nSHA256: 6fe60812590a65bf83d145b9f0c812c2b294dda9f9a25e0f9d5ebe24da8e90a8"
+}

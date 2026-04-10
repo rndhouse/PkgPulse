@@ -1,0 +1,8 @@
+{
+  "package_id": "qt6-websockets-dev@6.4.2-1",
+  "homepage": "https://www.qt.io/developers/",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "512ac32a9d18f64e6a58ce4992bb30c6fb00b93d30688d9a8f11382c53feb7ec",
+  "raw_entry": "Package: qt6-websockets-dev\nSource: qt6-websockets\nVersion: 6.4.2-1\nInstalled-Size: 120\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: libqt6websockets6-dev (<< 6.4.0-2~)\nProvides: libqt6websockets6-dev (= 6.4.2-1)\nDepends: libqt6websockets6 (= 6.4.2-1), qt6-base-dev\nBreaks: libqt6websockets6-dev (<< 6.4.0-2~)\nDescription: Qt 6 WebSockets library - development files\nMulti-Arch: same\nHomepage: https://www.qt.io/developers/\nDescription-md5: 0a39adda67a78b6a4710a76b8067b930\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/q/qt6-websockets/qt6-websockets-dev_6.4.2-1_amd64.deb\nSize: 16512\nMD5sum: e37fc3c55015bb9b80be12cff95db109\nSHA256: 512ac32a9d18f64e6a58ce4992bb30c6fb00b93d30688d9a8f11382c53feb7ec"
+}

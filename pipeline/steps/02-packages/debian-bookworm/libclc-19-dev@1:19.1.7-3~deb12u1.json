@@ -1,0 +1,8 @@
+{
+  "package_id": "libclc-19-dev@1:19.1.7-3~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ac1e6ea93706b2bc98c6dd2f215661a779e23e222e65949c49a5156ca94b0b20",
+  "raw_entry": "Package: libclc-19-dev\nSource: llvm-toolchain-19\nVersion: 1:19.1.7-3~deb12u1\nInstalled-Size: 451\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libclc-dev, libclc-x.y-dev\nProvides: libclc-x.y-dev\nConflicts: libclc-x.y-dev\nBreaks: libclc-dev\nDescription: OpenCL C language implementation - development files\nMulti-Arch: foreign\nHomepage: https://www.llvm.org/\nDescription-md5: af42cc63b204a8c47b782398389a6170\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-19/libclc-19-dev_19.1.7-3~deb12u1_all.deb\nSize: 66120\nMD5sum: 7bc94d112f8d0c672d5272d520011676\nSHA256: ac1e6ea93706b2bc98c6dd2f215661a779e23e222e65949c49a5156ca94b0b20"
+}

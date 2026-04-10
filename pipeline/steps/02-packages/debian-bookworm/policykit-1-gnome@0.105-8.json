@@ -1,0 +1,8 @@
+{
+  "package_id": "policykit-1-gnome@0.105-8",
+  "homepage": "https://wiki.gnome.org/Projects/PolicyKit",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e6694d1c1ad3c81c4803882fe797497668adbc2f0735651f20a02ff656475fb5",
+  "raw_entry": "Package: policykit-1-gnome\nVersion: 0.105-8\nInstalled-Size: 497\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: polkit-1-auth-agent\nDepends: polkitd | policykit-1, libc6 (>= 2.34), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.37.3), libgtk-3-0 (>= 3.0.0), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.99)\nDescription: authentication agent for PolicyKit\nMulti-Arch: foreign\nHomepage: https://wiki.gnome.org/Projects/PolicyKit\nDescription-md5: f934c4c4f5f340b6e6692e2f67e79721\nTag: implemented-in::c, interface::graphical, interface::x11, role::program,\n security::authentication, uitoolkit::gtk\nSection: gnome\nPriority: optional\nFilename: pool/main/p/policykit-1-gnome/policykit-1-gnome_0.105-8_amd64.deb\nSize: 64908\nMD5sum: 219f60f16bfa74d990712e6f764863a8\nSHA256: e6694d1c1ad3c81c4803882fe797497668adbc2f0735651f20a02ff656475fb5"
+}

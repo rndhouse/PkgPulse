@@ -1,0 +1,8 @@
+{
+  "package_id": "libmariadb3@1:10.11.14-0+deb12u2",
+  "homepage": "https://mariadb.org/",
+  "maintainer": "Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "aa87d5811fc656fd12117eadf8781c8c36b6ebd4049b77cba5bf4abaabc3df3f",
+  "raw_entry": "Package: libmariadb3\nSource: mariadb\nVersion: 1:10.11.14-0+deb12u2\nInstalled-Size: 561\nMaintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libmariadbclient18\nDepends: mariadb-common, libc6 (>= 2.34), libssl3 (>= 3.0.0), zlib1g (>= 1:1.1.4)\nConflicts: mariadb-galera-server-10.0, mariadb-galera-server-5.5, mariadb-server-10.0, mariadb-server-5.1, mariadb-server-5.2, mariadb-server-5.3, mariadb-server-5.5\nBreaks: libmariadbclient18\nDescription: MariaDB database client library\nMulti-Arch: same\nHomepage: https://mariadb.org/\nDescription-md5: c48685b906f3842ee48fd71db5681868\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/mariadb/libmariadb3_10.11.14-0+deb12u2_amd64.deb\nSize: 181576\nMD5sum: 3df3e924e24c2732f336ebad560f6c81\nSHA256: aa87d5811fc656fd12117eadf8781c8c36b6ebd4049b77cba5bf4abaabc3df3f"
+}

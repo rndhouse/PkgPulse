@@ -1,0 +1,8 @@
+{
+  "package_id": "ceilometer-agent-compute@1:19.0.0-3",
+  "homepage": "http://wiki.openstack.org/Ceilometer",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f85010bffbb259899b305f0351ee0a61e351a5adfe81520e714e833803d2aecb",
+  "raw_entry": "Package: ceilometer-agent-compute\nSource: ceilometer\nVersion: 1:19.0.0-3\nInstalled-Size: 33\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: ceilometer-common (= 1:19.0.0-3), lsb-base\nDescription: OpenStack efficient metering counters system - compute agent\nHomepage: http://wiki.openstack.org/Ceilometer\nDescription-md5: 2920891e20b2d707009cfdd6979bf3e2\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: web\nPriority: optional\nFilename: pool/main/c/ceilometer/ceilometer-agent-compute_19.0.0-3_all.deb\nSize: 7476\nMD5sum: b47a8dd839a8e4f3b516a65293d52b9d\nSHA256: f85010bffbb259899b305f0351ee0a61e351a5adfe81520e714e833803d2aecb"
+}

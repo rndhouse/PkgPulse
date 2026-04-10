@@ -1,0 +1,8 @@
+{
+  "package_id": "libafsauthent2@1.8.9-1+deb12u1",
+  "homepage": "http://www.openafs.org/",
+  "maintainer": "Benjamin Kaduk <kaduk@mit.edu>",
+  "original_maintainer": null,
+  "sha256": "4ded51b164cfefd514955d20cc3cbb434aa06c9e53f4319b1fb36c53cb947b3b",
+  "raw_entry": "Package: libafsauthent2\nSource: openafs\nVersion: 1.8.9-1+deb12u1\nInstalled-Size: 539\nMaintainer: Benjamin Kaduk <kaduk@mit.edu>\nArchitecture: amd64\nDepends: libafsrpc2 (>= 1.8.0~pre1), libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libhcrypto5-heimdal (>= 1.4.0+git20110226), libroken19-heimdal (>= 1.7~git20150920)\nDescription: AFS distributed file system runtime library (authentication)\nHomepage: http://www.openafs.org/\nDescription-md5: a0feedf62f2fa5d341102110cd7a1d2b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/openafs/libafsauthent2_1.8.9-1+deb12u1_amd64.deb\nSize: 213880\nMD5sum: 7c4b9bd80e98238194fd97fa34e441c9\nSHA256: 4ded51b164cfefd514955d20cc3cbb434aa06c9e53f4319b1fb36c53cb947b3b"
+}

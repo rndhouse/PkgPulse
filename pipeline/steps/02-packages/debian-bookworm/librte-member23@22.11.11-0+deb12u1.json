@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-member23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/api/rte__member_8h.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "369bf9963cd91b6c755ccb4a049756a3e3faf70931196685e309dbb5e6ae2393",
+  "raw_entry": "Package: librte-member23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 96\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.29), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-hash23 (>= 18.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 18.05), librte-net23 (>= 22.11~rc2), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-member runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/api/rte__member_8h.html\nDescription-md5: 6621f59968b6db54793c0254f73ffd72\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-member23_22.11.11-0+deb12u1_amd64.deb\nSize: 36164\nMD5sum: 51100e7ebcf5b1c53b46389064eeba9e\nSHA256: 369bf9963cd91b6c755ccb4a049756a3e3faf70931196685e309dbb5e6ae2393"
+}

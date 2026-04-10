@@ -1,0 +1,8 @@
+{
+  "package_id": "libgnat-12-riscv64-cross@12.2.0-13cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ce7b96834368c20a7e29d2e41a9575837c01f9a555a3e224174b2527eeb71cf6",
+  "raw_entry": "Package: libgnat-12-riscv64-cross\nSource: gcc-12-cross-ports (12)\nVersion: 12.2.0-13cross1\nInstalled-Size: 4193\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nDepends: gcc-12-cross-base-ports (= 12.2.0-13cross1), libc6-riscv64-cross (>= 2.36), libgcc-s1-riscv64-cross (>= 4.2)\nDescription: runtime for applications compiled with GNAT (shared library)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-13)\nDescription-md5: 27cdab3b846cfe71a546e1fbdc98570c\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-ports/libgnat-12-riscv64-cross_12.2.0-13cross1_all.deb\nSize: 1163080\nMD5sum: 725314ec41cff00b5a349454083c49d4\nSHA256: ce7b96834368c20a7e29d2e41a9575837c01f9a555a3e224174b2527eeb71cf6"
+}

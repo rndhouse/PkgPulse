@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-lowlatency-hwe-22.04-edge@5.15.0.24.27",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "b7d246e4b0f81d6085ad7fb726183eb711a8c11fe9ffb0be890e15a05697854a",
+  "raw_entry": "Package: linux-lowlatency-hwe-22.04-edge\nArchitecture: amd64\nVersion: 5.15.0.24.27\nPriority: optional\nSection: kernel\nSource: linux-meta-lowlatency\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 19\nDepends: linux-image-lowlatency-hwe-22.04-edge (= 5.15.0.24.27), linux-headers-lowlatency-hwe-22.04-edge (= 5.15.0.24.27)\nFilename: pool/main/l/linux-meta-lowlatency/linux-lowlatency-hwe-22.04-edge_5.15.0.24.27_amd64.deb\nSize: 1670\nMD5sum: f8b4798458aa972a7b06d94a0938f3e2\nSHA1: 0a2d4c18d76c2f3528282bbd73ac374296bbe1b9\nSHA256: b7d246e4b0f81d6085ad7fb726183eb711a8c11fe9ffb0be890e15a05697854a\nSHA512: 2f5d282c634b0ab0d20d97c72340bc6ec67c46d78e267ed630abed3cdbcab5199a7abee8e65de6701354f03222e0fe4d067f03e69efb13a2f738d04997fa4cb4\nDescription: Complete lowlatency Linux kernel\nDescription-md5: b52e19b8044c25aff9dce108f24e2ee9"
+}

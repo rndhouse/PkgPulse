@@ -1,0 +1,8 @@
+{
+  "package_id": "wine64-tools@8.0~repack-4",
+  "homepage": "https://www.winehq.org",
+  "maintainer": "Debian Wine Party <debian-wine@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0bccfe63a6b25d0fa4c517d7f2b47546eb371ca974e4823716f1176b406e08db",
+  "raw_entry": "Package: wine64-tools\nSource: wine\nVersion: 8.0~repack-4\nInstalled-Size: 1572\nMaintainer: Debian Wine Party <debian-wine@lists.debian.org>\nArchitecture: amd64\nDepends: gcc, perl:any, libc6 (>= 2.34), libgettextpo0 (>= 0.21), libwine-dev (= 8.0~repack-4) | libwine-dev:i386 (= 8.0~repack-4)\nRecommends: wine (= 8.0~repack-4), g++\nConflicts: wine32-tools\nDescription: Windows API implementation - 64-bit developer tools\nMulti-Arch: foreign\nHomepage: https://www.winehq.org\nDescription-md5: 7f1bd7babff1d0228d2a02bd58dedb25\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/w/wine/wine64-tools_8.0~repack-4_amd64.deb\nSize: 557584\nMD5sum: 08bfd95d91a8f19cfdda3d3af82b435b\nSHA256: 0bccfe63a6b25d0fa4c517d7f2b47546eb371ca974e4823716f1176b406e08db"
+}

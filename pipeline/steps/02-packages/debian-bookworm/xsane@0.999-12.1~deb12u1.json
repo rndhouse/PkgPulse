@@ -1,0 +1,8 @@
+{
+  "package_id": "xsane@0.999-12.1~deb12u1",
+  "homepage": null,
+  "maintainer": "Jörg Frings-Fürst <debian@jff.email>",
+  "original_maintainer": null,
+  "sha256": "eab79e4ee9bf24ea9b2d930c42ee8f9a2d892766024416203a170976e06f9eef",
+  "raw_entry": "Package: xsane\nVersion: 0.999-12.1~deb12u1\nInstalled-Size: 2338\nMaintainer: Jörg Frings-Fürst <debian@jff.email>\nArchitecture: amd64\nReplaces: xsane-common (<< 0.999-10~)\nDepends: libc6 (>= 2.34), libgimp2.0 (>= 2.4.0), libglib2.0-0 (>= 2.12.0), libgtk2.0-0 (>= 2.14.0), libjpeg62-turbo (>= 1.3.1), liblcms2-2 (>= 2.2+git20110628), libpng16-16 (>= 1.6.2-1), libsane1 (>= 1.0.27), libtiff6 (>= 4.0.3), zlib1g (>= 1:1.1.4), sensible-utils, xsane-common (= 0.999-12.1~deb12u1)\nRecommends: cups-client, firefox-esr | firefox | www-browser\nSuggests: gimp, gocr | cuneiform | tesseract-ocr | ocrad, gv, hylafax-client | mgetty-fax\nBreaks: xsane-common (<< 0.999-10~)\nDescription: featureful graphical frontend for SANE (Scanner Access Now Easy)\nMulti-Arch: foreign\nDescription-md5: 0f073896563cfffa695f69e298c230d0\nTag: interface::graphical, interface::x11, role::program, scope::application,\n uitoolkit::gtk, use::scanning, works-with::image,\n works-with::image:raster, x11::application\nSection: graphics\nPriority: optional\nFilename: pool/main/x/xsane/xsane_0.999-12.1~deb12u1_amd64.deb\nSize: 524432\nMD5sum: 01a3ea036916d491b7a1c49ab316594c\nSHA256: eab79e4ee9bf24ea9b2d930c42ee8f9a2d892766024416203a170976e06f9eef"
+}

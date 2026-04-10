@@ -1,0 +1,8 @@
+{
+  "package_id": "openarena-server@0.8.8+dfsg-6",
+  "homepage": "https://openarena.ws/",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "da434ac80507b06c1432da893d5bc6e8d83fa2a87c61190d871df4ab4d718e1e",
+  "raw_entry": "Package: openarena-server\nSource: openarena\nVersion: 0.8.8+dfsg-6\nInstalled-Size: 1653\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: adduser, ioquake3-server (>= 1.36+u20130504), lsb-base, openarena-081-maps, openarena-081-misc, openarena-081-players, openarena-081-players-mature, openarena-081-textures, openarena-085-data, openarena-088-data, openarena-data (<< 0.8.6~), openarena-data (>= 0.8.5), libc6 (>= 2.14)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: openarena-oacmp1\nDescription: server and game logic for the game OpenArena\nHomepage: https://openarena.ws/\nDescription-md5: b5aee37b93113cab3fd625b8fc9b2625\nTag: game::fps, implemented-in::c, interface::commandline, network::server,\n role::program, use::gameplaying\nSection: games\nPriority: optional\nFilename: pool/main/o/openarena/openarena-server_0.8.8+dfsg-6_amd64.deb\nSize: 390680\nMD5sum: 788960e548034a4659758ec5a7bee3a2\nSHA256: da434ac80507b06c1432da893d5bc6e8d83fa2a87c61190d871df4ab4d718e1e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libgfchangelog0@10.3-5",
+  "homepage": "https://www.gluster.org/",
+  "maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "original_maintainer": null,
+  "sha256": "35d08d633ad69e4ab65fc2e9cfd2d9d185c7441ea49b421cffd2b11a31ab6215",
+  "raw_entry": "Package: libgfchangelog0\nSource: glusterfs\nVersion: 10.3-5\nInstalled-Size: 3231\nMaintainer: Patrick Matthäi <pmatthaei@debian.org>\nArchitecture: amd64\nReplaces: glusterfs-common (<< 5.2-2)\nDepends: libc6 (>= 2.34), libgfrpc0 (>= 10.3), libgfxdr0 (>= 10.3), libglusterfs0 (>= 10.3), libtirpc3 (>= 1.1.4)\nBreaks: glusterfs-common (<< 5.2-2)\nDescription: GlusterFS gfchangelog shared library\nMulti-Arch: same\nHomepage: https://www.gluster.org/\nDescription-md5: ab81e739d279cb2f1ed8b280d09fa69a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/glusterfs/libgfchangelog0_10.3-5_amd64.deb\nSize: 3112872\nMD5sum: 359a0b59074e8f36dba4f1d0004ad669\nSHA256: 35d08d633ad69e4ab65fc2e9cfd2d9d185c7441ea49b421cffd2b11a31ab6215"
+}

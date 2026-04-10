@@ -1,0 +1,8 @@
+{
+  "package_id": "w3m-el@1.4.632+0.20210201.2305.54c3ccd-3",
+  "homepage": "https://emacs-w3m.github.io/",
+  "maintainer": "Tatsuya Kinoshita <tats@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ba939ce5a90171f60fad4e343381fc9649007d84d2cd6b511af81b1fccb31a64",
+  "raw_entry": "Package: w3m-el\nVersion: 1.4.632+0.20210201.2305.54c3ccd-3\nInstalled-Size: 2651\nMaintainer: Tatsuya Kinoshita <tats@debian.org>\nArchitecture: all\nReplaces: w3m-el-snapshot\nDepends: emacsen-common, w3m | w3m-ssl (>= 0.3) | w3mmee (>= 0.3)\nRecommends: emacs-nox | emacs, apel, flim\nSuggests: semi, imagemagick, wv, xlhtml, ppthtml, libmoe1.5, xpdf-utils, bzip2, namazu2, perl-doc, discount | libtext-markdown-perl | markdown\nEnhances: gnus, mew, mew-beta, wl, wl-beta\nConflicts: w3m-el-snapshot\nDescription: simple Emacs interface of w3m\nHomepage: https://emacs-w3m.github.io/\nDescription-md5: 77b0c56d36f53fdb12a97f3e855b6d93\nTag: implemented-in::lisp, protocol::http, role::plugin, role::program,\n suite::emacs, use::browsing, use::editing, web::browser,\n works-with-format::html, works-with::text\nSection: lisp\nPriority: optional\nFilename: pool/main/w/w3m-el/w3m-el_1.4.632+0.20210201.2305.54c3ccd-3_all.deb\nSize: 832132\nMD5sum: 71dab8b664dd12adff5859b776be3fec\nSHA256: ba939ce5a90171f60fad4e343381fc9649007d84d2cd6b511af81b1fccb31a64"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "devrplay3@3.3.2-18",
+  "homepage": "http://rplay.doit.org/",
+  "maintainer": "Thorsten Alteholz <debian@alteholz.de>",
+  "original_maintainer": null,
+  "sha256": "e888e25052f5367d48fe7b5c8e03e26fba829fd5c043b30881c61b1fb38e801f",
+  "raw_entry": "Package: devrplay3\nSource: rplay\nVersion: 3.3.2-18\nInstalled-Size: 58\nMaintainer: Thorsten Alteholz <debian@alteholz.de>\nArchitecture: amd64\nReplaces: rplay (<< 3.3.2-9)\nDepends: libc6 (>= 2.2.5), librplay3 (>= 3.3.2-2), dpkg (>= 1.15.4) | install-info\nBreaks: rplay (<< 3.3.2-9)\nDescription: rplay network audio system - basic library\nHomepage: http://rplay.doit.org/\nDescription-md5: a724e4059b12b3d05e4e9695624c4cc7\nTag: role::shared-lib\nSection: sound\nPriority: optional\nFilename: pool/main/r/rplay/devrplay3_3.3.2-18_amd64.deb\nSize: 31392\nMD5sum: 6ed6712b3219415ff7dc8ce5ff8c0dc7\nSHA256: e888e25052f5367d48fe7b5c8e03e26fba829fd5c043b30881c61b1fb38e801f"
+}

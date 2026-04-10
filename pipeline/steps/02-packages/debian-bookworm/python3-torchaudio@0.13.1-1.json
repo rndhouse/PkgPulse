@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-torchaudio@0.13.1-1",
+  "homepage": "https://github.com/pytorch/audio",
+  "maintainer": "Debian Deep Learning Team <debian-ai@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "924bcedd7cb4c768c8819a505fa9e9fa7d4cb29e82ae70ea4ba39df1f08a4cea",
+  "raw_entry": "Package: python3-torchaudio\nSource: pytorch-audio\nVersion: 0.13.1-1\nInstalled-Size: 2583\nMaintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>\nArchitecture: amd64\nDepends: python3-torch (>= 1.12.0~), python3 (>= 3~), python3.11, python3:any, libavcodec59 (>= 7:5.0), libavdevice59 (>= 7:5.0), libavfilter8 (>= 7:5.0), libavformat59 (>= 7:5.0), libavutil57 (>= 7:5.0), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libgomp1 (>= 4.9), libgoogle-glog0v6 (>= 0.6.0), libsox3 (>= 14.4.2~), libstdc++6 (>= 11), libtorch1.13 (>= 1.13.1+dfsg)\nDescription: Data manipulation and transformation for audio signal processing\nHomepage: https://github.com/pytorch/audio\nDescription-md5: 541075484ee5c457cf85ce07d6b338db\nSection: science\nPriority: optional\nFilename: pool/main/p/pytorch-audio/python3-torchaudio_0.13.1-1_amd64.deb\nSize: 553448\nMD5sum: c57879a709f4ee8d1021a2a752f36df6\nSHA256: 924bcedd7cb4c768c8819a505fa9e9fa7d4cb29e82ae70ea4ba39df1f08a4cea"
+}

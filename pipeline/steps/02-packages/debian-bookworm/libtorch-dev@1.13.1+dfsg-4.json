@@ -1,0 +1,8 @@
+{
+  "package_id": "libtorch-dev@1.13.1+dfsg-4",
+  "homepage": "https://pytorch.org/",
+  "maintainer": "Debian Deep Learning Team <debian-ai@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6f83e61b67403aeec8bac96db28cd25706ae415cfd3d696adde588058ab69c56",
+  "raw_entry": "Package: libtorch-dev\nSource: pytorch\nVersion: 1.13.1+dfsg-4\nInstalled-Size: 26385\nMaintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>\nArchitecture: amd64\nDepends: libgflags-dev, libgoogle-glog-dev, libtorch1.13 (= 1.13.1+dfsg-4), python3-dev, libprotobuf-dev\nDescription: Tensors and Dynamic neural networks in Python (Development Files)\nHomepage: https://pytorch.org/\nDescription-md5: 69df2a34110c9a9063dabeae37cbaec5\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/pytorch/libtorch-dev_1.13.1+dfsg-4_amd64.deb\nSize: 2190308\nMD5sum: 1fb2055a2603235b9f1b81c6c19e2011\nSHA256: 6f83e61b67403aeec8bac96db28cd25706ae415cfd3d696adde588058ab69c56"
+}

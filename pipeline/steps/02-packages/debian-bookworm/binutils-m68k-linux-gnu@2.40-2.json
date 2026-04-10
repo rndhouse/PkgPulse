@@ -1,0 +1,8 @@
+{
+  "package_id": "binutils-m68k-linux-gnu@2.40-2",
+  "homepage": "https://www.gnu.org/software/binutils/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "392c64d70047efc5cb4b60235100983a5ff29e9c0425998f1e39856430765d23",
+  "raw_entry": "Package: binutils-m68k-linux-gnu\nSource: binutils\nVersion: 2.40-2\nInstalled-Size: 4950\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nDepends: binutils-common (= 2.40-2), libbinutils (>= 2.39.50), libc6 (>= 2.34), libjansson4 (>= 2.14), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: binutils-doc (= 2.40-2)\nBreaks: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nDescription: GNU binary utilities, for m68k-linux-gnu target\nMulti-Arch: allowed\nHomepage: https://www.gnu.org/software/binutils/\nDescription-md5: e59eb2b0cd08f7027abfc2476635ecb1\nSection: devel\nPriority: optional\nFilename: pool/main/b/binutils/binutils-m68k-linux-gnu_2.40-2_amd64.deb\nSize: 1253280\nMD5sum: 47139f3908317156aa58ab467b7ac2d9\nSHA256: 392c64d70047efc5cb4b60235100983a5ff29e9c0425998f1e39856430765d23"
+}

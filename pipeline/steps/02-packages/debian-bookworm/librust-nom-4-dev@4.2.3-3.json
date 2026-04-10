@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-nom-4-dev@4.2.3-3",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "ba36fe1af293c05af6c453f1ee0f7962baa9a50922cb565a03869c061b697298",
+  "raw_entry": "Package: librust-nom-4-dev\nSource: rust-nom-4\nVersion: 4.2.3-3\nInstalled-Size: 685\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: librust-nom-dev (<< 4.2.4-~~)\nProvides: librust-nom+alloc-dev (= 4.2.3-3), librust-nom+verbose-errors-dev (= 4.2.3-3), librust-nom-4+alloc-dev (= 4.2.3-3), librust-nom-4+verbose-errors-dev (= 4.2.3-3), librust-nom-4.2+alloc-dev (= 4.2.3-3), librust-nom-4.2+verbose-errors-dev (= 4.2.3-3), librust-nom-4.2-dev (= 4.2.3-3), librust-nom-4.2.3+alloc-dev (= 4.2.3-3), librust-nom-4.2.3+verbose-errors-dev (= 4.2.3-3), librust-nom-4.2.3-dev (= 4.2.3-3), librust-nom-dev (= 4.2.3-3)\nDepends: librust-memchr-2-dev, librust-version-check-0.9+default-dev\nRecommends: librust-nom-4+std-dev (= 4.2.3-3)\nSuggests: librust-nom-4+lazy-static-dev (= 4.2.3-3), librust-nom-4+regex-dev (= 4.2.3-3), librust-nom-4+regexp-macros-dev (= 4.2.3-3)\nBreaks: librust-nom-dev (<< 4.2.4-~~)\nDescription: Byte-oriented, zero-copy, parser combinators library - Rust source code\nMulti-Arch: same\nDescription-md5: 8040363bd39abb603284e7ccf7efb4cb\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-nom-4/librust-nom-4-dev_4.2.3-3_amd64.deb\nSize: 108156\nMD5sum: a512235a45274709df463c314335308d\nSHA256: ba36fe1af293c05af6c453f1ee0f7962baa9a50922cb565a03869c061b697298"
+}

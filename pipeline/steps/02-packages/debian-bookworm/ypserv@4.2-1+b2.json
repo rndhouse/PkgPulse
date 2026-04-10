@@ -1,0 +1,8 @@
+{
+  "package_id": "ypserv@4.2-1+b2",
+  "homepage": "http://www.linux-nis.org/",
+  "maintainer": "Francesco Paolo Lovergine <frankie@debian.org>",
+  "original_maintainer": null,
+  "sha256": "fd2dd5f8c7ff1f35dcee18f13e96705dff7b7e5ae3f633187b00289c3935476d",
+  "raw_entry": "Package: ypserv\nSource: ypserv (4.2-1)\nVersion: 4.2-1+b2\nInstalled-Size: 438\nMaintainer: Francesco Paolo Lovergine <frankie@debian.org>\nArchitecture: amd64\nReplaces: nis (<< 4)\nProvides: nis-server\nDepends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libgdbm6 (>= 1.16), libnsl2 (>= 1.0.2), libsystemd0, libtirpc3 (>= 1.0.2), make, rpcbind | portmap, lsb-base (>= 3.0-6), hostname (>= 2.98), ucf\nRecommends: yp-tools\nSuggests: ypbind-mt, krb5-kdc\nConflicts: nis (<< 4)\nBreaks: nis (<< 4)\nDescription: Server daemon for working with Network Information System (NIS)\nHomepage: http://www.linux-nis.org/\nDescription-md5: fd22f18a1b86b37e50c43fad96d3f0a5\nSection: net\nPriority: optional\nFilename: pool/main/y/ypserv/ypserv_4.2-1+b2_amd64.deb\nSize: 112476\nMD5sum: 83a63ffe489408c57c2275d80c77f4b6\nSHA256: fd2dd5f8c7ff1f35dcee18f13e96705dff7b7e5ae3f633187b00289c3935476d"
+}

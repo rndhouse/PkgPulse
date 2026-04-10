@@ -1,0 +1,8 @@
+{
+  "package_id": "libghc-http-doc@1:4000.3.16-1",
+  "homepage": "https://github.com/haskell/HTTP",
+  "maintainer": "Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "04c62222d129b9e22dbe1fed856e8762825298be0b14702f2bac1a1df3eff89c",
+  "raw_entry": "Package: libghc-http-doc\nSource: haskell-http\nVersion: 1:4000.3.16-1\nInstalled-Size: 3982\nMaintainer: Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: haskell-http-doc (<< 40000006-4)\nProvides: haskell-http-doc\nDepends: haddock-interface-38, sgml-base (>= 1.28)\nRecommends: ghc-doc, libghc-http-dev, libghc-network-doc, libghc-network-uri-doc, libjs-mathjax\nSuggests: libghc-http-prof\nConflicts: haskell-http-doc (<< 40000006-4)\nDescription: GHC libraries for the Haskell HTTP client library; documentation\nHomepage: https://github.com/haskell/HTTP\nDescription-md5: 2379d231bafd0e2f4e3209ae1ee49389\nTag: devel::doc, devel::lang:haskell, protocol::http, role::documentation,\n role::program\nSection: doc\nPriority: optional\nFilename: pool/main/h/haskell-http/libghc-http-doc_4000.3.16-1_all.deb\nSize: 229792\nMD5sum: 89cf6a0e0b2d1edcfb4f240dc7ed9fcb\nSHA256: 04c62222d129b9e22dbe1fed856e8762825298be0b14702f2bac1a1df3eff89c"
+}

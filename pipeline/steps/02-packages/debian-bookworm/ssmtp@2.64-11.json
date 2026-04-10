@@ -1,0 +1,8 @@
+{
+  "package_id": "ssmtp@2.64-11",
+  "homepage": "https://packages.debian.org/source/unstable/ssmtp",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "404dbbc1dfbe9946ca202f2326260ac3f34411acf1ed44cb98c2dd9b87bd93d7",
+  "raw_entry": "Package: ssmtp\nVersion: 2.64-11\nInstalled-Size: 2\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: mail-transport-agent\nProvides: mail-transport-agent\nDepends: libc6 (>= 2.34), libgnutls-openssl27 (>= 3.7.0), debconf | debconf-2.0\nConflicts: mail-transport-agent\nDescription: extremely simple MTA to get mail off the system to a mail hub\nHomepage: https://packages.debian.org/source/unstable/ssmtp\nDescription-md5: 1a0ad197e535fe60ac8fbc4d6ec74458\nTag: interface::daemon, mail::transport-agent, network::server,\n protocol::smtp, role::program, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/s/ssmtp/ssmtp_2.64-11_amd64.deb\nSize: 53820\nMD5sum: 5ab5c72effe5a5952ab0f2bf7ce9b683\nSHA256: 404dbbc1dfbe9946ca202f2326260ac3f34411acf1ed44cb98c2dd9b87bd93d7"
+}

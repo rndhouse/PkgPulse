@@ -1,0 +1,8 @@
+{
+  "package_id": "testssl.sh@3.0.8+dfsg-1",
+  "homepage": "https://testssl.sh/",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2a1d52ff5a6720c0ed251aa4118339ce89ecfc3183c0ceebce3ece650195f896",
+  "raw_entry": "Package: testssl.sh\nVersion: 3.0.8+dfsg-1\nInstalled-Size: 3119\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: all\nDepends: openssl (>= 1), bsdextrautils (>= 2.35.2-3) | bsdmainutils (<< 12.1.1~), procps, dnsutils\nRecommends: libengine-gost-openssl1.1\nDescription: Command line tool to check TLS/SSL ciphers, protocols and cryptographic flaws\nMulti-Arch: foreign\nHomepage: https://testssl.sh/\nDescription-md5: 7d3ccd61642ab67b4d3a841894d82d88\nSection: utils\nPriority: optional\nFilename: pool/main/t/testssl.sh/testssl.sh_3.0.8+dfsg-1_all.deb\nSize: 705628\nMD5sum: 6f11b1a17954b96f8be426bea06e2455\nSHA256: 2a1d52ff5a6720c0ed251aa4118339ce89ecfc3183c0ceebce3ece650195f896"
+}

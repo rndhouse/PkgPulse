@@ -1,0 +1,8 @@
+{
+  "package_id": "libpython3.11-dev@3.11.2-6+deb12u6",
+  "homepage": null,
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ba75897b02cb30458042cce9a8ff83990074f0515d58ae90a812ba2e8ce356c8",
+  "raw_entry": "Package: libpython3.11-dev\nSource: python3.11\nVersion: 3.11.2-6+deb12u6\nInstalled-Size: 25781\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nDepends: libpython3.11-stdlib (= 3.11.2-6+deb12u6), libpython3.11 (= 3.11.2-6+deb12u6), libexpat1-dev, zlib1g-dev\nRecommends: libc6-dev | libc-dev\nDescription: Header files and a static library for Python (v3.11)\nMulti-Arch: same\nDescription-md5: 9db16592eacea4763c89544a325c9ece\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/python3.11/libpython3.11-dev_3.11.2-6+deb12u6_amd64.deb\nSize: 4741956\nMD5sum: 282d348504e3e8a5483c1e26a5b468e9\nSHA256: ba75897b02cb30458042cce9a8ff83990074f0515d58ae90a812ba2e8ce356c8"
+}

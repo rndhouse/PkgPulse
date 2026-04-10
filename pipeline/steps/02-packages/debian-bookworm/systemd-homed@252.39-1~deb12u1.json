@@ -1,0 +1,8 @@
+{
+  "package_id": "systemd-homed@252.39-1~deb12u1",
+  "homepage": "https://www.freedesktop.org/wiki/Software/systemd",
+  "maintainer": "Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "65b57cd6cb7d61317abd4aaedb477e1700c7b4a988f37941870fc727b3e02230",
+  "raw_entry": "Package: systemd-homed\nSource: systemd\nVersion: 252.39-1~deb12u1\nInstalled-Size: 1080\nMaintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libblkid1 (>= 2.24), libc6 (>= 2.36), libcap2 (>= 1:2.10), libfdisk1 (>= 2.33), libp11-kit0 (>= 0.23.18.1), libpam0g (>= 1.1.1), libssl3 (>= 3.0.0), libsystemd-shared (= 252.39-1~deb12u1), systemd-userdbd (= 252.39-1~deb12u1), systemd (= 252.39-1~deb12u1), libpam-runtime\nPre-Depends: init-system-helpers (>= 1.64~)\nDescription: home area manager\nHomepage: https://www.freedesktop.org/wiki/Software/systemd\nDescription-md5: e71da21f82a0832ca7fcbdc41f810503\nSection: admin\nPriority: optional\nFilename: pool/main/s/systemd/systemd-homed_252.39-1~deb12u1_amd64.deb\nSize: 400360\nMD5sum: 731179f8f7b1231b5204c18a1230823b\nSHA256: 65b57cd6cb7d61317abd4aaedb477e1700c7b4a988f37941870fc727b3e02230"
+}

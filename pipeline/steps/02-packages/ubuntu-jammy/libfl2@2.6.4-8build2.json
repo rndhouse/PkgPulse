@@ -1,0 +1,8 @@
+{
+  "package_id": "libfl2@2.6.4-8build2",
+  "homepage": "https://github.com/westes/flex",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Manoj Srivastava <srivasta@debian.org>",
+  "sha256": "b36df0dcc7b3c8769b51790fb37f780a7ca6148448af30ce572ab584ddf8a84a",
+  "raw_entry": "Package: libfl2\nArchitecture: amd64\nVersion: 2.6.4-8build2\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: flex\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Manoj Srivastava <srivasta@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 76\nDepends: libc6 (>= 2.2.5)\nBreaks: flex (<< 2.5.39), libfl-dev (<= 2.6.4-4)\nReplaces: flex (<< 2.5.39), libfl-dev (<= 2.6.4-4)\nFilename: pool/main/f/flex/libfl2_2.6.4-8build2_amd64.deb\nSize: 10684\nMD5sum: 494142f85e9f2ab72e6a395f37c7425b\nSHA1: ff299b856e0838ab8e3e4947362676394b88c373\nSHA256: b36df0dcc7b3c8769b51790fb37f780a7ca6148448af30ce572ab584ddf8a84a\nSHA512: dd969ab60d4470a85d96dd7091de5f215e54b5928847928c62bfe105af89c707de07830a4d3f98a8a211fedb9893136f8ab38e8646c972b6848637c053db625d\nHomepage: https://github.com/westes/flex\nDescription: SHARED library for flex (a fast lexical analyzer generator)\nDescription-md5: a7ee854b071e7f88dab94db684eef08c"
+}

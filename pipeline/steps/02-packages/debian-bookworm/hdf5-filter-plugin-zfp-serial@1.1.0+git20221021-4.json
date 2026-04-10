@@ -1,0 +1,8 @@
+{
+  "package_id": "hdf5-filter-plugin-zfp-serial@1.1.0+git20221021-4",
+  "homepage": "https://github.com/LLNL/H5Z-ZFP",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3568fd203b2d2fc61019072cda09dfac95faa2750e5fa0273785d6c67b94cba9",
+  "raw_entry": "Package: hdf5-filter-plugin-zfp-serial\nSource: h5z-zfp\nVersion: 1.1.0+git20221021-4\nInstalled-Size: 370\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: hdf5-plugin-zfp\nProvides: hdf5-plugin-zfp\nDepends: libc6 (>= 2.4), libhdf5-103-1, libzfp1 (>= 1.0), libjs-sphinxdoc (>= 5.2)\nConflicts: hdf5-plugin-zfp\nDescription: Compression plugin for the HDF5 library using ZFP compression\nHomepage: https://github.com/LLNL/H5Z-ZFP\nDescription-md5: 8cc1d11d9aa4e2f66faabb4b0682ec5c\nSection: science\nPriority: optional\nFilename: pool/main/h/h5z-zfp/hdf5-filter-plugin-zfp-serial_1.1.0+git20221021-4_amd64.deb\nSize: 50104\nMD5sum: 2739496b6022fe37a6ad438e5535c41d\nSHA256: 3568fd203b2d2fc61019072cda09dfac95faa2750e5fa0273785d6c67b94cba9"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "usermetricsservice@1.3.0-1",
+  "homepage": "https://gitlab.com/ubports/development/core/libusermetrics",
+  "maintainer": "Debian UBports Team <team+ubports@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bcfb948e211de72e01b75a5ebc31c2b3986f316ed126785bd2a0b8b63703a2f5",
+  "raw_entry": "Package: usermetricsservice\nSource: libusermetrics\nVersion: 1.3.0-1\nInstalled-Size: 614\nMaintainer: Debian UBports Team <team+ubports@tracker.debian.org>\nArchitecture: amd64\nDepends: adduser, dbus, libqt5sql5-sqlite, sqlite3, dconf-gsettings-backend | gsettings-backend, libapparmor1 (>= 2.7.0~beta1+bzr1772), libc6 (>= 2.34), libclick-0.4-0 (>= 0.4.17), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.12.0), libqdjango-db0, libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.0.2), libqt5sql5 (>= 5.0.2), libstdc++6 (>= 5.2)\nDescription: service exporting anonymous metrics about users\nMulti-Arch: foreign\nHomepage: https://gitlab.com/ubports/development/core/libusermetrics\nDescription-md5: 14b8ac0c4d8174df2c79066acdc96f4a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libu/libusermetrics/usermetricsservice_1.3.0-1_amd64.deb\nSize: 90936\nMD5sum: d20e2d20f4c5e635917ef1dfd970424b\nSHA256: bcfb948e211de72e01b75a5ebc31c2b3986f316ed126785bd2a0b8b63703a2f5"
+}

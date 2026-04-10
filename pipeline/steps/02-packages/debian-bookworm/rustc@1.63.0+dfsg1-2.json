@@ -1,0 +1,8 @@
+{
+  "package_id": "rustc@1.63.0+dfsg1-2",
+  "homepage": "http://www.rust-lang.org/",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "26dd439266153e38d3e6fbe0fe2dbbb41f20994afa688faa71f38427348589ed",
+  "raw_entry": "Package: rustc\nVersion: 1.63.0+dfsg1-2\nInstalled-Size: 7753\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: libstd-rust-dev (<< 1.25.0+dfsg1-2~~)\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstd-rust-dev (= 1.63.0+dfsg1-2), gcc, libc-dev, binutils (>= 2.26)\nRecommends: cargo (>= 0.64.0~~), cargo (<< 0.65.0~~), llvm-14\nSuggests: lld-14, clang-14\nBreaks: libstd-rust-dev (<< 1.25.0+dfsg1-2~~)\nDescription: Rust systems programming language\nMulti-Arch: allowed\nHomepage: http://www.rust-lang.org/\nDescription-md5: 67ca6080eea53dc7f3cdf73bc6b8521e\nSection: rust\nPriority: optional\nFilename: pool/main/r/rustc/rustc_1.63.0+dfsg1-2_amd64.deb\nSize: 2612712\nMD5sum: 5eaa6969388c512a206377bf813ab531\nSHA256: 26dd439266153e38d3e6fbe0fe2dbbb41f20994afa688faa71f38427348589ed"
+}

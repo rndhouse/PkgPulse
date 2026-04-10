@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-bus-pci23@22.11.11-0+deb12u1",
+  "homepage": "https://www.dpdk.org",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "00aef3e5b372cfcf92ec318bff6efa97f230445907c760e2511e654f54d36b4c",
+  "raw_entry": "Package: librte-bus-pci23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 88\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.34), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-pci23 (>= 22.11), librte-telemetry23 (>= 21.08)\nDescription: Data Plane Development Kit (librte-bus-pci runtime library)\nMulti-Arch: same\nHomepage: https://www.dpdk.org\nDescription-md5: 6931b7a81b237ea02356e45945cb370b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-bus-pci23_22.11.11-0+deb12u1_amd64.deb\nSize: 31276\nMD5sum: cc07fb33f6c3499f5bc0b53b770ee93d\nSHA256: 00aef3e5b372cfcf92ec318bff6efa97f230445907c760e2511e654f54d36b4c"
+}

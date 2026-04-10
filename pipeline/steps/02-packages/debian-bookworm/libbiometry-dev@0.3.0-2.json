@@ -1,0 +1,8 @@
+{
+  "package_id": "libbiometry-dev@0.3.0-2",
+  "homepage": "https://gitlab.com/ubports/development/core/biometryd/",
+  "maintainer": "Debian UBports Team <team+ubports@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c64dfc93876650e15cc2a146666dc1e391227174c4906b84bb57ada531250bd0",
+  "raw_entry": "Package: libbiometry-dev\nSource: biometryd\nVersion: 0.3.0-2\nInstalled-Size: 97\nMaintainer: Debian UBports Team <team+ubports@tracker.debian.org>\nArchitecture: amd64\nReplaces: libiometryd-dev (<< 0.0.3~)\nDepends: libbiometry1 (= 0.3.0-2)\nBreaks: libbiometryd-dev (<< 0.0.3~)\nDescription: biometryd mediates/multiplexes to biometric devices - development headers\nMulti-Arch: same\nHomepage: https://gitlab.com/ubports/development/core/biometryd/\nDescription-md5: fa1200fdfe0d1c38053430829c638825\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/b/biometryd/libbiometry-dev_0.3.0-2_amd64.deb\nSize: 20632\nMD5sum: f1cbf42e235fa50870d542d0eb15d107\nSHA256: c64dfc93876650e15cc2a146666dc1e391227174c4906b84bb57ada531250bd0"
+}

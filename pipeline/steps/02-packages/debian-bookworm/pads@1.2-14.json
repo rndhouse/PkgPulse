@@ -1,0 +1,8 @@
+{
+  "package_id": "pads@1.2-14",
+  "homepage": "http://passive.sourceforge.net",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0e9c959abc393d91213b9d5b649515448950c5f0b6c65797207bc804bfb12b80",
+  "raw_entry": "Package: pads\nVersion: 1.2-14\nInstalled-Size: 316\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libpcap0.8 (>= 0.9.8), libpcre3, lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: Passive Asset Detection System\nHomepage: http://passive.sourceforge.net\nDescription-md5: 0fb99b49cad9a3a1cf6c4cdec2e6f4e0\nTag: admin::monitoring, implemented-in::c, interface::commandline,\n interface::daemon, network::scanner, role::program, scope::utility,\n use::monitor\nSection: net\nPriority: optional\nFilename: pool/main/p/pads/pads_1.2-14_amd64.deb\nSize: 93304\nMD5sum: 5d94e63d4ff6b511ebe2b84c482d33f8\nSHA256: 0e9c959abc393d91213b9d5b649515448950c5f0b6c65797207bc804bfb12b80"
+}

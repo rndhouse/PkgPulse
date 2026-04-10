@@ -1,0 +1,8 @@
+{
+  "package_id": "fcitx5@5.0.21-3",
+  "homepage": "https://github.com/fcitx/fcitx5",
+  "maintainer": "Debian Input Method Team <debian-input-method@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5dee71e870b4b5f9abf2d01967c93e602b7c1eb9868fe330fb52697236e712aa",
+  "raw_entry": "Package: fcitx5\nVersion: 5.0.21-3\nInstalled-Size: 657\nMaintainer: Debian Input Method Team <debian-input-method@lists.debian.org>\nArchitecture: amd64\nDepends: fcitx5-data (= 5.0.21-3), fcitx5-modules (= 5.0.21-3), libfcitx5config6 (= 5.0.21-3), libfcitx5core7 (= 5.0.21-3), libfcitx5utils2 (= 5.0.21-3), libc6 (>= 2.34), libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.0), libjson-c5 (>= 0.15), libstdc++6 (>= 11)\nRecommends: fcitx5-config-qt, fcitx5-frontend-gtk3, fcitx5-frontend-gtk4, fcitx5-frontend-qt5, fcitx5-frontend-qt6, im-config (>= 0.44)\nSuggests: fcitx5-chinese-addons, fcitx5-frontend-gtk2, kde-config-fcitx5\nConflicts: fcitx (<< 1:5), fcitx-bin (<< 1:5), fcitx-data (<< 1:5)\nDescription: Next generation of Fcitx Input Method Framework\nHomepage: https://github.com/fcitx/fcitx5\nDescription-md5: 59968c4b78e126723a4c757d401dfb7a\nTag: accessibility::input, implemented-in::c++\nSection: utils\nPriority: optional\nFilename: pool/main/f/fcitx5/fcitx5_5.0.21-3_amd64.deb\nSize: 194488\nMD5sum: 8a47c44f906c10456668e7381633bc69\nSHA256: 5dee71e870b4b5f9abf2d01967c93e602b7c1eb9868fe330fb52697236e712aa"
+}

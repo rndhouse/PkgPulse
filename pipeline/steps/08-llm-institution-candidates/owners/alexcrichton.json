@@ -1,0 +1,72 @@
+{
+  "requested_owner": "alexcrichton",
+  "package_count": 36,
+  "canonical_repo_count": 17,
+  "sample_repo_slugs": [
+    "alexcrichton/backtrace-rs",
+    "alexcrichton/bzip2-rs",
+    "alexcrichton/cc-rs",
+    "alexcrichton/cfg-if",
+    "alexcrichton/cmake-rs",
+    "alexcrichton/curl-rust",
+    "alexcrichton/filetime",
+    "alexcrichton/jobserver-rs",
+    "alexcrichton/mio-named-pipes",
+    "alexcrichton/mio-uds",
+    "alexcrichton/nghttp2-rs",
+    "alexcrichton/openssl-probe",
+    "alexcrichton/rustc-demangle",
+    "alexcrichton/scoped-tls",
+    "alexcrichton/tar-rs",
+    "alexcrichton/wait-timeout",
+    "alexcrichton/xz2-rs"
+  ],
+  "sample_package_ids": [
+    "librust-backtrace-sys+compiler-builtins-dev@0.1.37-1+b1",
+    "librust-backtrace-sys+core-dev@0.1.37-1+b1",
+    "librust-backtrace-sys+rustc-dep-of-std-dev@0.1.37-1+b1",
+    "librust-backtrace-sys-dev@0.1.37-1+b1",
+    "librust-bzip2-dev@0.4.4-1",
+    "librust-bzip2-sys-dev@0.1.11-1",
+    "librust-cc+jobserver-dev@1.0.73-1",
+    "librust-cc-dev@1.0.73-1",
+    "librust-cfg-if+core-dev@1.0.0-1",
+    "librust-cfg-if-0.1+core-dev@0.1.10-2",
+    "librust-cfg-if-0.1-dev@0.1.10-2",
+    "librust-cfg-if-dev@1.0.0-1",
+    "librust-cmake-dev@0.1.45-1",
+    "librust-curl+force-system-lib-on-osx-dev@0.4.44-1",
+    "librust-curl+http2-dev@0.4.44-1",
+    "librust-curl+openssl-probe-dev@0.4.44-1",
+    "librust-curl+openssl-sys-dev@0.4.44-1",
+    "librust-curl+ssl-dev@0.4.44-1",
+    "librust-curl+static-curl-dev@0.4.44-1",
+    "librust-curl+static-ssl-dev@0.4.44-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-prompt.txt",
+  "registry_path": "pipeline/institutions.json",
+  "result_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-result.json",
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "likely_institutional_owner": false,
+      "confidence": "high",
+      "recommended_registry_action": "no_registry_change",
+      "institution_name": "Alex Crichton",
+      "institution_kind": "unknown",
+      "suggested_institution_slug": "",
+      "suggested_primary_github_owner": "alexcrichton",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_institution_slug": "",
+      "rationale": "`alexcrichton` is an individual maintainer namespace, not an institution."
+    }
+  }
+}

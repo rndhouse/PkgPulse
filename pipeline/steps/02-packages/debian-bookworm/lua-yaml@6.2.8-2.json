@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-yaml@6.2.8-2",
+  "homepage": "https://github.com/gvvaughan/lyaml",
+  "maintainer": "Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cf1a21e6661622f65f5fd250996439d99d2dc4c7941f93c564aa1459a69985d4",
+  "raw_entry": "Package: lua-yaml\nVersion: 6.2.8-2\nInstalled-Size: 206\nMaintainer: Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: lua5.1-yaml, lua5.2-yaml, lua5.3-yaml, lua5.4-yaml\nDepends: libyaml-dev, libc6 (>= 2.4), libyaml-0-2\nDescription: LibYAML binding for Lua\nMulti-Arch: same\nHomepage: https://github.com/gvvaughan/lyaml\nDescription-md5: 5f2d549a68a1f6585f279d2dd896c4de\nLua-Versions: 5.1 5.2 5.3 5.4\nSection: interpreters\nPriority: optional\nFilename: pool/main/l/lua-yaml/lua-yaml_6.2.8-2_amd64.deb\nSize: 22032\nMD5sum: 0e6eae9bcfea129cc29788dd5273e4a2\nSHA256: cf1a21e6661622f65f5fd250996439d99d2dc4c7941f93c564aa1459a69985d4"
+}

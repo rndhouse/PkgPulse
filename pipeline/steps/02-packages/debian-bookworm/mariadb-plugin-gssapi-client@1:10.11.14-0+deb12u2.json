@@ -1,0 +1,8 @@
+{
+  "package_id": "mariadb-plugin-gssapi-client@1:10.11.14-0+deb12u2",
+  "homepage": "https://mariadb.org/",
+  "maintainer": "Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5c0b695760b506923970a43a42ee41bc962352d8b3b71a667a0229319709393f",
+  "raw_entry": "Package: mariadb-plugin-gssapi-client\nSource: mariadb\nVersion: 1:10.11.14-0+deb12u2\nInstalled-Size: 75\nMaintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: mariadb-gssapi-client-10.1, mariadb-gssapi-client-10.2\nDepends: libgssapi-krb5-2 (>= 1.17), mariadb-client (= 1:10.11.14-0+deb12u2), libc6 (>= 2.14)\nBreaks: mariadb-gssapi-client-10.1, mariadb-gssapi-client-10.2\nDescription: GSSAPI authentication plugin for MariaDB client\nHomepage: https://mariadb.org/\nDescription-md5: ece7660a1e2293e316a2fa35c35f8b25\nSection: database\nPriority: optional\nFilename: pool/main/m/mariadb/mariadb-plugin-gssapi-client_10.11.14-0+deb12u2_amd64.deb\nSize: 27796\nMD5sum: a9595edd50f3627b6568e768b8cfb534\nSHA256: 5c0b695760b506923970a43a42ee41bc962352d8b3b71a667a0229319709393f"
+}

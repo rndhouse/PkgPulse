@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-gnome-keyring@42.1-1+b2",
+  "homepage": "https://wiki.gnome.org/GnomeKeyring",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "be03f9ff431c98f9fad8e62ca99f3aa8c23afd4bf466c135e94aee1ad69afb69",
+  "raw_entry": "Package: libpam-gnome-keyring\nSource: gnome-keyring (42.1-1)\nVersion: 42.1-1+b2\nInstalled-Size: 354\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), libpam-runtime (>= 1.0.1-6)\nRecommends: gnome-keyring\nDescription: PAM module to unlock the GNOME keyring upon login\nMulti-Arch: same\nHomepage: https://wiki.gnome.org/GnomeKeyring\nDescription-md5: 3673d193052d71d8a785db5f957ea3ee\nTag: admin::login, implemented-in::c, interface::graphical, interface::x11,\n role::plugin, role::program, security::authentication, suite::gnome,\n uitoolkit::gtk, use::login, x11::application\nSection: admin\nPriority: optional\nFilename: pool/main/g/gnome-keyring/libpam-gnome-keyring_42.1-1+b2_amd64.deb\nSize: 310356\nMD5sum: 34a518225ff0dc3196ae137350709912\nSHA256: be03f9ff431c98f9fad8e62ca99f3aa8c23afd4bf466c135e94aee1ad69afb69"
+}

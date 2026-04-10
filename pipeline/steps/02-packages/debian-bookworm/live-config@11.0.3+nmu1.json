@@ -1,0 +1,8 @@
+{
+  "package_id": "live-config@11.0.3+nmu1",
+  "homepage": "https://salsa.debian.org/live-team/live-config",
+  "maintainer": "Debian Live Maintainers <debian-live@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cd7c8e6557ac11d809a610626d15d2bbf1a9efb78bca66f0f41547dc754094d6",
+  "raw_entry": "Package: live-config\nVersion: 11.0.3+nmu1\nInstalled-Size: 116\nMaintainer: Debian Live Maintainers <debian-live@lists.debian.org>\nArchitecture: all\nDepends: live-config-systemd | live-config-backend\nRecommends: iproute2 | iproute, keyboard-configuration, live-config-doc, live-tools, locales | locales-all, sudo, user-setup\nSuggests: pciutils, wget\nDescription: Live System Configuration Components\nHomepage: https://salsa.debian.org/live-team/live-config\nDescription-md5: 7b5c6a3c9d088e25e7d3fa33b230c875\nSection: misc\nPriority: optional\nFilename: pool/main/l/live-config/live-config_11.0.3+nmu1_all.deb\nSize: 16252\nMD5sum: 8c5faf68eb8bc367e44274f6261cb2b9\nSHA256: cd7c8e6557ac11d809a610626d15d2bbf1a9efb78bca66f0f41547dc754094d6"
+}

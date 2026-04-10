@@ -1,0 +1,8 @@
+{
+  "package_id": "lavacli@1.2-1",
+  "homepage": "https://git.lavasoftware.org/lava/lavacli",
+  "maintainer": "Debian LAVA team <pkg-linaro-lava-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c1775caa0f706fc70313047d87222b0b1497ccae8308bbf464e9a9ad25afb9a4",
+  "raw_entry": "Package: lavacli\nVersion: 1.2-1\nInstalled-Size: 187\nMaintainer: Debian LAVA team <pkg-linaro-lava-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: python3-aiohttp, python3-jinja2, python3-requests, python3-yaml, python3-zmq, python3:any\nDescription: LAVA XML-RPC command line interface\nHomepage: https://git.lavasoftware.org/lava/lavacli\nDescription-md5: b677c671271a1647f2601dd4751d8a17\nTag: admin::automation, admin::configuring, implemented-in::python,\n interface::commandline, network::client, protocol::xmlrpc,\n role::program, scope::utility, use::configuring, use::monitor,\n use::transmission\nSection: admin\nPriority: optional\nFilename: pool/main/l/lavacli/lavacli_1.2-1_all.deb\nSize: 36592\nMD5sum: f15aa33c18f4266e0c5b357af4c9d5a3\nSHA256: c1775caa0f706fc70313047d87222b0b1497ccae8308bbf464e9a9ad25afb9a4"
+}

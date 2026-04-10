@@ -1,0 +1,8 @@
+{
+  "package_id": "libghc-hdbc-postgresql-doc@2.5.0.1-1",
+  "homepage": "http://hackage.haskell.org/package/HDBC-postgresql",
+  "maintainer": "Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1145af9ad57e96550a9e5a4debb85452ad659b9817b3148ef99e704185d03328",
+  "raw_entry": "Package: libghc-hdbc-postgresql-doc\nSource: hdbc-postgresql\nVersion: 2.5.0.1-1\nInstalled-Size: 942\nMaintainer: Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: haskell-hdbc-postgresql-doc (<< 2.2.3.1-3)\nProvides: haskell-hdbc-postgresql-doc\nDepends: haddock-interface-38, sgml-base (>= 1.28)\nRecommends: ghc-doc, libghc-hdbc-doc, libghc-hdbc-postgresql-dev, libjs-mathjax\nSuggests: libghc-hdbc-postgresql-prof\nConflicts: haskell-hdbc-postgresql-doc (<< 2.2.3.1-3)\nDescription: PostgreSQL HDBC (Haskell Database Connectivity) documentation\nHomepage: http://hackage.haskell.org/package/HDBC-postgresql\nDescription-md5: 589080e4141cdd07aa48e81030e00e35\nTag: devel::doc, devel::lang:haskell, devel::lang:sql, role::documentation\nSection: doc\nPriority: optional\nFilename: pool/main/h/hdbc-postgresql/libghc-hdbc-postgresql-doc_2.5.0.1-1_all.deb\nSize: 81384\nMD5sum: c4e64a6d16612e48bdd78ab4b18cbc0a\nSHA256: 1145af9ad57e96550a9e5a4debb85452ad659b9817b3148ef99e704185d03328"
+}

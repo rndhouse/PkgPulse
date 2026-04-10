@@ -1,0 +1,8 @@
+{
+  "package_id": "dbus-daemon@1.14.10-1~deb12u1",
+  "homepage": "https://dbus.freedesktop.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d35e43de83f7df870196d292a60a56d320c47ce503bc586b30e47a192090302e",
+  "raw_entry": "Package: dbus-daemon\nSource: dbus\nVersion: 1.14.10-1~deb12u1\nInstalled-Size: 375\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: dbus (<< 1.13.18-2~)\nDepends: dbus-bin (= 1.14.10-1~deb12u1), dbus-session-bus-common (>= 1.14.10-1~deb12u1), libapparmor1 (>= 2.8.94), libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), libdbus-1-3 (= 1.14.10-1~deb12u1), libexpat1 (>= 2.1~beta3), libselinux1 (>= 3.1~), libsystemd0\nBreaks: dbus (<< 1.13.18-2~)\nDescription: simple interprocess messaging system (reference message bus)\nMulti-Arch: foreign\nHomepage: https://dbus.freedesktop.org/\nDescription-md5: e4a95da24915a6ba2421c56a99e0f414\nSection: admin\nPriority: optional\nFilename: pool/main/d/dbus/dbus-daemon_1.14.10-1~deb12u1_amd64.deb\nSize: 183656\nMD5sum: ff229bd498384ebd13f3a3cdf2ece1e6\nSHA256: d35e43de83f7df870196d292a60a56d320c47ce503bc586b30e47a192090302e"
+}

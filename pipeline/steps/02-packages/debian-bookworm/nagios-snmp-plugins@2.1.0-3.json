@@ -1,0 +1,8 @@
+{
+  "package_id": "nagios-snmp-plugins@2.1.0-3",
+  "homepage": "https://github.com/SteScho/manubulon-snmp",
+  "maintainer": "Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c4f373f96b07d18a01750bec2287ecd77c6e4a3216a3305bf66cb58fdc1c9044",
+  "raw_entry": "Package: nagios-snmp-plugins\nVersion: 2.1.0-3\nInstalled-Size: 686\nMaintainer: Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: libnet-snmp-perl, monitoring-plugins-common | nagios-plugins-basic (>= 1.4.5-2), ucf, perl:any\nRecommends: libcrypt-des-perl, libcrypt-rijndael-perl\nDescription: SNMP Plugins for nagios\nHomepage: https://github.com/SteScho/manubulon-snmp\nDescription-md5: e1e73e012981b5c9469a1191807ed8f5\nTag: admin::monitoring, implemented-in::perl, protocol::snmp, role::plugin,\n role::program, use::monitor, works-with::network-traffic\nSection: net\nPriority: optional\nFilename: pool/main/n/nagios-snmp-plugins/nagios-snmp-plugins_2.1.0-3_all.deb\nSize: 89940\nMD5sum: 146a9acf157a97780e048bc6123e3dba\nSHA256: c4f373f96b07d18a01750bec2287ecd77c6e4a3216a3305bf66cb58fdc1c9044"
+}

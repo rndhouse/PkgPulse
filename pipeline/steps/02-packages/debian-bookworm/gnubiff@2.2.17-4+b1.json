@@ -1,0 +1,8 @@
+{
+  "package_id": "gnubiff@2.2.17-4+b1",
+  "homepage": "http://gnubiff.sourceforge.net/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "94ba55e797f294295ed5cf1419e465bb509e97e7912eb19a24f1567242793d83",
+  "raw_entry": "Package: gnubiff\nSource: gnubiff (2.2.17-4)\nVersion: 2.2.17-4+b1\nInstalled-Size: 1612\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: gbiff, gbiff2\nDepends: sox, libc6 (>= 2.33), libgamin0 | libfam0, libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.35.9), libgtk-3-0 (>= 3.0.0), libpango-1.0-0 (>= 1.14.0), libpopt0 (>= 1.14), libssl3 (>= 3.0.0), libstdc++6 (>= 11), libx11-6\nRecommends: gamin\nConflicts: gbiff, gbiff2\nDescription: mail notification program for GNOME (and others)\nHomepage: http://gnubiff.sourceforge.net/\nDescription-md5: f8679937fb1f2a7e76923dcaa7a37df5\nTag: interface::graphical, interface::x11, mail::notification, role::program,\n scope::utility, suite::gnome, suite::gnu, uitoolkit::gtk, use::monitor,\n x11::applet, x11::application\nSection: mail\nPriority: optional\nFilename: pool/main/g/gnubiff/gnubiff_2.2.17-4+b1_amd64.deb\nSize: 442652\nMD5sum: 51d22dfe4679c44b35c42a2b6c627a33\nSHA256: 94ba55e797f294295ed5cf1419e465bb509e97e7912eb19a24f1567242793d83"
+}

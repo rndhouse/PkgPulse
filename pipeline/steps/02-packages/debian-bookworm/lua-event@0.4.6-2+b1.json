@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-event@0.4.6-2+b1",
+  "homepage": "https://github.com/harningt/luaevent.git",
+  "maintainer": "Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fbe840335d7cdcf27e0b503705fdb01edacb9bdbf7a8373bc8385a9f4b60b52f",
+  "raw_entry": "Package: lua-event\nSource: lua-event (0.4.6-2)\nVersion: 0.4.6-2+b1\nInstalled-Size: 192\nMaintainer: Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: lua5.1-event, lua5.2-event, lua5.3-event, lua5.4-event\nDepends: lua-socket, libc6 (>= 2.4), libevent-2.1-7 (>= 2.1.8-stable)\nDescription: asynchronous event notification library for Lua\nMulti-Arch: same\nHomepage: https://github.com/harningt/luaevent.git\nDescription-md5: 2a5ed780197eb4b24b8d67b50492af87\nLua-Versions: 5.1 5.2 5.3 5.4\nSection: interpreters\nPriority: optional\nFilename: pool/main/l/lua-event/lua-event_0.4.6-2+b1_amd64.deb\nSize: 20220\nMD5sum: 7879b150baa2c78ffb6af95e03f48cd9\nSHA256: fbe840335d7cdcf27e0b503705fdb01edacb9bdbf7a8373bc8385a9f4b60b52f"
+}

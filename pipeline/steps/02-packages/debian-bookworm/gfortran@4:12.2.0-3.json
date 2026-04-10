@@ -1,0 +1,8 @@
+{
+  "package_id": "gfortran@4:12.2.0-3",
+  "homepage": null,
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "34e6f873a0bbbf917a18f4a9800166c2ed40216e4688e94f7c3dd1886a230881",
+  "raw_entry": "Package: gfortran\nSource: gcc-defaults (1.203)\nVersion: 4:12.2.0-3\nInstalled-Size: 16\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nProvides: fortran-compiler, gfortran-mod-15\nDepends: cpp (= 4:12.2.0-3), gcc (= 4:12.2.0-3), gfortran-12 (>= 12.2.0-1~)\nSuggests: gfortran-multilib, gfortran-doc\nDescription: GNU Fortran 95 compiler\nDescription-md5: 19814cb032299ba2188b0196ece62ba3\nTag: devel::compiler, devel::lang:fortran, role::dummy, role::program,\n suite::gnu\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-defaults/gfortran_12.2.0-3_amd64.deb\nSize: 1428\nMD5sum: f3597f92dcb5c7f79d6e6c61f554d623\nSHA256: 34e6f873a0bbbf917a18f4a9800166c2ed40216e4688e94f7c3dd1886a230881"
+}

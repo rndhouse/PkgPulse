@@ -1,0 +1,8 @@
+{
+  "package_id": "pdns-backend-remote@4.7.3-2",
+  "homepage": "https://www.powerdns.com/",
+  "maintainer": "pdns packagers <pdns@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9c8512518ed7b6a8c7fdbe1bd4c36bab7f5064a0c98fe8d45bc0f8ad98b2dd51",
+  "raw_entry": "Package: pdns-backend-remote\nSource: pdns\nVersion: 4.7.3-2\nInstalled-Size: 500\nMaintainer: pdns packagers <pdns@packages.debian.org>\nArchitecture: amd64\nProvides: pdns-backend\nDepends: pdns-server (= 4.7.3-2), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)\nDescription: remote backend for PowerDNS\nHomepage: https://www.powerdns.com/\nDescription-md5: 2f76a0e5c0b0f37a802e55878594d3af\nSection: net\nPriority: optional\nFilename: pool/main/p/pdns/pdns-backend-remote_4.7.3-2_amd64.deb\nSize: 158632\nMD5sum: 30901c1640ed96a0252cea113a2a9031\nSHA256: 9c8512518ed7b6a8c7fdbe1bd4c36bab7f5064a0c98fe8d45bc0f8ad98b2dd51"
+}

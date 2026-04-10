@@ -1,0 +1,8 @@
+{
+  "package_id": "javahelper@0.78",
+  "homepage": null,
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1e4a6c7b66a2fa61422eaf21d84c3bde67ed7e809ecda302e757cf07ebbf4f90",
+  "raw_entry": "Package: javahelper\nSource: javatools\nVersion: 0.78\nInstalled-Size: 240\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nProvides: dh-sequence-javahelper\nDepends: bsdextrautils | bsdmainutils, dctrl-tools, debhelper-compat (= 13), devscripts, dpkg-dev, libarchive-zip-perl (>= 1.30-6~), perl:any\nDescription: Helper scripts for packaging Java programs\nDescription-md5: d45b9daf1c52a4839fc72a1c8d80017d\nTag: devel::buildtools, devel::lang:java, devel::packaging,\n implemented-in::shell, interface::commandline, role::program,\n scope::utility\nSection: java\nPriority: optional\nFilename: pool/main/j/javatools/javahelper_0.78_all.deb\nSize: 97176\nMD5sum: b5f2f476ca48f330694af8882bc2c24e\nSHA256: 1e4a6c7b66a2fa61422eaf21d84c3bde67ed7e809ecda302e757cf07ebbf4f90"
+}

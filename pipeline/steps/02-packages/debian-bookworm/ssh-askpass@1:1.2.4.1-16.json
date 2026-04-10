@@ -1,0 +1,8 @@
+{
+  "package_id": "ssh-askpass@1:1.2.4.1-16",
+  "homepage": "https://web.archive.org/web/20131006102910/http://jmknoble.net/software/x11-ssh-askpass/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9911d8cc5ce648ca520248c17adb5a6c08a839801887a78a078bda82786d0da7",
+  "raw_entry": "Package: ssh-askpass\nVersion: 1:1.2.4.1-16\nInstalled-Size: 102\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libx11-6, libxt6\nDescription: under X, asks user for a passphrase for ssh-add\nHomepage: https://web.archive.org/web/20131006102910/http://jmknoble.net/software/x11-ssh-askpass/\nDescription-md5: 0f7d04698b8e69e5e3bf3b696cea64e5\nTag: implemented-in::c, interface::graphical, interface::x11, protocol::ssh,\n role::program, scope::utility, security::authentication,\n uitoolkit::xlib, use::login, x11::application\nSection: net\nPriority: optional\nFilename: pool/main/s/ssh-askpass/ssh-askpass_1.2.4.1-16_amd64.deb\nSize: 30756\nMD5sum: e40bced27112bf3a8ce5cf3cd575b76b\nSHA256: 9911d8cc5ce648ca520248c17adb5a6c08a839801887a78a078bda82786d0da7"
+}

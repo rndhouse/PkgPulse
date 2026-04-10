@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-pbcore@2.1.2+dfsg-5",
+  "homepage": "https://github.com/PacificBiosciences/pbcore",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "555853da134a1ea528518730462268a3cdd3fff58d18d7bee920975ae6e06c9b",
+  "raw_entry": "Package: python3-pbcore\nSource: python-pbcore\nVersion: 2.1.2+dfsg-5\nInstalled-Size: 3665\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nReplaces: python-pbcore\nProvides: python-pbcore\nDepends: python3-biopython (>= 1.74), python3-numpy, python3-pysam, python3:any, python3-pkg-resources\nRecommends: python3-h5py\nSuggests: python-pbcore-doc (= 2.1.2+dfsg-5)\nBreaks: python-pbcore (<= 1.7)\nDescription: Python 3 library for processing PacBio data files\nHomepage: https://github.com/PacificBiosciences/pbcore\nDescription-md5: 6ba5e8d51dabd199abaca71d5fb93f51\nSection: python\nPriority: optional\nFilename: pool/main/p/python-pbcore/python3-pbcore_2.1.2+dfsg-5_all.deb\nSize: 2830468\nMD5sum: cb01ed425234ed6218d78d09f286fcb1\nSHA256: 555853da134a1ea528518730462268a3cdd3fff58d18d7bee920975ae6e06c9b"
+}

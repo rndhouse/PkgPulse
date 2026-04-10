@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-timer23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/api/rte__timer_8h.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5305d5b6d9440b9b54d5f362449e6ece3e275b70fc892468d8dcaee0e33e8afa",
+  "raw_entry": "Package: librte-timer23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 44\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-timer runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/api/rte__timer_8h.html\nDescription-md5: fe14de18c22808f7dd94937bda4ab506\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-timer23_22.11.11-0+deb12u1_amd64.deb\nSize: 17724\nMD5sum: 009fb92f7ba7f11589623549d3b5f075\nSHA256: 5305d5b6d9440b9b54d5f362449e6ece3e275b70fc892468d8dcaee0e33e8afa"
+}

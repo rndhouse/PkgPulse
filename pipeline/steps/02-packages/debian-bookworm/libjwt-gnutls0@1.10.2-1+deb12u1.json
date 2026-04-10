@@ -1,0 +1,8 @@
+{
+  "package_id": "libjwt-gnutls0@1.10.2-1+deb12u1",
+  "homepage": "https://github.com/benmcollins/libjwt",
+  "maintainer": "Debian IoT Maintainers <debian-iot-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2e3372348896ee18712b55fa45c3346270079450b4ad6652e3b3286cf72dce63",
+  "raw_entry": "Package: libjwt-gnutls0\nSource: libjwt\nVersion: 1.10.2-1+deb12u1\nInstalled-Size: 51\nMaintainer: Debian IoT Maintainers <debian-iot-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libb64-0d (>= 1.2), libc6 (>= 2.14), libgnutls30 (>= 3.7.3), libjansson4 (>= 2.14)\nConflicts: libjwt0\nDescription: C library to handle JWT (JSON Web Token) - GnuTLS flavour\nMulti-Arch: same\nHomepage: https://github.com/benmcollins/libjwt\nDescription-md5: d6cd67187a17940924ce09f0735bd07d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libj/libjwt/libjwt-gnutls0_1.10.2-1+deb12u1_amd64.deb\nSize: 12840\nMD5sum: c8b917fdb58819da172b1cd63432dae2\nSHA256: 2e3372348896ee18712b55fa45c3346270079450b4ad6652e3b3286cf72dce63"
+}

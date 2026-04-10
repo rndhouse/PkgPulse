@@ -1,0 +1,8 @@
+{
+  "package_id": "startpar@0.65-1+b1",
+  "homepage": "https://savannah.nongnu.org/projects/sysvinit",
+  "maintainer": "Debian sysvinit maintainers <debian-init-diversity@chiark.greenend.org.uk>",
+  "original_maintainer": null,
+  "sha256": "45d85bb64e31f536540f706fd6b444aff039117742486f0031185827a46085b2",
+  "raw_entry": "Package: startpar\nSource: startpar (0.65-1)\nVersion: 0.65-1+b1\nInstalled-Size: 63\nMaintainer: Debian sysvinit maintainers <debian-init-diversity@chiark.greenend.org.uk>\nArchitecture: amd64\nReplaces: sysvinit-utils (<< 2.88dsf-52)\nDepends: libc6 (>= 2.34)\nSuggests: insserv, sysv-rc\nBreaks: sysvinit-utils (<< 2.88dsf-52)\nDescription: run processes in parallel and multiplex their output\nMulti-Arch: foreign\nHomepage: https://savannah.nongnu.org/projects/sysvinit\nDescription-md5: 0c9124f682949681b7de1f6421c0bfe1\nSection: admin\nPriority: optional\nFilename: pool/main/s/startpar/startpar_0.65-1+b1_amd64.deb\nSize: 24308\nMD5sum: 0216d678cadcdca2938a24d2494c7574\nSHA256: 45d85bb64e31f536540f706fd6b444aff039117742486f0031185827a46085b2"
+}

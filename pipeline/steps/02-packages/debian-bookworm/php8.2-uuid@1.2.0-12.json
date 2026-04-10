@@ -1,0 +1,8 @@
+{
+  "package_id": "php8.2-uuid@1.2.0-12",
+  "homepage": "https://pecl.php.net/package/uuid",
+  "maintainer": "Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9a56a57d197eb4b0decbac647c2e69864ae404627840ab6751a0d549184add72",
+  "raw_entry": "Package: php8.2-uuid\nSource: php-uuid\nVersion: 1.2.0-12\nInstalled-Size: 46\nMaintainer: Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>\nArchitecture: amd64\nReplaces: php-uuid (<< 1.2.0-12~)\nProvides: php-uuid\nDepends: ucf, php8.2-common, phpapi-20220829, libc6 (>= 2.4), libuuid1 (>= 2.31.1)\nPre-Depends: php-common (>= 2:69~)\nBreaks: php-uuid (<< 1.2.0-12~)\nDescription: PHP UUID extension\nHomepage: https://pecl.php.net/package/uuid\nDescription-md5: ff7f565225f60f10e8abbb382116bdff\nSection: php\nPriority: optional\nFilename: pool/main/p/php-uuid/php8.2-uuid_1.2.0-12_amd64.deb\nSize: 8136\nMD5sum: 377e5e8109de6b2f0a2416723e878bf2\nSHA256: 9a56a57d197eb4b0decbac647c2e69864ae404627840ab6751a0d549184add72"
+}

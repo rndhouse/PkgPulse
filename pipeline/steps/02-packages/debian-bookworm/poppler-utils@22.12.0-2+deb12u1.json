@@ -1,0 +1,8 @@
+{
+  "package_id": "poppler-utils@22.12.0-2+deb12u1",
+  "homepage": "https://poppler.freedesktop.org/",
+  "maintainer": "Debian freedesktop.org maintainers <pkg-freedesktop-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bc483fc19bfde8cdf7c0f8f2b0b3c3bf9d87fa5913cf96f92010449dc08ee60d",
+  "raw_entry": "Package: poppler-utils\nSource: poppler\nVersion: 22.12.0-2+deb12u1\nInstalled-Size: 716\nMaintainer: Debian freedesktop.org maintainers <pkg-freedesktop-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: pdftohtml, xpdf-reader, xpdf-utils (<< 3.02-2~)\nProvides: pdftohtml, xpdf-utils\nDepends: libpoppler126 (= 22.12.0-2+deb12u1), libc6 (>= 2.34), libcairo2 (>= 1.12.0), libfreetype6 (>= 2.2.1), liblcms2-2 (>= 2.2+git20110628), libstdc++6 (>= 11)\nConflicts: pdftohtml\nBreaks: xpdf-utils (<< 3.02-2~)\nDescription: PDF utilities (based on Poppler)\nMulti-Arch: foreign\nHomepage: https://poppler.freedesktop.org/\nDescription-md5: c82ab1c01fb88c7aab560b4a6154c69f\nTag: implemented-in::c++, interface::commandline, role::program,\n scope::utility, use::converting, use::filtering,\n works-with-format::pdf, works-with-format::xml, works-with::text\nSection: utils\nPriority: optional\nFilename: pool/main/p/poppler/poppler-utils_22.12.0-2+deb12u1_amd64.deb\nSize: 191468\nMD5sum: eebc46934f171631811a9bfa3aff71df\nSHA256: bc483fc19bfde8cdf7c0f8f2b0b3c3bf9d87fa5913cf96f92010449dc08ee60d"
+}

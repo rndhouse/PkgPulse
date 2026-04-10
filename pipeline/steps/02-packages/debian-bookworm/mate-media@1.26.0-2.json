@@ -1,0 +1,8 @@
+{
+  "package_id": "mate-media@1.26.0-2",
+  "homepage": "http://www.mate-desktop.org/",
+  "maintainer": "Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1bdab509076e883f9794fedd2a3291b713020fa4cdda9cbc8d456b10bd01be29",
+  "raw_entry": "Package: mate-media\nVersion: 1.26.0-2\nInstalled-Size: 316\nMaintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>\nArchitecture: amd64\nReplaces: mate-media-gstreamer (<< 1.9.0), mate-media-pulse (<< 1.9.0)\nDepends: mate-desktop-common (>= 1.18), mate-media-common (= 1.26.0-2), libatk1.0-0 (>= 1.12.4), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libcanberra-gtk3-0 (>= 0.25), libcanberra0 (>= 0.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.39.4), libgtk-3-0 (>= 3.21.4), libmate-desktop-2-17 (>= 1.18), libmate-panel-applet-4-1 (>= 1.22), libmatemixer0 (>= 1.18), libpango-1.0-0 (>= 1.14.0), libxml2 (>= 2.7.4)\nRecommends: alsa-utils, sound-theme-freedesktop\nBreaks: mate-media-gstreamer (<< 1.9.0), mate-media-pulse (<< 1.9.0)\nDescription: MATE media utilities\nHomepage: http://www.mate-desktop.org/\nDescription-md5: 641725f9be913faed723c6131926ab87\nTag: uitoolkit::gtk\nSection: x11\nPriority: optional\nFilename: pool/main/m/mate-media/mate-media_1.26.0-2_amd64.deb\nSize: 73944\nMD5sum: 931ee9987ead3408810f6e15c66d2eb6\nSHA256: 1bdab509076e883f9794fedd2a3291b713020fa4cdda9cbc8d456b10bd01be29"
+}

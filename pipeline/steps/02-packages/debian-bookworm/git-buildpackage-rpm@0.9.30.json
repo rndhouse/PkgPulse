@@ -1,0 +1,8 @@
+{
+  "package_id": "git-buildpackage-rpm@0.9.30",
+  "homepage": "https://honk.sigxcpu.org/piki/projects/git-buildpackage/",
+  "maintainer": "Guido Günther <agx@sigxcpu.org>",
+  "original_maintainer": null,
+  "sha256": "d55c8841b5f3ae017d3b8155bb3333087f752008eaa299e5dd26c1e635ac1934",
+  "raw_entry": "Package: git-buildpackage-rpm\nSource: git-buildpackage\nVersion: 0.9.30\nInstalled-Size: 207\nMaintainer: Guido Günther <agx@sigxcpu.org>\nArchitecture: all\nDepends: python3:any (>= 3.7~), cpio, git-buildpackage (= 0.9.30), python3-rpm (>= 4.16.1), rpm (>= 4.16.1)\nRecommends: pristine-tar (>= 0.5)\nSuggests: python3-notify, unzip, zipmerge, mock\nDescription: Suite to help with RPM packages in Git repositories\nHomepage: https://honk.sigxcpu.org/piki/projects/git-buildpackage/\nDescription-md5: d618510ca8888f32507ce48f1d881128\nSection: vcs\nPriority: optional\nFilename: pool/main/g/git-buildpackage/git-buildpackage-rpm_0.9.30_all.deb\nSize: 57964\nMD5sum: a43842b6c3fca98703179185e2fa08ce\nSHA256: d55c8841b5f3ae017d3b8155bb3333087f752008eaa299e5dd26c1e635ac1934"
+}

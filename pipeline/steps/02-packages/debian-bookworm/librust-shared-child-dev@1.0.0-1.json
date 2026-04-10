@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-shared-child-dev@1.0.0-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "f7d04d537ae6837e0a9a085490f8700a81c76809a65976e8575151692e20fb40",
+  "raw_entry": "Package: librust-shared-child-dev\nSource: rust-shared-child\nVersion: 1.0.0-1\nInstalled-Size: 58\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-shared-child+default-dev (= 1.0.0-1), librust-shared-child-1+default-dev (= 1.0.0-1), librust-shared-child-1-dev (= 1.0.0-1), librust-shared-child-1.0+default-dev (= 1.0.0-1), librust-shared-child-1.0-dev (= 1.0.0-1), librust-shared-child-1.0.0+default-dev (= 1.0.0-1), librust-shared-child-1.0.0-dev (= 1.0.0-1)\nDepends: librust-libc-0.2+default-dev (>= 0.2.42-~~), librust-winapi-0.3+default-dev (>= 0.3.5-~~), librust-winapi-0.3+synchapi-dev (>= 0.3.5-~~), librust-winapi-0.3+winbase-dev (>= 0.3.5-~~), librust-winapi-0.3+winerror-dev (>= 0.3.5-~~), librust-winapi-0.3+winnt-dev (>= 0.3.5-~~)\nDescription: Using child processes from multiple threads - Rust source code\nMulti-Arch: same\nDescription-md5: 7733354de27231c5e701e820b7026662\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-shared-child/librust-shared-child-dev_1.0.0-1_amd64.deb\nSize: 10944\nMD5sum: 1634e181d3e488a6ee1308f9d9f68afd\nSHA256: f7d04d537ae6837e0a9a085490f8700a81c76809a65976e8575151692e20fb40"
+}

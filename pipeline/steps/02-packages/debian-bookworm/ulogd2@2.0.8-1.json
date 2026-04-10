@@ -1,0 +1,8 @@
+{
+  "package_id": "ulogd2@2.0.8-1",
+  "homepage": "https://www.netfilter.org/projects/ulogd/",
+  "maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dddc784643242314eb1004a56caf1a16424c68c19251c66f979b170d28ae2d9a",
+  "raw_entry": "Package: ulogd2\nVersion: 2.0.8-1\nInstalled-Size: 598\nMaintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: adduser, lsb-base, libc6 (>= 2.34), libmnl0 (>= 1.0.3-4~), libnetfilter-acct1 (>= 1.0.3), libnetfilter-conntrack3 (>= 1.0.2), libnetfilter-log1 (>= 1.0.0), libnfnetlink0 (>= 1.0.2)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: ulogd2-dbi, ulogd2-json, ulogd2-mysql, ulogd2-pcap, ulogd2-pgsql, ulogd2-sqlite3\nDescription: Netfilter Userspace Logging Daemon\nHomepage: https://www.netfilter.org/projects/ulogd/\nDescription-md5: bdc041f49e8efc4d394fc331d603e5bc\nSection: net\nPriority: optional\nFilename: pool/main/u/ulogd2/ulogd2_2.0.8-1_amd64.deb\nSize: 110248\nMD5sum: 6dba0fe35c0b293a4a712e305f6bf8eb\nSHA256: dddc784643242314eb1004a56caf1a16424c68c19251c66f979b170d28ae2d9a"
+}

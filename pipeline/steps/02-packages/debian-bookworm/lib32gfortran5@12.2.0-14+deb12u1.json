@@ -1,0 +1,8 @@
+{
+  "package_id": "lib32gfortran5@12.2.0-14+deb12u1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "243b3d62ecf660b90d42f1fb2994a4825d89f63454e1809c0f25169501da1e3d",
+  "raw_entry": "Package: lib32gfortran5\nSource: gcc-12\nVersion: 12.2.0-14+deb12u1\nInstalled-Size: 2809\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-12-base (= 12.2.0-14+deb12u1), lib32gcc-s1 (>= 4.4), lib32quadmath0 (>= 4.6), libc6-i386 (>= 2.34)\nConflicts: libc6-i386 (<< 2.9-22)\nDescription: Runtime library for GNU Fortran applications (32bit)\nHomepage: http://gcc.gnu.org/\nDescription-md5: 6b1141cbf03c78b07b329d00c2e7823f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gcc-12/lib32gfortran5_12.2.0-14+deb12u1_amd64.deb\nSize: 697972\nMD5sum: 6101f5f1c0facfd8a4ca2eb7000a04cd\nSHA256: 243b3d62ecf660b90d42f1fb2994a4825d89f63454e1809c0f25169501da1e3d"
+}

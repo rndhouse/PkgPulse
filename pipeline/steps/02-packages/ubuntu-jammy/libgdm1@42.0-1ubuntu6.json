@@ -1,0 +1,8 @@
+{
+  "package_id": "libgdm1@42.0-1ubuntu6",
+  "homepage": "https://wiki.gnome.org/Projects/GDM/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "sha256": "5b89009b381e2a90129a00b786cad0d11b7ed0bc52aa640ed57d50848822608e",
+  "raw_entry": "Package: libgdm1\nArchitecture: amd64\nVersion: 42.0-1ubuntu6\nPriority: optional\nSection: libs\nSource: gdm3\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 302\nDepends: dconf-gsettings-backend | gsettings-backend, libc6 (>= 2.34), libglib2.0-0 (>= 2.44.0), libsystemd0\nBreaks: gdm3 (<< 3.18.0-3~)\nReplaces: gdm3 (<< 3.18.0-3~)\nFilename: pool/main/g/gdm3/libgdm1_42.0-1ubuntu6_amd64.deb\nSize: 62514\nMD5sum: 396d0327330b82a9d998d4ced23f1a4c\nSHA1: eec1617de953f591d4710ea45f88be5e45d6c106\nSHA256: 5b89009b381e2a90129a00b786cad0d11b7ed0bc52aa640ed57d50848822608e\nSHA512: 2b617876ad407063a8b3c6a1f5c55b9dd82b113bd0ea21f86f917a1bb8ec52782b537c385dfb1ab3dc9aee2910db441ef13992028a63bb5e3d757aae4c9884f5\nHomepage: https://wiki.gnome.org/Projects/GDM/\nDescription: GNOME Display Manager (shared library)\nTask: ubuntu-desktop-minimal, ubuntu-desktop\nDescription-md5: fbcf9de06b83ab57fb37bde788d9034b"
+}

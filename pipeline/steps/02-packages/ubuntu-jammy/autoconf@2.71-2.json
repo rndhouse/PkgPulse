@@ -1,0 +1,8 @@
+{
+  "package_id": "autoconf@2.71-2",
+  "homepage": "https://www.gnu.org/software/autoconf/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "sha256": "96b528889794c4134015a63c75050f93d8aecdf5e3f2a20993c1433f4c61b80e",
+  "raw_entry": "Package: autoconf\nArchitecture: all\nVersion: 2.71-2\nMulti-Arch: foreign\nPriority: optional\nSection: devel\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian QA Group <packages@qa.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2032\nDepends: perl (>> 5.005), m4 (>= 1.4.13), debianutils (>= 1.8)\nRecommends: automake | automaken\nSuggests: autoconf-archive, gnu-standards, autoconf-doc, libtool, gettext\nBreaks: gettext (<< 0.10.39), pkg-config (<< 0.25-1.1)\nFilename: pool/main/a/autoconf/autoconf_2.71-2_all.deb\nSize: 337608\nMD5sum: a5c1029062b287f8df7b37dc43c9264f\nSHA1: f8eeb30ce97e0b41f14feb86bd0e02a600efcded\nSHA256: 96b528889794c4134015a63c75050f93d8aecdf5e3f2a20993c1433f4c61b80e\nSHA512: c450fb56789f533ac939beeaf19019aeaee417bc8de4b3234b0ac4a3575f114d803046f0475264d70a7b724727d2be4a4ce49023f120086b179ebf4e123018e7\nHomepage: https://www.gnu.org/software/autoconf/\nDescription: automatic configure script builder\nDescription-md5: 4336cf24a71f6337447f744a61a67166"
+}

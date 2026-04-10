@@ -1,0 +1,8 @@
+{
+  "package_id": "notmuch-mutt@0.37-1",
+  "homepage": "https://notmuchmail.org/",
+  "maintainer": "Carl Worth <cworth@debian.org>",
+  "original_maintainer": null,
+  "sha256": "32dac1ee923ce065bc76ddf4c87cff0c1f99f39a9b6f849bf04943ac3014bb1e",
+  "raw_entry": "Package: notmuch-mutt\nSource: notmuch\nVersion: 0.37-1\nInstalled-Size: 50\nMaintainer: Carl Worth <cworth@debian.org>\nArchitecture: all\nDepends: libmail-box-perl, libmailtools-perl, libstring-shellquote-perl, libterm-readline-gnu-perl, notmuch (>= 0.4), perl:any\nRecommends: mutt\nEnhances: mutt, notmuch\nDescription: thread-based email index, search and tagging (Mutt interface)\nHomepage: https://notmuchmail.org/\nDescription-md5: 30ffa3742dd63a55b0e05630cfb2f331\nSection: mail\nPriority: optional\nFilename: pool/main/n/notmuch/notmuch-mutt_0.37-1_all.deb\nSize: 26724\nMD5sum: bd6db3047156060281f25693a0b41645\nSHA256: 32dac1ee923ce065bc76ddf4c87cff0c1f99f39a9b6f849bf04943ac3014bb1e"
+}

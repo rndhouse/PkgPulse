@@ -1,0 +1,8 @@
+{
+  "package_id": "libibverbs1@39.0-1",
+  "homepage": "https://github.com/linux-rdma/rdma-core",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Benjamin Drung <benjamin.drung@ionos.com>",
+  "sha256": "4926967621a9be88934d012f3cf5a1cb52a1ea0a99fd13b0f0a6fe27891e35dc",
+  "raw_entry": "Package: libibverbs1\nArchitecture: amd64\nVersion: 39.0-1\nMulti-Arch: same\nPriority: extra\nSection: libs\nSource: rdma-core\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Benjamin Drung <benjamin.drung@ionos.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 198\nDepends: adduser, libc6 (>= 2.34), libnl-3-200 (>= 3.2.7), libnl-route-3-200 (>= 3.2.7)\nRecommends: ibverbs-providers\nBreaks: ibverbs-providers (<< 34~)\nFilename: pool/main/r/rdma-core/libibverbs1_39.0-1_amd64.deb\nSize: 69304\nMD5sum: 8a223d8853f7e9f583e91ef13d43a4f9\nSHA1: 0deba5ee89d2851283ec1f9afc26427b14bc53c5\nSHA256: 4926967621a9be88934d012f3cf5a1cb52a1ea0a99fd13b0f0a6fe27891e35dc\nSHA512: 1265f0a737762a150df5d68ea7b38b8f2018a0a8c9a8d6558700f77af5e5f95ae42dbd454e9d3c001344ddf38a7b9099e9e2510cfcb46efc2dd66b6b597970d3\nHomepage: https://github.com/linux-rdma/rdma-core\nDescription: Library for direct userspace use of RDMA (InfiniBand/iWARP)\nTask: samba-server, ubuntu-desktop-raspi, ubuntukylin-desktop\nDescription-md5: 8cdb9c883867c94335417ed5085d7667"
+}

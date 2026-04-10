@@ -1,0 +1,8 @@
+{
+  "package_id": "libcaf-mpich-3@2.10.1-1+b1",
+  "homepage": "https://www.opencoarrays.org/",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "badcddf813266592f15d6cf4452934e36e7bc25606eb83a03dc906124c65b82e",
+  "raw_entry": "Package: libcaf-mpich-3\nSource: open-coarrays (2.10.1-1)\nVersion: 2.10.1-1+b1\nInstalled-Size: 105\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nReplaces: libcoarrays0d (<< 1.8.10)\nDepends: libc6 (>= 2.14), libgfortran5 (>= 8), libmpich12 (>= 4.0.2-3+b1)\nBreaks: libcoarrays0d (<< 1.8.10)\nDescription: Co-Array Fortran libraries  (MPICH)\nMulti-Arch: same\nHomepage: https://www.opencoarrays.org/\nDescription-md5: 9d9412e935ae276ba04b111249f3e1db\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/open-coarrays/libcaf-mpich-3_2.10.1-1+b1_amd64.deb\nSize: 36768\nMD5sum: f24407c1e8ef8612cea520189034bdac\nSHA256: badcddf813266592f15d6cf4452934e36e7bc25606eb83a03dc906124c65b82e"
+}

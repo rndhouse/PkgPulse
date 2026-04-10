@@ -1,0 +1,8 @@
+{
+  "package_id": "ruby-semanage@3.4-1+b5",
+  "homepage": "https://selinuxproject.org",
+  "maintainer": "Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4487c0871a25e0739737cef99d67f710fc5fd0eb1231c148c8de751e11feef46",
+  "raw_entry": "Package: ruby-semanage\nSource: libsemanage (3.4-1)\nVersion: 3.4-1+b5\nInstalled-Size: 240\nMaintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: ruby | ruby-interpreter, libc6 (>= 2.14), libsemanage2 (>= 3.4), libruby3.1 (>= 3.1.2), libruby (>= 1:3.1~0), libruby (<< 1:3.2~)\nDescription: Ruby bindings to for SELinux policy management\nMulti-Arch: same\nHomepage: https://selinuxproject.org\nDescription-md5: 0573f123cd490210938f6da9efe52cb5\nSection: ruby\nPriority: optional\nFilename: pool/main/libs/libsemanage/ruby-semanage_3.4-1+b5_amd64.deb\nSize: 42444\nMD5sum: 573fc07fc76a43a2673044dfe8eecbd9\nSHA256: 4487c0871a25e0739737cef99d67f710fc5fd0eb1231c148c8de751e11feef46"
+}

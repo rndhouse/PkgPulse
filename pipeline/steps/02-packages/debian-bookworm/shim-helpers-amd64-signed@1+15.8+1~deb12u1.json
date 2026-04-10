@@ -1,0 +1,8 @@
+{
+  "package_id": "shim-helpers-amd64-signed@1+15.8+1~deb12u1",
+  "homepage": null,
+  "maintainer": "Debian EFI team <debian-efi@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "640b409cd0e50a470002fc700bdde0c9bfa9bac81d11a2694be53fad9c79b596",
+  "raw_entry": "Package: shim-helpers-amd64-signed\nVersion: 1+15.8+1~deb12u1\nInstalled-Size: 933\nMaintainer: Debian EFI team <debian-efi@lists.debian.org>\nArchitecture: amd64\nReplaces: shim (<< 15+1533136590.3beb971-3~), shim-signed (<< 1.29)\nDepends: shim-unsigned (>= 15.8-1~deb12u1)\nConflicts: shim (<< 15+1533136590.3beb971-3~)\nBreaks: shim-signed (<< 1.29)\nDescription: boot loader to chain-load signed boot loaders (signed by Debian)\nBuilt-Using: shim (= 15.8-1~deb12u1)\nDescription-md5: 3be5fdcae9944c70315b6b6afbd43ee1\nSection: admin\nPriority: optional\nFilename: pool/main/s/shim-helpers-amd64-signed/shim-helpers-amd64-signed_1+15.8+1~deb12u1_amd64.deb\nSize: 301228\nMD5sum: 7f7f45a064c255daa02bf086e9520fa3\nSHA256: 640b409cd0e50a470002fc700bdde0c9bfa9bac81d11a2694be53fad9c79b596"
+}

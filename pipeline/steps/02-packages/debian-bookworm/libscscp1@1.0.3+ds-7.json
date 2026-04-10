@@ -1,0 +1,8 @@
+{
+  "package_id": "libscscp1@1.0.3+ds-7",
+  "homepage": "https://www.imcce.fr/trip/scscp",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "63c5689d09e6c737cfc825ff6944f8440c8e468132d70b812500dc38a7944802",
+  "raw_entry": "Package: libscscp1\nSource: scscp-imcce\nVersion: 1.0.3+ds-7\nInstalled-Size: 210\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libscscp\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5), libxml2 (>= 2.7.4)\nSuggests: libscscp-doc\nConflicts: libscscp\nDescription: IMCCE SCSCP C Library -- library package\nMulti-Arch: same\nHomepage: https://www.imcce.fr/trip/scscp\nDescription-md5: 6be67b1336f96140f3ca1f59e8a0e441\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/scscp-imcce/libscscp1_1.0.3+ds-7_amd64.deb\nSize: 68364\nMD5sum: 56b5cb737083692e59bef83869b5ee74\nSHA256: 63c5689d09e6c737cfc825ff6944f8440c8e468132d70b812500dc38a7944802"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-netlink-sys+smol-socket-dev@0.8.3-3",
+  "homepage": "https://github.com/little-dude/netlink",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "af1d3a2124e5e21d61e07d7e434a38615017c0a01ac17f948281433efcdf2032",
+  "raw_entry": "Package: librust-netlink-sys+smol-socket-dev\nSource: rust-netlink-sys\nVersion: 0.8.3-3\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-netlink-sys-0+smol-socket-dev (= 0.8.3-3), librust-netlink-sys-0.8+smol-socket-dev (= 0.8.3-3), librust-netlink-sys-0.8.3+smol-socket-dev (= 0.8.3-3)\nDepends: librust-netlink-sys-dev (= 0.8.3-3), librust-netlink-sys+async-io-dev (= 0.8.3-3), librust-netlink-sys+futures-dev (= 0.8.3-3)\nDescription: Netlink sockets, with optional integration with tokio - feature \"smol_socket\"\nMulti-Arch: same\nHomepage: https://github.com/little-dude/netlink\nDescription-md5: 80c789e67954b3f337809318c52d743a\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-netlink-sys/librust-netlink-sys+smol-socket-dev_0.8.3-3_amd64.deb\nSize: 1236\nMD5sum: dc961ec95cbbdef38a0c2994e750552d\nSHA256: af1d3a2124e5e21d61e07d7e434a38615017c0a01ac17f948281433efcdf2032"
+}

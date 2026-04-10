@@ -1,0 +1,8 @@
+{
+  "package_id": "camlp4@4.13+1-1",
+  "homepage": "https://github.com/ocaml/camlp4",
+  "maintainer": "Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7c59f198e041c0a445257a380296781079f08b28b36c240afee6b45a43b367d8",
+  "raw_entry": "Package: camlp4\nVersion: 4.13+1-1\nInstalled-Size: 63211\nMaintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>\nArchitecture: amd64\nReplaces: camlp4-extra (<< 4.03)\nProvides: camlp4-extra\nDepends: libcamlp4-ocaml-dev, libc6 (>= 2.33), ocaml-base-4.13.1\nRecommends: ocaml-findlib\nBreaks: camlp4-extra (<< 4.03)\nDescription: Pre Processor Pretty Printer for OCaml\nHomepage: https://github.com/ocaml/camlp4\nDescription-md5: 9fce8d460519e96aaf18e6a0e29e1892\nTag: devel::code-generator, devel::lang:ocaml, devel::library,\n devel::prettyprint, implemented-in::ocaml, interface::commandline,\n role::devel-lib, role::program, scope::utility,\n works-with::software:source\nSection: ocaml\nPriority: optional\nFilename: pool/main/c/camlp4/camlp4_4.13+1-1_amd64.deb\nSize: 10697952\nMD5sum: a7a5cb4ef071d530e3449002857a397b\nSHA256: 7c59f198e041c0a445257a380296781079f08b28b36c240afee6b45a43b367d8"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "plzip@1.10-5",
+  "homepage": "http://www.nongnu.org/lzip/plzip.html",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "3c8d7c9ed29c8657f8513745a014bb45a6d22dc3ec4989f5f822e27bd164936e",
+  "raw_entry": "Package: plzip\nVersion: 1.10-5\nInstalled-Size: 135\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: amd64\nProvides: lzip-alternative, lzip-compressor, lzip-decompressor\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), liblz1 (>= 1.13), libstdc++6 (>= 11)\nDescription: parallel, lossless data compressor based on the LZMA algorithm\nHomepage: http://www.nongnu.org/lzip/plzip.html\nDescription-md5: bc16f07611c82daacf6c97af90186901\nTag: implemented-in::c++, role::program, use::compressing\nSection: utils\nPriority: optional\nFilename: pool/main/p/plzip/plzip_1.10-5_amd64.deb\nSize: 61916\nMD5sum: 3bbce22525d0c85221de11c7974e1614\nSHA256: 3c8d7c9ed29c8657f8513745a014bb45a6d22dc3ec4989f5f822e27bd164936e"
+}

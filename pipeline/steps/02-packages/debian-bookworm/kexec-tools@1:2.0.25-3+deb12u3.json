@@ -1,0 +1,8 @@
+{
+  "package_id": "kexec-tools@1:2.0.25-3+deb12u3",
+  "homepage": "https://git.kernel.org/pub/scm/utils/kernel/kexec/kexec-tools.git/",
+  "maintainer": "Khalid Aziz <khalid@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1d386c0ef89711fa87b39e377e431532769b527d3b5749f3fe2e01c06be64cbc",
+  "raw_entry": "Package: kexec-tools\nVersion: 1:2.0.25-3+deb12u3\nInstalled-Size: 288\nMaintainer: Khalid Aziz <khalid@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libxenmisc4.17 (>= 4.17.5+23-ga4e5191dc0), debconf (>= 0.5) | debconf-2.0, debconf\nDescription: tools to support fast kexec reboots\nHomepage: https://git.kernel.org/pub/scm/utils/kernel/kexec/kexec-tools.git/\nDescription-md5: 8d39a422632d6a4c4a9ed06e009b2673\nTag: admin::boot, implemented-in::c, interface::commandline, protocol::tftp,\n role::program, scope::utility\nSection: admin\nPriority: optional\nFilename: pool/main/k/kexec-tools/kexec-tools_2.0.25-3+deb12u3_amd64.deb\nSize: 85260\nMD5sum: 1587c64f79abfbebb2ba54e4126adbe3\nSHA256: 1d386c0ef89711fa87b39e377e431532769b527d3b5749f3fe2e01c06be64cbc"
+}

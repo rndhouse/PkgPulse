@@ -1,0 +1,8 @@
+{
+  "package_id": "libnginx-mod-stream-geoip2@1:3.4-3",
+  "homepage": "https://github.com/leev/ngx_http_geoip2_module",
+  "maintainer": "Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "4c0983c472295a131dba100472fe802585d02d4875b436ce2d05dbcefd39f546",
+  "raw_entry": "Package: libnginx-mod-stream-geoip2\nSource: libnginx-mod-http-geoip2\nVersion: 1:3.4-3\nInstalled-Size: 37\nMaintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: libnginx-mod-stream (<< 1.22.1.1~), libnginx-mod-stream (>= 1.22.1), nginx-abi-1.22.1-7, libc6 (>= 2.33), libmaxminddb0 (>= 1.0.2)\nRecommends: nginx\nDescription: GeoIP2 Stream module for Nginx\nMulti-Arch: foreign\nHomepage: https://github.com/leev/ngx_http_geoip2_module\nDescription-md5: ecbf7da9aa5b20a93ef8d10c9567853f\nSection: httpd\nPriority: optional\nFilename: pool/main/libn/libnginx-mod-http-geoip2/libnginx-mod-stream-geoip2_3.4-3_amd64.deb\nSize: 8344\nMD5sum: 4fd0a14cf4751f4b394d90c80c7ca755\nSHA256: 4c0983c472295a131dba100472fe802585d02d4875b436ce2d05dbcefd39f546"
+}

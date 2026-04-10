@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-cmake-dev@0.1.45-1",
+  "homepage": "https://github.com/alexcrichton/cmake-rs",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "3f1af0dcf7c5de77562ec16aecab0df5a48223ee2b355cfaa8d6d7a810d42fc6",
+  "raw_entry": "Package: librust-cmake-dev\nSource: rust-cmake\nVersion: 0.1.45-1\nInstalled-Size: 68\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-cmake+default-dev (= 0.1.45-1), librust-cmake-0+default-dev (= 0.1.45-1), librust-cmake-0-dev (= 0.1.45-1), librust-cmake-0.1+default-dev (= 0.1.45-1), librust-cmake-0.1-dev (= 0.1.45-1), librust-cmake-0.1.45+default-dev (= 0.1.45-1), librust-cmake-0.1.45-dev (= 0.1.45-1)\nDepends: librust-cc-1+default-dev (>= 1.0.41-~~), cmake\nDescription: Build dependency for running `cmake` to build a native library - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/alexcrichton/cmake-rs\nDescription-md5: edc0df8dc54142c5bc95b301cc4b3024\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-cmake/librust-cmake-dev_0.1.45-1_amd64.deb\nSize: 15748\nMD5sum: 019e4f220114c67812bc6438ea049ecb\nSHA256: 3f1af0dcf7c5de77562ec16aecab0df5a48223ee2b355cfaa8d6d7a810d42fc6"
+}

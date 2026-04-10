@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-apt@2.3.0ubuntu2",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "APT Development Team <deity@lists.debian.org>",
+  "sha256": "df98aa60309f086f0bfb20a69cb50bf541827c602c0bcbed477aebe93d45d934",
+  "raw_entry": "Package: python3-apt\nArchitecture: amd64\nVersion: 2.3.0ubuntu2\nMulti-Arch: allowed\nPriority: important\nSection: python\nSource: python-apt\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: APT Development Team <deity@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 705\nProvides: python3.10-apt\nDepends: python3 (<< 3.11), python3 (>= 3.10~), python3:any, libapt-pkg6.0 (>= 1.9.11~), libc6 (>= 2.33), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), python-apt-common, distro-info-data\nRecommends: lsb-release, iso-codes\nSuggests: python3-apt-dbg, python-apt-doc, apt\nBreaks: apt-xapian-index (<< 0.51~), kthresher (<= 1.4.0-1), python-apt (<< 0.7.98+nmu1)\nReplaces: python-apt (<< 0.7.98+nmu1)\nFilename: pool/main/p/python-apt/python3-apt_2.3.0ubuntu2_amd64.deb\nSize: 164544\nMD5sum: 0ebed06e42448b40c70bc8da8d4846a8\nSHA1: 11971065cfe5f5d6582ad7f3f5804eb0760db9b6\nSHA256: df98aa60309f086f0bfb20a69cb50bf541827c602c0bcbed477aebe93d45d934\nSHA512: 7efaa3c2400db7a85ef56b4c09da16287d778b5ddff345daca5652db5ca6432694b91204ae019c943ed0652902c26037330645fe1a5f4494cd03c18313c6246e\nDescription: Python 3 interface to libapt-pkg\nTask: minimal, server-minimal\nDescription-md5: 4e7bf010b1b89e36309ea2f4b7005936"
+}

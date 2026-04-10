@@ -1,0 +1,8 @@
+{
+  "package_id": "solid-pop3d@0.15-31",
+  "homepage": null,
+  "maintainer": "Robert Luberda <robert@debian.org>",
+  "original_maintainer": null,
+  "sha256": "af8675e4b3ca612d7cb621517b56d36a221c47b9ede209907e2769b751f431c6",
+  "raw_entry": "Package: solid-pop3d\nVersion: 0.15-31\nInstalled-Size: 173\nMaintainer: Robert Luberda <robert@debian.org>\nArchitecture: amd64\nProvides: pop3-server\nDepends: adduser, libpam-runtime, lsb-base, netbase, update-inetd, debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.14), liblockfile1 (>= 1.0), libpam0g (>= 0.99.7.1)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: default-mta | mail-transport-agent\nSuggests: openbsd-inetd | inet-superserver\nConflicts: pop3-server\nDescription: POP3 server supporting Maildir, PAM, vhosting\nDescription-md5: 3ce24da25b18d93f7c7eb2d5b4a7ddc6\nTag: implemented-in::c, interface::daemon, mail::pop, network::server,\n protocol::pop3, role::program, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/s/solid-pop3d/solid-pop3d_0.15-31_amd64.deb\nSize: 62164\nMD5sum: f53955fe9787d475af98b272b0061d32\nSHA256: af8675e4b3ca612d7cb621517b56d36a221c47b9ede209907e2769b751f431c6"
+}

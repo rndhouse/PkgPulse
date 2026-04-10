@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-pyarmnn@20.08-12",
+  "homepage": null,
+  "maintainer": "Francis Murtagh <francis.murtagh@arm.com>",
+  "original_maintainer": null,
+  "sha256": "559fc7fc8adbfb4482ea5d68eea8eb86e6f1de8d21cba273e7a052fcd1fcc880",
+  "raw_entry": "Package: python3-pyarmnn\nSource: armnn\nVersion: 20.08-12\nInstalled-Size: 1902\nMaintainer: Francis Murtagh <francis.murtagh@arm.com>\nArchitecture: amd64\nDepends: libarmnn22 (= 20.08-12), libarmnntfliteparser22 (= 20.08-12), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libstdc++6 (>= 11), python3 (<< 3.12), python3 (>= 3.11~), python3-numpy, python3:any\nRecommends: libarmnn-cpuref-backend22\nDescription: PyArmNN is a python extension for the Armnn SDK\nDescription-md5: e21445e8ef70df8ec8d5ee4a54acf089\nSection: devel\nPriority: optional\nFilename: pool/main/a/armnn/python3-pyarmnn_20.08-12_amd64.deb\nSize: 317712\nMD5sum: 8021eb00f00ec90d34ab8b75d424c294\nSHA256: 559fc7fc8adbfb4482ea5d68eea8eb86e6f1de8d21cba273e7a052fcd1fcc880"
+}

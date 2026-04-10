@@ -1,0 +1,8 @@
+{
+  "package_id": "xpdf@3.04+git20220601-1+b2",
+  "homepage": "https://offog.org/code/xpopple/",
+  "maintainer": "Florian Schlichting <fsfs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "769fbf272ce6ac4e144cdf1cd9d5471284b43b670d74133fcb0fb6d84c25e247",
+  "raw_entry": "Package: xpdf\nSource: xpdf (3.04+git20220601-1)\nVersion: 3.04+git20220601-1+b2\nInstalled-Size: 363\nMaintainer: Florian Schlichting <fsfs@debian.org>\nArchitecture: amd64\nProvides: pdf-viewer\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpaper1, libpoppler126 (>= 22.12.0), libstdc++6 (>= 11), libx11-6, libxm4 (>= 2.3.4), libxt6\nRecommends: poppler-utils, poppler-data, gsfonts-x11, cups-bsd, sensible-utils\nDescription: Motif-based PDF reader using the Poppler library\nHomepage: https://offog.org/code/xpopple/\nDescription-md5: 5c80fd99d8c6334a41113f229074b7f5\nTag: implemented-in::c++, interface::graphical, interface::x11,\n role::program, scope::application, uitoolkit::motif, use::viewing,\n works-with-format::pdf, works-with::text, x11::application\nSection: text\nPriority: optional\nFilename: pool/main/x/xpdf/xpdf_3.04+git20220601-1+b2_amd64.deb\nSize: 121624\nMD5sum: a61e0fe673798c4aae170cb8a1dc50dc\nSHA256: 769fbf272ce6ac4e144cdf1cd9d5471284b43b670d74133fcb0fb6d84c25e247"
+}

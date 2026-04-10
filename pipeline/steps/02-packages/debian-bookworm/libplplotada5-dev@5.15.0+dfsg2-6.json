@@ -1,0 +1,8 @@
+{
+  "package_id": "libplplotada5-dev@5.15.0+dfsg2-6",
+  "homepage": "http://www.plplot.org",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6e706aafac978d50cde0f232124cf608edf18043f7002426d2afe04ca4675837",
+  "raw_entry": "Package: libplplotada5-dev\nSource: plplot\nVersion: 5.15.0+dfsg2-6\nInstalled-Size: 1542\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libplplotada3-dev (<< 5.15.0+dfsg-26)\nDepends: gnat (<< 13), gnat (>= 12), libplplotada4.1 (= 5.15.0+dfsg2-6), libfreetype6-dev, libltdl-dev, libplplot17 (= 5.15.0+dfsg2-6), libqhull-dev, libqsastime-dev\nRecommends: libplplot-dev\nSuggests: plplot-doc, plplot-examples\nBreaks: libplplotada3-dev (<< 5.15.0+dfsg-26)\nDescription: Ada support for PLplot, a plotting library (development files)\nHomepage: http://www.plplot.org\nDescription-md5: 6882c31d542533f2ffc9e45ece5bbe72\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/plplot/libplplotada5-dev_5.15.0+dfsg2-6_amd64.deb\nSize: 211500\nMD5sum: 483b0751ab85f129ca10c60462b6ec11\nSHA256: 6e706aafac978d50cde0f232124cf608edf18043f7002426d2afe04ca4675837"
+}

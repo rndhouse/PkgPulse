@@ -1,0 +1,8 @@
+{
+  "package_id": "libtk8.6@8.6.12-1build1",
+  "homepage": "http://www.tcl.tk/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Tcl/Tk Packagers <pkg-tcltk-devel@lists.alioth.debian.org>",
+  "sha256": "fd394fe34bce405d66079518f122917e434dc269315ed4125dc982d31a03684d",
+  "raw_entry": "Package: libtk8.6\nArchitecture: amd64\nVersion: 8.6.12-1build1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: tk8.6\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Tcl/Tk Packagers <pkg-tcltk-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2367\nProvides: libtk\nDepends: libtcl8.6 (>= 8.6.0-2), libc6 (>= 2.35), libfontconfig1 (>= 2.12.6), libx11-6, libxft2 (>> 2.1.1), libxss1\nSuggests: tk8.6\nConflicts: libtk-img (<< 1.2.5), tk40 (<= 4.0p3-2), tk8.6 (<< 8.6.0-2)\nReplaces: tk8.6 (<< 8.6.0-2)\nFilename: pool/main/t/tk8.6/libtk8.6_8.6.12-1build1_amd64.deb\nSize: 783834\nMD5sum: 0b77eaf674cddbcf4be3ae5daf33a5da\nSHA1: e915a51f975e2c9f9f06105500dd346f939edc73\nSHA256: fd394fe34bce405d66079518f122917e434dc269315ed4125dc982d31a03684d\nSHA512: ab375b502a641ee170f940fd8775aa0fc1033f5c499886bcc8d9fb06b3bf5da2cd53cc8de6b96abec898215b8de70ec741c2bfad3ae9af4a94d4647988efc064\nHomepage: http://www.tcl.tk/\nDescription: Tk toolkit for Tcl and X11 v8.6 - run-time files\nTask: ubuntustudio-desktop\nDescription-md5: 01d90661559e5ce16fbf055f91aff291"
+}

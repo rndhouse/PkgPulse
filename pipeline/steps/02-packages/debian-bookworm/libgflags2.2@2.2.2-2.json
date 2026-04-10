@@ -1,0 +1,8 @@
+{
+  "package_id": "libgflags2.2@2.2.2-2",
+  "homepage": "https://gflags.github.io/gflags/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "288af17a1d3a0955f56c8347ea81bd33534add8b22c5b1b4771d8ac1c85b5ba0",
+  "raw_entry": "Package: libgflags2.2\nSource: gflags\nVersion: 2.2.2-2\nInstalled-Size: 341\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: libgflags2\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)\nConflicts: libgflags2\nDescription: commandline flags module for C++ (shared library)\nHomepage: https://gflags.github.io/gflags/\nDescription-md5: 3158fcfaaa9efbf059856a9ef05116d5\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gflags/libgflags2.2_2.2.2-2_amd64.deb\nSize: 83452\nMD5sum: fbb08cc0916254dcbb1da2b7b1c89de8\nSHA256: 288af17a1d3a0955f56c8347ea81bd33534add8b22c5b1b4771d8ac1c85b5ba0"
+}

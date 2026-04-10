@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-os-pipe-dev@1.1.1-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "75d9ecd71893d08a23e3cce9b13e857caf07db8e85fd018772ea9928118f6f48",
+  "raw_entry": "Package: librust-os-pipe-dev\nSource: rust-os-pipe\nVersion: 1.1.1-1\nInstalled-Size: 68\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-os-pipe+default-dev (= 1.1.1-1), librust-os-pipe+io-safety-dev (= 1.1.1-1), librust-os-pipe-1+default-dev (= 1.1.1-1), librust-os-pipe-1+io-safety-dev (= 1.1.1-1), librust-os-pipe-1-dev (= 1.1.1-1), librust-os-pipe-1.1+default-dev (= 1.1.1-1), librust-os-pipe-1.1+io-safety-dev (= 1.1.1-1), librust-os-pipe-1.1-dev (= 1.1.1-1), librust-os-pipe-1.1.1+default-dev (= 1.1.1-1), librust-os-pipe-1.1.1+io-safety-dev (= 1.1.1-1), librust-os-pipe-1.1.1-dev (= 1.1.1-1)\nDepends: librust-libc-0.2+default-dev (>= 0.2.62-~~), librust-winapi-0.3+default-dev (>= 0.3.5-~~), librust-winapi-0.3+handleapi-dev (>= 0.3.5-~~), librust-winapi-0.3+namedpipeapi-dev (>= 0.3.5-~~), librust-winapi-0.3+processthreadsapi-dev (>= 0.3.5-~~), librust-winapi-0.3+winnt-dev (>= 0.3.5-~~)\nDescription: Cross-platform library for opening OS pipes - Rust source code\nMulti-Arch: same\nDescription-md5: f4798bb7232f86a77548594a297d01d1\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-os-pipe/librust-os-pipe-dev_1.1.1-1_amd64.deb\nSize: 12936\nMD5sum: 9650980d39df9a0ab8c3d282a5174497\nSHA256: 75d9ecd71893d08a23e3cce9b13e857caf07db8e85fd018772ea9928118f6f48"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "pahole@1.24-4.1",
+  "homepage": "https://git.kernel.org/pub/scm/devel/pahole/pahole.git",
+  "maintainer": "Thomas Girard <thomas.g.girard@free.fr>",
+  "original_maintainer": null,
+  "sha256": "009c0e0a970d7b04ad6601316a2eff1bd9566c3b5b07d60380a8235fa03f18dd",
+  "raw_entry": "Package: pahole\nSource: dwarves\nVersion: 1.24-4.1\nInstalled-Size: 1490\nMaintainer: Thomas Girard <thomas.g.girard@free.fr>\nArchitecture: amd64\nReplaces: dwarves (<< 1.22)\nDepends: libbpf1 (>= 1:1.0.0), libc6 (>= 2.34), libdw1 (>= 0.157), libelf1 (>= 0.142), zlib1g (>= 1:1.1.4)\nBreaks: dwarves (<< 1.22)\nDescription: set of advanced DWARF utilities\nMulti-Arch: foreign\nHomepage: https://git.kernel.org/pub/scm/devel/pahole/pahole.git\nDescription-md5: f56916834da42533de4999daa9a31a25\nSection: utils\nPriority: optional\nFilename: pool/main/d/dwarves/pahole_1.24-4.1_amd64.deb\nSize: 228972\nMD5sum: 79e4edcc3b44001e1f0647c57716c138\nSHA256: 009c0e0a970d7b04ad6601316a2eff1bd9566c3b5b07d60380a8235fa03f18dd"
+}

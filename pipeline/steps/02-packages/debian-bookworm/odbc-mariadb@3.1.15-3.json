@@ -1,0 +1,8 @@
+{
+  "package_id": "odbc-mariadb@3.1.15-3",
+  "homepage": "https://mariadb.com/kb/en/library/mariadb-connector-odbc/",
+  "maintainer": "Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "705622f9a3e82949a64f11dcfe348b3ec664daf8839dac0b7ca0d6e96cad5898",
+  "raw_entry": "Package: odbc-mariadb\nSource: mariadb-connector-odbc\nVersion: 3.1.15-3\nInstalled-Size: 358\nMaintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.29), libmariadb3 (>= 3.0.0), libodbcinst2 (>= 2.3.1), odbcinst\nDescription: ODBC driver for MariaDB\nHomepage: https://mariadb.com/kb/en/library/mariadb-connector-odbc/\nDescription-md5: 1caed7558e1f2b538fb3bd787b8791c2\nSection: database\nPriority: optional\nFilename: pool/main/m/mariadb-connector-odbc/odbc-mariadb_3.1.15-3_amd64.deb\nSize: 102016\nMD5sum: bae59132c09aed62663f4e672011b9c1\nSHA256: 705622f9a3e82949a64f11dcfe348b3ec664daf8839dac0b7ca0d6e96cad5898"
+}

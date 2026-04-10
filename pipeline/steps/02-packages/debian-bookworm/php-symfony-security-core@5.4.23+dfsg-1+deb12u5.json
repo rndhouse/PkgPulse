@@ -1,0 +1,8 @@
+{
+  "package_id": "php-symfony-security-core@5.4.23+dfsg-1+deb12u5",
+  "homepage": "https://symfony.com/doc/5.4/components/security.html",
+  "maintainer": "Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "257ea73401add85102b4cc4baa2bb0472c2ade0daecf6e0733b418f7167f636a",
+  "raw_entry": "Package: php-symfony-security-core\nSource: symfony\nVersion: 5.4.23+dfsg-1+deb12u5\nInstalled-Size: 669\nMaintainer: Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>\nArchitecture: all\nDepends: php-common, php-symfony-event-dispatcher-contracts, php-symfony-service-contracts, php-symfony-deprecation-contracts, php-symfony-password-hasher\nSuggests: php-psr-container-implementation, php-symfony-event-dispatcher, php-symfony-http-foundation, php-symfony-validator, php-symfony-expression-language, php-symfony-ldap\nBreaks: php-symfony-event-dispatcher (<< 4.4~~), php-symfony-http-foundation (<< 5.3~~), php-symfony-ldap (<< 4.4~~), php-symfony-security-guard (<< 4.4~~), php-symfony-validator (<< 5.2~~)\nDescription: infrastructure for authorization systems - common features\nHomepage: https://symfony.com/doc/5.4/components/security.html\nDescription-md5: a176c359ac7c648e5336fe605fd9b9c1\nSection: php\nPriority: optional\nFilename: pool/main/s/symfony/php-symfony-security-core_5.4.23+dfsg-1+deb12u5_all.deb\nSize: 80272\nMD5sum: e11a3215a8d9c1e656dd1bbb5c13faa8\nSHA256: 257ea73401add85102b4cc4baa2bb0472c2ade0daecf6e0733b418f7167f636a"
+}

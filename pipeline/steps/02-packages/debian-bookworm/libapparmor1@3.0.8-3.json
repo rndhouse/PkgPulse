@@ -1,0 +1,8 @@
+{
+  "package_id": "libapparmor1@3.0.8-3",
+  "homepage": "https://apparmor.net/",
+  "maintainer": "Debian AppArmor Team <pkg-apparmor-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4b79f49eafc2017374da9ec206b5495433eadd2b1ea078c3895c99e72825e9d3",
+  "raw_entry": "Package: libapparmor1\nSource: apparmor\nVersion: 3.0.8-3\nInstalled-Size: 109\nMaintainer: Debian AppArmor Team <pkg-apparmor-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libapparmor-perl (<< 3.0.3-3)\nDepends: libc6 (>= 2.34)\nBreaks: libapparmor-perl (<< 3.0.3-3)\nDescription: changehat AppArmor library\nMulti-Arch: same\nHomepage: https://apparmor.net/\nDescription-md5: f5c1acf1bc73c3aa32ae8c2037c1d85a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/a/apparmor/libapparmor1_3.0.8-3_amd64.deb\nSize: 41192\nMD5sum: c33328a4d9e616e5383fe418cd8b09c2\nSHA256: 4b79f49eafc2017374da9ec206b5495433eadd2b1ea078c3895c99e72825e9d3"
+}

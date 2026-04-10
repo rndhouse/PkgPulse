@@ -1,0 +1,8 @@
+{
+  "package_id": "mysql-server@8.0.28-0ubuntu4",
+  "homepage": "http://dev.mysql.com/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>",
+  "sha256": "34497d09971397c3797caa77a992418940bc8068cc72fb5f767671133811947e",
+  "raw_entry": "Package: mysql-server\nArchitecture: all\nVersion: 8.0.28-0ubuntu4\nPriority: optional\nSection: database\nSource: mysql-8.0\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 108\nDepends: mysql-server-8.0\nFilename: pool/main/m/mysql-8.0/mysql-server_8.0.28-0ubuntu4_all.deb\nSize: 9526\nMD5sum: 857b128954f70d91fc03f107ddbadcf4\nSHA1: 4709e34552c5ce9cdd122888a8717c06c759961b\nSHA256: 34497d09971397c3797caa77a992418940bc8068cc72fb5f767671133811947e\nSHA512: b2d28887f4ad4359852ecf79253803f87c5095a12f97771a969586193c193b22ab5184a77890460ef7daa29b17211e3339576ad024946f2d1b70b276a7b6c216\nHomepage: http://dev.mysql.com/\nDescription: MySQL database server (metapackage depending on the latest version)\nTask: lamp-server\nDescription-md5: 743caadb7bcc9923a15d886cf7260d23"
+}

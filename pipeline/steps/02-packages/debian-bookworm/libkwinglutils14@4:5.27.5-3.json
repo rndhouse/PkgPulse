@@ -1,0 +1,8 @@
+{
+  "package_id": "libkwinglutils14@4:5.27.5-3",
+  "homepage": "https://projects.kde.org/projects/kde/workspace/kwin",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e58845dec9a5f76574b1aaebfd1720414adececd665457c08904b824ae1573f1",
+  "raw_entry": "Package: libkwinglutils14\nSource: kwin\nVersion: 4:5.27.5-3\nInstalled-Size: 187\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: libkwinglutils13\nDepends: libc6 (>= 2.14), libepoxy0 (>= 1.0), libqt5core5a (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~), libstdc++6 (>= 11), libxcb1\nBreaks: libkwin4-effect-builtins1, libkwinglutils13\nDescription: KDE window manager gl utils library\nHomepage: https://projects.kde.org/projects/kde/workspace/kwin\nDescription-md5: 9818b64a308a0d4530a66e11e0a4ae0d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/kwin/libkwinglutils14_5.27.5-3_amd64.deb\nSize: 59460\nMD5sum: 3030354562546af5482c7000d5ff10b6\nSHA256: e58845dec9a5f76574b1aaebfd1720414adececd665457c08904b824ae1573f1"
+}

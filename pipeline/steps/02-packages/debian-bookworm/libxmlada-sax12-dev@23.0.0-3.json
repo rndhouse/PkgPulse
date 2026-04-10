@@ -1,0 +1,8 @@
+{
+  "package_id": "libxmlada-sax12-dev@23.0.0-3",
+  "homepage": "https://github.com/AdaCore/xmlada",
+  "maintainer": "Ludovic Brenta <lbrenta@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4f20de3ff718525a7a4ccc051d53371c5482578a80ce99359fe94bb35ed95908",
+  "raw_entry": "Package: libxmlada-sax12-dev\nSource: libxmlada\nVersion: 23.0.0-3\nInstalled-Size: 1463\nMaintainer: Ludovic Brenta <lbrenta@debian.org>\nArchitecture: amd64\nReplaces: libxmlada-sax10-dev, libxmlada-sax11-dev, libxmlada-sax8-dev, libxmlada-sax9-dev\nDepends: gnat (<< 13), gnat (>= 12), libxmlada-input12-dev (= 23.0.0-3), libxmlada-sax7 (= 23.0.0-3), libxmlada-unicode12-dev (= 23.0.0-3)\nBreaks: libxmlada-sax10-dev, libxmlada-sax11-dev, libxmlada-sax8-dev, libxmlada-sax9-dev\nDescription: XML/Ada, a full XML suite for Ada programmers (sax)\nHomepage: https://github.com/AdaCore/xmlada\nDescription-md5: e11a888973742c79d168f5c9ceca6079\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libx/libxmlada/libxmlada-sax12-dev_23.0.0-3_amd64.deb\nSize: 275396\nMD5sum: 5cb476fe92df4da99229923124fa8284\nSHA256: 4f20de3ff718525a7a4ccc051d53371c5482578a80ce99359fe94bb35ed95908"
+}

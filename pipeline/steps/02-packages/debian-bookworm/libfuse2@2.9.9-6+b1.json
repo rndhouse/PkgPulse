@@ -1,0 +1,8 @@
+{
+  "package_id": "libfuse2@2.9.9-6+b1",
+  "homepage": "https://github.com/libfuse/libfuse/wiki",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "df32b8f65d819f854e096896890d6ad632b6e520977bb120bb3143b4c66e2fcd",
+  "raw_entry": "Package: libfuse2\nSource: fuse (2.9.9-6)\nVersion: 2.9.9-6+b1\nInstalled-Size: 345\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34)\nSuggests: fuse\nConflicts: fuse (<< 2.9.9-6+b1)\nDescription: Filesystem in Userspace (library)\nMulti-Arch: same\nHomepage: https://github.com/libfuse/libfuse/wiki\nDescription-md5: 2838d8f82765d1fc4d4e07819a7b8d25\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/f/fuse/libfuse2_2.9.9-6+b1_amd64.deb\nSize: 118668\nMD5sum: f074c6b6831342cfd750f92d56d5c24e\nSHA256: df32b8f65d819f854e096896890d6ad632b6e520977bb120bb3143b4c66e2fcd"
+}

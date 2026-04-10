@@ -1,0 +1,8 @@
+{
+  "package_id": "uuid-runtime@2.38.1-5+deb12u3",
+  "homepage": "https://www.kernel.org/pub/linux/utils/util-linux/",
+  "maintainer": "util-linux packagers <util-linux@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "23ca0bb9bd4793fae15fc001e1f0daa765b83f3cb80e331602c1592cb9d80d1b",
+  "raw_entry": "Package: uuid-runtime\nSource: util-linux\nVersion: 2.38.1-5+deb12u3\nInstalled-Size: 174\nMaintainer: util-linux packagers <util-linux@packages.debian.org>\nArchitecture: amd64\nDepends: adduser, libc6 (>= 2.34), libsmartcols1 (>= 2.27~rc1), libsystemd0, libuuid1 (>= 2.38.1-2~)\nPre-Depends: libuuid1, init-system-helpers (>= 1.54~)\nDescription: runtime components for the Universally Unique ID library\nMulti-Arch: foreign\nHomepage: https://www.kernel.org/pub/linux/utils/util-linux/\nDescription-md5: c848721d4a6e6dbc698c36d06bf45ef9\nTag: role::program\nSection: utils\nPriority: optional\nFilename: pool/main/u/util-linux/uuid-runtime_2.38.1-5+deb12u3_amd64.deb\nSize: 48232\nMD5sum: a97da599ef54248f1f216b9160b327b0\nSHA256: 23ca0bb9bd4793fae15fc001e1f0daa765b83f3cb80e331602c1592cb9d80d1b"
+}

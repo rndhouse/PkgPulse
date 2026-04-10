@@ -1,0 +1,8 @@
+{
+  "package_id": "dynare@5.3-1",
+  "homepage": "https://www.dynare.org/",
+  "maintainer": "Debian Octave Group <team+pkg-octave-team@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9d382f67b15267ca33d6127d802e86b27890da5758bcbccf4837771605d932b7",
+  "raw_entry": "Package: dynare\nVersion: 5.3-1\nInstalled-Size: 23165\nMaintainer: Debian Octave Group <team+pkg-octave-team@tracker.debian.org>\nArchitecture: amd64\nReplaces: dynare-common\nDepends: octave (>= 7.3.0), libblas3 | libblas.so.3, libc6 (>= 2.34), libgcc-s1 (>= 3.4), libgfortran5 (>= 10), libgomp1 (>= 4.9), libgsl27 (>= 2.7.1), liblapack3 | liblapack.so.3, libmatio11 (>= 1.5.4), libslicot0 (>= 5.0+20101122), libstdc++6 (>= 12), libumfpack5 (>= 1:4.5.2), octave-abi-57, dh-elpa-helper, emacsen-common, octave-statistics, octave-jsonlab\nRecommends: octave-dev, octave-optim, octave-io, octave-control\nSuggests: dynare-doc, dynare-matlab, x13as\nBreaks: dynare-common\nDescription: platform for handling a wide class of economic models\nHomepage: https://www.dynare.org/\nDescription-md5: df6e3d537dc85b8645aaabade6024bc5\nTag: field::TODO, implemented-in::TODO, implemented-in::c++,\n interface::commandline, role::program, science::modelling,\n uitoolkit::ncurses, use::simulating\nSection: math\nPriority: optional\nFilename: pool/main/d/dynare/dynare_5.3-1_amd64.deb\nSize: 4566064\nMD5sum: c13cfc4c3ba4a7bce2ea14feb5a18fe2\nSHA256: 9d382f67b15267ca33d6127d802e86b27890da5758bcbccf4837771605d932b7"
+}

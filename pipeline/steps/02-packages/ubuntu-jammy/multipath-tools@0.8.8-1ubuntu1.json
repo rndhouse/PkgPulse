@@ -1,0 +1,8 @@
+{
+  "package_id": "multipath-tools@0.8.8-1ubuntu1",
+  "homepage": "http://christophe.varoqui.free.fr/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian DM Multipath Team <team+linux-blocks@tracker.debian.org>",
+  "sha256": "9cf4cecb62f32f794b0e07e7d3b30c640ca065e8971c8b1c1975e8463fd0440d",
+  "raw_entry": "Package: multipath-tools\nArchitecture: amd64\nVersion: 0.8.8-1ubuntu1\nPriority: extra\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian DM Multipath Team <team+linux-blocks@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1227\nDepends: libaio1 (>= 0.3.93), libc6 (>= 2.34), libdevmapper1.02.1 (>= 2:1.02.110), libjson-c5 (>= 0.15), libreadline8 (>= 6.0), libsystemd0, libudev1 (>= 183), liburcu8 (>= 0.13.0), udev, kpartx (>= 0.8.8-1ubuntu1), lsb-base, sg3-utils-udev\nSuggests: multipath-tools-boot\nFilename: pool/main/m/multipath-tools/multipath-tools_0.8.8-1ubuntu1_amd64.deb\nSize: 331854\nMD5sum: c7a84d70f481e6e9bdcbfda770dddabb\nSHA1: fb9a659c42e551b77426a520873648a4dd36367c\nSHA256: 9cf4cecb62f32f794b0e07e7d3b30c640ca065e8971c8b1c1975e8463fd0440d\nSHA512: 681a2aac8fa8c83f0dca1255f79150ee5978ace6584c542f9426fb4c2ca7f6812b9ded9001ba683dde826962973cb9f45a03624aff1ccb326f9c965d37a5f7d1\nHomepage: http://christophe.varoqui.free.fr/\nDescription: maintain multipath block device access\nTask: server-minimal, cloud-image, server, ubuntu-server-raspi\nDescription-md5: d2b50f6d45021a3e6697180f992bb365"
+}

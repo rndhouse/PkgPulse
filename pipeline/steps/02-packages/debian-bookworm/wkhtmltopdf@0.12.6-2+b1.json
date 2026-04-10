@@ -1,0 +1,8 @@
+{
+  "package_id": "wkhtmltopdf@0.12.6-2+b1",
+  "homepage": "https://wkhtmltopdf.org/",
+  "maintainer": "Emmanuel Bouthenot <kolter@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a1121e24ae47613f3eaa9f38ba61b93e9b22e2c034158e2af2928570456209af",
+  "raw_entry": "Package: wkhtmltopdf\nSource: wkhtmltopdf (0.12.6-2)\nVersion: 0.12.6-2+b1\nInstalled-Size: 887\nMaintainer: Emmanuel Bouthenot <kolter@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.2.0) | libqt5gui5-gles (>= 5.2.0), libqt5network5 (>= 5.14.1), libqt5printsupport5 (>= 5.2.0), libqt5svg5 (>= 5.6.0~beta), libqt5webkit5 (>= 5.212.0~alpha3), libqt5widgets5 (>= 5.0.2), libstdc++6 (>= 5.2)\nRecommends: xserver | xvfb\nDescription: Command line utilities to convert html to pdf or image using WebKit\nHomepage: https://wkhtmltopdf.org/\nDescription-md5: 947a2346cc860a8c65c6fbf1e104a122\nTag: implemented-in::c++, interface::graphical, interface::x11,\n role::program, uitoolkit::qt, use::converting, works-with-format::html,\n works-with::text, x11::application\nSection: utils\nPriority: optional\nFilename: pool/main/w/wkhtmltopdf/wkhtmltopdf_0.12.6-2+b1_amd64.deb\nSize: 188636\nMD5sum: 7001575b4f396d9ef8c09952b748a62a\nSHA256: a1121e24ae47613f3eaa9f38ba61b93e9b22e2c034158e2af2928570456209af"
+}

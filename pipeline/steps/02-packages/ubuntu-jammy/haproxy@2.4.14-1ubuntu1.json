@@ -1,0 +1,8 @@
+{
+  "package_id": "haproxy@2.4.14-1ubuntu1",
+  "homepage": "http://www.haproxy.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian HAProxy Maintainers <team+haproxy@tracker.debian.org>",
+  "sha256": "475206bb0b51999c3ceeb040999f93b1be6cd24f4e1cc1dd6f9024678b7cd64b",
+  "raw_entry": "Package: haproxy\nArchitecture: amd64\nVersion: 2.4.14-1ubuntu1\nPriority: optional\nSection: net\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian HAProxy Maintainers <team+haproxy@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 3584\nPre-Depends: dpkg (>= 1.17.14), init-system-helpers (>= 1.54~)\nDepends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), liblua5.3-0, libpcre2-8-0 (>= 10.22), libssl3 (>= 3.0.0~~alpha1), libsystemd0, adduser, lsb-base (>= 3.0-6)\nSuggests: vim-haproxy, haproxy-doc\nFilename: pool/main/h/haproxy/haproxy_2.4.14-1ubuntu1_amd64.deb\nSize: 1634662\nMD5sum: 55f3d3e88fa218bd8a6b03fca1efee30\nSHA1: c87a90c8fa13232352ecb7a65c9ef10cfd3f4238\nSHA256: 475206bb0b51999c3ceeb040999f93b1be6cd24f4e1cc1dd6f9024678b7cd64b\nSHA512: 70dfd202b1f0b8f3aa3551b488772f8dd9a309003f57f971a05929b9194754f3dbbb638be48b9b758837a919b2510baa9f6104e79cfe8442653cbf641d8af60e\nHomepage: http://www.haproxy.org/\nDescription: fast and reliable load balancing reverse proxy\nDescription-md5: 29390feb7563fd9f1e74f245bf31a64c"
+}

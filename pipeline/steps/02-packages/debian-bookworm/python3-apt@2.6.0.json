@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-apt@2.6.0",
+  "homepage": null,
+  "maintainer": "APT Development Team <deity@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "21faa053e5f9a01f89ec7b4e1f77652658f74328ec01f24550d3714e6c13ad20",
+  "raw_entry": "Package: python3-apt\nSource: python-apt\nVersion: 2.6.0\nInstalled-Size: 685\nMaintainer: APT Development Team <deity@lists.debian.org>\nArchitecture: amd64\nReplaces: python-apt (<< 0.7.98+nmu1)\nDepends: python3 (<< 3.12), python3 (>= 3.11~), python3:any, libapt-pkg6.0 (>= 1.9.11~), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 11), python-apt-common, distro-info-data\nRecommends: lsb-release, iso-codes\nSuggests: python-apt-doc, apt\nBreaks: apt-xapian-index (<< 0.51~), kthresher (<= 1.4.0-1), python-apt (<< 0.7.98+nmu1)\nDescription: Python 3 interface to libapt-pkg\nMulti-Arch: allowed\nDescription-md5: 4e7bf010b1b89e36309ea2f4b7005936\nTag: admin::package-management, devel::lang:python, devel::library,\n implemented-in::c++, implemented-in::python, role::devel-lib\nSection: python\nPriority: optional\nFilename: pool/main/p/python-apt/python3-apt_2.6.0_amd64.deb\nSize: 158528\nMD5sum: 0102e8d2c234e40114682e75f1c735f1\nSHA256: 21faa053e5f9a01f89ec7b4e1f77652658f74328ec01f24550d3714e6c13ad20"
+}

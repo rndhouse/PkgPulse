@@ -1,0 +1,8 @@
+{
+  "package_id": "pynslcd@0.9.12-4",
+  "homepage": "https://arthurdejong.org/nss-pam-ldapd/",
+  "maintainer": "Arthur de Jong <adejong@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ba7b983c28d58d32372e9d9d63a2eb1aeafee0af3e9eba398a42be4ed78bdc30",
+  "raw_entry": "Package: pynslcd\nSource: nss-pam-ldapd\nVersion: 0.9.12-4\nInstalled-Size: 376\nMaintainer: Arthur de Jong <adejong@debian.org>\nArchitecture: all\nReplaces: nslcd-2\nProvides: nslcd-2\nDepends: python3:any, adduser, python3-daemon, python3-ldap, python3-setproctitle, python3-pyasn1, python3-pyasn1-modules\nPre-Depends: init-system-helpers (>= 1.54~), debconf (>= 0.5) | debconf-2.0\nRecommends: nscd, ca-certificates, libnss-ldapd | libnss-ldap, libpam-ldapd | libpam-ldap | libpam-krb5 | libpam-heimdal | libpam-sss, nslcd-utils, ldap-utils, bind9-host | host\nSuggests: kstart\nConflicts: nslcd, nslcd-2\nBreaks: libnss-ldapd (<< 0.9.0), libpam-ldapd (<< 0.9.0)\nDescription: daemon for NSS and PAM lookups via LDAP - Python version\nMulti-Arch: foreign\nHomepage: https://arthurdejong.org/nss-pam-ldapd/\nDescription-md5: ded83b939dc2c13277ec58acb61cc0ac\nSection: admin\nPriority: optional\nFilename: pool/main/n/nss-pam-ldapd/pynslcd_0.9.12-4_all.deb\nSize: 130544\nMD5sum: 4b1a6f40b36f1b4e50db24e9d8f6127a\nSHA256: ba7b983c28d58d32372e9d9d63a2eb1aeafee0af3e9eba398a42be4ed78bdc30"
+}

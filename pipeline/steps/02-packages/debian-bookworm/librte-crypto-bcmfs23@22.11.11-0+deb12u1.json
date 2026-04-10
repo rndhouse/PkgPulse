@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-crypto-bcmfs23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/cryptodevs/bcmfs.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "806708ff89682f79d821fa8953b37d3782c7833756d74d8bf87c54612220e184",
+  "raw_entry": "Package: librte-crypto-bcmfs23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 82\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-vdev23 (>= 22.11), librte-cryptodev23 (>= 21.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-crypto-bcmfs runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/cryptodevs/bcmfs.html\nDescription-md5: bedc2c32b6d8cef8b00b482cbc83024b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-crypto-bcmfs23_22.11.11-0+deb12u1_amd64.deb\nSize: 30220\nMD5sum: f54148e43c920b56fe6e6ac4cf631881\nSHA256: 806708ff89682f79d821fa8953b37d3782c7833756d74d8bf87c54612220e184"
+}

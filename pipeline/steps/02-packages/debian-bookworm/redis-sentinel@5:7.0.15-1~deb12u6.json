@@ -1,0 +1,8 @@
+{
+  "package_id": "redis-sentinel@5:7.0.15-1~deb12u6",
+  "homepage": "https://redis.io/",
+  "maintainer": "Chris Lamb <lamby@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e9602992d2d2860f2fe10449ff0461ae80e16a168db1fc25ce7e7a6a98c993e3",
+  "raw_entry": "Package: redis-sentinel\nSource: redis\nVersion: 5:7.0.15-1~deb12u6\nInstalled-Size: 81\nMaintainer: Chris Lamb <lamby@debian.org>\nArchitecture: amd64\nDepends: lsb-base (>= 3.2-14), redis-tools (= 5:7.0.15-1~deb12u6)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: Persistent key-value database with network interface (monitoring)\nHomepage: https://redis.io/\nDescription-md5: f4556dfa5cce22a246afed26179a780a\nSection: database\nPriority: optional\nFilename: pool/main/r/redis/redis-sentinel_7.0.15-1~deb12u6_amd64.deb\nSize: 34316\nMD5sum: b187ca4b6d8f43cfb0a2aab35ac40678\nSHA256: e9602992d2d2860f2fe10449ff0461ae80e16a168db1fc25ce7e7a6a98c993e3"
+}

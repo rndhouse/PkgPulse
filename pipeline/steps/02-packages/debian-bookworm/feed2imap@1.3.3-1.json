@@ -1,0 +1,8 @@
+{
+  "package_id": "feed2imap@1.3.3-1",
+  "homepage": "https://github.com/feed2imap/feed2imap",
+  "maintainer": "Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "79e704016730ac0ed6980b1116f927b2dfad1a6f07039ffc4ac2272024427480",
+  "raw_entry": "Package: feed2imap\nVersion: 1.3.3-1\nInstalled-Size: 128\nMaintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: ruby, ruby-rubymail (>= 1.1.4), ruby-feedparser (>= 0.9)\nSuggests: imap-client, imap-server\nDescription: feed aggregator (RSS/Atom) which puts items on a IMAP mail server\nHomepage: https://github.com/feed2imap/feed2imap\nDescription-md5: b906d36b2eb0e02e558bb4b0f55bc73a\nRuby-Versions: all\nTag: implemented-in::ruby, interface::commandline, mail::TODO,\n network::client, protocol::http, protocol::imap, protocol::ssl,\n role::program, scope::utility, use::downloading, use::monitor,\n use::storing, web::blog, works-with-format::xml,\n works-with-format::xml:rss, works-with::mail\nSection: net\nPriority: optional\nFilename: pool/main/f/feed2imap/feed2imap_1.3.3-1_all.deb\nSize: 27560\nMD5sum: 0761db372358fdc89f7cc7b121af31d0\nSHA256: 79e704016730ac0ed6980b1116f927b2dfad1a6f07039ffc4ac2272024427480"
+}

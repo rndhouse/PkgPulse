@@ -1,0 +1,8 @@
+{
+  "package_id": "theseus@3.3.0-14",
+  "homepage": "http://www.theseus3d.org",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "db46ab41c52425a00c9cc81d6d3c6a5992f552425239d3dc5b93e2d3b1c04357",
+  "raw_entry": "Package: theseus\nVersion: 3.3.0-14\nInstalled-Size: 964\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.35), libgsl27 (>= 2.7.1), clustalo, muscle\nSuggests: clustalw, mafft, t-coffee, kalign, dialign, probcons, theseus-examples\nDescription: superimpose macromolecules using maximum likelihood\nHomepage: http://www.theseus3d.org\nDescription-md5: 91517695c1e9e5cdc2a87ff78d5403a8\nTag: biology::peptidic, field::biology, field::biology:bioinformatics,\n field::biology:structural, implemented-in::c, interface::commandline,\n role::program, use::analysing, use::comparing,\n works-with-format::plaintext\nSection: science\nPriority: optional\nFilename: pool/main/t/theseus/theseus_3.3.0-14_amd64.deb\nSize: 383044\nMD5sum: d3732165ec2d4830ef87b12990f52418\nSHA256: db46ab41c52425a00c9cc81d6d3c6a5992f552425239d3dc5b93e2d3b1c04357"
+}

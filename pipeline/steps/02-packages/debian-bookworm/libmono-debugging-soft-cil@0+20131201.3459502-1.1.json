@@ -1,0 +1,8 @@
+{
+  "package_id": "libmono-debugging-soft-cil@0+20131201.3459502-1.1",
+  "homepage": "https://github.com/mono/debugger-libs",
+  "maintainer": "Jo Shields <directhex@apebox.org>",
+  "original_maintainer": null,
+  "sha256": "12ea72330d10ffebd6d18a9da0e6f9567e7e11a570074c1a72e6e3aa027ed8c7",
+  "raw_entry": "Package: libmono-debugging-soft-cil\nSource: mono-debugger-libs\nVersion: 0+20131201.3459502-1.1\nInstalled-Size: 436\nMaintainer: Jo Shields <directhex@apebox.org>\nArchitecture: all\nDepends: libc6 (>= 2.31) | libc6.1 (>= 2.31) | libc0.1 (>= 2.31), libmono-corlib4.5-cil (>= 5.18.0.240), libmono-debugger-soft-cil (>= 0+20131201.3459502), libmono-debugging-cil (>= 0+20131201.3459502), libmono-system-core4.0-cil (>= 5.18.0.240), libmono-system4.0-cil (>= 5.18.0.240)\nDescription: Mono soft debugger interface libraries - Mono.Debugging backend\nHomepage: https://github.com/mono/debugger-libs\nDescription-md5: 0297986325d13563815e2b5ab70e05e1\nTag: devel::ecma-cli, devel::library, role::devel-lib\nSection: cli-mono\nPriority: optional\nFilename: pool/main/m/mono-debugger-libs/libmono-debugging-soft-cil_0+20131201.3459502-1.1_all.deb\nSize: 148392\nMD5sum: 3e9d665feca5183411ef81de8d2e2398\nSHA256: 12ea72330d10ffebd6d18a9da0e6f9567e7e11a570074c1a72e6e3aa027ed8c7"
+}

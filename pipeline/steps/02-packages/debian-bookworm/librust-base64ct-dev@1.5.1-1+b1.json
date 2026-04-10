@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-base64ct-dev@1.5.1-1+b1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "64dd5fa80e6c1aee79dc25677d74ed91a25ee598fc5c1918e788d3abfca6c574",
+  "raw_entry": "Package: librust-base64ct-dev\nSource: rust-base64ct (1.5.1-1)\nVersion: 1.5.1-1+b1\nInstalled-Size: 139\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-base64ct+alloc-dev (= 1.5.1-1+b1), librust-base64ct+default-dev (= 1.5.1-1+b1), librust-base64ct+std-dev (= 1.5.1-1+b1), librust-base64ct-1+alloc-dev (= 1.5.1-1+b1), librust-base64ct-1+default-dev (= 1.5.1-1+b1), librust-base64ct-1+std-dev (= 1.5.1-1+b1), librust-base64ct-1-dev (= 1.5.1-1+b1), librust-base64ct-1.5+alloc-dev (= 1.5.1-1+b1), librust-base64ct-1.5+default-dev (= 1.5.1-1+b1), librust-base64ct-1.5+std-dev (= 1.5.1-1+b1), librust-base64ct-1.5-dev (= 1.5.1-1+b1), librust-base64ct-1.5.1+alloc-dev (= 1.5.1-1+b1), librust-base64ct-1.5.1+default-dev (= 1.5.1-1+b1), librust-base64ct-1.5.1+std-dev (= 1.5.1-1+b1), librust-base64ct-1.5.1-dev (= 1.5.1-1+b1)\nDescription: Pure Rust implementation of Base64 (RFC 4648) which avoids any usages of data-dependent branches/LUTs and thereby provides portable \"best effort\" constant-time operation and embedded-friendly no_std support - Rust source code\nMulti-Arch: same\nDescription-md5: b57bfc31cff24d03f5b87ee671b8c29c\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-base64ct/librust-base64ct-dev_1.5.1-1+b1_amd64.deb\nSize: 28816\nMD5sum: 60b2517e5b24dd40c27e827bfd43b1ce\nSHA256: 64dd5fa80e6c1aee79dc25677d74ed91a25ee598fc5c1918e788d3abfca6c574"
+}

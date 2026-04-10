@@ -1,0 +1,8 @@
+{
+  "package_id": "default-jre-headless@2:1.11-72build2",
+  "homepage": "https://wiki.debian.org/Java/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "sha256": "39bb4d2f0bcbbb873f3f76699b88417572efda62295adcb695376ae5e87bf1d8",
+  "raw_entry": "Package: default-jre-headless\nArchitecture: amd64\nVersion: 2:1.11-72build2\nPriority: optional\nSection: interpreters\nSource: java-common (0.72build2)\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 20\nProvides: java-runtime-headless, java10-runtime-headless, java11-runtime-headless, java2-runtime-headless, java5-runtime-headless, java6-runtime-headless, java7-runtime-headless, java8-runtime-headless, java9-runtime-headless\nDepends: openjdk-11-jre-headless, java-common\nSuggests: default-jre\nReplaces: openjdk-6-jre-headless (<< 6b23~pre8-2~)\nFilename: pool/main/j/java-common/default-jre-headless_1.11-72build2_amd64.deb\nSize: 3042\nMD5sum: 8dc936fe2a0835e1c4554b6d16b7bfca\nSHA1: ba0f32b1c0daf0398929d4045826c3a2ba080fba\nSHA256: 39bb4d2f0bcbbb873f3f76699b88417572efda62295adcb695376ae5e87bf1d8\nSHA512: 03ceca9f3466d8f3c548eaf1ce2038dc3fc3444c09bcd33ff2e018e19d5ef83f87fac444ff6d04c37383a963db8a2ba53370b5c011e8d55faa82edabdaea19e5\nHomepage: https://wiki.debian.org/Java/\nDescription: Standard Java or Java compatible Runtime (headless)\nDescription-md5: 6a80f216cbac62099ce78c02764c55d1"
+}

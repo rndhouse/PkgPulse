@@ -1,0 +1,8 @@
+{
+  "package_id": "libvirt-clients@8.0.0-1ubuntu7",
+  "homepage": "https://libvirt.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>",
+  "sha256": "4154f159a4d1d54477d5c5182f408419ca3a30296449a02517f7512fa7cf9fc0",
+  "raw_entry": "Package: libvirt-clients\nArchitecture: amd64\nVersion: 8.0.0-1ubuntu7\nPriority: optional\nSection: admin\nSource: libvirt\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1378\nDepends: libvirt0 (= 8.0.0-1ubuntu7), sensible-utils, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libglib2.0-0 (>= 2.43.2), libgnutls30 (>= 3.7.0), libreadline8 (>= 6.0), libxml2 (>= 2.7.4)\nSuggests: libvirt-daemon (= 8.0.0-1ubuntu7), libvirt-login-shell (= 8.0.0-1ubuntu7)\nBreaks: libvirt-daemon (<< 6.9.0-2~), libvirt-daemon-driver-qemu (<< 6.9.0-2~)\nReplaces: libvirt-daemon (<< 6.9.0-2~)\nFilename: pool/main/libv/libvirt/libvirt-clients_8.0.0-1ubuntu7_amd64.deb\nSize: 429038\nMD5sum: 3eed4e1ce7b4bff0edc34937cfd89dc0\nSHA1: b0afb9b70d76451ffe40ecbb78104f4930c04635\nSHA256: 4154f159a4d1d54477d5c5182f408419ca3a30296449a02517f7512fa7cf9fc0\nSHA512: 7d3ac6a60284d0cb8140ff6bdee1f798b28e4d6bed8b0c065103d03eb2da2ce078d1899f5b9d92f81bb61befdd9318ece50381de0d5d391ce3c7a6dbd2ec8a8b\nHomepage: https://libvirt.org/\nDescription: Programs for the libvirt library\nDescription-md5: fef902cf44d3e9aa677b809e73dc3cc9"
+}

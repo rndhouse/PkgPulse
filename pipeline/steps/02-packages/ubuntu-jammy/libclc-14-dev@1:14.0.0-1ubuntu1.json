@@ -1,0 +1,8 @@
+{
+  "package_id": "libclc-14-dev@1:14.0.0-1ubuntu1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "sha256": "15936cf04b2930197122056dba6cd2a7b4a1db24417c359a2c4cb960fc4bdedc",
+  "raw_entry": "Package: libclc-14-dev\nArchitecture: all\nVersion: 1:14.0.0-1ubuntu1\nMulti-Arch: foreign\nPriority: optional\nSection: libdevel\nSource: llvm-toolchain-14\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 462\nProvides: libclc-x.y-dev\nConflicts: libclc-x.y-dev\nBreaks: libclc-dev\nReplaces: libclc-dev, libclc-x.y-dev\nFilename: pool/main/l/llvm-toolchain-14/libclc-14-dev_14.0.0-1ubuntu1_all.deb\nSize: 27376\nMD5sum: 71d50950c79248203837ac8b4871edfb\nSHA1: 233cb15374db18eb10a77d2db415834d36ecbdba\nSHA256: 15936cf04b2930197122056dba6cd2a7b4a1db24417c359a2c4cb960fc4bdedc\nSHA512: ad18ba8854ea9a98d560dc94e3e119e37e35f370ac22a7b3e0299f9dbe777ee2a6e5c163f53eb8a928149b82c1e650271bfe8c51cb8a1b1ac7d68e7a9a419e42\nHomepage: https://www.llvm.org/\nDescription: OpenCL C language implementation - development files\nDescription-md5: af42cc63b204a8c47b782398389a6170"
+}

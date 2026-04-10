@@ -1,0 +1,8 @@
+{
+  "package_id": "pfsglview@2.2.0-5+b1",
+  "homepage": "http://pfstools.sourceforge.net/",
+  "maintainer": "Debian PhotoTools Maintainers <pkg-phototools-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fceb3c61b05a4fa081910e009f71dd21280c7c7cc34334474f86238592e1bd05",
+  "raw_entry": "Package: pfsglview\nSource: pfstools (2.2.0-5)\nVersion: 2.2.0-5+b1\nInstalled-Size: 133\nMaintainer: Debian PhotoTools Maintainers <pkg-phototools-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: pfstools (<< 1.6.2-2)\nDepends: pfstools (= 2.2.0-5+b1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglu1-mesa | libglu1, libglut3.12 (>= 3.4.0), libgomp1 (>= 4.9), libopengl0, libpfs2 (>= 2.1.0), libstdc++6 (>= 5.2)\nDescription: command line HDR manipulation programs (OpenGL/GLUT viewer)\nHomepage: http://pfstools.sourceforge.net/\nDescription-md5: d4cdbf3a6ea3b49b20a2b79466a61948\nTag: implemented-in::c++, role::program\nSection: graphics\nPriority: optional\nFilename: pool/main/p/pfstools/pfsglview_2.2.0-5+b1_amd64.deb\nSize: 51980\nMD5sum: d18687a1287786f3a7c1d161abb5d5da\nSHA256: fceb3c61b05a4fa081910e009f71dd21280c7c7cc34334474f86238592e1bd05"
+}

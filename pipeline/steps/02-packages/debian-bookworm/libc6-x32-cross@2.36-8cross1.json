@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-x32-cross@2.36-8cross1",
+  "homepage": null,
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ad87d18d55aac5c2d274b3cb62bc7c483746e3a9f0d28fbdf1c4b776daed21fd",
+  "raw_entry": "Package: libc6-x32-cross\nSource: cross-toolchain-base-ports (62)\nVersion: 2.36-8cross1\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: all\nReplaces: libc6-x32-x32-cross\nProvides: libc6-x32-dcv1\nDescription: GNU C Library: Shared libraries (for cross-compiling)\nMulti-Arch: foreign\nBuilt-Using: binutils (= 2.40-2), linux (= 6.1.4-1), gcc-12 (= 12.2.0-14), glibc (= 2.36-8)\nDescription-md5: b266351f0a5ff19b39a85a1e2ab438d7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/cross-toolchain-base-ports/libc6-x32-cross_2.36-8cross1_all.deb\nSize: 1483312\nMD5sum: 31592103a199d6eabda57974c7407ac6\nSHA256: ad87d18d55aac5c2d274b3cb62bc7c483746e3a9f0d28fbdf1c4b776daed21fd"
+}

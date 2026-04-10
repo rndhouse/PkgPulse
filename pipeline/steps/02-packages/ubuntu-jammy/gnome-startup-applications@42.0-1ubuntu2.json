@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-startup-applications@42.0-1ubuntu2",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "sha256": "249324f812f6b42efa62d67af683ad6c5d5d6c47753fb460ba6297d08021b48a",
+  "raw_entry": "Package: gnome-startup-applications\nArchitecture: amd64\nVersion: 42.0-1ubuntu2\nPriority: optional\nSection: gnome\nSource: gnome-session\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 182\nDepends: gnome-session-bin (>= 42.0-1ubuntu2), gnome-session-common (>= 42.0-1ubuntu2)\nBreaks: gnome-session-bin (<< 3.28.0-0ubuntu4~), gnome-session-common (<< 3.28.0-0ubuntu4~)\nReplaces: gnome-session-bin (<< 3.28.0-0ubuntu4~), gnome-session-common (<< 3.28.0-0ubuntu4~)\nFilename: pool/main/g/gnome-session/gnome-startup-applications_42.0-1ubuntu2_amd64.deb\nSize: 30546\nMD5sum: 31edc4fbdd03805b416f57ebf5deeb39\nSHA1: da03b43271e08bbaebcb261986cd0c308915a708\nSHA256: 249324f812f6b42efa62d67af683ad6c5d5d6c47753fb460ba6297d08021b48a\nSHA512: 61a244adb4c010c9debcb2a0daae41d7ce3babd06227facb299656d429c62ee950a26a1e9bbe74384ad6269e4af650310f946606b20fcb8a03f8d902d1c3036c\nDescription: Startup Applications manager for GNOME\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntukylin-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: ff3caf70a13ee02dbc38b23cdf2e1477"
+}

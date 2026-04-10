@@ -1,0 +1,8 @@
+{
+  "package_id": "bsdutils@1:2.37.2-4ubuntu3",
+  "homepage": "https://www.kernel.org/pub/linux/utils/util-linux/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "util-linux packagers <util-linux@packages.debian.org>",
+  "sha256": "8e863dcd6b6efbdccb83ef32fea9d80a051e48ae2311e718ea46d18bf1a4eab8",
+  "raw_entry": "Package: bsdutils\nArchitecture: amd64\nVersion: 1:2.37.2-4ubuntu3\nMulti-Arch: foreign\nPriority: required\nEssential: yes\nSection: utils\nSource: util-linux (2.37.2-4ubuntu3)\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: util-linux packagers <util-linux@packages.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 334\nPre-Depends: libc6 (>= 2.34), libsystemd0\nRecommends: bsdextrautils\nFilename: pool/main/u/util-linux/bsdutils_2.37.2-4ubuntu3_amd64.deb\nSize: 81460\nMD5sum: 04333973ed91ebfac08e649c027fdb1d\nSHA1: 5f018996d896c4e8fe876bde23ac631bbeee7959\nSHA256: 8e863dcd6b6efbdccb83ef32fea9d80a051e48ae2311e718ea46d18bf1a4eab8\nSHA512: 27a895929358ebeabd71eaa79f01f28338eab50de25347f2a4f8ffdbc02d256232bcb2d488ae857573ab1d79e215dc84044912eb32c3f62c15f634675080aa42\nHomepage: https://www.kernel.org/pub/linux/utils/util-linux/\nDescription: basic utilities from 4.4BSD-Lite\nTask: minimal\nDescription-md5: 07a52b485dd8e72c97ccec74c54564a0"
+}

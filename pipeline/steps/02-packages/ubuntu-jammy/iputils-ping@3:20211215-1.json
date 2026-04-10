@@ -1,0 +1,8 @@
+{
+  "package_id": "iputils-ping@3:20211215-1",
+  "homepage": "https://github.com/iputils/iputils/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Noah Meyerhans <noahm@debian.org>",
+  "sha256": "aadd9c506ada0f14ba0b2a352ddb0eb024979c03c6543d48dd7b71bbcbcc640d",
+  "raw_entry": "Package: iputils-ping\nArchitecture: amd64\nVersion: 3:20211215-1\nMulti-Arch: foreign\nPriority: important\nSection: net\nSource: iputils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Noah Meyerhans <noahm@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 113\nProvides: ping\nDepends: libcap2-bin, libc6 (>= 2.34), libcap2 (>= 1:2.10), libidn2-0 (>= 0.6)\nFilename: pool/main/i/iputils/iputils-ping_20211215-1_amd64.deb\nSize: 42860\nMD5sum: dded30a575748e075bf5c4be4f2a1601\nSHA1: ca6d476f24ac009f6bdac0546241206d7aa4e013\nSHA256: aadd9c506ada0f14ba0b2a352ddb0eb024979c03c6543d48dd7b71bbcbcc640d\nSHA512: 780e5e168ca40a12b3dc0e2d0725ba302cf8f589161f2ecbbba429e044d284e46446bc0da8f4d3ae84f95547cafd6602faab88d6a8548041825b45b02b5744cf\nHomepage: https://github.com/iputils/iputils/\nDescription: Tools to test the reachability of network hosts\nTask: minimal\nDescription-md5: d70a0a65fee86f2e5c78f759703e9922"
+}

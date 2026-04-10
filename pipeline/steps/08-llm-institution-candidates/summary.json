@@ -1,0 +1,282 @@
+{
+  "analyzed_input_dir": "pipeline/steps/05-known-institutions",
+  "registry_path": "pipeline/institutions.json",
+  "output_dir": "pipeline/steps/08-llm-institution-candidates",
+  "codex_bin": "codex",
+  "codex_model": "gpt-5.4",
+  "codex_reasoning_effort": "medium",
+  "write_evidence_only": false,
+  "batch_size": 50,
+  "total_unresolved_owners": 7381,
+  "total_unresolved_package_records": 19896,
+  "selected_owners": 50,
+  "selected_unresolved_package_records": 2702,
+  "batched_owners": 50,
+  "batched_unresolved_package_records": 2702,
+  "selected_batches": 1,
+  "completed_batches": 1,
+  "evidence_only_batches": 0,
+  "error_batches": 0,
+  "completed_records": 50,
+  "evidence_only_records": 0,
+  "error_records": 0,
+  "likely_institutional_owner_records": 12,
+  "suggested_add_new_institution_records": 11,
+  "suggested_add_alias_records": 1,
+  "known_registry_institutions": 17,
+  "written_records": 50,
+  "skipped_records": 0,
+  "written_batch_artifacts": 3,
+  "top_selected_owners": [
+    {
+      "requested_owner": "fcitx",
+      "package_count": 173,
+      "canonical_repo_count": 43
+    },
+    {
+      "requested_owner": "gridcf",
+      "package_count": 147,
+      "canonical_repo_count": 1
+    },
+    {
+      "requested_owner": "sindresorhus",
+      "package_count": 145,
+      "canonical_repo_count": 145
+    },
+    {
+      "requested_owner": "libyal",
+      "package_count": 117,
+      "canonical_repo_count": 31
+    },
+    {
+      "requested_owner": "ekmett",
+      "package_count": 111,
+      "canonical_repo_count": 37
+    },
+    {
+      "requested_owner": "vincenthz",
+      "package_count": 94,
+      "canonical_repo_count": 23
+    },
+    {
+      "requested_owner": "jonschlinkert",
+      "package_count": 81,
+      "canonical_repo_count": 81
+    },
+    {
+      "requested_owner": "sssd",
+      "package_count": 77,
+      "canonical_repo_count": 2
+    },
+    {
+      "requested_owner": "snoyberg",
+      "package_count": 75,
+      "canonical_repo_count": 14
+    },
+    {
+      "requested_owner": "ukui",
+      "package_count": 70,
+      "canonical_repo_count": 15
+    },
+    {
+      "requested_owner": "lxqt",
+      "package_count": 66,
+      "canonical_repo_count": 30
+    },
+    {
+      "requested_owner": "storaged-project",
+      "package_count": 66,
+      "canonical_repo_count": 2
+    },
+    {
+      "requested_owner": "haskell-gi",
+      "package_count": 60,
+      "canonical_repo_count": 1
+    },
+    {
+      "requested_owner": "burntsushi",
+      "package_count": 59,
+      "canonical_repo_count": 22
+    },
+    {
+      "requested_owner": "ayatanaindicators",
+      "package_count": 54,
+      "canonical_repo_count": 17
+    },
+    {
+      "requested_owner": "linuxdeepin",
+      "package_count": 51,
+      "canonical_repo_count": 32
+    },
+    {
+      "requested_owner": "openprinting",
+      "package_count": 48,
+      "canonical_repo_count": 9
+    },
+    {
+      "requested_owner": "yesodweb",
+      "package_count": 48,
+      "canonical_repo_count": 6
+    },
+    {
+      "requested_owner": "haskell",
+      "package_count": 47,
+      "canonical_repo_count": 14
+    },
+    {
+      "requested_owner": "fpco",
+      "package_count": 46,
+      "canonical_repo_count": 13
+    },
+    {
+      "requested_owner": "clusterlabs",
+      "package_count": 45,
+      "canonical_repo_count": 9
+    },
+    {
+      "requested_owner": "substack",
+      "package_count": 44,
+      "canonical_repo_count": 44
+    },
+    {
+      "requested_owner": "processone",
+      "package_count": 43,
+      "canonical_repo_count": 22
+    },
+    {
+      "requested_owner": "savonet",
+      "package_count": 43,
+      "canonical_repo_count": 22
+    },
+    {
+      "requested_owner": "jgm",
+      "package_count": 41,
+      "canonical_repo_count": 11
+    },
+    {
+      "requested_owner": "linux-rdma",
+      "package_count": 40,
+      "canonical_repo_count": 5
+    },
+    {
+      "requested_owner": "ament",
+      "package_count": 40,
+      "canonical_repo_count": 4
+    },
+    {
+      "requested_owner": "isaacs",
+      "package_count": 39,
+      "canonical_repo_count": 37
+    },
+    {
+      "requested_owner": "arcticaproject",
+      "package_count": 38,
+      "canonical_repo_count": 9
+    },
+    {
+      "requested_owner": "indilib",
+      "package_count": 38,
+      "canonical_repo_count": 1
+    },
+    {
+      "requested_owner": "janestreet",
+      "package_count": 37,
+      "canonical_repo_count": 19
+    },
+    {
+      "requested_owner": "rpm-software-management",
+      "package_count": 37,
+      "canonical_repo_count": 10
+    },
+    {
+      "requested_owner": "alexcrichton",
+      "package_count": 36,
+      "canonical_repo_count": 17
+    },
+    {
+      "requested_owner": "corosync",
+      "package_count": 36,
+      "canonical_repo_count": 2
+    },
+    {
+      "requested_owner": "mirage",
+      "package_count": 35,
+      "canonical_repo_count": 14
+    },
+    {
+      "requested_owner": "ndmitchell",
+      "package_count": 34,
+      "canonical_repo_count": 10
+    },
+    {
+      "requested_owner": "uim",
+      "package_count": 34,
+      "canonical_repo_count": 3
+    },
+    {
+      "requested_owner": "yi-editor",
+      "package_count": 34,
+      "canonical_repo_count": 3
+    },
+    {
+      "requested_owner": "bos",
+      "package_count": 33,
+      "canonical_repo_count": 11
+    },
+    {
+      "requested_owner": "phadej",
+      "package_count": 33,
+      "canonical_repo_count": 11
+    },
+    {
+      "requested_owner": "javaee",
+      "package_count": 32,
+      "canonical_repo_count": 22
+    },
+    {
+      "requested_owner": "jupyter",
+      "package_count": 32,
+      "canonical_repo_count": 13
+    },
+    {
+      "requested_owner": "pothosware",
+      "package_count": 32,
+      "canonical_repo_count": 10
+    },
+    {
+      "requested_owner": "tpm2-software",
+      "package_count": 32,
+      "canonical_repo_count": 5
+    },
+    {
+      "requested_owner": "starlink",
+      "package_count": 32,
+      "canonical_repo_count": 1
+    },
+    {
+      "requested_owner": "rime",
+      "package_count": 31,
+      "canonical_repo_count": 24
+    },
+    {
+      "requested_owner": "latchset",
+      "package_count": 31,
+      "canonical_repo_count": 10
+    },
+    {
+      "requested_owner": "opensuse",
+      "package_count": 30,
+      "canonical_repo_count": 11
+    },
+    {
+      "requested_owner": "azure",
+      "package_count": 28,
+      "canonical_repo_count": 21
+    },
+    {
+      "requested_owner": "clojure",
+      "package_count": 27,
+      "canonical_repo_count": 27
+    }
+  ]
+}

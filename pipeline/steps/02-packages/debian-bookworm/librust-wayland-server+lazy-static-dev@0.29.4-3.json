@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-wayland-server+lazy-static-dev@0.29.4-3",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "658c6817122a3f904b8bcc47ad2d16fcfec2f9f6ab4b8bd5a1726219ef3432b6",
+  "raw_entry": "Package: librust-wayland-server+lazy-static-dev\nSource: rust-wayland-server\nVersion: 0.29.4-3\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-wayland-server-0+lazy-static-dev (= 0.29.4-3), librust-wayland-server-0.29+lazy-static-dev (= 0.29.4-3), librust-wayland-server-0.29.4+lazy-static-dev (= 0.29.4-3)\nDepends: librust-wayland-server-dev (= 0.29.4-3), librust-lazy-static-1+default-dev (>= 1.0.2-~~)\nDescription: Bindings to the standard C implementation of the wayland protocol, server side - feature \"lazy_static\"\nMulti-Arch: same\nDescription-md5: 7f583839fba583a709a7b15fceaa0797\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-wayland-server/librust-wayland-server+lazy-static-dev_0.29.4-3_amd64.deb\nSize: 1240\nMD5sum: f490acbf088b7628df419e23b603cd04\nSHA256: 658c6817122a3f904b8bcc47ad2d16fcfec2f9f6ab4b8bd5a1726219ef3432b6"
+}

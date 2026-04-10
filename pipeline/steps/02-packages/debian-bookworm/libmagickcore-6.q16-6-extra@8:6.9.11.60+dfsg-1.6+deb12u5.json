@@ -1,0 +1,8 @@
+{
+  "package_id": "libmagickcore-6.q16-6-extra@8:6.9.11.60+dfsg-1.6+deb12u5",
+  "homepage": "https://www.imagemagick.org/",
+  "maintainer": "ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "87fd06028ff22fb1bfaf40a65f030cc2b43b74ab5704804d0988cc3bc167efb3",
+  "raw_entry": "Package: libmagickcore-6.q16-6-extra\nSource: imagemagick\nVersion: 8:6.9.11.60+dfsg-1.6+deb12u5\nInstalled-Size: 395\nMaintainer: ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libmagickcore-6.q16-1-extra, libmagickcore-6.q16-2-extra, libmagickcore-6.q16-3-extra, libmagickcore-6.q16-4-extra, libmagickcore-6.q16-5-extra, libmagickcore-extra\nDepends: libc6 (>= 2.35), libcairo2 (>= 1.6.0), libdjvulibre21 (>= 3.5.28), libglib2.0-0 (>= 2.12.0), libmagickcore-6.q16-6 (>= 8:6.9.11.24), libmagickwand-6.q16-6 (>= 8:6.9.10.2), libopenexr-3-1-30 (>= 3.1.5), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libwmflite-0.2-7 (>= 0.2.12), libxml2 (>= 2.7.4)\nRecommends: libjxr-tools\nSuggests: inkscape\nEnhances: libmagickcore-6.q16-6\nDescription: low-level image manipulation library - extra codecs (Q16)\nMulti-Arch: same\nHomepage: https://www.imagemagick.org/\nDescription-md5: a06d4ac082de7d3d4609131eb58764ca\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/i/imagemagick/libmagickcore-6.q16-6-extra_6.9.11.60+dfsg-1.6+deb12u5_amd64.deb\nSize: 174880\nMD5sum: 48176878848ba780c1c5a61674718424\nSHA256: 87fd06028ff22fb1bfaf40a65f030cc2b43b74ab5704804d0988cc3bc167efb3"
+}

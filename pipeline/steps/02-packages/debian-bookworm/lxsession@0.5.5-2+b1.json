@@ -1,0 +1,8 @@
+{
+  "package_id": "lxsession@0.5.5-2+b1",
+  "homepage": "http://www.lxde.org/",
+  "maintainer": "Debian LXDE Maintainers <pkg-lxde-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "60a15c4d769449187772a82cc23905e1189359707c06738aa27dbd2ff7c6524f",
+  "raw_entry": "Package: lxsession\nSource: lxsession (0.5.5-2)\nVersion: 0.5.5-2+b1\nInstalled-Size: 427\nMaintainer: Debian LXDE Maintainers <pkg-lxde-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: lxsession-data (<< 0.5.3-1)\nProvides: lxde-settings-daemon, x-session-manager\nDepends: libc6 (>= 2.14), libglib2.0-0 (>= 2.43.92), libgtk2.0-0 (>= 2.24.0), libx11-6, lsb-release, laptop-detect, lxpolkit | polkit-1-auth-agent, lxsession-data, lxsession-logout\nRecommends: lxde-session, lxsession-default-apps | lxsession-edit, openssh-client | ssh-client\nSuggests: gpicview, lxpanel, pcmanfm, consolekit | libpam-systemd\nBreaks: lxsession-data (<< 0.5.3-1)\nDescription: LXDE default session manager\nMulti-Arch: allowed\nHomepage: http://www.lxde.org/\nDescription-md5: b1c7a3a2017d1b5ecb4aee1adb2da870\nTag: interface::graphical, interface::x11, role::program, uitoolkit::gtk\nSection: x11\nPriority: optional\nFilename: pool/main/l/lxsession/lxsession_0.5.5-2+b1_amd64.deb\nSize: 113912\nMD5sum: 7f6967b439b07ebcbac7c5688fc84463\nSHA256: 60a15c4d769449187772a82cc23905e1189359707c06738aa27dbd2ff7c6524f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "icecc@1.4-1",
+  "homepage": "https://github.com/icecc/icecream",
+  "maintainer": "Debian KDE Extras Team <pkg-kde-extras@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e6e32090627b69ec74cf0ec451b37b1102eedc45a5635e8d9c1a899d420077de",
+  "raw_entry": "Package: icecc\nVersion: 1.4-1\nInstalled-Size: 921\nMaintainer: Debian KDE Extras Team <pkg-kde-extras@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libarchive13 (>= 3.3.3), libc6 (>= 2.33), libcap-ng0 (>= 0.7.9), libgcc-s1 (>= 3.0), liblzo2-2 (>= 2.02), libstdc++6 (>= 9), libzstd1 (>= 1.4.0), adduser, lsb-base, file, g++ | c++-compiler | c-compiler\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: logrotate\nSuggests: icecc-monitor, clang\nDescription: distributed compiler (client and server)\nHomepage: https://github.com/icecc/icecream\nDescription-md5: e7de76b64730752c795cedcf1cbcee94\nTag: admin::cluster, devel::buildtools, devel::compiler, implemented-in::c++,\n implemented-in::perl, interface::commandline, interface::daemon,\n network::client, network::server, role::program, scope::utility,\n works-with::software:source\nSection: devel\nPriority: optional\nFilename: pool/main/i/icecc/icecc_1.4-1_amd64.deb\nSize: 276628\nMD5sum: a9d5f50ba7ee5845918c2df08aaae7df\nSHA256: e6e32090627b69ec74cf0ec451b37b1102eedc45a5635e8d9c1a899d420077de"
+}

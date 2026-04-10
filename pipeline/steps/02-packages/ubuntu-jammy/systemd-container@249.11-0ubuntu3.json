@@ -1,0 +1,8 @@
+{
+  "package_id": "systemd-container@249.11-0ubuntu3",
+  "homepage": "https://www.freedesktop.org/wiki/Software/systemd",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "sha256": "d06f512ec0903633178086eecb532841e4b9d959f7c2903670a3e9fa8cd54737",
+  "raw_entry": "Package: systemd-container\nArchitecture: amd64\nVersion: 249.11-0ubuntu3\nMulti-Arch: foreign\nPriority: optional\nSection: admin\nSource: systemd\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1370\nDepends: libacl1 (>= 2.2.23), libbz2-1.0, libc6 (>= 2.34), libcurl3-gnutls (>= 7.16.3), libgcrypt20 (>= 1.9.0), liblzma5 (>= 5.1.1alpha+20120614), libseccomp2 (>= 2.3.1), libselinux1 (>= 3.1~), systemd (= 249.11-0ubuntu3), zlib1g (>= 1:1.1.4), default-dbus-system-bus | dbus-system-bus\nRecommends: libnss-mymachines\nFilename: pool/main/s/systemd/systemd-container_249.11-0ubuntu3_amd64.deb\nSize: 388892\nMD5sum: c180d4e0847facfbb328bb2ac7a4a0f8\nSHA1: a0e027fdaadedadf64b221b0da79c7eab4808faf\nSHA256: d06f512ec0903633178086eecb532841e4b9d959f7c2903670a3e9fa8cd54737\nSHA512: 7b0a2442f6e662bf84a01dc078d73df75f45583956128139ff36f69e2b56c4694d6a7da4e608e5a2ef2e6ffcbb716cda9a11998cb735ae670dd84201c379d8ef\nHomepage: https://www.freedesktop.org/wiki/Software/systemd\nDescription: systemd container/nspawn tools\nDescription-md5: 06057fffc2ba14e4be80360a092a18b4"
+}

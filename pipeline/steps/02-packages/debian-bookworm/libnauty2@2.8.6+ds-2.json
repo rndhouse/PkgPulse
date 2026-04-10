@@ -1,0 +1,8 @@
+{
+  "package_id": "libnauty2@2.8.6+ds-2",
+  "homepage": "https://pallini.di.uniroma1.it",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "38ab75377f7021941621af6e23c63146acb351523811973ffc7e23c7321d986e",
+  "raw_entry": "Package: libnauty2\nSource: nauty\nVersion: 2.8.6+ds-2\nInstalled-Size: 3444\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libnauty\nDepends: libc6 (>= 2.14), libcliquer1\nSuggests: nauty (= 2.8.6+ds-2), nauty-doc\nConflicts: libnauty\nDescription: library for graph automorphisms -- library package\nMulti-Arch: same\nHomepage: https://pallini.di.uniroma1.it\nDescription-md5: e639993c2c7ce968c7db4b545876d6ff\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/n/nauty/libnauty2_2.8.6+ds-2_amd64.deb\nSize: 521224\nMD5sum: aa7cfd70bea74ac0d823ccba56ee75be\nSHA256: 38ab75377f7021941621af6e23c63146acb351523811973ffc7e23c7321d986e"
+}

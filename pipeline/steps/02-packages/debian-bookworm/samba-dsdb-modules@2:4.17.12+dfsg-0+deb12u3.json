@@ -1,0 +1,8 @@
+{
+  "package_id": "samba-dsdb-modules@2:4.17.12+dfsg-0+deb12u3",
+  "homepage": "https://www.samba.org",
+  "maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "18b468c63a4e5d645c1cb5c60420e7befe878adf4e702ba3afc47361e0afc6a3",
+  "raw_entry": "Package: samba-dsdb-modules\nSource: samba\nVersion: 2:4.17.12+dfsg-0+deb12u3\nInstalled-Size: 1563\nMaintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libgpgme11 (>= 1.2.0), samba-libs (= 2:4.17.12+dfsg-0+deb12u3), libldb2 (= 2:2.6.2+samba4.17.12+dfsg-0+deb12u3), libbsd0 (>= 0.0), libc6 (>= 2.33), libcrypt1 (>= 1:4.1.0), libgnutls30 (>= 3.7.0), libtalloc2 (>= 2.3.4~), libtdb1 (>= 1.4.7~), libtevent0 (>= 0.13.0~)\nEnhances: libldb2\nDescription: Samba Directory Services Database\nMulti-Arch: same\nHomepage: https://www.samba.org\nDescription-md5: ed8b020cf571b2c155dd3360d7f05bb3\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/samba/samba-dsdb-modules_4.17.12+dfsg-0+deb12u3_amd64.deb\nSize: 317140\nMD5sum: 7db53f19c06f442c88b1c9a96e1455d9\nSHA256: 18b468c63a4e5d645c1cb5c60420e7befe878adf4e702ba3afc47361e0afc6a3"
+}

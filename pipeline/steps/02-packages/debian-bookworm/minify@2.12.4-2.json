@@ -1,0 +1,8 @@
+{
+  "package_id": "minify@2.12.4-2",
+  "homepage": "https://github.com/tdewolff/minify",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fe590f5183740fed4cb1ac4d4df5258e464bfa2f52d5623c0df3c25f999d2155",
+  "raw_entry": "Package: minify\nSource: golang-github-tdewolff-minify\nVersion: 2.12.4-2\nInstalled-Size: 4377\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34)\nDescription: CLI implementation of the Go minify library package\nHomepage: https://github.com/tdewolff/minify\nDescription-md5: fd4d806fa5b8a6335792a2ef03c278f2\nStatic-Built-Using: golang-1.19 (= 1.19.6-2), golang-fsnotify (= 1.6.0-2), golang-github-djherbis-atime (= 1.1.0-2), golang-github-dustin-go-humanize (= 1.0.0-3), golang-github-matryer-try (= 1+git20161228.6.9ac251b-4), golang-github-spf13-pflag (= 1.0.6~git20210604-d5e0c0615ace-1), golang-github-tdewolff-parse (= 2.6.5-1), golang-golang-x-sys (= 0.3.0-1)\nSection: devel\nPriority: optional\nFilename: pool/main/g/golang-github-tdewolff-minify/minify_2.12.4-2_amd64.deb\nSize: 1522192\nMD5sum: c0e4490ce1eb1b5ccfc4af4eb9d774e1\nSHA256: fe590f5183740fed4cb1ac4d4df5258e464bfa2f52d5623c0df3c25f999d2155"
+}

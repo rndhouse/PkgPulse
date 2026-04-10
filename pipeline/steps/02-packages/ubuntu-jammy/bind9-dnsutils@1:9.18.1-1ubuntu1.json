@@ -1,0 +1,8 @@
+{
+  "package_id": "bind9-dnsutils@1:9.18.1-1ubuntu1",
+  "homepage": "https://www.isc.org/downloads/bind/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian DNS Team <team+dns@tracker.debian.org>",
+  "sha256": "9c15b93b8677479e1e8f62b617c4b95f8b3d3ef70535cf9f878e15c224ac9540",
+  "raw_entry": "Package: bind9-dnsutils\nArchitecture: amd64\nVersion: 1:9.18.1-1ubuntu1\nPriority: standard\nSection: net\nSource: bind9\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian DNS Team <team+dns@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 484\nProvides: dnsutils\nDepends: bind9-host | host, bind9-libs (= 1:9.18.1-1ubuntu1), libc6 (>= 2.34), libedit2 (>= 2.11-20080614-0), libidn2-0 (>= 2.0.0), libkrb5-3 (>= 1.6.dfsg.2)\nConflicts: bind-dnsutils (<< 1:9.13.6~), dnsutils (<< 1:9.13.6~)\nBreaks: bind-dnsutils (<< 1:9.13.6~), dnsutils (<< 1:9.13.6~)\nFilename: pool/main/b/bind9/bind9-dnsutils_9.18.1-1ubuntu1_amd64.deb\nSize: 149130\nMD5sum: c4a8a99ea9ff943c807ccf204fd6de79\nSHA1: 8798b4acf35c9aceafa511f81dc10f716ea82926\nSHA256: 9c15b93b8677479e1e8f62b617c4b95f8b3d3ef70535cf9f878e15c224ac9540\nSHA512: 527d5eed67cff33858654f9a4b5463ce01469634ae54115b6e84d3c1b548d17d27ef39d486fecd5bcbffec62f3e595669285882de2300698e17e865e7b639eca\nHomepage: https://www.isc.org/downloads/bind/\nDescription: Clients provided with BIND 9\nTask: standard\nDescription-md5: 41cc23046dad427af742ed10a4568530"
+}

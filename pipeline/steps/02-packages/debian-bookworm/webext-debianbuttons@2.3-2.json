@@ -1,0 +1,8 @@
+{
+  "package_id": "webext-debianbuttons@2.3-2",
+  "homepage": "https://icedeb.ktnx.net/",
+  "maintainer": "Mozilla Extension Packaging Team <pkg-mozext-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "ae2397c1773f002b2ff228a111c52a9cd0ab277f0a565d7d44c23577c0c4848b",
+  "raw_entry": "Package: webext-debianbuttons\nSource: debianbuttons\nVersion: 2.3-2\nInstalled-Size: 68\nMaintainer: Mozilla Extension Packaging Team <pkg-mozext-maintainers@alioth-lists.debian.net>\nArchitecture: all\nReplaces: xul-ext-debianbuttons (<< 2.0)\nDepends: firefox-esr (>= 50) | firefox (>= 50)\nBreaks: xul-ext-debianbuttons (<< 2.0)\nDescription: Buttons for querying Debian-related pages with Firefox\nHomepage: https://icedeb.ktnx.net/\nDescription-md5: 0defc5779d8a0ebd87edc26f4263e84b\nTag: implemented-in::ecmascript, role::plugin, suite::debian, suite::mozilla,\n use::browsing\nSection: web\nPriority: optional\nFilename: pool/main/d/debianbuttons/webext-debianbuttons_2.3-2_all.deb\nSize: 18980\nMD5sum: d0baa5404a1aba3855481ec997184284\nSHA256: ae2397c1773f002b2ff228a111c52a9cd0ab277f0a565d7d44c23577c0c4848b"
+}

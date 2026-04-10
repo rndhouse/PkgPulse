@@ -1,0 +1,8 @@
+{
+  "package_id": "libhdf5-openmpi-103-1@1.10.8+repack1-1",
+  "homepage": "http://hdfgroup.org/HDF5/",
+  "maintainer": "Gilles Filippini <pini@debian.org>",
+  "original_maintainer": null,
+  "sha256": "eeb081c92be264afc96416b991b0a9d1c8d50b2d97d0367d3c1c185c74cabd97",
+  "raw_entry": "Package: libhdf5-openmpi-103-1\nSource: hdf5\nVersion: 1.10.8+repack1-1\nInstalled-Size: 4068\nMaintainer: Gilles Filippini <pini@debian.org>\nArchitecture: amd64\nReplaces: libhdf5-openmpi-103 (<< 1.10.5)\nDepends: libc6 (>= 2.34), libcurl4 (>= 7.16.2), libopenmpi3 (>= 4.1.4), libssl3 (>= 3.0.0), libsz2 (>= 1.0.6), zlib1g (>= 1:1.1.4)\nBreaks: libhdf5-openmpi-103 (<< 1.10.5)\nDescription: HDF5 - C runtime files - OpenMPI version\nMulti-Arch: same\nHomepage: http://hdfgroup.org/HDF5/\nDescription-md5: 9075165887209e7211568015540d7e11\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/h/hdf5/libhdf5-openmpi-103-1_1.10.8+repack1-1_amd64.deb\nSize: 1278896\nMD5sum: 1ad09d408c1fcda0a4f9d6eac61d012c\nSHA256: eeb081c92be264afc96416b991b0a9d1c8d50b2d97d0367d3c1c185c74cabd97"
+}

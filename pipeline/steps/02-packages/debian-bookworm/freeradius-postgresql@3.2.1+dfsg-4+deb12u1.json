@@ -1,0 +1,8 @@
+{
+  "package_id": "freeradius-postgresql@3.2.1+dfsg-4+deb12u1",
+  "homepage": "http://www.freeradius.org/",
+  "maintainer": "Debian FreeRADIUS Packaging Team <pkg-freeradius-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "619dfa7b1aec9646b4018354fd93a11f5c88667103ab1624dc10e70f77cc65d1",
+  "raw_entry": "Package: freeradius-postgresql\nSource: freeradius\nVersion: 3.2.1+dfsg-4+deb12u1\nInstalled-Size: 69\nMaintainer: Debian FreeRADIUS Packaging Team <pkg-freeradius-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: freeradius (= 3.2.1+dfsg-4+deb12u1), libc6 (>= 2.15), libpq5 (>= 8.4~)\nDescription: PostgreSQL module for FreeRADIUS server\nHomepage: http://www.freeradius.org/\nDescription-md5: 21c022ad780dbebcad8db320d076ccd0\nTag: implemented-in::c, protocol::radius, role::plugin,\n security::authentication, works-with::db\nSection: net\nPriority: optional\nFilename: pool/main/f/freeradius/freeradius-postgresql_3.2.1+dfsg-4+deb12u1_amd64.deb\nSize: 18392\nMD5sum: 2a6e98d250ebb7040999e30e49fa1fc2\nSHA256: 619dfa7b1aec9646b4018354fd93a11f5c88667103ab1624dc10e70f77cc65d1"
+}

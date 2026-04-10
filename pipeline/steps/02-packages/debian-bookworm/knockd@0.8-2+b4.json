@@ -1,0 +1,8 @@
+{
+  "package_id": "knockd@0.8-2+b4",
+  "homepage": "http://www.zeroflux.org/projects/knock",
+  "maintainer": "Leo Antunes <costela@debian.org>",
+  "original_maintainer": null,
+  "sha256": "67ec8a9375d092724c5f9844c64398e7d51f609a4e0dd330cc49ecd73283f1d3",
+  "raw_entry": "Package: knockd\nSource: knockd (0.8-2)\nVersion: 0.8-2+b4\nInstalled-Size: 110\nMaintainer: Leo Antunes <costela@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libpcap0.8 (>= 0.9.8), logrotate, lsb-base (>= 11.0.0)\nDescription: small port-knock daemon\nHomepage: http://www.zeroflux.org/projects/knock\nDescription-md5: 299f4f026135628095f21e7271283e1f\nTag: implemented-in::c, interface::daemon, network::server,\n protocol::ethernet, role::program\nSection: net\nPriority: optional\nFilename: pool/main/k/knockd/knockd_0.8-2+b4_amd64.deb\nSize: 29944\nMD5sum: 263aa089a4475d47f29abea0a9dbcc8c\nSHA256: 67ec8a9375d092724c5f9844c64398e7d51f609a4e0dd330cc49ecd73283f1d3"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libomp5-14@1:14.0.6-12",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "348a9d81c23fe7f2b632c44345bf0c1dfdefe40144e7684a07678755a3deaec9",
+  "raw_entry": "Package: libomp5-14\nSource: llvm-toolchain-14\nVersion: 1:14.0.6-12\nInstalled-Size: 2340\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libomp-x.y\nProvides: libomp-x.y\nDepends: libc6 (>= 2.34)\nConflicts: libomp-x.y\nBreaks: libomp5 (<< 44)\nDescription: LLVM OpenMP runtime\nMulti-Arch: same\nHomepage: https://www.llvm.org/\nDescription-md5: e28f50eb4beb8e316b69da2c1c0194c3\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-14/libomp5-14_14.0.6-12_amd64.deb\nSize: 383468\nMD5sum: 9b676efcba494247ff0f359d125a25d9\nSHA256: 348a9d81c23fe7f2b632c44345bf0c1dfdefe40144e7684a07678755a3deaec9"
+}

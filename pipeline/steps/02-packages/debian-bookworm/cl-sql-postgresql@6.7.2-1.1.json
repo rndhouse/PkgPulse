@@ -1,0 +1,8 @@
+{
+  "package_id": "cl-sql-postgresql@6.7.2-1.1",
+  "homepage": "http://clsql.kpe.io/",
+  "maintainer": "Kevin M. Rosenberg <kmr@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b60bab04396395780de3a79f6614f63358cf94c7c4b7c7cc9746b2ff0f9d52c0",
+  "raw_entry": "Package: cl-sql-postgresql\nSource: cl-sql\nVersion: 6.7.2-1.1\nInstalled-Size: 86\nMaintainer: Kevin M. Rosenberg <kmr@debian.org>\nArchitecture: all\nProvides: cl-sql-backend\nDepends: cl-sql (= 6.7.2-1.1), libpq-dev, cl-sql-uffi (>= 6.7.2-1.1)\nDescription: CLSQL database backend, PostgreSQL via library\nHomepage: http://clsql.kpe.io/\nDescription-md5: 79c554ec7f1bb4e04b6f728ca8577135\nTag: devel::lang:lisp, devel::lang:sql, devel::library, implemented-in::lisp,\n role::app-data, works-with::db\nSection: lisp\nPriority: optional\nFilename: pool/main/c/cl-sql/cl-sql-postgresql_6.7.2-1.1_all.deb\nSize: 49552\nMD5sum: cb56e41e8f027de26a9a20c0daed1721\nSHA256: b60bab04396395780de3a79f6614f63358cf94c7c4b7c7cc9746b2ff0f9d52c0"
+}

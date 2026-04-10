@@ -1,0 +1,8 @@
+{
+  "package_id": "munin-plugins-core@2.0.73-1",
+  "homepage": "https://munin-monitoring.org",
+  "maintainer": "Munin Debian Maintainers <team+munin@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a0c12ad6239eb266a3c2d49a13b15e6cdae6a3aa9b8359a792a51ac1703279d5",
+  "raw_entry": "Package: munin-plugins-core\nSource: munin\nVersion: 2.0.73-1\nInstalled-Size: 1050\nMaintainer: Munin Debian Maintainers <team+munin@tracker.debian.org>\nArchitecture: all\nProvides: munin-plugins\nDepends: perl:any, munin-common (>= 2.0.73-1)\nRecommends: libnet-snmp-perl\nSuggests: acpi | lm-sensors, conntrack, default-mysql-client, ethtool, hdparm, libdbd-pg-perl, libhttp-date-perl, liblwp-useragent-determined-perl, libnet-ip-perl, libnet-irc-perl, libnet-ldap-perl, libnet-netmask-perl, libnet-telnet-perl, libxml-parser-perl, libxml-simple-perl, libcache-cache-perl, libdbd-mysql-perl, libnet-dns-perl, libwww-perl, logtail, net-tools, python3, ruby, smartmontools\nDescription: network-wide graphing framework (plugins for node)\nHomepage: https://munin-monitoring.org\nDescription-md5: 54f782cba4c609cd5afb2583f47afa8a\nSection: net\nPriority: optional\nFilename: pool/main/m/munin/munin-plugins-core_2.0.73-1_all.deb\nSize: 242116\nMD5sum: 7ea6d07e6d0303ab39fb6d930a292ba0\nSHA256: a0c12ad6239eb266a3c2d49a13b15e6cdae6a3aa9b8359a792a51ac1703279d5"
+}

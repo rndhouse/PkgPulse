@@ -1,0 +1,8 @@
+{
+  "package_id": "init@1.62",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "sha256": "f5bb86fc35a352e087955f7674c852dedca764b7a2ceaceec8129e54a76b6347",
+  "raw_entry": "Package: init\nArchitecture: amd64\nVersion: 1.62\nMulti-Arch: foreign\nPriority: important\nSection: metapackages\nSource: init-system-helpers\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 22\nPre-Depends: systemd-sysv\nDepends: init-system-helpers (>= 1.25)\nFilename: pool/main/i/init-system-helpers/init_1.62_amd64.deb\nSize: 5412\nMD5sum: 41833e266b3dd6ff1225eeb8f72535ba\nSHA1: 024fcfd1f6142cf30845e9a9f2240821be55be9f\nSHA256: f5bb86fc35a352e087955f7674c852dedca764b7a2ceaceec8129e54a76b6347\nSHA512: ad3118b95adb2906375d122ae277469ee135c63c489bdc8a7366065e5f86d007540a6b824748552dae4dd3cfa459139360566fae00e05634381990e0b251b27c\nDescription: metapackage ensuring an init system is installed\nTask: minimal\nImportant: yes\nDescription-md5: 12a082503782e774ffe62fa80de49eb6"
+}

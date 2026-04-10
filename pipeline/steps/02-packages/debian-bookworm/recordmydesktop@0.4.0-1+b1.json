@@ -1,0 +1,8 @@
+{
+  "package_id": "recordmydesktop@0.4.0-1+b1",
+  "homepage": "https://enselic.github.io/recordmydesktop/",
+  "maintainer": "José L. Redrejo Rodríguez <jredrejo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "071d06a14b84f2806d04c9d3e297469f300c68d97dcb4800e2afa0900af85cb4",
+  "raw_entry": "Package: recordmydesktop\nSource: recordmydesktop (0.4.0-1)\nVersion: 0.4.0-1+b1\nInstalled-Size: 125\nMaintainer: José L. Redrejo Rodríguez <jredrejo@debian.org>\nArchitecture: amd64\nDepends: libasound2 (>= 1.0.16), libc6 (>= 2.14), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, libogg0 (>= 1.0rc3), libpopt0 (>= 1.14), libtheora0 (>= 0.0.0.alpha7.dfsg), libvorbis0a (>= 1.1.2), libvorbisenc2 (>= 1.1.2), libx11-6 (>= 2:1.4.99.1), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, zlib1g (>= 1:1.1.4)\nConflicts: gtk-recordmydesktop (<< 0.3.5)\nDescription: Captures audio-video data of a Linux desktop session\nHomepage: https://enselic.github.io/recordmydesktop/\nDescription-md5: d5386212c64f5cbe4193f1767ef4ee38\nTag: implemented-in::c, interface::commandline, interface::graphical,\n interface::x11, role::program, scope::utility, uitoolkit::xlib,\n use::learning, use::storing, works-with-format::oggtheora,\n works-with::audio, works-with::video, x11::application\nSection: video\nPriority: optional\nFilename: pool/main/r/recordmydesktop/recordmydesktop_0.4.0-1+b1_amd64.deb\nSize: 53220\nMD5sum: 123fd771a89fc0295a462c8842d74422\nSHA256: 071d06a14b84f2806d04c9d3e297469f300c68d97dcb4800e2afa0900af85cb4"
+}

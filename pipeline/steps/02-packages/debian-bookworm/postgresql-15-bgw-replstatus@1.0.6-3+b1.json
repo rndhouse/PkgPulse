@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-bgw-replstatus@1.0.6-3+b1",
+  "homepage": "https://github.com/mhagander/bgw_replstatus",
+  "maintainer": "Magnus Hagander <magnus@hagander.net>",
+  "original_maintainer": null,
+  "sha256": "f5cbd85f4a4b62febf6a282a1c49ed9c65de49467250fd6c4233a1ae34b6f75e",
+  "raw_entry": "Package: postgresql-15-bgw-replstatus\nSource: bgw-replstatus (1.0.6-3)\nVersion: 1.0.6-3+b1\nInstalled-Size: 47\nMaintainer: Magnus Hagander <magnus@hagander.net>\nArchitecture: amd64\nDepends: libc6 (>= 2.10), postgresql-15, postgresql-15-jit-llvm (>= 14)\nDescription: report whether PostgreSQL node is master or standby\nHomepage: https://github.com/mhagander/bgw_replstatus\nDescription-md5: 7e371a1d6723626aa24d871ac297fe98\nSection: database\nPriority: optional\nFilename: pool/main/b/bgw-replstatus/postgresql-15-bgw-replstatus_1.0.6-3+b1_amd64.deb\nSize: 15600\nMD5sum: 28cee6a4a43ce5dc65927a5298bb84c1\nSHA256: f5cbd85f4a4b62febf6a282a1c49ed9c65de49467250fd6c4233a1ae34b6f75e"
+}

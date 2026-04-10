@@ -1,0 +1,8 @@
+{
+  "package_id": "gpm@1.20.7-10+b1",
+  "homepage": "https://nico.schottelius.org/software/gpm/",
+  "maintainer": "Axel Beckert <abe@debian.org>",
+  "original_maintainer": null,
+  "sha256": "73ae58bf46309e9d5f032d2ed6778444362f3b3206f7386becca4b4c41471b22",
+  "raw_entry": "Package: gpm\nSource: gpm (1.20.7-10)\nVersion: 1.20.7-10+b1\nInstalled-Size: 521\nMaintainer: Axel Beckert <abe@debian.org>\nArchitecture: amd64\nDepends: lsb-base (>= 3.2-13), ucf, debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34), libgpm2 (>= 1.20.7)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: General Purpose Mouse interface\nMulti-Arch: foreign\nHomepage: https://nico.schottelius.org/software/gpm/\nDescription-md5: f4d37ad222a8606e714a0eb799261d0d\nTag: hardware::input, hardware::input:mouse, implemented-in::c,\n interface::daemon, interface::text-mode, network::server, role::program\nSection: misc\nPriority: optional\nFilename: pool/main/g/gpm/gpm_1.20.7-10+b1_amd64.deb\nSize: 178704\nMD5sum: b4323addd398ff9b0fa1cb299f0b7a23\nSHA256: 73ae58bf46309e9d5f032d2ed6778444362f3b3206f7386becca4b4c41471b22"
+}

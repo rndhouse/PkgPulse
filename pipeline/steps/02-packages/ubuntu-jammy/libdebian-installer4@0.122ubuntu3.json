@@ -1,0 +1,8 @@
+{
+  "package_id": "libdebian-installer4@0.122ubuntu3",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Install System Team <debian-boot@lists.debian.org>",
+  "sha256": "f63c4df2131257fe2a01c22d4c6a3d4265c4b893d576666aacc4c3bbc2aed703",
+  "raw_entry": "Package: libdebian-installer4\nArchitecture: amd64\nVersion: 0.122ubuntu3\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: libdebian-installer\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Install System Team <debian-boot@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 86\nDepends: libc6 (>= 2.33)\nBreaks: cdebootstrap (<< 0.7.6+)\nFilename: pool/main/libd/libdebian-installer/libdebian-installer4_0.122ubuntu3_amd64.deb\nSize: 24118\nMD5sum: 93ca27e4fd48d5e770f9636cc5ee204c\nSHA1: a9163c92cd36c2b0831691c3dee1ac07f54d8d61\nSHA256: f63c4df2131257fe2a01c22d4c6a3d4265c4b893d576666aacc4c3bbc2aed703\nSHA512: 7e1ce29c7522e33372fc645b2257d63cd5112f5209265e35b9f1734363ca8d8bb231b22fa4174d76a0ec0a959baeed2e703cf42a7ad31811ffaac5bcc3b9f213\nDescription: Library of common debian-installer functions\nTask: ubuntu-live, kubuntu-live, xubuntu-live, ubuntukylin-live, ubuntu-mate-live, ubuntu-budgie-live\nDescription-md5: 00094361ed8983bbb1d7b850c62f3e1d"
+}

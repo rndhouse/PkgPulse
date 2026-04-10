@@ -1,0 +1,8 @@
+{
+  "package_id": "network-manager-ssh-gnome@1.2.11-1",
+  "homepage": "https://github.com/danfruehauf/NetworkManager-ssh/",
+  "maintainer": "Lennart Weller <lhw@ring0.de>",
+  "original_maintainer": null,
+  "sha256": "2afb03a4f18fd0b63c72155f5eb6ecd1620adc701de867fb15a1f270cb0fc15f",
+  "raw_entry": "Package: network-manager-ssh-gnome\nSource: network-manager-ssh\nVersion: 1.2.11-1\nInstalled-Size: 364\nMaintainer: Lennart Weller <lhw@ring0.de>\nArchitecture: amd64\nReplaces: network-manager-ssh-gnome (<< 1.2.0-1~)\nDepends: network-manager-ssh (= 1.2.11-1), libc6 (>= 2.4), libglib2.0-0 (>= 2.31.8), libgtk-3-0 (>= 3.0.0), libnm0 (>= 1.1.90), libnma0 (>= 1.1.90), libsecret-1-0 (>= 0.18)\nBreaks: network-manager-ssh (<< 1.2.0-1~)\nDescription: network management framework (SSH plugin GNOME GUI)\nHomepage: https://github.com/danfruehauf/NetworkManager-ssh/\nDescription-md5: 9c68395f1c234b64b0417829ef590b38\nTag: uitoolkit::gtk\nSection: net\nPriority: optional\nFilename: pool/main/n/network-manager-ssh/network-manager-ssh-gnome_1.2.11-1_amd64.deb\nSize: 47488\nMD5sum: 6540eb450cfa54ed0e8c2d618a2a95cc\nSHA256: 2afb03a4f18fd0b63c72155f5eb6ecd1620adc701de867fb15a1f270cb0fc15f"
+}

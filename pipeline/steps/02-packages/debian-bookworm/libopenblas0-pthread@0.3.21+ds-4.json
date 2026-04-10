@@ -1,0 +1,8 @@
+{
+  "package_id": "libopenblas0-pthread@0.3.21+ds-4",
+  "homepage": "https://www.openblas.net/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4f7e4561dbfa9286c671c91350204fbda7afad675500e59cd4a56f84604844f8",
+  "raw_entry": "Package: libopenblas0-pthread\nSource: openblas\nVersion: 0.3.21+ds-4\nInstalled-Size: 43285\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libblas.so.3, liblapack.so.3\nDepends: libc6 (>= 2.34), libgfortran5 (>= 8)\nBreaks: libatlas3-base (<< 3.10.3-4~), libblas3 (<< 3.7.1-2~), liblapack3 (<< 3.7.1-2~), libopenblas-dev (<< 0.2.20+ds-3~)\nDescription: Optimized BLAS (linear algebra) library (shared lib, pthread)\nMulti-Arch: same\nHomepage: https://www.openblas.net/\nDescription-md5: 878fc58626e40a671fced8b9447b600b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/openblas/libopenblas0-pthread_0.3.21+ds-4_amd64.deb\nSize: 6709044\nMD5sum: 62a6aee641127667f3c93dbae8d602b4\nSHA256: 4f7e4561dbfa9286c671c91350204fbda7afad675500e59cd4a56f84604844f8"
+}

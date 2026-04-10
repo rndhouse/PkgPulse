@@ -1,0 +1,8 @@
+{
+  "package_id": "redmine-sqlite@5.0.4-5+deb12u1",
+  "homepage": "https://www.redmine.org",
+  "maintainer": "Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e9e35fb7b31164407cdc14ac3bfa5c3ade4f4b1e7f4f843348780e2be64ac96b",
+  "raw_entry": "Package: redmine-sqlite\nSource: redmine\nVersion: 5.0.4-5+deb12u1\nInstalled-Size: 121\nMaintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: dbconfig-sqlite3 | dbconfig-no-thanks, ruby-sqlite3 (>= 1.4.0~), sqlite3\nRecommends: redmine (= 5.0.4-5+deb12u1)\nDescription: metapackage providing sqlite dependencies for Redmine\nHomepage: https://www.redmine.org\nDescription-md5: 92a51359a57c7c0c86638eb96a7a1e4e\nTag: role::metapackage\nSection: web\nPriority: optional\nFilename: pool/main/r/redmine/redmine-sqlite_5.0.4-5+deb12u1_all.deb\nSize: 115708\nMD5sum: 5b3462f1aa099748815e3b387af85124\nSHA256: e9e35fb7b31164407cdc14ac3bfa5c3ade4f4b1e7f4f843348780e2be64ac96b"
+}

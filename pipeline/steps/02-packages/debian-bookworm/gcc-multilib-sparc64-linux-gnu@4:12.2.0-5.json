@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-multilib-sparc64-linux-gnu@4:12.2.0-5",
+  "homepage": null,
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "41d6d33e2423149f8562261e0afc02c2b02d71fd7beb1319138ae25f784d622b",
+  "raw_entry": "Package: gcc-multilib-sparc64-linux-gnu\nSource: gcc-defaults-ports (1.204)\nVersion: 4:12.2.0-5\nInstalled-Size: 6\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: cpp-sparc64-linux-gnu (= 4:12.2.0-5), gcc-sparc64-linux-gnu (= 4:12.2.0-5), gcc-12-multilib-sparc64-linux-gnu (>= 12.2.0-1~)\nRecommends: libc6-dev-sparc64-cross | libc-dev-sparc64-cross\nSuggests: make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb-sparc64-linux-gnu, gcc-doc\nDescription: GNU C compiler for the sparc64 architecture\nDescription-md5: 8a8521de32d5effc17c6a89a9ab1b005\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-defaults-ports/gcc-multilib-sparc64-linux-gnu_12.2.0-5_amd64.deb\nSize: 1080\nMD5sum: a933ee2788b2f5994d0ff47c66db215d\nSHA256: 41d6d33e2423149f8562261e0afc02c2b02d71fd7beb1319138ae25f784d622b"
+}

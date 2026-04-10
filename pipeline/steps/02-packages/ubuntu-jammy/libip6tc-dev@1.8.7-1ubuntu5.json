@@ -1,0 +1,8 @@
+{
+  "package_id": "libip6tc-dev@1.8.7-1ubuntu5",
+  "homepage": "https://www.netfilter.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "sha256": "079b9a3ca45371e25a6dafd9898c96f91cb3d07815b1e66ffdb62aa5c0fe1aa7",
+  "raw_entry": "Package: libip6tc-dev\nArchitecture: amd64\nVersion: 1.8.7-1ubuntu5\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: iptables\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 55\nDepends: libip6tc2 (= 1.8.7-1ubuntu5)\nBreaks: iptables-dev (<< 1.6.0-3), libiptc-dev (<< 1.8.4-2)\nReplaces: iptables-dev (<< 1.6.0-3), libiptc-dev (<< 1.8.4-2)\nFilename: pool/main/i/iptables/libip6tc-dev_1.8.7-1ubuntu5_amd64.deb\nSize: 5854\nMD5sum: 368ca16c3de9be5c6d391163920ef6e9\nSHA1: 5380dab250f73ce8f2632a0c71e9c103343f5130\nSHA256: 079b9a3ca45371e25a6dafd9898c96f91cb3d07815b1e66ffdb62aa5c0fe1aa7\nSHA512: 44c06f16465debd4dbc2574c4e5154297005f5efb343a0224f3a13770dd73f7acbdce91b6a40bd27b4e97fa4707a4fe2df8901d50b1c31ee39ef2165a10f6ad6\nHomepage: https://www.netfilter.org/\nDescription: Development files for libip6tc\nDescription-md5: 5aa1a942d789bc4e4e4b82a67ce3e0fd"
+}

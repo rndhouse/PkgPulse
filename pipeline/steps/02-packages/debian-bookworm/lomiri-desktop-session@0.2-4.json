@@ -1,0 +1,8 @@
+{
+  "package_id": "lomiri-desktop-session@0.2-4",
+  "homepage": "https://gitlab.com/ubports/development/core/lomiri-session",
+  "maintainer": "Debian UBports Team <team+ubports@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7725ba75abb14592de96e2b0b75c985714f31944ae6be12a755ec5e90c2f1741",
+  "raw_entry": "Package: lomiri-desktop-session\nSource: lomiri-session\nVersion: 0.2-4\nInstalled-Size: 25\nMaintainer: Debian UBports Team <team+ubports@tracker.debian.org>\nArchitecture: all\nDepends: dbus, pulseaudio | pipewire-pulse, lomiri, lomiri-terminal-app\nRecommends: content-hub, inotify-tools, lomiri-calculator-app, lomiri-camera-app, lomiri-clock-app, lomiri-filemanager-app, lomiri-gallery-app, lomiri-mediaplayer-app, lomiri-music-app, morph-browser\nSuggests: xwayland, lomiri-docviewer-app\nDescription: Integrate Lomiri Desktop Session into Display Managers\nHomepage: https://gitlab.com/ubports/development/core/lomiri-session\nDescription-md5: 479c8103085eceb6e6eb7bc8c4c67188\nSection: x11\nPriority: optional\nFilename: pool/main/l/lomiri-session/lomiri-desktop-session_0.2-4_all.deb\nSize: 6792\nMD5sum: 642578a38cf61e6bff0c8c3639bd76e5\nSHA256: 7725ba75abb14592de96e2b0b75c985714f31944ae6be12a755ec5e90c2f1741"
+}

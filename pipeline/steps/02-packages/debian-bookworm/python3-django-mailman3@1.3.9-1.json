@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-django-mailman3@1.3.9-1",
+  "homepage": "https://gitlab.com/mailman/django-mailman3",
+  "maintainer": "Debian Mailman Team <pkg-mailman-hackers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4ec6ca1cfc18f701692cb6d8280ab31f637f0c0ddb4566ff92530e628b4bb81e",
+  "raw_entry": "Package: python3-django-mailman3\nSource: django-mailman3\nVersion: 1.3.9-1\nInstalled-Size: 2334\nMaintainer: Debian Mailman Team <pkg-mailman-hackers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: python-django-mailman3\nDepends: python3-django (>= 2:3.2), python3-django (<< 3:4.2), python3-django-allauth, python3-django-compressor, python3-django-gravatar2, python3-mailmanclient, python3-tz, python3:any\nConflicts: python-django-mailman3\nDescription: Django library to help interaction with Mailman3 (Python 3 version)\nHomepage: https://gitlab.com/mailman/django-mailman3\nDescription-md5: 74f02444987d0827ae16b2634f62fe4d\nSection: python\nPriority: optional\nFilename: pool/main/d/django-mailman3/python3-django-mailman3_1.3.9-1_all.deb\nSize: 383812\nMD5sum: e0ffc4961ae147f9b5dc65843d4b9651\nSHA256: 4ec6ca1cfc18f701692cb6d8280ab31f637f0c0ddb4566ff92530e628b4bb81e"
+}

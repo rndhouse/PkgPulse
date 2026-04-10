@@ -1,0 +1,8 @@
+{
+  "package_id": "systemd-timesyncd@252.39-1~deb12u1",
+  "homepage": "https://www.freedesktop.org/wiki/Software/systemd",
+  "maintainer": "Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6dcdc6c051070fbf471258d12081cb30e30d124bd73bcf9a5f320bcdc8e7f5f7",
+  "raw_entry": "Package: systemd-timesyncd\nSource: systemd\nVersion: 252.39-1~deb12u1\nInstalled-Size: 147\nMaintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: systemd (<< 245.4-2~), time-daemon\nProvides: time-daemon\nDepends: libc6 (>= 2.34), libsystemd-shared (= 252.39-1~deb12u1), systemd\nConflicts: time-daemon\nBreaks: systemd (<< 245.4-2~)\nDescription: minimalistic service to synchronize local time with NTP servers\nMulti-Arch: foreign\nHomepage: https://www.freedesktop.org/wiki/Software/systemd\nDescription-md5: cc67d85c248836d96a6310e58a659de0\nSection: admin\nPriority: standard\nFilename: pool/main/s/systemd/systemd-timesyncd_252.39-1~deb12u1_amd64.deb\nSize: 63780\nMD5sum: 4c7977ccb4b9a6f8963a9bb9e493fb92\nSHA256: 6dcdc6c051070fbf471258d12081cb30e30d124bd73bcf9a5f320bcdc8e7f5f7"
+}

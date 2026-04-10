@@ -1,0 +1,8 @@
+{
+  "package_id": "libreoffice-sdbc-hsqldb@4:7.4.7-1+deb12u10",
+  "homepage": "http://www.libreoffice.org",
+  "maintainer": "Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ae4ba7c3d5cc844b093e75a5b8d70306e489a83b6d14569b7ad69470b75a2511",
+  "raw_entry": "Package: libreoffice-sdbc-hsqldb\nSource: libreoffice\nVersion: 4:7.4.7-1+deb12u10\nInstalled-Size: 426\nMaintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>\nArchitecture: amd64\nDepends: libreoffice-core-nogui | libreoffice-core, libreoffice-java-common (>= 4:7.4.7~), default-jre (>= 2:1.8) | java-runtime (>= 8) | java8-runtime | jre, libhsqldb1.8.0-java, libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), libuno-cppu3 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3 (>= 5.3.0~alpha), libuno-sal3 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3 (>= 1.4.0), uno-libs-private\nEnhances: libreoffice-base-drivers\nDescription: HSQLDB SDBC driver for LibreOffice\nHomepage: http://www.libreoffice.org\nDescription-md5: 54ed9715a25b1dae2ad2d3a9b6838a65\nSection: database\nPriority: optional\nFilename: pool/main/libr/libreoffice/libreoffice-sdbc-hsqldb_7.4.7-1+deb12u10_amd64.deb\nSize: 136380\nMD5sum: 1c37da38ccadc1c547540cd1f64cf23f\nSHA256: ae4ba7c3d5cc844b093e75a5b8d70306e489a83b6d14569b7ad69470b75a2511"
+}

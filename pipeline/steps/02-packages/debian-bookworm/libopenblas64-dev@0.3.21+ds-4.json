@@ -1,0 +1,8 @@
+{
+  "package_id": "libopenblas64-dev@0.3.21+ds-4",
+  "homepage": "https://www.openblas.net/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4e234a36c54c8bfa551af4e0d055fb7f352bbb96204f6f46a11eb653ca75dd7c",
+  "raw_entry": "Package: libopenblas64-dev\nSource: openblas\nVersion: 0.3.21+ds-4\nInstalled-Size: 56\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libopenblas64-0 (= 0.3.21+ds-4), libopenblas64-pthread-dev | libopenblas64-openmp-dev | libopenblas64-serial-dev\nDescription: Optimized BLAS (linear algebra) library (dev, 64bit, meta)\nMulti-Arch: same\nHomepage: https://www.openblas.net/\nDescription-md5: 33e251530b11516b8cb8c816c9013444\nSection: metapackages\nPriority: optional\nFilename: pool/main/o/openblas/libopenblas64-dev_0.3.21+ds-4_amd64.deb\nSize: 31516\nMD5sum: db6d7590e9fe145108d12bd0dd9cd62d\nSHA256: 4e234a36c54c8bfa551af4e0d055fb7f352bbb96204f6f46a11eb653ca75dd7c"
+}

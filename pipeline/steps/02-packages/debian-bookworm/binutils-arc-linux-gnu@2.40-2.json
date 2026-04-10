@@ -1,0 +1,8 @@
+{
+  "package_id": "binutils-arc-linux-gnu@2.40-2",
+  "homepage": "https://www.gnu.org/software/binutils/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "19524aecfb8371771961d8ce9fd1b23fa01ba581d19c592a091dcbd545595b8d",
+  "raw_entry": "Package: binutils-arc-linux-gnu\nSource: binutils\nVersion: 2.40-2\nInstalled-Size: 6435\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nDepends: binutils-common (= 2.40-2), libbinutils (>= 2.39.50), libc6 (>= 2.34), libjansson4 (>= 2.14), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: binutils-doc (= 2.40-2)\nBreaks: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nDescription: GNU binary utilities, for arc-linux-gnu target\nMulti-Arch: allowed\nHomepage: https://www.gnu.org/software/binutils/\nDescription-md5: 158f22c323b0f45e024b08f901820eb8\nSection: devel\nPriority: optional\nFilename: pool/main/b/binutils/binutils-arc-linux-gnu_2.40-2_amd64.deb\nSize: 1261424\nMD5sum: 719433a14ebb68726cf88fb9a8bde519\nSHA256: 19524aecfb8371771961d8ce9fd1b23fa01ba581d19c592a091dcbd545595b8d"
+}

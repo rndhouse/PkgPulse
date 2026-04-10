@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-pylsp@1.7.1-1",
+  "homepage": "https://github.com/python-lsp/python-lsp-server",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b0caed60856752258d6ccc4216e9ef6275cbb52291ffcc5253386714db705f79",
+  "raw_entry": "Package: python3-pylsp\nSource: python-lsp-server\nVersion: 1.7.1-1\nInstalled-Size: 244\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nDepends: python3-docstring-to-markdown, python3-jedi, python3-pkg-resources, python3-pluggy (>= 1.0.0), python3-pylsp-jsonrpc, python3-ujson, python3:any\nSuggests: flake8, pylint, python3-autopep8, python3-mccabe, python3-pycodestyle, python3-pydocstyle (>= 6.2.0), python3-pyflakes, python3-rope, python3-whatthepatch (>= 1.0.2), python3-yapf\nBreaks: python3-spyder (<< 5.3.1+dfsg-2)\nDescription: Python implementation of the Language Server Protocol\nHomepage: https://github.com/python-lsp/python-lsp-server\nDescription-md5: 78ff1fe2666ed5b5c4c4bb7331ecea9d\nSection: python\nPriority: optional\nFilename: pool/main/p/python-lsp-server/python3-pylsp_1.7.1-1_all.deb\nSize: 59572\nMD5sum: fe5579f1941610cf6576da40cce9cf1e\nSHA256: b0caed60856752258d6ccc4216e9ef6275cbb52291ffcc5253386714db705f79"
+}

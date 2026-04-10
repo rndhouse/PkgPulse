@@ -1,0 +1,8 @@
+{
+  "package_id": "libpeony3@3.2.4-2+b1",
+  "homepage": "https://www.ukui.org/",
+  "maintainer": "Kylin Team <team+kylin@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c269f1339ef91cd8fa360dbceafc1a5666ae0916e6e787282aa611fde049240c",
+  "raw_entry": "Package: libpeony3\nSource: peony (3.2.4-2)\nVersion: 3.2.4-2+b1\nInstalled-Size: 3741\nMaintainer: Kylin Team <team+kylin@tracker.debian.org>\nArchitecture: amd64\nReplaces: libpeony2, peony (<< 2.2.0-1)\nProvides: libpeony\nDepends: libc6 (>= 2.33), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.59.2), libgsettings-qt1 (>= 0.1+14.04.20140408), libkf5windowsystem5 (>= 4.96.0), libnotify4 (>= 0.7.0), libpoppler-qt5-1 (>= 0.24.5), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.0.2), libqt5gui5 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5network5 (>= 5.0.2), libqt5widgets5 (>= 5.15.1), libqt5xml5 (>= 5.0.2), libssl3 (>= 3.0.0), libstdc++6 (>= 5.2), libudisks2-0 (>= 2.0.0), dvd+rw-tools, gvfs\nRecommends: gvfs-backends, qt5-gtk-platformtheme\nBreaks: libpeony2, peony (<< 2.2.0-1)\nDescription: libraries for Peony components\nHomepage: https://www.ukui.org/\nDescription-md5: 3ea21947740e28573eeecf5d23f19ca2\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/peony/libpeony3_3.2.4-2+b1_amd64.deb\nSize: 839016\nMD5sum: 6913038eadd9f66397f3f43abe13915f\nSHA256: c269f1339ef91cd8fa360dbceafc1a5666ae0916e6e787282aa611fde049240c"
+}

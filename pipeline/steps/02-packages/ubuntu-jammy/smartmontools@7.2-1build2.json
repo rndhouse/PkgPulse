@@ -1,0 +1,8 @@
+{
+  "package_id": "smartmontools@7.2-1build2",
+  "homepage": "http://smartmontools.sourceforge.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Dmitry Smirnov <onlyjob@debian.org>",
+  "sha256": "d37b75a2d5155bd0b655f521ccd2bfdacae6c82a033e4535d3b6dc304427fce1",
+  "raw_entry": "Package: smartmontools\nArchitecture: amd64\nVersion: 7.2-1build2\nPriority: optional\nSection: utils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Dmitry Smirnov <onlyjob@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1934\nDepends: debianutils (>= 2.2), lsb-base (>= 3.2-14), libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), libgcc-s1 (>= 3.3.1), libselinux1 (>= 3.1~), libstdc++6 (>= 11), libsystemd0\nSuggests: gsmartcontrol, smart-notifier, mailx | mailutils, curl | wget | lynx, gpg\nConflicts: smartsuite, ucsc-smartsuite\nFilename: pool/main/s/smartmontools/smartmontools_7.2-1build2_amd64.deb\nSize: 582774\nMD5sum: 0e63adb6435c545f78c9e051d8ed80e1\nSHA1: fb36906a2cdc96aa93b54f62c80ff28d4d784ef9\nSHA256: d37b75a2d5155bd0b655f521ccd2bfdacae6c82a033e4535d3b6dc304427fce1\nSHA512: 073f5760025766f908af172534407ff1c764fe7f2e79734aacb5c64624e692bebdb5fcddc8cb0a73b3f6c9a985e45a0167c8c190e122af12013e7b287c0d47c1\nHomepage: http://smartmontools.sourceforge.net/\nDescription: control and monitor storage systems using S.M.A.R.T.\nTask: kubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop\nDescription-md5: ea81561661ccfc1b07aa52e4cc37874a"
+}

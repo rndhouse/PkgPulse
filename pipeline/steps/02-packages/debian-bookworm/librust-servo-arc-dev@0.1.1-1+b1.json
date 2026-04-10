@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-servo-arc-dev@0.1.1-1+b1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "361627a3f4d69285819e68133624bceb8536d0568132e57b8c76b2106a335314",
+  "raw_entry": "Package: librust-servo-arc-dev\nSource: rust-servo-arc (0.1.1-1)\nVersion: 0.1.1-1+b1\nInstalled-Size: 47\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-servo-arc+default-dev (= 0.1.1-1+b1), librust-servo-arc-0+default-dev (= 0.1.1-1+b1), librust-servo-arc-0-dev (= 0.1.1-1+b1), librust-servo-arc-0.1+default-dev (= 0.1.1-1+b1), librust-servo-arc-0.1-dev (= 0.1.1-1+b1), librust-servo-arc-0.1.1+default-dev (= 0.1.1-1+b1), librust-servo-arc-0.1.1-dev (= 0.1.1-1+b1)\nDepends: librust-nodrop-0.1+default-dev (>= 0.1.8-~~), librust-stable-deref-trait-1+default-dev\nSuggests: librust-servo-arc+serde-dev (= 0.1.1-1+b1), librust-servo-arc+servo-dev (= 0.1.1-1+b1)\nDescription: std::sync::Arc with some extra functionality - Rust source code\nMulti-Arch: same\nDescription-md5: 8306c7eb4d13343bf80de78791f77180\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-servo-arc/librust-servo-arc-dev_0.1.1-1+b1_amd64.deb\nSize: 11828\nMD5sum: 71e1ac42bef8d6b758f080b63aff4b6a\nSHA256: 361627a3f4d69285819e68133624bceb8536d0568132e57b8c76b2106a335314"
+}

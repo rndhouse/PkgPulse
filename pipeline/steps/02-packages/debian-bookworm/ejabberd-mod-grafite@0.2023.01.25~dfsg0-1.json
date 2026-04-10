@@ -1,0 +1,8 @@
+{
+  "package_id": "ejabberd-mod-grafite@0.2023.01.25~dfsg0-1",
+  "homepage": "https://github.com/processone/ejabberd-contrib",
+  "maintainer": "Ejabberd Packaging Team <ejabberd@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ca6498948c4681e07ce28911bdea5c4255b193bd2003ebb648e905908153eb4a",
+  "raw_entry": "Package: ejabberd-mod-grafite\nSource: ejabberd-contrib\nVersion: 0.2023.01.25~dfsg0-1\nInstalled-Size: 37\nMaintainer: Ejabberd Packaging Team <ejabberd@packages.debian.org>\nArchitecture: amd64\nDepends: erlang-base (>= 1:25.2.2+dfsg), erlang-abi (= 17.0), ejabberd (= 23.01-1)\nDescription: ejabberd module to gather statistics and publish them via statsd/grafite\nMulti-Arch: allowed\nHomepage: https://github.com/processone/ejabberd-contrib\nDescription-md5: 21763309d26e7f09ce32907702925ef0\nSection: net\nPriority: optional\nFilename: pool/main/e/ejabberd-contrib/ejabberd-mod-grafite_0.2023.01.25~dfsg0-1_amd64.deb\nSize: 11492\nMD5sum: d1022fda48e011df7fc439e08dbba08d\nSHA256: ca6498948c4681e07ce28911bdea5c4255b193bd2003ebb648e905908153eb4a"
+}

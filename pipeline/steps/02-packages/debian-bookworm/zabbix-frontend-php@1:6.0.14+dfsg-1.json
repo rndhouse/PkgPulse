@@ -1,0 +1,8 @@
+{
+  "package_id": "zabbix-frontend-php@1:6.0.14+dfsg-1",
+  "homepage": "http://zabbix.com",
+  "maintainer": "Dmitry Smirnov <onlyjob@debian.org>",
+  "original_maintainer": null,
+  "sha256": "cf7646aa80206696c638076ce218119f74e415d86d8e7a077d161a3372528d56",
+  "raw_entry": "Package: zabbix-frontend-php\nSource: zabbix\nVersion: 1:6.0.14+dfsg-1\nInstalled-Size: 72224\nMaintainer: Dmitry Smirnov <onlyjob@debian.org>\nArchitecture: all\nDepends: fonts-dejavu-core (>= 2.37), ucf, php, php-bcmath, php-gd, php-mbstring, php-xml, php-pgsql | php-mysql | php-sqlite3\nRecommends: apache2 (>= 2.4.6-4~) | nginx | httpd, php-ldap, libapache2-mod-php | php-fpm, php-php-gettext\nDescription: network monitoring solution - PHP front-end\nHomepage: http://zabbix.com\nDescription-md5: 36c43ced4bb30be0a5c7f387cab96480\nTag: admin::monitoring, devel::lang:sql, implemented-in::php, interface::web,\n protocol::http, role::program, use::monitor, web::application,\n works-with::db\nSection: net\nPriority: optional\nFilename: pool/main/z/zabbix/zabbix-frontend-php_6.0.14+dfsg-1_all.deb\nSize: 20908340\nMD5sum: 1da40a09043c7c21c3eb137e67f58fe6\nSHA256: cf7646aa80206696c638076ce218119f74e415d86d8e7a077d161a3372528d56"
+}

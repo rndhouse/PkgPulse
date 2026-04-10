@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-c2-chacha-dev@0.2.2-1+b1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "edb0b11b8aee345c296e89fd610f82a2791e5e75c7bd37ed19009275f7a715cf",
+  "raw_entry": "Package: librust-c2-chacha-dev\nSource: rust-c2-chacha (0.2.2-1)\nVersion: 0.2.2-1+b1\nInstalled-Size: 67\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-c2-chacha-0-dev (= 0.2.2-1+b1), librust-c2-chacha-0.2-dev (= 0.2.2-1+b1), librust-c2-chacha-0.2.2-dev (= 0.2.2-1+b1)\nDepends: librust-ppv-lite86-0.2+default-dev (>= 0.2.1-~~)\nRecommends: librust-c2-chacha+default-dev (= 0.2.2-1+b1)\nSuggests: librust-c2-chacha+byteorder-dev (= 0.2.2-1+b1), librust-c2-chacha+lazy-static-dev (= 0.2.2-1+b1), librust-c2-chacha+rustcrypto-api-dev (= 0.2.2-1+b1), librust-c2-chacha+simd-dev (= 0.2.2-1+b1), librust-c2-chacha+stream-cipher-dev (= 0.2.2-1+b1)\nDescription: ChaCha family of stream ciphers - Rust source code\nMulti-Arch: same\nDescription-md5: 26d36a82230a0e82a652fef58b14b73c\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-c2-chacha/librust-c2-chacha-dev_0.2.2-1+b1_amd64.deb\nSize: 14968\nMD5sum: c978af5df45e1fd1e6173bf2778cb10d\nSHA256: edb0b11b8aee345c296e89fd610f82a2791e5e75c7bd37ed19009275f7a715cf"
+}

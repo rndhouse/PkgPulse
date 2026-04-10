@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-dma-idxd23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/dmadevs/idxd.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2651dc3dc12b13cee207d8ea90a226b38a56ae38c94b17479270a66c10f400c3",
+  "raw_entry": "Package: librte-dma-idxd23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 68\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.7), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-dmadev23 (>= 21.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-pci23 (>= 22.11), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-dma-idxd runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/dmadevs/idxd.html\nDescription-md5: fab1f21de65a27862cc8ec4dc21f1456\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-dma-idxd23_22.11.11-0+deb12u1_amd64.deb\nSize: 23736\nMD5sum: 6f55739f0b3b94bdbf9cbd8d2e526587\nSHA256: 2651dc3dc12b13cee207d8ea90a226b38a56ae38c94b17479270a66c10f400c3"
+}

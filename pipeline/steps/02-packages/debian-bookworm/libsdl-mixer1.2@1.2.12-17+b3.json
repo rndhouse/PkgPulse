@@ -1,0 +1,8 @@
+{
+  "package_id": "libsdl-mixer1.2@1.2.12-17+b3",
+  "homepage": "https://www.libsdl.org/projects/SDL_mixer/",
+  "maintainer": "Debian SDL packages maintainers <pkg-sdl-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "659a75a91c2c6f83e394c11dc21410dc0268e1ed00a8e983989056cb738b486c",
+  "raw_entry": "Package: libsdl-mixer1.2\nSource: sdl-mixer1.2 (1.2.12-17)\nVersion: 1.2.12-17+b3\nInstalled-Size: 219\nMaintainer: Debian SDL packages maintainers <pkg-sdl-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.29), libflac12 (>= 1.3.0), libfluidsynth3 (>= 2.0.5), libmad0 (>= 0.15.1b-3), libmikmod3 (>= 3.3.3), libsdl1.2debian (>= 1.2.15), libvorbisfile3 (>= 1.2.0)\nRecommends: timgm6mb-soundfont (>= 1.3-3~) | sf3-soundfont-gm\nBreaks: libfluidsynth1 (<< 1.1.7~)\nDescription: Mixer library for Simple DirectMedia Layer 1.2, libraries\nMulti-Arch: same\nHomepage: https://www.libsdl.org/projects/SDL_mixer/\nDescription-md5: 6365dd710480410f247a015e3bf6e992\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/sdl-mixer1.2/libsdl-mixer1.2_1.2.12-17+b3_amd64.deb\nSize: 80372\nMD5sum: 824dcd19ffb40c2d8a2c2a56845a39d3\nSHA256: 659a75a91c2c6f83e394c11dc21410dc0268e1ed00a8e983989056cb738b486c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "apt-cacher@1.7.29",
+  "homepage": null,
+  "maintainer": "Mark Hindley <mark@hindley.org.uk>",
+  "original_maintainer": null,
+  "sha256": "a351ed8e63e1aae04b08fec5429458f26fa6cabb18b0a9089a10fd88494861a4",
+  "raw_entry": "Package: apt-cacher\nVersion: 1.7.29\nInstalled-Size: 266\nMaintainer: Mark Hindley <mark@hindley.org.uk>\nArchitecture: all\nDepends: distro-info-data, ed, libdpkg-perl, libfilesys-df-perl, libio-interactive-perl, libio-interface-perl, libipc-sharelite-perl, libnetaddr-ip-perl, libsys-syscall-perl, libwww-curl-perl, libwww-perl, lsb-base (>= 3.2-14), update-inetd, debconf (>= 0.5) | debconf-2.0, perl:any\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: libberkeleydb-perl, libio-compress-lzma-perl\nSuggests: libfreezethaw-perl, libio-socket-inet6-perl\nDescription: Caching proxy server for Debian/Ubuntu/Devuan software repositories\nDescription-md5: c2a7cf862bdc0d1afaec036dba0d3c94\nTag: admin::file-distribution, admin::package-management,\n implemented-in::perl, interface::daemon, network::server,\n network::service, protocol::ftp, protocol::http, protocol::ssl,\n role::program, suite::debian, use::downloading, use::proxying,\n use::storing, web::cgi, works-with-format::html, works-with::bugs,\n works-with::file, works-with::network-traffic,\n works-with::software:package, works-with::software:source,\n works-with::text\nSection: net\nPriority: optional\nFilename: pool/main/a/apt-cacher/apt-cacher_1.7.29_all.deb\nSize: 80260\nMD5sum: 549a94df729ecaf72a1a4ab017542dc8\nSHA256: a351ed8e63e1aae04b08fec5429458f26fa6cabb18b0a9089a10fd88494861a4"
+}

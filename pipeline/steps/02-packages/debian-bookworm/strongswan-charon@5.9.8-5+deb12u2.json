@@ -1,0 +1,8 @@
+{
+  "package_id": "strongswan-charon@5.9.8-5+deb12u2",
+  "homepage": "http://www.strongswan.org",
+  "maintainer": "strongSwan Maintainers <pkg-swan-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "35004af23d4552817e7bc9aa3a317b55316129064eba23bf809601d53b9b531c",
+  "raw_entry": "Package: strongswan-charon\nSource: strongswan\nVersion: 5.9.8-5+deb12u2\nInstalled-Size: 221\nMaintainer: strongSwan Maintainers <pkg-swan-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: ike-server\nDepends: iproute2 | iproute, libstrongswan (= 5.9.8-5+deb12u2), strongswan-starter, libc6 (>= 2.34), strongswan-libcharon (>= 5.9.8)\nPre-Depends: debconf | debconf-2.0\nDescription: strongSwan Internet Key Exchange daemon\nHomepage: http://www.strongswan.org\nDescription-md5: 3f55915d17f7e36d9b31e2c4da5c11d2\nSection: net\nPriority: optional\nFilename: pool/main/s/strongswan/strongswan-charon_5.9.8-5+deb12u2_amd64.deb\nSize: 89192\nMD5sum: 6925fc3c251cb48225a4eaf7fb2d55a7\nSHA256: 35004af23d4552817e7bc9aa3a317b55316129064eba23bf809601d53b9b531c"
+}

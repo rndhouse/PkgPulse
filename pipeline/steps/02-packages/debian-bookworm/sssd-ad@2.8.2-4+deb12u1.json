@@ -1,0 +1,8 @@
+{
+  "package_id": "sssd-ad@2.8.2-4+deb12u1",
+  "homepage": "https://github.com/SSSD/sssd",
+  "maintainer": "Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "eebd162151c998a1a7aba17628fcce44131f39211520bd1684e7fcfef5881d5d",
+  "raw_entry": "Package: sssd-ad\nSource: sssd\nVersion: 2.8.2-4+deb12u1\nInstalled-Size: 391\nMaintainer: Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: libsss-idmap0 (= 2.8.2-4+deb12u1), sssd-ad-common (= 2.8.2-4+deb12u1), sssd-common (= 2.8.2-4+deb12u1), sssd-krb5-common (= 2.8.2-4+deb12u1), libc6 (>= 2.34), libdhash1 (>= 0.4.0), libini-config5 (>= 0.4.0), libldap-2.5-0 (>= 2.5.4), libldb2 (>= 0.9.21), libpopt0 (>= 1.14), libsasl2-2 (>= 2.1.28+dfsg), libsmbclient (>= 2:4.0.3+dfsg1), libtalloc2 (>= 2.0.4~git20101213), libtevent0 (>= 0.9.9), samba-libs (>> 2:4.17.12+dfsg-0+deb12u1~)\nSuggests: adcli\nDescription: System Security Services Daemon -- Active Directory back end\nHomepage: https://github.com/SSSD/sssd\nDescription-md5: 4273ee06e2ffa001b1fbe0a4de26f278\nSection: utils\nPriority: optional\nFilename: pool/main/s/sssd/sssd-ad_2.8.2-4+deb12u1_amd64.deb\nSize: 133788\nMD5sum: e6699dd2e0c098048eee710b8a311182\nSHA256: eebd162151c998a1a7aba17628fcce44131f39211520bd1684e7fcfef5881d5d"
+}

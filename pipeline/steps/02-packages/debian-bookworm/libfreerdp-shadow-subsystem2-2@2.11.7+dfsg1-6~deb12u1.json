@@ -1,0 +1,8 @@
+{
+  "package_id": "libfreerdp-shadow-subsystem2-2@2.11.7+dfsg1-6~deb12u1",
+  "homepage": "https://www.freerdp.com/",
+  "maintainer": "Debian Remote Maintainers <debian-remote@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d5488fc87e3bee924ec7ee94762403eb60bf0608ef7f6e7035a48f2153652286",
+  "raw_entry": "Package: libfreerdp-shadow-subsystem2-2\nSource: freerdp2\nVersion: 2.11.7+dfsg1-6~deb12u1\nInstalled-Size: 172\nMaintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>\nArchitecture: amd64\nReplaces: libfreerdp-shadow-subsystem2-2, libfreerdp-shadow2 (<< 2.0.0~git20170725.1.1648deb+dfsg1-1~)\nDepends: libc6 (>= 2.4), libfreerdp-shadow2-2 (= 2.11.7+dfsg1-6~deb12u1), libfreerdp2-2 (>= 2.0.0~git20160317.1.75ae3f5+dfsg1), libpam0g (>= 0.99.7.1), libwinpr2-2 (>= 2.4.1+dfsg1), libx11-6, libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxinerama1 (>= 2:1.1.4), libxtst6\nBreaks: libfreerdp-shadow-subsystem2-2 (<< 2.11.7+dfsg1-6~deb12u1), libfreerdp-shadow2 (<< 2.0.0~git20170725.1.1648deb+dfsg1-1~)\nDescription: FreeRDP Remote Desktop Protocol shadow subsystem libraries\nMulti-Arch: same\nHomepage: https://www.freerdp.com/\nDescription-md5: 6ef6436c34df72c1cfaf1cf4dabe3235\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/f/freerdp2/libfreerdp-shadow-subsystem2-2_2.11.7+dfsg1-6~deb12u1_amd64.deb\nSize: 44072\nMD5sum: f4eb0a05211f9b93cd77ffdd5a68e795\nSHA256: d5488fc87e3bee924ec7ee94762403eb60bf0608ef7f6e7035a48f2153652286"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "jack-mixer@17-2+b2",
+  "homepage": "https://rdio.space/jackmixer/",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4179f6cee4588ac5d50a81f40a3e8f8caf1c2c27777e902623213fdb2071e8c0",
+  "raw_entry": "Package: jack-mixer\nSource: jack-mixer (17-2)\nVersion: 17-2+b2\nInstalled-Size: 561\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: amd64\nDepends: jackd2, libc6 (>= 2.34), libglib2.0-0 (>= 2.12.0), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, python3 (<< 3.12), python3 (>= 3.11~), python3:any\nDescription: GTK+ JACK audio mixer application (Python 3)\nHomepage: https://rdio.space/jackmixer/\nDescription-md5: 26cadd76535b3d7aa2d96e0bbb50ca8f\nTag: interface::graphical, interface::x11, role::program, sound::mixer,\n uitoolkit::gtk, works-with::audio, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/j/jack-mixer/jack-mixer_17-2+b2_amd64.deb\nSize: 121616\nMD5sum: 82e364a8c0e3d8f8f49ade410e358bac\nSHA256: 4179f6cee4588ac5d50a81f40a3e8f8caf1c2c27777e902623213fdb2071e8c0"
+}

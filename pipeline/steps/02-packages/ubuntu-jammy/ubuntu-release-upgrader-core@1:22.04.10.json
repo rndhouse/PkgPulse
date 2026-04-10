@@ -1,0 +1,8 @@
+{
+  "package_id": "ubuntu-release-upgrader-core@1:22.04.10",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "de1d34aeb0ae4777e361248ec9d7247fe681e344ac3551da4f71d00d70943aab",
+  "raw_entry": "Package: ubuntu-release-upgrader-core\nArchitecture: all\nVersion: 1:22.04.10\nPriority: standard\nSection: admin\nSource: ubuntu-release-upgrader\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 340\nDepends: python3:any, python3-distupgrade (= 1:22.04.10), ca-certificates\nRecommends: libpam-modules (>= 1.0.1-9ubuntu3)\nBreaks: software-properties (<< 0.9.27), update-manager (<< 1:0.165), update-manager-core (<< 1:0.165)\nReplaces: update-manager (<< 1:0.165), update-manager-core (<< 1:0.165)\nFilename: pool/main/u/ubuntu-release-upgrader/ubuntu-release-upgrader-core_22.04.10_all.deb\nSize: 26112\nMD5sum: ac57aceb94390580d90e52f34f89df3e\nSHA1: b0475f17a0911f5bb6ecaacf7cfe361284ec1421\nSHA256: de1d34aeb0ae4777e361248ec9d7247fe681e344ac3551da4f71d00d70943aab\nSHA512: 6a48562a9b210e495d01f7267acf0aaa4597b9984a70a7e860146c3b36de563e3995a6db3ae2f1e6f2d0746bf63b6b4c903ede5151d5231862824fdf9b61b2fb\nDescription: manage release upgrades\nTask: standard, server-minimal\nDescription-md5: 9b6ae3ba71aff05989e4c93c17227206"
+}

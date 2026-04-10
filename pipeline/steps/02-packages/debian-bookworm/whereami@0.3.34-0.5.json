@@ -1,0 +1,8 @@
+{
+  "package_id": "whereami@0.3.34-0.5",
+  "homepage": null,
+  "maintainer": "Andrew McMillan <debian@mcmillan.net.nz>",
+  "original_maintainer": null,
+  "sha256": "ebd6a7382b00db01a3397dd49452ed669662811a093c7fbb13abf9537c9d112a",
+  "raw_entry": "Package: whereami\nVersion: 0.3.34-0.5\nInstalled-Size: 208\nMaintainer: Andrew McMillan <debian@mcmillan.net.nz>\nArchitecture: all\nDepends: perl, fping | iputils-ping | netbase | dhcp-client | isc-dhcp-client\nRecommends: wireless-tools, resolvconf, iputils-arping\nSuggests: pcmcia-cs, fping, net-tools, ifplugd, ethtool, squid | oops\nDescription: Automatically reconfigure your (laptop) system for a new location\nDescription-md5: 3af57029a22562ecde2e4aa4ce0028b4\nTag: hardware::laptop, implemented-in::perl, implemented-in::shell,\n network::configuration, protocol::dhcp, role::program, scope::utility\nSection: net\nPriority: optional\nFilename: pool/main/w/whereami/whereami_0.3.34-0.5_all.deb\nSize: 56420\nMD5sum: a2ccd94820db51d0aae7e97385a694b4\nSHA256: ebd6a7382b00db01a3397dd49452ed669662811a093c7fbb13abf9537c9d112a"
+}

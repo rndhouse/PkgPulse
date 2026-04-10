@@ -1,0 +1,8 @@
+{
+  "package_id": "sahara-api@1:16.0.0-2",
+  "homepage": "https://github.com/openstack/sahara",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bb5dd9fec03170d69df0840ce565d3d71fdee0e6c9a22fa5756e92ac421781da",
+  "raw_entry": "Package: sahara-api\nSource: sahara\nVersion: 1:16.0.0-2\nInstalled-Size: 152\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, dbconfig-common, python3-openstackclient, python3-pastescript, q-text-as-data, sahara-common (= 1:16.0.0-2), uwsgi-plugin-python3, debconf (>= 0.5) | debconf-2.0, lsb-base (>= 3.0-6)\nDescription: OpenStack data processing cluster as a service - API server\nHomepage: https://github.com/openstack/sahara\nDescription-md5: 35b43339fe827103b5ee62150522d2cd\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: python\nPriority: optional\nFilename: pool/main/s/sahara/sahara-api_16.0.0-2_all.deb\nSize: 26456\nMD5sum: 6ac2c123300f2f9769d505dfa46a5d56\nSHA256: bb5dd9fec03170d69df0840ce565d3d71fdee0e6c9a22fa5756e92ac421781da"
+}

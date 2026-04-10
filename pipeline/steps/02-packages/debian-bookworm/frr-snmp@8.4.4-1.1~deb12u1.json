@@ -1,0 +1,8 @@
+{
+  "package_id": "frr-snmp@8.4.4-1.1~deb12u1",
+  "homepage": "https://www.frrouting.org/",
+  "maintainer": "David Lamparter <equinox-debian@diac24.net>",
+  "original_maintainer": null,
+  "sha256": "78e09fec2b09bc8ef3de5b6f23d77c40e435c8b82c14b481a1280629770f433c",
+  "raw_entry": "Package: frr-snmp\nSource: frr\nVersion: 8.4.4-1.1~deb12u1\nInstalled-Size: 826\nMaintainer: David Lamparter <equinox-debian@diac24.net>\nArchitecture: amd64\nDepends: frr (= 8.4.4-1.1~deb12u1), libc6 (>= 2.28), libsnmp40 (>= 5.9.3+dfsg)\nRecommends: snmpd\nDescription: FRRouting suite - SNMP support\nHomepage: https://www.frrouting.org/\nDescription-md5: d919226aa0a132d34a50839afe24cfa6\nSection: net\nPriority: optional\nFilename: pool/main/f/frr/frr-snmp_8.4.4-1.1~deb12u1_amd64.deb\nSize: 63212\nMD5sum: 81e768e374c212ef6fded78af6001399\nSHA256: 78e09fec2b09bc8ef3de5b6f23d77c40e435c8b82c14b481a1280629770f433c"
+}

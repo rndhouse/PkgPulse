@@ -1,0 +1,8 @@
+{
+  "package_id": "xnest@2:21.1.7-3+deb12u11",
+  "homepage": "https://www.x.org/",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "312b906f526b56614edfbeed235da40962d546ab2cc891865cb6d320316e86e3",
+  "raw_entry": "Package: xnest\nSource: xorg-server\nVersion: 2:21.1.7-3+deb12u11\nInstalled-Size: 3987\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nProvides: xserver\nDepends: xserver-common (>= 2:21.1.7-3+deb12u11), libaudit1 (>= 1:2.2.1), libbsd0 (>= 0.7.0), libc6 (>= 2.34), libgcrypt20 (>= 1.10.0), libpixman-1-0 (>= 0.13.2), libselinux1 (>= 3.1~), libsystemd0, libunwind8, libx11-6, libxau6 (>= 1:1.0.9), libxdmcp6, libxext6, libxfont2 (>= 1:2.0.1)\nRecommends: libgl1-mesa-dri (>= 7.1~rc1)\nDescription: Nested X server\nHomepage: https://www.x.org/\nDescription-md5: 8fb9e95ed5f9c018992a8cdc83935474\nTag: interface::daemon, network::client, network::server, role::program,\n x11::xserver\nSection: x11\nPriority: optional\nFilename: pool/main/x/xorg-server/xnest_21.1.7-3+deb12u11_amd64.deb\nSize: 3013860\nMD5sum: 90f768677922224783ae29a47f04f7a9\nSHA256: 312b906f526b56614edfbeed235da40962d546ab2cc891865cb6d320316e86e3"
+}

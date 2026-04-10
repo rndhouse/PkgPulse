@@ -1,0 +1,8 @@
+{
+  "package_id": "krb5-user@1.20.1-2+deb12u4",
+  "homepage": "https://web.mit.edu/kerberos/",
+  "maintainer": "Sam Hartman <hartmans@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9a6ab85a54efbf2ce15b69dee66221d9bc49a94cda31f036ab1628df77fd93f2",
+  "raw_entry": "Package: krb5-user\nSource: krb5\nVersion: 1.20.1-2+deb12u4\nInstalled-Size: 412\nMaintainer: Sam Hartman <hartmans@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libk5crypto3 (>= 1.20), libkadm5clnt-mit12 (>= 1.18.2), libkadm5srv-mit12 (>= 1.18.2), libkdb5-10 (>= 1.20.1), libkrb5-3 (= 1.20.1-2+deb12u4), libkrb5support0 (>= 1.17), libss2 (>= 1.01)\nRecommends: krb5-config\nSuggests: krb5-k5tls\nConflicts: heimdal-clients\nDescription: basic programs to authenticate using MIT Kerberos\nMulti-Arch: foreign\nHomepage: https://web.mit.edu/kerberos/\nDescription-md5: b10599fa748131166d0b1a01617ee6ce\nTag: admin::login, admin::user-management, implemented-in::c,\n interface::commandline, network::client, protocol::kerberos,\n role::program, security::authentication, use::login\nSection: net\nPriority: optional\nFilename: pool/main/k/krb5/krb5-user_1.20.1-2+deb12u4_amd64.deb\nSize: 119392\nMD5sum: df20a4109a73837c65da4d5182dfd81e\nSHA256: 9a6ab85a54efbf2ce15b69dee66221d9bc49a94cda31f036ab1628df77fd93f2"
+}

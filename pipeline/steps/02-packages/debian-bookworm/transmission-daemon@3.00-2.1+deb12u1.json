@@ -1,0 +1,8 @@
+{
+  "package_id": "transmission-daemon@3.00-2.1+deb12u1",
+  "homepage": "https://transmissionbt.com/",
+  "maintainer": "Sandro Tosi <morph@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7c578ce824303efb322d9f4974bfd324acc3a7e203467305aa89506c61c449e9",
+  "raw_entry": "Package: transmission-daemon\nSource: transmission\nVersion: 3.00-2.1+deb12u1\nInstalled-Size: 599\nMaintainer: Sandro Tosi <morph@debian.org>\nArchitecture: amd64\nReplaces: transmission-cli (<< 1.40-1)\nDepends: lsb-base (>= 3.0), transmission-common (= 3.00-2.1+deb12u1), libc6 (>= 2.34), libcurl4 (>= 7.18.0), libevent-2.1-7 (>= 2.1.8-stable), libminiupnpc17 (>= 1.9.20140610), libnatpmp1 (>= 20150609), libssl3 (>= 3.0.0), libsystemd0, zlib1g (>= 1:1.1.4)\nPre-Depends: adduser\nRecommends: transmission-cli (>= 1.50-1)\nBreaks: transmission-cli (<< 1.40-1)\nDescription: lightweight BitTorrent client (daemon)\nHomepage: https://transmissionbt.com/\nDescription-md5: c5796eb91f75285b9af0fb5f16136e5d\nTag: implemented-in::c, interface::daemon, network::client,\n protocol::bittorrent, role::program, use::downloading\nSection: net\nPriority: optional\nFilename: pool/main/t/transmission/transmission-daemon_3.00-2.1+deb12u1_amd64.deb\nSize: 233520\nMD5sum: 50e7c0cea5c09d2944f7d825f00d5fe5\nSHA256: 7c578ce824303efb322d9f4974bfd324acc3a7e203467305aa89506c61c449e9"
+}

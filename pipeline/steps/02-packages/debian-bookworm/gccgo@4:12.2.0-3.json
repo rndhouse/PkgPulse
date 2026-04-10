@@ -1,0 +1,8 @@
+{
+  "package_id": "gccgo@4:12.2.0-3",
+  "homepage": null,
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5f0cac6a3490dad7ee19e7ae6b412bfccc058405aaabbebb36dc8d20e6b3491b",
+  "raw_entry": "Package: gccgo\nSource: gcc-defaults (1.203)\nVersion: 4:12.2.0-3\nInstalled-Size: 12\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nProvides: go-compiler\nDepends: cpp (>= 4:12.2.0-3), gcc (>= 4:12.2.0-3), gccgo-12 (>= 12.2.0-1~)\nSuggests: gccgo-multilib\nDescription: Go compiler, based on the GCC backend\nDescription-md5: 9d336d49adc1ff59921be0a9229b7c40\nTag: devel::compiler, role::program\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-defaults/gccgo_12.2.0-3_amd64.deb\nSize: 1200\nMD5sum: a1e2c4d7ee6ddefddb81df792a5f4823\nSHA256: 5f0cac6a3490dad7ee19e7ae6b412bfccc058405aaabbebb36dc8d20e6b3491b"
+}

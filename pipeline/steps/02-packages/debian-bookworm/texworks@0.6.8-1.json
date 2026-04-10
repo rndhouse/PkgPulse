@@ -1,0 +1,8 @@
+{
+  "package_id": "texworks@0.6.8-1",
+  "homepage": "https://www.tug.org/texworks/",
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "de4bf6a45167daaadcaebd01d54eb109979be54cea0f068f7364115e841ebf68",
+  "raw_entry": "Package: texworks\nVersion: 0.6.8-1\nInstalled-Size: 6495\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libhunspell-1.7-0, libpoppler-qt5-1 (>= 0.81.0), libqt5concurrent5 (>= 5.6.0~rc), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.14.1), libqt5gui5 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5qml5 (>= 5.6.0~beta), libqt5script5 (>= 5.6.0~beta), libqt5scripttools5 (>= 5.6.0~beta), libqt5widgets5 (>= 5.15.1), libstdc++6 (>= 5), libsynctex2 (>= 2022.20220321.62855)\nRecommends: fonts-urw-base35, poppler-data, texlive-latex-base, texworks-help-en\nSuggests: texlive-xetex, texworks-scripting-lua, texworks-scripting-python\nDescription: Environment for authoring TeX (LaTeX, ConTeXt, etc) documents\nHomepage: https://www.tug.org/texworks/\nDescription-md5: 59a2db88e189106d5213d00612e8fc7f\nTag: implemented-in::c++, interface::graphical, interface::x11,\n role::program, uitoolkit::qt, use::editing, works-with-format::pdf,\n works-with-format::tex, works-with::text, x11::application\nSection: editors\nPriority: optional\nFilename: pool/main/t/texworks/texworks_0.6.8-1_amd64.deb\nSize: 2670712\nMD5sum: 15c1d26973e8d498ace2f7d7f84d8200\nSHA256: de4bf6a45167daaadcaebd01d54eb109979be54cea0f068f7364115e841ebf68"
+}

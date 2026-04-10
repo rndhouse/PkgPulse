@@ -1,0 +1,8 @@
+{
+  "package_id": "games-emulator@5",
+  "homepage": "https://blends.debian.org/games/tasks/",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5ac78e62c3b73cbc4c480076be3676fc429bc8e3d4f660595c648b9ee88a06f6",
+  "raw_entry": "Package: games-emulator\nSource: debian-games\nVersion: 5\nInstalled-Size: 21\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: games-tasks (= 5)\nRecommends: blastem, cen64, desmume, dolphin-emu, dosbox, fceux, fs-uae-arcade, gngb, hatari, mame, mednaffe, mgba-sdl, mupen64plus-ui-console, nestopia, osmose-emulator, pcsxr, retroarch, stella, virtualjaguar, visualboyadvance, yabause, yuzu\nSuggests: efp, gnome-video-arcade, wine, zsnes\nDescription: Debian's emulators for games\nHomepage: https://blends.debian.org/games/tasks/\nDescription-md5: b462f8a53dbd719ac1e25de3cc0042e6\nTag: role::metapackage, use::gameplaying\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-games/games-emulator_5_all.deb\nSize: 5348\nMD5sum: dfd52121ca3b199bccdaa56ccfe368b2\nSHA256: 5ac78e62c3b73cbc4c480076be3676fc429bc8e3d4f660595c648b9ee88a06f6"
+}

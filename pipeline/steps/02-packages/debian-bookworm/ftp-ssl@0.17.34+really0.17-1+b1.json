@@ -1,0 +1,8 @@
+{
+  "package_id": "ftp-ssl@0.17.34+really0.17-1+b1",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1f13e4b383e76a6512efcfb1e4f85892629d26a8e46cd6726aecd33d7340e74d",
+  "raw_entry": "Package: ftp-ssl\nSource: netkit-ftp-ssl (0.17.34+really0.17-1)\nVersion: 0.17.34+really0.17-1+b1\nInstalled-Size: 154\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: ftp (<= 0.17-31)\nProvides: ftp\nDepends: libc6 (>= 2.33), libreadline8 (>= 6.0), libssl3 (>= 3.0.0), netbase\nBreaks: ftp (<= 0.17-31)\nDescription: FTP client with SSL or TLS encryption support\nDescription-md5: df54f8993102609570fe5a7e7cfe0c6b\nTag: interface::text-mode, network::client, protocol::ftp, protocol::ssl,\n role::program, security::cryptography, uitoolkit::ncurses,\n use::downloading, works-with::file\nSection: net\nPriority: optional\nFilename: pool/main/n/netkit-ftp-ssl/ftp-ssl_0.17.34+really0.17-1+b1_amd64.deb\nSize: 69492\nMD5sum: fdabc17b19fb9aaf95d0ff0f85d846a8\nSHA256: 1f13e4b383e76a6512efcfb1e4f85892629d26a8e46cd6726aecd33d7340e74d"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "morph-browser@1.0.2+dfsg-1",
+  "homepage": "https://gitlab.com/ubports/development/core/morph-browser",
+  "maintainer": "Debian UBports Team <team+ubports@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "87ed8cc4704eecaa4010a76439a7a1ffcf914180d4728e3a8928b15d7491a48e",
+  "raw_entry": "Package: morph-browser\nVersion: 1.0.2+dfsg-1\nInstalled-Size: 2679\nMaintainer: Debian UBports Team <team+ubports@tracker.debian.org>\nArchitecture: amd64\nProvides: www-browser\nDepends: libapparmor1 (>= 2.7.0~beta1+bzr1772), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.4) | libqt5gui5-gles (>= 5.4), libqt5network5 (>= 5.4), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.0.2) | libqt5quick5-gles (>= 5.0.2), libqt5sql5 (>= 5.4), libqt5webengine5 (>= 5.7.1), libqt5webenginecore5 (>= 5.7.1), libqt5widgets5 (>= 5.4), libstdc++6 (>= 4.1.1), fonts-liberation, libqt5sql5-sqlite, qml-module-qt-labs-folderlistmodel, qml-module-qt-labs-settings, qml-module-qtquick2 (>= 5.5), qml-module-qtquick-layouts, qml-module-qtquick-window2 (>= 5.3), qml-module-qtsysteminfo, qml-module-morph-web (= 1.0.2+dfsg-1), qml-module-lomiri-content, qml-module-lomiri-components-extras, qml-module-lomiri-components, qml-module-lomiri-action\nDescription: Web Browser for Lomiri\nMulti-Arch: foreign\nHomepage: https://gitlab.com/ubports/development/core/morph-browser\nDescription-md5: a0ca70bff9e5ef51849e8a759cb74af0\nTag: uitoolkit::qt\nSection: x11\nPriority: optional\nFilename: pool/main/m/morph-browser/morph-browser_1.0.2+dfsg-1_amd64.deb\nSize: 653964\nMD5sum: c106883a1bed6f5d0de61c0662f01f0e\nSHA256: 87ed8cc4704eecaa4010a76439a7a1ffcf914180d4728e3a8928b15d7491a48e"
+}

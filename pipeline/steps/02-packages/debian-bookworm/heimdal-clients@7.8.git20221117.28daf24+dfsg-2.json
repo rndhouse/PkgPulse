@@ -1,0 +1,8 @@
+{
+  "package_id": "heimdal-clients@7.8.git20221117.28daf24+dfsg-2",
+  "homepage": "http://www.h5l.org/",
+  "maintainer": "Brian May <bam@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4f40f89f679925af6b3f6ba5f60494bbe26a3c560e30fc89337fb3969d5dba4b",
+  "raw_entry": "Package: heimdal-clients\nSource: heimdal\nVersion: 7.8.git20221117.28daf24+dfsg-2\nInstalled-Size: 677\nMaintainer: Brian May <bam@debian.org>\nArchitecture: amd64\nDepends: krb5-config, libasn1-8-heimdal (>= 1.4.0+git20110226), libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libedit2 (>= 2.11-20080614-0), libgssapi3-heimdal (>= 1.4.0+git20110226), libhcrypto5-heimdal (>= 1.4.0+git20110226), libhdb9-heimdal (>= 1.4.0+git20110226), libheimntlm0-heimdal (>= 1.4.0+git20110226), libhx509-5-heimdal (>= 1.6~rc2), libkadm5clnt7-heimdal (>= 1.7~git20150920), libkadm5srv8-heimdal (>= 1.6~git20120311), libkafs0-heimdal (>= 1.4.0+git20110226), libkrb5-26-heimdal (>= 7.7.0+dfsg), libotp0-heimdal (>= 1.4.0+git20110226), libroken19-heimdal (>= 1.7~git20150920), libsl0-heimdal (>= 1.6~git20120311)\nSuggests: heimdal-docs, heimdal-kcm\nConflicts: otp\nDescription: Heimdal Kerberos - clients\nHomepage: http://www.h5l.org/\nDescription-md5: f60ede2793e741fd3d7f011dec220928\nTag: implemented-in::c, interface::commandline, interface::text-mode,\n network::client, protocol::ftp, protocol::kerberos, protocol::ldap,\n protocol::ssl, role::program, security::cryptography, use::downloading,\n use::login\nSection: net\nPriority: optional\nFilename: pool/main/h/heimdal/heimdal-clients_7.8.git20221117.28daf24+dfsg-2_amd64.deb\nSize: 163728\nMD5sum: 8e8ed87fbb8fb7469bb017acb02cf394\nSHA256: 4f40f89f679925af6b3f6ba5f60494bbe26a3c560e30fc89337fb3969d5dba4b"
+}

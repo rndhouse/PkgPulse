@@ -1,0 +1,8 @@
+{
+  "package_id": "qemu-system-data@1:7.2+dfsg-7+deb12u18",
+  "homepage": "http://www.qemu.org/",
+  "maintainer": "Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8d7647370573fe9871949acf60d0c000546c2c089008a70accb3d015781e6bf1",
+  "raw_entry": "Package: qemu-system-data\nSource: qemu\nVersion: 1:7.2+dfsg-7+deb12u18\nInstalled-Size: 7993\nMaintainer: Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>\nArchitecture: all\nReplaces: openbios-ppc, openbios-sparc, qemu-slof, qemu-system-common (<< 1:2.12+dfsg-2~), qemu-system-ppc (<< 1:6.1-4~), qemu-system-sparc (<< 1:4.2-4~), sgabios\nProvides: openbios-ppc, openbios-sparc, qemu-keymaps, qemu-skiboot, qemu-slof, sgabios\nConflicts: openbios-ppc, openbios-sparc, qemu-skiboot, qemu-slof, sgabios\nBreaks: qemu-system-common (<< 1:2.12+dfsg-2~), qemu-system-ppc (<< 1:6.1-4~), qemu-system-sparc (<< 1:4.2-4~)\nDescription: QEMU full system emulation (data files)\nMulti-Arch: foreign\nHomepage: http://www.qemu.org/\nDescription-md5: c61105eaa5edddd1459bc7ebfd8348d6\nSection: otherosfs\nPriority: optional\nFilename: pool/main/q/qemu/qemu-system-data_7.2+dfsg-7+deb12u18_all.deb\nSize: 1297476\nMD5sum: ad8787051fb014f51bb740e788e65936\nSHA256: 8d7647370573fe9871949acf60d0c000546c2c089008a70accb3d015781e6bf1"
+}

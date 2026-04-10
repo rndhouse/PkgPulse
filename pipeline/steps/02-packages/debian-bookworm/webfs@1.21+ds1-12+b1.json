@@ -1,0 +1,8 @@
+{
+  "package_id": "webfs@1.21+ds1-12+b1",
+  "homepage": "http://linux.bytesex.org/misc/webfs.html",
+  "maintainer": "Mats Erik Andersson <mats.andersson@gisladisker.se>",
+  "original_maintainer": null,
+  "sha256": "74b734811042dd5603d78d519114019f7191b216048492727bce80c6bbd49146",
+  "raw_entry": "Package: webfs\nSource: webfs (1.21+ds1-12)\nVersion: 1.21+ds1-12+b1\nInstalled-Size: 191\nMaintainer: Mats Erik Andersson <mats.andersson@gisladisker.se>\nArchitecture: amd64\nProvides: httpd\nDepends: debconf (>= 0.5) | debconf-2.0, lsb-base (>= 3.2-14), ucf, libc6 (>= 2.28), libgnutls30 (>= 3.6.6)\nDescription: lightweight HTTP server for static content\nHomepage: http://linux.bytesex.org/misc/webfs.html\nDescription-md5: 199ba99a895de05226c23ad6c18bf7c9\nTag: implemented-in::c, interface::daemon, network::server, protocol::http,\n protocol::ssl, role::program, web::cgi, web::server,\n works-with-format::html, works-with::text\nSection: httpd\nPriority: optional\nFilename: pool/main/w/webfs/webfs_1.21+ds1-12+b1_amd64.deb\nSize: 69468\nMD5sum: 43848e7e7971293e74a13c267f5d6889\nSHA256: 74b734811042dd5603d78d519114019f7191b216048492727bce80c6bbd49146"
+}

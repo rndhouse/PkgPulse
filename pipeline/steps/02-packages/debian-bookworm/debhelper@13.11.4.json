@@ -1,0 +1,8 @@
+{
+  "package_id": "debhelper@13.11.4",
+  "homepage": null,
+  "maintainer": "Debhelper Maintainers <debhelper@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bd764e98a9204a4b6b2d9e7b461c50fdae579314309804baff93d21e0498b64b",
+  "raw_entry": "Package: debhelper\nVersion: 13.11.4\nInstalled-Size: 1412\nMaintainer: Debhelper Maintainers <debhelper@packages.debian.org>\nArchitecture: all\nProvides: debhelper-compat (= 9), debhelper-compat (= 10), debhelper-compat (= 11), debhelper-compat (= 12), debhelper-compat (= 13), dh-sequence-dwz, dh-sequence-elf-tools, dh-sequence-installinitramfs, dh-sequence-installsysusers, dh-sequence-single-binary, dh-sequence-systemd\nDepends: autotools-dev, dh-autoreconf (>= 17~), dh-strip-nondeterminism (>= 0.028~), dpkg (>= 1.18.0~), dpkg-dev (>= 1.18.2~), dwz (>= 0.12.20190711), file (>= 3.23), libdebhelper-perl (= 13.11.4), libdpkg-perl (>= 1.17.14), man-db, po-debconf, perl:any\nSuggests: dh-make\nBreaks: cmake (<< 3.9~), meson (<< 0.40.0~)\nDescription: helper programs for debian/rules\nMulti-Arch: foreign\nDescription-md5: c3d35229c1ce392f77324206e097b92e\nTag: devel::buildtools, devel::debian, devel::packaging,\n implemented-in::perl, interface::commandline, role::program,\n scope::utility, suite::debian, works-with::software:source\nSection: devel\nPriority: optional\nFilename: pool/main/d/debhelper/debhelper_13.11.4_all.deb\nSize: 941736\nMD5sum: 43364736f3d2435ba2dc9aa6b6a517b7\nSHA256: bd764e98a9204a4b6b2d9e7b461c50fdae579314309804baff93d21e0498b64b"
+}

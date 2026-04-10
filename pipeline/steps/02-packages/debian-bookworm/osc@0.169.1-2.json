@@ -1,0 +1,8 @@
+{
+  "package_id": "osc@0.169.1-2",
+  "homepage": "http://en.opensuse.org/openSUSE:OSC",
+  "maintainer": "RPM packaging team <team+pkg-rpm@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a5a97527065a7d4caf9e45507f9878615643335d6513dd538db49caa7dc105c3",
+  "raw_entry": "Package: osc\nVersion: 0.169.1-2\nInstalled-Size: 1168\nMaintainer: RPM packaging team <team+pkg-rpm@tracker.debian.org>\nArchitecture: all\nDepends: python3-chardet, python3-m2crypto, python3:any, ca-certificates\nRecommends: python3-rpm, rpm2cpio, cpio, sensible-utils, python3-keyring, obs-build, bash-completion\nDescription: Open Build Service commander\nHomepage: http://en.opensuse.org/openSUSE:OSC\nDescription-md5: f3099430b6ad52b2d9c81077f623f927\nTag: devel::buildtools, devel::rcs, implemented-in::python,\n interface::commandline, network::client, role::program, scope::utility,\n works-with::software:source\nSection: devel\nPriority: optional\nFilename: pool/main/o/osc/osc_0.169.1-2_all.deb\nSize: 246444\nMD5sum: 97e13297157d1ab91d00b9ace73b6932\nSHA256: a5a97527065a7d4caf9e45507f9878615643335d6513dd538db49caa7dc105c3"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "dnsproxy@1.17+git20211129.22329c4-5+b1",
+  "homepage": "http://wolfermann.org/dnsproxy.html",
+  "maintainer": "Marcos Talau <talau@debian.org>",
+  "original_maintainer": null,
+  "sha256": "43e32ec78480fea54c4ef640a2911a95d92a192a703a36ca79de2e65ba0b251b",
+  "raw_entry": "Package: dnsproxy\nSource: dnsproxy (1.17+git20211129.22329c4-5)\nVersion: 1.17+git20211129.22329c4-5+b1\nInstalled-Size: 64\nMaintainer: Marcos Talau <talau@debian.org>\nArchitecture: amd64\nDepends: adduser, lsb-base, passwd, libc6 (>= 2.34), libevent-2.1-7 (>= 2.1.8-stable)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: proxy for DNS queries\nHomepage: http://wolfermann.org/dnsproxy.html\nDescription-md5: 6da369a1a9ebbedee375a89b1253ceb5\nTag: implemented-in::c, interface::daemon, network::service, protocol::dns,\n role::program, use::proxying\nSection: net\nPriority: optional\nFilename: pool/main/d/dnsproxy/dnsproxy_1.17+git20211129.22329c4-5+b1_amd64.deb\nSize: 16140\nMD5sum: 6967234af20bb615b4d1cb7f1eba40fe\nSHA256: 43e32ec78480fea54c4ef640a2911a95d92a192a703a36ca79de2e65ba0b251b"
+}

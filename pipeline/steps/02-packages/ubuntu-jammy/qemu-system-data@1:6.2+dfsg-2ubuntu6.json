@@ -1,0 +1,8 @@
+{
+  "package_id": "qemu-system-data@1:6.2+dfsg-2ubuntu6",
+  "homepage": "http://www.qemu.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>",
+  "sha256": "f8b2dcbc2d5cf19bcf1e87a80ee63be4e0610f308c2e40de8a1bd8e5893a7a76",
+  "raw_entry": "Package: qemu-system-data\nArchitecture: all\nVersion: 1:6.2+dfsg-2ubuntu6\nMulti-Arch: foreign\nPriority: optional\nSection: otherosfs\nSource: qemu\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 8062\nProvides: openbios-ppc, openbios-sparc, qemu-keymaps, qemu-skiboot, qemu-slof, sgabios\nConflicts: openbios-ppc, openbios-sparc, qemu-skiboot, qemu-slof, sgabios\nBreaks: qemu-system-s390x (<< 1:3.1+dfsg-2ubuntu1~)\nReplaces: openbios-ppc, openbios-sparc, qemu-slof, qemu-system-common (<< 1:2.12+dfsg-2~), qemu-system-ppc (<< 1:6.1-4~), qemu-system-s390x (<< 1:3.1+dfsg-2ubuntu1~), qemu-system-sparc (<< 1:4.2-4~), sgabios\nFilename: pool/main/q/qemu/qemu-system-data_6.2+dfsg-2ubuntu6_all.deb\nSize: 1431848\nMD5sum: bb3a15718bf16fb0ef055e73dfe4d227\nSHA1: f5519508fb34943feff4dc560c45db071b532e19\nSHA256: f8b2dcbc2d5cf19bcf1e87a80ee63be4e0610f308c2e40de8a1bd8e5893a7a76\nSHA512: 83aa74029541287db17cfe1039a49bbe03f8b76fe38dca22abe396852b8b5dde99afa014044a2d676ce44b970093378b94f723549173ebef9635eaeeaf6cbe55\nHomepage: http://www.qemu.org/\nDescription: QEMU full system emulation (data files)\nDescription-md5: c61105eaa5edddd1459bc7ebfd8348d6"
+}

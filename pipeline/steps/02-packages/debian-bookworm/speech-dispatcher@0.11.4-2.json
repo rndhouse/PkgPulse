@@ -1,0 +1,8 @@
+{
+  "package_id": "speech-dispatcher@0.11.4-2",
+  "homepage": "http://devel.freebsoft.org/speechd",
+  "maintainer": "Debian TTS Team <tts-project@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "2a831ab3ccdfe4c439db1a697658649da581023d67225522e40697ddbdb6df86",
+  "raw_entry": "Package: speech-dispatcher\nVersion: 0.11.4-2\nInstalled-Size: 26338\nMaintainer: Debian TTS Team <tts-project@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: adduser, lsb-base (>= 3.0-10), speech-dispatcher-audio-plugins (= 0.11.4-2), init-system-helpers (>= 1.51), libc6 (>= 2.34), libdotconf0 (>= 1.0.13), libglib2.0-0 (>= 2.67.3), libltdl7 (>= 2.4.7), libsndfile1 (>= 1.0.20), libspeechd2 (>= 0.9.0~rc1)\nRecommends: speech-dispatcher-espeak-ng, sound-icons\nSuggests: libttspico-utils, espeak, mbrola, speech-dispatcher-doc-cs, speech-dispatcher-festival, speech-dispatcher-cicero, speech-dispatcher-flite, speech-dispatcher-espeak\nBreaks: cl-speech-dispatcher (<< 0.9~), libspeechd2 (<< 0.9~), python-speechd (<< 0.9~), python3-speechd (<< 0.9~), speech-dispatcher-baratinoo (<< 0.10.2-1~), speech-dispatcher-ibmtts (<< 0.10.2-1~), speech-dispatcher-kali (<< 0.10.2-1~)\nDescription: Common interface to speech synthesizers\nMulti-Arch: foreign\nHomepage: http://devel.freebsoft.org/speechd\nDescription-md5: 9726217383c5d7c9454fe7d0db64bda2\nTag: accessibility::speech, interface::daemon, network::server,\n role::program, works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/s/speech-dispatcher/speech-dispatcher_0.11.4-2_amd64.deb\nSize: 3767696\nMD5sum: 0508f59e0d9e395e454fac0dae5878c2\nSHA256: 2a831ab3ccdfe4c439db1a697658649da581023d67225522e40697ddbdb6df86"
+}

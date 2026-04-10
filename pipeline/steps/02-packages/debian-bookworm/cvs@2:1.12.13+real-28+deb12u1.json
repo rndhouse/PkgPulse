@@ -1,0 +1,8 @@
+{
+  "package_id": "cvs@2:1.12.13+real-28+deb12u1",
+  "homepage": "http://www.nongnu.org/cvs/",
+  "maintainer": "Thorsten Glaser <tg@mirbsd.de>",
+  "original_maintainer": null,
+  "sha256": "bf5f4e7a16ea4627b3d7edd39c3d690c947868545dd310e2080096d177107134",
+  "raw_entry": "Package: cvs\nVersion: 2:1.12.13+real-28+deb12u1\nInstalled-Size: 4608\nMaintainer: Thorsten Glaser <tg@mirbsd.de>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.6.dfsg.2), zlib1g (>= 1:1.1.4), adduser\nRecommends: openssh-client\nSuggests: mksh, rcs\nEnhances: cvs2svn (>= 2.4.0-4~), rcs\nDescription: Concurrent Versions System\nMulti-Arch: foreign\nHomepage: http://www.nongnu.org/cvs/\nDescription-md5: 62e6daa6a4968f3b8a09c5e8724afc0c\nTag: devel::lang:c, devel::library, devel::rcs, implemented-in::c,\n interface::commandline, interface::daemon, made-of::info, made-of::pdf,\n network::client, network::server, role::devel-lib, role::documentation,\n role::program, scope::application, suite::gnu, use::storing,\n use::synchronizing, works-with::file, works-with::software:source,\n works-with::vcs\nSection: vcs\nPriority: optional\nFilename: pool/main/c/cvs/cvs_1.12.13+real-28+deb12u1_amd64.deb\nSize: 2805266\nMD5sum: a328bd6935c5278390eb68339986d125\nSHA256: bf5f4e7a16ea4627b3d7edd39c3d690c947868545dd310e2080096d177107134"
+}

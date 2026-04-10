@@ -1,0 +1,8 @@
+{
+  "package_id": "merecat@2.31+git20220513+ds-4.1",
+  "homepage": "https://troglobit.com/projects/merecat",
+  "maintainer": "Joost van Baal-Ilić <joostvb@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1e9787130f683d0527468293bd457e44e400aa12be0a819266590f9e816e76e1",
+  "raw_entry": "Package: merecat\nVersion: 2.31+git20220513+ds-4.1\nInstalled-Size: 247\nMaintainer: Joost van Baal-Ilić <joostvb@debian.org>\nArchitecture: amd64\nProvides: httpd, httpd-cgi\nDepends: libc6 (>= 2.34), libconfuse2 (>= 3.2.1~), libcrypt1 (>= 1:4.1.0), libssl3 (>= 3.0.0), zlib1g (>= 1:1.1.4), ucf\nRecommends: libcgi-pm-perl\nSuggests: libcgi-fast-perl, php-cgi, acme-tiny\nConflicts: apache2-utils\nDescription: Embedded web server\nHomepage: https://troglobit.com/projects/merecat\nDescription-md5: 14482c68340cce4881a0bf2e5be08b5c\nTag: implemented-in::c, protocol::http, role::program, web::appserver,\n web::server\nSection: web\nPriority: optional\nFilename: pool/main/m/merecat/merecat_2.31+git20220513+ds-4.1_amd64.deb\nSize: 92792\nMD5sum: 80556ecd5d3ff997a37f4aacec6db3fd\nSHA256: 1e9787130f683d0527468293bd457e44e400aa12be0a819266590f9e816e76e1"
+}

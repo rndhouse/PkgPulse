@@ -1,0 +1,8 @@
+{
+  "package_id": "libhinawa2@2.5.1-1",
+  "homepage": "https://github.com/alsa-project/libhinawa",
+  "maintainer": "Kentaro Hayashi <kenhys@xdump.org>",
+  "original_maintainer": null,
+  "sha256": "d9eff3e5359c1ae15629c51f82d955d0d79c9c71d9bfd0b1092741a533785221",
+  "raw_entry": "Package: libhinawa2\nSource: libhinawa\nVersion: 2.5.1-1\nInstalled-Size: 104\nMaintainer: Kentaro Hayashi <kenhys@xdump.org>\nArchitecture: amd64\nReplaces: libhinawa1 (<< 2.0.0-1)\nDepends: libc6 (>= 2.34), libglib2.0-0 (>= 2.37.3)\nBreaks: libhinawa1 (<< 2.0.0-1)\nDescription: I/O library for IEEE 1394 asynchronous transactions\nMulti-Arch: same\nHomepage: https://github.com/alsa-project/libhinawa\nDescription-md5: 2480cc1a3bca8dee520077f81098e7bd\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libh/libhinawa/libhinawa2_2.5.1-1_amd64.deb\nSize: 27252\nMD5sum: 9b5a1c8ab7f588326b3874cd9689370e\nSHA256: d9eff3e5359c1ae15629c51f82d955d0d79c9c71d9bfd0b1092741a533785221"
+}

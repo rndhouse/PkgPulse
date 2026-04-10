@@ -1,0 +1,8 @@
+{
+  "package_id": "libgslcblas0@2.7.1+dfsg-5+deb12u1",
+  "homepage": "https://www.gnu.org/software/gsl",
+  "maintainer": "Dirk Eddelbuettel <edd@debian.org>",
+  "original_maintainer": null,
+  "sha256": "46bd7671bbf548b0d13be8523a8ac7e453009fd2e7a480d07458aad99828f393",
+  "raw_entry": "Package: libgslcblas0\nSource: gsl\nVersion: 2.7.1+dfsg-5+deb12u1\nInstalled-Size: 286\nMaintainer: Dirk Eddelbuettel <edd@debian.org>\nArchitecture: amd64\nReplaces: gsl, libgsl0 (<= 1.9-4), libgsl0ldbl (<= 1.16+dfsg-4), libgsl2, libgsl23 (<< 2.4+dfsg-4)\nDepends: libc6 (>= 2.2.5)\nSuggests: gsl-ref-psdoc | gsl-doc-pdf | gsl-doc-info | gsl-ref-html\nConflicts: gsl, libgsl0, libgsl0ldbl, libgsl2\nDescription: GNU Scientific Library (GSL) -- blas library package\nMulti-Arch: same\nHomepage: https://www.gnu.org/software/gsl\nDescription-md5: 14a49f7bd27b4049c731067d7809d0fb\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gsl/libgslcblas0_2.7.1+dfsg-5+deb12u1_amd64.deb\nSize: 108140\nMD5sum: e6961da97f7f92670ac8a0a2977e3389\nSHA256: 46bd7671bbf548b0d13be8523a8ac7e453009fd2e7a480d07458aad99828f393"
+}

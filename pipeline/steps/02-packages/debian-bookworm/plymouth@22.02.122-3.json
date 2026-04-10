@@ -1,0 +1,8 @@
+{
+  "package_id": "plymouth@22.02.122-3",
+  "homepage": "https://www.freedesktop.org/wiki/Software/Plymouth",
+  "maintainer": "Laurent Bigonville <bigon@debian.org>",
+  "original_maintainer": null,
+  "sha256": "fc863dec15ddf104f7e489655264284194e41eb51b562b5e4529645569887cd0",
+  "raw_entry": "Package: plymouth\nVersion: 22.02.122-3\nInstalled-Size: 718\nMaintainer: Laurent Bigonville <bigon@debian.org>\nArchitecture: amd64\nReplaces: plymouth-drm (<< 0.9.0-6~), plymouth-themes (<< 0.9.0-8~)\nDepends: init-system-helpers (>= 1.18), initramfs-tools | dracut, lsb-base (>= 3.0-6), systemd (>= 232-8~), udev (>= 232-8~), libc6 (>= 2.34), libdrm2 (>= 2.4.47), libplymouth5 (>= 0.9.5+git20211018)\nSuggests: desktop-base, plymouth-themes\nConflicts: console-common\nBreaks: mawk (<< 1.3.4), plymouth-drm (<< 0.9.0-6~), plymouth-themes (<< 0.9.0-8~)\nDescription: boot animation, logger and I/O multiplexer\nHomepage: https://www.freedesktop.org/wiki/Software/Plymouth\nDescription-md5: 3bdea2047eb9e9c5a5a0546b4dbac457\nTag: admin::boot, admin::logging, implemented-in::c, interface::graphical,\n interface::x11, role::program, uitoolkit::gtk\nSection: misc\nPriority: optional\nFilename: pool/main/p/plymouth/plymouth_22.02.122-3_amd64.deb\nSize: 134372\nMD5sum: 23344ca4afd58bbe592918f681aadb7b\nSHA256: fc863dec15ddf104f7e489655264284194e41eb51b562b5e4529645569887cd0"
+}

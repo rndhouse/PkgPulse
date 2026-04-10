@@ -1,0 +1,8 @@
+{
+  "package_id": "libmate-panel-applet-4-1@1.27.0-1",
+  "homepage": "http://www.mate-desktop.org/",
+  "maintainer": "Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "80e90d713228fe01f2ea349ad929ec2778741d6fe23775438ae26f4f970f7934",
+  "raw_entry": "Package: libmate-panel-applet-4-1\nSource: mate-panel\nVersion: 1.27.0-1\nInstalled-Size: 125\nMaintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>\nArchitecture: amd64\nReplaces: libmate-panel-applet4-1, libmatepanelapplet\nProvides: libmate-panel-applet4-1, libmatepanelapplet\nDepends: libc6 (>= 2.4), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.2.4), libglib2.0-0 (>= 2.37.3), libgtk-3-0 (>= 3.21.5), libx11-6\nBreaks: libmate-panel-applet4-1, libmatepanelapplet, mate-panel (<= 1.0.0-3)\nDescription: library for MATE Panel applets\nMulti-Arch: same\nHomepage: http://www.mate-desktop.org/\nDescription-md5: d8e7c9a5144be0cfbcc57d4b0056cc0e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/mate-panel/libmate-panel-applet-4-1_1.27.0-1_amd64.deb\nSize: 44736\nMD5sum: 683c24c3eef924a5900fbbce968fb332\nSHA256: 80e90d713228fe01f2ea349ad929ec2778741d6fe23775438ae26f4f970f7934"
+}

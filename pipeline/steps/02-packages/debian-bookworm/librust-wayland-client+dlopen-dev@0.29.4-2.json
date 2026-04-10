@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-wayland-client+dlopen-dev@0.29.4-2",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "bceb5bb2cbfacc43d7eb2dc54bc56c164ee5b1a79a45c0a7cc3fffee491b2065",
+  "raw_entry": "Package: librust-wayland-client+dlopen-dev\nSource: rust-wayland-client\nVersion: 0.29.4-2\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-wayland-client-0+dlopen-dev (= 0.29.4-2), librust-wayland-client-0.29+dlopen-dev (= 0.29.4-2), librust-wayland-client-0.29.4+dlopen-dev (= 0.29.4-2)\nDepends: librust-wayland-client-dev (= 0.29.4-2), librust-wayland-client+use-system-lib-dev (= 0.29.4-2), librust-wayland-sys-0.29+dlopen-dev (>= 0.29.4-~~)\nDescription: Bindings to the standard C implementation of the wayland protocol, client side - feature \"dlopen\"\nMulti-Arch: same\nDescription-md5: ed6e18921d3800e1786c8d23f4399853\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-wayland-client/librust-wayland-client+dlopen-dev_0.29.4-2_amd64.deb\nSize: 1232\nMD5sum: a4167a46f5f0da76f52fac6c57c71dd0\nSHA256: bceb5bb2cbfacc43d7eb2dc54bc56c164ee5b1a79a45c0a7cc3fffee491b2065"
+}

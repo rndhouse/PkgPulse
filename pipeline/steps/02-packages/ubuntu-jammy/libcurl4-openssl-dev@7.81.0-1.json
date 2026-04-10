@@ -1,0 +1,8 @@
+{
+  "package_id": "libcurl4-openssl-dev@7.81.0-1",
+  "homepage": "https://curl.haxx.se",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Alessandro Ghedini <ghedo@debian.org>",
+  "sha256": "2693ec35c6164babe34cd1b80421a770d1808d35d17ce1da48c65a55e2bbaf08",
+  "raw_entry": "Package: libcurl4-openssl-dev\nArchitecture: amd64\nVersion: 7.81.0-1\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: curl\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Alessandro Ghedini <ghedo@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1648\nProvides: libcurl-dev, libcurl-ssl-dev, libcurl3-dev, libcurl3-openssl-dev, libcurl4-dev\nDepends: libcurl4 (= 7.81.0-1)\nSuggests: libcurl4-doc, libidn11-dev, libkrb5-dev, libldap2-dev, librtmp-dev, libssh2-1-dev, libssl-dev (>= 1.1), pkg-config, zlib1g-dev\nConflicts: libcurl4-gnutls-dev, libcurl4-nss-dev, libssl-dev (<< 1.1), libssl1.0-dev\nFilename: pool/main/c/curl/libcurl4-openssl-dev_7.81.0-1_amd64.deb\nSize: 383702\nMD5sum: f3b1c2cbc66bc60b7fd8be941f645093\nSHA1: f07ddc3065181c53032394442de7ddef4151b63f\nSHA256: 2693ec35c6164babe34cd1b80421a770d1808d35d17ce1da48c65a55e2bbaf08\nSHA512: c025679d2a5f891602cb8378d5b801455778a9327b992b947fc0adec2837355d21b0ef9629cd439f98700b5dfe095c86e27be269d86946e66a5d1b6772306dd8\nHomepage: https://curl.haxx.se\nDescription: development files and documentation for libcurl (OpenSSL flavour)\nDescription-md5: 133120dd689c1a9785ccd7cd427dd344"
+}

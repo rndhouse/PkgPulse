@@ -1,0 +1,8 @@
+{
+  "package_id": "spades@3.15.5+dfsg-2",
+  "homepage": "http://cab.spbu.ru/software/spades/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5ff6db03d8e96bc1d71cd7f09c15d063c92187a02dc99b712bef27e44736ae97",
+  "raw_entry": "Package: spades\nVersion: 3.15.5+dfsg-2\nInstalled-Size: 36984\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 4.0), libgomp1 (>= 6), libnlopt0 (>= 2.6.1), libssw0 (>= 1.1), libstdc++6 (>= 12), zlib1g (>= 1:1.2.3.3), python3:any, python3, python3-distutils, python3-joblib, python3-yaml, bwa, bamtools, samtools\nDescription: genome assembler for single-cell and isolates data sets\nHomepage: http://cab.spbu.ru/software/spades/\nDescription-md5: d8ff9082fb3dd433b6c561c43ac72ddb\nTag: biology::nucleic-acids, field::biology, field::biology:bioinformatics,\n implemented-in::c++, implemented-in::python, interface::commandline,\n role::program, scope::utility, works-with::biological-sequence,\n works-with::file\nSection: science\nPriority: optional\nFilename: pool/main/s/spades/spades_3.15.5+dfsg-2_amd64.deb\nSize: 8663108\nMD5sum: 6e44dc7c76efbbc5be079be805e9d462\nSHA256: 5ff6db03d8e96bc1d71cd7f09c15d063c92187a02dc99b712bef27e44736ae97"
+}

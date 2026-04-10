@@ -1,0 +1,8 @@
+{
+  "package_id": "mailutils-mh@1:3.15-4",
+  "homepage": "https://www.gnu.org/software/mailutils/",
+  "maintainer": "Jordi Mallach <jordi@debian.org>",
+  "original_maintainer": null,
+  "sha256": "52709c3c08255805a42af536962ede76b097d52d03885077675c628f75bde7ab",
+  "raw_entry": "Package: mailutils-mh\nSource: mailutils\nVersion: 1:3.15-4\nInstalled-Size: 5218\nMaintainer: Jordi Mallach <jordi@debian.org>\nArchitecture: amd64\nProvides: mail-reader\nDepends: mailutils-common (= 1:3.15-4), guile-3.0-libs, libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libgc1 (>= 1:7.2d), libgnutls30 (>= 3.7.0), libgsasl18 (>= 1.1), libldap-2.5-0 (>= 2.5.4), libmailutils9, libncurses6 (>= 6), libpam0g (>= 0.99.7.1), libpython3.11 (>= 3.11.0), libreadline8 (>= 6.0), libtinfo6 (>= 6), libunistring2 (>= 0.9.7)\nSuggests: mailutils, mh-e\nDescription: GNU mailutils-based MH utilities\nHomepage: https://www.gnu.org/software/mailutils/\nDescription-md5: f647b30b070f6ed4a21196e52e51deee\nTag: interface::text-mode, mail::user-agent, protocol::ssl, role::program,\n scope::utility, suite::gnu, uitoolkit::ncurses, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/m/mailutils/mailutils-mh_3.15-4_amd64.deb\nSize: 941208\nMD5sum: d20f57776cec7330da17e015aefc2ddc\nSHA256: 52709c3c08255805a42af536962ede76b097d52d03885077675c628f75bde7ab"
+}

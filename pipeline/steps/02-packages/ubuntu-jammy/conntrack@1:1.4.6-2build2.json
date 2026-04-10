@@ -1,0 +1,8 @@
+{
+  "package_id": "conntrack@1:1.4.6-2build2",
+  "homepage": "https://conntrack-tools.netfilter.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "sha256": "5a1cde0f56b3e5ccbf10b54cfec180abde8221a64eb703e2338241655d6cfe4a",
+  "raw_entry": "Package: conntrack\nArchitecture: amd64\nVersion: 1:1.4.6-2build2\nPriority: optional\nSection: net\nSource: conntrack-tools\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 102\nDepends: libc6 (>= 2.34), libmnl0 (>= 1.0.3-4~), libnetfilter-conntrack3 (>= 1.0.4)\nSuggests: nftables\nFilename: pool/main/c/conntrack-tools/conntrack_1.4.6-2build2_amd64.deb\nSize: 33512\nMD5sum: 6cb23bc59af41b314e55ec33d1efcf92\nSHA1: e3697341b012be4642399c68e18eabcc8a12a17a\nSHA256: 5a1cde0f56b3e5ccbf10b54cfec180abde8221a64eb703e2338241655d6cfe4a\nSHA512: dea53b2b8b13e0ec3029972d58245d30d35289a03e0c56d46573e487b08f9ee6d78ba35e94c26d4c39492fa7b592e7efef05ebc312efc65336b7a5d7566a55ef\nHomepage: https://conntrack-tools.netfilter.org/\nDescription: Program to modify the conntrack tables\nDescription-md5: c67acdc90314fa52663a0a06fd01d1b6"
+}

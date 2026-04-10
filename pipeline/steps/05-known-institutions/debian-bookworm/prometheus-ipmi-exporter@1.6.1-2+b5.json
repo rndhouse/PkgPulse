@@ -1,0 +1,14 @@
+{
+  "package_id": "prometheus-ipmi-exporter@1.6.1-2+b5",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/prometheus-community/ipmi_exporter",
+  "normalized_github_url": "https://github.com/prometheus-community/ipmi_exporter",
+  "canonical_repo_url": "https://github.com/prometheus-community/ipmi_exporter",
+  "canonical_repo_slug": "prometheus-community/ipmi_exporter",
+  "requested_owner": "prometheus-community",
+  "url_kind": "repo",
+  "analysis_lane": "needs_github_resolution",
+  "reason_codes": [
+    "requested_repo_owner_not_in_known_institution_registry"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "baresip-ffmpeg@1.0.0-4+b3",
+  "homepage": "https://github.com/baresip/baresip",
+  "maintainer": "Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1e0856f8f7a8d6efebd5b72b6989b75433db397cb2b55267db354c773901a93d",
+  "raw_entry": "Package: baresip-ffmpeg\nSource: baresip (1.0.0-4)\nVersion: 1.0.0-4+b3\nInstalled-Size: 148\nMaintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: baresip-core (= 1.0.0-4+b3), libavcodec59 (>= 7:5.0), libavdevice59 (>= 7:5.0), libavfilter8 (>= 7:5.0), libavformat59 (>= 7:5.0), libavutil57 (>= 7:5.0), libc6 (>= 2.14), libswresample4 (>= 7:5.0), libswscale6 (>= 7:5.0)\nEnhances: baresip-core\nDescription: portable and modular SIP user-agent - FFmpeg codecs and formats\nHomepage: https://github.com/baresip/baresip\nDescription-md5: 7f92140fa894de4c79a806e0ef355313\nSection: comm\nPriority: optional\nFilename: pool/main/b/baresip/baresip-ffmpeg_1.0.0-4+b3_amd64.deb\nSize: 62300\nMD5sum: 72abe7dfce30a86be1c458764001b703\nSHA256: 1e0856f8f7a8d6efebd5b72b6989b75433db397cb2b55267db354c773901a93d"
+}

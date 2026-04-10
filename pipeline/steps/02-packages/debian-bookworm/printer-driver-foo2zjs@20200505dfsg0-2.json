@@ -1,0 +1,8 @@
+{
+  "package_id": "printer-driver-foo2zjs@20200505dfsg0-2",
+  "homepage": "http://foo2zjs.rkkda.com/",
+  "maintainer": "Debian Printing Team <debian-printing@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f029096e26854ce6ed7321d084627f8a2587e815811f466e3b8e137baede1b54",
+  "raw_entry": "Package: printer-driver-foo2zjs\nSource: foo2zjs\nVersion: 20200505dfsg0-2\nInstalled-Size: 730\nMaintainer: Debian Printing Team <debian-printing@lists.debian.org>\nArchitecture: amd64\nReplaces: foo2zjs (<< 20111023dfsg0-1~)\nDepends: cups-filters | foomatic-filters, dc, liblcms2-utils, printer-driver-foo2zjs-common (>= 20200505dfsg0-2), libc6 (>= 2.14), libcups2 (>= 1.4.0), libjbig0 (>= 2.0)\nRecommends: cups, cups-client, unzip, wget, mscompress\nSuggests: hannah-foo2zjs, psutils\nBreaks: foo2zjs (<< 20111023dfsg0-1~)\nDescription: printer driver for ZjStream-based printers\nHomepage: http://foo2zjs.rkkda.com/\nDescription-md5: 46dde92d651ea7e8f08d5611cf1b2363\nTag: hardware::printer, use::driver\nSection: text\nPriority: optional\nFilename: pool/main/f/foo2zjs/printer-driver-foo2zjs_20200505dfsg0-2_amd64.deb\nSize: 162108\nMD5sum: b8bd902f973c32531afe49d87d2fe9af\nSHA256: f029096e26854ce6ed7321d084627f8a2587e815811f466e3b8e137baede1b54"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-google-grpc-dev@1.33.3-2",
+  "homepage": "https://godoc.org/google.golang.org/grpc",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d6f918cc84a7186d5bf08d21bd3b210db5fb68b34887dca2ff89d47ca37b8749",
+  "raw_entry": "Package: golang-google-grpc-dev\nSource: golang-google-grpc\nVersion: 1.33.3-2\nInstalled-Size: 3633\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: all\nProvides: golang-github-grpc-grpc-go-dev\nDepends: golang-github-golang-protobuf-1-3-dev | golang-github-golang-protobuf-1-5-dev, golang-github-google-go-cmp-dev, golang-glog-dev | golang-github-golang-glog-dev, golang-golang-x-net-dev (>= 1:0.0+git20170629), golang-golang-x-oauth2-dev, golang-golang-x-oauth2-google-dev, golang-golang-x-sys-dev, golang-google-genproto-dev\nBreaks: golang-etcd-server-dev (<< 3.3.25+dfsg-8~), golang-google-cloud-dev (<< 0.56.0-2~)\nDescription: implementation of gRPC in Go\nMulti-Arch: foreign\nHomepage: https://godoc.org/google.golang.org/grpc\nDescription-md5: 310f3b05d40bb64e3e4e772ee87302ac\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-google-grpc/golang-google-grpc-dev_1.33.3-2_all.deb\nSize: 534992\nMD5sum: 1797cc3fd04130af5b0aeeb39e971f32\nSHA256: d6f918cc84a7186d5bf08d21bd3b210db5fb68b34887dca2ff89d47ca37b8749"
+}

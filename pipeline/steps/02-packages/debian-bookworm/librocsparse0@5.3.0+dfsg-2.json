@@ -1,0 +1,8 @@
+{
+  "package_id": "librocsparse0@5.3.0+dfsg-2",
+  "homepage": "https://github.com/rocmsoftwareplatform/rocsparse",
+  "maintainer": "ROCm Team <debian-ai@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "688878bb8cb9ec7970e7b632828d91336a6819860fb0c306372eb6a7199b3b8e",
+  "raw_entry": "Package: librocsparse0\nSource: rocsparse\nVersion: 5.3.0+dfsg-2\nInstalled-Size: 1279860\nMaintainer: ROCm Team <debian-ai@lists.debian.org>\nArchitecture: amd64\nDepends: libamdhip64-5 (>= 4.5.2), libc6 (>= 2.29), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)\nDescription: ROCm library for sparse linear algebra - library\nHomepage: https://github.com/rocmsoftwareplatform/rocsparse\nDescription-md5: 895d64658a4eb14e9876d8a4ac11ec3d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/r/rocsparse/librocsparse0_5.3.0+dfsg-2_amd64.deb\nSize: 94334668\nMD5sum: 74fda2a958bd93c17d91173753822b1a\nSHA256: 688878bb8cb9ec7970e7b632828d91336a6819860fb0c306372eb6a7199b3b8e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libtelepathy-logger3@0.8.2-4",
+  "homepage": "https://telepathy.freedesktop.org/wiki/",
+  "maintainer": "Debian Telepathy maintainers <pkg-telepathy-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8654e4554bf989768e27969ee5fa1a8de87c1238e0126be27c252edd8771ac8a",
+  "raw_entry": "Package: libtelepathy-logger3\nSource: telepathy-logger\nVersion: 0.8.2-4\nInstalled-Size: 304\nMaintainer: Debian Telepathy maintainers <pkg-telepathy-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libtelepathy-logger2 (= 0.6.0-1)\nDepends: libc6 (>= 2.7), libdbus-glib-1-2 (>= 0.88), libglib2.0-0 (>= 2.37.3), libsqlite3-0 (>= 3.5.9), libtelepathy-glib0 (>= 0.19.2), libxml2 (>= 2.7.4)\nBreaks: libtelepathy-logger2 (= 0.6.0-1)\nDescription: Telepathy logger service - utility library\nMulti-Arch: same\nHomepage: https://telepathy.freedesktop.org/wiki/\nDescription-md5: 2cfae4fc7dd895b9280f68c4b8dd2025\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/t/telepathy-logger/libtelepathy-logger3_0.8.2-4_amd64.deb\nSize: 143712\nMD5sum: de1415168e98a0cff3ae9e2c1d0cc6f5\nSHA256: 8654e4554bf989768e27969ee5fa1a8de87c1238e0126be27c252edd8771ac8a"
+}

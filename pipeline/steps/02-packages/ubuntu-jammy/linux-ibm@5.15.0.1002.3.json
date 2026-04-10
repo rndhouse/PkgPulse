@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-ibm@5.15.0.1002.3",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "839e0c672f5ec42a55135567436ecd2ae001f93fa959f8d680f48fca6c323ab9",
+  "raw_entry": "Package: linux-ibm\nArchitecture: amd64\nVersion: 5.15.0.1002.3\nPriority: optional\nSection: kernel\nSource: linux-meta-ibm\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 9\nProvides: kernel-testing--linux-ibm--full--ibm, kernel-testing--linux-ibm--full--preferred\nDepends: linux-image-ibm (= 5.15.0.1002.3), linux-headers-ibm (= 5.15.0.1002.3)\nFilename: pool/main/l/linux-meta-ibm/linux-ibm_5.15.0.1002.3_amd64.deb\nSize: 1708\nMD5sum: 7076008b05f76b225d892c3deee39203\nSHA1: 3eb7851bfc4400680005cc39c1ba861d48091b92\nSHA256: 839e0c672f5ec42a55135567436ecd2ae001f93fa959f8d680f48fca6c323ab9\nSHA512: 5870691cf4bc23813acd16841211ba2a031a0af416ca856a417c9ef412a0ada1d849c285e114425cf5ad417aae41912ba3a9a8e05f2aa75768c3ea2aaa06f961\nDescription: Complete IBM Cloud Platform (ibm) Linux kernel and headers\nDescription-md5: cfb35117d1425a2981440e0ddb58b00b"
+}

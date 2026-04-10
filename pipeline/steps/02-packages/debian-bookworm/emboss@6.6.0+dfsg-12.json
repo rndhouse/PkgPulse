@@ -1,0 +1,8 @@
+{
+  "package_id": "emboss@6.6.0+dfsg-12",
+  "homepage": "https://emboss.sourceforge.net",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "31ca0f5334cd6b95169e14b2b5ead2ad03da8f3d5c272d1a9930dd14144551e3",
+  "raw_entry": "Package: emboss\nVersion: 6.6.0+dfsg-12\nInstalled-Size: 6079\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: emboss-lib (= 6.6.0+dfsg-12), libc6 (>= 2.34), libexpat1 (>= 2.0.1), libx11-6, zlib1g (>= 1:1.1.4), emboss-data (= 6.6.0+dfsg-12)\nRecommends: primer3, dialign\nSuggests: emboss-doc, emboss-test, embassy, clustalw\nDescription: European molecular biology open software suite\nHomepage: https://emboss.sourceforge.net\nDescription-md5: 631f0b40fa19ed8d24d0b67284b2cdaa\nTag: field::biology, field::biology:bioinformatics, field::biology:molecular,\n implemented-in::c, interface::commandline, role::program, scope::suite,\n scope::utility, use::analysing, use::comparing, use::converting,\n use::editing, use::organizing, use::searching, use::text-formatting,\n use::typesetting, use::viewing, works-with-format::TODO,\n works-with-format::plaintext, works-with::TODO, works-with::db,\n works-with::text\nSection: science\nPriority: optional\nFilename: pool/main/e/emboss/emboss_6.6.0+dfsg-12_amd64.deb\nSize: 1069056\nMD5sum: 29f0d7a1bbdcd7b76bdbcda85c2e8cf8\nSHA256: 31ca0f5334cd6b95169e14b2b5ead2ad03da8f3d5c272d1a9930dd14144551e3"
+}

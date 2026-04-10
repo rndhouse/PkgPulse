@@ -1,0 +1,8 @@
+{
+  "package_id": "libopencl-clang15@15.0.0-2",
+  "homepage": "https://github.com/intel/opencl-clang",
+  "maintainer": "Debian OpenCL team <pkg-opencl-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "010b295b4a0704c35bf9f5d9a918b9e682816e9940f4787b3fdb4e8b7d3bb0b3",
+  "raw_entry": "Package: libopencl-clang15\nSource: opencl-clang-15\nVersion: 15.0.0-2\nInstalled-Size: 1030\nMaintainer: Debian OpenCL team <pkg-opencl-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libclang-cpp15 (>= 1:15.0.6), libgcc-s1 (>= 3.0), libllvm15, libllvmspirvlib15, libstdc++6 (>= 5.2)\nDescription: thin wrapper for clang\nMulti-Arch: same\nHomepage: https://github.com/intel/opencl-clang\nDescription-md5: 99773d47de61dea15893c5e8d11f91fe\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/opencl-clang-15/libopencl-clang15_15.0.0-2_amd64.deb\nSize: 93716\nMD5sum: c596320bee28e80c4bdae4af64ee5d1b\nSHA256: 010b295b4a0704c35bf9f5d9a918b9e682816e9940f4787b3fdb4e8b7d3bb0b3"
+}

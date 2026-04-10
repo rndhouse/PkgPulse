@@ -1,0 +1,8 @@
+{
+  "package_id": "displaycal@3.9.10-2",
+  "homepage": "https://displaycal.net/",
+  "maintainer": "Christian Marillat <marillat@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5b24b958a8271d1f8692a2fd247fc5c561b80a01905a012b2f287e45e1504124",
+  "raw_entry": "Package: displaycal\nSource: displaycal-py3\nVersion: 3.9.10-2\nInstalled-Size: 15543\nMaintainer: Christian Marillat <marillat@debian.org>\nArchitecture: amd64\nReplaces: dispcalgui (<< 3.6.1.0)\nDepends: libc6 (>= 2.34), libx11-6, libxinerama1 (>= 2:1.1.4), libxrandr2 (>= 2:1.2.0), libxxf86vm1, python3 (<< 3.12), python3 (>= 3.11~), python3-wxgtk4.0, python3:any, dbus-x11, argyll, libjs-jquery, python3-numpy, python3-gi, python3-send2trash, python3-distro, libsdl2-mixer-2.0-0\nRecommends: colord, gir1.2-colordgtk-1.0\nBreaks: dispcalgui (<< 3.6.1.0)\nDescription: Graphical user interface for the Argyll CMS.\nHomepage: https://displaycal.net/\nDescription-md5: 96c7f50f45d9af9a2e15c1be1d86bfe8\nTag: uitoolkit::sdl\nSection: graphics\nPriority: optional\nFilename: pool/main/d/displaycal-py3/displaycal_3.9.10-2_amd64.deb\nSize: 7425212\nMD5sum: fca3b3789e53d0081d64711c98677038\nSHA256: 5b24b958a8271d1f8692a2fd247fc5c561b80a01905a012b2f287e45e1504124"
+}

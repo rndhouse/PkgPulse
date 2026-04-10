@@ -1,0 +1,8 @@
+{
+  "package_id": "libpmemblk1@1.12.1-2",
+  "homepage": "https://pmem.io/pmdk/",
+  "maintainer": "Adam Borowski <kilobyte@angband.pl>",
+  "original_maintainer": null,
+  "sha256": "48a1a0726bb1d5bff18592522a6ad665b108ebb5bfe443eb9b402732b7451fe1",
+  "raw_entry": "Package: libpmemblk1\nSource: pmdk\nVersion: 1.12.1-2\nInstalled-Size: 182\nMaintainer: Adam Borowski <kilobyte@angband.pl>\nArchitecture: amd64\nDepends: libpmem1 (= 1.12.1-2), libc6 (>= 2.34), libdaxctl1 (>= 64), libndctl6 (>= 64)\nDescription: Persistent Memory block array support library\nMulti-Arch: same\nHomepage: https://pmem.io/pmdk/\nDescription-md5: 3873d4fafd81a68a50d94cab692b4040\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/pmdk/libpmemblk1_1.12.1-2_amd64.deb\nSize: 75732\nMD5sum: fa56ee4041cb5f5a7f0fe005d90b8c7b\nSHA256: 48a1a0726bb1d5bff18592522a6ad665b108ebb5bfe443eb9b402732b7451fe1"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "postfix-mysql@3.7.11-0+deb12u1",
+  "homepage": "https://www.postfix.org",
+  "maintainer": "LaMont Jones <lamont@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e6101d43e5bb948e4e429b57807e4df212699594cfb39b9577f37919c841d9d2",
+  "raw_entry": "Package: postfix-mysql\nSource: postfix\nVersion: 3.7.11-0+deb12u1\nInstalled-Size: 390\nMaintainer: LaMont Jones <lamont@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.2.5), libmariadb3 (>= 3.0.0), postfix (= 3.7.11-0+deb12u1)\nDescription: MySQL map support for Postfix\nHomepage: https://www.postfix.org\nDescription-md5: 28696ca88c5183ab5144174d86f2c973\nTag: devel::lang:sql, interface::daemon, network::server, protocol::smtp,\n role::program, security::authentication, use::storing, works-with::db,\n works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/p/postfix/postfix-mysql_3.7.11-0+deb12u1_amd64.deb\nSize: 341720\nMD5sum: 2e5b753294635d6950ac53786a4cc132\nSHA256: e6101d43e5bb948e4e429b57807e4df212699594cfb39b9577f37919c841d9d2"
+}

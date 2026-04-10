@@ -1,0 +1,8 @@
+{
+  "package_id": "iva@1.0.11+ds-3",
+  "homepage": "https://github.com/sanger-pathogens/iva",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4fee119ffb251dc1467267c3f31f14d7d68777dc40cd3a3c3a64a3781bd0ba26",
+  "raw_entry": "Package: iva\nVersion: 1.0.11+ds-3\nInstalled-Size: 8769\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: fastaq, python3-networkx, python3-packaging, python3-pysam, python3:any, perl:any, kmc, mummer, smalt, samtools, python3-numpy, default-jre-headless\nRecommends: r-base-core, bioperl, trimmomatic\nDescription: iterative virus sequence assembler\nHomepage: https://github.com/sanger-pathogens/iva\nDescription-md5: 698e26411c0dbe5917f816e7b7229be9\nTag: biology::nucleic-acids, field::biology, field::biology:bioinformatics,\n implemented-in::python, interface::commandline, role::program,\n works-with::biological-sequence, works-with::file\nSection: science\nPriority: optional\nFilename: pool/main/i/iva/iva_1.0.11+ds-3_amd64.deb\nSize: 8581420\nMD5sum: 864abd579df5ba10cf15608cb6a94d23\nSHA256: 4fee119ffb251dc1467267c3f31f14d7d68777dc40cd3a3c3a64a3781bd0ba26"
+}

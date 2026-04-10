@@ -1,0 +1,8 @@
+{
+  "package_id": "mysql-common@5.8+1.0.8",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>",
+  "sha256": "1e4e9c090c71333a6f83c2d3021866e77a21df914cd2af40bf2892054f97ed35",
+  "raw_entry": "Package: mysql-common\nArchitecture: all\nVersion: 5.8+1.0.8\nMulti-Arch: foreign\nPriority: optional\nSection: database\nSource: mysql-defaults (1.0.8)\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 34\nProvides: mysql-common-5.6\nConflicts: mariadb-server-5.5, mysql-common-5.6, mysql-server-5.5, percona-xtradb-cluster-common-5.5\nBreaks: mariadb-common (<< 10.0.20-3~)\nReplaces: mariadb-server-5.5, mysql-common-5.6, mysql-server-5.5, percona-xtradb-cluster-common-5.5\nFilename: pool/main/m/mysql-defaults/mysql-common_5.8+1.0.8_all.deb\nSize: 7212\nMD5sum: 9844a102d264bb4f2457cc2eee5779d6\nSHA1: ee85608995ef784ba95f2f345e9b3a42ff514b26\nSHA256: 1e4e9c090c71333a6f83c2d3021866e77a21df914cd2af40bf2892054f97ed35\nSHA512: ccf5140192e080ec156d8061a505abf42d1d7964e9fba47bcad8460903a2443baffcdfaa38093658eb9307196f91b2b5f47ae1d03e0c28b6b32554e201598bf7\nDescription: MySQL database common files, e.g. /etc/mysql/my.cnf\nTask: lamp-server, ubuntustudio-video, ubuntustudio-photography, ubuntustudio-graphics, ubuntustudio-publishing, ubuntukylin-desktop\nDescription-md5: 562d254c602f89e4390e28f6362283c8"
+}

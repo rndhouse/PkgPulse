@@ -1,0 +1,8 @@
+{
+  "package_id": "stenographer@1.0.1-2+b8",
+  "homepage": "https://github.com/google/stenographer",
+  "maintainer": "Hilko Bengen <bengen@debian.org>",
+  "original_maintainer": null,
+  "sha256": "67ffff370b945082f7e09d809179a93c1dcd4eae31c401864a45b5bb774a237b",
+  "raw_entry": "Package: stenographer\nSource: stenographer (1.0.1-2)\nVersion: 1.0.1-2+b8\nInstalled-Size: 10523\nMaintainer: Hilko Bengen <bengen@debian.org>\nArchitecture: amd64\nDepends: libaio1 (>= 0.3.93), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libleveldb1d (>= 1.23), libseccomp2 (>= 0.0.0~20120605), libstdc++6 (>= 12), stenographer-common, lsb-base (>= 3.0-6)\nRecommends: stenographer-client\nDescription: full-packet-capture utility -- server\nHomepage: https://github.com/google/stenographer\nBuilt-Using: golang-1.19 (= 1.19.8-2), golang-github-golang-leveldb (= 0.0~git20161231.0.3435554-3), golang-github-golang-protobuf-1-3 (= 1.3.5-4), golang-github-golang-snappy (= 0.0.2-3), golang-github-google-uuid (= 1.3.0-1), golang-golang-x-net (= 1:0.7.0+dfsg-1), golang-golang-x-sys (= 0.3.0-1), golang-golang-x-text (= 0.7.0-1), golang-google-genproto (= 0.0~git20200413.b5235f6-3), golang-google-grpc (= 1.33.3-2), gopacket (= 1.1.19-3)\nDescription-md5: bfdbe3eceabac7b22db0d33a99adb325\nSection: net\nPriority: optional\nFilename: pool/main/s/stenographer/stenographer_1.0.1-2+b8_amd64.deb\nSize: 3282616\nMD5sum: 3009673fcc06eaaef7d8283301f9de38\nSHA256: 67ffff370b945082f7e09d809179a93c1dcd4eae31c401864a45b5bb774a237b"
+}

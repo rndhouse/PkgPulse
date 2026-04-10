@@ -1,0 +1,8 @@
+{
+  "package_id": "owftpd@3.2p4+dfsg1-4.1+b1",
+  "homepage": "http://owfs.org/",
+  "maintainer": "Vincent Danjean <vdanjean@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9e794436f55ff5d925527f7d9a643aa8333e36028c0063731819b7a86eda1885",
+  "raw_entry": "Package: owftpd\nSource: owfs (3.2p4+dfsg1-4.1)\nVersion: 3.2p4+dfsg1-4.1+b1\nInstalled-Size: 136\nMaintainer: Vincent Danjean <vdanjean@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libow-3.2-4 (>= 3.2p4+dfsg1), owfs-common (>= 3.2p3-1~), lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: owserver\nDescription: FTP daemon providing access to 1-Wire networks\nHomepage: http://owfs.org/\nDescription-md5: 2a40ef45df35d5fb62e9f03d1085ec05\nSection: electronics\nPriority: optional\nFilename: pool/main/o/owfs/owftpd_3.2p4+dfsg1-4.1+b1_amd64.deb\nSize: 46284\nMD5sum: 0b9f07ae707d771eea39df1134ec807b\nSHA256: 9e794436f55ff5d925527f7d9a643aa8333e36028c0063731819b7a86eda1885"
+}

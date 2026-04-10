@@ -1,0 +1,8 @@
+{
+  "package_id": "libsgutils2-1.46-2@1.46-3",
+  "homepage": "https://sg.danny.cz/sg/",
+  "maintainer": "Ritesh Raj Sarraf <rrs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "20538158418adf2866249b014feb462888296f73c8b9f0250f24ae4c8bafa779",
+  "raw_entry": "Package: libsgutils2-1.46-2\nSource: sg3-utils\nVersion: 1.46-3\nInstalled-Size: 319\nMaintainer: Ritesh Raj Sarraf <rrs@debian.org>\nArchitecture: amd64\nReplaces: libsgutils2-2 (= 1.46-1)\nDepends: libc6 (>= 2.34)\nSuggests: sg3-utils\nBreaks: libsgutils2-2 (= 1.46-1)\nDescription: utilities for devices using the SCSI command set (shared libraries)\nMulti-Arch: same\nHomepage: https://sg.danny.cz/sg/\nDescription-md5: 19a4d1a8d1a08f4c55a55c351a158287\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/sg3-utils/libsgutils2-1.46-2_1.46-3_amd64.deb\nSize: 116968\nMD5sum: b4b2d402198fdfb7a7c8945aa531ae94\nSHA256: 20538158418adf2866249b014feb462888296f73c8b9f0250f24ae4c8bafa779"
+}

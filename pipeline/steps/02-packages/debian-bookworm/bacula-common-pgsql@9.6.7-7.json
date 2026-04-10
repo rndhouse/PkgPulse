@@ -1,0 +1,8 @@
+{
+  "package_id": "bacula-common-pgsql@9.6.7-7",
+  "homepage": "https://www.bacula.org/",
+  "maintainer": "Debian Bacula Team <pkg-bacula-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c8dfe82921579c77db1fd608b316d113a8c5aee1bf365823929887b99f57c9ed",
+  "raw_entry": "Package: bacula-common-pgsql\nSource: bacula\nVersion: 9.6.7-7\nInstalled-Size: 60\nMaintainer: Debian Bacula Team <pkg-bacula-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: bacula-common (= 9.6.7-7), libc6 (>= 2.14), libpq5 (>= 9.0~)\nConflicts: bacula-common-mysql, bacula-common-sqlite3\nDescription: network backup service - PostgreSQL common files\nHomepage: https://www.bacula.org/\nDescription-md5: bbcb90bc499ef2794cf5aa8caefe2a7f\nTag: role::app-data, role::shared-lib\nSection: admin\nPriority: optional\nFilename: pool/main/b/bacula/bacula-common-pgsql_9.6.7-7_amd64.deb\nSize: 13776\nMD5sum: 425aa34cd5ba3472de6c25a1dc9e72e6\nSHA256: c8dfe82921579c77db1fd608b316d113a8c5aee1bf365823929887b99f57c9ed"
+}

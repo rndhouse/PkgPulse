@@ -1,0 +1,8 @@
+{
+  "package_id": "bluefish@2.2.12-1.1+b2",
+  "homepage": "http://bluefish.openoffice.nl",
+  "maintainer": "Jonathan Carter <jcc@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a2172b174302c8f69a26c90cddf68900896cebbe239f7921619912d2481ce121",
+  "raw_entry": "Package: bluefish\nSource: bluefish (2.2.12-1.1)\nVersion: 2.2.12-1.1+b2\nInstalled-Size: 939\nMaintainer: Jonathan Carter <jcc@debian.org>\nArchitecture: amd64\nReplaces: bluefish-data (<< 2.2.12-1.1~)\nDepends: bluefish-data (= 2.2.12-1.1), bluefish-plugins (= 2.2.12-1.1+b2), gvfs-backends, libc6 (>= 2.34), libcairo2 (>= 1.10.0), libenchant-2-2 (>= 2.2.3), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.37.3), libgtk-3-0 (>= 3.21.5), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libxml2 (>= 2.7.4), python3:any\nSuggests: csstidy, dos2unix, libxml2-utils, php-codesniffer, pylint, tidy, weblint-perl | weblint, www-browser\nBreaks: bluefish-data (<< 2.2.12-1.1~)\nDescription: advanced Gtk+ text editor for web and software development\nHomepage: http://bluefish.openoffice.nl\nDescription-md5: 2cf908ef001fcc791aee8e7b4a506e74\nTag: implemented-in::c, interface::graphical, interface::x11, role::program,\n suite::gnome, uitoolkit::gtk, use::editing, works-with-format::html,\n works-with::text, x11::application\nSection: web\nPriority: optional\nFilename: pool/main/b/bluefish/bluefish_2.2.12-1.1+b2_amd64.deb\nSize: 314860\nMD5sum: 6a7e35d1f87e83f91df4713d4d1091b9\nSHA256: a2172b174302c8f69a26c90cddf68900896cebbe239f7921619912d2481ce121"
+}

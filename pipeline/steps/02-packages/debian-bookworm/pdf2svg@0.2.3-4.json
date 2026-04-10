@@ -1,0 +1,8 @@
+{
+  "package_id": "pdf2svg@0.2.3-4",
+  "homepage": "http://www.cityinthesky.co.uk/opensource/pdf2svg/",
+  "maintainer": "Georges Khaznadar <georgesk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b02c4acf0da95e8fa0f5801c844fe069ad500617792dff06fb89cee13450b18d",
+  "raw_entry": "Package: pdf2svg\nVersion: 0.2.3-4\nInstalled-Size: 30\nMaintainer: Georges Khaznadar <georgesk@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libcairo2 (>= 1.2.4), libglib2.0-0 (>= 2.12.0), libpoppler-glib8 (>= 0.18.0)\nDescription: converts PDF documents to SVG files (one per page)\nHomepage: http://www.cityinthesky.co.uk/opensource/pdf2svg/\nDescription-md5: b23d77b084d7bb4e03a9c67c061e8050\nTag: interface::commandline, role::program, scope::utility, use::converting,\n works-with-format::pdf, works-with-format::svg\nSection: graphics\nPriority: optional\nFilename: pool/main/p/pdf2svg/pdf2svg_0.2.3-4_amd64.deb\nSize: 7280\nMD5sum: a3b25dfbc990dd061a783a97dbeb1f0a\nSHA256: b02c4acf0da95e8fa0f5801c844fe069ad500617792dff06fb89cee13450b18d"
+}

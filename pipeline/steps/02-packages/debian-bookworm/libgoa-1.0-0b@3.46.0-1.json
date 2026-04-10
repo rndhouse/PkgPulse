@@ -1,0 +1,8 @@
+{
+  "package_id": "libgoa-1.0-0b@3.46.0-1",
+  "homepage": "https://wiki.gnome.org/Projects/GnomeOnlineAccounts",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4dffca0d01c2faea2a2e12853d2884962aae8b2228de382a53a8091a3b3c2373",
+  "raw_entry": "Package: libgoa-1.0-0b\nSource: gnome-online-accounts\nVersion: 3.46.0-1\nInstalled-Size: 356\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libgoa-1.0-0\nDepends: libgoa-1.0-common (>= 3.46.0-1), libc6 (>= 2.4), libglib2.0-0 (>= 2.67.4)\nConflicts: libgoa-1.0-0\nBreaks: bijiben (<< 40.1-4~), endeavour (<< 42.0-4~), geary (<< 40.0-5~)\nDescription: library for GNOME Online Accounts\nMulti-Arch: same\nHomepage: https://wiki.gnome.org/Projects/GnomeOnlineAccounts\nDescription-md5: 552490d3e14a107decec4ee36ed111f2\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gnome-online-accounts/libgoa-1.0-0b_3.46.0-1_amd64.deb\nSize: 71448\nMD5sum: 95329c783dbf5e2b5fc81da329263b5a\nSHA256: 4dffca0d01c2faea2a2e12853d2884962aae8b2228de382a53a8091a3b3c2373"
+}

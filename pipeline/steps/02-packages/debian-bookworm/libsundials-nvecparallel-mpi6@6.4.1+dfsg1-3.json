@@ -1,0 +1,8 @@
+{
+  "package_id": "libsundials-nvecparallel-mpi6@6.4.1+dfsg1-3",
+  "homepage": "https://www.llnl.gov/CASC/sundials/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d675c4db551cb03094ecfcba5ba36b2b6384cfc4665694ec30b69ec08acc5602",
+  "raw_entry": "Package: libsundials-nvecparallel-mpi6\nSource: sundials\nVersion: 6.4.1+dfsg1-3\nInstalled-Size: 740\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libsundials-nvecparallel-mpi4 (<< 6.4.1+dfsg1-2)\nDepends: libc6 (>= 2.29), libgfortran5 (>= 10), libopenmpi3 (>= 4.1.4), mpi-default-bin\nBreaks: libsundials-nvecparallel-mpi4 (<< 6.4.1+dfsg1-2)\nDescription: MPI vector operations library (SUNDIALS library)\nMulti-Arch: same\nHomepage: https://www.llnl.gov/CASC/sundials/\nDescription-md5: 7697e104e796dd21736f11b715949ed5\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/sundials/libsundials-nvecparallel-mpi6_6.4.1+dfsg1-3_amd64.deb\nSize: 117552\nMD5sum: 7aa27d4468d05e994662ece0440255d7\nSHA256: d675c4db551cb03094ecfcba5ba36b2b6384cfc4665694ec30b69ec08acc5602"
+}

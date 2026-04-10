@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-modules-bin@1.5.2-6+deb12u2",
+  "homepage": "http://www.linux-pam.org/",
+  "maintainer": "Sam Hartman <hartmans@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e7b1f6c60a51398920c5da792016161a65bf1c7caaa64140dd2099176ed51280",
+  "raw_entry": "Package: libpam-modules-bin\nSource: pam\nVersion: 1.5.2-6+deb12u2\nInstalled-Size: 227\nMaintainer: Sam Hartman <hartmans@debian.org>\nArchitecture: amd64\nReplaces: libpam-modules (<< 1.5.2-5~)\nDepends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), libcrypt1 (>= 1:4.3.0), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~)\nDescription: Pluggable Authentication Modules for PAM - helper binaries\nMulti-Arch: foreign\nHomepage: http://www.linux-pam.org/\nDescription-md5: 25d278fc7450d5202a9a137f71302e58\nTag: admin::login, admin::user-management, implemented-in::c, protocol::ldap,\n role::plugin, role::program, role::shared-lib,\n security::authentication, use::login\nSection: admin\nPriority: required\nFilename: pool/main/p/pam/libpam-modules-bin_1.5.2-6+deb12u2_amd64.deb\nSize: 75676\nMD5sum: 99e56d199bbae56f0fcef0f462edc9e9\nSHA256: e7b1f6c60a51398920c5da792016161a65bf1c7caaa64140dd2099176ed51280"
+}

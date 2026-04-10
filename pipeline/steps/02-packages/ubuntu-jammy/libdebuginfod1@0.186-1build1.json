@@ -1,0 +1,8 @@
+{
+  "package_id": "libdebuginfod1@0.186-1build1",
+  "homepage": "https://sourceware.org/elfutils/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Elfutils Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "b2811e0d8516ecdb5a8ea477e0076e65e346c84df5c68dbb12371a3a042e4db7",
+  "raw_entry": "Package: libdebuginfod1\nArchitecture: amd64\nVersion: 0.186-1build1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: elfutils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Elfutils Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 65\nDepends: libc6 (>= 2.33), libcurl3-gnutls (>= 7.28.0), libelf1 (= 0.186-1build1), libdw1 (= 0.186-1build1), libdebuginfod-common (>= 0.186-1build1)\nFilename: pool/main/e/elfutils/libdebuginfod1_0.186-1build1_amd64.deb\nSize: 12728\nMD5sum: aef1a4d15804d681a64370ccdf949182\nSHA1: ca8a74feb90e4191d2280b6ac8b0ace5c7e57477\nSHA256: b2811e0d8516ecdb5a8ea477e0076e65e346c84df5c68dbb12371a3a042e4db7\nSHA512: 02247c6f9e6aaf186db17fc627a88e05dbccfd12840a2f3e60d7df69ac1ac23ac5b82b0cd8c65b568a4ac393947672bc9133f703ec188e138c9df013aa66a4d7\nHomepage: https://sourceware.org/elfutils/\nDescription: library to interact with debuginfod (development files)\nTask: ubuntu-desktop-minimal, ubuntu-desktop, kubuntu-desktop, xubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: d62f7cacb6384ca72053831f668bd54c"
+}

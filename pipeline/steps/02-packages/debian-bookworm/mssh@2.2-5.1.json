@@ -1,0 +1,8 @@
+{
+  "package_id": "mssh@2.2-5.1",
+  "homepage": "https://hgarcia.es/",
+  "maintainer": "Héctor García Álvarez <hector@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8f2a43f6a618b1b291ec40f8b0fc6421847a0cf6362f8428f5257ad7577b9a50",
+  "raw_entry": "Package: mssh\nVersion: 2.2-5.1\nInstalled-Size: 95\nMaintainer: Héctor García Álvarez <hector@debian.org>\nArchitecture: amd64\nDepends: openssh-client, dconf-gsettings-backend | gsettings-backend, libc6 (>= 2.4), libglib2.0-0 (>= 2.37.3), libgtk-3-0 (>= 3.11.5), libpango-1.0-0 (>= 1.14.0), libvte-2.91-0 (>= 0.47.90)\nRecommends: gconf2\nDescription: tool to administrate multiple servers at once\nHomepage: https://hgarcia.es/\nDescription-md5: 5848c2bae5597c2eb80d206aaeaad801\nTag: admin::cluster, admin::login, implemented-in::c, interface::graphical,\n interface::x11, network::client, protocol::ssh, role::program,\n uitoolkit::gtk, use::login, x11::application, x11::terminal\nSection: admin\nPriority: optional\nFilename: pool/main/m/mssh/mssh_2.2-5.1_amd64.deb\nSize: 25676\nMD5sum: 2217a04c9bb5d61faead60988a269331\nSHA256: 8f2a43f6a618b1b291ec40f8b0fc6421847a0cf6362f8428f5257ad7577b9a50"
+}

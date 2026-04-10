@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-gvisor-gvisor-dev@0.0~20221219.0-2",
+  "homepage": "https://github.com/google/gvisor",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c1fa2a35ecdc32a24974c833c5715c944a87a4831c12e2a45da16bf18960a86b",
+  "raw_entry": "Package: golang-gvisor-gvisor-dev\nSource: golang-gvisor-gvisor\nVersion: 0.0~20221219.0-2\nInstalled-Size: 13060\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: all\nDepends: golang-github-bits-and-blooms-bitset-dev, golang-github-cenkalti-backoff-dev, golang-github-cilium-ebpf-dev, golang-github-coreos-go-systemd-dev, golang-github-godbus-dbus-dev, golang-github-gofrs-flock-dev, golang-github-google-btree-dev, golang-github-google-subcommands-dev, golang-github-kr-pty-dev, golang-github-mohae-deepcopy-dev, golang-github-opencontainers-runtime-spec-dev, golang-github-vishvananda-netlink-dev, golang-gocapability-dev, golang-golang-x-mod-dev, golang-golang-x-sync-dev, golang-golang-x-sys-dev, golang-golang-x-time-dev, golang-google-protobuf-dev\nBreaks: nncp (<< 8.8.2-2~)\nDescription: Application Kernel for Containers (library)\nMulti-Arch: foreign\nHomepage: https://github.com/google/gvisor\nDescription-md5: cd7e81986c77a94c30cf27b49d915374\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-gvisor-gvisor/golang-gvisor-gvisor-dev_0.0~20221219.0-2_all.deb\nSize: 1737816\nMD5sum: de7bac3094ccdaa5a6bfc72bc21ffcb5\nSHA256: c1fa2a35ecdc32a24974c833c5715c944a87a4831c12e2a45da16bf18960a86b"
+}

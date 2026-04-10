@@ -1,0 +1,8 @@
+{
+  "package_id": "checkstyle@8.36.1-1",
+  "homepage": "https://checkstyle.sourceforge.io/",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dad62fde6e862f8549d9a66edfdedc5149685b9608c5496cb6a3fb33ff3b2e70",
+  "raw_entry": "Package: checkstyle\nVersion: 8.36.1-1\nInstalled-Size: 1636\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: antlr, default-jre-headless | java7-runtime-headless, java-wrappers (>= 0.1.6), libantlr4-runtime-java, libcommons-beanutils-java (>= 1.5), libcommons-lang3-java, libcommons-logging-java, libguava-java (>= 1.0~rc2), libpicocli-java, libreflections-java, libsaxonhe-java (>= 9.8.0.8~)\nSuggests: ant-optional, junit4\nDescription: checks Java source against a coding standard\nHomepage: https://checkstyle.sourceforge.io/\nDescription-md5: de3cc011f60c846fd1ee6020300ba246\nTag: devel::lang:java, devel::testing-qa, implemented-in::java,\n interface::commandline, role::program, scope::utility, use::checking,\n works-with::software:source\nSection: java\nPriority: optional\nFilename: pool/main/c/checkstyle/checkstyle_8.36.1-1_all.deb\nSize: 1417688\nMD5sum: 0d06674547e142fcfe1d39aef1b0b0f6\nSHA256: dad62fde6e862f8549d9a66edfdedc5149685b9608c5496cb6a3fb33ff3b2e70"
+}

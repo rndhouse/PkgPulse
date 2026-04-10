@@ -1,0 +1,8 @@
+{
+  "package_id": "live-build@1:20230502",
+  "homepage": "https://wiki.debian.org/DebianLive",
+  "maintainer": "Debian Live <debian-live@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a863905724e7b69d45066ebab113cb6de12a11984349847ad49f6151c10f017d",
+  "raw_entry": "Package: live-build\nVersion: 1:20230502\nInstalled-Size: 737\nMaintainer: Debian Live <debian-live@lists.debian.org>\nArchitecture: all\nDepends: debootstrap\nRecommends: apt-utils, bzip2, cpio, cryptsetup, file, live-boot-doc, live-config-doc, live-manual-html | live-manual, rsync, systemd-container, wget, xz-utils\nSuggests: e2fsprogs, parted, mtd-utils\nDescription: Live System Build Components\nHomepage: https://wiki.debian.org/DebianLive\nDescription-md5: 72b6eb5237aa0d711a0cacb295b7a2b2\nTag: devel::buildtools, devel::debian, implemented-in::shell,\n interface::commandline, role::program, scope::utility, suite::debian,\n works-with-format::iso9660\nSection: misc\nPriority: optional\nFilename: pool/main/l/live-build/live-build_20230502_all.deb\nSize: 193348\nMD5sum: 44f5dcbf9d1c06ed352d7d6116abde28\nSHA256: a863905724e7b69d45066ebab113cb6de12a11984349847ad49f6151c10f017d"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libboinc-app-dev@7.20.5+dfsg-1.1",
+  "homepage": "https://boinc.berkeley.edu/",
+  "maintainer": "Debian BOINC Maintainers <pkg-boinc-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e88970a55090b3152f4a671d60dbbd0ba6e2fe129eaa16e190ac8d319f1353ff",
+  "raw_entry": "Package: libboinc-app-dev\nSource: boinc\nVersion: 7.20.5+dfsg-1.1\nInstalled-Size: 3738\nMaintainer: Debian BOINC Maintainers <pkg-boinc-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: boinc-dev (<< 7.0.28+dfsg-3)\nDepends: libboinc-app7 (= 7.20.5+dfsg-1.1), libboinc7 (= 7.20.5+dfsg-1.1), libc6-dev | libc-dev, default-libmysqlclient-dev, libssl-dev, build-essential\nBreaks: boinc-dev (<< 7.0.28+dfsg-3)\nDescription: development files to build applications for BOINC projects\nHomepage: https://boinc.berkeley.edu/\nDescription-md5: 057d1fce9d5300455ed2575988820b1a\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/b/boinc/libboinc-app-dev_7.20.5+dfsg-1.1_amd64.deb\nSize: 448428\nMD5sum: 9393b87a911de0f77726f16332c70b99\nSHA256: e88970a55090b3152f4a671d60dbbd0ba6e2fe129eaa16e190ac8d319f1353ff"
+}

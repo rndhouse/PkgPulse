@@ -1,0 +1,8 @@
+{
+  "package_id": "libclc-13-dev@1:13.0.1-2ubuntu2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "sha256": "3a72ca9b14333066e9216114447a0c911bb4b981e65de1b6158db7aaaead9f1a",
+  "raw_entry": "Package: libclc-13-dev\nArchitecture: all\nVersion: 1:13.0.1-2ubuntu2\nMulti-Arch: foreign\nPriority: optional\nSection: libdevel\nSource: llvm-toolchain-13\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 459\nProvides: libclc-x.y-dev\nConflicts: libclc-x.y-dev\nBreaks: libclc-dev\nReplaces: libclc-dev, libclc-x.y-dev\nFilename: pool/main/l/llvm-toolchain-13/libclc-13-dev_13.0.1-2ubuntu2_all.deb\nSize: 28128\nMD5sum: c1290173f4a23569e5188331b2156679\nSHA1: b99c75650b8886d0ebcbcdfd824f5b2953b87912\nSHA256: 3a72ca9b14333066e9216114447a0c911bb4b981e65de1b6158db7aaaead9f1a\nSHA512: 492c6e241ef529f7ee5a7294409777595a2bdc980eb5bf77c8a7566fbea8077f15b5eb72b2a3b5864499f39e84be9738e34a36b5bbf06d143237c6b95d8e68d8\nHomepage: https://www.llvm.org/\nDescription: OpenCL C language implementation - development files\nDescription-md5: af42cc63b204a8c47b782398389a6170"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-qede23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/guides/nics/qede.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "def45488d9356c9fb3e46a93b8e255251fe5f8f5a0886075d5c03cfd36801b96",
+  "raw_entry": "Package: librte-net-qede23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 557\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-bus-vdev23 (>= 22.11~rc2), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-pci23 (>= 22.11~rc2), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-qede runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/guides/nics/qede.html\nDescription-md5: 07f1a5c68a6f94574be8a2d0cff0577f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-qede23_22.11.11-0+deb12u1_amd64.deb\nSize: 218384\nMD5sum: 91cb484319e7778034b68cdd20d67162\nSHA256: def45488d9356c9fb3e46a93b8e255251fe5f8f5a0886075d5c03cfd36801b96"
+}

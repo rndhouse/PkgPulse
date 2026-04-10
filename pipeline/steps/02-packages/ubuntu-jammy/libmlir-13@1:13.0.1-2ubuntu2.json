@@ -1,0 +1,8 @@
+{
+  "package_id": "libmlir-13@1:13.0.1-2ubuntu2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "sha256": "12dd41fe22e36d9e169ff178d8b9261d020c93293518490846e062d1c3fe42ae",
+  "raw_entry": "Package: libmlir-13\nArchitecture: amd64\nVersion: 1:13.0.1-2ubuntu2\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: llvm-toolchain-13\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 23077\nProvides: libmlir-x.y\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libllvm13, libstdc++6 (>= 12)\nConflicts: libmlir-x.y\nReplaces: libmlir-x.y\nFilename: pool/main/l/llvm-toolchain-13/libmlir-13_13.0.1-2ubuntu2_amd64.deb\nSize: 4602500\nMD5sum: 88ee1cf8a945bb787737c0e4f5876c1c\nSHA1: d410f7b8e9190de2338a2da690e60a3dd16d206e\nSHA256: 12dd41fe22e36d9e169ff178d8b9261d020c93293518490846e062d1c3fe42ae\nSHA512: bf3ce36739503991ed0f3c7d8a05e05c2b198bb6fe0a0e67b65afbe50588a880e2a3caf83ed0800cd27dd4773d53c8f940db84d5e4eb363b0204cc7713109590\nHomepage: https://www.llvm.org/\nDescription: Multi-Level Intermediate Representation library\nDescription-md5: b2671453793175bc5bd7c93d05c96c40"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "dh-dkms@3.0.10-8+deb12u1",
+  "homepage": "https://github.com/dell/dkms",
+  "maintainer": "Dynamic Kernel Module System Team <dkms@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a1994936d74352bbeb64d018d3de1c2356ffd94f2d5ea2fdd86805b086b24847",
+  "raw_entry": "Package: dh-dkms\nSource: dkms\nVersion: 3.0.10-8+deb12u1\nInstalled-Size: 35\nMaintainer: Dynamic Kernel Module System Team <dkms@packages.debian.org>\nArchitecture: all\nReplaces: dkms (<< 3.0.3-3~)\nProvides: dh-sequence-dkms\nDepends: perl:any\nBreaks: dkms (<< 3.0.3-3~)\nDescription: debhelper addon for the Dynamic Kernel Module System (DKMS)\nMulti-Arch: foreign\nHomepage: https://github.com/dell/dkms\nDescription-md5: 1208c8493840cb3bb3d35562e7dec67a\nSection: kernel\nPriority: optional\nFilename: pool/main/d/dkms/dh-dkms_3.0.10-8+deb12u1_all.deb\nSize: 13828\nMD5sum: db08972199eea8c39bf611339a3d6f64\nSHA256: a1994936d74352bbeb64d018d3de1c2356ffd94f2d5ea2fdd86805b086b24847"
+}

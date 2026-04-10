@@ -1,0 +1,8 @@
+{
+  "package_id": "pure-ftpd@1.0.50-2.1+b2",
+  "homepage": "https://www.pureftpd.org/project/pure-ftpd/",
+  "maintainer": "Stefan Hornburg (Racke) <racke@linuxia.de>",
+  "original_maintainer": null,
+  "sha256": "5bfe75882dcef5fa52d06da6c97599fe2b32e7ae76644dbf84623503decacdcd",
+  "raw_entry": "Package: pure-ftpd\nSource: pure-ftpd (1.0.50-2.1)\nVersion: 1.0.50-2.1+b2\nInstalled-Size: 654\nMaintainer: Stefan Hornburg (Racke) <racke@linuxia.de>\nArchitecture: amd64\nReplaces: ftp-server\nProvides: ftp-server\nDepends: lsb-base (>= 3.2-14), openbsd-inetd | inet-superserver, pure-ftpd-common (= 1.0.50-2.1), libc6 (>= 2.33), libcap2 (>= 1:2.10), libcrypt1 (>= 1:4.1.0), libpam0g (>= 0.99.7.1), libsodium23 (>= 1.0.10), libssl3 (>= 3.0.0)\nConflicts: ftp-server\nDescription: Secure and efficient FTP server\nHomepage: https://www.pureftpd.org/project/pure-ftpd/\nDescription-md5: c224dc177bd93932c8270a67cd35b6aa\nTag: interface::daemon, network::server, protocol::ftp, protocol::ssl,\n role::program, works-with::file\nSection: net\nPriority: optional\nFilename: pool/main/p/pure-ftpd/pure-ftpd_1.0.50-2.1+b2_amd64.deb\nSize: 173112\nMD5sum: 13535949089aaed6fce28520f2696478\nSHA256: 5bfe75882dcef5fa52d06da6c97599fe2b32e7ae76644dbf84623503decacdcd"
+}

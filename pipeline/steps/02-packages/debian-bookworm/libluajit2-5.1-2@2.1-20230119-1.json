@@ -1,0 +1,8 @@
+{
+  "package_id": "libluajit2-5.1-2@2.1-20230119-1",
+  "homepage": "https://github.com/openresty/luajit2",
+  "maintainer": "Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "83f4cb79e75286a1100ed7fd0f849b5823c911067fc9d6a1e29dfbdc84353909",
+  "raw_entry": "Package: libluajit2-5.1-2\nSource: luajit2\nVersion: 2.1-20230119-1\nInstalled-Size: 597\nMaintainer: Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libluajit-5.1-2\nProvides: libluajit-5.1.so.2\nDepends: libluajit2-5.1-common (= 2.1-20230119-1), libc6 (>= 2.34), libgcc-s1 (>= 3.3)\nConflicts: libluajit-5.1-2\nDescription: OpenResty-maintained branch of LuaJIT (shared objects)\nMulti-Arch: same\nHomepage: https://github.com/openresty/luajit2\nDescription-md5: 76292c71f1b59553fdcdfd14152c1b74\nSection: interpreters\nPriority: optional\nFilename: pool/main/l/luajit2/libluajit2-5.1-2_2.1-20230119-1_amd64.deb\nSize: 257988\nMD5sum: c8e5df694885298f7b05f2e4708de1f5\nSHA256: 83f4cb79e75286a1100ed7fd0f849b5823c911067fc9d6a1e29dfbdc84353909"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libgdcm-cil@3.0.21-1",
+  "homepage": "http://gdcm.sourceforge.net/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "36fc53da8ceffe6080f5f763ea18b618436bcdda5573cab9f21c7a96b238e5d0",
+  "raw_entry": "Package: libgdcm-cil\nSource: gdcm\nVersion: 3.0.21-1\nInstalled-Size: 1468\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: cli-common (>= 0.5.1), libmono-corlib4.5-cil (>= 5.18.0.240), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libgdcm3.0 (>= 3.0.21), libstdc++6 (>= 11)\nDescription: Grassroots DICOM CLI bindings\nHomepage: http://gdcm.sourceforge.net/\nDescription-md5: c0c56c27ca4ba3bd00e66e98602e2a29\nTag: devel::ecma-cli, devel::lang:c-sharp, devel::library,\n field::medicine:imaging, implemented-in::c++, role::devel-lib,\n role::shared-lib\nSection: cli-mono\nPriority: optional\nFilename: pool/main/g/gdcm/libgdcm-cil_3.0.21-1_amd64.deb\nSize: 296820\nMD5sum: e2af0842bce3785df43d87435066da6b\nSHA256: 36fc53da8ceffe6080f5f763ea18b618436bcdda5573cab9f21c7a96b238e5d0"
+}

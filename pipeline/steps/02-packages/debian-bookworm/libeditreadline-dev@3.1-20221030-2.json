@@ -1,0 +1,8 @@
+{
+  "package_id": "libeditreadline-dev@3.1-20221030-2",
+  "homepage": "https://www.thrysoee.dk/editline/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f7a729d2315da2b058934c6f6da8aa2af2e6c290f8baee0f362326881e68a6ed",
+  "raw_entry": "Package: libeditreadline-dev\nSource: libedit\nVersion: 3.1-20221030-2\nInstalled-Size: 22\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libedit-dev\nConflicts: libreadline-dev, libreadline-gplv2-dev, libreadline5-dev\nDescription: BSD editline and history libraries (shim development files)\nMulti-Arch: same\nHomepage: https://www.thrysoee.dk/editline/\nDescription-md5: 89e0fe33a5ee96fcc775a97a46a81b85\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libe/libedit/libeditreadline-dev_3.1-20221030-2_amd64.deb\nSize: 7168\nMD5sum: 09a79dc6ee9fbc0a1a896cdc8fbd4dd6\nSHA256: f7a729d2315da2b058934c6f6da8aa2af2e6c290f8baee0f362326881e68a6ed"
+}

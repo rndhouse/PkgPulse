@@ -1,0 +1,8 @@
+{
+  "package_id": "protobuf-compiler@3.21.12-3",
+  "homepage": "https://github.com/google/protobuf/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2c850c8464d1f032a4722b21f9102a4bc11aa2f03c9f67ecd3e42b9e3f1294a0",
+  "raw_entry": "Package: protobuf-compiler\nSource: protobuf\nVersion: 3.21.12-3\nInstalled-Size: 168\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libprotoc32 (= 3.21.12-3), libstdc++6 (>= 5.2)\nRecommends: libprotobuf-dev\nSuggests: protobuf-mode-el\nDescription: compiler for protocol buffer definition files\nMulti-Arch: foreign\nHomepage: https://github.com/google/protobuf/\nDescription-md5: 1054ab94728e41bc0d59a82d40d1611e\nTag: devel::code-generator, implemented-in::c++, role::program\nSection: devel\nPriority: optional\nFilename: pool/main/p/protobuf/protobuf-compiler_3.21.12-3_amd64.deb\nSize: 83900\nMD5sum: bf3c0d53ca073f0906c835ae7eb5ec6c\nSHA256: 2c850c8464d1f032a4722b21f9102a4bc11aa2f03c9f67ecd3e42b9e3f1294a0"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libmount1@2.38.1-5+deb12u3",
+  "homepage": "https://www.kernel.org/pub/linux/utils/util-linux/",
+  "maintainer": "util-linux packagers <util-linux@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f46e2d6b006951825adde9757790b6609d7c66c7700f9b68f3db913eaac323c3",
+  "raw_entry": "Package: libmount1\nSource: util-linux\nVersion: 2.38.1-5+deb12u3\nInstalled-Size: 454\nMaintainer: util-linux packagers <util-linux@packages.debian.org>\nArchitecture: amd64\nDepends: libblkid1 (>= 2.17.2), libc6 (>= 2.34), libselinux1 (>= 3.1~)\nSuggests: cryptsetup-bin\nDescription: device mounting library\nMulti-Arch: same\nHomepage: https://www.kernel.org/pub/linux/utils/util-linux/\nDescription-md5: 7e446c44302ff94779f1434f2e05d553\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/u/util-linux/libmount1_2.38.1-5+deb12u3_amd64.deb\nSize: 165732\nMD5sum: a53ff291abc5ad6dfb815195daab9464\nSHA256: f46e2d6b006951825adde9757790b6609d7c66c7700f9b68f3db913eaac323c3"
+}

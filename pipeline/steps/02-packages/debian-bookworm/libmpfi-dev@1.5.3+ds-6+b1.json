@@ -1,0 +1,8 @@
+{
+  "package_id": "libmpfi-dev@1.5.3+ds-6+b1",
+  "homepage": "https://gitlab.inria.fr/mpfi/mpfi",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "737728501932ac7ac0e62ffeee1e93bbcacc6bb8c22da62474446e8f4d5356dd",
+  "raw_entry": "Package: libmpfi-dev\nSource: mpfi (1.5.3+ds-6)\nVersion: 1.5.3+ds-6+b1\nInstalled-Size: 288\nMaintainer: Debian Science Maintainers <debian-science-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: libmpfi0-dev (<< 1.5.1+ds-3)\nDepends: libmpfi0 (= 1.5.3+ds-6+b1), libmpfi-dev-common (= 1.5.3+ds-6), libmpfr-dev, libgmp-dev\nConflicts: libmpfi-dev (<< 1.5.1+ds-3), libmpfi0-dev (<< 1.5.1+ds-3)\nDescription: multiple precision floating-point interval computation library -- libdev\nMulti-Arch: same\nHomepage: https://gitlab.inria.fr/mpfi/mpfi\nDescription-md5: b4a9e72e03e8fe69b6be2cb690144e91\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/m/mpfi/libmpfi-dev_1.5.3+ds-6+b1_amd64.deb\nSize: 31168\nMD5sum: 7756ab1468aad5a90c33870a000dd33c\nSHA256: 737728501932ac7ac0e62ffeee1e93bbcacc6bb8c22da62474446e8f4d5356dd"
+}

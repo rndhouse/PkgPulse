@@ -1,0 +1,8 @@
+{
+  "package_id": "nfs-kernel-server@1:2.6.1-1ubuntu1",
+  "homepage": "https://linux-nfs.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian kernel team <debian-kernel@lists.debian.org>",
+  "sha256": "69027b7892a1b55055bf9a609865a7bc6c8c30e56963c5667bea68398c69f18d",
+  "raw_entry": "Package: nfs-kernel-server\nArchitecture: amd64\nVersion: 1:2.6.1-1ubuntu1\nPriority: optional\nSection: net\nSource: nfs-utils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian kernel team <debian-kernel@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 514\nProvides: knfs, nfs-server\nDepends: libblkid1 (>= 2.16), libc6 (>= 2.34), libcap2 (>= 1:2.10), libevent-core-2.1-7 (>= 2.1.8-stable), libsqlite3-0 (>= 3.6.0), libtirpc3 (>= 1.0.2), libuuid1 (>= 2.31.1), libwrap0 (>= 7.6-4~), nfs-common (= 1:2.6.1-1ubuntu1), ucf, netbase, lsb-base, keyutils\nRecommends: python3, python3-yaml\nConflicts: knfs, nfs-server\nReplaces: knfs, nfs-server\nFilename: pool/main/n/nfs-utils/nfs-kernel-server_2.6.1-1ubuntu1_amd64.deb\nSize: 140308\nMD5sum: 6a265c2ce3a02084892fdd47d273e676\nSHA1: 2f28189059e5113acf1a0b72da3419c75ff6895d\nSHA256: 69027b7892a1b55055bf9a609865a7bc6c8c30e56963c5667bea68398c69f18d\nSHA512: 88a934e21f2d5dc2623d18607b17b437c6aa9967393ce4a36582a3a1ba920fe118b218ea4311aff42e6bd25c92ec8bcaba2b6fe45d2f8185a944a3f7208acc7b\nHomepage: https://linux-nfs.org/\nDescription: support for NFS kernel server\nDescription-md5: 899bf536fe9edad1d8a30a8fada5180d"
+}

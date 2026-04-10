@@ -1,0 +1,8 @@
+{
+  "package_id": "libfcitx-core0@1:4.2.9.9-1",
+  "homepage": "https://github.com/fcitx/fcitx",
+  "maintainer": "Debian Input Method Team <debian-input-method@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "31a73679807b4208e32d8ce7efb22b3a855aef94761985e86c956d8143052669",
+  "raw_entry": "Package: libfcitx-core0\nSource: fcitx\nVersion: 1:4.2.9.9-1\nInstalled-Size: 197\nMaintainer: Debian Input Method Team <debian-input-method@lists.debian.org>\nArchitecture: amd64\nReplaces: fcitx (<< 1:4.2.9.9), fcitx-libs (<< 1:4.2.8.5-3)\nDepends: libc6 (>= 2.15), libfcitx-config4 (>= 4.2.8.1), libfcitx-utils0 (>= 4.2.8.4)\nSuggests: fcitx (>= 1:4.2.9.9)\nBreaks: fcitx (<< 1:4.2.9.9), fcitx-libs (<< 1:4.2.8.5-3)\nDescription: Flexible Input Method Framework - library of core functions\nMulti-Arch: same\nHomepage: https://github.com/fcitx/fcitx\nDescription-md5: eb1d65ccabcd7606383f6b4e83752247\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/f/fcitx/libfcitx-core0_4.2.9.9-1_amd64.deb\nSize: 77908\nMD5sum: 1c07954aaf9928c374b8ebd1e60b74af\nSHA256: 31a73679807b4208e32d8ce7efb22b3a855aef94761985e86c956d8143052669"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "opendnssec-signer@1:2.1.12-2",
+  "homepage": "https://www.opendnssec.org/",
+  "maintainer": "Mathieu Mirmont <mat@parad0x.org>",
+  "original_maintainer": null,
+  "sha256": "ceba0fa199b67e1fc6ef808b36411a8b4eadd8b028e4ccba45128c58974d64c6",
+  "raw_entry": "Package: opendnssec-signer\nSource: opendnssec\nVersion: 1:2.1.12-2\nInstalled-Size: 530\nMaintainer: Mathieu Mirmont <mat@parad0x.org>\nArchitecture: amd64\nDepends: opendnssec-common (= 1:2.1.12-2), runit-helper (>= 2.14.0~), libc6 (>= 2.36), libldns3 (>= 1.7.1), libreadline8 (>= 6.0), libssl3 (>= 3.0.0), libxml2 (>= 2.7.4)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: opendnssec (= 1:2.1.12-2), opendnssec-enforcer (= 1:2.1.12-2), softhsm2\nBreaks: runit (<< 2.1.2-51~)\nDescription: daemon to sign DNS zone files periodically\nHomepage: https://www.opendnssec.org/\nDescription-md5: 83118e821dd444e5d9a75fa1a5bf9a28\nSection: admin\nPriority: optional\nFilename: pool/main/o/opendnssec/opendnssec-signer_2.1.12-2_amd64.deb\nSize: 172740\nMD5sum: cef92482a2a3f27dda63634bd9ec3754\nSHA256: ceba0fa199b67e1fc6ef808b36411a8b4eadd8b028e4ccba45128c58974d64c6"
+}

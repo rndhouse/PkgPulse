@@ -1,0 +1,8 @@
+{
+  "package_id": "dovecot-fts-xapian@1.5.5-1+b2",
+  "homepage": "https://github.com/grosjo/fts-xapian",
+  "maintainer": "Joseph Nahmias <jello@debian.org>",
+  "original_maintainer": null,
+  "sha256": "bd34e8e2006667f7f8eeadf09b0efb65e34fa2d87bc935d21ba92ca2e41c80c7",
+  "raw_entry": "Package: dovecot-fts-xapian\nSource: dovecot-fts-xapian (1.5.5-1)\nVersion: 1.5.5-1+b2\nInstalled-Size: 101\nMaintainer: Joseph Nahmias <jello@debian.org>\nArchitecture: amd64\nProvides: fts-xapian\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libicu72 (>= 72.1~rc-1~), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 5.2), libxapian30 (>= 1.4.19~), dovecot-abi-2.3.abiv19\nEnhances: dovecot-imapd, dovecot-pop3d\nDescription: full-text search for dovecot using xapian\nHomepage: https://github.com/grosjo/fts-xapian\nDescription-md5: 679ee87b25baa61c565c18572e0991c9\nSection: mail\nPriority: optional\nFilename: pool/main/d/dovecot-fts-xapian/dovecot-fts-xapian_1.5.5-1+b2_amd64.deb\nSize: 34084\nMD5sum: 100a41cb616f72b370b0131c5991db0b\nSHA256: bd34e8e2006667f7f8eeadf09b0efb65e34fa2d87bc935d21ba92ca2e41c80c7"
+}

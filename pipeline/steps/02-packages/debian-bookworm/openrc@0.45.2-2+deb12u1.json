@@ -1,0 +1,8 @@
+{
+  "package_id": "openrc@0.45.2-2+deb12u1",
+  "homepage": "https://github.com/openrc/openrc",
+  "maintainer": "OpenRC Debian Maintainers <openrc@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9f640e175b1c5c56f20528940b231d44f1cafca1fd6d523becc9f1e8f0a44a6b",
+  "raw_entry": "Package: openrc\nVersion: 0.45.2-2+deb12u1\nInstalled-Size: 1768\nMaintainer: OpenRC Debian Maintainers <openrc@packages.debian.org>\nArchitecture: amd64\nReplaces: sysv-rc\nDepends: insserv, libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), libeinfo1 (>= 0.45.2), libpam0g (>= 0.99.7.1), librc1 (>= 0.45.2), libselinux1 (>= 3.1~)\nSuggests: policycoreutils, sysvinit-core\nConflicts: file-rc, sysv-rc\nDescription: dependency based service manager (runlevel change mechanism)\nMulti-Arch: foreign\nHomepage: https://github.com/openrc/openrc\nDescription-md5: 92fcb871d74246777ace5b4dfff92a08\nSection: admin\nPriority: optional\nFilename: pool/main/o/openrc/openrc_0.45.2-2+deb12u1_amd64.deb\nSize: 171680\nMD5sum: 23c817a4eadcda8b545f59a092a59ee2\nSHA256: 9f640e175b1c5c56f20528940b231d44f1cafca1fd6d523becc9f1e8f0a44a6b"
+}

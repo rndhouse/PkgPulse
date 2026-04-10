@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-cysignals-pari@1.11.2+ds-2+b1",
+  "homepage": "https://github.com/sagemath/cysignals",
+  "maintainer": "Jerome Benoit <calculus@rezozer.net>",
+  "original_maintainer": null,
+  "sha256": "bd1f434a4da6a3d4c1c1d9d09d85659ad0b1e71ef59faf77ca200ca8252a988d",
+  "raw_entry": "Package: python3-cysignals-pari\nSource: cysignals (1.11.2+ds-2)\nVersion: 1.11.2+ds-2+b1\nInstalled-Size: 570\nMaintainer: Jerome Benoit <calculus@rezozer.net>\nArchitecture: amd64\nProvides: python3-cysignals\nDepends: python3 (<< 3.12), python3 (>= 3.11~), python3:any, libc6 (>= 2.34), libpari-gmp-tls8\nRecommends: cysignals-tools\nSuggests: python-cysignals-doc (= 1.11.2+ds-2)\nConflicts: python3-cysignals-bare\nBreaks: sagemath (<< 8.0~)\nDescription: interrupt and signal handling for Cython -- Python 3 - PARI/GP\nHomepage: https://github.com/sagemath/cysignals\nDescription-md5: 63fb5446678b135a71690e05cca05973\nSection: python\nPriority: optional\nFilename: pool/main/c/cysignals/python3-cysignals-pari_1.11.2+ds-2+b1_amd64.deb\nSize: 128608\nMD5sum: b56b3d3282aae8d9644425ff5842757e\nSHA256: bd1f434a4da6a3d4c1c1d9d09d85659ad0b1e71ef59faf77ca200ca8252a988d"
+}

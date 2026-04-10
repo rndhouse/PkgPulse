@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-netlink-sys-dev@0.8.3-3",
+  "homepage": "https://github.com/little-dude/netlink",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "6aefe0cb610ecf9b721b83163c5c54d26bbce2aa6cc442d6c50451d1f6a12703",
+  "raw_entry": "Package: librust-netlink-sys-dev\nSource: rust-netlink-sys\nVersion: 0.8.3-3\nInstalled-Size: 94\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-netlink-sys+default-dev (= 0.8.3-3), librust-netlink-sys-0+default-dev (= 0.8.3-3), librust-netlink-sys-0-dev (= 0.8.3-3), librust-netlink-sys-0.8+default-dev (= 0.8.3-3), librust-netlink-sys-0.8-dev (= 0.8.3-3), librust-netlink-sys-0.8.3+default-dev (= 0.8.3-3), librust-netlink-sys-0.8.3-dev (= 0.8.3-3)\nDepends: librust-bytes-1+default-dev, librust-libc-0.2+default-dev (>= 0.2.66-~~), librust-log-0.4+default-dev (>= 0.4.8-~~)\nSuggests: librust-netlink-sys+async-io-dev (= 0.8.3-3), librust-netlink-sys+futures-dev (= 0.8.3-3), librust-netlink-sys+mio-dev (= 0.8.3-3), librust-netlink-sys+smol-socket-dev (= 0.8.3-3), librust-netlink-sys+tokio-dev (= 0.8.3-3), librust-netlink-sys+tokio-socket-dev (= 0.8.3-3)\nDescription: Netlink sockets, with optional integration with tokio - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/little-dude/netlink\nDescription-md5: 5b46576562b8211211a80b475ca5ea6d\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-netlink-sys/librust-netlink-sys-dev_0.8.3-3_amd64.deb\nSize: 18788\nMD5sum: 0513967681b439ed027878cd6d8675d3\nSHA256: 6aefe0cb610ecf9b721b83163c5c54d26bbce2aa6cc442d6c50451d1f6a12703"
+}

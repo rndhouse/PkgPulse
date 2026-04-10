@@ -1,0 +1,8 @@
+{
+  "package_id": "dh-puredata@3.0.1",
+  "homepage": "https://salsa.debian.org/multimedia-team/pd/dh-puredata",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3b6afdadb02e5de3fbd34f7dfef85004365d02b8194b23f4c0b360a48e987cf2",
+  "raw_entry": "Package: dh-puredata\nVersion: 3.0.1\nInstalled-Size: 29\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: all\nProvides: dh-sequence-pd-lib-builder\nDepends: libdebhelper-perl, libfile-find-rule-perl, pd-lib-builder, puredata-dev, perl:any\nEnhances: debhelper\nDescription: debhelper addon for building Pd externals\nMulti-Arch: foreign\nHomepage: https://salsa.debian.org/multimedia-team/pd/dh-puredata\nDescription-md5: c546f62b55ba299d98f76f78bdfc2aea\nSection: devel\nPriority: optional\nFilename: pool/main/d/dh-puredata/dh-puredata_3.0.1_all.deb\nSize: 7468\nMD5sum: 41cd258e549816069971add8e36d780f\nSHA256: 3b6afdadb02e5de3fbd34f7dfef85004365d02b8194b23f4c0b360a48e987cf2"
+}

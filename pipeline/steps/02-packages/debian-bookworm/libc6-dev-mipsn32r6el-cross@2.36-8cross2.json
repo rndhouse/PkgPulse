@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-dev-mipsn32r6el-cross@2.36-8cross2",
+  "homepage": null,
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cc82f1c388f9e75b19a427a239655bb060c7ae538c210a51a9517e1a69c30d38",
+  "raw_entry": "Package: libc6-dev-mipsn32r6el-cross\nSource: cross-toolchain-base-mipsen (24)\nVersion: 2.36-8cross2\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: all\nReplaces: libc6-mipsn32r6el-cross (<= 2.32-1)\nProvides: libc-dev-mipsn32r6el-cross (= 2.36-8), libc6-dev-mipsn32r6el-dcv1\nDepends: libc6-mipsn32r6el-cross (= 2.36-8cross2), linux-libc-dev-mipsn32r6el-cross\nConflicts: libc0.1-dev-mipsn32r6el-cross, libc0.3-dev-mipsn32r6el-cross, libc6.1-dev-mipsn32r6el-cross\nDescription: GNU C Library: Development Libraries and Header Files (for cross-compiling)\nMulti-Arch: foreign\nBuilt-Using: binutils (= 2.40-2), linux (= 6.1.8-1), gcc-12 (= 12.2.0-14), glibc (= 2.36-8)\nDescription-md5: fc7d1124da33f2f1ca4b4e0833019db4\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/cross-toolchain-base-mipsen/libc6-dev-mipsn32r6el-cross_2.36-8cross2_all.deb\nSize: 1744840\nMD5sum: b41597a110b84e1bc2ce1945669ce9bc\nSHA256: cc82f1c388f9e75b19a427a239655bb060c7ae538c210a51a9517e1a69c30d38"
+}

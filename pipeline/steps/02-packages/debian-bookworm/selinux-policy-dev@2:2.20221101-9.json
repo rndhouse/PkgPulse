@@ -1,0 +1,8 @@
+{
+  "package_id": "selinux-policy-dev@2:2.20221101-9",
+  "homepage": "https://github.com/SELinuxProject/refpolicy/releases",
+  "maintainer": "Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "90d333576df3a19ea161393fa0b07a0797d3fb33dc91573dfb8a926a3cb673c7",
+  "raw_entry": "Package: selinux-policy-dev\nSource: refpolicy\nVersion: 2:2.20221101-9\nInstalled-Size: 8797\nMaintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: checkpolicy (>= 3.4), gawk, m4, make, policycoreutils (>= 3.4), policycoreutils-dev (>= 3.4), policycoreutils-python-utils (>= 3.4), python3, selinux-utils (>= 3.4)\nRecommends: setools\nDescription: Headers from the SELinux reference policy for building modules\nHomepage: https://github.com/SELinuxProject/refpolicy/releases\nDescription-md5: f35abfcf906e4208534af358dff216e2\nSection: admin\nPriority: optional\nFilename: pool/main/r/refpolicy/selinux-policy-dev_2.20221101-9_all.deb\nSize: 456956\nMD5sum: 7b86a56a67b73d5cdf88fcf1cc6ae9fe\nSHA256: 90d333576df3a19ea161393fa0b07a0797d3fb33dc91573dfb8a926a3cb673c7"
+}

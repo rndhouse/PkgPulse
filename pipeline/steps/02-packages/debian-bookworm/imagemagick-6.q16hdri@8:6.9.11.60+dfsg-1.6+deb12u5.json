@@ -1,0 +1,8 @@
+{
+  "package_id": "imagemagick-6.q16hdri@8:6.9.11.60+dfsg-1.6+deb12u5",
+  "homepage": "https://www.imagemagick.org/",
+  "maintainer": "ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b0456c8d78d28657ac0512b4e94ddba17f9e016f919cd4768c158a68ad800936",
+  "raw_entry": "Package: imagemagick-6.q16hdri\nSource: imagemagick\nVersion: 8:6.9.11.60+dfsg-1.6+deb12u5\nInstalled-Size: 614\nMaintainer: ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: imagemagick (<< 8:6.9.2.10+dfsg-2~)\nDepends: libc6 (>= 2.34), libmagickcore-6.q16hdri-6 (>= 8:6.9.10.2), libmagickwand-6.q16hdri-6 (>= 8:6.9.10.2), hicolor-icon-theme\nRecommends: libmagickcore-6.q16hdri-6-extra, ghostscript, netpbm\nSuggests: imagemagick-doc, autotrace, cups-bsd | lpr | lprng, curl, enscript, ffmpeg, gimp, gnuplot, grads, graphviz, groff-base, hp2xx, html2ps, libwmf-bin, mplayer, povray, radiance, sane-utils, texlive-base-bin, transfig, ufraw-batch, xdg-utils\nBreaks: libmagickcore-dev (<< 8:6.9.2.10+dfsg-2~)\nDescription: image manipulation programs -- quantum depth Q16HDRI\nMulti-Arch: foreign\nHomepage: https://www.imagemagick.org/\nDescription-md5: 4d8c26b45b75abd3c52d5b43c7e16277\nSection: graphics\nPriority: optional\nFilename: pool/main/i/imagemagick/imagemagick-6.q16hdri_6.9.11.60+dfsg-1.6+deb12u5_amd64.deb\nSize: 341320\nMD5sum: 4e57c29ea172ba193b70e04d16f9cec7\nSHA256: b0456c8d78d28657ac0512b4e94ddba17f9e016f919cd4768c158a68ad800936"
+}

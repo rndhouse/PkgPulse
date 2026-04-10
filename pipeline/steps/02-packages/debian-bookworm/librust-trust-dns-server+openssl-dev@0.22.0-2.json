@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-trust-dns-server+openssl-dev@0.22.0-2",
+  "homepage": "http://www.trust-dns.org/index.html",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "a150a7d48cf13c813a48ed642e7de323f2768793fbfbd57e290964ca6224328b",
+  "raw_entry": "Package: librust-trust-dns-server+openssl-dev\nSource: rust-trust-dns-server\nVersion: 0.22.0-2\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-trust-dns-server-0+openssl-dev (= 0.22.0-2), librust-trust-dns-server-0.22+openssl-dev (= 0.22.0-2), librust-trust-dns-server-0.22.0+openssl-dev (= 0.22.0-2)\nDepends: librust-trust-dns-server-dev (= 0.22.0-2), librust-openssl-0.10+default-dev, librust-openssl-0.10+v102-dev, librust-openssl-0.10+v110-dev\nDescription: Trust-DNS is a safe and secure DNS server with DNSSec support - feature \"openssl\"\nMulti-Arch: same\nHomepage: http://www.trust-dns.org/index.html\nDescription-md5: 244624759f5366ae142a346a81d162ca\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-trust-dns-server/librust-trust-dns-server+openssl-dev_0.22.0-2_amd64.deb\nSize: 1464\nMD5sum: e27bcca8001a3d696a425f5f6b4616bd\nSHA256: a150a7d48cf13c813a48ed642e7de323f2768793fbfbd57e290964ca6224328b"
+}

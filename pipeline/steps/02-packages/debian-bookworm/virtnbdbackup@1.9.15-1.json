@@ -1,0 +1,8 @@
+{
+  "package_id": "virtnbdbackup@1.9.15-1",
+  "homepage": "https://github.com/abbbi/virtnbdbackup/",
+  "maintainer": "Michael Ablassmeier <abi@debian.org>",
+  "original_maintainer": null,
+  "sha256": "fc303955cf089197f6b61069df5f522138a889eb7572f61590bea0b4ad22e6e8",
+  "raw_entry": "Package: virtnbdbackup\nVersion: 1.9.15-1\nInstalled-Size: 232\nMaintainer: Michael Ablassmeier <abi@debian.org>\nArchitecture: all\nDepends: python3-libvirt, python3-lxml, python3-lz4, python3-paramiko, python3-tqdm, python3-typing-extensions, python3.11, python3:any, python3-libnbd, nbdkit, nbdkit-plugin-python, libnbd-bin\nDescription: Backup utility for libvirt\nHomepage: https://github.com/abbbi/virtnbdbackup/\nDescription-md5: 49188afd649c92f25882a846d0d2dc16\nSection: admin\nPriority: optional\nFilename: pool/main/v/virtnbdbackup/virtnbdbackup_1.9.15-1_all.deb\nSize: 50380\nMD5sum: f73b8574e22cb19facfffb75acd6a2f6\nSHA256: fc303955cf089197f6b61069df5f522138a889eb7572f61590bea0b4ad22e6e8"
+}

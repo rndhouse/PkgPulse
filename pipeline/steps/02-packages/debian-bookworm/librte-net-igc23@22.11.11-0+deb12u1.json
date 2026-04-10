@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-igc23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/nics/igc.html?highlight=igc",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "28b6482eab287cf2440b723bbeda0a653dde65ec60119234644aef8244729c31",
+  "raw_entry": "Package: librte-net-igc23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 192\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-bus-vdev23 (>= 22.11~rc2), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-pci23 (>= 22.11~rc2), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nDescription: Data Plane Development Kit (librte-net-igc runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/nics/igc.html?highlight=igc\nDescription-md5: 26072124e4b82629284873e608f0f00f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-igc23_22.11.11-0+deb12u1_amd64.deb\nSize: 69792\nMD5sum: 32eccc9c716b859fb5ab39f44711a79e\nSHA256: 28b6482eab287cf2440b723bbeda0a653dde65ec60119234644aef8244729c31"
+}

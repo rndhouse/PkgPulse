@@ -1,0 +1,14 @@
+{
+  "package_id": "libnvidia-egl-wayland1@1:1.1.10-1",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/NVIDIA/egl-wayland",
+  "normalized_github_url": "https://github.com/NVIDIA/egl-wayland",
+  "canonical_repo_url": "https://github.com/NVIDIA/egl-wayland",
+  "canonical_repo_slug": "NVIDIA/egl-wayland",
+  "requested_owner": "nvidia",
+  "url_kind": "repo",
+  "analysis_lane": "needs_github_resolution",
+  "reason_codes": [
+    "requested_repo_owner_not_in_known_responsive_steward_registry"
+  ]
+}

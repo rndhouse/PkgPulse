@@ -1,0 +1,8 @@
+{
+  "package_id": "geoip-bin@1.6.12-10",
+  "homepage": "https://www.maxmind.com/",
+  "maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a20c2a7841aa926fd37daaaf57ea41ec7f4a628e6d06a39f3e3e3e4d22ef4505",
+  "raw_entry": "Package: geoip-bin\nSource: geoip\nVersion: 1.6.12-10\nInstalled-Size: 299\nMaintainer: Patrick Matthäi <pmatthaei@debian.org>\nArchitecture: amd64\nReplaces: libgeoip1 (<= 1.4.4.dfsg-2)\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgeoip1 (>= 1.6.12), libstdc++6 (>= 11), libnetaddr-ip-perl\nDescription: IP lookup command line tools that use the GeoIP library\nMulti-Arch: foreign\nHomepage: https://www.maxmind.com/\nDescription-md5: e058df40dc45f1ddd083b2822302409e\nTag: field::geography, interface::commandline, protocol::ip, role::program,\n scope::utility, use::scanning\nSection: net\nPriority: optional\nFilename: pool/main/g/geoip/geoip-bin_1.6.12-10_amd64.deb\nSize: 77224\nMD5sum: 6f47c257f49404df7d6494d6807b50b3\nSHA256: a20c2a7841aa926fd37daaaf57ea41ec7f4a628e6d06a39f3e3e3e4d22ef4505"
+}

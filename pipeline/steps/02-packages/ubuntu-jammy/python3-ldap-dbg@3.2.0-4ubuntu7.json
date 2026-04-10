@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-ldap-dbg@3.2.0-4ubuntu7",
+  "homepage": "https://www.python-ldap.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Python Modules Team <python-modules-team@lists.alioth.debian.org>",
+  "sha256": "0cbfc17cd35f1ab5bd63ae4b6741f990e5811fbc6d357b734bcc31b8f83ae890",
+  "raw_entry": "Package: python3-ldap-dbg\nArchitecture: amd64\nVersion: 3.2.0-4ubuntu7\nMulti-Arch: same\nPriority: optional\nSection: debug\nSource: python-ldap\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Python Modules Team <python-modules-team@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 348\nProvides: python3.10-ldap-dbg\nDepends: python3-ldap (= 3.2.0-4ubuntu7), python3-dbg (<< 3.11), python3-dbg (>= 3.10~), libc6 (>= 2.14), libldap-2.5-0 (>= 2.5.4)\nFilename: pool/main/p/python-ldap/python3-ldap-dbg_3.2.0-4ubuntu7_amd64.deb\nSize: 142694\nMD5sum: 233b189ed416077de289d2722022cc7b\nSHA1: e6e6761a3749ed62937c35683806b1e90d3bb42a\nSHA256: 0cbfc17cd35f1ab5bd63ae4b6741f990e5811fbc6d357b734bcc31b8f83ae890\nSHA512: 3dbbdb3d500e77e8719f3f7406b1f2a7f9e72c23ba0324c1968bc7fce7b15c83b949d99b303db709646def9f06fd7ba81ec15cffe31b70f3963fcfb19c23352d\nHomepage: https://www.python-ldap.org\nDescription: LDAP interface module for Python3 (debug extension)\nBuild-Ids: 357568e6da0383c0a3eb5bed9cd6a5251dde3cd9\nDescription-md5: 4578a9d698e3552e464e4802c61a8156"
+}

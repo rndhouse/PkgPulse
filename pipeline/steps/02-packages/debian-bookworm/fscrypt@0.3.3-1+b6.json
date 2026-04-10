@@ -1,0 +1,8 @@
+{
+  "package_id": "fscrypt@0.3.3-1+b6",
+  "homepage": "https://github.com/google/fscrypt",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "afd32d2d3dcd8e8db113d78e93affeee2500d1150718b156b912667567c00f95",
+  "raw_entry": "Package: fscrypt\nSource: fscrypt (0.3.3-1)\nVersion: 0.3.3-1+b6\nInstalled-Size: 4447\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libpam0g (>= 0.99.7.1)\nSuggests: libpam-fscrypt\nDescription: Tool for managing Linux filesystem encryption\nHomepage: https://github.com/google/fscrypt\nBuilt-Using: go-md2man-v2 (= 2.0.2+ds1-1), golang-1.19 (= 1.19.8-2), golang-blackfriday-v2 (= 2.1.0-1), golang-github-golang-protobuf-1-3 (= 1.3.5-4), golang-github-pkg-errors (= 0.9.1-2), golang-github-urfave-cli (= 1.22.9-2), golang-go.crypto (= 1:0.4.0-1), golang-golang-x-sys (= 0.3.0-1), golang-golang-x-term (= 0.3.0-1)\nDescription-md5: a00e89ddf41088a1fe352513192a47b3\nSection: admin\nPriority: optional\nFilename: pool/main/f/fscrypt/fscrypt_0.3.3-1+b6_amd64.deb\nSize: 1471000\nMD5sum: 885df63deaf0c45011a706008962d314\nSHA256: afd32d2d3dcd8e8db113d78e93affeee2500d1150718b156b912667567c00f95"
+}

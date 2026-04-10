@@ -1,0 +1,8 @@
+{
+  "package_id": "slurm-wlm-hdf5-plugin-dev@22.05.8-4+deb12u3",
+  "homepage": "http://slurm.schedmd.com",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c121b4c9b224db62944ddcaee4083642fb978198e06f73cac59362a6f6199551",
+  "raw_entry": "Package: slurm-wlm-hdf5-plugin-dev\nSource: slurm-wlm\nVersion: 22.05.8-4+deb12u3\nInstalled-Size: 97\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nReplaces: slurm-wlm-basic-plugins-dev (<< 22.05.7-1)\nDepends: slurm-wlm-basic-plugins-dev (= 22.05.8-4+deb12u3), slurm-wlm-hdf5-plugin (= 22.05.8-4+deb12u3)\nBreaks: slurm-wlm-basic-plugins-dev (<< 22.05.7-1)\nDescription: Slurm HDF5 plugin development files\nHomepage: http://slurm.schedmd.com\nDescription-md5: 36806500c06680351e6f09b9c032a74f\nSection: devel\nPriority: optional\nFilename: pool/main/s/slurm-wlm/slurm-wlm-hdf5-plugin-dev_22.05.8-4+deb12u3_amd64.deb\nSize: 22608\nMD5sum: 4b0ceb8d93e8e8233deac518d136f6a4\nSHA256: c121b4c9b224db62944ddcaee4083642fb978198e06f73cac59362a6f6199551"
+}

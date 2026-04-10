@@ -1,0 +1,8 @@
+{
+  "package_id": "llvm-16-tools@1:16.0.6-15~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "038ccdcb7689ad3849172da0aa6e8596de5b9cdec931102fb7389e190e8d4485",
+  "raw_entry": "Package: llvm-16-tools\nSource: llvm-toolchain-16\nVersion: 1:16.0.6-15~deb12u1\nInstalled-Size: 2415\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.36), libgcc-s1 (>= 3.3), libstdc++6 (>= 11), libtinfo6 (>= 6), libz3-4 (>= 4.8.12), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4), python3, python3-pygments, python3-yaml\nDescription: Modular compiler and toolchain technologies, tools\nHomepage: https://www.llvm.org/\nDescription-md5: 709eba32627c3c079585c05fc5963fe8\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-16/llvm-16-tools_16.0.6-15~deb12u1_amd64.deb\nSize: 479436\nMD5sum: cb3689522aefa46636265536c3c4524d\nSHA256: 038ccdcb7689ad3849172da0aa6e8596de5b9cdec931102fb7389e190e8d4485"
+}

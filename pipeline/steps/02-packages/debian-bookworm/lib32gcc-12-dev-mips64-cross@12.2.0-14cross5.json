@@ -1,0 +1,8 @@
+{
+  "package_id": "lib32gcc-12-dev-mips64-cross@12.2.0-14cross5",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f8d586cb6a075f576fbd4aac88c4842626168e030738c8df4344a3a60a915a22",
+  "raw_entry": "Package: lib32gcc-12-dev-mips64-cross\nSource: gcc-12-cross-mipsen (3+c3)\nVersion: 12.2.0-14cross5\nInstalled-Size: 2577\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nDepends: gcc-12-cross-base-mipsen (= 12.2.0-14cross5), lib32gcc-s1-mips64-cross (>= 12.2.0-14cross5), libn32gcc-s1-mips64-cross (>= 12.2.0-14cross5), lib32gomp1-mips64-cross (>= 12.2.0-14cross5), libn32gomp1-mips64-cross (>= 12.2.0-14cross5), lib32atomic1-mips64-cross (>= 12.2.0-14cross5), libn32atomic1-mips64-cross (>= 12.2.0-14cross5)\nRecommends: libc6-dev-mips64-cross (>= 2.23-1~)\nDescription: GCC support library (32 bit development files)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: 50201ee0230693f6a9313820d5854393\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-mipsen/lib32gcc-12-dev-mips64-cross_12.2.0-14cross5_all.deb\nSize: 236412\nMD5sum: f107efcef2fc46f373026b484910b195\nSHA256: f8d586cb6a075f576fbd4aac88c4842626168e030738c8df4344a3a60a915a22"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "curl@7.88.1-10+deb12u14",
+  "homepage": "https://curl.se/",
+  "maintainer": "Alessandro Ghedini <ghedo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e1b7edaa74085515f1837dbae792a9561de91c4b7ceab612807c72951a5af115",
+  "raw_entry": "Package: curl\nVersion: 7.88.1-10+deb12u14\nInstalled-Size: 489\nMaintainer: Alessandro Ghedini <ghedo@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcurl4 (= 7.88.1-10+deb12u14), zlib1g (>= 1:1.1.4)\nDescription: command line tool for transferring data with URL syntax\nMulti-Arch: foreign\nHomepage: https://curl.se/\nDescription-md5: f83293d10df083ae6f7bb7d01642913c\nTag: implemented-in::c, interface::commandline, network::client,\n protocol::ftp, protocol::gopher, protocol::http, protocol::imap,\n protocol::ipv6, protocol::kerberos, protocol::ldap, protocol::pop3,\n protocol::sftp, protocol::smtp, protocol::ssh, protocol::ssl,\n protocol::telnet, protocol::tftp, role::program, scope::utility,\n use::downloading, use::synchronizing, use::transmission,\n works-with::file, works-with::mail\nSection: web\nPriority: optional\nFilename: pool/main/c/curl/curl_7.88.1-10+deb12u14_amd64.deb\nSize: 315708\nMD5sum: c3d6fada61844a323aabaea536447421\nSHA256: e1b7edaa74085515f1837dbae792a9561de91c4b7ceab612807c72951a5af115"
+}

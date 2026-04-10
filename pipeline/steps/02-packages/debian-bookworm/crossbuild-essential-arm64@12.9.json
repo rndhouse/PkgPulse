@@ -1,0 +1,8 @@
+{
+  "package_id": "crossbuild-essential-arm64@12.9",
+  "homepage": null,
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2380a42125f9eeaf1e3c41c754adc2212de10db6f1bcd3c75f1d8c9d7258b643",
+  "raw_entry": "Package: crossbuild-essential-arm64\nSource: build-essential\nVersion: 12.9\nInstalled-Size: 15\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: all\nDepends: gcc-aarch64-linux-gnu (>= 4:10.2) | gcc:arm64, g++-aarch64-linux-gnu (>= 4:10.2) | g++:arm64, dpkg-cross\nDescription: Informational list of cross-build-essential packages\nDescription-md5: 9b2629bcd07961cfcb27934f1371078a\nSection: devel\nPriority: optional\nFilename: pool/main/b/build-essential/crossbuild-essential-arm64_12.9_all.deb\nSize: 6708\nMD5sum: 0b8572d3db498979778077a93845734f\nSHA256: 2380a42125f9eeaf1e3c41c754adc2212de10db6f1bcd3c75f1d8c9d7258b643"
+}

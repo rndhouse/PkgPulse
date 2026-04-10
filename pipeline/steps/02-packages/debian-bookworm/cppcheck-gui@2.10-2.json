@@ -1,0 +1,8 @@
+{
+  "package_id": "cppcheck-gui@2.10-2",
+  "homepage": "https://sourceforge.net/p/cppcheck/wiki/Home/",
+  "maintainer": "Joachim Reichel <reichel@debian.org>",
+  "original_maintainer": null,
+  "sha256": "92d8f992fad073a26b53f519a3a618efb03e0f81cd2a732f3cdc2e8ccb101e44",
+  "raw_entry": "Package: cppcheck-gui\nSource: cppcheck\nVersion: 2.10-2\nInstalled-Size: 6325\nMaintainer: Joachim Reichel <reichel@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.35), libgcc-s1 (>= 3.0), libpcre3, libqt5charts5 (>= 5.7.1), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5help5 (>= 5.6.0~beta), libqt5network5 (>= 5.0.2), libqt5printsupport5 (>= 5.0.2), libqt5widgets5 (>= 5.15.1), libstdc++6 (>= 11), libtinyxml2-9 (>= 8.0.0), cppcheck (= 2.10-2)\nSuggests: python3, clang, clang-tidy\nDescription: tool for static C/C++ code analysis (GUI)\nHomepage: https://sourceforge.net/p/cppcheck/wiki/Home/\nDescription-md5: a5b195958a0dbd8a7eca7f99f946e638\nTag: uitoolkit::qt\nSection: devel\nPriority: optional\nFilename: pool/main/c/cppcheck/cppcheck-gui_2.10-2_amd64.deb\nSize: 2051996\nMD5sum: 70d8413be89c2cb8cb9c6551118718cc\nSHA256: 92d8f992fad073a26b53f519a3a618efb03e0f81cd2a732f3cdc2e8ccb101e44"
+}

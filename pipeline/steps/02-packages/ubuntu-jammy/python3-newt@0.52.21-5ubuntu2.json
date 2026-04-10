@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-newt@0.52.21-5ubuntu2",
+  "homepage": "https://pagure.io/newt",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "sha256": "be2542f0f3a30e9277c6a6d1eadecadcffc2a0039949575b212c66a6667ecd8b",
+  "raw_entry": "Package: python3-newt\nArchitecture: amd64\nVersion: 0.52.21-5ubuntu2\nMulti-Arch: same\nPriority: optional\nSection: python\nSource: newt\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Alastair McKinstry <mckinstry@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 111\nProvides: python3.10-newt\nDepends: libnewt0.52 (= 0.52.21-5ubuntu2), python3 (<< 3.11), python3 (>= 3.10~), python3:any, libc6 (>= 2.4)\nFilename: pool/main/n/newt/python3-newt_0.52.21-5ubuntu2_amd64.deb\nSize: 21460\nMD5sum: 8d16e02baff0870ce009b07067c356c2\nSHA1: f6674f398f6ae75cb12469a7a3a1bfebcd8c59b9\nSHA256: be2542f0f3a30e9277c6a6d1eadecadcffc2a0039949575b212c66a6667ecd8b\nSHA512: d756b9b55082d4d65654da66bfdca6fc4f5786b915f43f751a155b90d06362ebb5d58abfaa589b3eb8ccbd932d5d989fbbb3591b47538935c68d7f6ea45a070a\nHomepage: https://pagure.io/newt\nDescription: NEWT module for Python3\nTask: cloud-image, ubuntu-wsl, server, ubuntu-server-raspi\nDescription-md5: ab07f550adcbdc5c4104773a94768660"
+}

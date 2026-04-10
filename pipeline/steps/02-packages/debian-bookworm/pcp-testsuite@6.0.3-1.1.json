@@ -1,0 +1,8 @@
+{
+  "package_id": "pcp-testsuite@6.0.3-1.1",
+  "homepage": "https://pcp.io",
+  "maintainer": "PCP Development Team <pcp@groups.io>",
+  "original_maintainer": null,
+  "sha256": "8ddc97544ee4fbb5d08822e6b11b78ea59db88b2da22c38b2b6349dbfddde56f",
+  "raw_entry": "Package: pcp-testsuite\nSource: pcp\nVersion: 6.0.3-1.1\nInstalled-Size: 132975\nMaintainer: PCP Development Team <pcp@groups.io>\nArchitecture: amd64\nReplaces: pcp-gui-testsuite, pcpqa\nProvides: pcp-gui-testsuite, pcpqa\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), liblzma5 (>= 5.1.1alpha+20120614), libpcp-pmda3, libpcp3, libqt5core5a (>= 5.15.1), libsasl2-2 (>= 2.1.28+dfsg), libssl3 (>= 3.0.0), libstdc++6 (>= 5), libsystemd0, time, pcp (= 6.0.3-1.1)\nSuggests: valgrind\nConflicts: pcp-gui-testsuite, pcpqa\nDescription: Performance Co-Pilot (PCP) Test Suite\nHomepage: https://pcp.io\nDescription-md5: 5bdb83208b81ad57ac913ab0daefa470\nTag: uitoolkit::qt\nSection: utils\nPriority: optional\nFilename: pool/main/p/pcp/pcp-testsuite_6.0.3-1.1_amd64.deb\nSize: 22112484\nMD5sum: 0b464b5267c4bd7eb0815780f00bd21b\nSHA256: 8ddc97544ee4fbb5d08822e6b11b78ea59db88b2da22c38b2b6349dbfddde56f"
+}

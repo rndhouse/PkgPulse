@@ -1,0 +1,8 @@
+{
+  "package_id": "texlive-pictures@2022.20230122-3",
+  "homepage": "http://www.tug.org/texlive/",
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "30b773791fa4a40592def50a00b147ae3a51cae0fea0d13b889d3de32a2a6a44",
+  "raw_entry": "Package: texlive-pictures\nSource: texlive-base\nVersion: 2022.20230122-3\nInstalled-Size: 76466\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: all\nReplaces: prerex (<= 6.5.3-1)\nDepends: tex-common (>= 6.13), python3, texlive-base (>= 2022.20220405), texlive-binaries (>= 2022.20220321), texlive-latex-recommended (>= 2022.20220405)\nRecommends: ruby, tk\nSuggests: dot2tex, prerex (>> 6.5.3-1), texlive-latex-extra, texlive-pictures-doc, vprerex (>> 6.5.3-1)\nBreaks: prerex (<= 6.5.3-1), texlive-base (<< 2022.20220405)\nDescription: TeX Live: Graphics, pictures, diagrams\nMulti-Arch: foreign\nHomepage: http://www.tug.org/texlive/\nDescription-md5: 9a4c61a2b18b8640b84cd066212dc44d\nTag: made-of::tex, role::app-data, role::program, use::printing,\n use::text-formatting, use::typesetting, works-with-format::pdf,\n works-with-format::postscript, works-with-format::tex,\n works-with::image, works-with::image:vector, works-with::text\nSection: tex\nPriority: optional\nFilename: pool/main/t/texlive-base/texlive-pictures_2022.20230122-3_all.deb\nSize: 15814340\nMD5sum: cb14713534ec621877e07f5101d5a333\nSHA256: 30b773791fa4a40592def50a00b147ae3a51cae0fea0d13b889d3de32a2a6a44"
+}

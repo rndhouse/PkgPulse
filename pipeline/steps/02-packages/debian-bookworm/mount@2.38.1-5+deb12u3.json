@@ -1,0 +1,8 @@
+{
+  "package_id": "mount@2.38.1-5+deb12u3",
+  "homepage": "https://www.kernel.org/pub/linux/utils/util-linux/",
+  "maintainer": "util-linux packagers <util-linux@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "456ed2c62f884bc1133b6969d4d1eb2e6d8581076b00b4c8d700151155270a7a",
+  "raw_entry": "Package: mount\nSource: util-linux\nVersion: 2.38.1-5+deb12u3\nInstalled-Size: 393\nMaintainer: util-linux packagers <util-linux@packages.debian.org>\nArchitecture: amd64\nPre-Depends: libblkid1 (>= 2.17.2), libc6 (>= 2.34), libmount1 (>= 2.38), libselinux1 (>= 3.1~), libsmartcols1 (>= 2.33)\nSuggests: nfs-common\nDescription: tools for mounting and manipulating filesystems\nMulti-Arch: foreign\nHomepage: https://www.kernel.org/pub/linux/utils/util-linux/\nDescription-md5: 90e187380786a435bb9c85b37afa2c5f\nTag: admin::filesystem, hardware::storage, implemented-in::c,\n interface::commandline, role::program, scope::utility\nSection: admin\nPriority: required\nFilename: pool/main/u/util-linux/mount_2.38.1-5+deb12u3_amd64.deb\nSize: 134044\nMD5sum: 1904b253cf6504b771ad1b6b97690244\nSHA256: 456ed2c62f884bc1133b6969d4d1eb2e6d8581076b00b4c8d700151155270a7a"
+}

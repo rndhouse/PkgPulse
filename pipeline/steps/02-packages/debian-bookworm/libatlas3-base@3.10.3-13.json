@@ -1,0 +1,8 @@
+{
+  "package_id": "libatlas3-base@3.10.3-13",
+  "homepage": "http://math-atlas.sourceforge.net/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "73f2db3f8bf9adf0beba174e9e3286cafca44db8dc29b8e74608b7709355f93b",
+  "raw_entry": "Package: libatlas3-base\nSource: atlas\nVersion: 3.10.3-13\nInstalled-Size: 11947\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libcblas3\nProvides: libblas.so.3, liblapack.so.3\nDepends: libc6 (>= 2.29), libgcc-s1 (>= 4.0), libgfortran5 (>= 8)\nConflicts: libcblas3\nBreaks: libatlas-base-dev (<< 3.10.3-4~), libblas3 (<< 3.7.1-2~), liblapack3 (<< 3.7.1-2~)\nDescription: Automatically Tuned Linear Algebra Software, generic shared\nMulti-Arch: same\nHomepage: http://math-atlas.sourceforge.net/\nDescription-md5: f80833178f9c0623b9b635b55ecafa8d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/a/atlas/libatlas3-base_3.10.3-13_amd64.deb\nSize: 3305344\nMD5sum: ae8f47bfbf123b5822c61d0a4476c744\nSHA256: 73f2db3f8bf9adf0beba174e9e3286cafca44db8dc29b8e74608b7709355f93b"
+}

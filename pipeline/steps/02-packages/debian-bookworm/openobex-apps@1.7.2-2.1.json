@@ -1,0 +1,8 @@
+{
+  "package_id": "openobex-apps@1.7.2-2.1",
+  "homepage": "http://sourceforge.net/projects/openobex/",
+  "maintainer": "Nobuhiro Iwamatsu <iwamatsu@debian.org>",
+  "original_maintainer": null,
+  "sha256": "46ec02f23f312b2813629b8ddeecf750520a329115affe5c7f2fde3b5316a655",
+  "raw_entry": "Package: openobex-apps\nSource: libopenobex\nVersion: 1.7.2-2.1\nInstalled-Size: 143\nMaintainer: Nobuhiro Iwamatsu <iwamatsu@debian.org>\nArchitecture: amd64\nReplaces: ircp\nDepends: libbluetooth3 (>= 4.91), libc6 (>= 2.33), libopenobex2 (>= 1.7.2)\nConflicts: ircp\nBreaks: openobex-apps (<< 1.7.1-4)\nDescription: Applications for OpenOBEX\nHomepage: http://sourceforge.net/projects/openobex/\nDescription-md5: dc42583e385f661f32c27e5c8755f7c8\nTag: network::service, role::program, scope::utility\nSection: comm\nPriority: optional\nFilename: pool/main/libo/libopenobex/openobex-apps_1.7.2-2.1_amd64.deb\nSize: 35992\nMD5sum: f40ef486179165b7fd4ca15ec5adbe7f\nSHA256: 46ec02f23f312b2813629b8ddeecf750520a329115affe5c7f2fde3b5316a655"
+}

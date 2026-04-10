@@ -1,0 +1,8 @@
+{
+  "package_id": "krdc@4:22.12.3-1",
+  "homepage": "https://apps.kde.org/en/krdc",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2e3f22505acd073a4b2e334757bdaf8ce0c1d144733ef290cbf835d886b75c46",
+  "raw_entry": "Package: krdc\nVersion: 4:22.12.3-1\nInstalled-Size: 3904\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libkf5bookmarks5 (>= 5.90.0~), libkf5completion5 (>= 5.90.0~), libkf5configcore5 (>= 5.90.0~), libkf5configgui5 (>= 5.90.0~), libkf5configwidgets5 (>= 4.96.0), libkf5coreaddons5 (>= 5.96.0), libkf5dnssd5 (>= 5.90.0~), libkf5i18n5 (>= 5.90.0~), libkf5kcmutils5 (>= 5.90.0), libkf5notifications5 (>= 5.90.0~), libkf5notifyconfig5 (>= 5.90.0~), libkf5wallet-bin, libkf5wallet5 (>= 5.90.0~), libkf5widgetsaddons5 (>= 5.90.0~), libkf5windowsystem5 (>= 5.90.0~), libkf5xmlgui5 (>= 5.90.0~), libqt5core5a (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~), libqt5widgets5 (>= 5.15.2~), libqt5xml5 (>= 5.15.2~), libssh-4 (>= 0.8.0), libstdc++6 (>= 5), libvncclient1 (>= 0.9.10)\nRecommends: freerdp2-x11\nSuggests: freerdp2-wayland, khelpcenter, krfb\nDescription: Remote Desktop Connection client\nHomepage: https://apps.kde.org/en/krdc\nDescription-md5: e82ce72c0d3257ff348f6399e7a2ce67\nTag: implemented-in::c++, interface::graphical, interface::x11,\n network::client, protocol::TODO, role::program, scope::utility,\n suite::kde, uitoolkit::qt, use::login, x11::application\nSection: net\nPriority: optional\nFilename: pool/main/k/krdc/krdc_22.12.3-1_amd64.deb\nSize: 1737468\nMD5sum: 20a64905487e0be05dfe60b490a547d1\nSHA256: 2e3f22505acd073a4b2e334757bdaf8ce0c1d144733ef290cbf835d886b75c46"
+}

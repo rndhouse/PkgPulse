@@ -1,0 +1,8 @@
+{
+  "package_id": "apcupsd@3.14.14-3.1+b1",
+  "homepage": "http://www.apcupsd.org/",
+  "maintainer": "Thorsten Alteholz <debian@alteholz.de>",
+  "original_maintainer": null,
+  "sha256": "d0038db99f7fe4741b1ddf6649d514ceac2993b228c72378e48cc1e4341d4664",
+  "raw_entry": "Package: apcupsd\nSource: apcupsd (3.14.14-3.1)\nVersion: 3.14.14-3.1+b1\nInstalled-Size: 880\nMaintainer: Thorsten Alteholz <debian@alteholz.de>\nArchitecture: amd64\nProvides: ups-monitor\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libusb-0.1-4 (>= 2:0.1.12), libwrap0 (>= 7.6-4~), lsb-base\nRecommends: apcupsd-doc, s-nail | mailx\nSuggests: apcupsd-cgi, udev\nConflicts: ups-monitor\nDescription: APC UPS Power Management (daemon)\nHomepage: http://www.apcupsd.org/\nDescription-md5: 5828ed072ad1cdcdd2a3dc847c13d193\nTag: admin::power-management, hardware::power, hardware::power:ups,\n interface::daemon, interface::graphical, interface::text-mode,\n interface::x11, network::server, role::program, scope::utility,\n uitoolkit::gtk, uitoolkit::ncurses, use::monitor, x11::application\nSection: admin\nPriority: optional\nFilename: pool/main/a/apcupsd/apcupsd_3.14.14-3.1+b1_amd64.deb\nSize: 256440\nMD5sum: aae6f44b5b2cfa7e666e0c8bb283b7a1\nSHA256: d0038db99f7fe4741b1ddf6649d514ceac2993b228c72378e48cc1e4341d4664"
+}

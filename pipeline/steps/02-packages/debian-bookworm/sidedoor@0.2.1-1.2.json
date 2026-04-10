@@ -1,0 +1,8 @@
+{
+  "package_id": "sidedoor@0.2.1-1.2",
+  "homepage": "https://github.com/daradib/sidedoor",
+  "maintainer": "Dara Adib <daradib@ocf.berkeley.edu>",
+  "original_maintainer": null,
+  "sha256": "597b3e0da9f5a7a9acbd5471cce21eb7cfcb89951b5692df68f0c341166b92a0",
+  "raw_entry": "Package: sidedoor\nVersion: 0.2.1-1.2\nInstalled-Size: 52\nMaintainer: Dara Adib <daradib@ocf.berkeley.edu>\nArchitecture: all\nDepends: adduser, lsb-base (>= 3.0-6), openssh-client\nRecommends: openssh-server\nSuggests: sidedoor-sudo\nDescription: SSH connection daemon\nHomepage: https://github.com/daradib/sidedoor\nDescription-md5: f5f74bb4dbe5f692f2c12e3ac958149f\nTag: admin::login, implemented-in::shell, interface::commandline,\n interface::daemon, network::client, network::hiavailability,\n network::server, network::vpn, protocol::ssh, protocol::tcp,\n role::program, security::authentication, security::cryptography,\n use::login, use::monitor, use::proxying, use::routing,\n use::transmission, works-with::network-traffic\nSection: net\nPriority: optional\nFilename: pool/main/s/sidedoor/sidedoor_0.2.1-1.2_all.deb\nSize: 12452\nMD5sum: 0d978c7191abbf6074f6d531272d3457\nSHA256: 597b3e0da9f5a7a9acbd5471cce21eb7cfcb89951b5692df68f0c341166b92a0"
+}

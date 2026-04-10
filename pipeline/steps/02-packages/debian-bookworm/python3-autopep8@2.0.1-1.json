@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-autopep8@2.0.1-1",
+  "homepage": "https://github.com/hhatto/autopep8",
+  "maintainer": "Sylvestre Ledru <sylvestre@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a65fea155eb48ee115bad7ead8f8b1c8d082ae6d8ac89e00d4d1c8767ba2df95",
+  "raw_entry": "Package: python3-autopep8\nSource: autopep8\nVersion: 2.0.1-1\nInstalled-Size: 202\nMaintainer: Sylvestre Ledru <sylvestre@debian.org>\nArchitecture: all\nReplaces: python-autopep8 (<< 1.4.4-2)\nDepends: python3-pycodestyle (>= 2.10.0), python3-tomli | python3 (>> 3.11), python3:any, python3-pep8, python3-pkg-resources, python3-lib2to3\nBreaks: python-autopep8 (<< 1.4.4-2)\nDescription: tool that automatically formats Python code to conform to PEP 8\nHomepage: https://github.com/hhatto/autopep8\nDescription-md5: a1b56f120f61f820dcf34e2d31d350ca\nSection: python\nPriority: optional\nFilename: pool/main/a/autopep8/python3-autopep8_2.0.1-1_all.deb\nSize: 47040\nMD5sum: 1b48f3444e21ee25c507736b9c16b947\nSHA256: a65fea155eb48ee115bad7ead8f8b1c8d082ae6d8ac89e00d4d1c8767ba2df95"
+}

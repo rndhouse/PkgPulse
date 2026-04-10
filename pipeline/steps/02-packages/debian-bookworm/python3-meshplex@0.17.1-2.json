@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-meshplex@0.17.1-2",
+  "homepage": "https://github.com/nschloe/meshplex",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "aec849aa2bc79f200e7af9dee0bc8f78c5ba304f2a4015ddc1fdee6766f48831",
+  "raw_entry": "Package: python3-meshplex\nSource: python-meshplex\nVersion: 0.17.1-2\nInstalled-Size: 125\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: python3-meshio (>= 4~), python3-npx, python3-numpy (>= 1.20.0~), python3:any, python3-scipy\nSuggests: python-meshplex-doc\nBreaks: python-dmsh (<< 0.2.9)\nDescription: fast tools for simplex meshes (Python 3)\nHomepage: https://github.com/nschloe/meshplex\nDescription-md5: bf9a0336456f63a7ab4ed74bd564ba2f\nSection: python\nPriority: optional\nFilename: pool/main/p/python-meshplex/python3-meshplex_0.17.1-2_all.deb\nSize: 27164\nMD5sum: 073e1c09414f71228e2e464cf21a5812\nSHA256: aec849aa2bc79f200e7af9dee0bc8f78c5ba304f2a4015ddc1fdee6766f48831"
+}

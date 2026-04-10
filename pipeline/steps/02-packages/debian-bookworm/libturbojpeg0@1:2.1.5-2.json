@@ -1,0 +1,8 @@
+{
+  "package_id": "libturbojpeg0@1:2.1.5-2",
+  "homepage": "https://www.libjpeg-turbo.org/",
+  "maintainer": "Ondřej Surý <ondrej@debian.org>",
+  "original_maintainer": null,
+  "sha256": "466d8e2a6b501c43d9064e19972465e7703611a9c344f0244cb3bedbc2a328bc",
+  "raw_entry": "Package: libturbojpeg0\nSource: libjpeg-turbo\nVersion: 1:2.1.5-2\nInstalled-Size: 789\nMaintainer: Ondřej Surý <ondrej@debian.org>\nArchitecture: amd64\nReplaces: libturbojpeg\nDepends: libc6 (>= 2.14)\nConflicts: libjpeg-turbo8, libturbojpeg\nDescription: TurboJPEG runtime library - SIMD optimized\nMulti-Arch: same\nHomepage: https://www.libjpeg-turbo.org/\nDescription-md5: 819932f545d3726c7af93af41b3df6b0\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libj/libjpeg-turbo/libturbojpeg0_2.1.5-2_amd64.deb\nSize: 209600\nMD5sum: ca3a80fa65a116af21c0a4d27ff6e3e5\nSHA256: 466d8e2a6b501c43d9064e19972465e7703611a9c344f0244cb3bedbc2a328bc"
+}

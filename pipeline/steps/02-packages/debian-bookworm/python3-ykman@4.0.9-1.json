@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-ykman@4.0.9-1",
+  "homepage": "https://developers.yubico.com/yubikey-manager/",
+  "maintainer": "Debian Authentication Maintainers <pkg-auth-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9f4c4c875c4a8ca3f141b1a9e8fa52375a592653bb79aff79754c011214ff2bc",
+  "raw_entry": "Package: python3-ykman\nSource: yubikey-manager\nVersion: 4.0.9-1\nInstalled-Size: 322\nMaintainer: Debian Authentication Maintainers <pkg-auth-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: python3-yubikey-manager (<= 3.1.1-1)\nDepends: python3-click (>= 7.0), python3-cryptography (<< 39), python3-cryptography (>= 3.0.0), python3-fido2 (>= 0.9), python3-pyscard, python3:any, python3-fido2 (<< 2.0)\nRecommends: pcscd\nBreaks: python3-yubikey-manager (<= 3.1.1-1), yubioath-desktop (<< 5.0.4+post1)\nDescription: Python 3 library for configuring a YubiKey\nHomepage: https://developers.yubico.com/yubikey-manager/\nDescription-md5: 1d76704d852c542c832b9333ef73296a\nSection: python\nPriority: optional\nFilename: pool/main/y/yubikey-manager/python3-ykman_4.0.9-1_all.deb\nSize: 59728\nMD5sum: 821fa7b5ce57b1c749d72fd99797a17e\nSHA256: 9f4c4c875c4a8ca3f141b1a9e8fa52375a592653bb79aff79754c011214ff2bc"
+}

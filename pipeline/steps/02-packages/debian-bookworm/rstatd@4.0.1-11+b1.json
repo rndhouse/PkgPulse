@@ -1,0 +1,8 @@
+{
+  "package_id": "rstatd@4.0.1-11+b1",
+  "homepage": "http://rstatd.sourceforge.net/",
+  "maintainer": "Anibal Monsalve Salazar <anibal@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5fda369be462cdfa3935e3dc4130a0c43f3d394574a69f7eaa6e185227a42193",
+  "raw_entry": "Package: rstatd\nSource: rstatd (4.0.1-11)\nVersion: 4.0.1-11+b1\nInstalled-Size: 60\nMaintainer: Anibal Monsalve Salazar <anibal@debian.org>\nArchitecture: amd64\nReplaces: netstd\nDepends: netbase, rpcbind | netbase (<< 4.00), update-inetd, openbsd-inetd | inet-superserver, libc6 (>= 2.34), libtirpc3 (>= 1.0.2)\nDescription: displays uptime information for remote machines\nHomepage: http://rstatd.sourceforge.net/\nDescription-md5: fe5226d01db8b3af4b27e7f85d40d4b7\nTag: admin::monitoring, interface::daemon, network::server, role::program,\n use::monitor\nSection: net\nPriority: optional\nFilename: pool/main/r/rstatd/rstatd_4.0.1-11+b1_amd64.deb\nSize: 16732\nMD5sum: 272d0824f2520a325c758f06be31d2f2\nSHA256: 5fda369be462cdfa3935e3dc4130a0c43f3d394574a69f7eaa6e185227a42193"
+}

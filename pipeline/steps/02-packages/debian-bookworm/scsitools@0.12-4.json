@@ -1,0 +1,8 @@
+{
+  "package_id": "scsitools@0.12-4",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cf272f002237f5ddf6fff83bbb0821a438bca370bbf30596405b67359ba84910",
+  "raw_entry": "Package: scsitools\nVersion: 0.12-4\nInstalled-Size: 375\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), sg3-utils (>= 1.24), lsb-base\nRecommends: e2fsprogs\nSuggests: tk\nConflicts: hwtools (<< 0.6)\nDescription: Collection of tools for SCSI hardware management\nDescription-md5: 3bf631c73002584fdbfba5c8bd01aeba\nTag: admin::hardware, hardware::storage, interface::commandline,\n role::program, scope::utility, use::configuring, use::scanning\nSection: utils\nPriority: optional\nFilename: pool/main/s/scsitools/scsitools_0.12-4_amd64.deb\nSize: 115172\nMD5sum: 021fbc425c3a9091446dac5c67dbc601\nSHA256: cf272f002237f5ddf6fff83bbb0821a438bca370bbf30596405b67359ba84910"
+}

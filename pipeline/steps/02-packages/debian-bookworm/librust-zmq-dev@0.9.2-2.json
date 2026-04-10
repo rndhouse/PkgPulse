@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-zmq-dev@0.9.2-2",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "fc26ab1b8829691d5c94d563ab9d5924607f3c4be99b8fcc2b2cfac2a5e2b661",
+  "raw_entry": "Package: librust-zmq-dev\nSource: rust-zmq\nVersion: 0.9.2-2\nInstalled-Size: 271\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-zmq+default-dev (= 0.9.2-2), librust-zmq+vendored-dev (= 0.9.2-2), librust-zmq+zmq-has-dev (= 0.9.2-2), librust-zmq-0+default-dev (= 0.9.2-2), librust-zmq-0+vendored-dev (= 0.9.2-2), librust-zmq-0+zmq-has-dev (= 0.9.2-2), librust-zmq-0-dev (= 0.9.2-2), librust-zmq-0.9+default-dev (= 0.9.2-2), librust-zmq-0.9+vendored-dev (= 0.9.2-2), librust-zmq-0.9+zmq-has-dev (= 0.9.2-2), librust-zmq-0.9-dev (= 0.9.2-2), librust-zmq-0.9.2+default-dev (= 0.9.2-2), librust-zmq-0.9.2+vendored-dev (= 0.9.2-2), librust-zmq-0.9.2+zmq-has-dev (= 0.9.2-2), librust-zmq-0.9.2-dev (= 0.9.2-2)\nDepends: librust-bitflags-1+default-dev, librust-libc-0.2+default-dev (>= 0.2.15-~~), librust-log-0.4+default-dev (>= 0.4.3-~~), librust-zmq-sys-0.11+default-dev\nDescription: High-level bindings to the zeromq library - Rust source code\nMulti-Arch: same\nDescription-md5: 1e14c4d1569ae991864f99ff4451b993\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-zmq/librust-zmq-dev_0.9.2-2_amd64.deb\nSize: 46920\nMD5sum: cb53bc1c037c2cc92cf45b4202eca880\nSHA256: fc26ab1b8829691d5c94d563ab9d5924607f3c4be99b8fcc2b2cfac2a5e2b661"
+}

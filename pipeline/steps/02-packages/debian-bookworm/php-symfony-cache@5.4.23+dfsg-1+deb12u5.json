@@ -1,0 +1,8 @@
+{
+  "package_id": "php-symfony-cache@5.4.23+dfsg-1+deb12u5",
+  "homepage": "https://symfony.com/doc/5.4/components/cache.html",
+  "maintainer": "Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "77f96ce3f952e16dee84df0d8035646319f946544a426b91f7234db54f4e024a",
+  "raw_entry": "Package: php-symfony-cache\nSource: symfony\nVersion: 5.4.23+dfsg-1+deb12u5\nInstalled-Size: 408\nMaintainer: Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>\nArchitecture: all\nProvides: php-psr-cache-implementation, php-psr-simple-cache-implementation, php-symfony-cache-implementation\nDepends: php-common, php-psr-cache, php-psr-log, php-symfony-cache-contracts, php-symfony-deprecation-contracts, php-symfony-service-contracts, php-symfony-var-exporter\nBreaks: php-doctrine-dbal (<< 2.13.1~~), php-symfony-dependency-injection (<< 4.4~~), php-symfony-http-kernel (<< 4.4~~), php-symfony-var-dumper (<< 4.4~~)\nDescription: provides extended PSR-6, PSR-16 (and tags) implementations\nHomepage: https://symfony.com/doc/5.4/components/cache.html\nDescription-md5: bdd8e48e1cf43f29aeb6316c3cc9a0b2\nSection: php\nPriority: optional\nFilename: pool/main/s/symfony/php-symfony-cache_5.4.23+dfsg-1+deb12u5_all.deb\nSize: 64140\nMD5sum: 3dc183f29795ba737641d4387d2b6bd0\nSHA256: 77f96ce3f952e16dee84df0d8035646319f946544a426b91f7234db54f4e024a"
+}

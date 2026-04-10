@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-libz-sys-dev@1.1.8-2",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "48ab70e3c8ff5ce7ad7fc9d7214ca8bc5751a7645d039b2ee103a11e25bb4e1b",
+  "raw_entry": "Package: librust-libz-sys-dev\nSource: rust-libz-sys\nVersion: 1.1.8-2\nInstalled-Size: 65\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-libz-sys+asm-dev (= 1.1.8-2), librust-libz-sys+stock-zlib-dev (= 1.1.8-2), librust-libz-sys-1+asm-dev (= 1.1.8-2), librust-libz-sys-1+stock-zlib-dev (= 1.1.8-2), librust-libz-sys-1-dev (= 1.1.8-2), librust-libz-sys-1.1+asm-dev (= 1.1.8-2), librust-libz-sys-1.1+stock-zlib-dev (= 1.1.8-2), librust-libz-sys-1.1-dev (= 1.1.8-2), librust-libz-sys-1.1.8+asm-dev (= 1.1.8-2), librust-libz-sys-1.1.8+stock-zlib-dev (= 1.1.8-2), librust-libz-sys-1.1.8-dev (= 1.1.8-2)\nDepends: librust-pkg-config-0.3+default-dev (>= 0.3.9-~~), librust-vcpkg-0.2+default-dev, zlib1g-dev\nRecommends: librust-libz-sys+default-dev (= 1.1.8-2)\nSuggests: librust-libz-sys+libc-dev (= 1.1.8-2)\nDescription: Low-level bindings to the system libz library (also known as zlib) - Rust source code\nMulti-Arch: same\nDescription-md5: 5b88f18c9645f97ab69ece2319de7ac6\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-libz-sys/librust-libz-sys-dev_1.1.8-2_amd64.deb\nSize: 14352\nMD5sum: a59abcc7dffc4cfa3903379cc6b60670\nSHA256: 48ab70e3c8ff5ce7ad7fc9d7214ca8bc5751a7645d039b2ee103a11e25bb4e1b"
+}

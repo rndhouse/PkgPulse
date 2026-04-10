@@ -1,0 +1,8 @@
+{
+  "package_id": "texlive-extra-utils@2022.20230122-4",
+  "homepage": "http://www.tug.org/texlive/",
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7a116819e3e56d7dcb2842484e419207a6e4a9c3c28dd1f38257b7079f41fb75",
+  "raw_entry": "Package: texlive-extra-utils\nSource: texlive-extra\nVersion: 2022.20230122-4\nInstalled-Size: 72766\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: all\nReplaces: texlive-base (<< 2020.20200329-2), texlive-font-utils (<< 2019.20200131)\nDepends: tex-common (>= 6.13), libunicode-linebreak-perl, python3, texlive-base (>= 2022.20220405), texlive-binaries (>= 2022.20220321), texlive-latex-base (>= 2022.20220405), texlive-luatex (>= 2022.20220405), texlive-plain-generic (>= 2022.20220405)\nRecommends: ghostscript, libfile-homedir-perl, liblog-log4perl-perl, libyaml-tiny-perl, ruby, texlive-latex-recommended\nSuggests: chktex, default-jre-headless, dvidvi, dvipng, fragmaster, lacheck, latexdiff, latexmk, purifyeps, xindy\nBreaks: texlive-base (<< 2022.20220405), texlive-font-utils (<< 2019.20200131)\nDescription: TeX Live: TeX auxiliary programs\nMulti-Arch: foreign\nHomepage: http://www.tug.org/texlive/\nDescription-md5: d8cddbd8b3f8462e34f6277e5eb35668\nTag: devel::docsystem, interface::commandline, role::program, scope::utility,\n use::typesetting, works-with-format::dvi, works-with-format::tex,\n works-with::font, works-with::text\nSection: tex\nPriority: optional\nFilename: pool/main/t/texlive-extra/texlive-extra-utils_2022.20230122-4_all.deb\nSize: 59049792\nMD5sum: b6dceea1eb97552004babb44ea08ba6e\nSHA256: 7a116819e3e56d7dcb2842484e419207a6e4a9c3c28dd1f38257b7079f41fb75"
+}

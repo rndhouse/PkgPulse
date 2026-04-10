@@ -1,0 +1,8 @@
+{
+  "package_id": "memcached@1.6.18-1",
+  "homepage": "https://memcached.org/",
+  "maintainer": "Chris Lamb <lamby@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4b19f893291790fc449e6d941f65eadf9215f84ba02de8e580c285219fe05df7",
+  "raw_entry": "Package: memcached\nVersion: 1.6.18-1\nInstalled-Size: 597\nMaintainer: Chris Lamb <lamby@debian.org>\nArchitecture: amd64\nDepends: adduser, lsb-base, perl, perl:any, libc6 (>= 2.34), libevent-2.1-7 (>= 2.1.8-stable), libsasl2-2 (>= 2.1.28+dfsg), libssl3 (>= 3.0.0)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: libanyevent-perl, libcache-memcached-perl, libmemcached, libterm-readkey-perl, libyaml-perl\nDescription: High-performance in-memory object caching system\nHomepage: https://memcached.org/\nDescription-md5: bce5393edad27bfe3ded536243320594\nTag: devel::profiler, implemented-in::c, interface::daemon, network::server,\n role::program\nSection: web\nPriority: optional\nFilename: pool/main/m/memcached/memcached_1.6.18-1_amd64.deb\nSize: 212092\nMD5sum: e4723a1a429ccf80179efafac73d29bb\nSHA256: 4b19f893291790fc449e6d941f65eadf9215f84ba02de8e580c285219fe05df7"
+}

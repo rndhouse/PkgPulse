@@ -1,0 +1,8 @@
+{
+  "package_id": "printer-driver-m2300w@0.51-15",
+  "homepage": "http://m2300w.sf.net/",
+  "maintainer": "Debian Printing Team <debian-printing@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "db7045c5b637491bf1be9ff0b4519481e51ac36190b91148c99b8e15ea696b24",
+  "raw_entry": "Package: printer-driver-m2300w\nSource: m2300w\nVersion: 0.51-15\nInstalled-Size: 1470\nMaintainer: Debian Printing Team <debian-printing@lists.debian.org>\nArchitecture: amd64\nReplaces: m2300w (<< 0.51-5~), m2300w-ppds\nDepends: cups-filters | foomatic-filters, python3:any, xz-utils, libc6 (>= 2.14)\nRecommends: cups-ppdc\nSuggests: psutils\nBreaks: m2300w (<< 0.51-5~), m2300w-ppds\nDescription: printer driver for Minolta magicolor 2300W/2400W color laser printers\nHomepage: http://m2300w.sf.net/\nDescription-md5: 3a71d776a8067cf9d8871b64860b850c\nTag: hardware::printer, use::driver\nSection: text\nPriority: optional\nFilename: pool/main/m/m2300w/printer-driver-m2300w_0.51-15_amd64.deb\nSize: 266676\nMD5sum: 8821e5c92c8e5a285d3003296ca60466\nSHA256: db7045c5b637491bf1be9ff0b4519481e51ac36190b91148c99b8e15ea696b24"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "fp-compiler-3.2.2@3.2.2+dfsg-20",
+  "homepage": "https://www.freepascal.org/",
+  "maintainer": "Pascal Packaging Team <pkg-pascal-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f433f825b2428cfd577e9eb269423016a767ba4de51cf6d284cfc46a1618ff69",
+  "raw_entry": "Package: fp-compiler-3.2.2\nSource: fpc\nVersion: 3.2.2+dfsg-20\nInstalled-Size: 10632\nMaintainer: Pascal Packaging Team <pkg-pascal-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: fpc (<= 3.2.2+dfsg-0)\nProvides: fp-compiler\nDepends: binutils, fp-units-rtl-3.2.2 (= 3.2.2+dfsg-20), debconf (>= 0.5) | debconf-2.0\nRecommends: fp-utils-3.2.2 (>= 3.2.2+dfsg-20)\nSuggests: fp-docs-3.2.2 (>= 3.2.2+dfsg)\nBreaks: fpc (<= 3.2.2+dfsg-0)\nDescription: Free Pascal - compiler\nMulti-Arch: same\nHomepage: https://www.freepascal.org/\nDescription-md5: 63713eee8e06aca4b4428ee844beaa96\nSection: devel\nPriority: optional\nFilename: pool/main/f/fpc/fp-compiler-3.2.2_3.2.2+dfsg-20_amd64.deb\nSize: 2044308\nMD5sum: 53327d81e380819a0f3c3a4de65561c9\nSHA256: f433f825b2428cfd577e9eb269423016a767ba4de51cf6d284cfc46a1618ff69"
+}

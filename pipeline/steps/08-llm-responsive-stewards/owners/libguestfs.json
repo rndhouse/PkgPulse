@@ -1,0 +1,58 @@
+{
+  "requested_owner": "libguestfs",
+  "package_count": 15,
+  "canonical_repo_count": 2,
+  "sample_repo_slugs": [
+    "libguestfs/libnbd",
+    "libguestfs/nbdkit"
+  ],
+  "sample_package_ids": [
+    "libnbd-bin@1.14.2-1",
+    "libnbd-dev@1.14.2-1",
+    "libnbd-ocaml-dev@1.14.2-1",
+    "libnbd-ocaml@1.14.2-1",
+    "libnbd0@1.14.2-1",
+    "nbdkit-plugin-dev@1.32.5-1",
+    "nbdkit-plugin-guestfs@1.32.5-1",
+    "nbdkit-plugin-libvirt@1.32.5-1",
+    "nbdkit-plugin-lua@1.32.5-1",
+    "nbdkit-plugin-perl@1.32.5-1",
+    "nbdkit-plugin-python@1.32.5-1",
+    "nbdkit-plugin-ruby@1.32.5-1",
+    "nbdkit-plugin-tcl@1.32.5-1",
+    "nbdkit@1.32.5-1",
+    "python3-libnbd@1.14.2-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "libguestfs",
+      "responsive_steward_kind": "project_org",
+      "suggested_responsive_steward_slug": "libguestfs",
+      "suggested_primary_github_owner": "libguestfs",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [
+        "libguestfs.org"
+      ],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Long-lived upstream project with a clear public home and maintainer team."
+    }
+  }
+}

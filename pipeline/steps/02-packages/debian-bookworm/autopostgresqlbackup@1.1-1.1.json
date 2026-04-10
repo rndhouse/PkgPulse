@@ -1,0 +1,8 @@
+{
+  "package_id": "autopostgresqlbackup@1.1-1.1",
+  "homepage": "https://github.com/k0lter/autopostgresqlbackup",
+  "maintainer": "Emmanuel Bouthenot <kolter@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9b2b73580dd4b41ae3eb91711f67487885320dc071d8dfe2e6829601662f681c",
+  "raw_entry": "Package: autopostgresqlbackup\nVersion: 1.1-1.1\nInstalled-Size: 53\nMaintainer: Emmanuel Bouthenot <kolter@debian.org>\nArchitecture: all\nDepends: heirloom-mailx | mailx, postgresql-client-common\nRecommends: heirloom-mailx | biabam | mutt, openssl\nSuggests: bzip2, xz-utils\nDescription: Automated tool to make periodic backups of PostgreSQL databases\nHomepage: https://github.com/k0lter/autopostgresqlbackup\nDescription-md5: dcd99edb882742617b6d27f2116096aa\nSection: admin\nPriority: optional\nFilename: pool/main/a/autopostgresqlbackup/autopostgresqlbackup_1.1-1.1_all.deb\nSize: 12712\nMD5sum: 1cc034de60e762e81134519fe0f28ac0\nSHA256: 9b2b73580dd4b41ae3eb91711f67487885320dc071d8dfe2e6829601662f681c"
+}

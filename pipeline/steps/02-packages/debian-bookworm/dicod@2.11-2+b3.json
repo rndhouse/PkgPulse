@@ -1,0 +1,8 @@
+{
+  "package_id": "dicod@2.11-2+b3",
+  "homepage": "https://puszcza.gnu.org.ua/software/dico/",
+  "maintainer": "Ritesh Raj Sarraf <rrs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "de9db02b60f3946d8d634d4f176b4b352acb4840975ac50e7368c230ed2c09a0",
+  "raw_entry": "Package: dicod\nSource: dico (2.11-2)\nVersion: 2.11-2+b3\nInstalled-Size: 782\nMaintainer: Ritesh Raj Sarraf <rrs@debian.org>\nArchitecture: amd64\nReplaces: dico-module-dictorg, dico-module-outline, dictd\nProvides: dict-server\nDepends: m4, libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libdico2 (>= 2.8), libgsasl18 (>= 1.1), libldap-2.5-0 (>= 2.5.4), libltdl7 (>= 2.4.7), libpam0g (>= 0.99.7.1), libpcre3, zlib1g (>= 1:1.1.4), lsb-base (>= 3.0-6)\nPre-Depends: adduser, init-system-helpers (>= 1.54~)\nSuggests: dico-doc, openbsd-inetd | inetutils-inetd\nConflicts: dico-module-dictorg, dico-module-outline, dictd\nDescription: RFC 2229 compliant modular dictionary server\nHomepage: https://puszcza.gnu.org.ua/software/dico/\nDescription-md5: ec9ad191eacf23c9cb9849b4c27dc108\nTag: implemented-in::c, interface::daemon, network::server, role::program,\n works-with::dictionary\nSection: text\nPriority: optional\nFilename: pool/main/d/dico/dicod_2.11-2+b3_amd64.deb\nSize: 268564\nMD5sum: 4e9b5e2b6d4d0e9aa68c61b39e7b1f08\nSHA256: de9db02b60f3946d8d634d4f176b4b352acb4840975ac50e7368c230ed2c09a0"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "raster3d@3.0-7-2+b1",
+  "homepage": "http://www.bmsc.washington.edu/raster3d/raster3d.html",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6719fbcaeaf9c2817edac4ff13e713abd3af91b4be5586ba9b4a36ac3f465eb7",
+  "raw_entry": "Package: raster3d\nSource: raster3d (3.0-7-2)\nVersion: 3.0-7-2+b1\nInstalled-Size: 3351\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 4.0), libgd3 (>= 2.1.0~alpha~), libgfortran5 (>= 10), libtiff6 (>= 4.0.3), imagemagick, ghostscript\nSuggests: raster3d-doc (= 3.0-7-2)\nDescription: tools for generating images of proteins or other molecules\nHomepage: http://www.bmsc.washington.edu/raster3d/raster3d.html\nDescription-md5: 7017e40afb8a84c7aca1cff9519d06ba\nTag: field::biology, field::biology:structural, implemented-in::fortran,\n interface::commandline, role::program, scope::application,\n use::converting, use::viewing, works-with-format::jpg,\n works-with-format::png, works-with::3dmodel, works-with::image,\n works-with::image:raster\nSection: science\nPriority: optional\nFilename: pool/main/r/raster3d/raster3d_3.0-7-2+b1_amd64.deb\nSize: 1288080\nMD5sum: e5f6050a3f74bda9119fb1e89278c69a\nSHA256: 6719fbcaeaf9c2817edac4ff13e713abd3af91b4be5586ba9b4a36ac3f465eb7"
+}

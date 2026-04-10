@@ -1,0 +1,8 @@
+{
+  "package_id": "augustus@3.5.0+dfsg-2",
+  "homepage": "https://bioinf.uni-greifswald.de/augustus/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c97b2e1008beb62c3cff07fba32ada8adf5c9dffdabb18438ab9e69532f70d76",
+  "raw_entry": "Package: augustus\nVersion: 3.5.0+dfsg-2\nInstalled-Size: 10856\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbamtools2.5.2 (>= 2.5.2+dfsg), libboost-iostreams1.74.0 (>= 1.74.0), libc6 (>= 2.34), libcolamd2 (>= 1:4.5.2), libgcc-s1 (>= 3.0), libgsl27 (>= 2.7.1), libhts3 (>= 1.10), libmariadb3 (>= 3.0.0), libmysql++3v5 (>= 3.2.5-1~), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 11), augustus-data\nRecommends: samtools\nSuggests: cdbfasta, diamond-aligner, libfile-which-perl, libparallel-forkmanager-perl, libyaml-perl, libdbd-mysql-perl, python3-biopython\nDescription: gene prediction in eukaryotic genomes\nHomepage: https://bioinf.uni-greifswald.de/augustus/\nDescription-md5: ab0f2f2c476597fc454d6e64ee4cdcaf\nTag: field::biology, field::biology:bioinformatics, implemented-in::c++,\n interface::commandline, role::program, science::calculation,\n scope::utility, uitoolkit::ncurses, use::analysing,\n works-with::biological-sequence\nSection: science\nPriority: optional\nFilename: pool/main/a/augustus/augustus_3.5.0+dfsg-2_amd64.deb\nSize: 2048152\nMD5sum: 22890492b8b0ea2e65f741c6f7f90834\nSHA256: c97b2e1008beb62c3cff07fba32ada8adf5c9dffdabb18438ab9e69532f70d76"
+}

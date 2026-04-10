@@ -1,0 +1,8 @@
+{
+  "package_id": "libibverbs-dev@39.0-1",
+  "homepage": "https://github.com/linux-rdma/rdma-core",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Benjamin Drung <benjamin.drung@ionos.com>",
+  "sha256": "1cae43421602b0cf521a916883c82e01a72150763a6ec0fe78043e57c605c005",
+  "raw_entry": "Package: libibverbs-dev\nArchitecture: amd64\nVersion: 39.0-1\nMulti-Arch: same\nPriority: extra\nSection: libdevel\nSource: rdma-core\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Benjamin Drung <benjamin.drung@ionos.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2202\nDepends: ibverbs-providers (= 39.0-1), libibverbs1 (= 39.0-1), libnl-3-dev, libnl-route-3-dev\nFilename: pool/main/r/rdma-core/libibverbs-dev_39.0-1_amd64.deb\nSize: 628238\nMD5sum: 96f5bfd26c9c0d7a2ffcccfb07c6983a\nSHA1: 4a00a2607ebd5920751c35b3cdcfdc398426dff7\nSHA256: 1cae43421602b0cf521a916883c82e01a72150763a6ec0fe78043e57c605c005\nSHA512: 5c016449c2537bca87c3149c0c00197bc02ac2f1823036dc3f1d52219763003c21db1b378a333fa7247350120031797f51720a2b296c59adc0575605d588e43b\nHomepage: https://github.com/linux-rdma/rdma-core\nDescription: Development files for the libibverbs library\nDescription-md5: a4ebfd5f539c2b84d8e9c6ec58b0258a"
+}

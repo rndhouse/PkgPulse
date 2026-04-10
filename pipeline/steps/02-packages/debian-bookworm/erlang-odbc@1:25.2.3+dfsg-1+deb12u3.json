@@ -1,0 +1,8 @@
+{
+  "package_id": "erlang-odbc@1:25.2.3+dfsg-1+deb12u3",
+  "homepage": "http://www.erlang.org/",
+  "maintainer": "Debian Erlang Packagers <pkg-erlang-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e2e8012561309965447415c6c69b71d8f7873ac9239946ba118b6d9e341f2a03",
+  "raw_entry": "Package: erlang-odbc\nSource: erlang\nVersion: 1:25.2.3+dfsg-1+deb12u3\nInstalled-Size: 131\nMaintainer: Debian Erlang Packagers <pkg-erlang-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: erlang (<< 1:25.2.3+dfsg-1+deb12u3), erlang-base (<< 1:25.2.3+dfsg-1+deb12u3), erlang-base-hipe, erlang-dev (<< 1:25.2.3+dfsg-1+deb12u3), erlang-doc (>> 1:25.2.3+dfsg-999), erlang-doc (<< 1:25.2.3+dfsg), erlang-examples (<< 1:25.2.3+dfsg-1+deb12u3), erlang-manpages (<= 1:11.b.1-2), erlang-mode (<< 1:12.b.1-dfsg-2), erlang-nox (<< 1:25.2.3+dfsg-1+deb12u3), erlang-src (<< 1:25.2.3+dfsg-1+deb12u3), erlang-x11 (<< 1:25.2.3+dfsg-1+deb12u3)\nDepends: erlang-base (= 1:25.2.3+dfsg-1+deb12u3), libc6 (>= 2.34), libodbc2 (>= 2.3.1)\nSuggests: erlang, erlang-manpages, erlang-doc\nDescription: Erlang/OTP interface to SQL databases\nMulti-Arch: allowed\nHomepage: http://www.erlang.org/\nDescription-md5: 8fb16205445a0b6f3190216580f2428d\nTag: works-with::db\nSection: interpreters\nPriority: optional\nFilename: pool/main/e/erlang/erlang-odbc_25.2.3+dfsg-1+deb12u3_amd64.deb\nSize: 61404\nMD5sum: f9d0dca405d49ca6d3c36950a232ae98\nSHA256: e2e8012561309965447415c6c69b71d8f7873ac9239946ba118b6d9e341f2a03"
+}

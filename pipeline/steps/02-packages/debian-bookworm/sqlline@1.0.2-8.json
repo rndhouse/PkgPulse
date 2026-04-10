@@ -1,0 +1,8 @@
+{
+  "package_id": "sqlline@1.0.2-8",
+  "homepage": "http://sqlline.sourceforge.net",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "980241c9fe05ba24f3207a4effba0398c9a423d79732406584689df95d319fcf",
+  "raw_entry": "Package: sqlline\nVersion: 1.0.2-8\nInstalled-Size: 97\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: default-jre-headless | java2-runtime-headless, java-wrappers, libjline-java\nRecommends: libhsqldb-java | libmariadb-java | libpostgresql-jdbc-java | libjtds-java\nDescription: JDBC command-line utility for issuing SQL\nHomepage: http://sqlline.sourceforge.net\nDescription-md5: c51529813a5f26790adf7cbe0c2c4ef9\nTag: implemented-in::java, interface::commandline, role::program,\n works-with::db\nSection: utils\nPriority: optional\nFilename: pool/main/s/sqlline/sqlline_1.0.2-8_all.deb\nSize: 67540\nMD5sum: 8f621002c79b500fa08e7482bfabfd0c\nSHA256: 980241c9fe05ba24f3207a4effba0398c9a423d79732406584689df95d319fcf"
+}

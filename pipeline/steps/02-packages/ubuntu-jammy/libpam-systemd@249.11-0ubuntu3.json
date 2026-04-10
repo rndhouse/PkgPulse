@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-systemd@249.11-0ubuntu3",
+  "homepage": "https://www.freedesktop.org/wiki/Software/systemd",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "sha256": "a508f1a522fe83b7af61d152e5660474b3bb6e1f5dc2e2a8040333e6496ae6c0",
+  "raw_entry": "Package: libpam-systemd\nArchitecture: amd64\nVersion: 249.11-0ubuntu3\nMulti-Arch: same\nPriority: important\nSection: admin\nSource: systemd\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 645\nProvides: default-logind (= 249.11-0ubuntu3), logind (= 249.11-0ubuntu3)\nDepends: libc6 (>= 2.34), libcap2 (>= 1:2.24-9~), libpam0g (>= 0.99.7.1), systemd (= 249.11-0ubuntu3), libpam-runtime (>= 1.0.1-6), default-dbus-system-bus | dbus-system-bus, systemd-sysv\nFilename: pool/main/s/systemd/libpam-systemd_249.11-0ubuntu3_amd64.deb\nSize: 202942\nMD5sum: fea1b25750e9ca233818f628afabd1b2\nSHA1: 28d8da065cff0dc7296ec3612fe94fd4cbf93ad1\nSHA256: a508f1a522fe83b7af61d152e5660474b3bb6e1f5dc2e2a8040333e6496ae6c0\nSHA512: f92e7ce1b49d6aeff386c1bf628ca401edb7f0139ba5cb046c87571ee7436d87e21fe0e5747e0c25c6904453c44a051d06fe1c8a046f3974500782ec889226f2\nHomepage: https://www.freedesktop.org/wiki/Software/systemd\nDescription: system and service manager - PAM module\nTask: minimal, server-minimal\nDescription-md5: 7acf141cc9da21b0ad349b6cecc40e46"
+}

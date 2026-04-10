@@ -1,0 +1,8 @@
+{
+  "package_id": "heat-api-cfn@1:19.0.0-3",
+  "homepage": "http://wiki.openstack.org/Heat",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d8af4a5b91a08d960558682ed5f54a8b2301ddc46755eefdca94308d607a8706",
+  "raw_entry": "Package: heat-api-cfn\nSource: heat\nVersion: 1:19.0.0-3\nInstalled-Size: 140\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, heat-common (= 1:19.0.0-3), python3-pastescript, uwsgi-plugin-python3, debconf (>= 0.5) | debconf-2.0, python3:any\nDescription: OpenStack orchestration service - CFN API\nHomepage: http://wiki.openstack.org/Heat\nDescription-md5: 19dff3990205e341e40adec7f5ec18da\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: web\nPriority: optional\nFilename: pool/main/h/heat/heat-api-cfn_19.0.0-3_all.deb\nSize: 20676\nMD5sum: c7e4e7df8190d2e35b4ba1f64c39cb35\nSHA256: d8af4a5b91a08d960558682ed5f54a8b2301ddc46755eefdca94308d607a8706"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "tkabber@1.1.2+20191012-1",
+  "homepage": "http://tkabber.jabber.ru",
+  "maintainer": "Sergei Golovan <sgolovan@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b7e959211aba6edb08c090d372eb856d379f7797b85fafaf46adacc13103f415",
+  "raw_entry": "Package: tkabber\nVersion: 1.1.2+20191012-1\nInstalled-Size: 5069\nMaintainer: Sergei Golovan <sgolovan@debian.org>\nArchitecture: all\nDepends: tcl, tk, bwidget, tcllib, tcl-tls, sensible-utils\nRecommends: tcl-udp, libtk-img\nSuggests: tkabber-plugins (>= 1.1.2+20160101), tcl-snack\nBreaks: tkabber-plugins (<< 1.1.2+20160101)\nDescription: GUI client for XMPP (Jabber) instant messaging protocol\nHomepage: http://tkabber.jabber.ru\nDescription-md5: 3403d867b236bec115e2d91e785af88a\nTag: implemented-in::tcl, interface::graphical, interface::x11,\n network::client, protocol::http, protocol::jabber, protocol::ssl,\n role::program, uitoolkit::tk, use::chatting, works-with-format::html,\n works-with::text, works-with::unicode, x11::application\nSection: net\nPriority: optional\nFilename: pool/main/t/tkabber/tkabber_1.1.2+20191012-1_all.deb\nSize: 1058180\nMD5sum: 0edc652cefeba306a91f1b9a77b2e2fc\nSHA256: b7e959211aba6edb08c090d372eb856d379f7797b85fafaf46adacc13103f415"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "clang-tools-16@1:16.0.6-15~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ac67fac77ffa04bee6691df0ce96ffcc6c7c8b0b942ba7af39d881345e6212f5",
+  "raw_entry": "Package: clang-tools-16\nSource: llvm-toolchain-16\nVersion: 1:16.0.6-15~deb12u1\nInstalled-Size: 39488\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.36), libclang-cpp16 (>= 1:16.0.6), libclang1-16 (>= 1:16.0.2-1~), libgcc-s1 (>= 3.3), libllvm16, libstdc++6 (>= 11), libtinfo6 (>= 6), libxml2 (>= 2.7.4), libz3-4 (>= 4.8.12), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4), clang-16 (= 1:16.0.6-15~deb12u1), python3\nDescription: clang-based tools for C/C++ developments\nHomepage: https://www.llvm.org/\nDescription-md5: da24a5a87f39211c1ff10f03f06e0a3c\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-16/clang-tools-16_16.0.6-15~deb12u1_amd64.deb\nSize: 7759708\nMD5sum: de739d3ec213704c0aef71a564612ac8\nSHA256: ac67fac77ffa04bee6691df0ce96ffcc6c7c8b0b942ba7af39d881345e6212f5"
+}

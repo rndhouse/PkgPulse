@@ -1,0 +1,8 @@
+{
+  "package_id": "pypy3@7.3.11+dfsg-2+deb12u3",
+  "homepage": "https://www.pypy.org/",
+  "maintainer": "Stefano Rivera <stefanor@debian.org>",
+  "original_maintainer": null,
+  "sha256": "21847932176d570d5b012e10fb807cf0f95ff851c525d9397afbda5a72a13650",
+  "raw_entry": "Package: pypy3\nVersion: 7.3.11+dfsg-2+deb12u3\nInstalled-Size: 58751\nMaintainer: Stefano Rivera <stefanor@debian.org>\nArchitecture: amd64\nPre-Depends: pypy3-lib (= 7.3.11+dfsg-2+deb12u3), libbz2-1.0, libc6 (>= 2.35), libexpat1 (>= 2.0.1), libffi8 (>= 3.4), libgcc-s1 (>= 4.2), libgdbm6 (>= 1.16), liblzma5 (>= 5.1.1alpha+20120614), libncursesw6 (>= 6), libsqlite3-0 (>= 3.7.15), libssl3 (>= 3.0.0), libtinfo6 (>= 6), zlib1g (>= 1:1.2.0)\nSuggests: pypy3-doc, pypy3-tk (= 7.3.11+dfsg-2+deb12u3)\nBreaks: pypy3-dev (<< 7.3.11+dfsg-2+deb12u3), python3-virtualenv (<< 20.13.0+ds-2~)\nDescription: fast alternative implementation of Python 3.x - PyPy interpreter\nHomepage: https://www.pypy.org/\nDescription-md5: bcca4016544277bbfb1d0363fb139efb\nTag: uitoolkit::ncurses\nSection: python\nPriority: optional\nFilename: pool/main/p/pypy3/pypy3_7.3.11+dfsg-2+deb12u3_amd64.deb\nSize: 9911152\nMD5sum: 5bdbdedaf70b123bc8822c5def01b5f8\nSHA256: 21847932176d570d5b012e10fb807cf0f95ff851c525d9397afbda5a72a13650"
+}

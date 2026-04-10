@@ -1,0 +1,8 @@
+{
+  "package_id": "lomiri-app-launch-tools@0.1.6-1",
+  "homepage": "http://gitlab.com/ubports/development/core/lomiri-app-launch",
+  "maintainer": "Debian UBports Team <team+ubports@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2de0010661a96fe62823b5feff103f808a047430dc2a60ca9eb14e2106efc3ef",
+  "raw_entry": "Package: lomiri-app-launch-tools\nSource: lomiri-app-launch\nVersion: 0.1.6-1\nInstalled-Size: 408\nMaintainer: Debian UBports Team <team+ubports@tracker.debian.org>\nArchitecture: amd64\nReplaces: ubuntu-app-launch-tools, upstart-app-launch-tools\nProvides: ubuntu-app-launch-tools, upstart-app-launch-tools\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.26.0), liblomiri-app-launch0 (>= 0.0.90), libstdc++6 (>= 11), libzeitgeist-2.0-0 (>= 0.9.9), lomiri-app-launch (= 0.1.6-1)\nDescription: Tools for working wtih launched applications\nHomepage: http://gitlab.com/ubports/development/core/lomiri-app-launch\nDescription-md5: 9f382a0072435acd76aeb07d6b8d0b0e\nSection: gnome\nPriority: optional\nFilename: pool/main/l/lomiri-app-launch/lomiri-app-launch-tools_0.1.6-1_amd64.deb\nSize: 114344\nMD5sum: 23e42dfbd59da5a1221ce5efdbbb7b92\nSHA256: 2de0010661a96fe62823b5feff103f808a047430dc2a60ca9eb14e2106efc3ef"
+}

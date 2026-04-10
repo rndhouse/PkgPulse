@@ -1,0 +1,8 @@
+{
+  "package_id": "plymouth-themes@22.02.122-3",
+  "homepage": "https://www.freedesktop.org/wiki/Software/Plymouth",
+  "maintainer": "Laurent Bigonville <bigon@debian.org>",
+  "original_maintainer": null,
+  "sha256": "cd1352289395b06a3514716fb44725afbc12d28708ee3ce5781f4cb382c7bf88",
+  "raw_entry": "Package: plymouth-themes\nSource: plymouth\nVersion: 22.02.122-3\nInstalled-Size: 1022\nMaintainer: Laurent Bigonville <bigon@debian.org>\nArchitecture: amd64\nReplaces: plymouth-drm (<< 0.9.0-6~), plymouth-themes-all, plymouth-themes-fade-in, plymouth-themes-glow, plymouth-themes-script, plymouth-themes-solar, plymouth-themes-spinfinity, plymouth-themes-spinner\nProvides: plymouth-theme, plymouth-themes-all, plymouth-themes-fade-in, plymouth-themes-glow, plymouth-themes-script, plymouth-themes-solar, plymouth-themes-spinfinity, plymouth-themes-spinner\nDepends: fontconfig, fontconfig-config, fonts-cantarell, fonts-dejavu-core, plymouth (= 22.02.122-3), plymouth-label (= 22.02.122-3), libc6 (>= 2.29), libplymouth5 (>= 0.9.5)\nConflicts: plymouth-themes-all, plymouth-themes-fade-in, plymouth-themes-glow, plymouth-themes-script, plymouth-themes-solar, plymouth-themes-spinfinity, plymouth-themes-spinner\nBreaks: libfontconfig1 (<< 2.13.0-5~), plymouth-drm (<< 0.9.0-6~)\nDescription: boot animation, logger and I/O multiplexer - themes\nHomepage: https://www.freedesktop.org/wiki/Software/Plymouth\nDescription-md5: a82ebfe71db843f20f9eb0546c2b1832\nSection: misc\nPriority: optional\nFilename: pool/main/p/plymouth/plymouth-themes_22.02.122-3_amd64.deb\nSize: 762848\nMD5sum: 8cd2b195e445945512859caf8cc37996\nSHA256: cd1352289395b06a3514716fb44725afbc12d28708ee3ce5781f4cb382c7bf88"
+}

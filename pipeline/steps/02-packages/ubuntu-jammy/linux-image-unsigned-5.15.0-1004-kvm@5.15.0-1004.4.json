@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-unsigned-5.15.0-1004-kvm@5.15.0-1004.4",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "2caf4c06c1b4f3f982f2df5be04468cf7b1aba97853386602dc76d7161ab7631",
+  "raw_entry": "Package: linux-image-unsigned-5.15.0-1004-kvm\nArchitecture: amd64\nVersion: 5.15.0-1004.4\nPriority: optional\nSection: kernel\nSource: linux-kvm\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 6670\nProvides: fuse-module, linux-image, spl-dkms, spl-modules, zfs-dkms, zfs-modules\nDepends: kmod, linux-base (>= 4.5ubuntu1~16.04.1), linux-modules-5.15.0-1004-kvm\nRecommends: grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo, initramfs-tools | linux-initramfs-tool\nSuggests: fdutils, linux-kvm-doc-5.15.0 | linux-kvm-source-5.15.0, linux-kvm-tools, linux-headers-5.15.0-1004-kvm\nConflicts: linux-image-5.15.0-1004-kvm\nFilename: pool/main/l/linux-kvm/linux-image-unsigned-5.15.0-1004-kvm_5.15.0-1004.4_amd64.deb\nSize: 6645952\nMD5sum: 81d24fffcc52d5c637c407d8926c7c30\nSHA1: 30004403874efa3b9a2f20ffefccc2abfd120eb5\nSHA256: 2caf4c06c1b4f3f982f2df5be04468cf7b1aba97853386602dc76d7161ab7631\nSHA512: da4e8ef0ff29f00344891250a9cdab26449ca59b120e89d0576d64d6176bbb9a46b28427a0a793291058fe6d55c9987638f2a9bcf64390531a134270169d0c40\nDescription: Linux kernel image for version 5.15.0 on 64 bit x86 SMP\nDescription-md5: 0f874c406aa1f9a7ba5f90cca441b3d7"
+}

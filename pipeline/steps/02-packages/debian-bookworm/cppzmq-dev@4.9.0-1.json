@@ -1,0 +1,8 @@
+{
+  "package_id": "cppzmq-dev@4.9.0-1",
+  "homepage": "https://github.com/zeromq/cppzmq",
+  "maintainer": "Stephan Lachnit <stephanlachnit@debian.org>",
+  "original_maintainer": null,
+  "sha256": "516ce0166616c68670c7d0c148de6f29ee8feb0edb6cc79b78e23b3e11af7ba3",
+  "raw_entry": "Package: cppzmq-dev\nSource: cppzmq\nVersion: 4.9.0-1\nInstalled-Size: 136\nMaintainer: Stephan Lachnit <stephanlachnit@debian.org>\nArchitecture: amd64\nReplaces: libzmq3-dev (<< 4.3.4-3)\nDepends: libzmq3-dev\nBreaks: libzmq3-dev (<< 4.3.4-3)\nDescription: C++ bindings for libzmq (headers)\nMulti-Arch: same\nHomepage: https://github.com/zeromq/cppzmq\nDescription-md5: a9b23120f415ee74272de2b684306948\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/cppzmq/cppzmq-dev_4.9.0-1_amd64.deb\nSize: 25016\nMD5sum: 67508670c62e54a7beb25dd1a76dbce7\nSHA256: 516ce0166616c68670c7d0c148de6f29ee8feb0edb6cc79b78e23b3e11af7ba3"
+}

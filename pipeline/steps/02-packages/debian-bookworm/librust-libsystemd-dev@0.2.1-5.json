@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-libsystemd-dev@0.2.1-5",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "14d690daf8fe278a3583c8f5276b98668a7e2839ac7d60511121f945f70b906b",
+  "raw_entry": "Package: librust-libsystemd-dev\nSource: rust-libsystemd\nVersion: 0.2.1-5\nInstalled-Size: 79\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-libsystemd+default-dev (= 0.2.1-5), librust-libsystemd-0+default-dev (= 0.2.1-5), librust-libsystemd-0-dev (= 0.2.1-5), librust-libsystemd-0.2+default-dev (= 0.2.1-5), librust-libsystemd-0.2-dev (= 0.2.1-5), librust-libsystemd-0.2.1+default-dev (= 0.2.1-5), librust-libsystemd-0.2.1-dev (= 0.2.1-5)\nDepends: librust-error-chain-0.12-dev (>= 0.12.1-~~), librust-hmac-0.12+default-dev, librust-libc-0.2+default-dev, librust-nix+default-dev (>= 0.17-~~), librust-serde-1+default-dev, librust-serde-1+derive-dev, librust-sha2-0.10+default-dev, librust-uuid-1+default-dev, librust-uuid-1+serde-dev\nDescription: Pure-Rust client library to interact with systemd - Rust source code\nMulti-Arch: same\nDescription-md5: 2ae9829134c9441cfbfadd5f766b80b8\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-libsystemd/librust-libsystemd-dev_0.2.1-5_amd64.deb\nSize: 18016\nMD5sum: bdddc50539639171653437460bf6047b\nSHA256: 14d690daf8fe278a3583c8f5276b98668a7e2839ac7d60511121f945f70b906b"
+}

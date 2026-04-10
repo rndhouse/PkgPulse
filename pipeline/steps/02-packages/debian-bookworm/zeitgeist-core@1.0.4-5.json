@@ -1,0 +1,8 @@
+{
+  "package_id": "zeitgeist-core@1.0.4-5",
+  "homepage": "https://zeitgeist.freedesktop.org/",
+  "maintainer": "Debian semweb Team <team+semweb@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5fc82f43ba3667fa504e682edcd041c353abbb0caa42f86d1dacf688005ce232",
+  "raw_entry": "Package: zeitgeist-core\nSource: zeitgeist\nVersion: 1.0.4-5\nInstalled-Size: 462\nMaintainer: Debian semweb Team <team+semweb@tracker.debian.org>\nArchitecture: amd64\nProvides: zeitgeist-extension-fts\nDepends: libc6 (>= 2.34), libdee-1.0-4 (>= 1.0.2), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.43.92), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 11), libxapian30 (>= 1.4.19~), libzeitgeist-2.0-0 (>= 0.9.14)\nSuggests: zeitgeist-datahub\nDescription: event logging framework - engine\nHomepage: https://zeitgeist.freedesktop.org/\nDescription-md5: 8f2f1e7104782b9d9620d50af428a1d3\nTag: field::statistics, implemented-in::python, interface::daemon,\n role::program, use::analysing, use::monitor\nSection: utils\nPriority: optional\nFilename: pool/main/z/zeitgeist/zeitgeist-core_1.0.4-5_amd64.deb\nSize: 143420\nMD5sum: ccea0e7b0eb246213579bd94e1a2d975\nSHA256: 5fc82f43ba3667fa504e682edcd041c353abbb0caa42f86d1dacf688005ce232"
+}

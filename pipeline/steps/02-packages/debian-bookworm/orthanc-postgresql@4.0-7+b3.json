@@ -1,0 +1,8 @@
+{
+  "package_id": "orthanc-postgresql@4.0-7+b3",
+  "homepage": "https://www.orthanc-server.com/static.php?page=postgresql",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8ea78b08faa6b7713a0c2910985677e756cecdcd9cf18483f3186a23beca6670",
+  "raw_entry": "Package: orthanc-postgresql\nSource: orthanc-postgresql (4.0-7)\nVersion: 4.0-7+b3\nInstalled-Size: 2020\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libboost-filesystem1.74.0 (>= 1.74.0+ds1), libboost-iostreams1.74.0 (>= 1.74.0+ds1), libboost-locale1.74.0 (>= 1.74.0+ds1), libboost-regex1.74.0-icu72, libboost-thread1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libjsoncpp25 (>= 1.9.5), libpq5, libpugixml1v5 (>= 1.4), libstdc++6 (>= 11), libuuid1 (>= 2.16), orthanc (>= 1.9.7+dfsg-6)\nSuggests: postgresql\nDescription: Plugins to use PostgreSQL as a database back-end to Orthanc\nHomepage: https://www.orthanc-server.com/static.php?page=postgresql\nBuilt-Using: orthanc (= 1.10.1+dfsg-2+deb12u1)\nDescription-md5: ffb04dd3ae0f999becaa7a8e08151999\nSection: science\nPriority: optional\nFilename: pool/main/o/orthanc-postgresql/orthanc-postgresql_4.0-7+b3_amd64.deb\nSize: 418332\nMD5sum: 99481cc4128feab527c00fc33582d8da\nSHA256: 8ea78b08faa6b7713a0c2910985677e756cecdcd9cf18483f3186a23beca6670"
+}

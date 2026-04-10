@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-compress-isal23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/compressdevs/isal.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9db6cbc4f024b3df77c45c2c08177323ba0b9605178c597f93c7ba8c8f50dc16",
+  "raw_entry": "Package: librte-compress-isal23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 64\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libisal2 (>= 2.19.0), libnuma1 (>= 2.0.11), librte-bus-vdev23 (>= 22.11), librte-compressdev23 (>= 19.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-ring23 (>= 22.11), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-compress-isal runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/compressdevs/isal.html\nDescription-md5: 5629f580d2300815285928611051bd26\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-compress-isal23_22.11.11-0+deb12u1_amd64.deb\nSize: 21776\nMD5sum: eae1680740efbcd8b123fb569d87d8ee\nSHA256: 9db6cbc4f024b3df77c45c2c08177323ba0b9605178c597f93c7ba8c8f50dc16"
+}

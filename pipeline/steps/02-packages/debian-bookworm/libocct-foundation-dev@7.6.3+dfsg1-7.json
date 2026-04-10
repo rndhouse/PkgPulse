@@ -1,0 +1,8 @@
+{
+  "package_id": "libocct-foundation-dev@7.6.3+dfsg1-7",
+  "homepage": "https://www.opencascade.com/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b561e87afcf2ad816fa3f63b7d05d8f4655277b7dbae6cee6be18c8766e3c5ea",
+  "raw_entry": "Package: libocct-foundation-dev\nSource: opencascade\nVersion: 7.6.3+dfsg1-7\nInstalled-Size: 3886\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: liboce-foundation-dev, occt-misc (<< 7.6.3+dfsg1-4~)\nDepends: libocct-foundation-7.6 (<< 7.6.3+dfsg1-7+1~), libocct-foundation-7.6 (>= 7.6.3+dfsg1-7)\nConflicts: liboce-foundation-dev\nBreaks: occt-misc (<< 7.6.3+dfsg1-4~)\nDescription: Open CASCADE Technology module underlying all other OCCT classes - dev files\nMulti-Arch: same\nHomepage: https://www.opencascade.com/\nDescription-md5: 19348aa8a760adbfdcf466d79693168e\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/o/opencascade/libocct-foundation-dev_7.6.3+dfsg1-7_amd64.deb\nSize: 424556\nMD5sum: 5fa1249417cabde3bc5bffd857fac737\nSHA256: b561e87afcf2ad816fa3f63b7d05d8f4655277b7dbae6cee6be18c8766e3c5ea"
+}

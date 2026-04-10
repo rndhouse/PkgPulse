@@ -1,0 +1,8 @@
+{
+  "package_id": "libctf-nobfd0@2.40-2",
+  "homepage": "https://www.gnu.org/software/binutils/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ef1dfcf22de41ea90ebd3d505447ccccd999e96b85aa777a1d7d981dc3b347aa",
+  "raw_entry": "Package: libctf-nobfd0\nSource: binutils\nVersion: 2.40-2\nInstalled-Size: 301\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: libbinutils (<< 2.33.50.20191128-1~)\nDepends: libc6 (>= 2.14), zlib1g (>= 1:1.2.0)\nBreaks: libbinutils (<< 2.33.50.20191128-1~)\nDescription: Compact C Type Format library (runtime, no BFD dependency)\nMulti-Arch: same\nHomepage: https://www.gnu.org/software/binutils/\nDescription-md5: d6c110768780803ec3b63b3cfd3fefa3\nSection: devel\nPriority: optional\nFilename: pool/main/b/binutils/libctf-nobfd0_2.40-2_amd64.deb\nSize: 153384\nMD5sum: f715612e2834bc8912d458db4d7f709d\nSHA256: ef1dfcf22de41ea90ebd3d505447ccccd999e96b85aa777a1d7d981dc3b347aa"
+}

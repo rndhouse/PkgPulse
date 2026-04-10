@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-trezor@0.12.4-2",
+  "homepage": "https://github.com/trezor/trezor-firmware",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cc904cf84877e5a2b5fc9aadb84a45da1fb32073a7329f86ca817d2ce714117b",
+  "raw_entry": "Package: python3-trezor\nSource: python-trezor\nVersion: 0.12.4-2\nInstalled-Size: 811\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nDepends: python3-attr, python3-click (<< 9), python3-click (>= 7), python3-construct (>= 2.9), python3-ecdsa (>= 0.9), python3-mnemonic (>= 0.17), python3-pkg-resources, python3-requests (>= 2.4.0), python3-typing-extensions, python3-usb1, python3:any\nRecommends: python3-hid, python3-pil\nBreaks: electrum (<< 3.1.0)\nDescription: library for communicating with TREZOR Bitcoin HW wallet (Python 3)\nHomepage: https://github.com/trezor/trezor-firmware\nDescription-md5: 1a785622d9ee74ba5d55be8c38d7e5ae\nSection: python\nPriority: optional\nFilename: pool/main/p/python-trezor/python3-trezor_0.12.4-2_all.deb\nSize: 117072\nMD5sum: 895dd0bcbd4969248c9d098e7fbfc0fc\nSHA256: cc904cf84877e5a2b5fc9aadb84a45da1fb32073a7329f86ca817d2ce714117b"
+}

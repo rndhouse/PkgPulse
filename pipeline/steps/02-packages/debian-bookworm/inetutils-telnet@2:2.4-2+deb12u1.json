@@ -1,0 +1,8 @@
+{
+  "package_id": "inetutils-telnet@2:2.4-2+deb12u1",
+  "homepage": "https://www.gnu.org/software/inetutils/",
+  "maintainer": "Guillem Jover <guillem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "12f398eea3ffa91177eb87792a1534686fdd6e751afbe5e389983918254dbe59",
+  "raw_entry": "Package: inetutils-telnet\nSource: inetutils\nVersion: 2:2.4-2+deb12u1\nInstalled-Size: 256\nMaintainer: Guillem Jover <guillem@debian.org>\nArchitecture: amd64\nProvides: telnet, telnet-client\nDepends: libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libk5crypto3 (>= 1.6.dfsg.2), libkrb5-3 (>= 1.13~alpha1+dfsg), libtinfo6 (>= 6), netbase\nDescription: telnet client\nHomepage: https://www.gnu.org/software/inetutils/\nDescription-md5: de2a7d2137605fd09358cbc6744a484d\nTag: implemented-in::c, interface::text-mode, network::client,\n protocol::telnet, role::program, suite::gnu, uitoolkit::ncurses,\n use::login\nSection: net\nPriority: standard\nFilename: pool/main/i/inetutils/inetutils-telnet_2.4-2+deb12u1_amd64.deb\nSize: 119912\nMD5sum: c0c79f7974ded0b3f17d117918ec8e24\nSHA256: 12f398eea3ffa91177eb87792a1534686fdd6e751afbe5e389983918254dbe59"
+}

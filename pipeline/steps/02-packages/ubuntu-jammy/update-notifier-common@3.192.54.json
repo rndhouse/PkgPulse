@@ -1,0 +1,8 @@
+{
+  "package_id": "update-notifier-common@3.192.54",
+  "homepage": null,
+  "maintainer": "Michael Vogt <michael.vogt@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "eb483d8334f949daf6e471a39452b4897d7086d763c8e01a951832e5d22820ca",
+  "raw_entry": "Package: update-notifier-common\nArchitecture: all\nVersion: 3.192.54\nPriority: optional\nSection: gnome\nSource: update-notifier\nOrigin: Ubuntu\nMaintainer: Michael Vogt <michael.vogt@ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1137\nPre-Depends: dpkg (>= 1.15.7.2), apt (>= 1.1~)\nDepends: python3:any, python3-apt, python3-dbus, python3-debian, python3-debconf | debconf (<< 1.5.64~), python3-distro-info, lsb-release, patch, update-manager-core (>= 1:17.04.2)\nRecommends: libpam-modules (>= 1.0.1-9ubuntu3)\nSuggests: policykit-1\nReplaces: update-notifier (<< 0.75.1)\nFilename: pool/main/u/update-notifier/update-notifier-common_3.192.54_all.deb\nSize: 138580\nMD5sum: 54ac6e56c56bd4522e1c26058f20aec1\nSHA1: d4a1cdc159e953ae9aa41a4f66b03f5fc8035fbb\nSHA256: eb483d8334f949daf6e471a39452b4897d7086d763c8e01a951832e5d22820ca\nSHA512: 22922a3ebbce7724460885644e9a0caa08831a498c9e555918c469df48cc5004fbe8e26bfb42c9ca796533ca6b73cfa812c758af1c77c7493742d5f8f1a22586\nDescription: Files shared between update-notifier and other packages\nTask: ubuntu-desktop-minimal, ubuntu-desktop, cloud-image, server, ubuntu-server-raspi, xubuntu-desktop, lubuntu-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 9e55b33c0bb042acf203440099a61649"
+}

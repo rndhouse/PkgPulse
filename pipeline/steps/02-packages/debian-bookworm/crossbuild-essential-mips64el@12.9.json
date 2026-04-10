@@ -1,0 +1,8 @@
+{
+  "package_id": "crossbuild-essential-mips64el@12.9",
+  "homepage": null,
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "58dd54524d2a3a2062f469c780cd77ce7d7a751ab100f19cb523cf7cb0bfd724",
+  "raw_entry": "Package: crossbuild-essential-mips64el\nSource: build-essential-mipsen\nVersion: 12.9\nInstalled-Size: 15\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: all\nDepends: gcc-mips64el-linux-gnuabi64 (>= 4:10.2) | gcc:mips64el, g++-mips64el-linux-gnuabi64 (>= 4:10.2) | g++:mips64el, dpkg-cross\nDescription: Informational list of cross-build-essential packages\nDescription-md5: 9b2629bcd07961cfcb27934f1371078a\nSection: devel\nPriority: optional\nFilename: pool/main/b/build-essential-mipsen/crossbuild-essential-mips64el_12.9_all.deb\nSize: 6740\nMD5sum: 7cd3e0b73afa241697dd182a1a8be1b0\nSHA256: 58dd54524d2a3a2062f469c780cd77ce7d7a751ab100f19cb523cf7cb0bfd724"
+}

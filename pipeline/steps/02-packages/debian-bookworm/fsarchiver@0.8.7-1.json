@@ -1,0 +1,8 @@
+{
+  "package_id": "fsarchiver@0.8.7-1",
+  "homepage": "https://www.fsarchiver.org/",
+  "maintainer": "Michael Biebl <biebl@debian.org>",
+  "original_maintainer": null,
+  "sha256": "cbb1cba4a035beedc0f87ae4b977fc01d961427bb20b020a263566859a0b95e6",
+  "raw_entry": "Package: fsarchiver\nVersion: 0.8.7-1\nInstalled-Size: 278\nMaintainer: Michael Biebl <biebl@debian.org>\nArchitecture: amd64\nDepends: libblkid1 (>= 2.16), libbz2-1.0, libc6 (>= 2.34), libext2fs2 (>= 1.37), libgcrypt20 (>= 1.10.0), liblz4-1 (>= 0.0~r130), liblzma5 (>= 5.1.1alpha+20120614), liblzo2-2 (>= 2.02), libuuid1 (>= 2.16), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nRecommends: e2fsprogs\nSuggests: xfsprogs, reiserfsprogs, reiser4progs, jfsutils, ntfsprogs, ntfs-3g, btrfs-progs\nDescription: file system archiver\nHomepage: https://www.fsarchiver.org/\nDescription-md5: 3da05c8c86b885254877d63de800fc49\nTag: admin::backup, admin::recovery, implemented-in::c,\n interface::commandline, role::program, scope::utility, use::storing,\n works-with::archive\nSection: admin\nPriority: optional\nFilename: pool/main/f/fsarchiver/fsarchiver_0.8.7-1_amd64.deb\nSize: 104900\nMD5sum: 391c843a988bffdf0ee41216dddac934\nSHA256: cbb1cba4a035beedc0f87ae4b977fc01d961427bb20b020a263566859a0b95e6"
+}

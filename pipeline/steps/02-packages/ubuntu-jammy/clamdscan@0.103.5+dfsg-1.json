@@ -1,0 +1,8 @@
+{
+  "package_id": "clamdscan@0.103.5+dfsg-1",
+  "homepage": "https://www.clamav.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "ClamAV Team <pkg-clamav-devel@lists.alioth.debian.org>",
+  "sha256": "43256ee83de9f1ae13266d85cdd1bf34db8c1a1697e806866d0d299a399ebed0",
+  "raw_entry": "Package: clamdscan\nArchitecture: amd64\nVersion: 0.103.5+dfsg-1\nPriority: optional\nSection: utils\nSource: clamav\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: ClamAV Team <pkg-clamav-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 240\nDepends: clamav-base (= 0.103.5+dfsg-1), libc6 (>= 2.34), libclamav9 (>= 0.103.5)\nSuggests: clamav-daemon, clamav-docs\nFilename: pool/main/c/clamav/clamdscan_0.103.5+dfsg-1_amd64.deb\nSize: 51228\nMD5sum: b3e5728e7838a346594f4df294125368\nSHA1: 6c5d87b7d863d0161a04247b2b8169b10f8dae29\nSHA256: 43256ee83de9f1ae13266d85cdd1bf34db8c1a1697e806866d0d299a399ebed0\nSHA512: 0f17c16a070dc496d2909b145dcaad38226537477ed6a8fc52495da35e72f05fd5f307b7e421434dbc658d69eefd35a6720c2fb45600f2fd843f9c984b04babe\nHomepage: https://www.clamav.net/\nDescription: anti-virus utility for Unix - scanner client\nDescription-md5: ad077e4c74b9870b6e7bb55aef11c547"
+}

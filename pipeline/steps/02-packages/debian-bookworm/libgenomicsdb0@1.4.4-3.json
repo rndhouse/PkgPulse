@@ -1,0 +1,8 @@
+{
+  "package_id": "libgenomicsdb0@1.4.4-3",
+  "homepage": "https://www.genomicsdb.org/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "eb837c47973c85800f90104c98a73d5958f109abbdc1bd80cdb3847a16397ff4",
+  "raw_entry": "Package: libgenomicsdb0\nSource: genomicsdb\nVersion: 1.4.4-3\nInstalled-Size: 5546\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbz2-1.0, libc6 (>= 2.34), libcurl4 (>= 7.18.0), libfmt9 (>= 9.1.0+ds1), libgcc-s1 (>= 3.0), libgomp1 (>= 4.9), liblzma5 (>= 5.1.1alpha+20120614), libmuparserx4.0.11 (>= 4.0.11), libprotobuf32 (>= 3.21.12), libssl3 (>= 3.0.0), libstdc++6 (>= 11), libuuid1 (>= 2.16), zlib1g (>= 1:1.1.4), openmpi-bin\nDescription: sparse array storage library for genomics (shared libraries)\nHomepage: https://www.genomicsdb.org/\nDescription-md5: 3ced7447ea57b348eac80bcb80ec84b4\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/genomicsdb/libgenomicsdb0_1.4.4-3_amd64.deb\nSize: 1526844\nMD5sum: 94eac284a75a673770bf45d235ce94f0\nSHA256: eb837c47973c85800f90104c98a73d5958f109abbdc1bd80cdb3847a16397ff4"
+}

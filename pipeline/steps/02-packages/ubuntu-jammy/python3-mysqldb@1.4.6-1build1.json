@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-mysqldb@1.4.6-1build1",
+  "homepage": "https://github.com/PyMySQL/mysqlclient",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "sha256": "09437febaee894b9eda11396902a87956bc65b1d4b585d630439f7cbc2b58985",
+  "raw_entry": "Package: python3-mysqldb\nArchitecture: amd64\nVersion: 1.4.6-1build1\nPriority: optional\nSection: python\nSource: python-mysqldb\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Python Team <team+python@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 177\nProvides: python3.10-mysqldb\nDepends: python3 (<< 3.11), python3 (>= 3.10~), python3:any, libc6 (>= 2.4), libmysqlclient21 (>= 8.0.11)\nSuggests: default-mysql-server | virtual-mysql-server\nFilename: pool/main/p/python-mysqldb/python3-mysqldb_1.4.6-1build1_amd64.deb\nSize: 48794\nMD5sum: 28f426498ab0939e7f125eebd793a59c\nSHA1: 6ba7fb1233de040a402e516d28e26564f8057a52\nSHA256: 09437febaee894b9eda11396902a87956bc65b1d4b585d630439f7cbc2b58985\nSHA512: be66724f7cfb66877c0996c3adb33caf1bedc34aa896d2f529f10669095637875eee68fc30918be4e0cfb92a97c34fbb7360740af8ccdfb7b98c8e26cc2c2bd5\nHomepage: https://github.com/PyMySQL/mysqlclient\nDescription: Python interface to MySQL\nDescription-md5: ef94561a9d5a0ef91971efb133cb764a"
+}

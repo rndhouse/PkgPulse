@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-rcu22@21.11-1build1",
+  "homepage": "https://doc.dpdk.org/guides/prog_guide/rcu_lib.html",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "sha256": "45f015a6b19a8c37ae1e1df1a51ce8493744679ee791943276199595a16b03af",
+  "raw_entry": "Package: librte-rcu22\nArchitecture: amd64\nVersion: 21.11-1build1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: dpdk\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal22 (>= 21.11), librte-kvargs22 (>= 18.08), librte-ring22 (>= 21.11), librte-telemetry22 (>= 21.08)\nConflicts: libdpdk0\nFilename: pool/main/d/dpdk/librte-rcu22_21.11-1build1_amd64.deb\nSize: 10596\nMD5sum: 694b59c0eff512c625575494b8f62da2\nSHA1: 3ecdb5bb3040aa9f8de19d35ef01e9cd052f58c6\nSHA256: 45f015a6b19a8c37ae1e1df1a51ce8493744679ee791943276199595a16b03af\nSHA512: 7ba24de327e89c97ca7fa7c511ab7eb7c80d8e0069070226f107979bd9aa6059ce6feda3baf00aef85321c55569a7b9b3e14980788774cd11d773b65cec084ee\nHomepage: https://doc.dpdk.org/guides/prog_guide/rcu_lib.html\nDescription: Data Plane Development Kit (librte-rcu runtime library)\nDescription-md5: 3db84474179611d4b5f51739e9f0c8f0"
+}

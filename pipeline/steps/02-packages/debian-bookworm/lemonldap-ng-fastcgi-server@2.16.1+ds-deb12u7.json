@@ -1,0 +1,8 @@
+{
+  "package_id": "lemonldap-ng-fastcgi-server@2.16.1+ds-deb12u7",
+  "homepage": "https://lemonldap-ng.org/",
+  "maintainer": "Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "abd8df2c8295e55a3c3fe9b4f37fa7f0eb08f3660d702a69b1d126e910aeb78a",
+  "raw_entry": "Package: lemonldap-ng-fastcgi-server\nSource: lemonldap-ng\nVersion: 2.16.1+ds-deb12u7\nInstalled-Size: 166\nMaintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: perl:any, lsb-base, libfcgi-perl, libfcgi-procmanager-perl, liblemonldap-ng-handler-perl (= 2.16.1+ds-deb12u7), libplack-perl\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: libhttp-parser-xs-perl, libnginx-mod-http-lua, nginx-extras | nginx\nDescription: Lemonldap::NG FastCGI server\nHomepage: https://lemonldap-ng.org/\nDescription-md5: bc2de4a4fd7d43a3eb12419c5cb1273f\nSection: web\nPriority: optional\nFilename: pool/main/l/lemonldap-ng/lemonldap-ng-fastcgi-server_2.16.1+ds-deb12u7_all.deb\nSize: 82540\nMD5sum: 51fbd5d72ac95bb63a0b1025e332cc7b\nSHA256: abd8df2c8295e55a3c3fe9b4f37fa7f0eb08f3660d702a69b1d126e910aeb78a"
+}

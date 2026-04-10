@@ -1,0 +1,8 @@
+{
+  "package_id": "gnumed-server@22.19-1",
+  "homepage": "https://www.gnumed.de",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "91f8060fc617b5f3ba19d35469839c8fa42babaa59a0ac608d3437c9dcbbe114",
+  "raw_entry": "Package: gnumed-server\nVersion: 22.19-1\nInstalled-Size: 40913\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nDepends: python3:any, postgresql, postgresql-client, debconf, bsd-mailx | mail-reader, openssl, bzip2, cron | anacron, sudo, gnupg, rsync, python3-psycopg2\nRecommends: barman\nSuggests: postgresql-contrib, postgresql-plr, bacula-console, postgresql-filedump, orthanc-postgresql | orthanc, orthanc-webviewer\nDescription: medical practice management - server\nHomepage: https://www.gnumed.de\nDescription-md5: 6b105eb03a84d12565345f40d5335620\nTag: field::medicine, network::server, role::program, use::organizing\nSection: misc\nPriority: optional\nFilename: pool/main/g/gnumed-server/gnumed-server_22.19-1_all.deb\nSize: 13303500\nMD5sum: 8d21d961413180333709156784e3dd2a\nSHA256: 91f8060fc617b5f3ba19d35469839c8fa42babaa59a0ac608d3437c9dcbbe114"
+}

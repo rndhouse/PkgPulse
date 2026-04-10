@@ -1,0 +1,8 @@
+{
+  "package_id": "ssh-agent-filter@0.5.2-1+b4",
+  "homepage": "https://git.tiwe.de/ssh-agent-filter.git",
+  "maintainer": "Timo Weingärtner <timo@tiwe.de>",
+  "original_maintainer": null,
+  "sha256": "99672fd274f369b2e6302e5100515b5d165521ec42b4901503febc0e7abfdd33",
+  "raw_entry": "Package: ssh-agent-filter\nSource: ssh-agent-filter (0.5.2-1)\nVersion: 0.5.2-1+b4\nInstalled-Size: 217\nMaintainer: Timo Weingärtner <timo@tiwe.de>\nArchitecture: amd64\nDepends: openssh-client, libboost-filesystem1.74.0 (>= 1.74.0), libboost-iostreams1.74.0 (>= 1.74.0), libboost-program-options1.74.0 (>= 1.74.0), libc6 (>= 2.28), libgcc-s1 (>= 3.0), libnettle8 (>= 3.4), libstdc++6 (>= 6)\nRecommends: ssh-askpass, whiptail | dialog, zenity\nDescription: filtering proxy for ssh-agent\nMulti-Arch: foreign\nHomepage: https://git.tiwe.de/ssh-agent-filter.git\nDescription-md5: b7368babd76b3e8e6a52a18038158f70\nTag: implemented-in::c++, implemented-in::shell, interface::commandline,\n role::program, scope::utility, security::authentication,\n use::filtering, use::proxying\nSection: net\nPriority: optional\nFilename: pool/main/s/ssh-agent-filter/ssh-agent-filter_0.5.2-1+b4_amd64.deb\nSize: 68876\nMD5sum: df348fbadf84be6f18e34e79e12e4498\nSHA256: 99672fd274f369b2e6302e5100515b5d165521ec42b4901503febc0e7abfdd33"
+}

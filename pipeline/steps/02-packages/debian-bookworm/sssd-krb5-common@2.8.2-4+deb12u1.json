@@ -1,0 +1,8 @@
+{
+  "package_id": "sssd-krb5-common@2.8.2-4+deb12u1",
+  "homepage": "https://github.com/SSSD/sssd",
+  "maintainer": "Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "a92adb3e000ab9a7abf847bfcbd148ee2b1ed8c4542f462b9e32ce3ba9834240",
+  "raw_entry": "Package: sssd-krb5-common\nSource: sssd\nVersion: 2.8.2-4+deb12u1\nInstalled-Size: 286\nMaintainer: Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: sssd-common (= 2.8.2-4+deb12u1), libc6 (>= 2.34), libdhash1 (>= 0.4.0), libjansson4 (>= 2.14), libkrb5-3 (>= 1.12~alpha1+dfsg), libpopt0 (>= 1.14), libsystemd0, libtalloc2 (>= 2.0.4~git20101213)\nRecommends: libsasl2-modules-gssapi-mit | libsasl2-modules-gssapi-heimdal\nDescription: System Security Services Daemon -- Kerberos helpers\nHomepage: https://github.com/SSSD/sssd\nDescription-md5: 0db76966892b1b9d99a4e13589fa35db\nSection: utils\nPriority: optional\nFilename: pool/main/s/sssd/sssd-krb5-common_2.8.2-4+deb12u1_amd64.deb\nSize: 81832\nMD5sum: 1b9903a427a9b899e2edd9a1acc93c85\nSHA256: a92adb3e000ab9a7abf847bfcbd148ee2b1ed8c4542f462b9e32ce3ba9834240"
+}

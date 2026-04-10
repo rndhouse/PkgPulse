@@ -1,0 +1,8 @@
+{
+  "package_id": "asciidoc-base@10.2.0-1",
+  "homepage": "https://asciidoc.org",
+  "maintainer": "Leon Marz <main@lmarz.org>",
+  "original_maintainer": null,
+  "sha256": "bb0d98cb5dad9d6ecd2cff0db53867accae000f53279f2849b21120584c301ba",
+  "raw_entry": "Package: asciidoc-base\nSource: asciidoc\nVersion: 10.2.0-1\nInstalled-Size: 408\nMaintainer: Leon Marz <main@lmarz.org>\nArchitecture: all\nReplaces: asciidoc (<< 8.6.9-4)\nDepends: asciidoc-common (= 10.2.0-1), docbook-xsl, libxml2-utils, xsltproc, python3:any\nRecommends: xmlto\nSuggests: asciidoc-doc, docbook-utils, source-highlight\nBreaks: asciidoc (<< 8.6.9-4)\nDescription: Minimal version of asciidoc not suitable for pdf\nMulti-Arch: foreign\nHomepage: https://asciidoc.org\nDescription-md5: 473cd9e340c8c61980b7ab4d4f96cffe\nSection: text\nPriority: optional\nFilename: pool/main/a/asciidoc/asciidoc-base_10.2.0-1_all.deb\nSize: 89496\nMD5sum: cc59e2641cbaead9ea5f8176117bca67\nSHA256: bb0d98cb5dad9d6ecd2cff0db53867accae000f53279f2849b21120584c301ba"
+}

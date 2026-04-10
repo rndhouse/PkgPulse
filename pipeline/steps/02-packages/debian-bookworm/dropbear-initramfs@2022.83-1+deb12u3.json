@@ -1,0 +1,8 @@
+{
+  "package_id": "dropbear-initramfs@2022.83-1+deb12u3",
+  "homepage": "https://matt.ucc.asn.au/dropbear/dropbear.html",
+  "maintainer": "Guilhem Moulin <guilhem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d22a58c5a8e6308706bda6e81ea6b29bfd0993679e5f60e5aca1f8ba1f16bd91",
+  "raw_entry": "Package: dropbear-initramfs\nSource: dropbear\nVersion: 2022.83-1+deb12u3\nInstalled-Size: 76\nMaintainer: Guilhem Moulin <guilhem@debian.org>\nArchitecture: all\nReplaces: dropbear (<< 2015.68-1)\nDepends: busybox | busybox-static, dropbear-bin (>= 2022.83-1+deb12u3), initramfs-tools (>= 0.94), udev\nRecommends: cryptsetup-initramfs\nBreaks: dropbear (<< 2015.68-1)\nDescription: lightweight SSH2 server and client - initramfs integration\nMulti-Arch: foreign\nHomepage: https://matt.ucc.asn.au/dropbear/dropbear.html\nDescription-md5: 5dd10490aa9e4ec06e1152daf8823742\nSection: net\nPriority: optional\nFilename: pool/main/d/dropbear/dropbear-initramfs_2022.83-1+deb12u3_all.deb\nSize: 41836\nMD5sum: 54e938b7471454686648fa7d12658a25\nSHA256: d22a58c5a8e6308706bda6e81ea6b29bfd0993679e5f60e5aca1f8ba1f16bd91"
+}

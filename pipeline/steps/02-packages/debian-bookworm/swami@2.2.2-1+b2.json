@@ -1,0 +1,8 @@
+{
+  "package_id": "swami@2.2.2-1+b2",
+  "homepage": "https://github.com/swami/swami",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "675c426c07cf1e2dec075a680dfd023faf9304c10c01a78e88a544ebcd6220eb",
+  "raw_entry": "Package: swami\nSource: swami (2.2.2-1)\nVersion: 2.2.2-1+b2\nInstalled-Size: 757\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nDepends: libswami1 (= 2.2.2-1+b2), libswamigui1 (= 2.2.2-1+b2), libc6 (>= 2.34), libfftw3-single3 (>= 3.3.5), libfluidsynth3 (>= 2.0.5), libglib2.0-0 (>= 2.37.3), libgnomecanvas2-0 (>= 2.11.1), libgtk2.0-0 (>= 2.12.0), libinstpatch-1.0-2 (>= 1.1.6~)\nRecommends: jackd\nDescription: MIDI instrument editor application\nHomepage: https://github.com/swami/swami\nDescription-md5: 2ff4793d9468d0cc249f8ff55470c547\nTag: interface::graphical, interface::x11, role::program, scope::application,\n sound::midi, uitoolkit::gtk, use::editing, works-with::audio,\n x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/s/swami/swami_2.2.2-1+b2_amd64.deb\nSize: 352332\nMD5sum: 59f332142b26560b6a828d8ed67d0d9b\nSHA256: 675c426c07cf1e2dec075a680dfd023faf9304c10c01a78e88a544ebcd6220eb"
+}

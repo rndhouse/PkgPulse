@@ -1,0 +1,8 @@
+{
+  "package_id": "xtables-addons-dkms@3.23-1",
+  "homepage": "https://inai.de/projects/xtables-addons/",
+  "maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4751d10090632338dab4c35cb419e2ad41698fd939c8c05ac5d445b307c9a7d9",
+  "raw_entry": "Package: xtables-addons-dkms\nSource: xtables-addons\nVersion: 3.23-1\nInstalled-Size: 319\nMaintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nArchitecture: all\nDepends: dkms (>= 2.1.0.0), xtables-addons-common (>= 3.23)\nRecommends: linux-headers\nDescription: Additional targets and matches for iptables [sources for DKMS]\nMulti-Arch: foreign\nHomepage: https://inai.de/projects/xtables-addons/\nDescription-md5: c776608de01b989b0616afe6f93aea35\nSection: kernel\nPriority: optional\nFilename: pool/main/x/xtables-addons/xtables-addons-dkms_3.23-1_all.deb\nSize: 62704\nMD5sum: 8dd9687394402d1c9270683ab01a0d3e\nSHA256: 4751d10090632338dab4c35cb419e2ad41698fd939c8c05ac5d445b307c9a7d9"
+}

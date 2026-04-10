@@ -1,0 +1,8 @@
+{
+  "package_id": "libnfc6@1.8.0-2",
+  "homepage": "http://www.nfc-tools.org/",
+  "maintainer": "Nobuhiro Iwamatsu <iwamatsu@debian.org>",
+  "original_maintainer": null,
+  "sha256": "66dfef3018b89468045dd19ff7ea7b35a8ce40373778d860b72d322ad9ce4937",
+  "raw_entry": "Package: libnfc6\nSource: libnfc\nVersion: 1.8.0-2\nInstalled-Size: 201\nMaintainer: Nobuhiro Iwamatsu <iwamatsu@debian.org>\nArchitecture: amd64\nReplaces: libnfc5\nDepends: libc6 (>= 2.17), libusb-0.1-4 (>= 2:0.1.12)\nBreaks: libnfc5\nDescription: Near Field Communication (NFC) library\nMulti-Arch: same\nHomepage: http://www.nfc-tools.org/\nDescription-md5: ba9b969f618f147c461db7f7275cbdda\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libn/libnfc/libnfc6_1.8.0-2_amd64.deb\nSize: 75232\nMD5sum: 83f6aef849ce418567813d6515492944\nSHA256: 66dfef3018b89468045dd19ff7ea7b35a8ce40373778d860b72d322ad9ce4937"
+}

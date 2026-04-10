@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-af-packet23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/browse/dpdk/tree/drivers/net/af_packet",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c79cfd0fd59224fce7879967c0eb8b063f5a93b0f3471eb70bc960036a751751",
+  "raw_entry": "Package: librte-net-af-packet23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 64\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 20.11), librte-bus-vdev23 (>= 22.11), librte-eal23 (>= 22.11), librte-ethdev23 (>= 20.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-pci23 (>= 22.11~rc2), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-af-packet runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/browse/dpdk/tree/drivers/net/af_packet\nDescription-md5: b84170857f1e9686e5903c4fdd8e18ed\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-af-packet23_22.11.11-0+deb12u1_amd64.deb\nSize: 21152\nMD5sum: fce7b4c0a2188c66071ed74f02a7d841\nSHA256: c79cfd0fd59224fce7879967c0eb8b063f5a93b0f3471eb70bc960036a751751"
+}

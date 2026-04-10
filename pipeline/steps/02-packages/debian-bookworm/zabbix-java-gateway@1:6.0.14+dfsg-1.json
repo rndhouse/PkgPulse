@@ -1,0 +1,8 @@
+{
+  "package_id": "zabbix-java-gateway@1:6.0.14+dfsg-1",
+  "homepage": "http://zabbix.com",
+  "maintainer": "Dmitry Smirnov <onlyjob@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8d8b7c37c2b910901cabbf5df6ad4a436ded8fd7d996b5009f144894641a0d8a",
+  "raw_entry": "Package: zabbix-java-gateway\nSource: zabbix\nVersion: 1:6.0.14+dfsg-1\nInstalled-Size: 462\nMaintainer: Dmitry Smirnov <onlyjob@debian.org>\nArchitecture: all\nDepends: default-jre-headless | java7-runtime-headless | java8-runtime-headless | java9-runtime-headless | java10-runtime-headless | java11-runtime-headless, jarwrapper (>= 0.5), libandroid-json-java, liblogback-java, libslf4j-java, adduser, lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: network monitoring solution - Java gateway\nHomepage: http://zabbix.com\nDescription-md5: 42a49756e8dbedace1379b450d6dc7f7\nSection: net\nPriority: optional\nFilename: pool/main/z/zabbix/zabbix-java-gateway_6.0.14+dfsg-1_all.deb\nSize: 421220\nMD5sum: a002c2ba258bf250872a1c9134294471\nSHA256: 8d8b7c37c2b910901cabbf5df6ad4a436ded8fd7d996b5009f144894641a0d8a"
+}

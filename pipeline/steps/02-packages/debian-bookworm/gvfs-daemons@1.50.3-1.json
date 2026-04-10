@@ -1,0 +1,8 @@
+{
+  "package_id": "gvfs-daemons@1.50.3-1",
+  "homepage": "https://wiki.gnome.org/Projects/gvfs",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cea6ed3eae44e48c56215327b789a812517e38fe4f92ba536e41596365625137",
+  "raw_entry": "Package: gvfs-daemons\nSource: gvfs\nVersion: 1.50.3-1\nInstalled-Size: 537\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: gvfs-common (= 1.50.3-1), gvfs-libs (= 1.50.3-1), lsof, udisks2, libbluray2 (>= 1:0.2.2), libc6 (>= 2.34), libglib2.0-0 (>= 2.70.0), libgudev-1.0-0 (>= 147), libsecret-1-0 (>= 0.7), libsystemd0, libudisks2-0 (>= 2.0.91)\nRecommends: dbus, gvfs\nSuggests: gvfs-backends\nDescription: userspace virtual filesystem - servers\nMulti-Arch: foreign\nHomepage: https://wiki.gnome.org/Projects/gvfs\nDescription-md5: 3ce59381bd6888364e59f20a23789369\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gvfs/gvfs-daemons_1.50.3-1_amd64.deb\nSize: 125344\nMD5sum: d6671bf70e9ccfc024256896deb34ca2\nSHA256: cea6ed3eae44e48c56215327b789a812517e38fe4f92ba536e41596365625137"
+}

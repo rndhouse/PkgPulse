@@ -1,0 +1,8 @@
+{
+  "package_id": "dh-strip-nondeterminism@1.13.1-1",
+  "homepage": "https://reproducible-builds.org/",
+  "maintainer": "Reproducible builds folks <reproducible-builds@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2ad85a7460bd4238acc50569d8e55cfb30ffa9f28925ae5352728e6a54cd5d84",
+  "raw_entry": "Package: dh-strip-nondeterminism\nSource: strip-nondeterminism\nVersion: 1.13.1-1\nInstalled-Size: 21\nMaintainer: Reproducible builds folks <reproducible-builds@lists.alioth.debian.org>\nArchitecture: all\nDepends: libdebhelper-perl, libfile-stripnondeterminism-perl (= 1.13.1-1), perl:any\nDescription: file non-deterministic information stripper — Debhelper add-on\nMulti-Arch: foreign\nHomepage: https://reproducible-builds.org/\nDescription-md5: 8d263bf649295a9e610e1397553155b8\nSection: perl\nPriority: optional\nFilename: pool/main/s/strip-nondeterminism/dh-strip-nondeterminism_1.13.1-1_all.deb\nSize: 8620\nMD5sum: 5f8cfc748e73135c2a7d4069ffc204ca\nSHA256: 2ad85a7460bd4238acc50569d8e55cfb30ffa9f28925ae5352728e6a54cd5d84"
+}

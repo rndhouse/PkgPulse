@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-mysqldb@1.4.6-2+b1",
+  "homepage": "https://github.com/PyMySQL/mysqlclient",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "91c28fc8b770bf5ab906178f2d893efbfead7aaaba938b9aa9ffaa8f251034fc",
+  "raw_entry": "Package: python3-mysqldb\nSource: python-mysqldb (1.4.6-2)\nVersion: 1.4.6-2+b1\nInstalled-Size: 172\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: amd64\nDepends: python3 (<< 3.12), python3 (>= 3.11~), python3:any, libc6 (>= 2.4), libmariadb3 (>= 3.0.0)\nSuggests: default-mysql-server | virtual-mysql-server\nDescription: Python interface to MySQL\nHomepage: https://github.com/PyMySQL/mysqlclient\nDescription-md5: ef94561a9d5a0ef91971efb133cb764a\nTag: implemented-in::python\nSection: python\nPriority: optional\nFilename: pool/main/p/python-mysqldb/python3-mysqldb_1.4.6-2+b1_amd64.deb\nSize: 49508\nMD5sum: c607d1dc678c56dc07da96e9836258ed\nSHA256: 91c28fc8b770bf5ab906178f2d893efbfead7aaaba938b9aa9ffaa8f251034fc"
+}

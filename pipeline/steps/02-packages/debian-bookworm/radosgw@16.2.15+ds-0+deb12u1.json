@@ -1,0 +1,8 @@
+{
+  "package_id": "radosgw@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e46282bb28937fe3008bfec7463d2139da9f3ca1b53ecae317b8cd0d674b9309",
+  "raw_entry": "Package: radosgw\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 39601\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: ceph-common (= 16.2.15+ds-0+deb12u1), librgw2 (= 16.2.15+ds-0+deb12u1), media-types, libboost-context1.74.0 (>= 1.74.0+ds1), libboost-filesystem1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libcurl3-gnutls (>= 7.28.0), libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.0), libgoogle-perftools4 (>= 2.10), libicu72 (>= 72.1~rc-1~), libldap-2.5-0 (>= 2.5.4), liblua5.3-0, librabbitmq4 (>= 0.10.0), librados2 (>= 16.2.15+ds), libssl3 (>= 3.0.0), libstdc++6 (>= 12)\nSuggests: logrotate\nDescription: REST gateway for RADOS distributed object store\nHomepage: http://ceph.com/\nDescription-md5: b4529fcdad48f423601d2e19b1260783\nTag: role::program\nSection: admin\nPriority: optional\nFilename: pool/main/c/ceph/radosgw_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 10896472\nMD5sum: b817cf3bf875c3ba9ec262e9c9a564ff\nSHA256: e46282bb28937fe3008bfec7463d2139da9f3ca1b53ecae317b8cd0d674b9309"
+}

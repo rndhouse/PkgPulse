@@ -1,0 +1,8 @@
+{
+  "package_id": "wireguard-tools@1.0.20210914-1+b1",
+  "homepage": "https://www.wireguard.com",
+  "maintainer": "Daniel Kahn Gillmor <dkg@fifthhorseman.net>",
+  "original_maintainer": null,
+  "sha256": "56d2d255d7a8b7cab200de84f510f61a9a6e83dde75e747fc6eeab03c0e1dd47",
+  "raw_entry": "Package: wireguard-tools\nSource: wireguard (1.0.20210914-1)\nVersion: 1.0.20210914-1+b1\nInstalled-Size: 321\nMaintainer: Daniel Kahn Gillmor <dkg@fifthhorseman.net>\nArchitecture: amd64\nDepends: libc6 (>= 2.34)\nRecommends: nftables | iptables, wireguard-modules (>= 0.0.20171001) | wireguard-dkms (>= 0.0.20191219)\nSuggests: openresolv | resolvconf\nDescription: fast, modern, secure kernel VPN tunnel (userland utilities)\nHomepage: https://www.wireguard.com\nDescription-md5: a758c2cb66a089ccfb3c6f0639ffeb3c\nSection: net\nPriority: optional\nFilename: pool/main/w/wireguard/wireguard-tools_1.0.20210914-1+b1_amd64.deb\nSize: 87584\nMD5sum: 49d6a6d47311cf40db1f77f9973248aa\nSHA256: 56d2d255d7a8b7cab200de84f510f61a9a6e83dde75e747fc6eeab03c0e1dd47"
+}

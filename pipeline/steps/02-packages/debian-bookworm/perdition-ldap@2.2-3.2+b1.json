@@ -1,0 +1,8 @@
+{
+  "package_id": "perdition-ldap@2.2-3.2+b1",
+  "homepage": "http://horms.net/projects/perdition/",
+  "maintainer": "Simon Horman <horms@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7aeab7a808dc57b577bb6b58de2a38862206a45e20fb43f2438f7142066909d2",
+  "raw_entry": "Package: perdition-ldap\nSource: perdition (2.2-3.2)\nVersion: 2.2-3.2+b1\nInstalled-Size: 68\nMaintainer: Simon Horman <horms@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libldap-2.5-0 (>= 2.5.4), libvanessa-logger0 (>= 0.0.6), perdition (= 2.2-3.2+b1)\nDescription: Library to allow perdition to access LDAP based popmaps\nHomepage: http://horms.net/projects/perdition/\nDescription-md5: 84347dcb38faf3238f989c9bd1d72126\nTag: mail::pop, protocol::ldap, protocol::pop3, protocol::ssl, role::program,\n role::shared-lib, use::proxying, works-with::db, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/p/perdition/perdition-ldap_2.2-3.2+b1_amd64.deb\nSize: 18028\nMD5sum: 760934e180991ab95d9b9dacad4417b2\nSHA256: 7aeab7a808dc57b577bb6b58de2a38862206a45e20fb43f2438f7142066909d2"
+}

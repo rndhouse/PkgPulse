@@ -1,0 +1,8 @@
+{
+  "package_id": "libssh-dev@0.9.6-2build1",
+  "homepage": "https://www.libssh.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Laurent Bigonville <bigon@debian.org>",
+  "sha256": "bd40f7620552a1a3637f2074f3c0ee6fc86558a30854e0ab750153db651198d9",
+  "raw_entry": "Package: libssh-dev\nArchitecture: amd64\nVersion: 0.9.6-2build1\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: libssh\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Laurent Bigonville <bigon@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1099\nDepends: libssh-4 (= 0.9.6-2build1), libssl-dev, zlib1g-dev\nSuggests: libssh-doc\nConflicts: libssh-gcrypt-dev\nFilename: pool/main/libs/libssh/libssh-dev_0.9.6-2build1_amd64.deb\nSize: 239952\nMD5sum: 85da55645bb77877722eb8a1dc554446\nSHA1: 9b922ee9693682d26592acb8d7cecf1819ca6f88\nSHA256: bd40f7620552a1a3637f2074f3c0ee6fc86558a30854e0ab750153db651198d9\nSHA512: c08131b8d8dfe83cdb5a1b72cfa5edec4e3488cdde796bea7bd610b74a9cf79eac1249c51402926e1c1587e907bf60efd445637a6ead177399f8bf25c70ecb80\nHomepage: https://www.libssh.org/\nDescription: tiny C SSH library - Development files (OpenSSL flavor)\nDescription-md5: 8bc2b35aa9045e1356b9f5fab5b5210e"
+}

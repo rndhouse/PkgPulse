@@ -1,0 +1,8 @@
+{
+  "package_id": "libc++-14-dev@1:14.0.6-12",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "38b7d9a8e01e43605c89153af1f481c31d653e0f761c4e53b70ed13ba48f5249",
+  "raw_entry": "Package: libc++-14-dev\nSource: llvm-toolchain-14\nVersion: 1:14.0.6-12\nInstalled-Size: 8803\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libc++-x.y-dev\nProvides: libc++-x.y-dev\nDepends: libc++1-14 (= 1:14.0.6-12), libunwind-14-dev\nConflicts: libc++-x.y-dev\nBreaks: libc++-dev (<< 44)\nDescription: LLVM C++ Standard library (development files)\nMulti-Arch: same\nHomepage: https://www.llvm.org/\nDescription-md5: 8cd44d2ae4969ab1c95a30917ddc69e7\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-14/libc++-14-dev_14.0.6-12_amd64.deb\nSize: 925904\nMD5sum: 0612db7358b8abc42e305b3a412b5710\nSHA256: 38b7d9a8e01e43605c89153af1f481c31d653e0f761c4e53b70ed13ba48f5249"
+}

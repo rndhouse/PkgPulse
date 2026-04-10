@@ -1,0 +1,8 @@
+{
+  "package_id": "jack-tools@20131226-1.1",
+  "homepage": "http://slavepianos.org/rd/?t=rju",
+  "maintainer": "Debian Multimedia Maintainers <pkg-multimedia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "36b2eb8d994e773d27b4b68045ea18497002a1b4100844f686b79fc795201994",
+  "raw_entry": "Package: jack-tools\nVersion: 20131226-1.1\nInstalled-Size: 278\nMaintainer: Debian Multimedia Maintainers <pkg-multimedia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, liblo7 (>= 0.26~repack), libncurses6 (>= 6), libsamplerate0 (>= 0.1.7), libsndfile1 (>= 1.0.20), libtinfo6 (>= 6), libx11-6, libxext6, jackd\nDescription: various JACK tools: dl, record, scope, osc, plumbing, udp, play, transport\nHomepage: http://slavepianos.org/rd/?t=rju\nDescription-md5: 0aad80b14d3c61700c2616d2a794e5c5\nTag: interface::graphical, interface::x11, network::client, role::program,\n sound::player, uitoolkit::ncurses, use::playing, works-with::audio,\n x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/j/jack-tools/jack-tools_20131226-1.1_amd64.deb\nSize: 62940\nMD5sum: 8fb3c85205c05a8ac517b135e6108bf0\nSHA256: 36b2eb8d994e773d27b4b68045ea18497002a1b4100844f686b79fc795201994"
+}

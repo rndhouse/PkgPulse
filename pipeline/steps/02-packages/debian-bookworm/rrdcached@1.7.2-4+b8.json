@@ -1,0 +1,8 @@
+{
+  "package_id": "rrdcached@1.7.2-4+b8",
+  "homepage": "https://oss.oetiker.ch/rrdtool/",
+  "maintainer": "Debian RRDtool Team <team+rrdtool@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "af0f9a751738ca72fbf99da718c661c768b7c429e5045a5d023940c28a74f10e",
+  "raw_entry": "Package: rrdcached\nSource: rrdtool (1.7.2-4)\nVersion: 1.7.2-4+b8\nInstalled-Size: 274\nMaintainer: Debian RRDtool Team <team+rrdtool@tracker.debian.org>\nArchitecture: amd64\nDepends: lsb-base, libc6 (>= 2.34), libglib2.0-0 (>= 2.12.0), librrd8 (>= 1.7.0)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: data caching daemon for RRDtool\nHomepage: https://oss.oetiker.ch/rrdtool/\nDescription-md5: 4d8a85234e5733e4bc3e4f2b629e4f4c\nTag: implemented-in::c, interface::daemon, role::program, scope::utility,\n use::storing, use::viewing, works-with::db\nSection: utils\nPriority: optional\nFilename: pool/main/r/rrdtool/rrdcached_1.7.2-4+b8_amd64.deb\nSize: 153540\nMD5sum: 123b04cb5a3a16f599588f2708e3f33d\nSHA256: af0f9a751738ca72fbf99da718c661c768b7c429e5045a5d023940c28a74f10e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "designate-pool-manager@1:15.0.0-4",
+  "homepage": "https://github.com/openstack/designate",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "538ed03325902219eacc42a58ab384538208f0c22dd625dd51472b4f9a622f55",
+  "raw_entry": "Package: designate-pool-manager\nSource: designate\nVersion: 1:15.0.0-4\nInstalled-Size: 31\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: designate-common (= 1:15.0.0-4), python3-designate (= 1:15.0.0-4), lsb-base (>= 3.0.6)\nDescription: OpenStack DNS as a Service - pool manager\nHomepage: https://github.com/openstack/designate\nDescription-md5: 069fd368d09b5fec7f9abb8fe2c610fe\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/d/designate/designate-pool-manager_15.0.0-4_all.deb\nSize: 7936\nMD5sum: ed59706886d2d903393156ae5b85caed\nSHA256: 538ed03325902219eacc42a58ab384538208f0c22dd625dd51472b4f9a622f55"
+}

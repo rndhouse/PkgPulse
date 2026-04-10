@@ -1,0 +1,8 @@
+{
+  "package_id": "libpgp-sign-perl@1.04-1",
+  "homepage": "https://www.eyrie.org/~eagle/software/pgp-sign/",
+  "maintainer": "Russ Allbery <rra@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3ce3a706cedb25d6ca23b155c35314face66bd1c0c7d5c5317809330e1d81255",
+  "raw_entry": "Package: libpgp-sign-perl\nVersion: 1.04-1\nInstalled-Size: 70\nMaintainer: Russ Allbery <rra@debian.org>\nArchitecture: all\nDepends: gnupg | gnupg1, libipc-run-perl, perl:any\nDescription: Perl module to create detached PGP signatures\nMulti-Arch: foreign\nHomepage: https://www.eyrie.org/~eagle/software/pgp-sign/\nDescription-md5: 3272ca51cbeb7d0dd8bcef3195df4528\nTag: devel::lang:perl, devel::library, implemented-in::perl, role::devel-lib,\n security::cryptography, use::checking\nSection: perl\nPriority: optional\nFilename: pool/main/libp/libpgp-sign-perl/libpgp-sign-perl_1.04-1_all.deb\nSize: 32784\nMD5sum: b85d7c1120d2ec0431b436005ea4a5e8\nSHA256: 3ce3a706cedb25d6ca23b155c35314face66bd1c0c7d5c5317809330e1d81255"
+}

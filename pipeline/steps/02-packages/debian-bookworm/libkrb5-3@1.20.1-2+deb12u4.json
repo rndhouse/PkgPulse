@@ -1,0 +1,8 @@
+{
+  "package_id": "libkrb5-3@1.20.1-2+deb12u4",
+  "homepage": "https://web.mit.edu/kerberos/",
+  "maintainer": "Sam Hartman <hartmans@debian.org>",
+  "original_maintainer": null,
+  "sha256": "af14ab652a7e8579c67c846dd95b987a4332c05165c8eec9790028f5aea6c2b0",
+  "raw_entry": "Package: libkrb5-3\nSource: krb5\nVersion: 1.20.1-2+deb12u4\nInstalled-Size: 1077\nMaintainer: Sam Hartman <hartmans@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libk5crypto3 (>= 1.20), libkeyutils1 (>= 1.5.9), libkrb5support0 (= 1.20.1-2+deb12u4), libssl3 (>= 3.0.0)\nRecommends: krb5-locales\nSuggests: krb5-doc, krb5-user\nBreaks: libapache2-mod-auth-kerb (<= 5.4-2.4), libsmbclient (<= 2:3.6.1-2), sssd (<= 1.2.1-4.3)\nDescription: MIT Kerberos runtime libraries\nMulti-Arch: same\nHomepage: https://web.mit.edu/kerberos/\nDescription-md5: 07bb931a85fb24c6a0ef0f62a94bb26c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/krb5/libkrb5-3_1.20.1-2+deb12u4_amd64.deb\nSize: 333928\nMD5sum: 366f752c020f6a01d0677e3ef292e86b\nSHA256: af14ab652a7e8579c67c846dd95b987a4332c05165c8eec9790028f5aea6c2b0"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "grass-gui@8.2.1-1",
+  "homepage": "https://grass.osgeo.org/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "51d0fd108df4dd727249b5f225f73040e27b6177713a28da21cbd3361d326600",
+  "raw_entry": "Package: grass-gui\nSource: grass\nVersion: 8.2.1-1\nInstalled-Size: 7305\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: grass (<< 6.4.2-1~)\nDepends: grass-core, python3-opengl, python3-wxgtk4.0, xterm | x-terminal-emulator, python3-numpy (>= 1:1.22.0), python3-numpy-abi9, python3:any\nRecommends: ghostscript, python3-matplotlib, python3-pil\nBreaks: grass (<< 6.4.2-1~)\nDescription: GRASS GIS graphical user interfaces\nHomepage: https://grass.osgeo.org/\nDescription-md5: 6bf145f40e4f052910e511eb22945ae8\nTag: implemented-in::c, interface::graphical, interface::x11, role::program,\n uitoolkit::motif, uitoolkit::tk, x11::application\nSection: science\nPriority: optional\nFilename: pool/main/g/grass/grass-gui_8.2.1-1_amd64.deb\nSize: 1422728\nMD5sum: 80b34dc4d84d9e8087a5463617a2954f\nSHA256: 51d0fd108df4dd727249b5f225f73040e27b6177713a28da21cbd3361d326600"
+}

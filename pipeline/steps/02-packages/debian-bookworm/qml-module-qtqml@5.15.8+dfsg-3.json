@@ -1,0 +1,8 @@
+{
+  "package_id": "qml-module-qtqml@5.15.8+dfsg-3",
+  "homepage": "https://doc.qt.io/qt-5/qmlapplications.html",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0707eeed2bfd80e55e2cbfcd49d451116557df2be71213a65482eb6e8767c2ef",
+  "raw_entry": "Package: qml-module-qtqml\nSource: qtdeclarative-opensource-src\nVersion: 5.15.8+dfsg-3\nInstalled-Size: 88\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: libqt5qml5 (<< 5.14.1+dfsg-1~)\nDepends: libc6 (>= 2.2.5), libqt5core5a (>= 5.15.1), libqt5qml5 (>= 5.15.1), libqt5qmlmodels5 (>= 5.14.1), libstdc++6 (>= 5), qtdeclarative-abi-5-15-8\nBreaks: libqt5qml5 (<< 5.14.1+dfsg-1~)\nDescription: Qt 5 QtQml QML module\nMulti-Arch: same\nHomepage: https://doc.qt.io/qt-5/qmlapplications.html\nDescription-md5: 56e377a39381292bec7990f4da16eac0\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/q/qtdeclarative-opensource-src/qml-module-qtqml_5.15.8+dfsg-3_amd64.deb\nSize: 20184\nMD5sum: c148fce0f9c60fcbaacef1ea39cd15f6\nSHA256: 0707eeed2bfd80e55e2cbfcd49d451116557df2be71213a65482eb6e8767c2ef"
+}

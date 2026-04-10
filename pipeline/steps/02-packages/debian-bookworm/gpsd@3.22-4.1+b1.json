@@ -1,0 +1,8 @@
+{
+  "package_id": "gpsd@3.22-4.1+b1",
+  "homepage": "http://www.catb.org/gpsd/",
+  "maintainer": "Bernd Zeimetz <bzed@debian.org>",
+  "original_maintainer": null,
+  "sha256": "fec2dba104a1b1db1032be47e8def66f228b8990b8af796fe80cece3c44e5462",
+  "raw_entry": "Package: gpsd\nSource: gpsd (3.22-4.1)\nVersion: 3.22-4.1+b1\nInstalled-Size: 1360\nMaintainer: Bernd Zeimetz <bzed@debian.org>\nArchitecture: amd64\nReplaces: gpsd-clients (<< 3.20-9), gpsd-tools (<< 3.20-10)\nDepends: netbase | systemd-sysv, lsb-base (>= 3.2-13), adduser (>= 3.34), libbluetooth3 (>= 4.91), libc6 (>= 2.35), libdbus-1-3 (>= 1.9.14), libusb-1.0-0 (>= 2:1.0.8), libgps28 (= 3.22-4.1+b1), python3:any, python3\nRecommends: udev, gpsd-tools\nSuggests: gpsd-clients, dbus, apparmor\nConflicts: fso-gpsd\nBreaks: gpsd-clients (<< 3.20-9), gpsd-tools (<< 3.20-10), udev (<< 125)\nDescription: Global Positioning System - daemon\nMulti-Arch: foreign\nHomepage: http://www.catb.org/gpsd/\nDescription-md5: f4c594224d3953b094b99b3ab4e1fa72\nTag: field::geography, hardware::gps, implemented-in::c, interface::daemon,\n network::server, network::service, protocol::TODO, role::program\nSection: misc\nPriority: optional\nFilename: pool/main/g/gpsd/gpsd_3.22-4.1+b1_amd64.deb\nSize: 371100\nMD5sum: e5369a23c7ddd5df14d570611a34ae8b\nSHA256: fec2dba104a1b1db1032be47e8def66f228b8990b8af796fe80cece3c44e5462"
+}

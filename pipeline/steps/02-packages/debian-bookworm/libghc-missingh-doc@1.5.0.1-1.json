@@ -1,0 +1,8 @@
+{
+  "package_id": "libghc-missingh-doc@1.5.0.1-1",
+  "homepage": "https://hackage.haskell.org/package/MissingH",
+  "maintainer": "Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "38f79f9e4d901513f5adc957972229ea79d18bbd2f305bf57dbe943bf5da8219",
+  "raw_entry": "Package: libghc-missingh-doc\nSource: missingh\nVersion: 1.5.0.1-1\nInstalled-Size: 5434\nMaintainer: Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: missingh-doc (<< 1.1.0.3-2)\nProvides: missingh-doc\nDepends: haddock-interface-38, sgml-base (>= 1.28)\nRecommends: ghc-doc, libghc-hslogger-doc, libghc-missingh-dev, libghc-network-doc, libghc-old-time-doc, libjs-mathjax\nSuggests: libghc-missingh-prof\nBreaks: missingh-doc (<< 1.1.0.3-2)\nDescription: Documentation for Haskell utility library\nHomepage: https://hackage.haskell.org/package/MissingH\nDescription-md5: 8bb5d0271797f25caa2cb25c846e06bd\nTag: devel::doc, devel::lang:haskell, role::documentation\nSection: doc\nPriority: optional\nFilename: pool/main/m/missingh/libghc-missingh-doc_1.5.0.1-1_all.deb\nSize: 311428\nMD5sum: 9fa77aec18e419e22c97b4e06863082a\nSHA256: 38f79f9e4d901513f5adc957972229ea79d18bbd2f305bf57dbe943bf5da8219"
+}

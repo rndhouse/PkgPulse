@@ -1,0 +1,8 @@
+{
+  "package_id": "lomiri-common@0.1.2-3",
+  "homepage": "https://gitlab.com/ubports/development/core/lomiri",
+  "maintainer": "Debian UBports Team <team+ubports@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b00a99b2c12eaa6e0057502bef7c35cbd03d8e9cd92dc79c9bc79004b8bfbfe2",
+  "raw_entry": "Package: lomiri-common\nSource: lomiri\nVersion: 0.1.2-3\nInstalled-Size: 6426\nMaintainer: Debian UBports Team <team+ubports@tracker.debian.org>\nArchitecture: all\nDepends: qml-module-qtquick-layouts, qml-module-lomiri-components (>= 1.3.2030) | qml-module-lomiri-components-gles (>= 1.3.2030), qml-module-lomiri-settings-components, qml-module-lomiri-thumbnailer, qtdeclarative5-lomiri-notifications-plugin (>= 0.1.2) | lomiri-notifications-impl, qttranslations5-l10n, lomiri-application-impl-27, lomiri-notifications-impl-3, lomiri-schemas (>= 0.1.3), lomiri-tests | lomiri-application-impl\nDescription: Shell of the Lomiri Operating Environment (common files)\nHomepage: https://gitlab.com/ubports/development/core/lomiri\nDescription-md5: 141dfeeb254e8ac68f0b3df21c8b2bba\nSection: x11\nPriority: optional\nFilename: pool/main/l/lomiri/lomiri-common_0.1.2-3_all.deb\nSize: 3845352\nMD5sum: 41ef8e21ced18f2fc488cd02d66f16a4\nSHA256: b00a99b2c12eaa6e0057502bef7c35cbd03d8e9cd92dc79c9bc79004b8bfbfe2"
+}

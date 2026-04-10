@@ -1,0 +1,8 @@
+{
+  "package_id": "libreoffice-parlatype@3.1.1-1",
+  "homepage": "https://www.parlatype.org/",
+  "maintainer": "Gabor Karsay <gabor.karsay@gmx.at>",
+  "original_maintainer": null,
+  "sha256": "cf3edd5a9647a468ac87900a567970e5bdaceb043eefb09d5770d19592feea30",
+  "raw_entry": "Package: libreoffice-parlatype\nSource: parlatype-libreoffice-extension\nVersion: 3.1.1-1\nInstalled-Size: 254\nMaintainer: Gabor Karsay <gabor.karsay@gmx.at>\nArchitecture: all\nReplaces: parlatype-libreoffice-helpers (<< 2)\nDepends: libreoffice-script-provider-python, parlatype (>= 3.0), python3-dbus, python3-gi\nEnhances: libreoffice-writer\nBreaks: parlatype-libreoffice-helpers (<< 2)\nDescription: LibreOffice Extension for Parlatype\nHomepage: https://www.parlatype.org/\nDescription-md5: 53d3a9686fa51cffd81065591a062c6b\nSection: sound\nPriority: optional\nFilename: pool/main/p/parlatype-libreoffice-extension/libreoffice-parlatype_3.1.1-1_all.deb\nSize: 35440\nMD5sum: 748870dd0c74560a9dd4ab3023e74afb\nSHA256: cf3edd5a9647a468ac87900a567970e5bdaceb043eefb09d5770d19592feea30"
+}

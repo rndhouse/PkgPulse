@@ -1,0 +1,8 @@
+{
+  "package_id": "libtcmalloc-minimal4@2.10-1",
+  "homepage": "https://github.com/gperftools/gperftools",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "464aa2e804b0d48300ad71edfe525599deed8765db4af7a8d9de60326dc8e4c7",
+  "raw_entry": "Package: libtcmalloc-minimal4\nSource: google-perftools\nVersion: 2.10-1\nInstalled-Size: 382\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.29), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)\nDescription: efficient thread-caching malloc\nMulti-Arch: same\nHomepage: https://github.com/gperftools/gperftools\nDescription-md5: 08055bb6b0955f242fbf2149e901979d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/google-perftools/libtcmalloc-minimal4_2.10-1_amd64.deb\nSize: 93440\nMD5sum: 0ef2a435bd27200af4b22e61a1e09170\nSHA256: 464aa2e804b0d48300ad71edfe525599deed8765db4af7a8d9de60326dc8e4c7"
+}

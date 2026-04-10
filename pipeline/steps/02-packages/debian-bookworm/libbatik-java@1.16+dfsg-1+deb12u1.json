@@ -1,0 +1,8 @@
+{
+  "package_id": "libbatik-java@1.16+dfsg-1+deb12u1",
+  "homepage": "https://xmlgraphics.apache.org/batik/",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1fdb7ad4df8ab8fffc0cb81549f1aeeb2cf897d886b3eeaa396877fd0624737b",
+  "raw_entry": "Package: libbatik-java\nSource: batik\nVersion: 1.16+dfsg-1+deb12u1\nInstalled-Size: 9174\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: java-wrappers, libjaxp1.3-java, libxml-commons-external-java, libxmlgraphics-commons-java\nRecommends: default-jre-headless | java7-runtime-headless\nSuggests: librhino-java\nBreaks: elki (<= 0.6.5), libfop-java (<< 2.0)\nDescription: xml.apache.org SVG Library\nHomepage: https://xmlgraphics.apache.org/batik/\nDescription-md5: 7b184faa1b3cf8713ca5674d8a7583ca\nTag: devel::lang:java, devel::library, role::devel-lib, role::program,\n role::shared-lib, works-with-format::svg, works-with::image,\n works-with::image:vector\nSection: java\nPriority: optional\nFilename: pool/main/b/batik/libbatik-java_1.16+dfsg-1+deb12u1_all.deb\nSize: 3949024\nMD5sum: 44453d357004183f4d608c1f3ad1db62\nSHA256: 1fdb7ad4df8ab8fffc0cb81549f1aeeb2cf897d886b3eeaa396877fd0624737b"
+}

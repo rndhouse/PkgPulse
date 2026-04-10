@@ -1,0 +1,8 @@
+{
+  "package_id": "ure@4:7.4.7-1+deb12u10",
+  "homepage": "http://www.libreoffice.org",
+  "maintainer": "Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "075422d957a16004c0d5e012bad25239ca29d5cf7f4dfcfdc0962d5b05b7d00f",
+  "raw_entry": "Package: ure\nSource: libreoffice\nVersion: 4:7.4.7-1+deb12u10\nInstalled-Size: 4197\nMaintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>\nArchitecture: amd64\nReplaces: libjuh-java (<< 1:6.4.0~rc1-6), libjurt-java (<< 1:6.4.0~rc1-6), libreoffice-common (<< 1:4.5.0), libreoffice-core (<< 1:5.3.0~beta1~), libridl-java (<< 1:6.4.0~rc1-6), libunoloader-java (<< 1:6.4.0~rc1-6), ure-java (<< 1:7.1.1~rc2-1)\nDepends: uno-libs-private (= 4:7.4.7-1+deb12u10), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libicu72 (>= 72.1~rc-1~), liblangtag1 (>= 0.4.0), libstdc++6 (>= 11), libuno-cppu3 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3 (>= 4.0.0~alpha), libuno-purpenvhelpergcc3-3 (>= 1.4.0), libuno-sal3 (>= 6.4.0~beta), libuno-salhelpergcc3-3 (>= 3.6.0~beta), libxml2 (>= 2.8)\nBreaks: libjuh-java (<< 1:6.4.0~rc1-6), libjurt-java (<< 1:6.4.0~rc1-6), libreoffice-common (<< 1:4.5.0), libreoffice-core (<< 1:7.4.0~), libreoffice-core-nogui (<< 1:7.4.0~), libridl-java (<< 1:6.4.0~rc1-6), libunoloader-java (<< 1:6.4.0~rc1-6), ure-java (<< 1:7.1.1~rc2-1)\nDescription: LibreOffice UNO runtime environment\nHomepage: http://www.libreoffice.org\nDescription-md5: 91a81b0bbfc8236cc5518400be4807d1\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libr/libreoffice/ure_7.4.7-1+deb12u10_amd64.deb\nSize: 1227916\nMD5sum: dd2e2273ffd5b76fe28e7869273bd226\nSHA256: 075422d957a16004c0d5e012bad25239ca29d5cf7f4dfcfdc0962d5b05b7d00f"
+}

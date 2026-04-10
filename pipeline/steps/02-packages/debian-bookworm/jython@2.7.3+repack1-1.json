@@ -1,0 +1,8 @@
+{
+  "package_id": "jython@2.7.3+repack1-1",
+  "homepage": "http://www.jython.org",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "55b8de8d4eab8add997370e7ca4bdcaf1f8f1ef1494a48ea8ec35ea32dc8d1e2",
+  "raw_entry": "Package: jython\nVersion: 2.7.3+repack1-1\nInstalled-Size: 13645\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: antlr3, libantlr3-runtime-java, libasm-java, libcommons-compress-java, libguava-java, libicu4j-java, libjaxb-api-java, libjffi-java, libjline2-java, libjnr-constants-java, libjnr-ffi-java, libjnr-netdb-java, libjnr-posix-java, libnetty-java, libservlet-api-java, libstringtemplate4-java, default-jre-headless (>= 2:1.8) | java8-runtime-headless\nRecommends: default-jdk | java-compiler\nSuggests: jython-doc, libmariadb-java, libpostgresql-jdbc-java\nDescription: Python seamlessly integrated with Java\nHomepage: http://www.jython.org\nDescription-md5: c09f9033a073d1f7301992f5f47163eb\nTag: devel::lang:java, devel::lang:python, implemented-in::python,\n interface::commandline, role::program, scope::utility,\n works-with::software:source\nSection: python\nPriority: optional\nFilename: pool/main/j/jython/jython_2.7.3+repack1-1_all.deb\nSize: 12026608\nMD5sum: c9422d5855fd81aa82e03cc2a624ccc9\nSHA256: 55b8de8d4eab8add997370e7ca4bdcaf1f8f1ef1494a48ea8ec35ea32dc8d1e2"
+}

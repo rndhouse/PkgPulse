@@ -1,0 +1,8 @@
+{
+  "package_id": "libmilter-dev@8.17.1.9-2+deb12u2",
+  "homepage": "http://www.sendmail.org",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "33a27318ffd3e02fd3bcec58568e3aec1c45dc55ee173b007b0e309c48e27faa",
+  "raw_entry": "Package: libmilter-dev\nSource: sendmail\nVersion: 8.17.1.9-2+deb12u2\nInstalled-Size: 657\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libmilter1.0.1 (= 8.17.1.9-2+deb12u2)\nSuggests: sendmail-doc\nDescription: Sendmail Mail Filter API (Milter) (development files)\nMulti-Arch: same\nHomepage: http://www.sendmail.org\nDescription-md5: e961a139d1a575ab5b69e686c367e8be\nTag: devel::library, role::devel-lib, role::program, works-with::mail\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/sendmail/libmilter-dev_8.17.1.9-2+deb12u2_amd64.deb\nSize: 305212\nMD5sum: b4e660a4f6c8e5bb5b15389a7dac133a\nSHA256: 33a27318ffd3e02fd3bcec58568e3aec1c45dc55ee173b007b0e309c48e27faa"
+}

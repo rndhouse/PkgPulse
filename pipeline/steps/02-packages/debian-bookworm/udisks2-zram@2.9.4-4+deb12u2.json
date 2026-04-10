@@ -1,0 +1,8 @@
+{
+  "package_id": "udisks2-zram@2.9.4-4+deb12u2",
+  "homepage": "https://www.freedesktop.org/wiki/Software/udisks",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ac0a6f419dab9f43b922337217166b526e211df830b7d55bba2621b26b3ee894",
+  "raw_entry": "Package: udisks2-zram\nSource: udisks2\nVersion: 2.9.4-4+deb12u2\nInstalled-Size: 62\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: udisks2 (<< 2.8.3-3)\nDepends: libblockdev-kbd2, libblockdev-swap2, udisks2 (= 2.9.4-4+deb12u2), libblockdev2 (>= 2.25), libc6 (>= 2.4), libglib2.0-0 (>= 2.50), libgudev-1.0-0 (>= 165)\nBreaks: udisks2 (<< 2.8.3-3)\nDescription: zram support for udisks2\nMulti-Arch: foreign\nHomepage: https://www.freedesktop.org/wiki/Software/udisks\nDescription-md5: b0a8a666e5b6f88d420772529afc766d\nSection: admin\nPriority: optional\nFilename: pool/main/u/udisks2/udisks2-zram_2.9.4-4+deb12u2_amd64.deb\nSize: 16132\nMD5sum: f6fc962ea467f0de6aca7083d607bfac\nSHA256: ac0a6f419dab9f43b922337217166b526e211df830b7d55bba2621b26b3ee894"
+}

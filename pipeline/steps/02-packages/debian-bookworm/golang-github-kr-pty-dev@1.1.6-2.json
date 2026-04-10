@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-github-kr-pty-dev@1.1.6-2",
+  "homepage": "https://github.com/kr/pty",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cd979c14439ca35d0d07cbe21544942edf7bd742715ed19a913d3512cf50c8e4",
+  "raw_entry": "Package: golang-github-kr-pty-dev\nSource: golang-pty\nVersion: 1.1.6-2\nInstalled-Size: 61\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: all\nReplaces: golang-pty-dev (<< 0.0~git20151007.0.f7ee69f-1~)\nProvides: golang-pty-dev\nBreaks: golang-pty-dev (<< 0.0~git20151007.0.f7ee69f-1~)\nDescription: Go package for using unix pseudo-terminals\nMulti-Arch: foreign\nHomepage: https://github.com/kr/pty\nDescription-md5: 4ab57a3d3d89bf92b014288f52601f5e\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-pty/golang-github-kr-pty-dev_1.1.6-2_all.deb\nSize: 9596\nMD5sum: d85ecbbbd746374fd736ae6b99bc66c3\nSHA256: cd979c14439ca35d0d07cbe21544942edf7bd742715ed19a913d3512cf50c8e4"
+}

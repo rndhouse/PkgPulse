@@ -1,0 +1,8 @@
+{
+  "package_id": "libxine2-xvdr@2.2.0+git20211212-2.2",
+  "homepage": "http://sourceforge.net/projects/xineliboutput",
+  "maintainer": "Debian VDR Team <pkg-vdr-dvb-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ba813752c22a4d818ef4b9925dbe1dee0dbb4eb9cdf8ee8aa93991940f77c089",
+  "raw_entry": "Package: libxine2-xvdr\nSource: vdr-plugin-xineliboutput\nVersion: 2.2.0+git20211212-2.2\nInstalled-Size: 290\nMaintainer: Debian VDR Team <pkg-vdr-dvb-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libxine-xvdr (<< 1.0.0~rc2-5)\nProvides: libxine-xvdr\nDepends: libc6 (>= 2.34), libxine2 (>= 1.2.9), libxine2-ffmpeg\nConflicts: libxine-xvdr (<< 1.0.0~rc2-5)\nDescription: Xine input plugin for vdr-plugin-xineliboutput streams\nHomepage: http://sourceforge.net/projects/xineliboutput\nDescription-md5: 8285320ce64fa40e19cb147efbf62353\nSection: video\nPriority: optional\nFilename: pool/main/v/vdr-plugin-xineliboutput/libxine2-xvdr_2.2.0+git20211212-2.2_amd64.deb\nSize: 116144\nMD5sum: aab149402dbc4bc5a2eb908c3ae6b494\nSHA256: ba813752c22a4d818ef4b9925dbe1dee0dbb4eb9cdf8ee8aa93991940f77c089"
+}

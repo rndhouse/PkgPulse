@@ -1,0 +1,8 @@
+{
+  "package_id": "junior-sound@1.30",
+  "homepage": "http://blends.debian.org/junior/tasks/",
+  "maintainer": "Debian Junior <debian-jr@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "163c660fb25e653c999dd15862fa526bdb90955581fbb2edd65625cd5b16446e",
+  "raw_entry": "Package: junior-sound\nSource: debian-junior\nVersion: 1.30\nInstalled-Size: 24\nMaintainer: Debian Junior <debian-jr@lists.debian.org>\nArchitecture: all\nDepends: junior-config (= 1.30), junior-tasks (= 1.30)\nRecommends: audacious, bplay, cdtool, gtkguitune, hydrogen, milkytracker, pianobooster, puredata, sonic-pi, tuxguitar, vorbis-tools\nSuggests: gcompris, gespeaker\nDescription: Debian Jr. sound\nHomepage: http://blends.debian.org/junior/tasks/\nDescription-md5: 0892e7f1f118c203f6decb30ed364832\nTag: junior::meta, role::metapackage, role::program, use::playing,\n works-with::audio\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-junior/junior-sound_1.30_all.deb\nSize: 8240\nMD5sum: 3d8fbb8305a69f9d8d35546635ba7959\nSHA256: 163c660fb25e653c999dd15862fa526bdb90955581fbb2edd65625cd5b16446e"
+}

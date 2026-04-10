@@ -1,0 +1,8 @@
+{
+  "package_id": "libplplotwxwidgets1@5.15.0+dfsg2-6",
+  "homepage": "http://www.plplot.org",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e199538cf0dcedce0fab825d1a4084cdb95ed440cb6d2649c1c48e9bbf9be159",
+  "raw_entry": "Package: libplplotwxwidgets1\nSource: plplot\nVersion: 5.15.0+dfsg2-6\nInstalled-Size: 121\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: plplot12-driver-wxwidgets\nDepends: libc6 (>= 2.4), libgcc-s1 (>= 3.0), libplplot17 (>= 5.15.0+dfsg), libplplotcxx15 (>= 5.15.0+dfsg2), libstdc++6 (>= 5.2), libwxbase3.2-1 (>= 3.2.2+dfsg), libwxgtk3.2-1 (>= 3.2.1+dfsg-2)\nRecommends: plplot-driver-wxwidgets\nConflicts: plplot12-driver-wxwidgets\nDescription: Scientific plotting library (wxWidgets bindings)\nMulti-Arch: same\nHomepage: http://www.plplot.org\nDescription-md5: 2ede11f4982f1eb91c163ebbc4c7cdb4\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/plplot/libplplotwxwidgets1_5.15.0+dfsg2-6_amd64.deb\nSize: 55648\nMD5sum: a09c9294ee6f003d88dd0e8487aa4199\nSHA256: e199538cf0dcedce0fab825d1a4084cdb95ed440cb6d2649c1c48e9bbf9be159"
+}

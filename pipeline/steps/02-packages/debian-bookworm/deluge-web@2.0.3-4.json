@@ -1,0 +1,8 @@
+{
+  "package_id": "deluge-web@2.0.3-4",
+  "homepage": "https://www.deluge-torrent.org/",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "bd8e6c8bc961cb176336ac17428462039b7e2e98930a5f7ceed337ec2e76444f",
+  "raw_entry": "Package: deluge-web\nSource: deluge\nVersion: 2.0.3-4\nInstalled-Size: 3767\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: all\nReplaces: deluge-webui (<< 1.2.0~rc1-1)\nDepends: python3:any, deluge-common (= 2.0.3-4), python3-mako\nBreaks: deluge-webui (<< 1.2.0~rc1-1)\nDescription: bittorrent client written in Python/PyGTK (web ui)\nHomepage: https://www.deluge-torrent.org/\nDescription-md5: fa1d60f7a87b553737143e3950d3ee03\nTag: implemented-in::python, interface::web, network::client,\n protocol::bittorrent, role::program, use::downloading\nSection: net\nPriority: optional\nFilename: pool/main/d/deluge/deluge-web_2.0.3-4_all.deb\nSize: 712660\nMD5sum: 9d0b8c8a79437fa1250b62ac7edbf730\nSHA256: bd8e6c8bc961cb176336ac17428462039b7e2e98930a5f7ceed337ec2e76444f"
+}

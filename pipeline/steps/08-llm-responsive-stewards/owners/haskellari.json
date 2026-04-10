@@ -1,0 +1,67 @@
+{
+  "requested_owner": "haskellari",
+  "package_count": 27,
+  "canonical_repo_count": 8,
+  "sample_repo_slugs": [
+    "haskellari/binary-instances",
+    "haskellari/cabal-doctest",
+    "haskellari/integer-logarithms",
+    "haskellari/microstache",
+    "haskellari/postgresql-libpq",
+    "haskellari/qc-instances",
+    "haskellari/these",
+    "haskellari/time-compat"
+  ],
+  "sample_package_ids": [
+    "libghc-binary-instances-dev@1.0.3-1",
+    "libghc-binary-instances-doc@1.0.3-1",
+    "libghc-binary-instances-prof@1.0.3-1",
+    "libghc-cabal-doctest-dev@1.0.9-1+b3",
+    "libghc-cabal-doctest-doc@1.0.9-1",
+    "libghc-cabal-doctest-prof@1.0.9-1+b3",
+    "libghc-integer-logarithms-dev@1.0.3.1-2+b1",
+    "libghc-integer-logarithms-doc@1.0.3.1-2",
+    "libghc-integer-logarithms-prof@1.0.3.1-2+b1",
+    "libghc-microstache-dev@1.0.2.2-1+b1",
+    "libghc-microstache-doc@1.0.2.2-1",
+    "libghc-microstache-prof@1.0.2.2-1+b1",
+    "libghc-monad-chronicle-dev@1.0.1-1+b3",
+    "libghc-monad-chronicle-doc@1.0.1-1",
+    "libghc-monad-chronicle-prof@1.0.1-1+b3",
+    "libghc-postgresql-libpq-dev@0.9.4.3-1+b2",
+    "libghc-postgresql-libpq-doc@0.9.4.3-1",
+    "libghc-postgresql-libpq-prof@0.9.4.3-1+b2",
+    "libghc-quickcheck-instances-dev@0.3.28-1",
+    "libghc-quickcheck-instances-doc@0.3.28-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0002",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stderr.txt",
+  "batch_elapsed_ms": 211855,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unclear",
+      "confidence": "medium",
+      "recommended_registry_action": "unclear",
+      "responsive_steward_name": "Haskellari",
+      "responsive_steward_kind": "community_org",
+      "suggested_responsive_steward_slug": "haskellari",
+      "suggested_primary_github_owner": "haskellari",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": ""
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libdbus-c++-bin@0.9.0-11",
+  "homepage": "https://sourceforge.net/projects/dbus-cplusplus/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8682fad507dc508219f5b24a7f3b922b9ae527b8f16436dfc4559035e852cdd5",
+  "raw_entry": "Package: libdbus-c++-bin\nSource: dbus-c++\nVersion: 0.9.0-11\nInstalled-Size: 185\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: libdbus-c++-dev (<< 0.9.0-5)\nDepends: libdbus-c++-1-0v5 (= 0.9.0-11), libc6 (>= 2.34), libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.0), libstdc++6 (>= 9)\nSuggests: libdbus-c++-dev\nBreaks: libdbus-c++-dev (<< 0.9.0-5)\nDescription: C++ API for D-Bus (utilities)\nMulti-Arch: allowed\nHomepage: https://sourceforge.net/projects/dbus-cplusplus/\nDescription-md5: 18c9c3149196e7f54f99109c5250eb70\nSection: utils\nPriority: optional\nFilename: pool/main/d/dbus-c++/libdbus-c++-bin_0.9.0-11_amd64.deb\nSize: 53056\nMD5sum: 7da9460a5c39428c21c75064d8e2fe94\nSHA256: 8682fad507dc508219f5b24a7f3b922b9ae527b8f16436dfc4559035e852cdd5"
+}

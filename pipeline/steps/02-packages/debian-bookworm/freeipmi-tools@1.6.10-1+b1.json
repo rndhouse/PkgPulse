@@ -1,0 +1,8 @@
+{
+  "package_id": "freeipmi-tools@1.6.10-1+b1",
+  "homepage": "https://www.gnu.org/software/freeipmi/",
+  "maintainer": "Fabio Fantoni <fantonifabio@tiscali.it>",
+  "original_maintainer": null,
+  "sha256": "769f6e9f7514b6543e32923400a9c546e075b881de98c028adf2ba9663f39aa4",
+  "raw_entry": "Package: freeipmi-tools\nSource: freeipmi (1.6.10-1)\nVersion: 1.6.10-1+b1\nInstalled-Size: 3225\nMaintainer: Fabio Fantoni <fantonifabio@tiscali.it>\nArchitecture: amd64\nDepends: freeipmi-common (= 1.6.10-1), libc6 (>= 2.34), libfreeipmi17 (>= 1.6.2), libipmiconsole2 (>= 1.4.4), libipmidetect0 (>= 1.1.5)\nSuggests: freeipmi-bmc-watchdog, freeipmi-ipmidetect\nDescription: GNU implementation of the IPMI protocol - tools\nHomepage: https://www.gnu.org/software/freeipmi/\nDescription-md5: 6752c6921b38f7d4192531a8ab33783c\nTag: role::program, scope::utility\nSection: admin\nPriority: optional\nFilename: pool/main/f/freeipmi/freeipmi-tools_1.6.10-1+b1_amd64.deb\nSize: 807440\nMD5sum: 3ef8850a5a8bf170309db5dd26e895ad\nSHA256: 769f6e9f7514b6543e32923400a9c546e075b881de98c028adf2ba9663f39aa4"
+}

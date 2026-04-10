@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-5.15.0-1003-gcp@5.15.0-1003.6",
+  "homepage": null,
+  "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "04742972cc43171ef108e6219d58a6522e78bca2843b399b951b873db12a7641",
+  "raw_entry": "Package: linux-image-5.15.0-1003-gcp\nArchitecture: amd64\nVersion: 5.15.0-1003.6\nBuilt-Using: linux-gcp (= 5.15.0-1003.6)\nPriority: optional\nSection: kernel\nSource: linux-signed-gcp\nOrigin: Ubuntu\nMaintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 10984\nProvides: fuse-module, linux-image, spl-dkms, spl-modules, zfs-dkms, zfs-modules\nDepends: kmod, linux-base (>= 4.5ubuntu1~16.04.1), linux-modules-5.15.0-1003-gcp\nRecommends: grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo\nSuggests: fdutils, linux-gcp-doc-5.15.0 | linux-gcp-source-5.15.0, linux-gcp-tools, linux-headers-5.15.0-1003-gcp, initramfs-tools | linux-initramfs-tool\nConflicts: linux-image-unsigned-5.15.0-1003-gcp\nFilename: pool/main/l/linux-signed-gcp/linux-image-5.15.0-1003-gcp_5.15.0-1003.6_amd64.deb\nSize: 11054410\nMD5sum: e0c4c5f32a4d6948a1cc238951cd31e7\nSHA1: c887b51c788e4edd6de1f495710cf8a434945c39\nSHA256: 04742972cc43171ef108e6219d58a6522e78bca2843b399b951b873db12a7641\nSHA512: 43c3c7fe8585b36a75d5c561bdedfb833b46d230c2cb86d905298a31c77b3bfaf9dde141cfe855052295dddeca2d363d75ef199c0a4904783d25030b79822496\nDescription: Signed kernel image GCP\nDescription-md5: a844e08bb9bc7e5da00eb900399526fd"
+}

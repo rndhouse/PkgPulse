@@ -1,0 +1,8 @@
+{
+  "package_id": "barman-cli@3.4.0-1",
+  "homepage": "http://www.pgbarman.org",
+  "maintainer": "Marco Nenciarini <mnencia@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d74b222d8859d38de65f1637a31ea42cfa953e2a138cc2bdefcb65eeca2a4270",
+  "raw_entry": "Package: barman-cli\nSource: barman\nVersion: 3.4.0-1\nInstalled-Size: 19\nMaintainer: Marco Nenciarini <mnencia@debian.org>\nArchitecture: all\nDepends: python3-barman (= 3.4.0-1), python3-pkg-resources, rsync (>= 3.0.4~), python3:any\nRecommends: openssh-client, barman-cli-cloud\nDescription: Client utilities for the integration of Barman in PostgreSQL clusters\nHomepage: http://www.pgbarman.org\nDescription-md5: f22f9aa161d868fbe8ef2396df144cc8\nSection: database\nPriority: optional\nFilename: pool/main/b/barman/barman-cli_3.4.0-1_all.deb\nSize: 6844\nMD5sum: eab46fd493bcac8f057296f3bca7504b\nSHA256: d74b222d8859d38de65f1637a31ea42cfa953e2a138cc2bdefcb65eeca2a4270"
+}

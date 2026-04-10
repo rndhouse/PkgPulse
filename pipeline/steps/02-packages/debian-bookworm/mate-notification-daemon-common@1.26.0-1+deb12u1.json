@@ -1,0 +1,8 @@
+{
+  "package_id": "mate-notification-daemon-common@1.26.0-1+deb12u1",
+  "homepage": "http://www.mate-desktop.org/",
+  "maintainer": "Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "62df58b519ac4ac98e9bfea1aac6d5fc3f4f519606cf8cdd11f65ed00b308a13",
+  "raw_entry": "Package: mate-notification-daemon-common\nSource: mate-notification-daemon\nVersion: 1.26.0-1+deb12u1\nInstalled-Size: 604\nMaintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>\nArchitecture: all\nReplaces: mate-notification-daemon (<< 1.11.0)\nDepends: dconf-gsettings-backend | gsettings-backend\nBreaks: mate-notification-daemon (<< 1.11.0)\nDescription: daemon to display passive popup notifications (common files)\nHomepage: http://www.mate-desktop.org/\nDescription-md5: 2a8dd81dd552468e296c7f5e9a92ed2f\nSection: x11\nPriority: optional\nFilename: pool/main/m/mate-notification-daemon/mate-notification-daemon-common_1.26.0-1+deb12u1_all.deb\nSize: 71772\nMD5sum: 01e0439695c30285464af922c13508b2\nSHA256: 62df58b519ac4ac98e9bfea1aac6d5fc3f4f519606cf8cdd11f65ed00b308a13"
+}

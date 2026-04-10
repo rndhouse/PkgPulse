@@ -1,0 +1,8 @@
+{
+  "package_id": "libnghttp2-dev@1.52.0-1+deb12u2",
+  "homepage": "https://nghttp2.org/",
+  "maintainer": "Tomasz Buchert <tomasz@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ddbdd672a74893055d3bfb1553e20141854e65e9ae31d89a1bc09c5df938e806",
+  "raw_entry": "Package: libnghttp2-dev\nSource: nghttp2\nVersion: 1.52.0-1+deb12u2\nInstalled-Size: 540\nMaintainer: Tomasz Buchert <tomasz@debian.org>\nArchitecture: amd64\nReplaces: libnghttp2-3-dev, libnghttp2-4-dev, libnghttp2-5-dev\nDepends: libnghttp2-14 (= 1.52.0-1+deb12u2), pkg-config\nSuggests: libnghttp2-doc\nConflicts: libnghttp2-3-dev, libnghttp2-4-dev, libnghttp2-5-dev\nDescription: library implementing HTTP/2 protocol (development files)\nMulti-Arch: same\nHomepage: https://nghttp2.org/\nDescription-md5: dacbafc16d2a385ec1e9b7f273232549\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/n/nghttp2/libnghttp2-dev_1.52.0-1+deb12u2_amd64.deb\nSize: 110220\nMD5sum: efd680b9799468fc802ce0fd365fb32e\nSHA256: ddbdd672a74893055d3bfb1553e20141854e65e9ae31d89a1bc09c5df938e806"
+}

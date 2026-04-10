@@ -1,0 +1,8 @@
+{
+  "package_id": "libtmglib3@3.11.0-2",
+  "homepage": "https://www.netlib.org/lapack/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cf40ad852d2e3ebbc91ffb42db1995114e96696b4b31c9be2b658e63f7ffa738",
+  "raw_entry": "Package: libtmglib3\nSource: lapack\nVersion: 3.11.0-2\nInstalled-Size: 412\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libblas3 | libblas.so.3, libc6 (>= 2.29), libgcc-s1 (>= 4.0), liblapack3 | liblapack.so.3\nDescription: test matrix generators of LAPACK - shared version\nMulti-Arch: same\nHomepage: https://www.netlib.org/lapack/\nDescription-md5: 5eb886998f3b99a3fb1a1c99e250813a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/lapack/libtmglib3_3.11.0-2_amd64.deb\nSize: 127776\nMD5sum: 673d5c707d0e0bfc6a26f95a51bce408\nSHA256: cf40ad852d2e3ebbc91ffb42db1995114e96696b4b31c9be2b658e63f7ffa738"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-unsigned-5.15.0-1003-azure@5.15.0-1003.4",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "636ec45d96dc6f8810d9f4f5f2955ceb11117566bc7e9804b8e4951634c3b47f",
+  "raw_entry": "Package: linux-image-unsigned-5.15.0-1003-azure\nArchitecture: amd64\nVersion: 5.15.0-1003.4\nPriority: optional\nSection: kernel\nSource: linux-azure\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 10506\nProvides: fuse-module, ivtv-modules, kvm-api-4, linux-image, redhat-cluster-modules, spl-dkms, spl-modules, virtualbox-guest-modules, zfs-dkms, zfs-modules\nDepends: kmod, linux-base (>= 4.5ubuntu1~16.04.1), linux-modules-5.15.0-1003-azure\nRecommends: grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub\nSuggests: fdutils, linux-azure-doc-5.15.0 | linux-azure-source-5.15.0, linux-azure-tools, linux-headers-5.15.0-1003-azure, initramfs-tools | linux-initramfs-tool\nConflicts: linux-image-5.15.0-1003-azure\nFilename: pool/main/l/linux-azure/linux-image-unsigned-5.15.0-1003-azure_5.15.0-1003.4_amd64.deb\nSize: 10772672\nMD5sum: 93ae364cb981a4b7e628098c9fd388b8\nSHA1: 1420f70036e89e6dd3550989f33b6127d2b7cf3b\nSHA256: 636ec45d96dc6f8810d9f4f5f2955ceb11117566bc7e9804b8e4951634c3b47f\nSHA512: 849b692f56ac87f274a90ab92d01bf4074c1e48cfc234744b4f708a01b40f91c7c0639ec876904946da8184444c2c6405fa9b3792af2aae7798c786005a7ce73\nDescription: Linux kernel image for version 5.15.0 on 64 bit x86 SMP\nDescription-md5: c03296464e6f7f5fd5e8bd8d161c5ec9"
+}

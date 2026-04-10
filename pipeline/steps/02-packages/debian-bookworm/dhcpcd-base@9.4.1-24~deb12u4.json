@@ -1,0 +1,8 @@
+{
+  "package_id": "dhcpcd-base@9.4.1-24~deb12u4",
+  "homepage": "https://roy.marples.name/projects/dhcpcd",
+  "maintainer": "Martin-Éric Racine <martin-eric.racine@iki.fi>",
+  "original_maintainer": null,
+  "sha256": "7215943a239b7ee65fe29a249acc7ef49253919835e46895c87cf51c26287131",
+  "raw_entry": "Package: dhcpcd-base\nSource: dhcpcd5\nVersion: 9.4.1-24~deb12u4\nInstalled-Size: 489\nMaintainer: Martin-Éric Racine <martin-eric.racine@iki.fi>\nArchitecture: amd64\nProvides: dhcp-client\nDepends: adduser, libc6 (>= 2.34), libudev1 (>= 183)\nRecommends: wpasupplicant\nSuggests: resolvconf | openresolv | systemd-resolved\nConflicts: dhcpcd5 (<< 9.4.1-2)\nDescription: DHCPv4 and DHCPv6 dual-stack client (binaries and exit hooks)\nHomepage: https://roy.marples.name/projects/dhcpcd\nDescription-md5: ff022f9e9578499337fd475aa9c9d73c\nSection: net\nPriority: optional\nFilename: pool/main/d/dhcpcd5/dhcpcd-base_9.4.1-24~deb12u4_amd64.deb\nSize: 198544\nMD5sum: eaba085fb679dfb6a46822496ae7632a\nSHA256: 7215943a239b7ee65fe29a249acc7ef49253919835e46895c87cf51c26287131"
+}

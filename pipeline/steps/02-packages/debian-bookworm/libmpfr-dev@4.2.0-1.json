@@ -1,0 +1,8 @@
+{
+  "package_id": "libmpfr-dev@4.2.0-1",
+  "homepage": "https://www.mpfr.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9831a86897b68d401ff371a3af5ac2c29b4f9447e0228731ec9f2e571fef3fe5",
+  "raw_entry": "Package: libmpfr-dev\nSource: mpfr4\nVersion: 4.2.0-1\nInstalled-Size: 1287\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nReplaces: libgmp3-dev (<< 4.1.4-3)\nDepends: libgmp-dev, libmpfr6 (= 4.2.0-1)\nSuggests: libmpfr-doc\nBreaks: libgmp3-dev (<< 4.1.4-3)\nDescription: multiple precision floating-point computation developers tools\nMulti-Arch: same\nHomepage: https://www.mpfr.org/\nDescription-md5: a2580b68a7c6f1fcadeefc6b17102b32\nTag: devel::lang:c, devel::library, implemented-in::c, role::devel-lib,\n suite::gnu\nSection: libdevel\nPriority: optional\nFilename: pool/main/m/mpfr4/libmpfr-dev_4.2.0-1_amd64.deb\nSize: 259168\nMD5sum: a62d303517e19db6c204568e7fd62460\nSHA256: 9831a86897b68d401ff371a3af5ac2c29b4f9447e0228731ec9f2e571fef3fe5"
+}

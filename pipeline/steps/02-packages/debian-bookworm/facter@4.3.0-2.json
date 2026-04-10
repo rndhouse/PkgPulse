@@ -1,0 +1,8 @@
+{
+  "package_id": "facter@4.3.0-2",
+  "homepage": "https://github.com/puppetlabs/facter",
+  "maintainer": "Puppet Package Maintainers <pkg-puppet-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4612dc1b600137568b3d3d799905a34360f967850a4c270cf9580b6d51317ab6",
+  "raw_entry": "Package: facter\nVersion: 4.3.0-2\nInstalled-Size: 1589\nMaintainer: Puppet Package Maintainers <pkg-puppet-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: ruby, ruby-hocon (>= 1.3), ruby-thor (>= 1.0.1), ruby-thor (<< 2.0)\nRecommends: dmidecode, pciutils, ruby-sys-filesystem, virt-what\nDescription: collect and display facts about the system\nHomepage: https://github.com/puppetlabs/facter\nDescription-md5: 88cdf9a1db3df211de4539a0570abd0a\nTag: devel::lang:ruby, devel::library, implemented-in::ruby,\n interface::commandline, role::devel-lib, role::program,\n role::shared-lib\nSection: admin\nPriority: optional\nFilename: pool/main/f/facter/facter_4.3.0-2_all.deb\nSize: 158688\nMD5sum: 5a93068db5172f404d98f9f9ef1ee7f7\nSHA256: 4612dc1b600137568b3d3d799905a34360f967850a4c270cf9580b6d51317ab6"
+}

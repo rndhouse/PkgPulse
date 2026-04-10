@@ -1,0 +1,8 @@
+{
+  "package_id": "libmagick++-6.q16-dev@8:6.9.11.60+dfsg-1.6+deb12u5",
+  "homepage": "https://www.imagemagick.org/",
+  "maintainer": "ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d9b3e2b33e37602bb508ceeb5389d9dd950b066c48f4d1c44e06a54666e33844",
+  "raw_entry": "Package: libmagick++-6.q16-dev\nSource: imagemagick\nVersion: 8:6.9.11.60+dfsg-1.6+deb12u5\nInstalled-Size: 1197\nMaintainer: ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libmagick++-dev (<< 8:6.8.3.10-1~)\nProvides: libmagick++-6.defaultquantum-dev, libmagick++-dev (= 8:6.9.11.60+dfsg-1.6+deb12u5)\nDepends: libmagick++-6-headers (= 8:6.9.11.60+dfsg-1.6+deb12u5), libmagick++-6.q16-8 (= 8:6.9.11.60+dfsg-1.6+deb12u5), libmagickcore-6.q16-dev (= 8:6.9.11.60+dfsg-1.6+deb12u5), libmagickwand-6.q16-dev (= 8:6.9.11.60+dfsg-1.6+deb12u5), pkg-config\nPre-Depends: dpkg (>= 1.17.11)\nBreaks: libmagick++-dev (<< 8:6.8.3.10-1~)\nDescription: C++ interface to ImageMagick - development files (Q16)\nMulti-Arch: same\nHomepage: https://www.imagemagick.org/\nDescription-md5: c3c989aa362d5214cb2ded85b4ac9299\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/i/imagemagick/libmagick++-6.q16-dev_6.9.11.60+dfsg-1.6+deb12u5_amd64.deb\nSize: 238216\nMD5sum: 4cb670413639075b9e7547597beb8017\nSHA256: d9b3e2b33e37602bb508ceeb5389d9dd950b066c48f4d1c44e06a54666e33844"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libpmemobj1@1.11.1-3build1",
+  "homepage": "https://pmem.io/pmdk/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Adam Borowski <kilobyte@angband.pl>",
+  "sha256": "404e05b4cac9639172b2af5ab8c3dee863f561cebe158720b880ae8a5001e934",
+  "raw_entry": "Package: libpmemobj1\nArchitecture: amd64\nVersion: 1.11.1-3build1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: pmdk\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Adam Borowski <kilobyte@angband.pl>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 325\nDepends: libpmem1 (= 1.11.1-3build1), libc6 (>= 2.34), libdaxctl1 (>= 64), libndctl6 (>= 64)\nFilename: pool/main/p/pmdk/libpmemobj1_1.11.1-3build1_amd64.deb\nSize: 123994\nMD5sum: ecd79426bf8d8f97994564f5ddc0ab22\nSHA1: c617705b8f651b015f8ab7abbd2f4c361575f859\nSHA256: 404e05b4cac9639172b2af5ab8c3dee863f561cebe158720b880ae8a5001e934\nSHA512: fd302d19b34614f1a8649c2efd43cd22e319f28a649dd2f263c35efe8c8dffcecc246b393042f61e6b4241e987ea45e579c0e6a37a257a325aeb5bf05f3d06d9\nHomepage: https://pmem.io/pmdk/\nDescription: Persistent Memory object store support library\nTask: ubuntu-desktop-raspi\nDescription-md5: 7ba84bd5e05127b370be21b770e51e73"
+}

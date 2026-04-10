@@ -1,0 +1,8 @@
+{
+  "package_id": "bind9-dev@1:9.18.1-1ubuntu1",
+  "homepage": "https://www.isc.org/downloads/bind/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian DNS Team <team+dns@tracker.debian.org>",
+  "sha256": "09217f56c2a0b41a2ffe8cc10506e2d0aac1bad61f9d72b9cd1db336032f16e1",
+  "raw_entry": "Package: bind9-dev\nArchitecture: amd64\nVersion: 1:9.18.1-1ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: devel\nSource: bind9\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian DNS Team <team+dns@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1590\nDepends: bind9-libs (= 1:9.18.1-1ubuntu1)\nBreaks: libbind-dev (<< 1:9.16.0~)\nReplaces: libbind-dev (<< 1:9.16.0~)\nFilename: pool/main/b/bind9/bind9-dev_9.18.1-1ubuntu1_amd64.deb\nSize: 262314\nMD5sum: d3f5b9313df59c3309d05f7b56642fc7\nSHA1: db1a6e45b92c0edca1900c2c830e769bb2e5c136\nSHA256: 09217f56c2a0b41a2ffe8cc10506e2d0aac1bad61f9d72b9cd1db336032f16e1\nSHA512: 159bdcf02b5b29f17d80fce55c7ae620cc66a4a9fafae31f3b2a85a6fff75bc141a635063581351fd5df19ce889fc31a7daa8e3f3c63751738052783fb9f525a\nHomepage: https://www.isc.org/downloads/bind/\nDescription: Static Libraries and Headers used by BIND 9\nDescription-md5: 69797331ca76eb64604dd14b287f8572"
+}

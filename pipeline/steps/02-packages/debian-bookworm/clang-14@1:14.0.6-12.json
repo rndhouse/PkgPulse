@@ -1,0 +1,8 @@
+{
+  "package_id": "clang-14@1:14.0.6-12",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e66721b4fd2c47aa326a4100d9dfdbd8838e04c17479da560d88ac1aab5ea863",
+  "raw_entry": "Package: clang-14\nSource: llvm-toolchain-14\nVersion: 1:14.0.6-12\nInstalled-Size: 346\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: c++-compiler, c-compiler, objc-compiler\nDepends: libc6 (>= 2.34), libclang-cpp14 (>= 1:14.0.6), libgcc-s1 (>= 3.0), libllvm14, libstdc++6 (>= 11), libstdc++-12-dev, libgcc-12-dev, libobjc-12-dev, libclang-common-14-dev (= 1:14.0.6-12), llvm-14-linker-tools (= 1:14.0.6-12), libclang1-14 (= 1:14.0.6-12), libc6-dev, binutils\nRecommends: llvm-14-dev, python3\nSuggests: clang-14-doc, wasi-libc\nDescription: C, C++ and Objective-C compiler\nHomepage: https://www.llvm.org/\nDescription-md5: c364160e44345420df0f2e97b3082b69\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-14/clang-14_14.0.6-12_amd64.deb\nSize: 101936\nMD5sum: 9ee7a9bfb0973fbc60bca52385dd2e2d\nSHA256: e66721b4fd2c47aa326a4100d9dfdbd8838e04c17479da560d88ac1aab5ea863"
+}

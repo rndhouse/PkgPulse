@@ -1,0 +1,8 @@
+{
+  "package_id": "sra-toolkit@3.0.3+dfsg-6~deb12u1",
+  "homepage": "https://github.com/ncbi/sra-tools/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e58bbbf503590c2a4cfdf98da42066330723aa6e46be95fd2b77c758fcbabce0",
+  "raw_entry": "Package: sra-toolkit\nSource: sra-sdk\nVersion: 3.0.3+dfsg-6~deb12u1\nInstalled-Size: 17192\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbz2-1.0, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libhdf5-103-1, libmagic1 (>= 5.12), libncbi-vdb3 (>= 3.0.2+dfsg), libncbi-wvdb3 (>= 3.0.2+dfsg), libre2-9 (>= 20201101+dfsg), libssl3 (>= 3.0.0), libstdc++6 (>= 12), libxml2 (>= 2.7.4), zlib1g (>= 1:1.2.2)\nRecommends: med-config\nDescription: utilities for the NCBI Sequence Read Archive\nHomepage: https://github.com/ncbi/sra-tools/\nDescription-md5: 1a61cd8ef6f417d5f86c6c13697e7a05\nSection: science\nPriority: optional\nFilename: pool/main/s/sra-sdk/sra-toolkit_3.0.3+dfsg-6~deb12u1_amd64.deb\nSize: 6755716\nMD5sum: 03b8d093e35c3515a3b68d01f7725212\nSHA256: e58bbbf503590c2a4cfdf98da42066330723aa6e46be95fd2b77c758fcbabce0"
+}

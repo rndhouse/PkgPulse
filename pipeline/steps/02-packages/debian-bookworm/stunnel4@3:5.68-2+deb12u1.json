@@ -1,0 +1,8 @@
+{
+  "package_id": "stunnel4@3:5.68-2+deb12u1",
+  "homepage": "https://www.stunnel.org/",
+  "maintainer": "Peter Pentchev <roam@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b645fca2329d96d1a51cdf3dc35be8e3fca5cc2e56e23b0d36de152c2fd71d17",
+  "raw_entry": "Package: stunnel4\nVersion: 3:5.68-2+deb12u1\nInstalled-Size: 539\nMaintainer: Peter Pentchev <roam@debian.org>\nArchitecture: amd64\nProvides: stunnel\nDepends: libc6 (>= 2.34), libssl3 (>= 3.0.0), libsystemd0, libwrap0 (>= 7.6-4~), init-system-helpers (>= 1.51), systemd | systemd-standalone-sysusers | systemd-sysusers, perl:any, netbase, openssl\nPre-Depends: adduser\nSuggests: logcheck-database\nDescription: Universal SSL tunnel for network daemons\nHomepage: https://www.stunnel.org/\nDescription-md5: a9bd9f53bcb49101cf9d050b080d160c\nTag: implemented-in::c, interface::commandline, interface::daemon,\n network::client, network::server, protocol::ssl, role::program,\n security::cryptography, use::proxying\nSection: net\nPriority: optional\nFilename: pool/main/s/stunnel4/stunnel4_5.68-2+deb12u1_amd64.deb\nSize: 206812\nMD5sum: 4189b16147cbf110f77e2bc35ae98db7\nSHA256: b645fca2329d96d1a51cdf3dc35be8e3fca5cc2e56e23b0d36de152c2fd71d17"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libopencl-clang-15-dev@15.0.0-2",
+  "homepage": "https://github.com/intel/opencl-clang",
+  "maintainer": "Debian OpenCL team <pkg-opencl-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4b78b30e10b18f6ef1aa4792510c658f75067b6c2dfa9b558c64dfd890db436d",
+  "raw_entry": "Package: libopencl-clang-15-dev\nSource: opencl-clang-15\nVersion: 15.0.0-2\nInstalled-Size: 20\nMaintainer: Debian OpenCL team <pkg-opencl-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libopencl-clang-dev (<< 13.0.0-2~), libopencl-clang-x.y-dev\nProvides: libopencl-clang-x.y-dev\nDepends: libopencl-clang15 (= 15.0.0-2)\nConflicts: libopencl-clang-x.y-dev\nBreaks: libopencl-clang-dev (<< 13.0.0-2~)\nDescription: thin wrapper for clang -- development files\nMulti-Arch: same\nHomepage: https://github.com/intel/opencl-clang\nDescription-md5: a3778115ad90d0947318a4ca025d1360\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/o/opencl-clang-15/libopencl-clang-15-dev_15.0.0-2_amd64.deb\nSize: 5572\nMD5sum: feb05d3d425d65dfc03a1586cd4eab12\nSHA256: 4b78b30e10b18f6ef1aa4792510c658f75067b6c2dfa9b558c64dfd890db436d"
+}

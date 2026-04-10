@@ -1,0 +1,8 @@
+{
+  "package_id": "guake@3.9.0-2",
+  "homepage": "http://guake-project.org",
+  "maintainer": "Daniel Echeverri <epsilon@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c427bdd94c1acaf6b8be19d79d2bb911a554d39c231718d7f2c578770fa3d008",
+  "raw_entry": "Package: guake\nVersion: 3.9.0-2\nInstalled-Size: 1760\nMaintainer: Daniel Echeverri <epsilon@debian.org>\nArchitecture: all\nDepends: python3-setuptools-scm, python3-cairo, python3-yaml, python3-gi-cairo, python3-gi (>= 3.26.1), python3-dbus (>= 1.2.4), gir1.2-notify-0.7 (>= 0.7.7), gir1.2-vte-2.91 (>= 0.50.2), gir1.2-gtk-3.0 (>= 3.22.26), gir1.2-keybinder-3.0 (>= 0.3.2), gir1.2-glib-2.0 (>= 1.54.1), gir1.2-pango-1.0 (>= 1.40.14), gir1.2-wnck-3.0, default-dbus-session-bus | dbus-session-bus, libglib2.0-bin, libutempter0, dconf-gsettings-backend | gsettings-backend, python3-importlib-metadata | python3 (>> 3.8), python3:any\nSuggests: numix-gtk-theme\nDescription: Drop-down terminal for GNOME Desktop Environment\nHomepage: http://guake-project.org\nDescription-md5: dea59684bb9d39df8af8a54964b9acc8\nTag: interface::graphical, interface::x11, role::program, suite::gnome,\n uitoolkit::gtk, x11::application, x11::terminal\nSection: x11\nPriority: optional\nFilename: pool/main/g/guake/guake_3.9.0-2_all.deb\nSize: 416840\nMD5sum: 928995c75d8cc0e561d3a89b6379f795\nSHA256: c427bdd94c1acaf6b8be19d79d2bb911a554d39c231718d7f2c578770fa3d008"
+}

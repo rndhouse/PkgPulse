@@ -1,0 +1,8 @@
+{
+  "package_id": "lftp@4.9.2-2+b1",
+  "homepage": "https://lftp.yar.ru",
+  "maintainer": "Noël Köthe <noel@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f4e47d3709716cb4331be8c290fb9d07c34cc3ee68e318ae0e84e205dd68f7f2",
+  "raw_entry": "Package: lftp\nSource: lftp (4.9.2-2)\nVersion: 4.9.2-2+b1\nInstalled-Size: 2361\nMaintainer: Noël Köthe <noel@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libgnutls30 (>= 3.7.5), libidn2-0 (>= 2.0.0), libreadline8 (>= 6.0), libstdc++6 (>= 5), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4), netbase\nRecommends: ssh-client | openssh-client\nDescription: Sophisticated command-line FTP/HTTP/BitTorrent client programs\nHomepage: https://lftp.yar.ru\nDescription-md5: a4340506ec33e727d20a43b185d30cc6\nTag: interface::commandline, interface::shell, interface::text-mode,\n network::client, protocol::ftp, protocol::http, protocol::ipv6,\n protocol::sftp, protocol::ssl, role::program, scope::utility,\n uitoolkit::ncurses, use::downloading, works-with::file\nSection: net\nPriority: optional\nFilename: pool/main/l/lftp/lftp_4.9.2-2+b1_amd64.deb\nSize: 774404\nMD5sum: 1ef413cf5663bc0690f12d774e0dce9c\nSHA256: f4e47d3709716cb4331be8c290fb9d07c34cc3ee68e318ae0e84e205dd68f7f2"
+}

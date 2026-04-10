@@ -1,0 +1,8 @@
+{
+  "package_id": "netdata-web@1.37.1-2",
+  "homepage": "https://github.com/netdata/netdata",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "d243a3f61111da84deffaf0b26455020d5fa18449d596d22d028713f3072e496",
+  "raw_entry": "Package: netdata-web\nSource: netdata\nVersion: 1.37.1-2\nInstalled-Size: 27157\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: all\nReplaces: netdata-data\nDepends: fonts-font-awesome, libjs-bootstrap, netdata-core (>= 1.37.1-2) | netdata-core-no-sse (>= 1.37.1-2)\nEnhances: netdata-core, netdata-core-no-sse\nConflicts: netdata-data\nDescription: real-time performance monitoring (web)\nHomepage: https://github.com/netdata/netdata\nDescription-md5: 3ed85ae4ec7fa18e84aaedf0bfea8e4e\nSection: net\nPriority: optional\nFilename: pool/main/n/netdata/netdata-web_1.37.1-2_all.deb\nSize: 7562708\nMD5sum: f46edcf889cf845a9c4a8786729632b0\nSHA256: d243a3f61111da84deffaf0b26455020d5fa18449d596d22d028713f3072e496"
+}

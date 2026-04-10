@@ -1,0 +1,8 @@
+{
+  "package_id": "unison-2.52-gtk@2.52.1-1",
+  "homepage": "http://www.cis.upenn.edu/~bcpierce/unison/",
+  "maintainer": "Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b73027cbef33029edbea19c7096383d39702de6416d0048c5655f7ed741efad9",
+  "raw_entry": "Package: unison-2.52-gtk\nSource: unison-2.52\nVersion: 2.52.1-1\nInstalled-Size: 7582\nMaintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>\nArchitecture: amd64\nReplaces: unison-gtk (<< 2.48.4-5~)\nDepends: unison-2.52, libc6 (>= 2.35), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.35.9), libgtk2.0-0 (>= 2.24.0), libpango-1.0-0 (>= 1.22.0)\nRecommends: ssh-askpass, ssh-client | openssh-client\nBreaks: unison-gtk (<< 2.48.4-5~)\nDescription: file-synchronization tool for Unix and Windows with GTK+ interface\nHomepage: http://www.cis.upenn.edu/~bcpierce/unison/\nDescription-md5: bf480c6d029a683c396a23f3dd9191d9\nTag: uitoolkit::gtk\nSection: utils\nPriority: optional\nFilename: pool/main/u/unison-2.52/unison-2.52-gtk_2.52.1-1_amd64.deb\nSize: 1753720\nMD5sum: 56c337559593dc478363a27cc66743b6\nSHA256: b73027cbef33029edbea19c7096383d39702de6416d0048c5655f7ed741efad9"
+}

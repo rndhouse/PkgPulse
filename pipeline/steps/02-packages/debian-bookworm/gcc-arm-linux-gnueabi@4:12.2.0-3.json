@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-arm-linux-gnueabi@4:12.2.0-3",
+  "homepage": null,
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7379757e941428033e8710579fa387d86ba294604517f989e68acaaf3232cab1",
+  "raw_entry": "Package: gcc-arm-linux-gnueabi\nSource: gcc-defaults (1.203)\nVersion: 4:12.2.0-3\nInstalled-Size: 25\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: cpp-arm-linux-gnueabi (= 4:12.2.0-3), gcc-12-arm-linux-gnueabi (>= 12.2.0-1~)\nRecommends: libc6-dev-armel-cross | libc-dev-armel-cross\nSuggests: make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb-arm-linux-gnueabi, gcc-doc\nDescription: GNU C compiler for the armel architecture\nMulti-Arch: foreign\nDescription-md5: 2110a2ee344f1a65d3401a41cc0d42a7\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-defaults/gcc-arm-linux-gnueabi_12.2.0-3_amd64.deb\nSize: 1472\nMD5sum: 5d0dc2c051fbc8ee9c79bc43bddd2fb9\nSHA256: 7379757e941428033e8710579fa387d86ba294604517f989e68acaaf3232cab1"
+}

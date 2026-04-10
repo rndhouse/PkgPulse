@@ -1,0 +1,8 @@
+{
+  "package_id": "pcsxr@1.9.94-5+b1",
+  "homepage": "http://pcsxr.codeplex.com/",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5f5c8bb442c865b2fc07ccdb1eb687228343e0e10a577bb2f44463b2e0fd3b83",
+  "raw_entry": "Package: pcsxr\nSource: pcsxr (1.9.94-5)\nVersion: 1.9.94-5+b1\nInstalled-Size: 2457\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: pcsx, pcsx-bin, pcsx-i18n, psemu-drive-cdrmooby, psemu-input-omnijoy, psemu-input-padjoy, psemu-sound-alsa, psemu-sound-oss, psemu-video-x11\nDepends: libc6 (>= 2.15), libgdk-pixbuf-2.0-0 (>= 2.22.0), libgl1, libglib2.0-0 (>= 2.35.9), libgtk-3-0 (>= 3.0.0), libpango-1.0-0 (>= 1.14.0), libsdl2-2.0-0 (>= 2.0.12), libx11-6, libxext6, libxtst6, libxv1, libxxf86vm1, zlib1g (>= 1:1.1.4)\nConflicts: pcsx, pcsx-bin, pcsx-df, pcsx-i18n, psemu-drive-cdrmooby, psemu-input-omnijoy, psemu-input-padjoy, psemu-sound-alsa, psemu-sound-oss, psemu-video-x11\nDescription: Sony PlayStation emulator\nHomepage: http://pcsxr.codeplex.com/\nDescription-md5: a807c86d8c63129ed19641e951f5a0da\nTag: hardware::emulation, hardware::input:joystick, hardware::input:keyboard,\n hardware::input:mouse, implemented-in::c, interface::3d,\n interface::graphical, interface::x11, role::program,\n scope::application, uitoolkit::gtk, uitoolkit::sdl, use::gameplaying,\n works-with::audio, x11::application\nSection: games\nPriority: optional\nFilename: pool/main/p/pcsxr/pcsxr_1.9.94-5+b1_amd64.deb\nSize: 663684\nMD5sum: 9a38def374454e5fc3409db9c7498c11\nSHA256: 5f5c8bb442c865b2fc07ccdb1eb687228343e0e10a577bb2f44463b2e0fd3b83"
+}

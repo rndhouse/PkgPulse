@@ -1,0 +1,8 @@
+{
+  "package_id": "libllvm-15-ocaml-dev@1:15.0.6-4+b1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e4815a8d1e8ae5048d1be8b4f97eb3bd5bd02d9aff85827055deacdcf5e54d61",
+  "raw_entry": "Package: libllvm-15-ocaml-dev\nSource: llvm-toolchain-15 (1:15.0.6-4)\nVersion: 1:15.0.6-4+b1\nInstalled-Size: 4316\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libllvm-x.y-ocaml-dev\nProvides: libllvm-x.y-ocaml-dev\nDepends: llvm-15-dev (= 1:15.0.6-4+b1)\nSuggests: llvm-15-doc\nConflicts: libllvm-x.y-ocaml-dev\nDescription: Modular compiler and toolchain technologies, OCaml bindings\nHomepage: https://www.llvm.org/\nDescription-md5: 7727e410aa3baa784cb47a4afb95f4e8\nSection: ocaml\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-15/libllvm-15-ocaml-dev_15.0.6-4+b1_amd64.deb\nSize: 490036\nMD5sum: c77598442081296dacddf92336a090b2\nSHA256: e4815a8d1e8ae5048d1be8b4f97eb3bd5bd02d9aff85827055deacdcf5e54d61"
+}

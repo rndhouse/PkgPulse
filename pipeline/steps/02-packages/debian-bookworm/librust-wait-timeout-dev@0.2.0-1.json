@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-wait-timeout-dev@0.2.0-1",
+  "homepage": "https://github.com/alexcrichton/wait-timeout",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "f9bcecedd4594004fb980d411f3ed6baefcc11aebaafb1c6438217fd41ebae4a",
+  "raw_entry": "Package: librust-wait-timeout-dev\nSource: rust-wait-timeout\nVersion: 0.2.0-1\nInstalled-Size: 58\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-wait-timeout+default-dev (= 0.2.0-1), librust-wait-timeout-0+default-dev (= 0.2.0-1), librust-wait-timeout-0-dev (= 0.2.0-1), librust-wait-timeout-0.2+default-dev (= 0.2.0-1), librust-wait-timeout-0.2-dev (= 0.2.0-1), librust-wait-timeout-0.2.0+default-dev (= 0.2.0-1), librust-wait-timeout-0.2.0-dev (= 0.2.0-1)\nDepends: librust-libc-0.2+default-dev\nDescription: Wait on a child process with a timeout, cross-platform - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/alexcrichton/wait-timeout\nDescription-md5: 860cf94c5be0df0ad291f50a481a2482\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-wait-timeout/librust-wait-timeout-dev_0.2.0-1_amd64.deb\nSize: 13880\nMD5sum: 307e494101ca9adad9217515584ab0cf\nSHA256: f9bcecedd4594004fb980d411f3ed6baefcc11aebaafb1c6438217fd41ebae4a"
+}

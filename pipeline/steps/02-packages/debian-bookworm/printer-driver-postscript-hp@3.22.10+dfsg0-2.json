@@ -1,0 +1,8 @@
+{
+  "package_id": "printer-driver-postscript-hp@3.22.10+dfsg0-2",
+  "homepage": "https://developers.hp.com/hp-linux-imaging-and-printing",
+  "maintainer": "Debian Printing Team <debian-printing@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9daf00e26ca7e64c90ddf0b32769f27c0ef042ea5028ada2f9f6182c6a4d2faf",
+  "raw_entry": "Package: printer-driver-postscript-hp\nSource: hplip\nVersion: 3.22.10+dfsg0-2\nInstalled-Size: 1586\nMaintainer: Debian Printing Team <debian-printing@lists.debian.org>\nArchitecture: amd64\nReplaces: hplip (<< 3.18.3+dfsg0-1~)\nDepends: python3:any, xz-utils, libc6 (>= 2.34), libcups2 (>= 1.4.0)\nSuggests: hplip (>= 3.22.10+dfsg0-2)\nBreaks: hplip (<< 3.18.3+dfsg0-1~)\nDescription: HP Printers PostScript Descriptions\nHomepage: https://developers.hp.com/hp-linux-imaging-and-printing\nDescription-md5: a4f2a7386b4164a6709665b9dbe23d95\nSection: utils\nPriority: optional\nFilename: pool/main/h/hplip/printer-driver-postscript-hp_3.22.10+dfsg0-2_amd64.deb\nSize: 1211836\nMD5sum: 3cf8e50fca3cb150bd68e1a68a386edb\nSHA256: 9daf00e26ca7e64c90ddf0b32769f27c0ef042ea5028ada2f9f6182c6a4d2faf"
+}

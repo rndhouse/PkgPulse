@@ -1,0 +1,8 @@
+{
+  "package_id": "slurm-wlm-influxdb-plugin-dev@22.05.8-4+deb12u3",
+  "homepage": "http://slurm.schedmd.com",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9e048745455133f4981c73ed5544b92fe00a89115e27597dcd18f7c02c11f55e",
+  "raw_entry": "Package: slurm-wlm-influxdb-plugin-dev\nSource: slurm-wlm\nVersion: 22.05.8-4+deb12u3\nInstalled-Size: 90\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nReplaces: slurm-wlm-basic-plugins-dev (<< 22.05.7-1)\nDepends: slurm-wlm-basic-plugins-dev (= 22.05.8-4+deb12u3), slurm-wlm-influxdb-plugin (= 22.05.8-4+deb12u3)\nBreaks: slurm-wlm-basic-plugins-dev (<< 22.05.7-1)\nDescription: Slurm InfluxDB plugin development files\nHomepage: http://slurm.schedmd.com\nDescription-md5: 959d679f67ed22ae8d0f91c6cc18a325\nSection: devel\nPriority: optional\nFilename: pool/main/s/slurm-wlm/slurm-wlm-influxdb-plugin-dev_22.05.8-4+deb12u3_amd64.deb\nSize: 20860\nMD5sum: 37e55defedc50a2a7255a64b02088864\nSHA256: 9e048745455133f4981c73ed5544b92fe00a89115e27597dcd18f7c02c11f55e"
+}

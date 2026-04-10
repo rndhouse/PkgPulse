@@ -1,0 +1,8 @@
+{
+  "package_id": "fence-agents@4.12.1-1",
+  "homepage": "https://github.com/ClusterLabs/fence-agents",
+  "maintainer": "Debian HA Maintainers <debian-ha-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "3734070008ff36d38eb3573e63ee62721e0a23fe56de11a85a537400acdccee8",
+  "raw_entry": "Package: fence-agents\nVersion: 4.12.1-1\nInstalled-Size: 994\nMaintainer: Debian HA Maintainers <debian-ha-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: cman (<= 3.0.12-2ubuntu4)\nDepends: python3:any, libc6 (>= 2.34), python3-boto3, python3-googleapi, python3-oauth2client, python3-pycurl, python3-pexpect, python3-requests, python3-suds\nRecommends: libnet-telnet-perl, openssh-client, sg3-utils, snmp\nSuggests: fence-virt, python3-adal, python3-azure, python3-keystoneauth1, python3-keystoneclient, python3-novaclient, python3-kubernetes\nBreaks: cman (<= 3.0.12-2ubuntu4)\nDescription: Fence Agents for Red Hat Cluster\nHomepage: https://github.com/ClusterLabs/fence-agents\nDescription-md5: e7801ca7300d9dccace01965fd1fe5a6\nSection: admin\nPriority: optional\nFilename: pool/main/f/fence-agents/fence-agents_4.12.1-1_amd64.deb\nSize: 291260\nMD5sum: c48155f30c9bbdd7f1b6dbbdc924164b\nSHA256: 3734070008ff36d38eb3573e63ee62721e0a23fe56de11a85a537400acdccee8"
+}

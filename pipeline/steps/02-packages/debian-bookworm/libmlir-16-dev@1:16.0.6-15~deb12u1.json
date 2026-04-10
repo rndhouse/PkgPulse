@@ -1,0 +1,8 @@
+{
+  "package_id": "libmlir-16-dev@1:16.0.6-15~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "aebced8c1b629dbe7e9f1db42b25f7032556da1d30a63521b4a4f406e076117b",
+  "raw_entry": "Package: libmlir-16-dev\nSource: llvm-toolchain-16\nVersion: 1:16.0.6-15~deb12u1\nInstalled-Size: 216490\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libmlir-dev, libmlir-x.y-dev\nProvides: libmlir-x.y-dev\nDepends: libmlir-16 (= 1:16.0.6-15~deb12u1)\nConflicts: libmlir-x.y-dev\nBreaks: libmlir-dev\nDescription: Multi-Level Intermediate Representation library\nMulti-Arch: same\nHomepage: https://www.llvm.org/\nDescription-md5: b2671453793175bc5bd7c93d05c96c40\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-16/libmlir-16-dev_16.0.6-15~deb12u1_amd64.deb\nSize: 14512596\nMD5sum: 0274e3c9bbd12357b96edb3d3a38e8cc\nSHA256: aebced8c1b629dbe7e9f1db42b25f7032556da1d30a63521b4a4f406e076117b"
+}

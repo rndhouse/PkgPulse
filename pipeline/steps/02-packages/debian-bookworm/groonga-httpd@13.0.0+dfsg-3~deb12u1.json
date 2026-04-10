@@ -1,0 +1,8 @@
+{
+  "package_id": "groonga-httpd@13.0.0+dfsg-3~deb12u1",
+  "homepage": "https://groonga.org/",
+  "maintainer": "Kentaro Hayashi <kenhys@xdump.org>",
+  "original_maintainer": null,
+  "sha256": "1318dc7cc481feae082aca8e11be0be5c1bdbecd1b3fb6b76489a31800282cd6",
+  "raw_entry": "Package: groonga-httpd\nSource: groonga\nVersion: 13.0.0+dfsg-3~deb12u1\nInstalled-Size: 1252\nMaintainer: Kentaro Hayashi <kenhys@xdump.org>\nArchitecture: amd64\nReplaces: groonga-server-http (<< 4.0.8-1)\nDepends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libgroonga0 (>= 13.0.0+dfsg), libpcre2-8-0 (>= 10.22), libssl3 (>= 3.0.0), zlib1g (>= 1:1.1.4), curl, groonga-server-common (= 13.0.0+dfsg-3~deb12u1), sysvinit-utils (>= 3.05-4)\nPre-Depends: init-system-helpers (>= 1.54~)\nBreaks: groonga-server-http (<< 4.0.8-1)\nDescription: Groonga HTTP server\nHomepage: https://groonga.org/\nDescription-md5: 60fc314d7a089b94e68afb9f71cdc8cc\nSection: database\nPriority: optional\nFilename: pool/main/g/groonga/groonga-httpd_13.0.0+dfsg-3~deb12u1_amd64.deb\nSize: 430876\nMD5sum: 61024a4a660754813caa14bafdd8d444\nSHA256: 1318dc7cc481feae082aca8e11be0be5c1bdbecd1b3fb6b76489a31800282cd6"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "hardinfo@0.5.1+git20180227-2.1+b1",
+  "homepage": "http://hardinfo.org",
+  "maintainer": "Simon Quigley <tsimonq2@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ab2a46d23c8764f9c6e045f76419d76b0c5eebf4242c5b2afed527c64f5907eb",
+  "raw_entry": "Package: hardinfo\nSource: hardinfo (0.5.1+git20180227-2.1)\nVersion: 0.5.1+git20180227-2.1+b1\nInstalled-Size: 871\nMaintainer: Simon Quigley <tsimonq2@debian.org>\nArchitecture: amd64\nDepends: pciutils (>= 1:2.1.11-10), zlib1g-dev, libc6 (>= 2.27), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.43.2), libgtk2.0-0 (>= 2.18.0), libpango-1.0-0 (>= 1.14.0)\nRecommends: lm-sensors\nSuggests: mesa-utils\nDescription: Displays system information\nHomepage: http://hardinfo.org\nDescription-md5: 19d3763ccb20f95253134c924f126657\nTag: hardware::detection, interface::graphical, interface::x11,\n role::program, scope::utility, uitoolkit::gtk, use::scanning,\n use::viewing, x11::application\nSection: x11\nPriority: optional\nFilename: pool/main/h/hardinfo/hardinfo_0.5.1+git20180227-2.1+b1_amd64.deb\nSize: 323716\nMD5sum: d9572df5212cb4c2ec4d853a42c58ed3\nSHA256: ab2a46d23c8764f9c6e045f76419d76b0c5eebf4242c5b2afed527c64f5907eb"
+}

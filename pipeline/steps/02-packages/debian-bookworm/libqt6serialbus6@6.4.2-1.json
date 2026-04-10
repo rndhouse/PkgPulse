@@ -1,0 +1,8 @@
+{
+  "package_id": "libqt6serialbus6@6.4.2-1",
+  "homepage": "https://www.qt.io/developers/",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6afc808f1aa9305726cb26b5822469a5475a1ac36f944f0532bcf09a4168e603",
+  "raw_entry": "Package: libqt6serialbus6\nSource: qt6-serialbus\nVersion: 6.4.2-1\nInstalled-Size: 602\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: libqt6serialbus6-plugins (<< 6.3.1-3~)\nDepends: libc6 (>= 2.14), libqt6core6 (>= 6.4.2+dfsg~), libqt6network6 (>= 6.4.2+dfsg~), libqt6serialport6 (>= 6.2.1), libstdc++6 (>= 11), qt6-base-abi (= 6.4.2)\nBreaks: libqt6serialbus6-plugins (<< 6.3.1-3~)\nDescription: Qt 6 Serial Bus library\nMulti-Arch: same\nHomepage: https://www.qt.io/developers/\nDescription-md5: 4c5cd03296a939557e8b39ab56031738\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/q/qt6-serialbus/libqt6serialbus6_6.4.2-1_amd64.deb\nSize: 160940\nMD5sum: 9432eaec2fd8a9fd52252b70e4b8b7eb\nSHA256: 6afc808f1aa9305726cb26b5822469a5475a1ac36f944f0532bcf09a4168e603"
+}

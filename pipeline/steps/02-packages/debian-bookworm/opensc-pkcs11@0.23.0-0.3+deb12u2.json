@@ -1,0 +1,8 @@
+{
+  "package_id": "opensc-pkcs11@0.23.0-0.3+deb12u2",
+  "homepage": "https://github.com/OpenSC/OpenSC/wiki",
+  "maintainer": "Debian OpenSC Maintainers <pkg-opensc-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c10abd389a7ae721099196f900902400090cd5bd0ab2deba0831d4a226275188",
+  "raw_entry": "Package: opensc-pkcs11\nSource: opensc\nVersion: 0.23.0-0.3+deb12u2\nInstalled-Size: 2890\nMaintainer: Debian OpenSC Maintainers <pkg-opensc-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libopensc2 (<< 0.12.0)\nDepends: libc6 (>= 2.34), libglib2.0-0 (>= 2.39.4), libssl3 (>= 3.0.0), zlib1g (>= 1:1.1.4)\nBreaks: libopensc2 (<< 0.12.0)\nDescription: Smart card utilities with support for PKCS#15 compatible cards\nMulti-Arch: same\nHomepage: https://github.com/OpenSC/OpenSC/wiki\nDescription-md5: 4bfd632319e7965d997cb39daf7d24ac\nSection: utils\nPriority: optional\nFilename: pool/main/o/opensc/opensc-pkcs11_0.23.0-0.3+deb12u2_amd64.deb\nSize: 916528\nMD5sum: 59fe18a20794fdfd8e39fa07ea880df9\nSHA256: c10abd389a7ae721099196f900902400090cd5bd0ab2deba0831d4a226275188"
+}

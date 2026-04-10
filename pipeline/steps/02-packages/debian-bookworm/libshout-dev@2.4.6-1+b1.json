@@ -1,0 +1,8 @@
+{
+  "package_id": "libshout-dev@2.4.6-1+b1",
+  "homepage": "https://www.icecast.org/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "da0bf1c76ae45a05a2abea6c734fc489143025aa277ceb1cc9b527d1576c4408",
+  "raw_entry": "Package: libshout-dev\nSource: libshout (2.4.6-1)\nVersion: 2.4.6-1+b1\nInstalled-Size: 245\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nReplaces: libshout3-dev (<< 2.4.5~)\nProvides: libshout3-dev\nDepends: libshout3 (= 2.4.6-1+b1), libogg-dev, libspeex-dev, libssl-dev, libtheora-dev, libvorbis-dev, pkg-config\nBreaks: libshout3-dev (<< 2.4.5~)\nDescription: MP3/Ogg Vorbis broadcast streaming library (development)\nMulti-Arch: same\nHomepage: https://www.icecast.org/\nDescription-md5: fc281a7137ac6e777c64b71d63f5b598\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libs/libshout/libshout-dev_2.4.6-1+b1_amd64.deb\nSize: 63600\nMD5sum: e399c84900a0ca2e85e876291a9adf68\nSHA256: da0bf1c76ae45a05a2abea6c734fc489143025aa277ceb1cc9b527d1576c4408"
+}

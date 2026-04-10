@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-clang-19@1:19.1.7-3~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d5e080c879d50a3901048666f31b9b80a146b2a53b01151d4381083d446757a9",
+  "raw_entry": "Package: python3-clang-19\nSource: llvm-toolchain-19\nVersion: 1:19.1.7-3~deb12u1\nInstalled-Size: 182\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: python-clang-x.y\nProvides: python-clang-x.y\nDepends: python3, libclang-19-dev\nConflicts: python-clang-x.y\nDescription: Clang Python Bindings\nHomepage: https://www.llvm.org/\nDescription-md5: 2c9b6237594ba364f2afb9b0458f2f14\nSection: python\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-19/python3-clang-19_19.1.7-3~deb12u1_amd64.deb\nSize: 70252\nMD5sum: b05e3bdf13095e3137f9eecfc55911ff\nSHA256: d5e080c879d50a3901048666f31b9b80a146b2a53b01151d4381083d446757a9"
+}

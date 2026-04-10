@@ -1,0 +1,8 @@
+{
+  "package_id": "elpa-muse@3.20+dfsg-7",
+  "homepage": "https://www.gnu.org/software/emacs-muse/index.html",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4a86f108e9185d8512e4281069e6cd6d28d1a3857b1ef0c0bee0b4adac2df49a",
+  "raw_entry": "Package: elpa-muse\nSource: muse-el\nVersion: 3.20+dfsg-7\nInstalled-Size: 905\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nReplaces: muse-el (<< 3.20+dfsg-5)\nProvides: muse-el\nDepends: dh-elpa-helper, emacsen-common, elpa-htmlize\nRecommends: emacs (>= 46.0), doc-base, texlive-latex-base\nEnhances: emacs\nBreaks: muse-el (<< 3.20+dfsg-5)\nDescription: author and publish projects using Wiki-like markup\nHomepage: https://www.gnu.org/software/emacs-muse/index.html\nDescription-md5: ea3d83498ca32602364be186e7f3e4f7\nTag: implemented-in::lisp, role::plugin, suite::emacs, use::editing,\n works-with-format::TODO, works-with-format::docbook,\n works-with-format::html, works-with-format::plaintext,\n works-with-format::tex, works-with-format::xml:rss, works-with::text\nSection: editors\nPriority: optional\nFilename: pool/main/m/muse-el/elpa-muse_3.20+dfsg-7_all.deb\nSize: 293672\nMD5sum: ff6f3c2478b583091945e15a24c43aec\nSHA256: 4a86f108e9185d8512e4281069e6cd6d28d1a3857b1ef0c0bee0b4adac2df49a"
+}

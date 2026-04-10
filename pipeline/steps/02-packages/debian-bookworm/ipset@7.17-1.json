@@ -1,0 +1,8 @@
+{
+  "package_id": "ipset@7.17-1",
+  "homepage": "https://ipset.netfilter.org/",
+  "maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4bcc86f6658ca92fe2e21a6a7d4fd162d3b94ec3cdc709a9cf05f0a8ad9c7725",
+  "raw_entry": "Package: ipset\nVersion: 7.17-1\nInstalled-Size: 138\nMaintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: ipset-7.17\nDepends: libc6 (>= 2.34), libipset13 (>= 7.15-1~)\nRecommends: iptables\nBreaks: xtables-addons-common (<< 1.41~)\nDescription: administration tool for kernel IP sets\nHomepage: https://ipset.netfilter.org/\nDescription-md5: d87e199641d9d6fbb0e52a65cf412bde\nTag: implemented-in::c, role::program\nSection: net\nPriority: optional\nFilename: pool/main/i/ipset/ipset_7.17-1_amd64.deb\nSize: 45656\nMD5sum: b8a5868882f400cf453380cc1f265229\nSHA256: 4bcc86f6658ca92fe2e21a6a7d4fd162d3b94ec3cdc709a9cf05f0a8ad9c7725"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gddccontrol@0.6.1-1",
+  "homepage": "https://github.com/ddccontrol/ddccontrol",
+  "maintainer": "Barak A. Pearlmutter <bap@debian.org>",
+  "original_maintainer": null,
+  "sha256": "cb5970c2be0d6f40c54505d29a3dacb6fa7802eaece43deeebc66df1b5490d38",
+  "raw_entry": "Package: gddccontrol\nSource: ddccontrol\nVersion: 0.6.1-1\nInstalled-Size: 95\nMaintainer: Barak A. Pearlmutter <bap@debian.org>\nArchitecture: amd64\nDepends: ddccontrol (= 0.6.1-1), libc6 (>= 2.34), libddccontrol0 (>= 0.5.2-1), libglib2.0-0 (>= 2.31.8), libgtk2.0-0 (>= 2.8.0), libpango-1.0-0 (>= 1.14.0)\nEnhances: ddccontrol\nDescription: program to control monitor parameters (graphical interface)\nHomepage: https://github.com/ddccontrol/ddccontrol\nDescription-md5: 230512d347910986616da4777d340cf3\nTag: admin::configuring, implemented-in::c, interface::graphical,\n interface::x11, role::program, scope::utility, uitoolkit::gtk,\n use::configuring, x11::application\nSection: utils\nPriority: optional\nFilename: pool/main/d/ddccontrol/gddccontrol_0.6.1-1_amd64.deb\nSize: 29464\nMD5sum: 27cc90db29621e60931b9542ecba417c\nSHA256: cb5970c2be0d6f40c54505d29a3dacb6fa7802eaece43deeebc66df1b5490d38"
+}

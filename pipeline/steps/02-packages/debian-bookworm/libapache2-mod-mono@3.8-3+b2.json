@@ -1,0 +1,8 @@
+{
+  "package_id": "libapache2-mod-mono@3.8-3+b2",
+  "homepage": "http://www.mono-project.com/Mod_mono",
+  "maintainer": "Debian Mono Group <pkg-mono-group@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b60d5b3ff4b53f72cf1af6525de0ec67d6d68a14d56e2c3704bb00a7d285649b",
+  "raw_entry": "Package: libapache2-mod-mono\nSource: mod-mono (3.8-3)\nVersion: 3.8-3+b2\nInstalled-Size: 128\nMaintainer: Debian Mono Group <pkg-mono-group@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: apache2-api-20120211, apache2-bin (>= 2.4.16), debconf (>= 1.2.0), libc6 (>= 2.14), mono-runtime (>= 2.10), mono-apache-server (>= 4.2) | mono-apache-server4 (>= 4.2), mono-apache-server (<< 4.4) | mono-apache-server4 (<< 4.4)\nDescription: Apache module for running ASP.NET applications on Mono\nHomepage: http://www.mono-project.com/Mod_mono\nDescription-md5: 6fba36a50a96f776671cff3e0683adcd\nSection: httpd\nPriority: optional\nFilename: pool/main/m/mod-mono/libapache2-mod-mono_3.8-3+b2_amd64.deb\nSize: 54808\nMD5sum: 6fa29b561eac5ce02304d91c15338d97\nSHA256: b60d5b3ff4b53f72cf1af6525de0ec67d6d68a14d56e2c3704bb00a7d285649b"
+}

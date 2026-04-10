@@ -1,0 +1,8 @@
+{
+  "package_id": "libdbus-glib-1-dev-bin@0.112-2build1",
+  "homepage": "https://www.freedesktop.org/wiki/Software/DBusBindings",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "sha256": "369ff03de5d5a27e4701252d6e401e107b3ed16b45fea044bc1b42ebad9f933d",
+  "raw_entry": "Package: libdbus-glib-1-dev-bin\nArchitecture: amd64\nVersion: 0.112-2build1\nMulti-Arch: foreign\nPriority: optional\nSection: oldlibs\nSource: dbus-glib\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 141\nDepends: libc6 (>= 2.34), libdbus-1-3 (>= 1.9.14), libdbus-glib-1-2 (>= 0.80), libexpat1 (>= 2.0.1), libglib2.0-0 (>= 2.40)\nBreaks: libdbus-glib-1-dev (<< 0.110-3~)\nReplaces: libdbus-glib-1-dev (<< 0.110-3~)\nFilename: pool/main/d/dbus-glib/libdbus-glib-1-dev-bin_0.112-2build1_amd64.deb\nSize: 41870\nMD5sum: 2ca082c77c17916276e8cc9ac8058c3f\nSHA1: 492a9cc90b2c7bed767ddf8b5021febccfe47b20\nSHA256: 369ff03de5d5a27e4701252d6e401e107b3ed16b45fea044bc1b42ebad9f933d\nSHA512: 1cd615002eb4ff7bf78127925fd634d26e51971de9a13a963be10047879f139d29a546e5f2c6d3dc2de1ac87ff466829b45545eb2e79583b642868956d969d3e\nHomepage: https://www.freedesktop.org/wiki/Software/DBusBindings\nDescription: deprecated library for D-Bus IPC (development tools)\nDescription-md5: 7fb40b0f96770019974dc1100143a62a"
+}

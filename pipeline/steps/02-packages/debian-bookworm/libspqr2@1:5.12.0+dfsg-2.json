@@ -1,0 +1,8 @@
+{
+  "package_id": "libspqr2@1:5.12.0+dfsg-2",
+  "homepage": "http://suitesparse.com",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1de1de751a5f760073aab29bbd2c8a6f1c626d9d1f6b6b48071b6aa03833e508",
+  "raw_entry": "Package: libspqr2\nSource: suitesparse\nVersion: 1:5.12.0+dfsg-2\nInstalled-Size: 223\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libblas3 | libblas.so.3, libc6 (>= 2.14), libcholmod3 (>= 1:4.5.2), libgcc-s1 (>= 4.0), liblapack3 | liblapack.so.3, libsuitesparseconfig5 (>= 1:5.0.0)\nDescription: sparse QR factorization library\nMulti-Arch: same\nHomepage: http://suitesparse.com\nDescription-md5: 4f6c204f9b3321524671144cd49a59f2\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/suitesparse/libspqr2_5.12.0+dfsg-2_amd64.deb\nSize: 82240\nMD5sum: 4693d201eea811ce0b8f782848569bfe\nSHA256: 1de1de751a5f760073aab29bbd2c8a6f1c626d9d1f6b6b48071b6aa03833e508"
+}

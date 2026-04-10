@@ -1,0 +1,8 @@
+{
+  "package_id": "imapproxy@1.2.8~svn20171105-2+b2",
+  "homepage": "http://www.imapproxy.org",
+  "maintainer": "Richard Laager <rlaager@wiktel.com>",
+  "original_maintainer": null,
+  "sha256": "1b35f83b6c1ae486c23e76000501d38630ca1c532dd631bb10bdfd32a798f66e",
+  "raw_entry": "Package: imapproxy\nSource: up-imapproxy (1.2.8~svn20171105-2)\nVersion: 1.2.8~svn20171105-2+b2\nInstalled-Size: 184\nMaintainer: Richard Laager <rlaager@wiktel.com>\nArchitecture: amd64\nDepends: lsb-base (>= 3.2-13), ucf (>= 0.28), debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34), libncurses6 (>= 6), libssl3 (>= 3.0.0), libtinfo6 (>= 6), libwrap0 (>= 7.6-4~)\nDescription: IMAP protocol proxy\nHomepage: http://www.imapproxy.org\nDescription-md5: 76b744a409a9f67cd0257cbcf23a787c\nTag: implemented-in::c, interface::daemon, mail::imap, protocol::imap,\n role::program, uitoolkit::ncurses, use::proxying, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/u/up-imapproxy/imapproxy_1.2.8~svn20171105-2+b2_amd64.deb\nSize: 57876\nMD5sum: b76a9771b649404cfe2e26f1e06c93bc\nSHA256: 1b35f83b6c1ae486c23e76000501d38630ca1c532dd631bb10bdfd32a798f66e"
+}

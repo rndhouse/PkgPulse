@@ -1,0 +1,8 @@
+{
+  "package_id": "libdrpm0@0.5.1-1",
+  "homepage": "https://github.com/rpm-software-management/drpm",
+  "maintainer": "RPM packaging team <team+pkg-rpm@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "da5d8db18377bd9712bf9cf385163a970299bae990b9955584a484bce4f0194c",
+  "raw_entry": "Package: libdrpm0\nSource: libdrpm\nVersion: 0.5.1-1\nInstalled-Size: 118\nMaintainer: RPM packaging team <team+pkg-rpm@tracker.debian.org>\nArchitecture: amd64\nDepends: libbz2-1.0, libc6 (>= 2.33), liblzma5 (>= 5.1.1alpha+20120614), librpm9 (>= 4.14.0+dfsg1), librpmio9 (>= 4.14.0+dfsg1), libssl3 (>= 3.0.0), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nDescription: library for handling deltarpm packages\nMulti-Arch: same\nHomepage: https://github.com/rpm-software-management/drpm\nDescription-md5: 34224c1221e68badabb1b85b952797d1\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libd/libdrpm/libdrpm0_0.5.1-1_amd64.deb\nSize: 45404\nMD5sum: c22e1b7ce3085e4ffe142a6e7be3e78f\nSHA256: da5d8db18377bd9712bf9cf385163a970299bae990b9955584a484bce4f0194c"
+}

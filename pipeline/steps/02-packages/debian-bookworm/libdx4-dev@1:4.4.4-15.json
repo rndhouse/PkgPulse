@@ -1,0 +1,8 @@
+{
+  "package_id": "libdx4-dev@1:4.4.4-15",
+  "homepage": "https://web.archive.org/web/20080812051658/http://www.opendx.org/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8a7d8278c6aad1032acf9334adb6bc0cd80e2c9596f01b788ed2d08e999ff158",
+  "raw_entry": "Package: libdx4-dev\nSource: dx\nVersion: 1:4.4.4-15\nInstalled-Size: 17862\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: dx-dev (<= 1:4.3.2-1)\nProvides: dx-dev\nDepends: libdx4 (= 1:4.4.4-15)\nSuggests: libbz2-dev, libglu-dev, libhdf4-alt-dev | libhdf4-dev, libjpeg-dev, liblcms1-dev, libmagickwand-dev, libmotif-dev, libnetcdf-dev, libpng-dev, libtiff-dev, libwmf-dev, libx11-dev, libxml2-dev, libxmu-dev, libxpm-dev, libxt-dev, x11proto-core-dev, zlib1g-dev | libz-dev\nBreaks: dx-dev (<< 1:4.3.0)\nDescription: OpenDX (IBM Visualization Data Explorer) - development files\nHomepage: https://web.archive.org/web/20080812051658/http://www.opendx.org/\nDescription-md5: d5492203bb0369bf2b0f8aa8e70b1d2b\nTag: devel::library, interface::graphical, interface::x11, role::devel-lib,\n role::program, uitoolkit::motif, x11::application\nSection: libdevel\nPriority: optional\nFilename: pool/main/d/dx/libdx4-dev_4.4.4-15_amd64.deb\nSize: 3339816\nMD5sum: 43258cc7965d35e8b8ec8d7691fe5e4c\nSHA256: 8a7d8278c6aad1032acf9334adb6bc0cd80e2c9596f01b788ed2d08e999ff158"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libgnatcoll-omp3-dev@23.0.0-6",
+  "homepage": "https://github.com/AdaCore/gnatcoll-bindings",
+  "maintainer": "Nicolas Boulenguez <nicolas@debian.org>",
+  "original_maintainer": null,
+  "sha256": "441cc5849af7fcbe58ca3ac48da624f743a940644584c8a31a879a8555c97438",
+  "raw_entry": "Package: libgnatcoll-omp3-dev\nSource: libgnatcoll-bindings\nVersion: 23.0.0-6\nInstalled-Size: 76\nMaintainer: Nicolas Boulenguez <nicolas@debian.org>\nArchitecture: amd64\nReplaces: libgnatcoll-omp1-dev, libgnatcoll-omp2-dev\nDepends: gnat (<< 13), gnat (>= 12), libgnatcoll-omp1 (= 23.0.0-6), libgnatcoll21-dev, libgnatprj10-dev, libxmlada-dom12-dev, libxmlada-input12-dev, libxmlada-sax12-dev, libxmlada-schema12-dev, libxmlada-unicode12-dev\nBreaks: libgnatcoll-omp1-dev, libgnatcoll-omp2-dev\nDescription: Ada binding for OpenMP parallelism (development)\nHomepage: https://github.com/AdaCore/gnatcoll-bindings\nDescription-md5: e7daf016c98cee3f4905ad6ec4b1f9a3\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libg/libgnatcoll-bindings/libgnatcoll-omp3-dev_23.0.0-6_amd64.deb\nSize: 15224\nMD5sum: 579122c71538d6dcdee7f018ec564ac3\nSHA256: 441cc5849af7fcbe58ca3ac48da624f743a940644584c8a31a879a8555c97438"
+}

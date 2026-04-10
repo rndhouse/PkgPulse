@@ -1,0 +1,8 @@
+{
+  "package_id": "nova-common@2:26.2.2-1~deb12u3",
+  "homepage": "http://www.openstack.org/software/openstack-compute/",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c61604671683214e4cbb604cd95f25c7a5ac6377819055b0a94f60b0af8e4ab5",
+  "raw_entry": "Package: nova-common\nSource: nova\nVersion: 2:26.2.2-1~deb12u3\nInstalled-Size: 778\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, bridge-utils, dbconfig-common, iproute2 | iproute, python3-amqplib, python3-configobj, python3-iso8601, python3-nova (= 2:26.2.2-1~deb12u3), python3-openstackclient, q-text-as-data, sqlite3, debconf (>= 0.5) | debconf-2.0, python3:any\nSuggests: python3-pysqlite2 | python3-mysqldb | python3-psycopg2\nDescription: OpenStack Compute - common files\nHomepage: http://www.openstack.org/software/openstack-compute/\nDescription-md5: be810e37c9753e37e3fa1e6827c879cf\nTag: admin::virtualization, devel::lang:python, implemented-in::python,\n role::app-data, role::shared-lib, suite::openstack, system::cloud,\n system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/n/nova/nova-common_26.2.2-1~deb12u3_all.deb\nSize: 129276\nMD5sum: fa831f73831a43460983b95802ae6e04\nSHA256: c61604671683214e4cbb604cd95f25c7a5ac6377819055b0a94f60b0af8e4ab5"
+}

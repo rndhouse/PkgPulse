@@ -1,0 +1,8 @@
+{
+  "package_id": "iwyu@8.18-2",
+  "homepage": "https://include-what-you-use.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d49c19aa7e412b1ace788219c57d1df4795a1eb3fee4e28bcd4a9f38405c2fac",
+  "raw_entry": "Package: iwyu\nVersion: 8.18-2\nInstalled-Size: 7821\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libclang-cpp14 (>= 1:14.0.6), libllvm14, libstdc++6 (>= 11), clang, clang-14, python3\nDescription: Analyze #includes in C and C++ source files\nHomepage: https://include-what-you-use.org/\nDescription-md5: 9a2968593adb5f99f5bf60fc4f4f341a\nTag: uitoolkit::ncurses\nSection: devel\nPriority: optional\nFilename: pool/main/i/iwyu/iwyu_8.18-2_amd64.deb\nSize: 608248\nMD5sum: b0a94449fef0d218df490838ede78b72\nSHA256: d49c19aa7e412b1ace788219c57d1df4795a1eb3fee4e28bcd4a9f38405c2fac"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "nghttp2-proxy@1.52.0-1+deb12u2",
+  "homepage": "https://nghttp2.org/",
+  "maintainer": "Tomasz Buchert <tomasz@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1cf58200b36c892d82e5b6d4941a24ba75a5c3ac68ff95adf6bef6a083445833",
+  "raw_entry": "Package: nghttp2-proxy\nSource: nghttp2\nVersion: 1.52.0-1+deb12u2\nInstalled-Size: 1126\nMaintainer: Tomasz Buchert <tomasz@debian.org>\nArchitecture: amd64\nReplaces: nghttp2 (<< 1.3.4-2~)\nDepends: libnghttp2-14 (= 1.52.0-1+deb12u2), openssl, python3, libc-ares2 (>= 1.7.0), libc6 (>= 2.34), libev4 (>= 1:4.04), libgcc-s1 (>= 3.0), libjemalloc2 (>= 5.0.0), libssl3 (>= 3.0.0), libstdc++6 (>= 11), libsystemd0, zlib1g (>= 1:1.1.4)\nBreaks: nghttp2 (<< 1.3.4-2~)\nDescription: reverse proxy implementing HTTP/2 protocol\nMulti-Arch: foreign\nHomepage: https://nghttp2.org/\nDescription-md5: 8e735de4aa891e6f34f1f0121d726cb0\nSection: httpd\nPriority: optional\nFilename: pool/main/n/nghttp2/nghttp2-proxy_1.52.0-1+deb12u2_amd64.deb\nSize: 398276\nMD5sum: 78d670cf3cbd01c5b12e7ba2c2f54450\nSHA256: 1cf58200b36c892d82e5b6d4941a24ba75a5c3ac68ff95adf6bef6a083445833"
+}

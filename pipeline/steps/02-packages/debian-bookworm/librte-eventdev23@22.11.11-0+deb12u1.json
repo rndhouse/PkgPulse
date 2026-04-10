@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-eventdev23@22.11.11-0+deb12u1",
+  "homepage": "https://www.dpdk.org",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5db54d8a89cdf6c1d7e3731b425628a30c8000bdf1ac7e6b0c246de93b3aecec",
+  "raw_entry": "Package: librte-eventdev23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 227\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.34), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-cryptodev23 (>= 22.11), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-hash23 (>= 18.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 22.11), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11), librte-telemetry23 (>= 22.11), librte-timer23 (>= 22.11)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-eventdev runtime library)\nMulti-Arch: same\nHomepage: https://www.dpdk.org\nDescription-md5: bceb237e2179c1d9f649ec4196bf5bed\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-eventdev23_22.11.11-0+deb12u1_amd64.deb\nSize: 79552\nMD5sum: 3a00e49187be6c0e838c6ab9949d081a\nSHA256: 5db54d8a89cdf6c1d7e3731b425628a30c8000bdf1ac7e6b0c246de93b3aecec"
+}

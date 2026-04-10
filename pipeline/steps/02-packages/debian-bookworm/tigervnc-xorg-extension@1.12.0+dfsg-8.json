@@ -1,0 +1,8 @@
+{
+  "package_id": "tigervnc-xorg-extension@1.12.0+dfsg-8",
+  "homepage": "http://www.tigervnc.org",
+  "maintainer": "TigerVNC Packaging Team <pkg-tigervnc-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1ea6b379096809b47164211b86dde915e37ef8a0e7ff0d33db5ea15e61fe7d22",
+  "raw_entry": "Package: tigervnc-xorg-extension\nSource: tigervnc\nVersion: 1.12.0+dfsg-8\nInstalled-Size: 668\nMaintainer: TigerVNC Packaging Team <pkg-tigervnc-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: vnc-server, vnc-xorg-extension\nDepends: xserver-xorg-core (>= 2:1.7.7), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgnutls30 (>= 3.7.5), libjpeg62-turbo (>= 1.3.1), libpam0g (>= 0.99.7.1), libpixman-1-0, libstdc++6 (>= 5.2), zlib1g (>= 1:1.1.4)\nRecommends: tigervnc-tools (= 1.12.0+dfsg-8), tigervnc-common (= 1.12.0+dfsg-8)\nDescription: Virtual network computing X server extension\nHomepage: http://www.tigervnc.org\nDescription-md5: edf4b664ecb25f8f16199aa8d2d42c51\nSection: x11\nPriority: optional\nFilename: pool/main/t/tigervnc/tigervnc-xorg-extension_1.12.0+dfsg-8_amd64.deb\nSize: 217096\nMD5sum: 5fd38c87f2ae6292947b7bfab8637a4a\nSHA256: 1ea6b379096809b47164211b86dde915e37ef8a0e7ff0d33db5ea15e61fe7d22"
+}

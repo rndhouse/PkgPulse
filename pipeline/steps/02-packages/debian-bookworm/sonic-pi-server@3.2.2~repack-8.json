@@ -1,0 +1,8 @@
+{
+  "package_id": "sonic-pi-server@3.2.2~repack-8",
+  "homepage": "https://sonic-pi.net/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6a3ff91341b5d04982358bf77cef282a445caff00f30e4cba05eb6e0d842f5cc",
+  "raw_entry": "Package: sonic-pi-server\nSource: sonic-pi\nVersion: 3.2.2~repack-8\nInstalled-Size: 1692\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: all\nDepends: erlang-base, jackd, osmid, ruby, ruby-activesupport, ruby-aubio, ruby-hamster, ruby-kramdown, ruby-memoist, ruby-multi-json, ruby-rubame, ruby-rugged, ruby-sys-proctable, ruby-treetop, ruby-wavefile, sc3-plugins-server, sonic-pi-samples (= 3.2.2~repack-8), sox, supercollider-server\nSuggests: sonic-pi-server-doc\nDescription: Backend server for Sonic Pi\nHomepage: https://sonic-pi.net/\nDescription-md5: 2d864efee759bf33ce577cef58f2c17d\nTag: implemented-in::ruby, interface::daemon, role::program, sound::player,\n use::playing, works-with-format::mp3, works-with-format::oggvorbis,\n works-with-format::wav, works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/s/sonic-pi/sonic-pi-server_3.2.2~repack-8_all.deb\nSize: 274588\nMD5sum: 9cb61dd9b1c8d83937f85a3d14ddffc7\nSHA256: 6a3ff91341b5d04982358bf77cef282a445caff00f30e4cba05eb6e0d842f5cc"
+}

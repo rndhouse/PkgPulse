@@ -1,0 +1,8 @@
+{
+  "package_id": "freeciv-client-sdl@3.0.6-1",
+  "homepage": "https://www.freeciv.org/",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "06cb8f2cc223b515c33934beac99e587a07b77eddb93c95eaf6d0b72991106ea",
+  "raw_entry": "Package: freeciv-client-sdl\nSource: freeciv\nVersion: 3.0.6-1\nInstalled-Size: 2520\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: freeciv-client (= 3.0.6-1)\nDepends: fonts-arphic-uming, fonts-dejavu-core, fonts-ipafont-gothic, fonts-noto-cjk, freeciv-data (= 3.0.6-1), libbz2-1.0, libc6 (>= 2.34), libcurl3-gnutls (>= 7.56.1), libicu72 (>= 72.1~rc-1~), liblua5.3-0, liblzma5 (>= 5.1.1alpha+20120614), libsdl2-2.0-0 (>= 2.0.12), libsdl2-gfx-1.0-0 (>= 1.0.0), libsdl2-image-2.0-0 (>= 2.0.5), libsdl2-mixer-2.0-0 (>= 2.6.0), libsdl2-ttf-2.0-0 (>= 2.0.15), zlib1g (>= 1:1.1.4)\nRecommends: freeciv-server (= 3.0.6-1)\nSuggests: freeciv-client-extras\nDescription: Civilization turn based strategy game (SDL client)\nHomepage: https://www.freeciv.org/\nDescription-md5: 75b48ccbf67951c7557c45415add8139\nTag: game::strategy, implemented-in::c, interface::graphical, interface::x11,\n network::client, role::program, uitoolkit::sdl, use::gameplaying,\n x11::application\nSection: games\nPriority: optional\nFilename: pool/main/f/freeciv/freeciv-client-sdl_3.0.6-1_amd64.deb\nSize: 842564\nMD5sum: aa7c6f03570405e3bf09db2ebef8775f\nSHA256: 06cb8f2cc223b515c33934beac99e587a07b77eddb93c95eaf6d0b72991106ea"
+}

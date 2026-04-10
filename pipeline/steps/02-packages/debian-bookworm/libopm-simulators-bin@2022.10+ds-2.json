@@ -1,0 +1,8 @@
+{
+  "package_id": "libopm-simulators-bin@2022.10+ds-2",
+  "homepage": "http://opm-project.org",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "18e1ef296a1fda922e6c74f890b580fe2d8d6da13ac8fe8d3b6f9b1814ec314c",
+  "raw_entry": "Package: libopm-simulators-bin\nSource: opm-simulators\nVersion: 2022.10+ds-2\nInstalled-Size: 61057\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libopm-simulators1-bin\nDepends: libc6 (>= 2.34), libdune-common-2.9.0, libdune-geometry-2.9.0, libfmt9 (>= 9.1.0+ds1), libgcc-s1 (>= 3.0), libgomp1 (>= 4.9), libopenmpi3 (>= 4.1.4), libopm-common-2022.10+ds, libopm-grid-2022.10+ds, libopm-simulators-2022.10+ds, libstdc++6 (>= 12)\nRecommends: libopm-grid-bin, libopm-common-bin\nDescription: Parallel porous media / reservoir simulators -- applications\nMulti-Arch: foreign\nHomepage: http://opm-project.org\nDescription-md5: a53078b54969f0808458867bd6bb2768\nTag: field::geology, field::mathematics, field::physics, implemented-in::c++,\n role::program, science::modelling\nSection: science\nPriority: optional\nFilename: pool/main/o/opm-simulators/libopm-simulators-bin_2022.10+ds-2_amd64.deb\nSize: 7520388\nMD5sum: 11ac82bb31b04840fb2ddc868cf4040c\nSHA256: 18e1ef296a1fda922e6c74f890b580fe2d8d6da13ac8fe8d3b6f9b1814ec314c"
+}

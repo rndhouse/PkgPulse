@@ -1,0 +1,8 @@
+{
+  "package_id": "liblldb-19@1:19.1.7-3~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8c76986cfab12e812a7586cc116325e56eebb3fe7bb9c135eeda602b28caddea",
+  "raw_entry": "Package: liblldb-19\nSource: llvm-toolchain-19\nVersion: 1:19.1.7-3~deb12u1\nInstalled-Size: 17476\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libclang-cpp19 (>= 1:19.1.7), libcurl4 (>= 7.16.2), libedit2 (>= 3.1-20140620-0), libgcc-s1 (>= 3.0), libipt2 (>= 2.0), libllvm19 (= 1:19.1.7-3~deb12u1), libncurses6 (>= 6), libpython3.11 (>= 3.11.0), libstdc++6 (>= 12), libtinfo6 (>= 6), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)\nDescription: Next generation, high-performance debugger, library\nHomepage: https://www.llvm.org/\nDescription-md5: 88542bb8337de28344a74df10ce94f4e\nSection: libs\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-19/liblldb-19_19.1.7-3~deb12u1_amd64.deb\nSize: 4150748\nMD5sum: b2c7120316c465d1ef4a0786aa8da69b\nSHA256: 8c76986cfab12e812a7586cc116325e56eebb3fe7bb9c135eeda602b28caddea"
+}

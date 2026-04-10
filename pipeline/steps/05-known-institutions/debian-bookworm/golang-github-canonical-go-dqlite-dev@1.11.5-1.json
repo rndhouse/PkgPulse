@@ -1,0 +1,29 @@
+{
+  "package_id": "golang-github-canonical-go-dqlite-dev@1.11.5-1",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/canonical/go-dqlite",
+  "normalized_github_url": "https://github.com/canonical/go-dqlite",
+  "canonical_repo_url": "https://github.com/canonical/go-dqlite",
+  "canonical_repo_slug": "canonical/go-dqlite",
+  "requested_owner": "canonical",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_institution_registry"
+  ],
+  "known_institution": {
+    "institution_slug": "canonical",
+    "display_name": "Canonical",
+    "kind": "corporation",
+    "primary_github_owner": "canonical",
+    "matched_github_owner": "canonical",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "canonical.com",
+      "ubuntu.com"
+    ],
+    "assumptions_applied": [
+      "known_institution_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

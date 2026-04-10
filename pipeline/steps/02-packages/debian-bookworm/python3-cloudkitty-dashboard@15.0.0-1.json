@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-cloudkitty-dashboard@15.0.0-1",
+  "homepage": "https://github.com/openstack/cloudkitty-dashboard",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "82010ef6156515dc7ecd077c11fc5a963160cf07452b4a7b27f2048bbd63caa3",
+  "raw_entry": "Package: python3-cloudkitty-dashboard\nSource: cloudkitty-dashboard\nVersion: 15.0.0-1\nInstalled-Size: 750\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: openstack-dashboard (>= 3:20.0.0+git2020.09.21.27036cc0eb), python3-babel, python3-cloudkittyclient, python3-pbr, python3-xstatic-d3, python3-xstatic-rickshaw, python3-django-horizon, python3:any\nBreaks: python3-django-horizon (<< 3:19.2.0-2~)\nDescription: OpenStack data processing cluster as a service - dashboard plugin\nHomepage: https://github.com/openstack/cloudkitty-dashboard\nDescription-md5: 23a4f35413084f84cfdbecc517fbb9ab\nSection: python\nPriority: optional\nFilename: pool/main/c/cloudkitty-dashboard/python3-cloudkitty-dashboard_15.0.0-1_all.deb\nSize: 124124\nMD5sum: 12d12f592088f782f4068608b0a09dd6\nSHA256: 82010ef6156515dc7ecd077c11fc5a963160cf07452b4a7b27f2048bbd63caa3"
+}

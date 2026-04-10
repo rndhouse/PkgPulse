@@ -1,0 +1,8 @@
+{
+  "package_id": "libpmem1@1.11.1-3build1",
+  "homepage": "https://pmem.io/pmdk/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Adam Borowski <kilobyte@angband.pl>",
+  "sha256": "6824ba30ec4bc8a84ab81a3cd3332666db4570031ab276f3e169dead28a98a93",
+  "raw_entry": "Package: libpmem1\nArchitecture: amd64\nVersion: 1.11.1-3build1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: pmdk\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Adam Borowski <kilobyte@angband.pl>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 357\nDepends: libc6 (>= 2.34), libdaxctl1 (>= 64), libndctl6 (>= 64)\nFilename: pool/main/p/pmdk/libpmem1_1.11.1-3build1_amd64.deb\nSize: 81392\nMD5sum: 7065dbc42e3a5e6b210a3b85e9a24bd2\nSHA1: 352d3ecbc83cfab6aeb1bf887c600c64ee413e83\nSHA256: 6824ba30ec4bc8a84ab81a3cd3332666db4570031ab276f3e169dead28a98a93\nSHA512: d18d086e8a8fec43cc176c817c4f81d892538c6f1777dffe5953a7b0f776bde91045da153c488e628fd9e04bab654a59de1bbdd575d632abafac6174368c8f02\nHomepage: https://pmem.io/pmdk/\nDescription: Persistent Memory low level support library, v1 runtime\nTask: ubuntu-desktop-raspi\nDescription-md5: 73d7d685c14a96e83a0950f1fdc74bbc"
+}

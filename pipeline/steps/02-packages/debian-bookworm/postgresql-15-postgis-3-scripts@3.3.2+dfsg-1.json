@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-postgis-3-scripts@3.3.2+dfsg-1",
+  "homepage": "http://postgis.net/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d1dc02254ab8345544696edca8eb3be27e48c7a26f2dad8309158c779f6c01df",
+  "raw_entry": "Package: postgresql-15-postgis-3-scripts\nSource: postgis\nVersion: 3.3.2+dfsg-1\nInstalled-Size: 39587\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: all\nReplaces: postgresql-15-postgis-scripts (<< 2.2.2+dfsg-3~)\nProvides: postgresql-15-postgis-scripts\nDepends: perl:any\nRecommends: postgresql-15-postgis-3\nDescription: Geographic objects support for PostgreSQL 15 -- SQL scripts\nMulti-Arch: foreign\nHomepage: http://postgis.net/\nDescription-md5: 2f359c5136ee95fdfe437d81ee9cbf24\nSection: misc\nPriority: optional\nFilename: pool/main/p/postgis/postgresql-15-postgis-3-scripts_3.3.2+dfsg-1_all.deb\nSize: 1313120\nMD5sum: 8f67103e3efd0ea504431d2b19a16fe6\nSHA256: d1dc02254ab8345544696edca8eb3be27e48c7a26f2dad8309158c779f6c01df"
+}

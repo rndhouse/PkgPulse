@@ -1,0 +1,8 @@
+{
+  "package_id": "zsys@0.5.9",
+  "homepage": "https://github.com/ubuntu/zsys",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "a982748f0554d125d48626f7013b302f9801c9a98ad6951f1a7f689fe70a0ca6",
+  "raw_entry": "Package: zsys\nArchitecture: amd64\nVersion: 0.5.9\nBuilt-Using: golang-1.18 (= 1.18-1ubuntu1)\nPriority: optional\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 11052\nDepends: libc6 (>= 2.34), libnvpair3linux (>= 2.0.1), libzfs4linux (>= 2.0.1), init-system-helpers (>= 1.52), grub2-common, zfs-zed\nRecommends: zfsutils-linux\nFilename: pool/main/z/zsys/zsys_0.5.9_amd64.deb\nSize: 3475910\nMD5sum: e2abe958afb3304a9bfee02d2ed28a64\nSHA1: 592c50e4f7f94241c13ae2481f1f17b4f6f9bfa9\nSHA256: a982748f0554d125d48626f7013b302f9801c9a98ad6951f1a7f689fe70a0ca6\nSHA512: e0e07f5b7278eb4915c17404a354131354f96e202d4fdaf1cc94ec0f4c81b6c6ab413ca9bf83d41c6d087c26861327b7bbd39f7fbf326a44626540503b144497\nHomepage: https://github.com/ubuntu/zsys\nDescription: ZFS SYStem integration\nTask: ubuntu-live, ubuntukylin-live, ubuntu-mate-live, ubuntu-budgie-live\nDescription-md5: dabfaa2297d4001c7e247851fbcc2086"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libomp-16-dev@1:16.0.6-15~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "180a2eaed0e62b1b68cc87b6fb4eddd8b4a9918b4df1cbf0f8ed9ffbb34a3a91",
+  "raw_entry": "Package: libomp-16-dev\nSource: llvm-toolchain-16\nVersion: 1:16.0.6-15~deb12u1\nInstalled-Size: 18868\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libomp-x.y-dev\nProvides: libomp-x.y-dev\nDepends: libomp5-16 (= 1:16.0.6-15~deb12u1), libc6 (>= 2.36), libgcc-s1 (>= 3.3), libllvm16, libpython3.11 (>= 3.11.0), libstdc++6 (>= 11), libtinfo6 (>= 6), libz3-4 (>= 4.8.12), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: libomp-16-doc\nConflicts: libomp-x.y-dev\nBreaks: libiomp-dev (<< 3.7-1), libomp-dev (<< 44)\nDescription: LLVM OpenMP runtime - dev package\nHomepage: https://www.llvm.org/\nDescription-md5: 6f692a0e089a2d4587b533b4f246db62\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-16/libomp-16-dev_16.0.6-15~deb12u1_amd64.deb\nSize: 818260\nMD5sum: 3999b554cc340e06a01908339956c689\nSHA256: 180a2eaed0e62b1b68cc87b6fb4eddd8b4a9918b4df1cbf0f8ed9ffbb34a3a91"
+}

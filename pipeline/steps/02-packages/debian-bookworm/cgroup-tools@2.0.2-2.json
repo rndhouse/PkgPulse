@@ -1,0 +1,8 @@
+{
+  "package_id": "cgroup-tools@2.0.2-2",
+  "homepage": "http://libcg.sourceforge.net/",
+  "maintainer": "Santiago Ruano Rincón <santiago.ruano-rincon@imt-atlantique.fr>",
+  "original_maintainer": null,
+  "sha256": "76869fb4636b0596303abdc71213d90ee93e0b10051a9603323f991b9985cc92",
+  "raw_entry": "Package: cgroup-tools\nSource: libcgroup\nVersion: 2.0.2-2\nInstalled-Size: 334\nMaintainer: Santiago Ruano Rincón <santiago.ruano-rincon@imt-atlantique.fr>\nArchitecture: amd64\nReplaces: cgroup-bin (<< 0.40~rc1-3~)\nDepends: libc6 (>= 2.33), libcgroup2 (>= 2.0.1)\nBreaks: cgroup-bin (<< 0.40~rc1-3~)\nDescription: control and monitor control groups (tools)\nMulti-Arch: foreign\nHomepage: http://libcg.sourceforge.net/\nDescription-md5: 31bbde716d49909064e8fe618de2abd5\nSection: admin\nPriority: optional\nFilename: pool/main/libc/libcgroup/cgroup-tools_2.0.2-2_amd64.deb\nSize: 76304\nMD5sum: 39cdc29833fc3cea3c5cf51591ba5390\nSHA256: 76869fb4636b0596303abdc71213d90ee93e0b10051a9603323f991b9985cc92"
+}

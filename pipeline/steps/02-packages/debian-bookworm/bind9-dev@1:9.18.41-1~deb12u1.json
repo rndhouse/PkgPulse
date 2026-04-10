@@ -1,0 +1,8 @@
+{
+  "package_id": "bind9-dev@1:9.18.41-1~deb12u1",
+  "homepage": "https://www.isc.org/downloads/bind/",
+  "maintainer": "Debian DNS Team <team+dns@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a7b1016442a66baf2f208e26847d21ff89fd70c30f8907b91f5cd58badf2f00b",
+  "raw_entry": "Package: bind9-dev\nSource: bind9\nVersion: 1:9.18.41-1~deb12u1\nInstalled-Size: 1579\nMaintainer: Debian DNS Team <team+dns@tracker.debian.org>\nArchitecture: amd64\nReplaces: libbind-dev (<< 1:9.16.0~)\nDepends: bind9-libs (= 1:9.18.41-1~deb12u1)\nBreaks: libbind-dev (<< 1:9.16.0~)\nDescription: Static Libraries and Headers used by BIND 9\nMulti-Arch: same\nHomepage: https://www.isc.org/downloads/bind/\nDescription-md5: 69797331ca76eb64604dd14b287f8572\nSection: devel\nPriority: optional\nFilename: pool/main/b/bind9/bind9-dev_9.18.41-1~deb12u1_amd64.deb\nSize: 267316\nMD5sum: d0dc2e2b18d48bfb7ec3ed2c5ae0a10f\nSHA256: a7b1016442a66baf2f208e26847d21ff89fd70c30f8907b91f5cd58badf2f00b"
+}

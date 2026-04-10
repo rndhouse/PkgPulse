@@ -1,0 +1,8 @@
+{
+  "package_id": "libgdbm-dev@1.23-3",
+  "homepage": "https://gnu.org/software/gdbm",
+  "maintainer": "Nicolas Mora <babelouest@debian.org>",
+  "original_maintainer": null,
+  "sha256": "bcab5bb9d29a46ca6a456b4e20ebae010fb1ce88347c5e859fc853e845b54f01",
+  "raw_entry": "Package: libgdbm-dev\nSource: gdbm\nVersion: 1.23-3\nInstalled-Size: 400\nMaintainer: Nicolas Mora <babelouest@debian.org>\nArchitecture: amd64\nReplaces: libgdbm4 (= 1.12-1)\nProvides: libgdbm-dietlibc-dev\nDepends: libc6-dev | libc-dev, libgdbm6 (= 1.23-3)\nDescription: GNU dbm database routines (development files) \nMulti-Arch: same\nHomepage: https://gnu.org/software/gdbm\nBuilt-Using: dietlibc (= 0.34~cvs20160606-14)\nDescription-md5: 538569a1f92ab25ef8f4a46ecbbf6126\nTag: devel::lang:c, devel::library, implemented-in::c, role::devel-lib,\n suite::gnu, works-with::db\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gdbm/libgdbm-dev_1.23-3_amd64.deb\nSize: 164012\nMD5sum: 885178323abee8968c6322d0f4603183\nSHA256: bcab5bb9d29a46ca6a456b4e20ebae010fb1ce88347c5e859fc853e845b54f01"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "bacula-bscan@9.6.7-7",
+  "homepage": "https://www.bacula.org/",
+  "maintainer": "Debian Bacula Team <pkg-bacula-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8c8d0428a431e8f361363757ef8c229fa7a14b9251f20ac3dd5a78be543b0368",
+  "raw_entry": "Package: bacula-bscan\nSource: bacula\nVersion: 9.6.7-7\nInstalled-Size: 87\nMaintainer: Debian Bacula Team <pkg-bacula-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: bacula-sd-mysql (<< 7.4.3+dfsg-3), bacula-sd-pgsql (<< 7.4.3+dfsg-3), bacula-sd-sqlite3 (<< 7.4.3+dfsg-3)\nDepends: bacula-common-pgsql (= 9.6.7-7) | bacula-common-mysql (= 9.6.7-7) | bacula-common-sqlite3 (= 9.6.7-7), bacula-sd (= 9.6.7-7), bacula-common (= 9.6.7-7), libc6 (>= 2.34), libstdc++6 (>= 5)\nBreaks: bacula-sd-mysql (<< 7.4.3+dfsg-3), bacula-sd-pgsql (<< 7.4.3+dfsg-3), bacula-sd-sqlite3 (<< 7.4.3+dfsg-3)\nDescription: network backup service - bscan tool\nHomepage: https://www.bacula.org/\nDescription-md5: 44a01e27d6f81c2f40774f7989a68e8b\nSection: admin\nPriority: optional\nFilename: pool/main/b/bacula/bacula-bscan_9.6.7-7_amd64.deb\nSize: 22640\nMD5sum: 202c47f2c9cf911c9ad509e665b85abd\nSHA256: 8c8d0428a431e8f361363757ef8c229fa7a14b9251f20ac3dd5a78be543b0368"
+}

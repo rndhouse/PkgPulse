@@ -1,0 +1,8 @@
+{
+  "package_id": "xapian-omega@1.4.22-1",
+  "homepage": "https://xapian.org/",
+  "maintainer": "Olly Betts <olly@survex.com>",
+  "original_maintainer": null,
+  "sha256": "821bf5c2ebc86ee2bb827454ced7f7e121013dd23507266ba6d23a6b50a5b92f",
+  "raw_entry": "Package: xapian-omega\nVersion: 1.4.22-1\nInstalled-Size: 1115\nMaintainer: Olly Betts <olly@survex.com>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libmagic1 (>= 5.12), libpcre2-8-0 (>= 10.22), libstdc++6 (>= 11), libxapian30 (>= 1.4.19~), zlib1g (>= 1:1.1.4)\nRecommends: apache2 | httpd-cgi\nSuggests: unzip, antiword, libwpd-tools, unrtf, xpdf-utils, ghostscript, catdoc, libwps-tools, catdvi, djvulibre-bin, rpm, perl, libemail-outlook-message-perl, libetonyek-tools, libhtml-parser-perl, libmime-tools-perl, libtext-vcard-perl, libvisio-tools\nDescription: CGI search interface and indexers using Xapian\nHomepage: https://xapian.org/\nDescription-md5: 167f8a0b6d55b54255f102183a939b27\nTag: implemented-in::c++, interface::web, role::program, use::searching,\n web::application, web::cgi, web::search-engine, works-with-format::dvi,\n works-with-format::html, works-with-format::pdf,\n works-with-format::plaintext, works-with-format::postscript,\n works-with::text\nSection: web\nPriority: optional\nFilename: pool/main/x/xapian-omega/xapian-omega_1.4.22-1_amd64.deb\nSize: 344152\nMD5sum: 96f8b42a45563c766c1e837ec601776b\nSHA256: 821bf5c2ebc86ee2bb827454ced7f7e121013dd23507266ba6d23a6b50a5b92f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "qemu-user@1:7.2+dfsg-7+deb12u18",
+  "homepage": "http://www.qemu.org/",
+  "maintainer": "Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "58cf2d618f1422990ace935076b4d535f80c02d7379ae6e40a9cb78e4ce7ff93",
+  "raw_entry": "Package: qemu-user\nSource: qemu\nVersion: 1:7.2+dfsg-7+deb12u18\nInstalled-Size: 98831\nMaintainer: Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcapstone4 (>= 4), libgcc-s1 (>= 3.4), libglib2.0-0 (>= 2.61.2), libgnutls30 (>= 3.7.2), libnuma1 (>= 2.0.11), liburing2 (>= 2.3), zlib1g (>= 1:1.1.4)\nRecommends: qemu-user-binfmt\nDescription: QEMU user mode emulation binaries\nMulti-Arch: foreign\nHomepage: http://www.qemu.org/\nDescription-md5: b7a34d8d1377ca0beb573e0e2b4ce914\nTag: admin::kernel, admin::virtualization, devel::lang:c, devel::lang:python,\n devel::library, implemented-in::c, implemented-in::python,\n interface::commandline, role::devel-lib, role::program,\n scope::application, suite::openstack, system::cloud, system::virtual\nSection: otherosfs\nPriority: optional\nFilename: pool/main/q/qemu/qemu-user_7.2+dfsg-7+deb12u18_amd64.deb\nSize: 12246708\nMD5sum: e483fb7c96210587252c1c3e600a82a3\nSHA256: 58cf2d618f1422990ace935076b4d535f80c02d7379ae6e40a9cb78e4ce7ff93"
+}

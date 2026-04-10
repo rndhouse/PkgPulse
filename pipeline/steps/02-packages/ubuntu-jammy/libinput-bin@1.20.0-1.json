@@ -1,0 +1,8 @@
+{
+  "package_id": "libinput-bin@1.20.0-1",
+  "homepage": "http://www.freedesktop.org/wiki/Software/libinput/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "sha256": "f570db113b5588835f40358a63a35174b5829c4b2393d5ba8b6deca82f967150",
+  "raw_entry": "Package: libinput-bin\nArchitecture: amd64\nVersion: 1.20.0-1\nMulti-Arch: foreign\nPriority: optional\nSection: libs\nSource: libinput\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 133\nDepends: libc6 (>= 2.34), libevdev2 (>= 1.10.0), libudev1 (>= 183), libwacom9 (>= 2.0.0)\nFilename: pool/main/libi/libinput/libinput-bin_1.20.0-1_amd64.deb\nSize: 19710\nMD5sum: 45878346dec44ba653a45255bf30d1b8\nSHA1: 8c90ea1baf08b75ddfbad56261027336fe02c6b2\nSHA256: f570db113b5588835f40358a63a35174b5829c4b2393d5ba8b6deca82f967150\nSHA512: 96f3154585cf424c92a62000974f84c0b2c98295ac9fac2452d4818fb6a9a6563fe6c82a8f622ee3b1e7bf6343e00c9e94aeb4967aa2b808dac10193ef9a43ed\nHomepage: http://www.freedesktop.org/wiki/Software/libinput/\nDescription: input device management and event handling library - udev quirks\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-desktop-raspi, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 73c43f4be44104c1d21c610329934c9d"
+}

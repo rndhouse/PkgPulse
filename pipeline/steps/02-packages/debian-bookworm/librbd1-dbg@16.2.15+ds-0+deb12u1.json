@@ -1,0 +1,8 @@
+{
+  "package_id": "librbd1-dbg@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7356dec774d06c2fc0c2eff5c04e81cf9df66a23b894884d2bb3424b5f76d553",
+  "raw_entry": "Package: librbd1-dbg\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 133581\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: librbd1 (= 16.2.15+ds-0+deb12u1)\nDescription: debugging symbols for librbd1\nHomepage: http://ceph.com/\nBuild-Ids: 51bd3773570dbeef672f8472a1373f62ed8292f9\nDescription-md5: 0479c6b8befcd3b46093c4fdfaef7ca4\nTag: role::debug-symbols\nSection: debug\nPriority: optional\nFilename: pool/main/c/ceph/librbd1-dbg_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 132315016\nMD5sum: 553d084ca705b9ef1a1489d72a0beab3\nSHA256: 7356dec774d06c2fc0c2eff5c04e81cf9df66a23b894884d2bb3424b5f76d553"
+}

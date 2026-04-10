@@ -1,0 +1,66 @@
+{
+  "requested_owner": "nikita-volkov",
+  "package_count": 21,
+  "canonical_repo_count": 7,
+  "sample_repo_slugs": [
+    "nikita-volkov/base-prelude",
+    "nikita-volkov/contravariant-extras",
+    "nikita-volkov/deque",
+    "nikita-volkov/neat-interpolation",
+    "nikita-volkov/strict-list",
+    "nikita-volkov/template-haskell-compat-v0208",
+    "nikita-volkov/vector-builder"
+  ],
+  "sample_package_ids": [
+    "libghc-base-prelude-dev@1.6.1-1+b3",
+    "libghc-base-prelude-doc@1.6.1-1",
+    "libghc-base-prelude-prof@1.6.1-1+b3",
+    "libghc-contravariant-extras-dev@0.3.5.3-1+b4",
+    "libghc-contravariant-extras-doc@0.3.5.3-1",
+    "libghc-contravariant-extras-prof@0.3.5.3-1+b4",
+    "libghc-deque-dev@0.4.4-1+b4",
+    "libghc-deque-doc@0.4.4-1",
+    "libghc-deque-prof@0.4.4-1+b4",
+    "libghc-neat-interpolation-dev@0.5.1.3-1+b2",
+    "libghc-neat-interpolation-doc@0.5.1.3-1",
+    "libghc-neat-interpolation-prof@0.5.1.3-1+b2",
+    "libghc-strict-list-dev@0.1.7-1+b3",
+    "libghc-strict-list-doc@0.1.7-1",
+    "libghc-strict-list-prof@0.1.7-1+b3",
+    "libghc-template-haskell-compat-v0208-dev@0.1.9.1-1",
+    "libghc-template-haskell-compat-v0208-doc@0.1.9.1-1",
+    "libghc-template-haskell-compat-v0208-prof@0.1.9.1-1",
+    "libghc-vector-builder-dev@0.3.8.4-1+b1",
+    "libghc-vector-builder-doc@0.3.8.4-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0002",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stderr.txt",
+  "batch_elapsed_ms": 211855,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unlikely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "no_registry_change",
+      "responsive_steward_name": "nikita-volkov",
+      "responsive_steward_kind": "other",
+      "suggested_responsive_steward_slug": "nikita-volkov",
+      "suggested_primary_github_owner": "nikita-volkov",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": ""
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "samba-ad-dc@2:4.17.12+dfsg-0+deb12u3",
+  "homepage": "https://www.samba.org",
+  "maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c1128b1e3c83f31b9d5b807e3a5baef77ecb67462b2a4298937e1e914ae3cbdb",
+  "raw_entry": "Package: samba-ad-dc\nSource: samba\nVersion: 2:4.17.12+dfsg-0+deb12u3\nInstalled-Size: 50\nMaintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nArchitecture: all\nDepends: samba (>= 2:4.17.12+dfsg-0+deb12u3~), samba-dsdb-modules, samba-vfs-modules, winbind\nRecommends: libnss-winbind, libpam-winbind, samba-ad-provision\nBreaks: samba-ad-provision (<< 2:4.17.12+dfsg)\nDescription: Samba control files to run AD Domain Controller\nMulti-Arch: foreign\nHomepage: https://www.samba.org\nDescription-md5: eba517f15cc7dff6d61d4bf8f68630b3\nSection: net\nPriority: optional\nFilename: pool/main/s/samba/samba-ad-dc_4.17.12+dfsg-0+deb12u3_all.deb\nSize: 30428\nMD5sum: dc572f4864f4077f9abb0a3018c68435\nSHA256: c1128b1e3c83f31b9d5b807e3a5baef77ecb67462b2a4298937e1e914ae3cbdb"
+}

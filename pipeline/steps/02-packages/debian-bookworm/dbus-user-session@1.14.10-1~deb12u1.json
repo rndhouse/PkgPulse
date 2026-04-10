@@ -1,0 +1,8 @@
+{
+  "package_id": "dbus-user-session@1.14.10-1~deb12u1",
+  "homepage": "https://dbus.freedesktop.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4c3aaad251f876214fadb5580dd5f4925f73838832135e6d1dab981eb963be6b",
+  "raw_entry": "Package: dbus-user-session\nSource: dbus\nVersion: 1.14.10-1~deb12u1\nInstalled-Size: 111\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: dbus-session-bus, default-dbus-session-bus\nDepends: dbus-daemon (= 1.14.10-1~deb12u1) | dbus-broker, dbus-session-bus-common (>= 1.14.10-1~deb12u1), libpam-systemd, systemd\nRecommends: systemd-sysv\nDescription: simple interprocess messaging system (systemd --user integration)\nMulti-Arch: foreign\nHomepage: https://dbus.freedesktop.org/\nDescription-md5: be4453093922af92deac14b4e8458a83\nTag: admin::login, devel::rpc, implemented-in::c, role::plugin,\n role::program, works-with::software:running\nSection: admin\nPriority: optional\nFilename: pool/main/d/dbus/dbus-user-session_1.14.10-1~deb12u1_amd64.deb\nSize: 78136\nMD5sum: 6c57958adf775a2d9bfca3a521b2e7d4\nSHA256: 4c3aaad251f876214fadb5580dd5f4925f73838832135e6d1dab981eb963be6b"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libsensors-dev@1:3.6.0-7ubuntu1",
+  "homepage": "https://hwmon.wiki.kernel.org/lm_sensors",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Aurelien Jarno <aurel32@debian.org>",
+  "sha256": "f82d5464b2fa5366cfc00d12399024b73bbeb92d500adecb0358f4f11ac32bb1",
+  "raw_entry": "Package: libsensors-dev\nArchitecture: amd64\nVersion: 1:3.6.0-7ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: lm-sensors\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Aurelien Jarno <aurel32@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 161\nDepends: libsensors5 (= 1:3.6.0-7ubuntu1)\nBreaks: libsensors4-dev (<< 1:3.6.0-4)\nReplaces: libsensors4-dev (<< 1:3.6.0-4)\nFilename: pool/main/l/lm-sensors/libsensors-dev_3.6.0-7ubuntu1_amd64.deb\nSize: 37122\nMD5sum: 3b12479bb371834cf32351ea8edb32e7\nSHA1: f73228457296eda3239bf3a52689ea60f36cefaa\nSHA256: f82d5464b2fa5366cfc00d12399024b73bbeb92d500adecb0358f4f11ac32bb1\nSHA512: 8d91c598a951ba7c28f2634e5ee0ea81ad98f951a192b861d54d4743949d4f317adfba3510053b33d6cd21356034a426b77df61f51e295217181d64508e2773c\nHomepage: https://hwmon.wiki.kernel.org/lm_sensors\nDescription: lm-sensors development kit\nDescription-md5: 2d7502f42006b64593f9e8c68d5d3f57"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "canna@3.7p3-20",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "39393208d9c864734caf51b6f3d42768a901c248fb40d4094da849762d206fff",
+  "raw_entry": "Package: canna\nVersion: 3.7p3-20\nInstalled-Size: 1658\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: adduser, canna-utils, lsb-base, debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34), libcanna1g (>= 3.7p3)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: canna-shion\nDescription: input system for Japanese - server and dictionary\nDescription-md5: 0a488f2dff2e7939afda5d7533699a3a\nTag: accessibility::input, culture::japanese, field::linguistics,\n implemented-in::c, interface::daemon, iso15924::jpan, network::server,\n role::program, works-with::dictionary\nSection: utils\nPriority: optional\nFilename: pool/main/c/canna/canna_3.7p3-20_amd64.deb\nSize: 815576\nMD5sum: 80b6896990e06005bbf745fe28f506ce\nSHA256: 39393208d9c864734caf51b6f3d42768a901c248fb40d4094da849762d206fff"
+}

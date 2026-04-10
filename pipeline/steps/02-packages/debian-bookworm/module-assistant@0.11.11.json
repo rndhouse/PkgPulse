@@ -1,0 +1,8 @@
+{
+  "package_id": "module-assistant@0.11.11",
+  "homepage": null,
+  "maintainer": "Eduard Bloch <blade@debian.org>",
+  "original_maintainer": null,
+  "sha256": "bfe932b5c962fb96e82ef4e15c24b89ba1201688f3aa4d3b48d202e8a0b6d1c2",
+  "raw_entry": "Package: module-assistant\nVersion: 0.11.11\nInstalled-Size: 406\nMaintainer: Eduard Bloch <blade@debian.org>\nArchitecture: all\nProvides: module-assistant-autopkgtest\nDepends: libtext-wrapi18n-perl, bzip2, xz-utils, perl:any\nRecommends: liblocale-gettext-perl\nSuggests: build-essential, dialog | whiptail\nDescription: tool to make module package creation easier\nDescription-md5: 4d415456386f01e0620452c1c9436b49\nTag: admin::kernel, devel::debian, devel::lang:c, devel::library,\n implemented-in::c, interface::commandline, role::devel-lib,\n role::program, scope::utility, suite::debian,\n works-with::software:source\nSection: kernel\nPriority: optional\nFilename: pool/main/m/module-assistant/module-assistant_0.11.11_all.deb\nSize: 101728\nMD5sum: c8ff20a966fa24f561a4392e8f6e66f6\nSHA256: bfe932b5c962fb96e82ef4e15c24b89ba1201688f3aa4d3b48d202e8a0b6d1c2"
+}

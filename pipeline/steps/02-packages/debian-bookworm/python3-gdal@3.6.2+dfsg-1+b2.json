@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-gdal@3.6.2+dfsg-1+b2",
+  "homepage": "http://www.gdal.org/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7f80b3715d6d766fb2fb424b5daa3f6b67a7f6c733dccd4788287bbdeda6b09f",
+  "raw_entry": "Package: python3-gdal\nSource: gdal (3.6.2+dfsg-1)\nVersion: 3.6.2+dfsg-1+b2\nInstalled-Size: 4720\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: python3 (<< 3.12), python3 (>= 3.11~), python3-numpy (>= 1:1.22.0), python3-numpy-abi9, python3:any, libc6 (>= 2.32), libgcc-s1 (>= 3.0), libgdal32 (>= 3.6.0), libstdc++6 (>= 5.2)\nSuggests: gdal-bin\nDescription: Python 3 bindings to the Geospatial Data Abstraction Library\nHomepage: http://www.gdal.org/\nDescription-md5: 202849247dbe86b8eaf9fbe133b4dc09\nTag: devel::lang:python, devel::library, implemented-in::c,\n implemented-in::c++, implemented-in::python, role::devel-lib\nSection: python\nPriority: optional\nFilename: pool/main/g/gdal/python3-gdal_3.6.2+dfsg-1+b2_amd64.deb\nSize: 937592\nMD5sum: 451572500e475c9eb4070b6836dd0596\nSHA256: 7f80b3715d6d766fb2fb424b5daa3f6b67a7f6c733dccd4788287bbdeda6b09f"
+}

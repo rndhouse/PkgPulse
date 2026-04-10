@@ -1,0 +1,8 @@
+{
+  "package_id": "iodbc@3.52.9-3",
+  "homepage": "http://www.iodbc.org/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "989fb5ba98fd6f2419fb3cd4d87d6a601b6ce551ab8457cc1654a2c5fb74b7a9",
+  "raw_entry": "Package: iodbc\nSource: libiodbc2\nVersion: 3.52.9-3\nInstalled-Size: 725\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libglib2.0-0 (>= 2.12.0), libgtk2.0-0 (>= 2.8.0), libiodbc2 (>= 3.52.7)\nDescription: GTK+ config frontend for the iODBC Driver Manager\nHomepage: http://www.iodbc.org/\nDescription-md5: 4fc1d71b52e8f84bd8094342f6d23462\nTag: devel::lang:sql, implemented-in::c, interface::graphical,\n interface::x11, role::program, scope::utility, uitoolkit::gtk,\n use::configuring, works-with::db, x11::application\nSection: misc\nPriority: optional\nFilename: pool/main/libi/libiodbc2/iodbc_3.52.9-3_amd64.deb\nSize: 210060\nMD5sum: 861c3fdb6dce17c7adafffb00b0a2297\nSHA256: 989fb5ba98fd6f2419fb3cd4d87d6a601b6ce551ab8457cc1654a2c5fb74b7a9"
+}

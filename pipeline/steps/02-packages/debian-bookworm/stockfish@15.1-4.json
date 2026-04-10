@@ -1,0 +1,8 @@
+{
+  "package_id": "stockfish@15.1-4",
+  "homepage": "https://stockfishchess.org",
+  "maintainer": "Milan Zamazal <pdm@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ee9da8f9784d87432e6071b7707f22f89955ce44616b701ca4b11334757aa2ae",
+  "raw_entry": "Package: stockfish\nVersion: 15.1-4\nInstalled-Size: 46223\nMaintainer: Milan Zamazal <pdm@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.4), libstdc++6 (>= 12)\nSuggests: polyglot, xboard | scid\nDescription: strong chess engine, to play chess against\nHomepage: https://stockfishchess.org\nDescription-md5: 1c88e787fea0cbec572e73232f9d09df\nTag: game::board:chess, implemented-in::c++, interface::commandline,\n interface::graphical, interface::x11, role::program, use::gameplaying,\n x11::application\nSection: games\nPriority: optional\nFilename: pool/main/s/stockfish/stockfish_15.1-4_amd64.deb\nSize: 22012376\nMD5sum: 34b1365fba512e16c352ae131be538cb\nSHA256: ee9da8f9784d87432e6071b7707f22f89955ce44616b701ca4b11334757aa2ae"
+}

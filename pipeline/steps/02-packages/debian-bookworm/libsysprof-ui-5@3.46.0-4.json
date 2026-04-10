@@ -1,0 +1,8 @@
+{
+  "package_id": "libsysprof-ui-5@3.46.0-4",
+  "homepage": "https://wiki.gnome.org/Apps/Sysprof",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9b1c3ea57bbaefa361f38a1a095606c3b60adf6095a3d8cf661aa99ae6f9e3ac",
+  "raw_entry": "Package: libsysprof-ui-5\nSource: sysprof\nVersion: 3.46.0-4\nInstalled-Size: 531\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: sysprof (<< 3.42.1-2~)\nDepends: libadwaita-1-0 (>= 1.2~alpha), libc6 (>= 2.29), libcairo2 (>= 1.14.0), libglib2.0-0 (>= 2.73.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.6), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libsysprof-4 (>= 3.37.90)\nBreaks: sysprof (<< 3.42.1-2~)\nDescription: UI library for system-wide Linux profiler\nMulti-Arch: same\nHomepage: https://wiki.gnome.org/Apps/Sysprof\nDescription-md5: d10840cdebb312c5b245673198747d02\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/sysprof/libsysprof-ui-5_3.46.0-4_amd64.deb\nSize: 153580\nMD5sum: 9bb2d041c4be1c5214a0e383748ff448\nSHA256: 9b1c3ea57bbaefa361f38a1a095606c3b60adf6095a3d8cf661aa99ae6f9e3ac"
+}

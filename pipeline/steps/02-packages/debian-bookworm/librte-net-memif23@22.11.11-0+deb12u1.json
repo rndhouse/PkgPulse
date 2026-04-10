@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-memif23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/nics/memif.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "42ba9714e73b206eb11164512483a2ba20fbe01462410d326ec2b563a75f3591",
+  "raw_entry": "Package: librte-net-memif23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 108\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.28), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 20.11), librte-bus-vdev23 (>= 22.11), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-hash23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11), librte-pci23 (>= 22.11~rc2), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-memif runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/nics/memif.html\nDescription-md5: c1267e232b83240b2348a701c7d31714\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-memif23_22.11.11-0+deb12u1_amd64.deb\nSize: 37184\nMD5sum: 44e61365e56094b5db50ced6f8cdc3a3\nSHA256: 42ba9714e73b206eb11164512483a2ba20fbe01462410d326ec2b563a75f3591"
+}

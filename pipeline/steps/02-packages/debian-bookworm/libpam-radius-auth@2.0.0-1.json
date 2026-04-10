@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-radius-auth@2.0.0-1",
+  "homepage": "https://www.freeradius.org/pam_radius_auth/",
+  "maintainer": "Carsten Schoenert <c.schoenert@t-online.de>",
+  "original_maintainer": null,
+  "sha256": "0987dd42fb562c215858a850cdbfe30b6f5cebc2cc46b668077660ae3f40a2c1",
+  "raw_entry": "Package: libpam-radius-auth\nVersion: 2.0.0-1\nInstalled-Size: 83\nMaintainer: Carsten Schoenert <c.schoenert@t-online.de>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libpam0g (>= 0.99.7.1)\nSuggests: radius-server\nDescription: PAM RADIUS authentication module\nHomepage: https://www.freeradius.org/pam_radius_auth/\nDescription-md5: b1d911feec4563ba30fb34237dd03b2f\nTag: admin::configuring, admin::login, implemented-in::c,\n interface::commandline, protocol::radius, role::program,\n security::authentication, use::configuring\nSection: admin\nPriority: optional\nFilename: pool/main/libp/libpam-radius-auth/libpam-radius-auth_2.0.0-1_amd64.deb\nSize: 27196\nMD5sum: 9eabf0aec1cd177aa3b79db123d0f958\nSHA256: 0987dd42fb562c215858a850cdbfe30b6f5cebc2cc46b668077660ae3f40a2c1"
+}

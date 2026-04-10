@@ -1,0 +1,8 @@
+{
+  "package_id": "xterm@379-1",
+  "homepage": "https://invisible-island.net/xterm/xterm.html",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c00c23772269c206d180b1a897c0fd9a8b9ea5103923829dc7eeb0d66d7f461e",
+  "raw_entry": "Package: xterm\nVersion: 379-1\nInstalled-Size: 2456\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nProvides: x-terminal-emulator\nDepends: xbitmaps, libc6 (>= 2.34), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.2.1), libice6 (>= 1:1.0.0), libtinfo6 (>= 6), libutempter0 (>= 1.1.5), libx11-6, libxaw7 (>= 2:1.0.14), libxext6, libxft2 (>> 2.1.1), libxinerama1 (>= 2:1.1.4), libxmu6 (>= 2:1.1.3), libxpm4, libxt6\nRecommends: luit | x11-utils (<< 7.7+6~)\nSuggests: xfonts-cyrillic\nDescription: X terminal emulator\nMulti-Arch: foreign\nHomepage: https://invisible-island.net/xterm/xterm.html\nDescription-md5: 964ff106395a61e65ddd87f3f34da00d\nTag: implemented-in::c, interface::graphical, interface::x11, role::program,\n scope::utility, uitoolkit::athena, use::TODO, x11::application,\n x11::terminal\nSection: x11\nPriority: optional\nFilename: pool/main/x/xterm/xterm_379-1_amd64.deb\nSize: 840364\nMD5sum: 4853e033a6e9d3a582ed02d59a42302b\nSHA256: c00c23772269c206d180b1a897c0fd9a8b9ea5103923829dc7eeb0d66d7f461e"
+}

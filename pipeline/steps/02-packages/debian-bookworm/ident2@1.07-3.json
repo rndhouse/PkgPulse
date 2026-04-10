@@ -1,0 +1,8 @@
+{
+  "package_id": "ident2@1.07-3",
+  "homepage": "https://github.com/mbacarella/ident2",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fef88c213ec92abdf1877659f0a50388c1c9b1afee8a07b4860eb6345791873e",
+  "raw_entry": "Package: ident2\nVersion: 1.07-3\nInstalled-Size: 57\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nProvides: ident-server\nDepends: netbase, adduser, update-inetd, openbsd-inetd | inet-superserver, libc6 (>= 2.15)\nConflicts: ident-server\nDescription: An advanced ident daemon\nHomepage: https://github.com/mbacarella/ident2\nDescription-md5: c3df7c3fcf7671dd47da06d6dfe9cf9a\nTag: implemented-in::c, interface::daemon, network::server, protocol::ident,\n role::program\nSection: net\nPriority: optional\nFilename: pool/main/i/ident2/ident2_1.07-3_amd64.deb\nSize: 19936\nMD5sum: d256e025c2087a47365776d23718de54\nSHA256: fef88c213ec92abdf1877659f0a50388c1c9b1afee8a07b4860eb6345791873e"
+}

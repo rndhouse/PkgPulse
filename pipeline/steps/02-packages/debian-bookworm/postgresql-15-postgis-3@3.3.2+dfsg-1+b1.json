@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-postgis-3@3.3.2+dfsg-1+b1",
+  "homepage": "http://postgis.net/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "92f1e33ad3b66bd6718b25a4fb8e3cebbc991998d255f1a6bfc217a716a3d6ea",
+  "raw_entry": "Package: postgresql-15-postgis-3\nSource: postgis (3.3.2+dfsg-1)\nVersion: 3.3.2+dfsg-1+b1\nInstalled-Size: 9915\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: postgresql-15-postgis\nDepends: postgresql-15, postgresql-15-postgis-3-scripts, libc6 (>= 2.35), libgcc-s1 (>= 3.0), libgdal32 (>= 2.3.0), libgeos-c1v5 (>= 3.11.0~beta1), libjson-c5 (>= 0.15), libpcre2-8-0 (>= 10.22), libproj25 (>= 6.1.0), libprotobuf-c1 (>= 1.0.1), libsfcgal1 (>= 1.4.1), libstdc++6 (>= 11), libxml2 (>= 2.7.4)\nSuggests: postgis\nBreaks: postgis (<< 1.2.1)\nDescription: Geographic objects support for PostgreSQL 15\nHomepage: http://postgis.net/\nDescription-md5: 4a9cae2479a434ba3a1733f5c284a603\nSection: misc\nPriority: optional\nFilename: pool/main/p/postgis/postgresql-15-postgis-3_3.3.2+dfsg-1+b1_amd64.deb\nSize: 3604436\nMD5sum: 1ea57b3008d3adc9afd72b6f3f2f62ad\nSHA256: 92f1e33ad3b66bd6718b25a4fb8e3cebbc991998d255f1a6bfc217a716a3d6ea"
+}

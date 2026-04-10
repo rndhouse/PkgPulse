@@ -1,0 +1,8 @@
+{
+  "package_id": "lld-14@1:14.0.6-12",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3b77ab0cc30bbba9e874ba57cabc090116ed52d5eebaa043cf1e1412c4523a99",
+  "raw_entry": "Package: lld-14\nSource: llvm-toolchain-14\nVersion: 1:14.0.6-12\nInstalled-Size: 4718\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libllvm14 (= 1:14.0.6-12), libstdc++6 (>= 12), zlib1g (>= 1:1.2.2)\nDescription: LLVM-based linker\nHomepage: https://www.llvm.org/\nDescription-md5: 39b52f07f105b329dd7852cce89ebb7d\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-14/lld-14_14.0.6-12_amd64.deb\nSize: 1192308\nMD5sum: 8f23cde6d2bc7326e1eeaad0865eda95\nSHA256: 3b77ab0cc30bbba9e874ba57cabc090116ed52d5eebaa043cf1e1412c4523a99"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libparted2@3.5-3",
+  "homepage": "https://www.gnu.org/software/parted",
+  "maintainer": "Parted Maintainer Team <parted-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "a5f3d4639a9cb103143c74ff778daa89382cf1310e0b9aa7a53ee1a5d52b31db",
+  "raw_entry": "Package: libparted2\nSource: parted\nVersion: 3.5-3\nInstalled-Size: 524\nMaintainer: Parted Maintainer Team <parted-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: libparted\nDepends: libblkid1 (>= 2.17.2), libc6 (>= 2.34), libdevmapper1.02.1 (>= 2:1.02.97), libuuid1 (>= 2.16), dmidecode\nSuggests: parted, libparted-dev, libparted-i18n (= 3.5-3)\nDescription: disk partition manipulator - shared library\nMulti-Arch: same\nHomepage: https://www.gnu.org/software/parted\nDescription-md5: 8351c24350acd1cda567a096a68bf6b7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/parted/libparted2_3.5-3_amd64.deb\nSize: 294300\nMD5sum: 5493e9ad01b2fd45dabce6896ead24ee\nSHA256: a5f3d4639a9cb103143c74ff778daa89382cf1310e0b9aa7a53ee1a5d52b31db"
+}

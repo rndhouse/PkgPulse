@@ -1,0 +1,8 @@
+{
+  "package_id": "login@1:4.8.1-2ubuntu2",
+  "homepage": "https://github.com/shadow-maint/shadow",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>",
+  "sha256": "e8796f1f6d2bfdfc5deb2224d4beb1ba4b1098b8d3e2d8eeae25b35f644721d5",
+  "raw_entry": "Package: login\nArchitecture: amd64\nVersion: 1:4.8.1-2ubuntu2\nMulti-Arch: foreign\nPriority: required\nEssential: yes\nSection: admin\nSource: shadow\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 888\nPre-Depends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libpam0g (>= 0.99.7.1), libpam-runtime, libpam-modules\nConflicts: python-4suite (<< 0.99cvs20060405-1)\nBreaks: util-linux (<< 2.32-0.2~)\nFilename: pool/main/s/shadow/login_4.8.1-2ubuntu2_amd64.deb\nSize: 187284\nMD5sum: cb97a5199204afe3cacc28227f43e4d6\nSHA1: 1f63da7ab688a4552eb1e8ccbcbcd022f3d7d3ec\nSHA256: e8796f1f6d2bfdfc5deb2224d4beb1ba4b1098b8d3e2d8eeae25b35f644721d5\nSHA512: f93b7e8374dc9cdf8fa06243da69cdbc183c873c5db32c51168da544264fa948f93877a150da45d943412dfe6fa622640f297d3397a28ca6c021a8474df66ea8\nHomepage: https://github.com/shadow-maint/shadow\nDescription: system login tools\nTask: minimal\nDescription-md5: 78ac96cb774b9146397717a29f70b14b"
+}

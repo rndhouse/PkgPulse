@@ -1,0 +1,8 @@
+{
+  "package_id": "libpcre-ocaml@7.5.0-1",
+  "homepage": "http://mmottl.github.io/pcre-ocaml/",
+  "maintainer": "Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6612729487f2d8d5fd827b9a811179270ec4a6d1a14dc740d8435faa3f89bace",
+  "raw_entry": "Package: libpcre-ocaml\nSource: pcre-ocaml\nVersion: 7.5.0-1\nInstalled-Size: 352\nMaintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>\nArchitecture: amd64\nReplaces: libpcre-ocaml-dev (<< 7)\nProvides: libpcre-ocaml-hmlu8\nDepends: ocaml-base-4.13.1, libc6 (>= 2.14), libpcre3\nBreaks: libpcre-ocaml-dev (<< 7)\nDescription: OCaml bindings for PCRE (runtime)\nHomepage: http://mmottl.github.io/pcre-ocaml/\nDescription-md5: f824e59f6c7f4f2b7467e1dd90ae0427\nTag: devel::lang:ocaml, devel::library, implemented-in::ocaml,\n role::devel-lib, role::shared-lib\nSection: ocaml\nPriority: optional\nFilename: pool/main/p/pcre-ocaml/libpcre-ocaml_7.5.0-1_amd64.deb\nSize: 106652\nMD5sum: 333475178841cf9ce249df0e612d1511\nSHA256: 6612729487f2d8d5fd827b9a811179270ec4a6d1a14dc740d8435faa3f89bace"
+}

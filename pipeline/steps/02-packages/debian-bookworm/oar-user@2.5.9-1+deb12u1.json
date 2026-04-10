@@ -1,0 +1,8 @@
+{
+  "package_id": "oar-user@2.5.9-1+deb12u1",
+  "homepage": "http://oar.imag.fr/",
+  "maintainer": "Pierre Neyron <pierre.neyron@free.fr>",
+  "original_maintainer": null,
+  "sha256": "3a45c307640705cbc7fb107f4e8b2478c2fd5da1db0bdb1a60cbf20c07e7c8d1",
+  "raw_entry": "Package: oar-user\nSource: oar\nVersion: 2.5.9-1+deb12u1\nInstalled-Size: 286\nMaintainer: Pierre Neyron <pierre.neyron@free.fr>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), perl:any, libdbi-perl, oar-common (= 2.5.9-1+deb12u1), oar-user-pgsql (= 2.5.9-1+deb12u1) | oar-user-mysql (= 2.5.9-1+deb12u1)\nRecommends: libxml-dumper-perl, libyaml-perl, libyaml-syck-perl\nSuggests: oar-doc, openssh-client, xauth\nBreaks: oar-admin\nDescription: OAR batch scheduler user package\nHomepage: http://oar.imag.fr/\nDescription-md5: 263630e97bfd20d3b07104d3f5a73801\nSection: science\nPriority: optional\nFilename: pool/main/o/oar/oar-user_2.5.9-1+deb12u1_amd64.deb\nSize: 72060\nMD5sum: f06dc51cc89f04cbf7635ff681a7b44b\nSHA256: 3a45c307640705cbc7fb107f4e8b2478c2fd5da1db0bdb1a60cbf20c07e7c8d1"
+}

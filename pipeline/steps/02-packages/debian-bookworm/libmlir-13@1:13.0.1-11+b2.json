@@ -1,0 +1,8 @@
+{
+  "package_id": "libmlir-13@1:13.0.1-11+b2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9c3789f32bdc1a6b004f3cef10275d3fc014911e0c3bb67b41d6d417774722f0",
+  "raw_entry": "Package: libmlir-13\nSource: llvm-toolchain-13 (1:13.0.1-11)\nVersion: 1:13.0.1-11+b2\nInstalled-Size: 23550\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libmlir-x.y\nProvides: libmlir-x.y\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libllvm13, libstdc++6 (>= 12)\nConflicts: libmlir-x.y\nDescription: Multi-Level Intermediate Representation library\nMulti-Arch: same\nHomepage: https://www.llvm.org/\nDescription-md5: b2671453793175bc5bd7c93d05c96c40\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-13/libmlir-13_13.0.1-11+b2_amd64.deb\nSize: 4122436\nMD5sum: 8a45ce9c412070b06e660496edefb10f\nSHA256: 9c3789f32bdc1a6b004f3cef10275d3fc014911e0c3bb67b41d6d417774722f0"
+}

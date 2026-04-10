@@ -1,0 +1,8 @@
+{
+  "package_id": "samba-testsuite@2:4.17.12+dfsg-0+deb12u3",
+  "homepage": "https://www.samba.org",
+  "maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3879dd9e7d722b295eed5b572657f3bc79f506b9f9c3903e662c507b81ed7fbf",
+  "raw_entry": "Package: samba-testsuite\nSource: samba\nVersion: 2:4.17.12+dfsg-0+deb12u3\nInstalled-Size: 9945\nMaintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: samba-common-bin, samba-libs (= 2:4.17.12+dfsg-0+deb12u3), libbsd0 (>= 0.5.0), libc6 (>= 2.34), libgnutls30 (>= 3.7.0), libldb2 (>= 2:2.6.2), libpopt0 (>= 1.14), libreadline8 (>= 6.0), libsmbclient (>= 2:4.12.0+dfsg), libtalloc2 (>= 2.3.4~), libtdb1 (>= 1.4.7~), libtevent0 (>= 0.13.0), libwbclient0 (>= 2:4.0.3+dfsg1), python3-samba (= 2:4.17.12+dfsg-0+deb12u3), winbind (= 2:4.17.12+dfsg-0+deb12u3)\nSuggests: subunit\nDescription: test suite from Samba\nHomepage: https://www.samba.org\nDescription-md5: b3a06da306c4ba5739938a7fa8d2fe31\nSection: net\nPriority: optional\nFilename: pool/main/s/samba/samba-testsuite_4.17.12+dfsg-0+deb12u3_amd64.deb\nSize: 2214272\nMD5sum: d74c383e49e27eaa5e14afbfea2105b9\nSHA256: 3879dd9e7d722b295eed5b572657f3bc79f506b9f9c3903e662c507b81ed7fbf"
+}

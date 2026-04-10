@@ -1,0 +1,8 @@
+{
+  "package_id": "cpl-plugin-hawki@2.4.11+dfsg-1",
+  "homepage": "https://www.eso.org/sci/software/pipelines/hawki",
+  "maintainer": "Debian Astronomy Maintainers <debian-astro-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b278d9b2c829c63930c1dd03871ac2a331689c9689b54528681565be256bb13c",
+  "raw_entry": "Package: cpl-plugin-hawki\nVersion: 2.4.11+dfsg-1\nInstalled-Size: 1846\nMaintainer: Debian Astronomy Maintainers <debian-astro-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.29), libcplcore26 (>= 6.3), libcpldfs26 (>= 6.0), libcpldrs26 (>= 6.4), libcplui26 (>= 6.4), libgcc-s1 (>= 3.0), libgomp1 (>= 4.9), libgsl27 (>= 2.7.1), libstdc++6 (>= 5)\nRecommends: esorex | python3-cpl\nSuggests: cpl-plugin-hawki-calib (= 2.4.11+dfsg-1), cpl-plugin-hawki-doc\nDescription: ESO data reduction pipeline for the HAWK-I instrument\nMulti-Arch: same\nHomepage: https://www.eso.org/sci/software/pipelines/hawki\nDescription-md5: b5fdefd451ec59ef97df02d8d7d3b708\nSection: science\nPriority: optional\nFilename: pool/main/c/cpl-plugin-hawki/cpl-plugin-hawki_2.4.11+dfsg-1_amd64.deb\nSize: 494108\nMD5sum: 02a3a726877552855f37063639962d69\nSHA256: b278d9b2c829c63930c1dd03871ac2a331689c9689b54528681565be256bb13c"
+}

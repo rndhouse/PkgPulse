@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-dev-i386@2.36-9+deb12u13",
+  "homepage": "https://www.gnu.org/software/libc/libc.html",
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fc3d389c81c639d62a975bc324e92828cab6e908aaf8611ffc53af5a0a907ab5",
+  "raw_entry": "Package: libc6-dev-i386\nSource: glibc\nVersion: 2.36-9+deb12u13\nInstalled-Size: 6800\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: amd64\nProvides: lib32c-dev\nDepends: libc6-i386 (= 2.36-9+deb12u13), libc6-dev (= 2.36-9+deb12u13)\nRecommends: gcc-multilib\nDescription: GNU C Library: 32-bit development libraries for AMD64\nHomepage: https://www.gnu.org/software/libc/libc.html\nDescription-md5: 50cf6ae98f9a3cdef9c53b186287325f\nTag: devel::library, role::devel-lib, role::shared-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/glibc/libc6-dev-i386_2.36-9+deb12u13_amd64.deb\nSize: 1354160\nMD5sum: 5783d062d90476b7c11bf2d653272a16\nSHA256: fc3d389c81c639d62a975bc324e92828cab6e908aaf8611ffc53af5a0a907ab5"
+}

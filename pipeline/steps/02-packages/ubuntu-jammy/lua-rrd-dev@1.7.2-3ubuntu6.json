@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-rrd-dev@1.7.2-3ubuntu6",
+  "homepage": "https://oss.oetiker.ch/rrdtool/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian RRDtool Team <pkg-rrdtool-maint@lists.alioth.debian.org>",
+  "sha256": "8b49bcd4b37e057749576c0821aba427d580cce7058842dc398276ea7795f2ce",
+  "raw_entry": "Package: lua-rrd-dev\nArchitecture: amd64\nVersion: 1.7.2-3ubuntu6\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: rrdtool\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian RRDtool Team <pkg-rrdtool-maint@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 101\nProvides: liblua5.1-rrd-dev, lua5.1-rrd-dev, lua5.2-rrd-dev, lua5.3-rrd-dev\nDepends: lua-rrd (= 1.7.2-3ubuntu6)\nBreaks: liblua5.1-rrd-dev (<< 1.5.4-3~)\nReplaces: liblua5.1-rrd-dev (<< 1.5.4-3~)\nFilename: pool/main/r/rrdtool/lua-rrd-dev_1.7.2-3ubuntu6_amd64.deb\nSize: 11628\nMD5sum: 10874f2dd548e1c3e9101e6afe0dda79\nSHA1: 378b124e6cec1649883ed4f6e9e157cacadb39a4\nSHA256: 8b49bcd4b37e057749576c0821aba427d580cce7058842dc398276ea7795f2ce\nSHA512: 1f118a93b7ce927284c1ff71e06c4343454d096c956c05a55bb5ff97c7609d28a2a63f62e9cf19964cedcc621a35a63d9c390e33fc1ec734ef742475b42e1779\nHomepage: https://oss.oetiker.ch/rrdtool/\nDescription: time-series data storage and display system (Lua development)\nDescription-md5: af663934ad3f23bd90189219712995b9"
+}

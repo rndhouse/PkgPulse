@@ -1,0 +1,8 @@
+{
+  "package_id": "cairo-dock-system-monitor-plug-in@3.4.1+git20201022.a0d3415c-1+b1",
+  "homepage": "http://www.glx-dock.org/",
+  "maintainer": "Debian Cairo-dock Maintainers <team+pkg-cairo-dock-devel@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c76a395ae7759f7313421310ba88c92a32179e30bc8ad5aa988718d50059a1f3",
+  "raw_entry": "Package: cairo-dock-system-monitor-plug-in\nSource: cairo-dock-plug-ins (3.4.1+git20201022.a0d3415c-1)\nVersion: 3.4.1+git20201022.a0d3415c-1+b1\nInstalled-Size: 135\nMaintainer: Debian Cairo-dock Maintainers <team+pkg-cairo-dock-devel@tracker.debian.org>\nArchitecture: amd64\nReplaces: cairo-dock-system-monitor-plugin (<< 2.4.0~2-1)\nDepends: libc6 (>= 2.7), libcairo2 (>= 1.8.0), libglib2.0-0 (>= 2.24.0), libgtk-3-0 (>= 3.0.0), libsensors5 (>= 1:3.5.0), sgml-base (>= 1.28), cairo-dock-plug-in-data (= 3.4.1+git20201022.a0d3415c-1)\nBreaks: cairo-dock-system-monitor-plugin (<< 2.4.0~2-1)\nDescription: System Monitor plug-in for Cairo-dock\nHomepage: http://www.glx-dock.org/\nDescription-md5: 4eef51a33bcf1b66ae5b8f2477035005\nTag: role::plugin, uitoolkit::gtk\nSection: x11\nPriority: optional\nFilename: pool/main/c/cairo-dock-plug-ins/cairo-dock-system-monitor-plug-in_3.4.1+git20201022.a0d3415c-1+b1_amd64.deb\nSize: 45396\nMD5sum: b0a839cecf43bd054bfe79be849a835b\nSHA256: c76a395ae7759f7313421310ba88c92a32179e30bc8ad5aa988718d50059a1f3"
+}

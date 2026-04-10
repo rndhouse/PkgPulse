@@ -1,0 +1,8 @@
+{
+  "package_id": "libnss-winbind@2:4.17.12+dfsg-0+deb12u3",
+  "homepage": "https://www.samba.org",
+  "maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3116a100a181ffee5e8201650aa471c1514a364c413193a86a72bafb60d72e3a",
+  "raw_entry": "Package: libnss-winbind\nSource: samba\nVersion: 2:4.17.12+dfsg-0+deb12u3\nInstalled-Size: 189\nMaintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: winbind:any (= 2:4.17.12+dfsg-0+deb12u3), libbsd0 (>= 0.0), libc6 (>= 2.34)\nSuggests: libpam-winbind\nDescription: Samba nameservice integration plugins\nMulti-Arch: same\nHomepage: https://www.samba.org\nDescription-md5: 223d38d764a9bb35ad3be4c8d048957d\nSection: net\nPriority: optional\nFilename: pool/main/s/samba/libnss-winbind_4.17.12+dfsg-0+deb12u3_amd64.deb\nSize: 59588\nMD5sum: 1687f00f2b11da7a70332cd358e22dd8\nSHA256: 3116a100a181ffee5e8201650aa471c1514a364c413193a86a72bafb60d72e3a"
+}

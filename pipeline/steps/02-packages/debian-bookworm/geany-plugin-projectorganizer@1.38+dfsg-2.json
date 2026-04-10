@@ -1,0 +1,8 @@
+{
+  "package_id": "geany-plugin-projectorganizer@1.38+dfsg-2",
+  "homepage": "http://plugins.geany.org",
+  "maintainer": "Geany Packaging Team <pkg-geany-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c0461b3cedaefe851df2e2985c83dcd64194172ad3910762f24b1d464a39074e",
+  "raw_entry": "Package: geany-plugin-projectorganizer\nSource: geany-plugins\nVersion: 1.38+dfsg-2\nInstalled-Size: 107\nMaintainer: Geany Packaging Team <pkg-geany-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: geany-plugin-gproject (<< 1.25~)\nDepends: geany-abi-18432, geany-plugins-common (= 1.38+dfsg-2), geany, libc6 (>= 2.33), libglib2.0-0 (>= 2.35.8), libgtk-3-0 (>= 3.0.0), libpango-1.0-0 (>= 1.14.0)\nEnhances: geany\nBreaks: geany-plugin-grpoject (<< 1.25~)\nDescription: projectorganizer plugin for Geany\nHomepage: http://plugins.geany.org\nDescription-md5: 070e3278fe7b4e369bce8698d545e284\nTag: uitoolkit::gtk\nSection: devel\nPriority: optional\nFilename: pool/main/g/geany-plugins/geany-plugin-projectorganizer_1.38+dfsg-2_amd64.deb\nSize: 35184\nMD5sum: 72c69c67e0600fb7716962bd1ed45e5d\nSHA256: c0461b3cedaefe851df2e2985c83dcd64194172ad3910762f24b1d464a39074e"
+}

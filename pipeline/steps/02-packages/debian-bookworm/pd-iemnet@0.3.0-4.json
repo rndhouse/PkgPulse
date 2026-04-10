@@ -1,0 +1,8 @@
+{
+  "package_id": "pd-iemnet@0.3.0-4",
+  "homepage": "https://download.puredata.info/iemnet",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "967aef6e55300624405b0333546aac3fc1179940bc3851f1f01b22b4ad6c3c8f",
+  "raw_entry": "Package: pd-iemnet\nVersion: 0.3.0-4\nInstalled-Size: 213\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nProvides: pd-net\nDepends: puredata | pd, libc6 (>= 2.34)\nRecommends: pd-osc\nSuggests: pd-libdir\nDescription: Pd library for low-level networking (IEM implementation)\nHomepage: https://download.puredata.info/iemnet\nDescription-md5: df615cf9dab0e1ce6e3ac6adf5744bf3\nTag: devel::TODO, devel::library, implemented-in::c, protocol::tcp,\n protocol::udp, role::devel-lib, role::program, use::transmission\nSection: sound\nPriority: optional\nFilename: pool/main/p/pd-iemnet/pd-iemnet_0.3.0-4_amd64.deb\nSize: 47520\nMD5sum: 529cd0bc0d222eeea635b9a7e7dd85fe\nSHA256: 967aef6e55300624405b0333546aac3fc1179940bc3851f1f01b22b4ad6c3c8f"
+}

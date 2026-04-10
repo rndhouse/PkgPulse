@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-pgauditlogtofile@1.5.11-2",
+  "homepage": "https://github.com/fmbiete/pgauditlogtofile",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "32f5aaaca21b7439c788894434f06b5ba9e5df8dc2f64d5bd2b674cd0ee34b0c",
+  "raw_entry": "Package: postgresql-15-pgauditlogtofile\nSource: pgauditlogtofile\nVersion: 1.5.11-2\nInstalled-Size: 89\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nDepends: postgresql-15, postgresql-15-jit-llvm (>= 14), libc6 (>= 2.4), postgresql-15-pgaudit\nDescription: PostgreSQL pgAudit Add-On to redirect audit logs\nHomepage: https://github.com/fmbiete/pgauditlogtofile\nDescription-md5: 6af0f791937d1ab651d525293ad6435a\nSection: database\nPriority: optional\nFilename: pool/main/p/pgauditlogtofile/postgresql-15-pgauditlogtofile_1.5.11-2_amd64.deb\nSize: 29828\nMD5sum: acbb7aee944af3e2374d33be60ea2911\nSHA256: 32f5aaaca21b7439c788894434f06b5ba9e5df8dc2f64d5bd2b674cd0ee34b0c"
+}

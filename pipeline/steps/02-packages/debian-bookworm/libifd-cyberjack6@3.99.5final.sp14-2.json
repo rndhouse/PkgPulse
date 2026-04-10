@@ -1,0 +1,8 @@
+{
+  "package_id": "libifd-cyberjack6@3.99.5final.sp14-2",
+  "homepage": "http://www.reiner-sct.com/",
+  "maintainer": "Frank Neuber <sct@kernelport.com>",
+  "original_maintainer": null,
+  "sha256": "d15b36220e111a61adca7dcf063d0e94c8fdd3e62bb6693ba62e2be3ed3b6828",
+  "raw_entry": "Package: libifd-cyberjack6\nSource: pcsc-cyberjack\nVersion: 3.99.5final.sp14-2\nInstalled-Size: 1580\nMaintainer: Frank Neuber <sct@kernelport.com>\nArchitecture: amd64\nProvides: pcsc-ifd-handler\nDepends: pcscd, libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2), libusb-1.0-0 (>= 2:1.0.8)\nSuggests: pcsc-tools\nDescription: REINER SCT cyberJack USB chipcard reader user space driver\nHomepage: http://www.reiner-sct.com/\nDescription-md5: b6a78ec762775b8aad58040778bcc4f5\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/pcsc-cyberjack/libifd-cyberjack6_3.99.5final.sp14-2_amd64.deb\nSize: 379836\nMD5sum: 3e4c61087c290e0d48005b882dd84913\nSHA256: d15b36220e111a61adca7dcf063d0e94c8fdd3e62bb6693ba62e2be3ed3b6828"
+}

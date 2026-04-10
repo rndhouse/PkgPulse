@@ -1,0 +1,8 @@
+{
+  "package_id": "gpsd-tools@3.22-4ubuntu2",
+  "homepage": "http://www.catb.org/gpsd/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Bernd Zeimetz <bzed@debian.org>",
+  "sha256": "91f6e53e4b0f27a5e20278fc67f7215eaf9967df261bbd4861560428038f8181",
+  "raw_entry": "Package: gpsd-tools\nArchitecture: amd64\nVersion: 3.22-4ubuntu2\nPriority: optional\nSection: misc\nSource: gpsd\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Bernd Zeimetz <bzed@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 717\nDepends: libbluetooth3 (>= 4.91), libc6 (>= 2.35), libdbus-1-3 (>= 1.9.14), libncurses6 (>= 6), libtinfo6 (>= 6), libusb-1.0-0 (>= 2:1.0.8), libgps28 (= 3.22-4ubuntu2)\nSuggests: gpsd\nBreaks: gpsd (<< 3.20-9), gpsd-clients (<< 3.20-10), python-gps\nReplaces: gpsd-clients (<< 3.20-10), python-gps\nFilename: pool/main/g/gpsd/gpsd-tools_3.22-4ubuntu2_amd64.deb\nSize: 275322\nMD5sum: 8f0ab3c6839974ed5af727df29665f18\nSHA1: 93f7e718033d6a79a77b3152fd4b34bf1c245d7a\nSHA256: 91f6e53e4b0f27a5e20278fc67f7215eaf9967df261bbd4861560428038f8181\nSHA512: e88003d2efaf16d3a3c6bc26dcba0687ebeea5333788fea2cc8e17ca133673696e75a5aa8ea3bd98fc9871cc570350273993ab6ea9a95b8bff370aa97696eed1\nHomepage: http://www.catb.org/gpsd/\nDescription: Global Positioning System - tools\nDescription-md5: da9f6daf6778e6e0a948a3325d56bd44"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "fort-validator@1.5.4-1+deb12u1",
+  "homepage": "https://nicmx.github.io/FORT-validator/",
+  "maintainer": "Marco d'Itri <md@linux.it>",
+  "original_maintainer": null,
+  "sha256": "50c9de218fa5140489e8d93fe424837a081d26ae115871be401b910f71e56fa2",
+  "raw_entry": "Package: fort-validator\nVersion: 1.5.4-1+deb12u1\nInstalled-Size: 588\nMaintainer: Marco d'Itri <md@linux.it>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcurl4 (>= 7.16.2), libjansson4 (>= 2.14), libssl3 (>= 3.0.0), libxml2 (>= 2.8.0), systemd | systemd-standalone-sysusers | systemd-sysusers, rsync, rpki-trust-anchors\nDescription: RPKI validator and RTR server\nMulti-Arch: foreign\nHomepage: https://nicmx.github.io/FORT-validator/\nDescription-md5: e61bd1baf75038ab7e8239a3aead4e5f\nTag: implemented-in::c, interface::daemon, network::client, network::server,\n role::program, security::cryptography, system::server\nSection: net\nPriority: optional\nFilename: pool/main/f/fort-validator/fort-validator_1.5.4-1+deb12u1_amd64.deb\nSize: 206484\nMD5sum: bb9fc93e2111eb17e2abdc489299def9\nSHA256: 50c9de218fa5140489e8d93fe424837a081d26ae115871be401b910f71e56fa2"
+}

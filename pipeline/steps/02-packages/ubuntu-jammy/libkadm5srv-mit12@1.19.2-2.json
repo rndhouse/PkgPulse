@@ -1,0 +1,8 @@
+{
+  "package_id": "libkadm5srv-mit12@1.19.2-2",
+  "homepage": "http://web.mit.edu/kerberos/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Sam Hartman <hartmans@debian.org>",
+  "sha256": "f868b8e026fa5155715426938256dc1fad6a830d6571c73000636400265ba057",
+  "raw_entry": "Package: libkadm5srv-mit12\nArchitecture: amd64\nVersion: 1.19.2-2\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: krb5\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Sam Hartman <hartmans@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 226\nDepends: libc6 (>= 2.33), libcom-err2 (>= 1.43.9), libgssapi-krb5-2 (>= 1.6.dfsg.2), libgssrpc4 (>= 1.6.dfsg.2), libk5crypto3 (>= 1.6.dfsg.2), libkdb5-10 (>= 1.19.2), libkrb5-3 (>= 1.13~alpha1+dfsg), libkrb5support0 (>= 1.17)\nSuggests: krb5-doc, krb5-user\nConflicts: libkdb5-8\nFilename: pool/main/k/krb5/libkadm5srv-mit12_1.19.2-2_amd64.deb\nSize: 54776\nMD5sum: 659e6a15121917aba3a1e67c37d58da1\nSHA1: 92272d2597cd963c4e5d5b6f64e9a965e1f68c17\nSHA256: f868b8e026fa5155715426938256dc1fad6a830d6571c73000636400265ba057\nSHA512: cdc54f55ed015ba8b4495fcaec127b30b5b0900cbba7daf4720e8bba8cc8c67afbef417225df81a02f3f1e7a8c29c5b621f62b31ce3a88db0921b848a7b2d641\nHomepage: http://web.mit.edu/kerberos/\nDescription: MIT Kerberos runtime libraries - KDC and Admin Server\nDescription-md5: 34bc9a3bc5f24d8493ce16a753dc317d"
+}

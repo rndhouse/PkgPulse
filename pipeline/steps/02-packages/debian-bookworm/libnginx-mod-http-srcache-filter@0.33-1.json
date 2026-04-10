@@ -1,0 +1,8 @@
+{
+  "package_id": "libnginx-mod-http-srcache-filter@0.33-1",
+  "homepage": "https://github.com/openresty/srcache-nginx-module",
+  "maintainer": "Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "daccec90a9448a257c394d9cf7bc725e3f9375d5cd2493449e19efd7e8311447",
+  "raw_entry": "Package: libnginx-mod-http-srcache-filter\nVersion: 0.33-1\nInstalled-Size: 70\nMaintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: libnginx-mod-http-ndk, nginx-abi-1.22.1-7, libc6 (>= 2.14)\nRecommends: nginx\nDescription: Transparent caching layer for Nginx\nMulti-Arch: foreign\nHomepage: https://github.com/openresty/srcache-nginx-module\nDescription-md5: 5e6432a021d64b2ee25e230f89e246a5\nSection: httpd\nPriority: optional\nFilename: pool/main/libn/libnginx-mod-http-srcache-filter/libnginx-mod-http-srcache-filter_0.33-1_amd64.deb\nSize: 18824\nMD5sum: 36ecb36311a3568f4786cd11a3916f3b\nSHA256: daccec90a9448a257c394d9cf7bc725e3f9375d5cd2493449e19efd7e8311447"
+}

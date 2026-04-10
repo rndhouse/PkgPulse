@@ -1,0 +1,8 @@
+{
+  "package_id": "libblockdev-nvdimm2@2.26-1",
+  "homepage": "https://github.com/storaged-project/libblockdev",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "sha256": "917e1cbcb3742bf8f61b6b8d82e38f5943b26cf8ab81c85dbf17989efed5ddb1",
+  "raw_entry": "Package: libblockdev-nvdimm2\nArchitecture: amd64\nVersion: 2.26-1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: libblockdev\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 43\nDepends: libblockdev-utils2 (>= 2.14), libc6 (>= 2.4), libglib2.0-0 (>= 2.42.2), libndctl6 (>= 63-1.2~), libuuid1 (>= 2.16)\nFilename: pool/main/libb/libblockdev/libblockdev-nvdimm2_2.26-1_amd64.deb\nSize: 8602\nMD5sum: 3ec3b9387e3dacd86c1ae8fc64986b80\nSHA1: 8fec647973287d928381e5109208120479ae985b\nSHA256: 917e1cbcb3742bf8f61b6b8d82e38f5943b26cf8ab81c85dbf17989efed5ddb1\nSHA512: 3bd6828d5ff9fe761b2076e05be0e31e4f776f50970d658943d67ba8e6609091d6a98fa2880bb7308e15a3ade1d5a401a6b7c7bec0dcc1a7c53759a7071febd3\nHomepage: https://github.com/storaged-project/libblockdev\nDescription: NVDIMM plugin for libblockdev\nDescription-md5: 017ab7e9e5fae26967239a6b16a87699"
+}

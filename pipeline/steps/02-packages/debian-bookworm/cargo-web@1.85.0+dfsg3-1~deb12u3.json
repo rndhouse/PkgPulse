@@ -1,0 +1,8 @@
+{
+  "package_id": "cargo-web@1.85.0+dfsg3-1~deb12u3",
+  "homepage": "http://www.rust-lang.org/",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "59e985e49ba0934ba8aabacd2c38cc394fefa621e9f96ed2c494cf2ed33449f4",
+  "raw_entry": "Package: cargo-web\nSource: rustc-web\nVersion: 1.85.0+dfsg3-1~deb12u3\nInstalled-Size: 24756\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: cargo\nDepends: libc6 (>= 2.34), libcurl4 (>= 7.28.0), libgcc-s1 (>= 4.2), libhttp-parser2.9 (>= 2.1), libpcre3, libsqlite3-0 (>= 3.5.9), libssh2-1 (>= 1.7.0), libssl3 (>= 3.0.0), zlib1g (>= 1:1.2.3.4), rustc-web (= 1.85.0+dfsg3-1~deb12u3), binutils, gcc | clang | c-compiler\nSuggests: cargo-web-doc, python3\nConflicts: cargo, cargo-mozilla, rustup\nDescription: Rust package manager\nMulti-Arch: allowed\nHomepage: http://www.rust-lang.org/\nDescription-md5: e3c7d8ff9b0415379acb83f0119168b0\nSection: devel\nPriority: optional\nFilename: pool/main/r/rustc-web/cargo-web_1.85.0+dfsg3-1~deb12u3_amd64.deb\nSize: 6814516\nMD5sum: 741e5cefbe0cc4c457ac13dbc56db39c\nSHA256: 59e985e49ba0934ba8aabacd2c38cc394fefa621e9f96ed2c494cf2ed33449f4"
+}

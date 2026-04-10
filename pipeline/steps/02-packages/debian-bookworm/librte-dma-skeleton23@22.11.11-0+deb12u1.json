@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-dma-skeleton23@22.11.11-0+deb12u1",
+  "homepage": "https://www.dpdk.org",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fc49086987e34385e491b986e84515031a459b9636d14881431a43a2708516ba",
+  "raw_entry": "Package: librte-dma-skeleton23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 68\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.34), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-vdev23 (>= 22.11), librte-dmadev23 (>= 21.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-ring23 (>= 22.11), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-dma-skeleton runtime library)\nMulti-Arch: same\nHomepage: https://www.dpdk.org\nDescription-md5: 4342416f5cecbfb9abf7b79963c0ca92\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-dma-skeleton23_22.11.11-0+deb12u1_amd64.deb\nSize: 22916\nMD5sum: 51ddcd499026af821aae84961c93a58a\nSHA256: fc49086987e34385e491b986e84515031a459b9636d14881431a43a2708516ba"
+}

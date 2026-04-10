@@ -1,0 +1,8 @@
+{
+  "package_id": "libasprintf-dev@0.21-12",
+  "homepage": "https://www.gnu.org/software/gettext/",
+  "maintainer": "Santiago Vila <sanvila@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c19d4d40224f9277599a6975e1b89210e77a5dc8ec8e7a45417120a1fa38dc2e",
+  "raw_entry": "Package: libasprintf-dev\nSource: gettext\nVersion: 0.21-12\nInstalled-Size: 99\nMaintainer: Santiago Vila <sanvila@debian.org>\nArchitecture: amd64\nReplaces: gettext (<< 0.18.1.1-10)\nDepends: libasprintf0v5 (= 0.21-12)\nSuggests: gettext-doc\nBreaks: gettext (<< 0.18.1.1-10)\nDescription: use fprintf and friends in C++ - static libraries and headers\nMulti-Arch: same\nHomepage: https://www.gnu.org/software/gettext/\nDescription-md5: cf1fef7ad5efe4699246499cc22d4b78\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gettext/libasprintf-dev_0.21-12_amd64.deb\nSize: 81416\nMD5sum: a2794a75dba8866e847fae661c7d448f\nSHA256: c19d4d40224f9277599a6975e1b89210e77a5dc8ec8e7a45417120a1fa38dc2e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-derive-builder-dev@0.9.0-5",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "1af56442b8cb2d7a4fba1d20da56c964193848b44f9f632c8d38e83806b73699",
+  "raw_entry": "Package: librust-derive-builder-dev\nSource: rust-derive-builder\nVersion: 0.9.0-5\nInstalled-Size: 173\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-derive-builder+default-dev (= 0.9.0-5), librust-derive-builder-0+default-dev (= 0.9.0-5), librust-derive-builder-0-dev (= 0.9.0-5), librust-derive-builder-0.9+default-dev (= 0.9.0-5), librust-derive-builder-0.9-dev (= 0.9.0-5), librust-derive-builder-0.9.0+default-dev (= 0.9.0-5), librust-derive-builder-0.9.0-dev (= 0.9.0-5)\nDepends: librust-darling-0.14+default-dev, librust-derive-builder-core-0.9.0+default-dev, librust-proc-macro2-1+default-dev, librust-quote-1+default-dev, librust-syn-1+default-dev, librust-syn-1+extra-traits-dev, librust-syn-1+full-dev\nSuggests: librust-derive-builder+env-logger-dev (= 0.9.0-5), librust-derive-builder+log-dev (= 0.9.0-5), librust-derive-builder+logging-dev (= 0.9.0-5)\nDescription: Rust macro to automatically implement the builder pattern for arbitrary structs - Rust source code\nMulti-Arch: same\nDescription-md5: c54f3de7d06b8302dba62c693cd4ac06\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-derive-builder/librust-derive-builder-dev_0.9.0-5_amd64.deb\nSize: 35776\nMD5sum: ade341c981624155f061009ec2474bc0\nSHA256: 1af56442b8cb2d7a4fba1d20da56c964193848b44f9f632c8d38e83806b73699"
+}

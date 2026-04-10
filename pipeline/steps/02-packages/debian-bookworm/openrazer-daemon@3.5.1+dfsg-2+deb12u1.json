@@ -1,0 +1,8 @@
+{
+  "package_id": "openrazer-daemon@3.5.1+dfsg-2+deb12u1",
+  "homepage": "https://openrazer.github.io/",
+  "maintainer": "Dylan Aïssi <daissi@debian.org>",
+  "original_maintainer": null,
+  "sha256": "6e2adc90844efdaecd0898909c2a653c8aa1315338bbcc80b9dabe71d08900c1",
+  "raw_entry": "Package: openrazer-daemon\nSource: openrazer\nVersion: 3.5.1+dfsg-2+deb12u1\nInstalled-Size: 576\nMaintainer: Dylan Aïssi <daissi@debian.org>\nArchitecture: all\nDepends: init-system-helpers (>= 1.52), python3:any, openrazer-driver-dkms (= 3.5.1+dfsg-2+deb12u1), python3-dbus, python3-gi, python3-pyudev, python3-setproctitle, python3-notify2, python3-daemonize, gir1.2-gtk-3.0, xautomation, dbus-user-session\nRecommends: python3-openrazer (= 3.5.1+dfsg-2+deb12u1)\nDescription: OpenRazer peripheral drivers (daemon)\nHomepage: https://openrazer.github.io/\nDescription-md5: 1815948141db962d7bbb282f74f11156\nSection: misc\nPriority: optional\nFilename: pool/main/o/openrazer/openrazer-daemon_3.5.1+dfsg-2+deb12u1_all.deb\nSize: 66928\nMD5sum: 0823da4193f0abbda47a15cc5c502e84\nSHA256: 6e2adc90844efdaecd0898909c2a653c8aa1315338bbcc80b9dabe71d08900c1"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libnftables1@1.0.6-2+deb12u2",
+  "homepage": "https://www.netfilter.org/",
+  "maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3a8223f9bfba99d97bf25296ac83de307ab036e1df63e5965f88809266851947",
+  "raw_entry": "Package: libnftables1\nSource: nftables\nVersion: 1.0.6-2+deb12u2\nInstalled-Size: 920\nMaintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg1), libjansson4 (>= 2.14), libmnl0 (>= 1.0.3-4~), libnftnl11 (>= 1.2.2), libxtables12 (>= 1.6.0+snapshot20161117)\nDescription: Netfilter nftables high level userspace API library\nMulti-Arch: same\nHomepage: https://www.netfilter.org/\nDescription-md5: a0142ceed355e6d73013884cbcfb0491\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/n/nftables/libnftables1_1.0.6-2+deb12u2_amd64.deb\nSize: 299116\nMD5sum: 027528ec1fa07bf07de783710c9e0b7c\nSHA256: 3a8223f9bfba99d97bf25296ac83de307ab036e1df63e5965f88809266851947"
+}

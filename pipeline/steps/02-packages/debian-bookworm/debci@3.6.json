@@ -1,0 +1,8 @@
+{
+  "package_id": "debci@3.6",
+  "homepage": "http://ci.debian.net/",
+  "maintainer": "Debian CI team <team+ci@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cace0726bb12dd9ee7a512a581046afbf1194a7ab329a2a1fd9a3f14903bb4f7",
+  "raw_entry": "Package: debci\nVersion: 3.6\nInstalled-Size: 2195\nMaintainer: Debian CI team <team+ci@tracker.debian.org>\nArchitecture: all\nDepends: adduser, debootstrap, ruby-pg, sudo, amqp-tools, curl, dctrl-tools, debian-archive-keyring, devscripts, distro-info, fonts-font-awesome (>= 4.0.3~), jq, libjs-bootstrap, libjs-jquery, libjs-jquery-flot, moreutils, patchutils, retry, rsync, ruby, ruby-activerecord (>= 2:5.2), ruby-bunny, ruby-erubi, ruby-omniauth-gitlab, ruby-sinatra, ruby-sinatra-contrib, ruby-kaminari-activerecord, ruby-sqlite3, ruby-thor\nRecommends: ntp | time-daemon\nSuggests: apt-cacher-ng, auto-apt-proxy\nDescription: continuous integration system for Debian\nHomepage: http://ci.debian.net/\nDescription-md5: 8a0d373a3345132e5d56ea807bd19f4d\nSection: devel\nPriority: optional\nFilename: pool/main/d/debci/debci_3.6_all.deb\nSize: 166096\nMD5sum: a5db4099fe8fafbdc6dad147dc10ea5c\nSHA256: cace0726bb12dd9ee7a512a581046afbf1194a7ab329a2a1fd9a3f14903bb4f7"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "nethack-x11@3.6.6-3+b2",
+  "homepage": "https://www.nethack.org",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "75b1b86b4afc49e56a17da833788191c5142b7c60aba1d0cde06ff67a26cf8f4",
+  "raw_entry": "Package: nethack-x11\nSource: nethack (3.6.6-3)\nVersion: 3.6.6-3+b2\nInstalled-Size: 2914\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: nethack\nDepends: nethack-common (= 3.6.6-3+b2), xfonts-utils, libc6 (>= 2.34), libncurses6 (>= 6), libtinfo6 (>= 6), libx11-6, libxaw7 (>= 2:1.0.14), libxpm4, libxt6\nDescription: dungeon crawl game - X11 interface\nHomepage: https://www.nethack.org\nDescription-md5: c6e29a9887954f34f7c57be57500030c\nTag: game::rpg:rogue, implemented-in::c, interface::graphical,\n interface::text-mode, interface::x11, role::program, uitoolkit::athena,\n uitoolkit::ncurses, use::gameplaying, x11::application\nSection: games\nPriority: optional\nFilename: pool/main/n/nethack/nethack-x11_3.6.6-3+b2_amd64.deb\nSize: 1267488\nMD5sum: 78fa3f4bd2623b6873fbb84a8bfa61eb\nSHA256: 75b1b86b4afc49e56a17da833788191c5142b7c60aba1d0cde06ff67a26cf8f4"
+}

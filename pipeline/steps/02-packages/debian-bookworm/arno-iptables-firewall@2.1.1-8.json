@@ -1,0 +1,8 @@
+{
+  "package_id": "arno-iptables-firewall@2.1.1-8",
+  "homepage": "https://rocky.eld.leidenuniv.nl/",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "af99e2c0be19c261c6a2341f72bd547dbcbeecf66a20ed53b285e050e93503e5",
+  "raw_entry": "Package: arno-iptables-firewall\nVersion: 2.1.1-8\nInstalled-Size: 815\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: all\nDepends: debconf (>= 0.5) | debconf-2.0, gawk, iptables, iproute2, kmod, procps\nRecommends: curl, dnsutils, rsyslog\nSuggests: rpcbind\nConflicts: iptables-persistent\nDescription: single- and multi-homed firewall script with DSL/ADSL support\nHomepage: https://rocky.eld.leidenuniv.nl/\nDescription-md5: 40c5315d53ac308b897f9f3317b213b0\nTag: admin::monitoring, implemented-in::shell, network::firewall, role::TODO,\n role::program, security::firewall, use::filtering\nSection: net\nPriority: optional\nFilename: pool/main/a/arno-iptables-firewall/arno-iptables-firewall_2.1.1-8_all.deb\nSize: 148344\nMD5sum: f4ebb3cb1de961803aaf4f08733c65f7\nSHA256: af99e2c0be19c261c6a2341f72bd547dbcbeecf66a20ed53b285e050e93503e5"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "unbound-anchor@1.17.1-2+deb12u4",
+  "homepage": "https://www.unbound.net/",
+  "maintainer": "unbound packagers <unbound@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7699677173f379c896774e0331ae8cee7df2fdfc00c1d9aaf3ef064a10b7eca9",
+  "raw_entry": "Package: unbound-anchor\nSource: unbound\nVersion: 1.17.1-2+deb12u4\nInstalled-Size: 239\nMaintainer: unbound packagers <unbound@packages.debian.org>\nArchitecture: amd64\nReplaces: unbound (<< 1.4.13-1)\nDepends: libc6 (>= 2.36), libexpat1 (>= 2.0.1), libssl3 (>= 3.0.0), libunbound8 (>= 1.8.0)\nBreaks: unbound (<< 1.4.13-1)\nDescription: utility to securely fetch the root DNS trust anchor\nHomepage: https://www.unbound.net/\nDescription-md5: f49fb3435120bde9cd4af959aeac719c\nSection: net\nPriority: optional\nFilename: pool/main/u/unbound/unbound-anchor_1.17.1-2+deb12u4_amd64.deb\nSize: 180620\nMD5sum: 09abbda52370305277102881d3ae4e79\nSHA256: 7699677173f379c896774e0331ae8cee7df2fdfc00c1d9aaf3ef064a10b7eca9"
+}

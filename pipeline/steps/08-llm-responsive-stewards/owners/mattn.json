@@ -1,0 +1,71 @@
+{
+  "requested_owner": "mattn",
+  "package_count": 16,
+  "canonical_repo_count": 16,
+  "sample_repo_slugs": [
+    "mattn/efm-langserver",
+    "mattn/gntp-send",
+    "mattn/go-ciede2000",
+    "mattn/go-colorable",
+    "mattn/go-ieproxy",
+    "mattn/go-isatty",
+    "mattn/go-pointer",
+    "mattn/go-runewidth",
+    "mattn/go-shellwords",
+    "mattn/go-sqlite3",
+    "mattn/go-tty",
+    "mattn/go-unicodeclass",
+    "mattn/go-xmlrpc",
+    "mattn/go-xmpp",
+    "mattn/go-zglob",
+    "mattn/growl-for-linux"
+  ],
+  "sample_package_ids": [
+    "efm-langserver@0.0.44-1+b5",
+    "gntp-send@0.3.4-7",
+    "golang-github-mattn-go-ciede2000-dev@0~20170301-3",
+    "golang-github-mattn-go-colorable-dev@0.1.13-1",
+    "golang-github-mattn-go-ieproxy-dev@0.0.9-1",
+    "golang-github-mattn-go-isatty-dev@0.0.17-1",
+    "golang-github-mattn-go-pointer-dev@0.0~git20200722.90e3959-2",
+    "golang-github-mattn-go-runewidth-dev@0.0.14-1",
+    "golang-github-mattn-go-shellwords-dev@1.0.10-2",
+    "golang-github-mattn-go-sqlite3-dev@1.14.16~ds1-1",
+    "golang-github-mattn-go-tty-dev@0.0.3-2",
+    "golang-github-mattn-go-unicodeclass-dev@0.0.1-2",
+    "golang-github-mattn-go-xmlrpc-dev@0.0.3-2",
+    "golang-github-mattn-go-xmpp-dev@0.0~git20220712.2eb2349-1",
+    "golang-github-mattn-go-zglob-dev@0.0~git20171230.4959821-1.1",
+    "growl-for-linux@0.8.5-9"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unlikely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "no_registry_change",
+      "responsive_steward_name": "mattn",
+      "responsive_steward_kind": "other",
+      "suggested_responsive_steward_slug": "mattn",
+      "suggested_primary_github_owner": "mattn",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Personal account without an institutional response path."
+    }
+  }
+}

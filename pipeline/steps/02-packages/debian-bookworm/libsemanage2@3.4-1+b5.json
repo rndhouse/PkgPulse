@@ -1,0 +1,8 @@
+{
+  "package_id": "libsemanage2@3.4-1+b5",
+  "homepage": "https://selinuxproject.org",
+  "maintainer": "Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fd36d0972866adde5a52269a309fcecd76a8e45e557dd0ecd33aa221cabc2a8c",
+  "raw_entry": "Package: libsemanage2\nSource: libsemanage (3.4-1)\nVersion: 3.4-1+b5\nInstalled-Size: 297\nMaintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libsemanage-common (>= 3.4-1), libaudit1 (>= 1:2.2.1), libbz2-1.0, libc6 (>= 2.34), libselinux1 (>= 3.4), libsepol2 (>= 3.4)\nBreaks: policycoreutils (<< 3.0)\nDescription: SELinux policy management library\nMulti-Arch: same\nHomepage: https://selinuxproject.org\nDescription-md5: 8998b538051f37f69c5f1bf9a005fa56\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libs/libsemanage/libsemanage2_3.4-1+b5_amd64.deb\nSize: 89884\nMD5sum: f35a246fd80222e3d84623c1fffebfbe\nSHA256: fd36d0972866adde5a52269a309fcecd76a8e45e557dd0ecd33aa221cabc2a8c"
+}

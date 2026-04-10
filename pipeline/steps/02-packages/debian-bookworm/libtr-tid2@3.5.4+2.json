@@ -1,0 +1,8 @@
+{
+  "package_id": "libtr-tid2@3.5.4+2",
+  "homepage": "http://www.project-moonshot.org/",
+  "maintainer": "Sam Hartman <hartmans@debian.org>",
+  "original_maintainer": null,
+  "sha256": "00d52fdaab6fe3465797a61050207a185badd486dfc2718c333080bf94af027f",
+  "raw_entry": "Package: libtr-tid2\nSource: moonshot-trust-router\nVersion: 3.5.4+2\nInstalled-Size: 157\nMaintainer: Sam Hartman <hartmans@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.17), libcom-err2 (>= 1.43.9), libglib2.0-0 (>= 2.61.2), libgssapi-krb5-2 (>= 1.17), libjansson4 (>= 2.14), libssl3 (>= 3.0.0), libtalloc2 (>= 2.0.4~git20101213)\nBreaks: moonshot-gss-eap (<< 0.9.2-3+deb8u1)\nDescription: Moonshot Temporary Identity  Shared Libraries\nMulti-Arch: same\nHomepage: http://www.project-moonshot.org/\nDescription-md5: 8870f818798a16af7d8cc7a36d63abff\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/moonshot-trust-router/libtr-tid2_3.5.4+2_amd64.deb\nSize: 49720\nMD5sum: ef0b6899b82ef79031f79421047de209\nSHA256: 00d52fdaab6fe3465797a61050207a185badd486dfc2718c333080bf94af027f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-dma-hisilicon23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/dmadevs/hisilicon.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ef11e530179db51543ce4a49ee52ca27b5a6db0c757cc3c828430cdc0d2fb967",
+  "raw_entry": "Package: librte-dma-hisilicon23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 52\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-dmadev23 (>= 21.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-pci23 (>= 22.11), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-dma-hisilicon runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/dmadevs/hisilicon.html\nDescription-md5: bce9dd6bd4e408b4113f9a1e6bd5df70\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-dma-hisilicon23_22.11.11-0+deb12u1_amd64.deb\nSize: 18432\nMD5sum: 2ea219f9435250c3190fb6d06862d3fc\nSHA256: ef11e530179db51543ce4a49ee52ca27b5a6db0c757cc3c828430cdc0d2fb967"
+}

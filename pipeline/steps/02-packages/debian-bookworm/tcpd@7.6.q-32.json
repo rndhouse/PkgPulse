@@ -1,0 +1,8 @@
+{
+  "package_id": "tcpd@7.6.q-32",
+  "homepage": null,
+  "maintainer": "Marco d'Itri <md@linux.it>",
+  "original_maintainer": null,
+  "sha256": "216092935d642e98fa074e998cb14a8d08a075ff12cfd75604c4898d57023d0d",
+  "raw_entry": "Package: tcpd\nSource: tcp-wrappers\nVersion: 7.6.q-32\nInstalled-Size: 117\nMaintainer: Marco d'Itri <md@linux.it>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libwrap0 (= 7.6.q-32)\nDescription: Wietse Venema's TCP wrapper utilities\nMulti-Arch: foreign\nDescription-md5: d52fad3ffb22dc8056c1ddced83af179\nTag: admin::logging, implemented-in::c, interface::daemon, network::firewall,\n protocol::tcp, role::program, security::firewall\nSection: net\nPriority: optional\nFilename: pool/main/t/tcp-wrappers/tcpd_7.6.q-32_amd64.deb\nSize: 23376\nMD5sum: 7921c86cec713bd76e6b225874437606\nSHA256: 216092935d642e98fa074e998cb14a8d08a075ff12cfd75604c4898d57023d0d"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-trust-dns-server+tokio-openssl-dev@0.22.0-2",
+  "homepage": "http://www.trust-dns.org/index.html",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "a1b18c5d4689703e85030918c2d9a47cf8434bcc8f692a8dca278794d9823bf6",
+  "raw_entry": "Package: librust-trust-dns-server+tokio-openssl-dev\nSource: rust-trust-dns-server\nVersion: 0.22.0-2\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-trust-dns-server-0+tokio-openssl-dev (= 0.22.0-2), librust-trust-dns-server-0.22+tokio-openssl-dev (= 0.22.0-2), librust-trust-dns-server-0.22.0+tokio-openssl-dev (= 0.22.0-2)\nDepends: librust-trust-dns-server-dev (= 0.22.0-2), librust-tokio-openssl-0.6+default-dev\nDescription: Trust-DNS is a safe and secure DNS server with DNSSec support - feature \"tokio-openssl\"\nMulti-Arch: same\nHomepage: http://www.trust-dns.org/index.html\nDescription-md5: 371cced6578ece5efb7623f1d6835e25\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-trust-dns-server/librust-trust-dns-server+tokio-openssl-dev_0.22.0-2_amd64.deb\nSize: 1460\nMD5sum: 08f76c51b97bdd7d0ec0082e54d0629a\nSHA256: a1b18c5d4689703e85030918c2d9a47cf8434bcc8f692a8dca278794d9823bf6"
+}

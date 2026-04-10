@@ -1,0 +1,8 @@
+{
+  "package_id": "libbluetooth-dev@5.66-1+deb12u2",
+  "homepage": "http://www.bluez.org",
+  "maintainer": "Debian Bluetooth Maintainers <team+pkg-bluetooth@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d07a16eb62bd5152b0c6120f06fa06df3abd75a3ff79dce35e142a57ece96784",
+  "raw_entry": "Package: libbluetooth-dev\nSource: bluez\nVersion: 5.66-1+deb12u2\nInstalled-Size: 906\nMaintainer: Debian Bluetooth Maintainers <team+pkg-bluetooth@tracker.debian.org>\nArchitecture: amd64\nReplaces: libsdp2-dev (<= 1.5.2)\nProvides: libbluetooth3-dev\nDepends: libbluetooth3 (= 5.66-1+deb12u2), libc6-dev | libc-dev\nSuggests: pkg-config\nConflicts: bluez-pan, libbluetooth-dev, libsdp2-dev (<= 1.5.2)\nDescription: Development files for using the BlueZ Linux Bluetooth library\nMulti-Arch: same\nHomepage: http://www.bluez.org\nDescription-md5: 81b829bf9a9f8d9c440031b39e2bebd3\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/b/bluez/libbluetooth-dev_5.66-1+deb12u2_amd64.deb\nSize: 291808\nMD5sum: 17a59f7ae93a7f5189033e31487a7694\nSHA256: d07a16eb62bd5152b0c6120f06fa06df3abd75a3ff79dce35e142a57ece96784"
+}

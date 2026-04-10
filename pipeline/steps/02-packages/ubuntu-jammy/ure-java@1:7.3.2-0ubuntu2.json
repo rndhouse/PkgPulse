@@ -1,0 +1,8 @@
+{
+  "package_id": "ure-java@1:7.3.2-0ubuntu2",
+  "homepage": "http://www.libreoffice.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>",
+  "sha256": "3842bd72b970ba9248f4e8949dc72b2047332bb978f1c5daade50cf3e05aa318",
+  "raw_entry": "Package: ure-java\nArchitecture: amd64\nVersion: 1:7.3.2-0ubuntu2\nPriority: optional\nSection: java\nSource: libreoffice\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 502\nDepends: libunoloader-java, uno-libs-private (= 1:7.3.2-0ubuntu2), ure (= 1:7.3.2-0ubuntu2), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11), libuno-cppu3 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3 (>= 1.4.0), libuno-sal3 (>= 5.1.0~alpha), libuno-salhelpergcc3-3 (>= 1.4.0)\nRecommends: liblibreoffice-java, default-jre (>= 2:1.8) | java8-runtime | jre\nBreaks: ure (<< 1:7.1.0~)\nReplaces: ure (<< 1:7.1.0~)\nFilename: pool/main/libr/libreoffice/ure-java_7.3.2-0ubuntu2_amd64.deb\nSize: 83456\nMD5sum: 0295f546d883af7936a9056fe2646cca\nSHA1: e3537de229b73fde0420d0ec39b8114fc0ac969a\nSHA256: 3842bd72b970ba9248f4e8949dc72b2047332bb978f1c5daade50cf3e05aa318\nSHA512: 126b8c961e392a43b457d2803bb5f17aad1379f20d66d4fd6d526a4db04203f435d0bbea1e53eee10c7bb78ce95fbcb70cc2cf1f9c93c3d1beaecbb8c76b70dc\nHomepage: http://www.libreoffice.org\nDescription: LibreOffice UNO runtime environment -- Java support\nDescription-md5: 3780fd4c22acb15e52acba392035d968"
+}

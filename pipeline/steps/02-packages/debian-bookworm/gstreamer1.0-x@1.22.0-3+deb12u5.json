@@ -1,0 +1,8 @@
+{
+  "package_id": "gstreamer1.0-x@1.22.0-3+deb12u5",
+  "homepage": "https://gstreamer.freedesktop.org",
+  "maintainer": "Maintainers of GStreamer packages <gst-plugins-base1.0@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9ed89b7201740c0a7cf713066eb1f1bec4f1ef4a53bfd96527b502e34c407247",
+  "raw_entry": "Package: gstreamer1.0-x\nSource: gst-plugins-base1.0\nVersion: 1.22.0-3+deb12u5\nInstalled-Size: 364\nMaintainer: Maintainers of GStreamer packages <gst-plugins-base1.0@packages.debian.org>\nArchitecture: amd64\nProvides: gstreamer1.0-videosink\nDepends: libc6 (>= 2.14), libcairo2 (>= 1.2.4), libglib2.0-0 (>= 2.62), libgstreamer-plugins-base1.0-0 (>= 1.22.0), libgstreamer1.0-0 (>= 1.22.0), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.22), libx11-6 (>= 2:1.2.99.901), libxext6, libxi6 (>= 2:1.2.99.4), libxv1\nDescription: GStreamer plugins for X11 and Pango\nMulti-Arch: same\nHomepage: https://gstreamer.freedesktop.org\nDescription-md5: f30e1dbce14d6ece228c6b4e6dfdfdbd\nGstreamer-Elements: clockoverlay, textoverlay, textrender, timeoverlay, ximagesink, xvimagesink\nGstreamer-Version: 1.22\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gst-plugins-base1.0/gstreamer1.0-x_1.22.0-3+deb12u5_amd64.deb\nSize: 140144\nMD5sum: 01c0328b9dc5e08eae083a5a987e5421\nSHA256: 9ed89b7201740c0a7cf713066eb1f1bec4f1ef4a53bfd96527b502e34c407247"
+}

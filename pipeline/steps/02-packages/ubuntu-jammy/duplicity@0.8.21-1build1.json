@@ -1,0 +1,8 @@
+{
+  "package_id": "duplicity@0.8.21-1build1",
+  "homepage": "http://duplicity.nongnu.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Alexander Zangerl <az@debian.org>",
+  "sha256": "ab1b41050cd97900d085f99b8583741d6382821dc0abd996b3baa99f820646fb",
+  "raw_entry": "Package: duplicity\nArchitecture: amd64\nVersion: 0.8.21-1build1\nPriority: optional\nSection: utils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Alexander Zangerl <az@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1288\nDepends: libc6 (>= 2.4), librsync2 (>= 1.0.0), python3 (<< 3.11), python3 (>= 3.10~), python3-fasteners, python3-future, python3.10:any, python3:any (>= 3.7~), python3-lockfile, gnupg | gnupg1\nRecommends: rsync, python3-paramiko, python3-pexpect, python3-urllib3, python3-oauthlib\nSuggests: python3-boto, ncftp, lftp, tahoe-lafs, python3-swiftclient, python3-pip, par2\nFilename: pool/main/d/duplicity/duplicity_0.8.21-1build1_amd64.deb\nSize: 218966\nMD5sum: 542f1f35ed7602afd92196a693053c44\nSHA1: e2a754453cb52ae51b2ec585f59705f1bc1e373a\nSHA256: ab1b41050cd97900d085f99b8583741d6382821dc0abd996b3baa99f820646fb\nSHA512: 050996c4502409b2d27747e30218180d7d1ebc87ff73ecea7ff185bc12f75d74baa0c11b645b7db6b4ccaa6a003aabe4377e393859f86dfc7e19e69638208d88\nHomepage: http://duplicity.nongnu.org/\nDescription: encrypted bandwidth-efficient backup\nTask: ubuntu-desktop, ubuntu-desktop-raspi, ubuntukylin-desktop, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 4d1078d59b01217b0f9070c1c5c93a05"
+}

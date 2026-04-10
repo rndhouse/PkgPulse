@@ -1,0 +1,8 @@
+{
+  "package_id": "med-typesetting@3.8.1",
+  "homepage": null,
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4f7305ab70ccdda74ea1e71274fe7565742ee60761039f8377dca345b460ba3c",
+  "raw_entry": "Package: med-typesetting\nSource: debian-med\nVersion: 3.8.1\nInstalled-Size: 30\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nDepends: med-config (= 3.8.1), med-tasks (= 3.8.1)\nRecommends: king, texlive-latex-extra, texlive-science\nSuggests: biber, bibus, jabref-plugin-oo, kbibtex, r-cran-qqman\nDescription: Debian Med support for typesetting and publishing\nDescription-md5: 2aef8c59b2e865e75aa988e6f97fb7d7\nTag: field::biology, field::medicine, role::metapackage, suite::debian,\n use::typesetting\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-med/med-typesetting_3.8.1_all.deb\nSize: 9048\nMD5sum: 7fde5677a7e3b87398ab788171d2293f\nSHA256: 4f7305ab70ccdda74ea1e71274fe7565742ee60761039f8377dca345b460ba3c"
+}

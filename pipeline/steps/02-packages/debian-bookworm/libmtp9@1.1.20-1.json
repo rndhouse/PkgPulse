@@ -1,0 +1,8 @@
+{
+  "package_id": "libmtp9@1.1.20-1",
+  "homepage": "http://libmtp.sourceforge.net/",
+  "maintainer": "Alessio Treglia <alessio@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f9931de1fd55afaa5f3d5c97e622c1578a4ab867ffad19e01a31434ea3e71fff",
+  "raw_entry": "Package: libmtp9\nSource: libmtp\nVersion: 1.1.20-1\nInstalled-Size: 643\nMaintainer: Alessio Treglia <alessio@debian.org>\nArchitecture: amd64\nDepends: libmtp-common, libc6 (>= 2.14), libgcrypt20 (>= 1.10.0), libusb-1.0-0 (>= 2:1.0.22)\nRecommends: libmtp-runtime, udev\nDescription: Media Transfer Protocol (MTP) library\nMulti-Arch: same\nHomepage: http://libmtp.sourceforge.net/\nDescription-md5: ec2660c24145023b9998ae464417b767\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libm/libmtp/libmtp9_1.1.20-1_amd64.deb\nSize: 213832\nMD5sum: 52e36d08c487cb21e6114de197e35733\nSHA256: f9931de1fd55afaa5f3d5c97e622c1578a4ab867ffad19e01a31434ea3e71fff"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-sound-base@1.0.25+dfsg-0ubuntu7",
+  "homepage": "http://www.alsa-project.org/",
+  "maintainer": "Ubuntu Core Developers <ubuntu-devel@lists.ubuntu.com>",
+  "original_maintainer": "Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>",
+  "sha256": "62cbc8c16ffb26ad8696cafe723dc61c88acf24a360993410e6e91938c3cbc54",
+  "raw_entry": "Package: linux-sound-base\nArchitecture: all\nVersion: 1.0.25+dfsg-0ubuntu7\nPriority: optional\nSection: sound\nSource: alsa-driver\nOrigin: Ubuntu\nMaintainer: Ubuntu Core Developers <ubuntu-devel@lists.ubuntu.com>\nOriginal-Maintainer: Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 69\nDepends: debconf (>= 0.5) | debconf-2.0, kmod (>= 17-1)\nSuggests: alsa-base (>= 1.0.18-1)\nFilename: pool/main/a/alsa-driver/linux-sound-base_1.0.25+dfsg-0ubuntu7_all.deb\nSize: 13344\nMD5sum: 0ea27e1ab0ed3d6bf9d8b4d987f0628f\nSHA1: 73a5e9a8229f759787954145457baa418aefc220\nSHA256: 62cbc8c16ffb26ad8696cafe723dc61c88acf24a360993410e6e91938c3cbc54\nSHA512: a09245a6bc1eb702107671c8e54bba846892cb87e98d179828057595c00d5e6706071f2fc9b7df007045722c02370adba194b0e92afe918b41981c734e464a0e\nHomepage: http://www.alsa-project.org/\nDescription: base package for ALSA and OSS sound systems\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-desktop-raspi, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 345b7b0786beff04084b70dad9f3313a"
+}

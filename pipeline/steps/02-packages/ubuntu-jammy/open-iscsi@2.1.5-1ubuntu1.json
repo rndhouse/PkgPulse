@@ -1,0 +1,8 @@
+{
+  "package_id": "open-iscsi@2.1.5-1ubuntu1",
+  "homepage": "https://www.open-iscsi.com/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian iSCSI Maintainers <open-iscsi@packages.debian.org>",
+  "sha256": "7a7bc672f6f6fcf7490ab9a82094b9ac9d5b532f189e62df3d74d98362848c03",
+  "raw_entry": "Package: open-iscsi\nArchitecture: amd64\nVersion: 2.1.5-1ubuntu1\nMulti-Arch: foreign\nPriority: optional\nSection: net\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian iSCSI Maintainers <open-iscsi@packages.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1221\nPre-Depends: debconf | debconf-2.0\nDepends: debconf (>= 0.5) | debconf-2.0, init-system-helpers (>= 1.51), libc6 (>= 2.34), libisns0, libkmod2 (>= 5~), libmount1 (>= 2.24.2), libopeniscsiusr (>= 2.1.5), libssl3 (>= 3.0.0~~alpha1), libsystemd0, udev\nRecommends: busybox-initramfs, finalrd (>= 3)\nFilename: pool/main/o/open-iscsi/open-iscsi_2.1.5-1ubuntu1_amd64.deb\nSize: 322670\nMD5sum: dfc97f69d761b21fc010b1a1a22d9b29\nSHA1: acd0accec942f51383f668c52ee23fef12aafcc1\nSHA256: 7a7bc672f6f6fcf7490ab9a82094b9ac9d5b532f189e62df3d74d98362848c03\nSHA512: 5e64764fcee8fd751cd6b0c02d6e48e3ca6fd592c8fc618ac38203ca7844b95f68139a0f406837eab5eff2dadc870c508dd513f78f38fbf5861c0ce730d3a652\nHomepage: https://www.open-iscsi.com/\nDescription: iSCSI initiator tools\nTask: server-minimal, cloud-image, server, ubuntu-server-raspi\nDescription-md5: 067891012a9e049900724bddbc58bf8f"
+}

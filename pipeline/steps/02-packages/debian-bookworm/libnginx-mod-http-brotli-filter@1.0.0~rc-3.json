@@ -1,0 +1,8 @@
+{
+  "package_id": "libnginx-mod-http-brotli-filter@1.0.0~rc-3",
+  "homepage": "https://github.com/google/ngx_brotli",
+  "maintainer": "Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "5a96f4530fba5eaea56f0be508a5aa671335657223dbaa97da1523ff87ae6b59",
+  "raw_entry": "Package: libnginx-mod-http-brotli-filter\nSource: libnginx-mod-http-brotli\nVersion: 1.0.0~rc-3\nInstalled-Size: 42\nMaintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: nginx-abi-1.22.1-7, libbrotli1 (>= 0.6.0), libc6 (>= 2.4)\nDescription: Brotli lossless compression support for Nginx - filter\nMulti-Arch: foreign\nHomepage: https://github.com/google/ngx_brotli\nDescription-md5: 7dba050ba818197c55675628661cc9da\nSection: httpd\nPriority: optional\nFilename: pool/main/libn/libnginx-mod-http-brotli/libnginx-mod-http-brotli-filter_1.0.0~rc-3_amd64.deb\nSize: 8652\nMD5sum: d1e3cb7e493145297c150de970e100cc\nSHA256: 5a96f4530fba5eaea56f0be508a5aa671335657223dbaa97da1523ff87ae6b59"
+}

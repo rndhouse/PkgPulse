@@ -1,0 +1,8 @@
+{
+  "package_id": "ocsinventory-server@2.8.1+dfsg1+~2.11.1-1",
+  "homepage": "https://www.ocsinventory-ng.org/",
+  "maintainer": "Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "41837059dcaf4148b35186bdd7cc95ddc04f4c0c8d5d95e0789c042c1977305c",
+  "raw_entry": "Package: ocsinventory-server\nVersion: 2.8.1+dfsg1+~2.11.1-1\nInstalled-Size: 489\nMaintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: perl:any, libapache-dbi-perl, libapache2-mod-perl2, libarchive-zip-perl, libdbd-mysql-perl, libdbi-perl, libnet-ip-perl, libswitch-perl, libxml-simple-perl\nRecommends: apache2 (>= 2.4.6-4~) | httpd, ocsinventory-reports\nSuggests: default-mysql-server | virtual-mysql-server, nmap, ocsinventory-agent, samba-common\nDescription: Hardware and software inventory tool (Communication Server)\nHomepage: https://www.ocsinventory-ng.org/\nDescription-md5: a7fb9a04b349bbab052f183add58153c\nTag: interface::daemon, interface::web, network::server, network::service,\n protocol::http, protocol::snmp, protocol::soap, role::program,\n use::organizing, web::application\nSection: web\nPriority: optional\nFilename: pool/main/o/ocsinventory-server/ocsinventory-server_2.8.1+dfsg1+~2.11.1-1_all.deb\nSize: 83584\nMD5sum: 82ce5e84319aa9d05942ec53e7116b71\nSHA256: 41837059dcaf4148b35186bdd7cc95ddc04f4c0c8d5d95e0789c042c1977305c"
+}

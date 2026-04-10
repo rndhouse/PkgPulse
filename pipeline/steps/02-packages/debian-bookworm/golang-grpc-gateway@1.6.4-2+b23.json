@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-grpc-gateway@1.6.4-2+b23",
+  "homepage": "https://github.com/grpc-ecosystem/grpc-gateway",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ef93e7dc3e186f784f88b28f055eb2deb876916c9500a34a52dc7b2476ba0624",
+  "raw_entry": "Package: golang-grpc-gateway\nSource: golang-github-grpc-ecosystem-grpc-gateway (1.6.4-2)\nVersion: 1.6.4-2+b23\nInstalled-Size: 8342\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34)\nDescription: gRPC to JSON proxy generator for Golang -- binaries\nHomepage: https://github.com/grpc-ecosystem/grpc-gateway\nBuilt-Using: golang-1.19 (= 1.19.8-2), golang-github-ghodss-yaml (= 1.0.0+git20220118.d8423dc-2), golang-github-golang-protobuf-1-3 (= 1.3.5-4), golang-glog (= 0.0~git20160126.23def4e-5), golang-google-genproto (= 0.0~git20200413.b5235f6-3), golang-google-grpc (= 1.33.3-2), golang-yaml.v2 (= 2.4.0-4)\nDescription-md5: e39d8a18843bdc68c924dd08b9447507\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-github-grpc-ecosystem-grpc-gateway/golang-grpc-gateway_1.6.4-2+b23_amd64.deb\nSize: 1819316\nMD5sum: 6c9c3b334872925e0d21276a48c4168e\nSHA256: ef93e7dc3e186f784f88b28f055eb2deb876916c9500a34a52dc7b2476ba0624"
+}

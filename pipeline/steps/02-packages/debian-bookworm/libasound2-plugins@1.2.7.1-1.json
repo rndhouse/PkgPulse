@@ -1,0 +1,8 @@
+{
+  "package_id": "libasound2-plugins@1.2.7.1-1",
+  "homepage": "https://www.alsa-project.org/",
+  "maintainer": "Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "04926266840df2a6ac96c4dda188a2952d4ffd154165ef455742f080f51debe5",
+  "raw_entry": "Package: libasound2-plugins\nSource: alsa-plugins\nVersion: 1.2.7.1-1\nInstalled-Size: 385\nMaintainer: Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libasound2 (>= 1.2.5), libavcodec59 (>= 7:5.0), libavutil57 (>= 7:5.0), libc6 (>= 2.33), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, libpulse0 (>= 0.99.1-1~), libsamplerate0 (>= 0.1.7), libspeexdsp1 (>= 1.2.0), libswresample4 (>= 7:5.0)\nDescription: ALSA library additional plugins\nMulti-Arch: same\nHomepage: https://www.alsa-project.org/\nDescription-md5: d5c7c8a00460bf9dc4d137b2036d2d1e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/a/alsa-plugins/libasound2-plugins_1.2.7.1-1_amd64.deb\nSize: 75240\nMD5sum: 7e74a494357c5dd8b5f3327f2cf44c18\nSHA256: 04926266840df2a6ac96c4dda188a2952d4ffd154165ef455742f080f51debe5"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-barman@3.4.0-1",
+  "homepage": "http://www.pgbarman.org",
+  "maintainer": "Marco Nenciarini <mnencia@debian.org>",
+  "original_maintainer": null,
+  "sha256": "fc052050be60d780406e1a1156e12d12233802d95966f53676cb7552cf3be000",
+  "raw_entry": "Package: python3-barman\nSource: barman\nVersion: 3.4.0-1\nInstalled-Size: 1292\nMaintainer: Marco Nenciarini <mnencia@debian.org>\nArchitecture: all\nReplaces: barman (<< 2.8~~), barman-cli (<< 2.8~~)\nDepends: python3-argcomplete, python3-dateutil, python3-psycopg2, python3:any\nBreaks: barman (<< 2.8~~), barman-cli (<< 2.8~~)\nDescription: Backup and Recovery Manager for PostgreSQL - Python modules\nHomepage: http://www.pgbarman.org\nDescription-md5: 464798471b7a00467de66abe32c3f919\nSection: python\nPriority: optional\nFilename: pool/main/b/barman/python3-barman_3.4.0-1_all.deb\nSize: 202580\nMD5sum: 84edf9c31074d004073c8f717101c3df\nSHA256: fc052050be60d780406e1a1156e12d12233802d95966f53676cb7552cf3be000"
+}

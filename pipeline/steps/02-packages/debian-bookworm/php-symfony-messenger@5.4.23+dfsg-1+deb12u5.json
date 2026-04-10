@@ -1,0 +1,8 @@
+{
+  "package_id": "php-symfony-messenger@5.4.23+dfsg-1+deb12u5",
+  "homepage": "https://symfony.com/doc/5.4/components/messenger.html",
+  "maintainer": "Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1612bc8ad6c43a8a6f671b2dc4569fdd1fb6608af423973277384629e1b4685b",
+  "raw_entry": "Package: php-symfony-messenger\nSource: symfony\nVersion: 5.4.23+dfsg-1+deb12u5\nInstalled-Size: 416\nMaintainer: Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>\nArchitecture: all\nDepends: php-common, php-psr-log, php-symfony-amqp-messenger, php-symfony-deprecation-contracts, php-symfony-doctrine-messenger, php-symfony-redis-messenger\nSuggests: php-enqueue-messenger-adapter\nBreaks: php-symfony-event-dispatcher (<< 4.4~~), php-symfony-framework-bundle (<< 4.4~~), php-symfony-http-kernel (<< 4.4~~), php-symfony-serializer (<< 5.0~~)\nDescription: send and receive messages\nHomepage: https://symfony.com/doc/5.4/components/messenger.html\nDescription-md5: 7278cb93ab652fbcd91802004a71ae83\nSection: php\nPriority: optional\nFilename: pool/main/s/symfony/php-symfony-messenger_5.4.23+dfsg-1+deb12u5_all.deb\nSize: 63956\nMD5sum: 56ac53089650ab36fecf73f91e0b1796\nSHA256: 1612bc8ad6c43a8a6f671b2dc4569fdd1fb6608af423973277384629e1b4685b"
+}

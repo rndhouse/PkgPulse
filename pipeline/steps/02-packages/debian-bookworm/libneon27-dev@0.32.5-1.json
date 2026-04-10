@@ -1,0 +1,8 @@
+{
+  "package_id": "libneon27-dev@0.32.5-1",
+  "homepage": "https://notroj.github.io/neon/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7fcab58f2912951e481020cdb979b8d6f670f61993d15b0423dfd36212c1c96f",
+  "raw_entry": "Package: libneon27-dev\nSource: neon27\nVersion: 0.32.5-1\nInstalled-Size: 658\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: libneon-dev, libneon25-dev, libneon27-gnutls-dev\nProvides: libneon-dev\nDepends: libneon27 (= 0.32.5-1), libssl-dev, libxml2-dev, libkrb5-dev, pkgconf\nConflicts: libneon-dev, libneon24-doc (<= 0.24.5-1), libneon25-dev (<< 0.28.2-5), libneon27-gnutls-dev\nDescription: Header and static library files for libneon27\nHomepage: https://notroj.github.io/neon/\nDescription-md5: 99a5ffc065d5c4dcb72a47bcb8c89ef5\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/n/neon27/libneon27-dev_0.32.5-1_amd64.deb\nSize: 174512\nMD5sum: ba4e639e13c7a22894d4224d96bd78b0\nSHA256: 7fcab58f2912951e481020cdb979b8d6f670f61993d15b0423dfd36212c1c96f"
+}

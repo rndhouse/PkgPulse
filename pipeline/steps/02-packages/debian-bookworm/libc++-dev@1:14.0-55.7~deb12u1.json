@@ -1,0 +1,8 @@
+{
+  "package_id": "libc++-dev@1:14.0-55.7~deb12u1",
+  "homepage": null,
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ab5edc532e8fddbbac466a1a66ff15aec4d38d74312bef3063f74f9ed937a6de",
+  "raw_entry": "Package: libc++-dev\nSource: llvm-defaults (0.55.7~deb12u1)\nVersion: 1:14.0-55.7~deb12u1\nInstalled-Size: 14\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc++-14-dev (>= 14~)\nBreaks: libc++1-11, libc++abi1-11\nDescription: LLVM C++ Standard library (development files)\nMulti-Arch: same\nDescription-md5: 3ca75a8e7b9eaa7112a4102ead82e335\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-defaults/libc++-dev_14.0-55.7~deb12u1_amd64.deb\nSize: 4944\nMD5sum: 3cd86785cdcf0d01b286669e2d48a1e2\nSHA256: ab5edc532e8fddbbac466a1a66ff15aec4d38d74312bef3063f74f9ed937a6de"
+}

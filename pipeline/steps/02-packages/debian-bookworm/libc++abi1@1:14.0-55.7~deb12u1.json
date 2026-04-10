@@ -1,0 +1,8 @@
+{
+  "package_id": "libc++abi1@1:14.0-55.7~deb12u1",
+  "homepage": null,
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4d60199e808fbc04099674c846b8709b571ac5200ad3c8e7d5c1295349a00937",
+  "raw_entry": "Package: libc++abi1\nSource: llvm-defaults (0.55.7~deb12u1)\nVersion: 1:14.0-55.7~deb12u1\nInstalled-Size: 14\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc++abi1-14 (>= 14~)\nBreaks: libc++abi1-11\nDescription: LLVM low level support for a standard C++ library\nMulti-Arch: same\nDescription-md5: c4d93f7ffb705e8884d7d8a7f34ed30e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/llvm-defaults/libc++abi1_14.0-55.7~deb12u1_amd64.deb\nSize: 4840\nMD5sum: 29568b6840d046bb9db4fd23fafa7b2c\nSHA256: 4d60199e808fbc04099674c846b8709b571ac5200ad3c8e7d5c1295349a00937"
+}

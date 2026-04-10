@@ -1,0 +1,8 @@
+{
+  "package_id": "neomutt@20220429+dfsg1-4.1",
+  "homepage": "http://www.neomutt.org/",
+  "maintainer": "Mutt maintainers <mutt@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ce65092fbe63c50c6055198d4716d238f2e2f834dde1feaa893accafff3c94bd",
+  "raw_entry": "Package: neomutt\nVersion: 20220429+dfsg1-4.1\nInstalled-Size: 11446\nMaintainer: Mutt maintainers <mutt@packages.debian.org>\nArchitecture: amd64\nProvides: imap-client, mail-reader\nDepends: libc6 (>= 2.34), libgnutls30 (>= 3.7.5), libgpg-error0 (>= 1.33), libgpgme11 (>= 1.11.1), libgsasl18 (>= 1.1), libgssapi-krb5-2 (>= 1.17), libidn12 (>= 1.13), liblua5.4-0 (>= 5.4.4), libncursesw6 (>= 6), libnotmuch5 (>= 0.32~rc0), libsqlite3-0 (>= 3.20.0), libtinfo6 (>= 6), libtokyocabinet9 (>= 1.4.47), sensible-utils\nRecommends: locales, mailcap\nSuggests: default-mta | mail-transport-agent, urlview, aspell | ispell, gnupg, mixmaster, openssl, ca-certificates\nDescription: command line mail reader based on Mutt, with added features\nHomepage: http://www.neomutt.org/\nDescription-md5: 6458d4b7466ba2e6036b972b3f1d358a\nTag: uitoolkit::ncurses\nSection: mail\nPriority: optional\nFilename: pool/main/n/neomutt/neomutt_20220429+dfsg1-4.1_amd64.deb\nSize: 1964936\nMD5sum: ba5952e1b62a9ee13379f6a430020631\nSHA256: ce65092fbe63c50c6055198d4716d238f2e2f834dde1feaa893accafff3c94bd"
+}

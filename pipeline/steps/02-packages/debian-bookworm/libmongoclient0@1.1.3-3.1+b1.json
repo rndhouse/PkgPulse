@@ -1,0 +1,8 @@
+{
+  "package_id": "libmongoclient0@1.1.3-3.1+b1",
+  "homepage": "https://mongodb.github.io/mongo-cxx-driver/",
+  "maintainer": "Debian MongoDB Maintainers <team+mongodb@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "acc494b09855576397b662c84e5580c555e2e951a987ba25a9a38f6a785e526c",
+  "raw_entry": "Package: libmongoclient0\nSource: mongo-cxx-driver-legacy (1.1.3-3.1)\nVersion: 1.1.3-3.1+b1\nInstalled-Size: 1627\nMaintainer: Debian MongoDB Maintainers <team+mongodb@tracker.debian.org>\nArchitecture: amd64\nDepends: libboost-thread1.74.0 (>= 1.74.0), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libsasl2-2 (>= 2.1.28+dfsg), libssl3 (>= 3.0.0), libstdc++6 (>= 11)\nDescription: MongoDB C++ Driver (runtime)\nMulti-Arch: same\nHomepage: https://mongodb.github.io/mongo-cxx-driver/\nDescription-md5: eb40943b02fc97fefbff705e6ede8c92\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/mongo-cxx-driver-legacy/libmongoclient0_1.1.3-3.1+b1_amd64.deb\nSize: 531664\nMD5sum: ebe6ee4d2b4f84e8686c4f364b5d06cc\nSHA256: acc494b09855576397b662c84e5580c555e2e951a987ba25a9a38f6a785e526c"
+}

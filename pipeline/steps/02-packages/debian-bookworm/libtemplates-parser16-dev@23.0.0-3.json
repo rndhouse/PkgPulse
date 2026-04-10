@@ -1,0 +1,8 @@
+{
+  "package_id": "libtemplates-parser16-dev@23.0.0-3",
+  "homepage": "https://github.com/AdaCore/templates-parser",
+  "maintainer": "Ludovic Brenta <lbrenta@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f1f4880418d8209853467467ce1eafd863566db62b0e0b80763971d88b4bfbe4",
+  "raw_entry": "Package: libtemplates-parser16-dev\nSource: libtemplates-parser\nVersion: 23.0.0-3\nInstalled-Size: 3842\nMaintainer: Ludovic Brenta <lbrenta@debian.org>\nArchitecture: amd64\nReplaces: libtemplates-parser12-dev, libtemplates-parser13-dev, libtemplates-parser14-dev, libtemplates-parser15-dev\nDepends: gnat (<< 13), gnat (>= 12), libtemplates-parser20 (= 23.0.0-3), libxmlada-dom12-dev, libxmlada-input12-dev, libxmlada-sax12-dev, libxmlada-unicode12-dev, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgnat-12 (>= 12.2.0)\nSuggests: libtemplates-parser-doc\nBreaks: libtemplates-parser12-dev, libtemplates-parser13-dev, libtemplates-parser14-dev, libtemplates-parser15-dev\nDescription: Ada library to parse files and replace variables\nHomepage: https://github.com/AdaCore/templates-parser\nDescription-md5: 9cce1eb6cf7de74d6b15663ba4d84908\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libt/libtemplates-parser/libtemplates-parser16-dev_23.0.0-3_amd64.deb\nSize: 614280\nMD5sum: 984b05b42f538d8e1213ff497fd6e614\nSHA256: f1f4880418d8209853467467ce1eafd863566db62b0e0b80763971d88b4bfbe4"
+}

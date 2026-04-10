@@ -1,0 +1,8 @@
+{
+  "package_id": "gkrellshoot@0.4.4-3",
+  "homepage": "http://gkrellshoot.sourceforge.net/",
+  "maintainer": "Adrian Bunk <bunk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ba4b5c201952623f7f14eb2d6a98e9665634f9e6a616d90dc8e52e1b352807cb",
+  "raw_entry": "Package: gkrellshoot\nVersion: 0.4.4-3\nInstalled-Size: 66\nMaintainer: Adrian Bunk <bunk@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.7), libglib2.0-0 (>= 2.12.0), libgtk2.0-0 (>= 2.8.0), gkrellm (>= 2.2.7-6), imagemagick\nRecommends: xscreensaver\nEnhances: gkrellm\nDescription: Plugin for gkrellm to lock the screen and make screenshots\nHomepage: http://gkrellshoot.sourceforge.net/\nDescription-md5: 64306555cbfc37198b8d75a1fdec59c7\nTag: interface::graphical, interface::x11, role::plugin, role::program,\n role::shared-lib, suite::gkrellm, uitoolkit::gtk, works-with::image,\n works-with::image:raster, x11::application\nSection: x11\nPriority: optional\nFilename: pool/main/g/gkrellshoot/gkrellshoot_0.4.4-3_amd64.deb\nSize: 22248\nMD5sum: 443d98ce4328760b1c4dbd1ecce7f717\nSHA256: ba4b5c201952623f7f14eb2d6a98e9665634f9e6a616d90dc8e52e1b352807cb"
+}

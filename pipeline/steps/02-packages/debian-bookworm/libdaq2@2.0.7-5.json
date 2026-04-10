@@ -1,0 +1,8 @@
+{
+  "package_id": "libdaq2@2.0.7-5",
+  "homepage": "https://www.snort.org/downloads/",
+  "maintainer": "Javier Fernández-Sanguino Peña <jfs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "6fda10ff1431949fbccbb5b7ab41c7ac9d85998311c2455e0fb945a8a3832662",
+  "raw_entry": "Package: libdaq2\nSource: daq\nVersion: 2.0.7-5\nInstalled-Size: 297\nMaintainer: Javier Fernández-Sanguino Peña <jfs@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.16), libdumbnet1 (>= 1.8), libnetfilter-queue1, libpcap0.8 (>= 1.0.0)\nConflicts: libdaq0\nDescription: Data Acquisition library for packet I/O - shared library\nHomepage: https://www.snort.org/downloads/\nDescription-md5: 5da3c6fd4e43716890fdc58b8ecf75f9\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/daq/libdaq2_2.0.7-5_amd64.deb\nSize: 84024\nMD5sum: a4d9b3cd28a6575034d835409cf84acf\nSHA256: 6fda10ff1431949fbccbb5b7ab41c7ac9d85998311c2455e0fb945a8a3832662"
+}

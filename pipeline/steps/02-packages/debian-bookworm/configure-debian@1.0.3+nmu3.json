@@ -1,0 +1,8 @@
+{
+  "package_id": "configure-debian@1.0.3+nmu3",
+  "homepage": null,
+  "maintainer": "David Nusinow <dnusinow@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c7ec01148213ea35bea364fbc7c3fce5f229c71adf67403973b9f10efb1ef642",
+  "raw_entry": "Package: configure-debian\nVersion: 1.0.3+nmu3\nInstalled-Size: 54\nMaintainer: David Nusinow <dnusinow@debian.org>\nArchitecture: all\nDepends: debconf (>= 0.5) | debconf-2.0, perl:any, liblocale-gettext-perl\nSuggests: sudo\nDescription: central configuration program for packages using debconf\nDescription-md5: aceb7acbaf91be22a031f1b75eec9751\nTag: admin::configuring, implemented-in::perl, interface::commandline,\n interface::text-mode, role::program, scope::utility, suite::debian,\n use::configuring\nSection: admin\nPriority: optional\nFilename: pool/main/c/configure-debian/configure-debian_1.0.3+nmu3_all.deb\nSize: 16492\nMD5sum: ebeac11cc4960c3146ec1302f8bcb550\nSHA256: c7ec01148213ea35bea364fbc7c3fce5f229c71adf67403973b9f10efb1ef642"
+}

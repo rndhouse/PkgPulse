@@ -1,0 +1,8 @@
+{
+  "package_id": "libre2-9@20220201+dfsg-1",
+  "homepage": "https://github.com/google/re2",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Stefano Rivera <stefanor@debian.org>",
+  "sha256": "3d5d4008272e4730fce3ea441bbd7e615c43da15f96d52d5c2f1d00059047ae4",
+  "raw_entry": "Package: libre2-9\nArchitecture: amd64\nVersion: 20220201+dfsg-1\nBuilt-Using: unicode-data (= 14.0.0-1.1)\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: re2\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Stefano Rivera <stefanor@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 403\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11)\nBreaks: libre2-dev (<< 20131024+dfsg-1~)\nReplaces: libre2-dev (<< 20131024+dfsg-1~)\nFilename: pool/main/r/re2/libre2-9_20220201+dfsg-1_amd64.deb\nSize: 160280\nMD5sum: cf57f87bfd2a30563afa54b1845c764c\nSHA1: e7e05802aff84c198f8335d6ed6ea25e0cb50d6a\nSHA256: 3d5d4008272e4730fce3ea441bbd7e615c43da15f96d52d5c2f1d00059047ae4\nSHA512: 34369b53cab079e374079f074701cba92e404fe1dbaac8066233d679c9890381981169724ea4c3c706f12c49933e6e9d1474b05a7b6816859948eb042b23f72c\nHomepage: https://github.com/google/re2\nDescription: efficient, principled regular expression library\nTask: kubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop\nDescription-md5: fa4436c464caac5a165cb52db8665092"
+}

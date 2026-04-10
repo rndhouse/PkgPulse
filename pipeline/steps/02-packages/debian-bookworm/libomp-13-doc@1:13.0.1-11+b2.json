@@ -1,0 +1,8 @@
+{
+  "package_id": "libomp-13-doc@1:13.0.1-11+b2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "527c820ee47ad823d15d52c9269dd9a303bb13b6e639d859ef5c5ab791fff213",
+  "raw_entry": "Package: libomp-13-doc\nSource: llvm-toolchain-13 (1:13.0.1-11)\nVersion: 1:13.0.1-11+b2\nInstalled-Size: 13110\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libiomp-x.y-doc\nDepends: libjs-jquery\nBreaks: libiomp-x.y-doc\nDescription: LLVM OpenMP runtime - Documentation\nHomepage: https://www.llvm.org/\nDescription-md5: 55ecafb377674896611f496b3a8a1433\nSection: doc\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-13/libomp-13-doc_13.0.1-11+b2_amd64.deb\nSize: 930924\nMD5sum: 43994fa416daa86b59feed95c89ef486\nSHA256: 527c820ee47ad823d15d52c9269dd9a303bb13b6e639d859ef5c5ab791fff213"
+}

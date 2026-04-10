@@ -1,0 +1,8 @@
+{
+  "package_id": "libvomsapi1v5@2.1.0~rc3-4",
+  "homepage": "https://italiangrid.github.io/voms/",
+  "maintainer": "Mattias Ellert <mattias.ellert@physics.uu.se>",
+  "original_maintainer": null,
+  "sha256": "89d0d537b1e7f60550dd120a130cbdae3906aa661727c2f9f4882c3ba037da7a",
+  "raw_entry": "Package: libvomsapi1v5\nSource: voms\nVersion: 2.1.0~rc3-4\nInstalled-Size: 467\nMaintainer: Mattias Ellert <mattias.ellert@physics.uu.se>\nArchitecture: amd64\nReplaces: libvomsapi1 (<< 2.0.12-2~)\nDepends: libc6 (>= 2.34), libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.0), libssl3 (>= 3.0.0), libstdc++6 (>= 11)\nBreaks: libvomsapi1 (<< 2.0.12-2~)\nDescription: Virtual Organization Membership Service C++ API\nMulti-Arch: same\nHomepage: https://italiangrid.github.io/voms/\nDescription-md5: e980a129319d25490ff68629da8424bc\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/v/voms/libvomsapi1v5_2.1.0~rc3-4_amd64.deb\nSize: 155700\nMD5sum: e0b567896444c6029c142d30766be4ef\nSHA256: 89d0d537b1e7f60550dd120a130cbdae3906aa661727c2f9f4882c3ba037da7a"
+}

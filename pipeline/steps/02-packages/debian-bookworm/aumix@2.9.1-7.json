@@ -1,0 +1,8 @@
+{
+  "package_id": "aumix@2.9.1-7",
+  "homepage": "http://www.jpj.net/~trevor/aumix.html",
+  "maintainer": "Samuel Thibault <sthibault@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c0039aaad734a350aad8489caa4a0836072033190206d69b962be653d1eff4fb",
+  "raw_entry": "Package: aumix\nVersion: 2.9.1-7\nInstalled-Size: 220\nMaintainer: Samuel Thibault <sthibault@debian.org>\nArchitecture: amd64\nReplaces: aumix-gtk\nProvides: audio-mixer\nDepends: libc6 (>= 2.7), libgpm2 (>= 1.20.7), libncursesw6 (>= 6), libtinfo6 (>= 6), aumix-common\nConflicts: aumix-gtk\nDescription: Simple text-based mixer control program\nHomepage: http://www.jpj.net/~trevor/aumix.html\nDescription-md5: 3c87dee05b75dd9a7896d59da2819aa7\nTag: implemented-in::c, interface::text-mode, role::program, scope::utility,\n sound::mixer, uitoolkit::ncurses, works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/a/aumix/aumix_2.9.1-7_amd64.deb\nSize: 67224\nMD5sum: 8641121e138e352f852c695726265521\nSHA256: c0039aaad734a350aad8489caa4a0836072033190206d69b962be653d1eff4fb"
+}

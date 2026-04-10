@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-mysql@0.8.2-2",
+  "homepage": "https://github.com/NigelCunningham/pam-MySQL",
+  "maintainer": "Ferenc Wágner <wferi@debian.org>",
+  "original_maintainer": null,
+  "sha256": "619c1d3ffe7a1e05f1757e6e3848d3224eb4662c560dff532b98920ef83ae3a3",
+  "raw_entry": "Package: libpam-mysql\nSource: pam-mysql\nVersion: 0.8.2-2\nInstalled-Size: 105\nMaintainer: Ferenc Wágner <wferi@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libcrypt1 (>= 1:4.1.0), libmariadb3 (>= 3.0.0), libpam0g (>= 0.99.7.1), libssl3 (>= 3.0.0)\nDescription: PAM module interfacing with MySQL databases\nMulti-Arch: same\nHomepage: https://github.com/NigelCunningham/pam-MySQL\nDescription-md5: 41eefce73be5185cbe117d9faa5cbdf2\nTag: devel::library, role::program, role::shared-lib,\n security::authentication, use::configuring\nSection: admin\nPriority: optional\nFilename: pool/main/p/pam-mysql/libpam-mysql_0.8.2-2_amd64.deb\nSize: 43176\nMD5sum: 9b2811571e67a7dbc9c953a0ad4993ab\nSHA256: 619c1d3ffe7a1e05f1757e6e3848d3224eb4662c560dff532b98920ef83ae3a3"
+}

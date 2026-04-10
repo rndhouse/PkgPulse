@@ -1,0 +1,8 @@
+{
+  "package_id": "nethack-qt@3.6.6-3+b2",
+  "homepage": "https://www.nethack.org",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5aa35499db7dea1ca8fb5db0be1c4ad92fd2f9aa6fb8e339a5a0ceeb9187ae32",
+  "raw_entry": "Package: nethack-qt\nSource: nethack (3.6.6-3)\nVersion: 3.6.6-3+b2\nInstalled-Size: 3125\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: nethack\nDepends: nethack-common (= 3.6.6-3+b2), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.3.0) | libqt5gui5-gles (>= 5.3.0), libqt5multimedia5 (>= 5.6.0~beta), libqt5widgets5 (>= 5.14.1), libstdc++6 (>= 5)\nDescription: dungeon crawl game - Qt interface\nHomepage: https://www.nethack.org\nDescription-md5: b795b6dd9e6be12853d20c3182d62530\nTag: interface::graphical, interface::x11, role::program, uitoolkit::ncurses,\n uitoolkit::qt, x11::application\nSection: games\nPriority: optional\nFilename: pool/main/n/nethack/nethack-qt_3.6.6-3+b2_amd64.deb\nSize: 1252924\nMD5sum: d98dcd113619b7190fda6d77ab6c76dc\nSHA256: 5aa35499db7dea1ca8fb5db0be1c4ad92fd2f9aa6fb8e339a5a0ceeb9187ae32"
+}

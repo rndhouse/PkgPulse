@@ -1,0 +1,8 @@
+{
+  "package_id": "dkimpy-milter@1.2.3-1",
+  "homepage": "https://launchpad.net/dkimpy-milter",
+  "maintainer": "Scott Kitterman <scott@kitterman.com>",
+  "original_maintainer": null,
+  "sha256": "c781f13696f67c953804e7355054a926152cc5c44008972743bc939cec8d26de",
+  "raw_entry": "Package: dkimpy-milter\nVersion: 1.2.3-1\nInstalled-Size: 147\nMaintainer: Scott Kitterman <scott@kitterman.com>\nArchitecture: all\nDepends: adduser, python3-authres, python3-dkim (>= 1.1), python3-dnspython, python3-milter (>= 1.0.5), python3-nacl, python3-pkg-resources, python3:any\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: sendmail | postfix\nEnhances: postfix, sendmail\nDescription: DomainKeys Identified Mail (DKIM) milter in Python\nHomepage: https://launchpad.net/dkimpy-milter\nDescription-md5: 1d25a611d39c4d24586f7913bc1cf202\nSection: mail\nPriority: optional\nFilename: pool/main/d/dkimpy-milter/dkimpy-milter_1.2.3-1_all.deb\nSize: 49232\nMD5sum: b31c868e1058eed10e147db8cef3d9b3\nSHA256: c781f13696f67c953804e7355054a926152cc5c44008972743bc939cec8d26de"
+}

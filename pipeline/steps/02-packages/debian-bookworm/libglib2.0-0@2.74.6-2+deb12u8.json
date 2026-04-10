@@ -1,0 +1,8 @@
+{
+  "package_id": "libglib2.0-0@2.74.6-2+deb12u8",
+  "homepage": "https://wiki.gnome.org/Projects/GLib",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "42c565b6b7ef6366a943f061160e18f6cf436809dd17381af0f7fe540a0eeb6a",
+  "raw_entry": "Package: libglib2.0-0\nSource: glib2.0\nVersion: 2.74.6-2+deb12u8\nInstalled-Size: 4135\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libffi8 (>= 3.4), libmount1 (>= 2.35.2-7~), libpcre2-8-0 (>= 10.22), libselinux1 (>= 3.1~), zlib1g (>= 1:1.2.2)\nRecommends: libglib2.0-data, shared-mime-info, xdg-user-dirs\nSuggests: low-memory-monitor\nBreaks: gimp (<< 2.10.14-3~), glib-networking-tests (<< 2.70.0~), gnome-keyring (<< 40.0-3~), libedataserver-1.2-26 (<< 3.44.3-2~), libgirepository-1.0-1 (<< 1.62.0-4~), libgladeui-2-6 (<< 3.22.2), libsoup2.4-tests (<< 2.72.0-3~)\nDescription: GLib library of C routines\nMulti-Arch: same\nHomepage: https://wiki.gnome.org/Projects/GLib\nDescription-md5: f44de6293be1aa02cd13d73f591580a9\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/glib2.0/libglib2.0-0_2.74.6-2+deb12u8_amd64.deb\nSize: 1401980\nMD5sum: 809e7db994dd692ee975f8da7d483cf4\nSHA256: 42c565b6b7ef6366a943f061160e18f6cf436809dd17381af0f7fe540a0eeb6a"
+}

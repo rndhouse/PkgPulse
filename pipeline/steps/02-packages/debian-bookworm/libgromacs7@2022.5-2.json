@@ -1,0 +1,8 @@
+{
+  "package_id": "libgromacs7@2022.5-2",
+  "homepage": "https://www.gromacs.org/",
+  "maintainer": "Debichem Team <debichem-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a7b21c204990f2070a5561a6728f7dfb0c889249c7bd8f97d48878c29f8c8839",
+  "raw_entry": "Package: libgromacs7\nSource: gromacs\nVersion: 2022.5-2\nInstalled-Size: 70237\nMaintainer: Debichem Team <debichem-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libblas3 | libblas.so.3, libc6 (>= 2.35), libfftw3-double3 (>= 3.3.10), libfftw3-single3 (>= 3.3.10), libgcc-s1 (>= 3.0), libgomp1 (>= 6), libhwloc15 (>= 2.9.0), liblapack3 | liblapack.so.3, libmuparser2v5 (>= 2.3.3), libopenmpi3 (>= 4.1.4), libstdc++6 (>= 11), zlib1g (>= 1:1.2.0)\nDescription: GROMACS molecular dynamics sim, shared libraries\nMulti-Arch: same\nHomepage: https://www.gromacs.org/\nDescription-md5: fe8a52ff85a0918122997c6ce3fd2d27\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gromacs/libgromacs7_2022.5-2_amd64.deb\nSize: 25413568\nMD5sum: 0a502a6f9a92843203b62d9703981702\nSHA256: a7b21c204990f2070a5561a6728f7dfb0c889249c7bd8f97d48878c29f8c8839"
+}

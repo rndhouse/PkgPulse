@@ -1,0 +1,8 @@
+{
+  "package_id": "qiime@2022.11.1-2",
+  "homepage": "https://qiime2.org",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5763caa5b0baebe006672c29116caa23816aa200c7022c2dfef0f5a416074d5a",
+  "raw_entry": "Package: qiime\nVersion: 2022.11.1-2\nInstalled-Size: 1311\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nDepends: python3:any, python3-bibtexparser, python3-decorator, python3-dill, python3-pandas, python3-tzlocal, python3-yaml, python3-pyparsing, python3-dateutil, python3-networkx, python3-psutil, python3-flufl.lock\nRecommends: q2cli, q2templates, q2-cutadapt, q2-types, q2-metadata, q2-demux, q2-quality-filter, q2-feature-classifier, q2-feature-table\nDescription: Quantitative Insights Into Microbial Ecology\nHomepage: https://qiime2.org\nDescription-md5: 424f7ee49432e486e12845f0931cf9ac\nTag: role::program\nSection: science\nPriority: optional\nFilename: pool/main/q/qiime/qiime_2022.11.1-2_all.deb\nSize: 182612\nMD5sum: a69e985cbfaaf8af412b76bf52d7467b\nSHA256: 5763caa5b0baebe006672c29116caa23816aa200c7022c2dfef0f5a416074d5a"
+}

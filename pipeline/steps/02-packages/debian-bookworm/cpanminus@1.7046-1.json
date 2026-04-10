@@ -1,0 +1,8 @@
+{
+  "package_id": "cpanminus@1.7046-1",
+  "homepage": "https://metacpan.org/release/App-cpanminus",
+  "maintainer": "Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a4c49c27976a5b68b82fea137ce0bafa6c0092fa3dff47677a495a9624976f25",
+  "raw_entry": "Package: cpanminus\nVersion: 1.7046-1\nInstalled-Size: 172\nMaintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: perl:any, libcpan-distnameinfo-perl, libcpan-meta-check-perl, libcpan-meta-requirements-perl, libcpan-meta-yaml-perl, libfile-pushd-perl, libhttp-tiny-perl | curl | wget, libjson-pp-perl, liblocal-lib-perl, libmodule-cpanfile-perl, libmodule-metadata-perl, libparse-pmfile-perl, libstring-shellquote-perl, libversion-perl\nRecommends: make\nSuggests: gcc | c-compiler\nDescription: script to get, unpack, build and install modules from CPAN\nHomepage: https://metacpan.org/release/App-cpanminus\nDescription-md5: 6b2b64b977ad05f2016c894935b16179\nTag: implemented-in::perl, interface::commandline, role::program,\n use::downloading\nSection: perl\nPriority: optional\nFilename: pool/main/c/cpanminus/cpanminus_1.7046-1_all.deb\nSize: 70984\nMD5sum: eb1c8227454a7f0917d7dd2ec5a7393b\nSHA256: a4c49c27976a5b68b82fea137ce0bafa6c0092fa3dff47677a495a9624976f25"
+}

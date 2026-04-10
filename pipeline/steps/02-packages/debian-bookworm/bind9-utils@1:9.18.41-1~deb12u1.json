@@ -1,0 +1,8 @@
+{
+  "package_id": "bind9-utils@1:9.18.41-1~deb12u1",
+  "homepage": "https://www.isc.org/downloads/bind/",
+  "maintainer": "Debian DNS Team <team+dns@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a7af6ed862f52c75b3ef8e208915b07bd5ecc05215a50db2cc07094fddfb9827",
+  "raw_entry": "Package: bind9-utils\nSource: bind9\nVersion: 1:9.18.41-1~deb12u1\nInstalled-Size: 623\nMaintainer: Debian DNS Team <team+dns@tracker.debian.org>\nArchitecture: amd64\nReplaces: bind-utils (<< 1:9.13.6~), bind9utils (<< 1:9.12.0~)\nProvides: bind9utils\nDepends: bind9-libs (= 1:9.18.41-1~deb12u1), libc6 (>= 2.34), libjemalloc2 (>= 3.5.0)\nBreaks: bind-utils (<< 1:9.13.6~), bind9utils (<< 1:9.12.0~), freeipa\nDescription: Utilities for BIND 9\nHomepage: https://www.isc.org/downloads/bind/\nDescription-md5: c30ede916daac07ed6c19887e9f7d3f2\nSection: net\nPriority: optional\nFilename: pool/main/b/bind9/bind9-utils_9.18.41-1~deb12u1_amd64.deb\nSize: 159944\nMD5sum: 099a666c91acd5d6b725f25eaffb16e5\nSHA256: a7af6ed862f52c75b3ef8e208915b07bd5ecc05215a50db2cc07094fddfb9827"
+}

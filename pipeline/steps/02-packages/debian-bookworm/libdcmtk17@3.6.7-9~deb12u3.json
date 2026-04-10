@@ -1,0 +1,8 @@
+{
+  "package_id": "libdcmtk17@3.6.7-9~deb12u3",
+  "homepage": "https://dicom.offis.de/dcmtk",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "169a256c2b574cfedf816953e1c04361d8467e1f3908c6a3c7f0f18c16b4404e",
+  "raw_entry": "Package: libdcmtk17\nSource: dcmtk\nVersion: 3.6.7-9~deb12u3\nInstalled-Size: 24378\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libdcmtk16 (= 3.6.7-1)\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpng16-16 (>= 1.6.2-1), libssl3 (>= 3.0.0), libstdc++6 (>= 11), libtiff6 (>= 4.0.3), libwrap0 (>= 7.6-4~), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)\nBreaks: libdcmtk16 (= 3.6.7-1)\nDescription: OFFIS DICOM toolkit runtime libraries\nMulti-Arch: same\nHomepage: https://dicom.offis.de/dcmtk\nDescription-md5: 9d56449377a2c35a2b0e8bd566fdec0e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dcmtk/libdcmtk17_3.6.7-9~deb12u3_amd64.deb\nSize: 5074328\nMD5sum: 8140228a3bf29e3ad229a3e60b6bfb54\nSHA256: 169a256c2b574cfedf816953e1c04361d8467e1f3908c6a3c7f0f18c16b4404e"
+}

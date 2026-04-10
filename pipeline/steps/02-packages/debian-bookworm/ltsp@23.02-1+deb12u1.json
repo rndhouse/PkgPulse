@@ -1,0 +1,8 @@
+{
+  "package_id": "ltsp@23.02-1+deb12u1",
+  "homepage": "https://ltsp.org",
+  "maintainer": "Debian LTSP Maintainers <team+ltsp@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2021ac26111765d737b95ede41d995ebecf0fe390b95112ac02427a83dae9505",
+  "raw_entry": "Package: ltsp\nVersion: 23.02-1+deb12u1\nInstalled-Size: 276\nMaintainer: Debian LTSP Maintainers <team+ltsp@tracker.debian.org>\nArchitecture: all\nDepends: busybox | busybox-static | busybox-initramfs, procps, python3, ssh-client, systemd\nRecommends: man-db, sshfs\nSuggests: dnsmasq, epoptes, ethtool, ltsp-binaries | ipxe, net-tools, nfs-kernel-server, openssh-server, squashfs-tools\nDescription: Linux Terminal Server Project\nHomepage: https://ltsp.org\nDescription-md5: 2429d6d70179c3f009b438a7aceba7a7\nSection: misc\nPriority: optional\nFilename: pool/main/l/ltsp/ltsp_23.02-1+deb12u1_all.deb\nSize: 78984\nMD5sum: b4fed4a62376034e7192a5b1fe57a59f\nSHA256: 2021ac26111765d737b95ede41d995ebecf0fe390b95112ac02427a83dae9505"
+}

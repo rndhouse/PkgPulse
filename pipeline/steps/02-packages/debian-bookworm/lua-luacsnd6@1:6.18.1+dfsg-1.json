@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-luacsnd6@1:6.18.1+dfsg-1",
+  "homepage": "https://csound.github.io/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6b864dc9bb4c370ac634acec4b53b49ccf6f37ac0f6ca3fc7950007cb00997d8",
+  "raw_entry": "Package: lua-luacsnd6\nSource: csound\nVersion: 1:6.18.1+dfsg-1\nInstalled-Size: 1039\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nReplaces: liblua5.1-luacsnd (<< 1:6.17.0~dfsg-3~)\nProvides: liblua5.1-luacsnd\nDepends: libc6 (>= 2.14), libcsnd6-6.0v5 (>= 1:6.18.1+dfsg), libcsound64-6.0 (>= 1:6.17.0~dfsg), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)\nBreaks: liblua5.1-luacsnd (<< 1:6.17.0~dfsg-3~)\nDescription: Lua bindings for the Csound API\nMulti-Arch: same\nHomepage: https://csound.github.io/\nDescription-md5: 8ecff4a064bdeb21fc992c320b90e33c\nSection: sound\nPriority: optional\nFilename: pool/main/c/csound/lua-luacsnd6_6.18.1+dfsg-1_amd64.deb\nSize: 200936\nMD5sum: b90aa80617b8e615428410671feea3ba\nSHA256: 6b864dc9bb4c370ac634acec4b53b49ccf6f37ac0f6ca3fc7950007cb00997d8"
+}

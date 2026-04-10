@@ -1,0 +1,8 @@
+{
+  "package_id": "couriergraph@0.25-5",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "755e7e18619c8f1c6e02e17225ca2548346d691c60e8e16652a490a66152d2fb",
+  "raw_entry": "Package: couriergraph\nVersion: 0.25-5\nInstalled-Size: 69\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: libfile-tail-perl, librrds-perl (>= 1.2)\nPre-Depends: debconf (>= 1.1) | debconf-2.0\nRecommends: apache2 | httpd, courier-pop, courier-imap\nDescription: Mail statistics RRDtool frontend for Courier-{POP,IMAP}\nDescription-md5: 17d254159a685c52f8ff50b5b56a6ec1\nTag: admin::monitoring, implemented-in::perl, interface::daemon, mail::imap,\n mail::pop, protocol::imap, protocol::pop3, role::program,\n scope::utility, use::monitor, works-with::db, works-with::logfile,\n works-with::mail\nSection: admin\nPriority: optional\nFilename: pool/main/c/couriergraph/couriergraph_0.25-5_all.deb\nSize: 17428\nMD5sum: a2c12bde2b0a5cfdb8284dc6a0da3a06\nSHA256: 755e7e18619c8f1c6e02e17225ca2548346d691c60e8e16652a490a66152d2fb"
+}

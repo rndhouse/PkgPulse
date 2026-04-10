@@ -1,0 +1,8 @@
+{
+  "package_id": "tuxguitar-jack@1.5.6+dfsg1-6",
+  "homepage": "http://www.tuxguitar.com.ar",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c72afb9cc059e8d738472f2c333987bacabc5052ee92212c2d12da86b1d26324",
+  "raw_entry": "Package: tuxguitar-jack\nSource: tuxguitar\nVersion: 1.5.6+dfsg1-6\nInstalled-Size: 119\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, tuxguitar (= 1.5.6+dfsg1-6)\nSuggests: qjackctl\nDescription: tuxguitar plugin for sound playback using JACKD\nHomepage: http://www.tuxguitar.com.ar\nDescription-md5: b9d99c2d6f180da098d6e0573d91fa22\nTag: role::plugin\nSection: sound\nPriority: optional\nFilename: pool/main/t/tuxguitar/tuxguitar-jack_1.5.6+dfsg1-6_amd64.deb\nSize: 73052\nMD5sum: cd49fe15840c7443fe1ed4d26fa1aa58\nSHA256: c72afb9cc059e8d738472f2c333987bacabc5052ee92212c2d12da86b1d26324"
+}

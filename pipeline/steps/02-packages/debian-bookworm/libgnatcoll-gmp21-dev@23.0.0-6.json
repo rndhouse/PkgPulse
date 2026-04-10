@@ -1,0 +1,8 @@
+{
+  "package_id": "libgnatcoll-gmp21-dev@23.0.0-6",
+  "homepage": "https://github.com/AdaCore/gnatcoll-bindings",
+  "maintainer": "Nicolas Boulenguez <nicolas@debian.org>",
+  "original_maintainer": null,
+  "sha256": "63d28ff483c9d086057e7ded2c8eed6474ae204a054fdd153982978a599b6cc5",
+  "raw_entry": "Package: libgnatcoll-gmp21-dev\nSource: libgnatcoll-bindings\nVersion: 23.0.0-6\nInstalled-Size: 459\nMaintainer: Nicolas Boulenguez <nicolas@debian.org>\nArchitecture: amd64\nReplaces: libgnatcoll-gmp17-dev, libgnatcoll-gmp18-dev, libgnatcoll-gmp19-dev, libgnatcoll-gmp20-dev\nDepends: gnat (<< 13), gnat (>= 12), libgnatcoll-gmp20 (= 23.0.0-6), libgnatcoll21-dev, libgnatprj10-dev, libxmlada-dom12-dev, libxmlada-input12-dev, libxmlada-sax12-dev, libxmlada-schema12-dev, libxmlada-unicode12-dev, libgmp-dev\nBreaks: libgnatcoll-gmp17-dev, libgnatcoll-gmp18-dev, libgnatcoll-gmp19-dev, libgnatcoll-gmp20-dev\nDescription: Ada binding for GMP big numbers (development)\nHomepage: https://github.com/AdaCore/gnatcoll-bindings\nDescription-md5: fd21276af43fd168459e18c2876feb2e\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libg/libgnatcoll-bindings/libgnatcoll-gmp21-dev_23.0.0-6_amd64.deb\nSize: 60652\nMD5sum: 4ede0b81a537a956d625117f690b0703\nSHA256: 63d28ff483c9d086057e7ded2c8eed6474ae204a054fdd153982978a599b6cc5"
+}

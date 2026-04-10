@@ -1,0 +1,8 @@
+{
+  "package_id": "texlive-plain-generic@2022.20230122-4",
+  "homepage": "http://www.tug.org/texlive/",
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6c30e7a3e30734b9889a968221a5ff933142dcaf4e59976534daa3c525aa1f30",
+  "raw_entry": "Package: texlive-plain-generic\nSource: texlive-extra\nVersion: 2022.20230122-4\nInstalled-Size: 66110\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: all\nReplaces: tex4ht (<< 20160814)\nProvides: tex4ht\nDepends: tex-common (>= 6.13), texlive-base (>= 2022.20220405), texlive-binaries (>= 2022.20220321)\nRecommends: texlive-latex-base\nSuggests: default-jre-headless\nConflicts: tex4ht (<< 20160814), tex4ht-common\nBreaks: tex4ht (<< 20160814), texlive-base (<< 2022.20220405)\nDescription: TeX Live: Plain (La)TeX packages\nMulti-Arch: foreign\nHomepage: http://www.tug.org/texlive/\nDescription-md5: 4a80f382fd161ca91ccb07802f142672\nSection: tex\nPriority: optional\nFilename: pool/main/t/texlive-extra/texlive-plain-generic_2022.20230122-4_all.deb\nSize: 28867592\nMD5sum: 84d6f57c353e8258292b740aeedd7ea7\nSHA256: 6c30e7a3e30734b9889a968221a5ff933142dcaf4e59976534daa3c525aa1f30"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-dev-mips64-mips-cross@2.36-8cross2",
+  "homepage": null,
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "effe6a86cdfa1e77cab99bf92e8cf5bab0c41ae5596e57d268f187ca6d1b6525",
+  "raw_entry": "Package: libc6-dev-mips64-mips-cross\nSource: cross-toolchain-base-mipsen (24)\nVersion: 2.36-8cross2\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: all\nProvides: lib64c-dev-mips-cross, libc6-dev-mips64-mips-dcv1\nDepends: libc6-mips64-mips-cross (= 2.36-8cross2), libc6-dev-mips-cross (= 2.36-8cross2)\nDescription: GNU C Library: 64bit Development Libraries for MIPS64 (for cross-compiling)\nMulti-Arch: foreign\nBuilt-Using: binutils (= 2.40-2), linux (= 6.1.8-1), gcc-12 (= 12.2.0-14), glibc (= 2.36-8)\nDescription-md5: 151cb526cdda85496eb6da94138a2f37\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/cross-toolchain-base-mipsen/libc6-dev-mips64-mips-cross_2.36-8cross2_all.deb\nSize: 1190176\nMD5sum: f6188904dc09a8cd86df3f208758029e\nSHA256: effe6a86cdfa1e77cab99bf92e8cf5bab0c41ae5596e57d268f187ca6d1b6525"
+}

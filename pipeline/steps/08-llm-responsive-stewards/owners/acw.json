@@ -1,0 +1,59 @@
+{
+  "requested_owner": "acw",
+  "package_count": 15,
+  "canonical_repo_count": 5,
+  "sample_repo_slugs": [
+    "acw/bytestring-progress",
+    "acw/curve25519",
+    "acw/rate-limit",
+    "acw/time-units",
+    "acw/xml-helpers"
+  ],
+  "sample_package_ids": [
+    "libghc-bytestring-progress-dev@1.4-3+b1",
+    "libghc-bytestring-progress-doc@1.4-3",
+    "libghc-bytestring-progress-prof@1.4-3+b1",
+    "libghc-curve25519-dev@0.2.7-1+b1",
+    "libghc-curve25519-doc@0.2.7-1",
+    "libghc-curve25519-prof@0.2.7-1+b1",
+    "libghc-rate-limit-dev@1.4.2-2+b2",
+    "libghc-rate-limit-doc@1.4.2-2",
+    "libghc-rate-limit-prof@1.4.2-2+b2",
+    "libghc-time-units-dev@1.0.0-4+b2",
+    "libghc-time-units-doc@1.0.0-4",
+    "libghc-time-units-prof@1.0.0-4+b2",
+    "libghc-xml-helpers-dev@1.0.0-4+b2",
+    "libghc-xml-helpers-doc@1.0.0-4",
+    "libghc-xml-helpers-prof@1.0.0-4+b2"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unlikely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "no_registry_change",
+      "responsive_steward_name": "acw",
+      "responsive_steward_kind": "other",
+      "suggested_responsive_steward_slug": "acw",
+      "suggested_primary_github_owner": "acw",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Short personal handle with no institutional response path."
+    }
+  }
+}

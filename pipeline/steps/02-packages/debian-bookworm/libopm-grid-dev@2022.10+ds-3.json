@@ -1,0 +1,8 @@
+{
+  "package_id": "libopm-grid-dev@2022.10+ds-3",
+  "homepage": "http://opm-project.org",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "87154ba8b8d561d7a60aa2cdc1e1ce7e582a161dd168b4ab3898426f365c700d",
+  "raw_entry": "Package: libopm-grid-dev\nSource: opm-grid\nVersion: 2022.10+ds-3\nInstalled-Size: 781\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libopm-grid1-dev\nDepends: libopm-grid-2022.10+ds, libdune-grid-dev (>= 2.6), libdune-istl-dev (>= 2.6), libopm-common-dev (>= 2022.10), libscotchmetis-dev, libscotchparmetis-dev, libtrilinos-zoltan-dev\nSuggests: libopm-grid-doc\nDescription: DUNE grid implementations for reservoir simulation -- development files\nMulti-Arch: same\nHomepage: http://opm-project.org\nDescription-md5: fb8a51ca678b8a489fe8c21af32a4f03\nTag: devel::lang:c++, devel::library, field::geology, field::mathematics,\n field::physics, implemented-in::c++, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/o/opm-grid/libopm-grid-dev_2022.10+ds-3_amd64.deb\nSize: 115276\nMD5sum: d83b22e690522c4d123c4fa326ce33e2\nSHA256: 87154ba8b8d561d7a60aa2cdc1e1ce7e582a161dd168b4ab3898426f365c700d"
+}

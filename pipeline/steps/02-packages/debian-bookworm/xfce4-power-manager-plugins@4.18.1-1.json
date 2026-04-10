@@ -1,0 +1,8 @@
+{
+  "package_id": "xfce4-power-manager-plugins@4.18.1-1",
+  "homepage": "https://docs.xfce.org/xfce/xfce4-power-manager/start",
+  "maintainer": "Debian Xfce Maintainers <debian-xfce@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "88eeac95b5f7162430b997eb95c5ea23a7c54e186fc517ebc53daa8210966e15",
+  "raw_entry": "Package: xfce4-power-manager-plugins\nSource: xfce4-power-manager\nVersion: 4.18.1-1\nInstalled-Size: 127\nMaintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>\nArchitecture: amd64\nDepends: xfce4-power-manager, libc6 (>= 2.27), libcairo2 (>= 1.2.4), libglib2.0-0 (>= 2.55.2), libgtk-3-0 (>= 3.21.5), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libupower-glib3 (>= 0.99.8), libx11-6, libxfce4panel-2.0-4 (>= 4.13.0), libxfce4ui-2-0 (>= 4.13.0), libxfce4util7 (>= 4.9.0), libxfconf-0-3 (>= 4.6.0), libxrandr2 (>= 2:1.2.99.2)\nDescription: power manager plugins for Xfce panel\nHomepage: https://docs.xfce.org/xfce/xfce4-power-manager/start\nDescription-md5: 5fe61bb265ee6d81c4e9cd8c65357717\nTag: hardware::power, implemented-in::c, interface::graphical,\n interface::x11, role::plugin, role::program, suite::xfce,\n uitoolkit::gtk\nSection: xfce\nPriority: optional\nFilename: pool/main/x/xfce4-power-manager/xfce4-power-manager-plugins_4.18.1-1_amd64.deb\nSize: 49132\nMD5sum: 08d08b9a2a1371cfb8048f8568e55d69\nSHA256: 88eeac95b5f7162430b997eb95c5ea23a7c54e186fc517ebc53daa8210966e15"
+}

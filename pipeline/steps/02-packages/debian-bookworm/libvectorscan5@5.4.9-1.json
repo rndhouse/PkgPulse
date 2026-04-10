@@ -1,0 +1,8 @@
+{
+  "package_id": "libvectorscan5@5.4.9-1",
+  "homepage": "https://vectorcamp.gr/vectorscan",
+  "maintainer": "Konstantinos Margaritis <markos@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4a6e6b3208124905c6804bf853da39de08b787232e44a0590fdf850dfd874164",
+  "raw_entry": "Package: libvectorscan5\nSource: vectorscan\nVersion: 5.4.9-1\nInstalled-Size: 13484\nMaintainer: Konstantinos Margaritis <markos@debian.org>\nArchitecture: amd64\nReplaces: libhyperscan5\nProvides: libhyperscan5\nDepends: libc6 (>= 2.32), libgcc-s1 (>= 3.0), libstdc++6 (>= 11), sse4.2-support\nPre-Depends: debconf\nConflicts: libhyperscan5\nDescription: Portable fork of Intel's Hyperscan library\nMulti-Arch: same\nHomepage: https://vectorcamp.gr/vectorscan\nDescription-md5: 122e14c3dd052e13b79532de5f832353\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/v/vectorscan/libvectorscan5_5.4.9-1_amd64.deb\nSize: 2591688\nMD5sum: a9d9786a5f6be8bf6902b7a3d1e011bd\nSHA256: 4a6e6b3208124905c6804bf853da39de08b787232e44a0590fdf850dfd874164"
+}

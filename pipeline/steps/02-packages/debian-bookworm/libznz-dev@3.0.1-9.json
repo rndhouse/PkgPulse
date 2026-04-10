@@ -1,0 +1,8 @@
+{
+  "package_id": "libznz-dev@3.0.1-9",
+  "homepage": "https://github.com/NIFTI-Imaging/nifti_clib",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "88cf9680e3c0b273a1a2eeb30b9394371b0014f460820f3d312a786acb5011dc",
+  "raw_entry": "Package: libznz-dev\nSource: nifticlib\nVersion: 3.0.1-9\nInstalled-Size: 33\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libnifti-dev (<= 3.0)\nDepends: libznz3 (= 3.0.1-9)\nBreaks: libnifti-dev (<= 3.0)\nDescription: low-level IO library znzlib for the NIfTI-1 data format\nMulti-Arch: same\nHomepage: https://github.com/NIFTI-Imaging/nifti_clib\nDescription-md5: c6a5b0fcd9a0ea88b4ac1613921c8d73\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/n/nifticlib/libznz-dev_3.0.1-9_amd64.deb\nSize: 14332\nMD5sum: 376bd4692fd5126a14da26b2ae6254c2\nSHA256: 88cf9680e3c0b273a1a2eeb30b9394371b0014f460820f3d312a786acb5011dc"
+}

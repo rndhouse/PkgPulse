@@ -1,0 +1,8 @@
+{
+  "package_id": "libffi8@3.4.2-4",
+  "homepage": "https://sourceware.org/libffi/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "b4f88c91fa6f4c942097be6abfc365fb133c5e147640168cbb7704fd855eac10",
+  "raw_entry": "Package: libffi8\nArchitecture: amd64\nVersion: 3.4.2-4\nMulti-Arch: same\nPriority: important\nSection: libs\nSource: libffi\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 69\nProvides: libffi8ubuntu1 (= 3.4.2-4)\nDepends: libc6 (>= 2.27)\nBreaks: libffi8ubuntu1 (<< 3.4.2-1)\nReplaces: libffi8ubuntu1 (<< 3.4.2-1)\nFilename: pool/main/libf/libffi/libffi8_3.4.2-4_amd64.deb\nSize: 22326\nMD5sum: 003ae7dab6fac90ebd3ba80c05ba58b0\nSHA1: 73f8e3b04fdc755f45c79428df5556134c2dc860\nSHA256: b4f88c91fa6f4c942097be6abfc365fb133c5e147640168cbb7704fd855eac10\nSHA512: 8cf8fed078177181104d37f8f02f6f214f46cfcb132d3cb970cd40396ce0b8417b73d98ca245573c616b66179d1b9d5e2f6173c43e243dd5703d7cc5cb5fcce8\nHomepage: https://sourceware.org/libffi/\nDescription: Foreign Function Interface library runtime\nTask: minimal, server-minimal\nDescription-md5: aa11fa9e12227fc9a1de7b2cb193c270\nBuild-Essential: yes"
+}

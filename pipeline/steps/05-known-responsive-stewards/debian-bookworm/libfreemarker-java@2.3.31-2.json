@@ -1,0 +1,28 @@
+{
+  "package_id": "libfreemarker-java@2.3.31-2",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/apache/freemarker",
+  "normalized_github_url": "https://github.com/apache/freemarker",
+  "canonical_repo_url": "https://github.com/apache/freemarker",
+  "canonical_repo_slug": "apache/freemarker",
+  "requested_owner": "apache",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_responsive_steward_registry"
+  ],
+  "known_responsive_steward": {
+    "responsive_steward_slug": "apache-software-foundation",
+    "display_name": "Apache Software Foundation",
+    "kind": "foundation",
+    "primary_github_owner": "apache",
+    "matched_github_owner": "apache",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "apache.org"
+    ],
+    "assumptions_applied": [
+      "known_responsive_steward_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

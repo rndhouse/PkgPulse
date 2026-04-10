@@ -1,0 +1,62 @@
+{
+  "requested_owner": "snapcore",
+  "package_count": 15,
+  "canonical_repo_count": 2,
+  "sample_repo_slugs": [
+    "snapcore/snapd",
+    "snapcore/snapd-glib"
+  ],
+  "sample_package_ids": [
+    "gir1.2-snapd-1@1.60-0ubuntu1",
+    "gir1.2-snapd-2@1.63-5",
+    "golang-github-snapcore-snapd-dev@2.57.6-1",
+    "libsnapd-glib-2-1@1.63-5",
+    "libsnapd-glib-dev@1.60-0ubuntu1",
+    "libsnapd-glib-dev@1.63-5",
+    "libsnapd-glib1@1.60-0ubuntu1",
+    "libsnapd-qt-2-1@1.63-5",
+    "libsnapd-qt-dev@1.63-5",
+    "qml-module-snapd@1.63-5",
+    "snap-confine@2.57.6-1+b7",
+    "snapd-glib-tests@1.63-5",
+    "snapd@2.55.3+22.04",
+    "snapd@2.57.6-1+b7",
+    "ubuntu-core-launcher@2.57.6-1+b7"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_alias_to_existing_responsive_steward",
+      "responsive_steward_name": "Canonical",
+      "responsive_steward_kind": "corporation",
+      "suggested_responsive_steward_slug": "canonical",
+      "suggested_primary_github_owner": "canonical",
+      "suggested_github_owner_aliases": [
+        "snapcore"
+      ],
+      "suggested_domains": [
+        "canonical.com",
+        "ubuntu.com"
+      ],
+      "existing_registry_responsive_steward_slug": "canonical",
+      "rationale": "Snap ecosystem namespace is a Canonical-backed subproject and maps to the existing Canonical steward."
+    }
+  }
+}

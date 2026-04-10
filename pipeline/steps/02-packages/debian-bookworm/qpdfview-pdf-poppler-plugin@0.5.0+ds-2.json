@@ -1,0 +1,8 @@
+{
+  "package_id": "qpdfview-pdf-poppler-plugin@0.5.0+ds-2",
+  "homepage": "https://launchpad.net/qpdfview",
+  "maintainer": "Louis-Philippe Véronneau <pollo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "319c6126146be223e4e6fc48077d58b8b7ce00c9c9dff06c5b5ad64f94b5b01a",
+  "raw_entry": "Package: qpdfview-pdf-poppler-plugin\nSource: qpdfview\nVersion: 0.5.0+ds-2\nInstalled-Size: 215\nMaintainer: Louis-Philippe Véronneau <pollo@debian.org>\nArchitecture: amd64\nReplaces: qpdfview (<< 0.4.18-3~)\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libpoppler-qt5-1 (>= 0.81.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5widgets5 (>= 5.14.1), libstdc++6 (>= 4.1.1)\nBreaks: qpdfview (<< 0.4.18-3~)\nDescription: tabbed document viewer - Poppler plugin\nHomepage: https://launchpad.net/qpdfview\nDescription-md5: 09ababfd0e347cb3f1739a98c80ae2ac\nTag: uitoolkit::qt\nSection: graphics\nPriority: optional\nFilename: pool/main/q/qpdfview/qpdfview-pdf-poppler-plugin_0.5.0+ds-2_amd64.deb\nSize: 56384\nMD5sum: 3fad53e7de44d69cdb93ef9ad01de0a2\nSHA256: 319c6126146be223e4e6fc48077d58b8b7ce00c9c9dff06c5b5ad64f94b5b01a"
+}

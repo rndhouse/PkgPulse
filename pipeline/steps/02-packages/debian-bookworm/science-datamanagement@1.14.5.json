@@ -1,0 +1,8 @@
+{
+  "package_id": "science-datamanagement@1.14.5",
+  "homepage": "https://wiki.debian.org/DebianScience/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9e31501e04ffc7f293dccc9f100c3bfe448bbfb8bc421897f74ada67c0c2860a",
+  "raw_entry": "Package: science-datamanagement\nSource: debian-science\nVersion: 1.14.5\nInstalled-Size: 31\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: science-config (= 1.14.5), science-tasks (= 1.14.5)\nRecommends: datalad, datalad-container, git-annex, hdf5-filter-plugin, hdf5-filter-plugin-blosc-serial, hdf5-filter-plugin-zfp-serial, nexus-tools, plfit, python3-jdata, python3-mdp, python3-nxs, python3-pyzoltan, virtuoso-opensource\nSuggests: libnexus-dev, libnexus-java, libplfit-dev, python3-openpyxl, python3-opentsne, python3-plfit\nDescription: Debian Science Data Management packages\nHomepage: https://wiki.debian.org/DebianScience/\nDescription-md5: 853eb40ce1ccae0f71fe964afe5e96cb\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-science/science-datamanagement_1.14.5_all.deb\nSize: 10344\nMD5sum: 7f13409f8be3c4bbdf1f466364622d58\nSHA256: 9e31501e04ffc7f293dccc9f100c3bfe448bbfb8bc421897f74ada67c0c2860a"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "vdpau-driver-all@1.5-2",
+  "homepage": "https://www.freedesktop.org/wiki/Software/VDPAU/",
+  "maintainer": "Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e190678a529e3b75913070c7034884862a035bb7988685387bbd9e57bfd21d91",
+  "raw_entry": "Package: vdpau-driver-all\nSource: libvdpau\nVersion: 1.5-2\nInstalled-Size: 14\nMaintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libvdpau-va-gl1, mesa-vdpau-drivers\nSuggests: nvidia-vdpau-driver, nvidia-tesla-440-vdpau-driver, nvidia-tesla-418-vdpau-driver, nvidia-legacy-390xx-vdpau-driver, nvidia-legacy-340xx-vdpau-driver, vdpau-driver\nDescription: Video Decode and Presentation API for Unix (driver metapackage)\nMulti-Arch: same\nHomepage: https://www.freedesktop.org/wiki/Software/VDPAU/\nDescription-md5: 848ae3d77f772ea9bc53a8608bcf347d\nSection: video\nPriority: optional\nFilename: pool/main/libv/libvdpau/vdpau-driver-all_1.5-2_amd64.deb\nSize: 4348\nMD5sum: 5c950dc9807d5c9ca587687ec224a554\nSHA256: e190678a529e3b75913070c7034884862a035bb7988685387bbd9e57bfd21d91"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libvotca-dev@2022.1-1",
+  "homepage": "https://www.votca.org/",
+  "maintainer": "Debichem Team <debichem-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "480e6263567d82bc2732a540f4faba54d60a5aa8ca68af8832a3c8afda579deb",
+  "raw_entry": "Package: libvotca-dev\nSource: votca\nVersion: 2022.1-1\nInstalled-Size: 942\nMaintainer: Debichem Team <debichem-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libvotca-csg-dev (<< 2022~), libvotca-tools-dev (<< 2022~), libvotca-xtp-dev (<< 2022~)\nProvides: libvotca-csg-dev, libvotca-tools-dev, libvotca-xtp-dev\nDepends: libboost-filesystem-dev, libboost-program-options-dev, libboost-system-dev, libvotca-2022 (= 2022.1-1)\nBreaks: libvotca-csg-dev (<< 2022~), libvotca-tools-dev (<< 2022~), libvotca-xtp-dev (<< 2022~)\nDescription: VOTCA molecular dynamics analysis - development files\nHomepage: https://www.votca.org/\nDescription-md5: ed83278d260ca7b53b3e42761604da44\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/v/votca/libvotca-dev_2022.1-1_amd64.deb\nSize: 141972\nMD5sum: 6e78e983c6ac66032f6a9e67010f2e22\nSHA256: 480e6263567d82bc2732a540f4faba54d60a5aa8ca68af8832a3c8afda579deb"
+}

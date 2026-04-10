@@ -1,0 +1,8 @@
+{
+  "package_id": "texlive-luatex@2022.20230122-3",
+  "homepage": "http://www.tug.org/texlive/",
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b1fb9e0dd2bc7e164cb86b3f3787b47fe1bcf401fce24451ba4719c26732ed76",
+  "raw_entry": "Package: texlive-luatex\nSource: texlive-base\nVersion: 2022.20230122-3\nInstalled-Size: 40717\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: all\nReplaces: texlive-latex-extra (<< 2020.20200804)\nDepends: tex-common (>= 6.13), libjs-jquery, lmodern, texlive-base (>= 2022.20220405), texlive-binaries (>= 2022.20220321)\nBreaks: texlive-base (<< 2022.20220405), texlive-latex-extra (<< 2020.20200804)\nDescription: TeX Live: LuaTeX packages\nMulti-Arch: foreign\nHomepage: http://www.tug.org/texlive/\nDescription-md5: eb2cd29faa20d6e4b56e26077418ec28\nTag: role::app-data\nSection: tex\nPriority: optional\nFilename: pool/main/t/texlive-base/texlive-luatex_2022.20230122-3_all.deb\nSize: 22683320\nMD5sum: ea1ed354271bf2477efbe9dbd57f7490\nSHA256: b1fb9e0dd2bc7e164cb86b3f3787b47fe1bcf401fce24451ba4719c26732ed76"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "ldap-utils@2.5.11+dfsg-1~exp1ubuntu3",
+  "homepage": "https://www.openldap.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian OpenLDAP Maintainers <pkg-openldap-devel@lists.alioth.debian.org>",
+  "sha256": "d609ad19bc495022f0fbecedeeacd2d8d9a9f58607f07577e536b6c472838bdc",
+  "raw_entry": "Package: ldap-utils\nArchitecture: amd64\nVersion: 2.5.11+dfsg-1~exp1ubuntu3\nPriority: optional\nSection: net\nSource: openldap\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian OpenLDAP Maintainers <pkg-openldap-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 693\nProvides: ldap-client, openldap-utils\nDepends: libc6 (>= 2.34), libldap-2.5-0 (= 2.5.11+dfsg-1~exp1ubuntu3), libsasl2-2 (>= 2.1.27+dfsg2)\nSuggests: libsasl2-modules, libsasl2-modules-gssapi-mit | libsasl2-modules-gssapi-heimdal\nConflicts: ldap-client, openldap-utils, umich-ldap-utils\nReplaces: openldap-utils, openldapd, slapd (<< 2.2.23-0.pre6)\nFilename: pool/main/o/openldap/ldap-utils_2.5.11+dfsg-1~exp1ubuntu3_amd64.deb\nSize: 146856\nMD5sum: 5203945b5f915979c9360f8254ec4a05\nSHA1: 42c481b49bf031030cf3cbde26e42ccc9de56c61\nSHA256: d609ad19bc495022f0fbecedeeacd2d8d9a9f58607f07577e536b6c472838bdc\nSHA512: ea494620abac9b27502c8556a2d92b52ac7982bed75d37fb43eb682953ee52ad991f525bcb44e4d498eb4addeb9e35deb70aedc0cc0d7ff8ee4c766c150612af\nHomepage: https://www.openldap.org/\nDescription: OpenLDAP utilities\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-mate-core, ubuntu-mate-desktop\nDescription-md5: f5d300156245ae8fa5972cf30bf60206"
+}

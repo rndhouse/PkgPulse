@@ -1,0 +1,8 @@
+{
+  "package_id": "netdata-apache2@1.37.1-2",
+  "homepage": "https://github.com/netdata/netdata",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "dcb848ee8662d400df878ed9e5e6ff98ecb1178b9bcfb4fb29c9ebd9e868b35e",
+  "raw_entry": "Package: netdata-apache2\nSource: netdata\nVersion: 1.37.1-2\nInstalled-Size: 55\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: all\nDepends: apache2, netdata-core (>= 1.37.1-2) | netdata-core-no-sse (>= 1.37.1-2), netdata-web (>= 1.37.1-2)\nEnhances: netdata-core, netdata-core-no-sse\nDescription: real-time performance monitoring (apache integration)\nHomepage: https://github.com/netdata/netdata\nDescription-md5: 7d70bc947ccb62ace14e5e45713da588\nSection: net\nPriority: optional\nFilename: pool/main/n/netdata/netdata-apache2_1.37.1-2_all.deb\nSize: 23956\nMD5sum: f2839f5e698efa32bea735502b35b024\nSHA256: dcb848ee8662d400df878ed9e5e6ff98ecb1178b9bcfb4fb29c9ebd9e868b35e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "uwsgi-plugin-ring-openjdk-17@2.0.21-5.1",
+  "homepage": "http://projects.unbit.it/uwsgi/",
+  "maintainer": "uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f8a835a136e9fa2da15bd6124b91e1e7e8bc596019d73a1f67c732cd830182ba",
+  "raw_entry": "Package: uwsgi-plugin-ring-openjdk-17\nSource: uwsgi\nVersion: 2.0.21-5.1\nInstalled-Size: 62\nMaintainer: uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: openjdk-17-jre-headless, uwsgi-plugin-jvm-openjdk-17 (= 2.0.21-5.1), libc6 (>= 2.34)\nDescription: Closure/Ring plugin for uWSGI (OpenJDK 17)\nHomepage: http://projects.unbit.it/uwsgi/\nDescription-md5: 913ea270c7614be07572836eba01f8a9\nSection: httpd\nPriority: optional\nFilename: pool/main/u/uwsgi/uwsgi-plugin-ring-openjdk-17_2.0.21-5.1_amd64.deb\nSize: 25136\nMD5sum: 9e9232c0c7d798a1cfb437c137412909\nSHA256: f8a835a136e9fa2da15bd6124b91e1e7e8bc596019d73a1f67c732cd830182ba"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-m68k-linux-gnu@4:12.2.0-5",
+  "homepage": null,
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "79b1bffe30dc02e85b1ea7159eb22e48d763e8f004cb2e776ee6506295c113b8",
+  "raw_entry": "Package: gcc-m68k-linux-gnu\nSource: gcc-defaults-ports (1.204)\nVersion: 4:12.2.0-5\nInstalled-Size: 25\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: cpp-m68k-linux-gnu (= 4:12.2.0-5), gcc-12-m68k-linux-gnu (>= 12.2.0-1~)\nRecommends: libc6-dev-m68k-cross | libc-dev-m68k-cross\nSuggests: make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb-m68k-linux-gnu, gcc-doc\nDescription: GNU C compiler for the m68k architecture\nMulti-Arch: foreign\nDescription-md5: 62b0578005db4ff12f60b4093fece105\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-defaults-ports/gcc-m68k-linux-gnu_12.2.0-5_amd64.deb\nSize: 1468\nMD5sum: 6241b5de36c9e1dca040d33a1c7b2fa4\nSHA256: 79b1bffe30dc02e85b1ea7159eb22e48d763e8f004cb2e776ee6506295c113b8"
+}

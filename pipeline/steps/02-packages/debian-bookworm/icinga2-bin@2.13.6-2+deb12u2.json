@@ -1,0 +1,8 @@
+{
+  "package_id": "icinga2-bin@2.13.6-2+deb12u2",
+  "homepage": "https://icinga.com",
+  "maintainer": "Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c042eff9135f4a906ce7eae4fbe472cc69b831a3468880fd7001f75a7d69cdc4",
+  "raw_entry": "Package: icinga2-bin\nSource: icinga2\nVersion: 2.13.6-2+deb12u2\nInstalled-Size: 23399\nMaintainer: Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: icinga2-common (= 2.13.6-2+deb12u2), sysvinit-utils (>= 3.05-4~), libboost-coroutine1.74.0 (>= 1.74.0+ds1), libboost-filesystem1.74.0 (>= 1.74.0+ds1), libboost-iostreams1.74.0 (>= 1.74.0+ds1), libboost-program-options1.74.0 (>= 1.74.0+ds1), libboost-regex1.74.0-icu72, libboost-thread1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libedit2 (>= 2.11-20080614-0), libgcc-s1 (>= 3.3), libssl3 (>= 3.0.0), libstdc++6 (>= 12), libsystemd0\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: host and network monitoring system - daemon\nHomepage: https://icinga.com\nDescription-md5: 2786f709af874963bf1e186a3d434d9f\nTag: admin::monitoring, implemented-in::c++, interface::daemon,\n role::program, use::monitor\nSection: admin\nPriority: optional\nFilename: pool/main/i/icinga2/icinga2-bin_2.13.6-2+deb12u2_amd64.deb\nSize: 4706064\nMD5sum: 00f8335968a80b3218ed34ae5935e281\nSHA256: c042eff9135f4a906ce7eae4fbe472cc69b831a3468880fd7001f75a7d69cdc4"
+}

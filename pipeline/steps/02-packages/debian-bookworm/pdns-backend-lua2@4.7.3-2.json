@@ -1,0 +1,8 @@
+{
+  "package_id": "pdns-backend-lua2@4.7.3-2",
+  "homepage": "https://www.powerdns.com/",
+  "maintainer": "pdns packagers <pdns@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3d45ae403ecac719446d3db960b96e34610db3f3a26cf0cd190aef9e1567d3b2",
+  "raw_entry": "Package: pdns-backend-lua2\nSource: pdns\nVersion: 4.7.3-2\nInstalled-Size: 366\nMaintainer: pdns packagers <pdns@packages.debian.org>\nArchitecture: amd64\nProvides: pdns-backend\nDepends: pdns-server (= 4.7.3-2), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libluajit-5.1-2 (>= 2.0.4+dfsg) | libluajit2-5.1-2 (>= 2.1~), libstdc++6 (>= 11)\nDescription: Lua2 backend for PowerDNS\nHomepage: https://www.powerdns.com/\nDescription-md5: 6da4513d40ed667b370664baccc9b3bf\nSection: net\nPriority: optional\nFilename: pool/main/p/pdns/pdns-backend-lua2_4.7.3-2_amd64.deb\nSize: 98084\nMD5sum: 770018426b028c78a22431cb99d693f2\nSHA256: 3d45ae403ecac719446d3db960b96e34610db3f3a26cf0cd190aef9e1567d3b2"
+}

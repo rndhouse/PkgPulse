@@ -1,0 +1,8 @@
+{
+  "package_id": "krb5-strength@3.2-3",
+  "homepage": "https://www.eyrie.org/~eagle/software/krb5-strength/",
+  "maintainer": "Russ Allbery <rra@debian.org>",
+  "original_maintainer": null,
+  "sha256": "074636a14e25bb984fbc1d3d8f5bb3b12ee48849904fb0d97f9f1e49aeac1803",
+  "raw_entry": "Package: krb5-strength\nVersion: 3.2-3\nInstalled-Size: 200\nMaintainer: Russ Allbery <rra@debian.org>\nArchitecture: amd64\nDepends: adduser, perl:any, libc6 (>= 2.26), libcdb1, libcrack2 (>= 2.8.12), libkrb5-3 (>= 1.10+dfsg~alpha1), libsqlite3-0 (>= 3.5.9)\nRecommends: cracklib-runtime, libcrypt-pbkdf2-perl, libdb-file-lock-perl, libdbd-sqlite3-perl, libdbi-perl, libgetopt-long-descriptive-perl, libipc-run-perl, libjson-perl, libreadonly-perl, tinycdb\nEnhances: heimdal-kdc, krb5-admin-server\nDescription: Password strength checking for Kerberos KDCs\nHomepage: https://www.eyrie.org/~eagle/software/krb5-strength/\nDescription-md5: 8675c35d59b7b31637f532ee53c292a3\nSection: net\nPriority: optional\nFilename: pool/main/k/krb5-strength/krb5-strength_3.2-3_amd64.deb\nSize: 75856\nMD5sum: 689b7ea45b0064c171f4f38bea5cacd6\nSHA256: 074636a14e25bb984fbc1d3d8f5bb3b12ee48849904fb0d97f9f1e49aeac1803"
+}

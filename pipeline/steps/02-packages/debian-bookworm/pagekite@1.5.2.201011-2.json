@@ -1,0 +1,8 @@
+{
+  "package_id": "pagekite@1.5.2.201011-2",
+  "homepage": "https://pagekite.net/",
+  "maintainer": "FreedomBox packaging team <freedombox-pkg-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "72d4ace82aca5cefaf7cf0406e49ecca7041b94213384f3bc4e88723161c7cc5",
+  "raw_entry": "Package: pagekite\nVersion: 1.5.2.201011-2\nInstalled-Size: 605\nMaintainer: FreedomBox packaging team <freedombox-pkg-team@lists.alioth.debian.org>\nArchitecture: all\nDepends: python3-six, python3-socksipychain (>= 2.1.0.5.geb5ee87), python3:any, ca-certificates, daemon (>= 0.6), python3-openssl\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: Make localhost servers publicly visible\nHomepage: https://pagekite.net/\nDescription-md5: 6ac3b9f649af620bc24cc357d58a580f\nTag: implemented-in::python, interface::commandline, interface::daemon,\n network::client, network::server, network::vpn, protocol::finger,\n protocol::http, protocol::irc, protocol::ssh, role::program,\n use::proxying, use::transmission\nSection: net\nPriority: optional\nFilename: pool/main/p/pagekite/pagekite_1.5.2.201011-2_all.deb\nSize: 156328\nMD5sum: 01fab9eb1a05cb80697ec867bcd79cde\nSHA256: 72d4ace82aca5cefaf7cf0406e49ecca7041b94213384f3bc4e88723161c7cc5"
+}

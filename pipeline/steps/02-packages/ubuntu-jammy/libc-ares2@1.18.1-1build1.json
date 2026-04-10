@@ -1,0 +1,8 @@
+{
+  "package_id": "libc-ares2@1.18.1-1build1",
+  "homepage": "https://c-ares.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Gregor Jasny <gjasny@googlemail.com>",
+  "sha256": "29c70e8da7eee7ac2ca1391ac000395bbc0e6ec8f8930a0530fabc24610fe501",
+  "raw_entry": "Package: libc-ares2\nArchitecture: amd64\nVersion: 1.18.1-1build1\nMulti-Arch: same\nPriority: extra\nSection: libs\nSource: c-ares\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Gregor Jasny <gjasny@googlemail.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 112\nDepends: libc6 (>= 2.17)\nConflicts: libcares2\nReplaces: libc-ares1\nFilename: pool/main/c/c-ares/libc-ares2_1.18.1-1build1_amd64.deb\nSize: 44896\nMD5sum: 64dd2a8e1fc9f43b838b6224f1db1dea\nSHA1: 2dbd30d6bbb3e4a7cb68302cfd3282960e63a053\nSHA256: 29c70e8da7eee7ac2ca1391ac000395bbc0e6ec8f8930a0530fabc24610fe501\nSHA512: cfef912fce00573c929da4320ec65f7804627783c2aa348256bb7138c98894abd893f6a218fb4f59d086034b089167a3bec5d075b5d69c3fd71d03a011f8ed38\nHomepage: https://c-ares.org/\nDescription: asynchronous name resolver\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-mate-core, ubuntu-mate-desktop\nDescription-md5: 2ddfa5de14223839b0bc40795e305cef"
+}

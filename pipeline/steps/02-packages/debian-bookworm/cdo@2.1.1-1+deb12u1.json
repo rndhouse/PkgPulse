@@ -1,0 +1,8 @@
+{
+  "package_id": "cdo@2.1.1-1+deb12u1",
+  "homepage": "https://code.mpimet.mpg.de/projects/cdo",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "dbf49ca55b8b53f41bc5eb1b1239e244731a86166b19fcdafcfbc7fda4b895aa",
+  "raw_entry": "Package: cdo\nVersion: 2.1.1-1+deb12u1\nInstalled-Size: 7722\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.35), libcdi0 (= 2.1.1-1+deb12u1), libcurl3-gnutls (>= 7.16.2), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 3.0), libgomp1 (>= 6), libhdf5-103-1, libmagplus3v5 (>= 2.34.1-2~), libnetcdf19 (>= 4.0.1), libproj25 (>= 5.1.0), libstdc++6 (>= 12), libudunits2-0 (>= 2.2.14)\nRecommends: python3-cdo\nDescription: Climate Data Operators\nHomepage: https://code.mpimet.mpg.de/projects/cdo\nDescription-md5: a3706a835a1fd31e6223c556a174dc28\nTag: field::meteorology, implemented-in::c, role::program\nSection: utils\nPriority: optional\nFilename: pool/main/c/cdo/cdo_2.1.1-1+deb12u1_amd64.deb\nSize: 2667216\nMD5sum: 482efe7d2dd63950050eb3cf811d64da\nSHA256: dbf49ca55b8b53f41bc5eb1b1239e244731a86166b19fcdafcfbc7fda4b895aa"
+}

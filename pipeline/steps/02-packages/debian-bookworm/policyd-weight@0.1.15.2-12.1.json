@@ -1,0 +1,8 @@
+{
+  "package_id": "policyd-weight@0.1.15.2-12.1",
+  "homepage": "http://www.policyd-weight.org/",
+  "maintainer": "Werner Detter <werner@aloah-from-hell.de>",
+  "original_maintainer": null,
+  "sha256": "6f69d3b244cfc8cac67e6051f02390b065a700e0f634933e86cfc141c97804e8",
+  "raw_entry": "Package: policyd-weight\nVersion: 0.1.15.2-12.1\nInstalled-Size: 170\nMaintainer: Werner Detter <werner@aloah-from-hell.de>\nArchitecture: all\nDepends: perl:any, adduser, lsb-base, libnet-dns-perl, libnet-ip-perl, libio-socket-inet6-perl\nRecommends: libsys-syslog-perl\nDescription: Perl policy daemon for the Postfix MTA\nHomepage: http://www.policyd-weight.org/\nDescription-md5: b49f51c6147d3c38b7e7ac0a66df6758\nTag: implemented-in::perl, interface::daemon, mail::filters, role::plugin,\n role::program, use::checking, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/p/policyd-weight/policyd-weight_0.1.15.2-12.1_all.deb\nSize: 51368\nMD5sum: fa01eb06a547fb07bac9237f7494ab35\nSHA256: 6f69d3b244cfc8cac67e6051f02390b065a700e0f634933e86cfc141c97804e8"
+}

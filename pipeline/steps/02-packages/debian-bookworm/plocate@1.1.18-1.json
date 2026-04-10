@@ -1,0 +1,8 @@
+{
+  "package_id": "plocate@1.1.18-1",
+  "homepage": "https://plocate.sesse.net/",
+  "maintainer": "Steinar H. Gunderson <sesse@debian.org>",
+  "original_maintainer": null,
+  "sha256": "212e36fd115c8f0532f9b45610daee6114ae9386691d06686b2e5349e6124fd3",
+  "raw_entry": "Package: plocate\nVersion: 1.1.18-1\nInstalled-Size: 522\nMaintainer: Steinar H. Gunderson <sesse@debian.org>\nArchitecture: amd64\nReplaces: mlocate (<< 1.1.7)\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 12), liburing2 (>= 2.3), libzstd1 (>= 1.5.2), adduser\nSuggests: systemd-sysv | powermgmt-base, systemd-sysv | nocache\nBreaks: mlocate (<< 1.1.7)\nDescription: much faster locate\nHomepage: https://plocate.sesse.net/\nDescription-md5: a4c5300ae99585b540de76b958206601\nSection: utils\nPriority: optional\nFilename: pool/main/p/plocate/plocate_1.1.18-1_amd64.deb\nSize: 125272\nMD5sum: bea824f1487ffad70686189c2e0edab1\nSHA256: 212e36fd115c8f0532f9b45610daee6114ae9386691d06686b2e5349e6124fd3"
+}

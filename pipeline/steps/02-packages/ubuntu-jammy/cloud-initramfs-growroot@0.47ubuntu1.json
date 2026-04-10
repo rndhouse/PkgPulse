@@ -1,0 +1,8 @@
+{
+  "package_id": "cloud-initramfs-growroot@0.47ubuntu1",
+  "homepage": "http://launchpad.net/cloud-initramfs-tools",
+  "maintainer": "Scott Moser <smoser@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "95fa656aadfd3a18efcdb8acc481ffd99ac600cc71b30440d876fc768d5b7270",
+  "raw_entry": "Package: cloud-initramfs-growroot\nArchitecture: all\nVersion: 0.47ubuntu1\nPriority: extra\nSection: admin\nSource: cloud-initramfs-tools\nOrigin: Ubuntu\nMaintainer: Scott Moser <smoser@ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 24\nDepends: cloud-utils (>= 0.21ubuntu1) | cloud-guest-utils, initramfs-tools, util-linux (>= 2.17.2)\nFilename: pool/main/c/cloud-initramfs-tools/cloud-initramfs-growroot_0.47ubuntu1_all.deb\nSize: 5212\nMD5sum: c0dbf3fea0c9ebdcab553cca034f7f9d\nSHA1: 821e60165b6962dbad7e9b3ad19124788262c5aa\nSHA256: 95fa656aadfd3a18efcdb8acc481ffd99ac600cc71b30440d876fc768d5b7270\nSHA512: 3147ce78c1958e3ec502bdc36f20812bb6be8bb1763a5205b7a8d0c1c6761730712339277dcad20c3559f930ca6293b5b07048acf19194d5a89aca8122c54c22\nHomepage: http://launchpad.net/cloud-initramfs-tools\nDescription: automatically resize the root partition on first boot\nTask: ubuntu-desktop-raspi\nDescription-md5: 2a0d4bed7bada9873cf69d658abe0c23"
+}

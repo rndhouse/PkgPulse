@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-clap-complete-3-dev@3.1.1-1+b1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "c1f4e73d4e10b2428f4a3c06582b46f4323dab844546839ae21853b66a737ba3",
+  "raw_entry": "Package: librust-clap-complete-3-dev\nSource: rust-clap-complete-3 (3.1.1-1)\nVersion: 3.1.1-1+b1\nInstalled-Size: 109\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: librust-clap-complete-3.1.1-dev\nProvides: librust-clap-complete+default-dev (= 3.1.1-1+b1), librust-clap-complete-3+default-dev (= 3.1.1-1+b1), librust-clap-complete-3.1+default-dev (= 3.1.1-1+b1), librust-clap-complete-3.1-dev (= 3.1.1-1+b1), librust-clap-complete-3.1.1+default-dev (= 3.1.1-1+b1), librust-clap-complete-3.1.1-dev (= 3.1.1-1+b1), librust-clap-complete-dev (= 3.1.1-1+b1)\nDepends: librust-clap-3+std-dev (>= 3.1.0-~~)\nBreaks: librust-clap-complete-3.1.1-dev\nDescription: Generate shell completion scripts for your clap::Command - Rust source code\nMulti-Arch: same\nDescription-md5: 3405b2570b7d62cf4c0ddf71dadd94d7\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-clap-complete-3/librust-clap-complete-3-dev_3.1.1-1+b1_amd64.deb\nSize: 20888\nMD5sum: ed3b22d4f77f75fe3ebdc91b2ff0b4a6\nSHA256: c1f4e73d4e10b2428f4a3c06582b46f4323dab844546839ae21853b66a737ba3"
+}

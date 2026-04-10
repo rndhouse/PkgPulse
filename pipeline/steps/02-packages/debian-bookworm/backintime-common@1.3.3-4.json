@@ -1,0 +1,8 @@
+{
+  "package_id": "backintime-common@1.3.3-4",
+  "homepage": "https://github.com/bit-team/backintime",
+  "maintainer": "Jonathan Wiltshire <jmw@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4366d8f2b6c3551a37b22d73b126228c7b509ca947058c37e94d765488a61340",
+  "raw_entry": "Package: backintime-common\nSource: backintime\nVersion: 1.3.3-4\nInstalled-Size: 1430\nMaintainer: Jonathan Wiltshire <jmw@debian.org>\nArchitecture: all\nDepends: cron | cron-daemon, openssh-client, python3-dbus, python3-keyring, python3-packaging, rsync, python3:any\nRecommends: backintime-qt\nSuggests: encfs, powermgmt-base, sshfs\nDescription: simple backup/snapshot system (common files)\nHomepage: https://github.com/bit-team/backintime\nDescription-md5: 7cfb593d59017befc88a268993b317fa\nTag: role::app-data\nSection: utils\nPriority: optional\nFilename: pool/main/b/backintime/backintime-common_1.3.3-4_all.deb\nSize: 279212\nMD5sum: 837ff8e5a50a5d299e73305e4d786920\nSHA256: 4366d8f2b6c3551a37b22d73b126228c7b509ca947058c37e94d765488a61340"
+}

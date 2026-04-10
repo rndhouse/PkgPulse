@@ -1,0 +1,8 @@
+{
+  "package_id": "cyrus-imapd@3.6.1-4+deb12u4",
+  "homepage": "https://www.cyrusimap.org/",
+  "maintainer": "Debian Cyrus Team <team+cyrus@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "83a3bb66081e0a19541c2fd69d440bedf3774feca34e6a5900d76975920caa4a",
+  "raw_entry": "Package: cyrus-imapd\nVersion: 3.6.1-4+deb12u4\nInstalled-Size: 494\nMaintainer: Debian Cyrus Team <team+cyrus@tracker.debian.org>\nArchitecture: amd64\nReplaces: cyrus-common (<< 3.2.3~)\nProvides: imap-server\nDepends: cyrus-common (= 3.6.1-4+deb12u4), libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libsasl2-2 (>= 2.1.28+dfsg), libssl3 (>= 3.0.0), libwrap0 (>= 7.6-4~), zlib1g (>= 1:1.1.4)\nRecommends: rsync\nConflicts: imap-server\nBreaks: cyrus-common (<< 3.2.3~)\nDescription: Cyrus mail system - IMAP support\nHomepage: https://www.cyrusimap.org/\nDescription-md5: 2013b72b2b05fdd34a3b3dd1c1ba084e\nTag: mail::imap, mail::transport-agent, network::server, protocol::imap,\n role::metapackage, role::program, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/c/cyrus-imapd/cyrus-imapd_3.6.1-4+deb12u4_amd64.deb\nSize: 209672\nMD5sum: 7bde2bd312303fc62b446d85c30f903e\nSHA256: 83a3bb66081e0a19541c2fd69d440bedf3774feca34e6a5900d76975920caa4a"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "crossbuild-essential-s390x@12.9",
+  "homepage": null,
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d56431cf0df6bab93bde751155d7eca5f4bbb6e2232a180ef2455ac9b2db99f0",
+  "raw_entry": "Package: crossbuild-essential-s390x\nSource: build-essential\nVersion: 12.9\nInstalled-Size: 15\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: all\nDepends: gcc-s390x-linux-gnu (>= 4:10.2) | gcc:s390x, g++-s390x-linux-gnu (>= 4:10.2) | g++:s390x, dpkg-cross\nDescription: Informational list of cross-build-essential packages\nDescription-md5: 9b2629bcd07961cfcb27934f1371078a\nSection: devel\nPriority: optional\nFilename: pool/main/b/build-essential/crossbuild-essential-s390x_12.9_all.deb\nSize: 6704\nMD5sum: efaac738384e312140a62a00dc4cafa1\nSHA256: d56431cf0df6bab93bde751155d7eca5f4bbb6e2232a180ef2455ac9b2db99f0"
+}

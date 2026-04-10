@@ -1,0 +1,8 @@
+{
+  "package_id": "cups@2.4.2-3+deb12u9",
+  "homepage": "https://github.com/OpenPrinting/cups/",
+  "maintainer": "Debian Printing Team <debian-printing@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0725e135cda28560cfe316abe62d219c880b9fe473668e40666e08c5b1d3ec61",
+  "raw_entry": "Package: cups\nVersion: 2.4.2-3+deb12u9\nInstalled-Size: 1062\nMaintainer: Debian Printing Team <debian-printing@lists.debian.org>\nArchitecture: amd64\nDepends: cups-client (>= 2.4.2-3+deb12u9), cups-common (>= 2.4.2-3+deb12u9), cups-core-drivers (>= 2.4.2-3+deb12u9), cups-daemon (>= 2.4.2-3+deb12u9), cups-filters, cups-ppdc, cups-server-common (>= 2.4.2-3+deb12u9), debconf (>= 0.5) | debconf-2.0, ghostscript, libcups2 (= 2.4.2-3+deb12u9), poppler-utils, procps, libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.36), libgcc-s1 (>= 3.0), libstdc++6 (>= 5), libusb-1.0-0 (>= 2:1.0.16)\nRecommends: avahi-daemon, colord\nSuggests: cups-bsd, cups-pdf, foomatic-db-compressed-ppds | foomatic-db, smbclient, udev\nDescription: Common UNIX Printing System(tm) - PPD/driver support, web interface\nMulti-Arch: foreign\nHomepage: https://github.com/OpenPrinting/cups/\nDescription-md5: 757338adad655b8f7da62fcd23ed6453\nTag: hardware::printer, implemented-in::c, interface::web, network::server,\n protocol::lpr, protocol::ssl, role::program, use::printing\nSection: net\nPriority: optional\nFilename: pool/main/c/cups/cups_2.4.2-3+deb12u9_amd64.deb\nSize: 290880\nMD5sum: 5909afe96f0e0742737efe0a03606fb7\nSHA256: 0725e135cda28560cfe316abe62d219c880b9fe473668e40666e08c5b1d3ec61"
+}

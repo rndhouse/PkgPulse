@@ -1,0 +1,8 @@
+{
+  "package_id": "pdns-backend-sqlite3@4.7.3-2",
+  "homepage": "https://www.powerdns.com/",
+  "maintainer": "pdns packagers <pdns@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "75ecd8d934351e9b0bd6846ddc13d1b3a18f1e78ff15b9051ef975083c1445ca",
+  "raw_entry": "Package: pdns-backend-sqlite3\nSource: pdns\nVersion: 4.7.3-2\nInstalled-Size: 152\nMaintainer: pdns packagers <pdns@packages.debian.org>\nArchitecture: amd64\nProvides: pdns-backend\nDepends: pdns-server (= 4.7.3-2), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)\nDescription: sqlite 3 backend for PowerDNS\nHomepage: https://www.powerdns.com/\nDescription-md5: 06163408d209318afb0bd43ef103bd2f\nTag: role::shared-lib\nSection: net\nPriority: optional\nFilename: pool/main/p/pdns/pdns-backend-sqlite3_4.7.3-2_amd64.deb\nSize: 32420\nMD5sum: b1061cb72c477da2477cdf3a415339ce\nSHA256: 75ecd8d934351e9b0bd6846ddc13d1b3a18f1e78ff15b9051ef975083c1445ca"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libcap2-bin@1:2.66-4+deb12u2+b2",
+  "homepage": "https://sites.google.com/site/fullycapable/",
+  "maintainer": "Christian Kastner <ckk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f77206f23ac568ff707f191b19ecbb17cfd73c1051275b7dfca387bffc1ea82c",
+  "raw_entry": "Package: libcap2-bin\nSource: libcap2 (1:2.66-4+deb12u2)\nVersion: 1:2.66-4+deb12u2+b2\nInstalled-Size: 133\nMaintainer: Christian Kastner <ckk@debian.org>\nArchitecture: amd64\nReplaces: libcap-bin\nDepends: libc6 (>= 2.34), libcap2 (>= 1:2.63)\nRecommends: libpam-cap\nBreaks: libcap-bin\nDescription: POSIX 1003.1e capabilities (utilities)\nMulti-Arch: foreign\nHomepage: https://sites.google.com/site/fullycapable/\nDescription-md5: f223f06c6e812dc45d4b21cbd8163d36\nTag: admin::configuring, admin::filesystem, implemented-in::c,\n interface::commandline, role::program, scope::utility,\n use::configuring, works-with::file\nSection: utils\nPriority: optional\nFilename: pool/main/libc/libcap2/libcap2-bin_2.66-4+deb12u2+b2_amd64.deb\nSize: 35192\nMD5sum: e4df3b0851442614397ad416f97a4b57\nSHA256: f77206f23ac568ff707f191b19ecbb17cfd73c1051275b7dfca387bffc1ea82c"
+}

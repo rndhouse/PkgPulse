@@ -1,0 +1,8 @@
+{
+  "package_id": "gconf-gsettings-backend@3.2.6-8",
+  "homepage": "https://gitlab.gnome.org/Archive/gconf",
+  "maintainer": "Adrian Bunk <bunk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8fe44669fdf034297fff80c4a696a452e67388eeea2107500b72d67f2d7e1743",
+  "raw_entry": "Package: gconf-gsettings-backend\nSource: gconf\nVersion: 3.2.6-8\nInstalled-Size: 382\nMaintainer: Adrian Bunk <bunk@debian.org>\nArchitecture: amd64\nReplaces: libgconf2-4 (<< 3.2)\nProvides: gsettings-backend\nDepends: gconf-service, libc6 (>= 2.4), libgconf-2-4 (= 3.2.6-8), libglib2.0-0 (>= 2.37.3)\nBreaks: libgconf2-4 (<< 3.2)\nDescription: GNOME configuration database system - GSettings back-end\nMulti-Arch: same\nHomepage: https://gitlab.gnome.org/Archive/gconf\nDescription-md5: b6c5a5914fe3b79c6716325d95bd1637\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gconf/gconf-gsettings-backend_3.2.6-8_amd64.deb\nSize: 351816\nMD5sum: 5a2a5aac43bf0afe4099ba9e99a1bc1f\nSHA256: 8fe44669fdf034297fff80c4a696a452e67388eeea2107500b72d67f2d7e1743"
+}

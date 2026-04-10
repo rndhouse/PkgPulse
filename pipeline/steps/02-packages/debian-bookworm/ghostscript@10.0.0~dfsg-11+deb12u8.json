@@ -1,0 +1,8 @@
+{
+  "package_id": "ghostscript@10.0.0~dfsg-11+deb12u8",
+  "homepage": "https://www.ghostscript.com/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3e4bef3fb7d5e816f831b7ed6122da5533c3eb00eeb2d54fe49317cd1afd91f2",
+  "raw_entry": "Package: ghostscript\nVersion: 10.0.0~dfsg-11+deb12u8\nInstalled-Size: 196\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nProvides: postscript-viewer\nDepends: libgs10 (= 10.0.0~dfsg-11+deb12u8), libc6 (>= 2.34)\nDescription: interpreter for the PostScript language and for PDF\nMulti-Arch: foreign\nHomepage: https://www.ghostscript.com/\nDescription-md5: edd5fd86eebe72742e607f32760610a4\nTag: admin::hardware, hardware::printer, implemented-in::c,\n interface::commandline, role::program, scope::utility, use::driver,\n use::printing, works-with-format::pdf, works-with-format::postscript,\n works-with::dtp, works-with::font, works-with::image,\n works-with::image:raster, works-with::image:vector, works-with::text\nSection: text\nPriority: optional\nFilename: pool/main/g/ghostscript/ghostscript_10.0.0~dfsg-11+deb12u8_amd64.deb\nSize: 57772\nMD5sum: 790416f40927ef1699e287b86810c796\nSHA256: 3e4bef3fb7d5e816f831b7ed6122da5533c3eb00eeb2d54fe49317cd1afd91f2"
+}

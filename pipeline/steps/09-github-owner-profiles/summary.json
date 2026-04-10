@@ -1,0 +1,325 @@
+{
+  "analyzed_input_dir": "pipeline/steps/08-llm-responsive-stewards",
+  "output_dir": "pipeline/steps/09-github-owner-profiles",
+  "owner_limit": 50,
+  "total_candidate_owners": 56,
+  "total_candidate_package_records": 1897,
+  "selected_owners": 50,
+  "selected_package_records": 1807,
+  "inspected_owners": 49,
+  "skipped_owners": 50,
+  "missing_owners": 1,
+  "error_owners": 0,
+  "user_owners": 37,
+  "organization_owners": 12,
+  "unknown_type_owners": 0,
+  "owners_with_public_email": 26,
+  "owners_with_website": 39,
+  "owners_with_company": 17,
+  "owners_with_location": 30,
+  "owners_with_twitter_username": 14,
+  "owners_with_any_contact_surface": 46,
+  "written_records": 0,
+  "top_selected_owners": [
+    {
+      "requested_owner": "sindresorhus",
+      "package_count": 145,
+      "canonical_repo_count": 145,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "libyal",
+      "package_count": 117,
+      "canonical_repo_count": 31,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "ekmett",
+      "package_count": 111,
+      "canonical_repo_count": 37,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "vincenthz",
+      "package_count": 94,
+      "canonical_repo_count": 23,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "jonschlinkert",
+      "package_count": 81,
+      "canonical_repo_count": 81,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "snoyberg",
+      "package_count": 75,
+      "canonical_repo_count": 14,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "haskell-gi",
+      "package_count": 60,
+      "canonical_repo_count": 1,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "burntsushi",
+      "package_count": 59,
+      "canonical_repo_count": 22,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "haskell",
+      "package_count": 47,
+      "canonical_repo_count": 14,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "substack",
+      "package_count": 44,
+      "canonical_repo_count": 44,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "jgm",
+      "package_count": 41,
+      "canonical_repo_count": 11,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "linux-rdma",
+      "package_count": 40,
+      "canonical_repo_count": 5,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "isaacs",
+      "package_count": 39,
+      "canonical_repo_count": 37,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "alexcrichton",
+      "package_count": 36,
+      "canonical_repo_count": 17,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "ndmitchell",
+      "package_count": 34,
+      "canonical_repo_count": 10,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "uim",
+      "package_count": 34,
+      "canonical_repo_count": 3,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "yi-editor",
+      "package_count": 34,
+      "canonical_repo_count": 3,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "bos",
+      "package_count": 33,
+      "canonical_repo_count": 11,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "phadej",
+      "package_count": 33,
+      "canonical_repo_count": 11,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "pothosware",
+      "package_count": 32,
+      "canonical_repo_count": 10,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "starlink",
+      "package_count": 32,
+      "canonical_repo_count": 1,
+      "source_batch_id": "batch-0001"
+    },
+    {
+      "requested_owner": "codehaus-plexus",
+      "package_count": 27,
+      "canonical_repo_count": 18,
+      "source_batch_id": "batch-0002"
+    },
+    {
+      "requested_owner": "haskellari",
+      "package_count": 27,
+      "canonical_repo_count": 8,
+      "source_batch_id": "batch-0002"
+    },
+    {
+      "requested_owner": "sol",
+      "package_count": 27,
+      "canonical_repo_count": 8,
+      "source_batch_id": "batch-0002"
+    },
+    {
+      "requested_owner": "keplerproject",
+      "package_count": 26,
+      "canonical_repo_count": 11,
+      "source_batch_id": "batch-0002"
+    },
+    {
+      "requested_owner": "hvr",
+      "package_count": 24,
+      "canonical_repo_count": 8,
+      "source_batch_id": "batch-0002"
+    },
+    {
+      "requested_owner": "sebastianbergmann",
+      "package_count": 23,
+      "canonical_repo_count": 23,
+      "source_batch_id": "batch-0002"
+    },
+    {
+      "requested_owner": "glguy",
+      "package_count": 22,
+      "canonical_repo_count": 6,
+      "source_batch_id": "batch-0002"
+    },
+    {
+      "requested_owner": "mike-fabian",
+      "package_count": 22,
+      "canonical_repo_count": 2,
+      "source_batch_id": "batch-0002"
+    },
+    {
+      "requested_owner": "taku910",
+      "package_count": 22,
+      "canonical_repo_count": 2,
+      "source_batch_id": "batch-0002"
+    },
+    {
+      "requested_owner": "dkogan",
+      "package_count": 21,
+      "canonical_repo_count": 9,
+      "source_batch_id": "batch-0002"
+    },
+    {
+      "requested_owner": "basvandijk",
+      "package_count": 21,
+      "canonical_repo_count": 7,
+      "source_batch_id": "batch-0002"
+    },
+    {
+      "requested_owner": "nikita-volkov",
+      "package_count": 21,
+      "canonical_repo_count": 7,
+      "source_batch_id": "batch-0002"
+    },
+    {
+      "requested_owner": "hughsie",
+      "package_count": 21,
+      "canonical_repo_count": 3,
+      "source_batch_id": "batch-0002"
+    },
+    {
+      "requested_owner": "uweschmidt",
+      "package_count": 21,
+      "canonical_repo_count": 1,
+      "source_batch_id": "batch-0002"
+    },
+    {
+      "requested_owner": "jaraco",
+      "package_count": 20,
+      "canonical_repo_count": 12,
+      "source_batch_id": "batch-0002"
+    },
+    {
+      "requested_owner": "mitchellh",
+      "package_count": 19,
+      "canonical_repo_count": 19,
+      "source_batch_id": "batch-0002"
+    },
+    {
+      "requested_owner": "garrigue",
+      "package_count": 19,
+      "canonical_repo_count": 3,
+      "source_batch_id": "batch-0002"
+    },
+    {
+      "requested_owner": "alecthomas",
+      "package_count": 18,
+      "canonical_repo_count": 14,
+      "source_batch_id": "batch-0002"
+    },
+    {
+      "requested_owner": "brentp",
+      "package_count": 18,
+      "canonical_repo_count": 14,
+      "source_batch_id": "batch-0002"
+    },
+    {
+      "requested_owner": "khibino",
+      "package_count": 18,
+      "canonical_repo_count": 3,
+      "source_batch_id": "batch-0003"
+    },
+    {
+      "requested_owner": "flame",
+      "package_count": 18,
+      "canonical_repo_count": 2,
+      "source_batch_id": "batch-0003"
+    },
+    {
+      "requested_owner": "norfairking",
+      "package_count": 18,
+      "canonical_repo_count": 1,
+      "source_batch_id": "batch-0003"
+    },
+    {
+      "requested_owner": "mrkkrp",
+      "package_count": 17,
+      "canonical_repo_count": 9,
+      "source_batch_id": "batch-0003"
+    },
+    {
+      "requested_owner": "babelouest",
+      "package_count": 17,
+      "canonical_repo_count": 7,
+      "source_batch_id": "batch-0003"
+    },
+    {
+      "requested_owner": "mattn",
+      "package_count": 16,
+      "canonical_repo_count": 16,
+      "source_batch_id": "batch-0003"
+    },
+    {
+      "requested_owner": "ekg",
+      "package_count": 16,
+      "canonical_repo_count": 9,
+      "source_batch_id": "batch-0003"
+    },
+    {
+      "requested_owner": "ltworf",
+      "package_count": 16,
+      "canonical_repo_count": 7,
+      "source_batch_id": "batch-0003"
+    },
+    {
+      "requested_owner": "little-dude",
+      "package_count": 16,
+      "canonical_repo_count": 1,
+      "source_batch_id": "batch-0003"
+    },
+    {
+      "requested_owner": "emersion",
+      "package_count": 15,
+      "canonical_repo_count": 14,
+      "source_batch_id": "batch-0003"
+    }
+  ]
+}

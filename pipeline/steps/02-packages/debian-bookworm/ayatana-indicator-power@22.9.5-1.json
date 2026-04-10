@@ -1,0 +1,8 @@
+{
+  "package_id": "ayatana-indicator-power@22.9.5-1",
+  "homepage": "https://github.com/AyatanaIndicators/ayatana-indicator-power",
+  "maintainer": "Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e5d803ed4826df91553220c865441669ecfd579f64d87f42400b07b67bbb7840",
+  "raw_entry": "Package: ayatana-indicator-power\nVersion: 22.9.5-1\nInstalled-Size: 760\nMaintainer: Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: indicator-power\nDepends: libayatana-common0 (>= 0.9.5), libc6 (>= 2.34), libglib2.0-0 (>= 2.39.4), libnotify4 (>= 0.7.0), dconf-gsettings-backend | gsettings-backend, init-system-helpers (>= 1.52), ayatana-indicator-common (>= 0.8.0), upower | repowerd\nRecommends: mate-indicator-applet | xfce4-indicator-plugin | lomiri, zenity\nSuggests: lomiri-system-compositor, mate-control-center | xfce4-settings | unity-control-center | gnome-control-center | lomiri-system-settings, mate-power-manager | xfce4-power-manager | switchboard-plug-power | gnome-power-statistics | lomiri-system-settings\nBreaks: indicator-power\nDescription: Ayatana Indicator showing power state\nHomepage: https://github.com/AyatanaIndicators/ayatana-indicator-power\nDescription-md5: 13ec3b44e2e34db44d2c25d21d937658\nSection: gnome\nPriority: optional\nFilename: pool/main/a/ayatana-indicator-power/ayatana-indicator-power_22.9.5-1_amd64.deb\nSize: 91004\nMD5sum: 5081c464fd323f31d98c93728f20ffd9\nSHA256: e5d803ed4826df91553220c865441669ecfd579f64d87f42400b07b67bbb7840"
+}

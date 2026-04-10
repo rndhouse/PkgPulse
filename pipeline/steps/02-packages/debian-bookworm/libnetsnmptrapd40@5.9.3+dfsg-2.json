@@ -1,0 +1,8 @@
+{
+  "package_id": "libnetsnmptrapd40@5.9.3+dfsg-2",
+  "homepage": "https://net-snmp.sourceforge.net/",
+  "maintainer": "Craig Small <csmall@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7ed5f156d4a4001f12a65af5825e808c6f10d6c6986a3ea22b34bbd876deeb1f",
+  "raw_entry": "Package: libnetsnmptrapd40\nSource: net-snmp\nVersion: 5.9.3+dfsg-2\nInstalled-Size: 70\nMaintainer: Craig Small <csmall@debian.org>\nArchitecture: amd64\nReplaces: libsnmp40 (<= 5.9+dfsg-1)\nDepends: libc6 (>= 2.4), libmariadb3 (>= 3.0.0), libsnmp40 (= 5.9.3+dfsg-2), libsnmp-base\nBreaks: libsnmp40 (<= 5.9+dfsg-1)\nDescription: SNMP (Simple Network Management Protocol) trap library\nMulti-Arch: same\nHomepage: https://net-snmp.sourceforge.net/\nDescription-md5: da6a8feb8243410498d5be17f4bc4c36\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/n/net-snmp/libnetsnmptrapd40_5.9.3+dfsg-2_amd64.deb\nSize: 22736\nMD5sum: 9b1b97e9c48eb75615b7055dfb0d9bd7\nSHA256: 7ed5f156d4a4001f12a65af5825e808c6f10d6c6986a3ea22b34bbd876deeb1f"
+}

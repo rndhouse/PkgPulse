@@ -1,0 +1,8 @@
+{
+  "package_id": "samba-dsdb-modules@2:4.15.5~dfsg-0ubuntu5",
+  "homepage": "http://www.samba.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "sha256": "1927925ef74f1605c082c48c7988b0a9b033eae456369c939a824754e0d778b9",
+  "raw_entry": "Package: samba-dsdb-modules\nArchitecture: amd64\nVersion: 2:4.15.5~dfsg-0ubuntu5\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: samba\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1668\nDepends: libgpgme11 (>= 1.2.0), samba-libs (= 2:4.15.5~dfsg-0ubuntu5), libldb2 (<< 2:2.4.3~), libldb2 (>> 2:2.4.2~), libbsd0 (>= 0.0), libc6 (>= 2.33), libcrypt1 (>= 1:4.1.0), libgnutls30 (>= 3.7.0), libtalloc2 (>= 2.3.3~), libtdb1 (>= 1.4.4~), libtevent0 (>= 0.11.0~), libwbclient0 (= 2:4.15.5~dfsg-0ubuntu5)\nEnhances: libldb2\nFilename: pool/main/s/samba/samba-dsdb-modules_4.15.5~dfsg-0ubuntu5_amd64.deb\nSize: 312418\nMD5sum: 95dce569b942222e4934ed84a07238bd\nSHA1: 8c6f687680e6b37f54a28182c0583aeb485a8b26\nSHA256: 1927925ef74f1605c082c48c7988b0a9b033eae456369c939a824754e0d778b9\nSHA512: 18f0c74a70553e1f466a24e90379b84022ab6e48cec71d35e60ffe49c1fa05ccfb09b966311722569379bdc8dbe7d75cacded0fa73c4ee10604bdae20a3aa621\nHomepage: http://www.samba.org\nDescription: Samba Directory Services Database\nTask: samba-server, kubuntu-desktop, kubuntu-full, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop\nDescription-md5: 1f2a5e5abc85752bd1d957eccf78a94e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "netfilter-persistent@1.0.20",
+  "homepage": null,
+  "maintainer": "gustavo panizzo <gfa@zumbi.com.ar>",
+  "original_maintainer": null,
+  "sha256": "aa1aacb8f07dcda337a05389d0582623d17ee01244fedc550c3452711cb10660",
+  "raw_entry": "Package: netfilter-persistent\nSource: iptables-persistent\nVersion: 1.0.20\nInstalled-Size: 40\nMaintainer: gustavo panizzo <gfa@zumbi.com.ar>\nArchitecture: all\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: iptables-persistent\nDescription: boot-time loader for netfilter configuration\nDescription-md5: 95597849653e54a48f09ea05bea0633e\nTag: implemented-in::shell, interface::commandline, network::configuration,\n network::firewall, protocol::ip, protocol::ipv6, role::program,\n scope::utility, use::configuring\nSection: admin\nPriority: optional\nFilename: pool/main/i/iptables-persistent/netfilter-persistent_1.0.20_all.deb\nSize: 7384\nMD5sum: 10e88ffcec75a71b02207f02728462b9\nSHA256: aa1aacb8f07dcda337a05389d0582623d17ee01244fedc550c3452711cb10660"
+}

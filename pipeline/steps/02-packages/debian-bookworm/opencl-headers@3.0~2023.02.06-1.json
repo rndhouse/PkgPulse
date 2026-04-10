@@ -1,0 +1,8 @@
+{
+  "package_id": "opencl-headers@3.0~2023.02.06-1",
+  "homepage": "https://www.khronos.org/registry/cl/",
+  "maintainer": "Debian OpenCL Maintainers <pkg-opencl-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f7249c08d7b963005ce0ee18754e9b23b10835d5d564be2be087e1803a463ed7",
+  "raw_entry": "Package: opencl-headers\nSource: khronos-opencl-headers\nVersion: 3.0~2023.02.06-1\nInstalled-Size: 10\nMaintainer: Debian OpenCL Maintainers <pkg-opencl-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: opencl-c-headers (= 3.0~2023.02.06-1), opencl-clhpp-headers (>= 2.0.10)\nDescription: OpenCL (Open Computing Language) header files\nMulti-Arch: foreign\nHomepage: https://www.khronos.org/registry/cl/\nDescription-md5: 6d11af62fe085fbe0f444907729774d5\nTag: devel::TODO, devel::lang:c, devel::library, implemented-in::c,\n role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/k/khronos-opencl-headers/opencl-headers_3.0~2023.02.06-1_all.deb\nSize: 2984\nMD5sum: 85893c2a7ddb5715cf4d947aad23dc3b\nSHA256: f7249c08d7b963005ce0ee18754e9b23b10835d5d564be2be087e1803a463ed7"
+}

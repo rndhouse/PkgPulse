@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-5.15.0-1002-oracle@5.15.0-1002.4",
+  "homepage": null,
+  "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "699ee744a99e47f7fa6f8494aacc555e95dfd5543098b0a491382237f5952432",
+  "raw_entry": "Package: linux-image-5.15.0-1002-oracle\nArchitecture: amd64\nVersion: 5.15.0-1002.4\nBuilt-Using: linux-oracle (= 5.15.0-1002.4)\nPriority: optional\nSection: kernel\nSource: linux-signed-oracle\nOrigin: Ubuntu\nMaintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 10834\nProvides: aufs-dkms, fuse-module, ivtv-modules, kvm-api-4, linux-image, redhat-cluster-modules, spl-dkms, spl-modules, virtualbox-guest-modules, zfs-dkms, zfs-modules\nDepends: kmod, linux-base (>= 4.5ubuntu1~16.04.1), linux-modules-5.15.0-1002-oracle\nRecommends: grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo, initramfs-tools | linux-initramfs-tool\nSuggests: fdutils, linux-oracle-doc-5.15.0 | linux-oracle-source-5.15.0, linux-oracle-tools, linux-headers-5.15.0-1002-oracle\nConflicts: linux-image-unsigned-5.15.0-1002-oracle\nFilename: pool/main/l/linux-signed-oracle/linux-image-5.15.0-1002-oracle_5.15.0-1002.4_amd64.deb\nSize: 10902320\nMD5sum: 3a61a4cf5147dc4f8124e1480a358b9c\nSHA1: 04d7cf964dba20b662f90524314b3a44637f3484\nSHA256: 699ee744a99e47f7fa6f8494aacc555e95dfd5543098b0a491382237f5952432\nSHA512: 7371e9da232c55a1f57dfff6a206c5e8a6ed89a2521c558c0e54537b29c03a1bf5e6f9b3bad49e5656640fd388945354837e8ef4477b4c8ab2783c34f7e077ec\nDescription: Signed kernel image oracle\nDescription-md5: dac56b784e93dabcafaf01236fed222d"
+}

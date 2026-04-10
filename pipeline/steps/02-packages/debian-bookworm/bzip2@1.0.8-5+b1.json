@@ -1,0 +1,8 @@
+{
+  "package_id": "bzip2@1.0.8-5+b1",
+  "homepage": "https://sourceware.org/bzip2/",
+  "maintainer": "Anibal Monsalve Salazar <anibal@debian.org>",
+  "original_maintainer": null,
+  "sha256": "438871b3f5c5c7a357a9840951dab9dab8db7eb1ff760a563226fafa111b99e5",
+  "raw_entry": "Package: bzip2\nSource: bzip2 (1.0.8-5)\nVersion: 1.0.8-5+b1\nInstalled-Size: 121\nMaintainer: Anibal Monsalve Salazar <anibal@debian.org>\nArchitecture: amd64\nReplaces: libbz2 (<< 0.9.5d-3)\nDepends: libbz2-1.0 (= 1.0.8-5+b1), libc6 (>= 2.34)\nSuggests: bzip2-doc\nDescription: high-quality block-sorting file compressor - utilities\nMulti-Arch: foreign\nHomepage: https://sourceware.org/bzip2/\nDescription-md5: 1e71313ce794d3de1e3bc63ac58885b5\nTag: implemented-in::c, interface::commandline, role::program,\n scope::utility, use::compressing, works-with-format::TODO,\n works-with::archive, works-with::file\nSection: utils\nPriority: standard\nFilename: pool/main/b/bzip2/bzip2_1.0.8-5+b1_amd64.deb\nSize: 49804\nMD5sum: 0a6d457ccb2d12b5b56ef3330c7bdb63\nSHA256: 438871b3f5c5c7a357a9840951dab9dab8db7eb1ff760a563226fafa111b99e5"
+}

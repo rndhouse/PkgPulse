@@ -1,0 +1,8 @@
+{
+  "package_id": "grub-efi-ia32-bin@2.06-2ubuntu7",
+  "homepage": "https://www.gnu.org/software/grub/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "GRUB Maintainers <pkg-grub-devel@alioth-lists.debian.net>",
+  "sha256": "729594aa69bccb8510b0a1171803fdbfc432796f17f44c2ed9b8b75543945554",
+  "raw_entry": "Package: grub-efi-ia32-bin\nArchitecture: amd64\nVersion: 2.06-2ubuntu7\nMulti-Arch: foreign\nPriority: extra\nSection: admin\nSource: grub2\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: GRUB Maintainers <pkg-grub-devel@alioth-lists.debian.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 5422\nDepends: grub-common (= 2.06-2ubuntu7)\nRecommends: efibootmgr\nReplaces: grub-common (<= 1.97~beta2-1), grub-efi, grub-efi-ia32 (<< 1.99-1), grub2 (<< 2.06-2ubuntu7)\nFilename: pool/main/g/grub2/grub-efi-ia32-bin_2.06-2ubuntu7_amd64.deb\nSize: 754140\nMD5sum: 524e955b109f5b5b055e30c6292d4b15\nSHA1: f20aa384198d91136175840663bbeb5ef39c56e8\nSHA256: 729594aa69bccb8510b0a1171803fdbfc432796f17f44c2ed9b8b75543945554\nSHA512: ec0959fc0bebe71253b3ee7e6faf846a6426b8a64c9a15ce3f2b28156f9adef42b8e2026cda146a19073448db61d8acf4c72f5a0c6757248b00b951d3ab67c32\nHomepage: https://www.gnu.org/software/grub/\nDescription: GRand Unified Bootloader, version 2 (EFI-IA32 modules)\nEfi-Vendor: ubuntu\nDescription-md5: 72eca32dad838f96ef1c12b3d764e537"
+}

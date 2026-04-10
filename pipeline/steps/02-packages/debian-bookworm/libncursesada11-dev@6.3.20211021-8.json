@@ -1,0 +1,8 @@
+{
+  "package_id": "libncursesada11-dev@6.3.20211021-8",
+  "homepage": "https://invisible-island.net/adacurses/",
+  "maintainer": "Nicolas Boulenguez <nicolas@debian.org>",
+  "original_maintainer": null,
+  "sha256": "df5efb3bc4cde801a02f79872fff887caec2c2a1f56649754b162fd426593e2f",
+  "raw_entry": "Package: libncursesada11-dev\nSource: libncursesada\nVersion: 6.3.20211021-8\nInstalled-Size: 4435\nMaintainer: Nicolas Boulenguez <nicolas@debian.org>\nArchitecture: amd64\nReplaces: libncursesada10-dev, libncursesada6.2.20180127-dev, libncursesada7-dev, libncursesada8-dev, libncursesada9-dev\nDepends: gnat (<< 13), gnat (>= 12), libncursesada6.2.3 (= 6.3.20211021-8), libncurses-dev\nSuggests: libncursesada-doc\nBreaks: libncursesada10-dev, libncursesada6.2.20180127-dev, libncursesada7-dev, libncursesada8-dev, libncursesada9-dev\nDescription: Ada binding to the ncurses text interface library: development\nHomepage: https://invisible-island.net/adacurses/\nDescription-md5: b7b81e20d8d590811609a370bf137b06\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libn/libncursesada/libncursesada11-dev_6.3.20211021-8_amd64.deb\nSize: 564020\nMD5sum: 7338d484151af9dadc2d6d4d1abb5c2f\nSHA256: df5efb3bc4cde801a02f79872fff887caec2c2a1f56649754b162fd426593e2f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "checksecurity@2.0.16+nmu3",
+  "homepage": null,
+  "maintainer": "Javier Fernández-Sanguino Peña <jfs@computer.org>",
+  "original_maintainer": null,
+  "sha256": "8ce708dc0f1d0d026f6d707a1e9d3a3a9014d42d8fea0bbf26a499b3781f6da5",
+  "raw_entry": "Package: checksecurity\nVersion: 2.0.16+nmu3\nInstalled-Size: 83\nMaintainer: Javier Fernández-Sanguino Peña <jfs@computer.org>\nArchitecture: all\nReplaces: cron\nDepends: cron (>= 3.0pl1-74) | anacron | fcron, debconf (>= 0.5) | debconf-2.0, perl (>= 5.8.0), util-linux (>= 2.15~rc1-1)\nRecommends: tiger, logcheck, tripwire | integrit | aide | samhain | fcheck, debsecan\nSuggests: apt-watch | cron-apt, lockfile-progs\nConflicts: lockfile-progs (<< 0.1.7)\nDescription: basic system security checks\nDescription-md5: 81ea96b9f33049c4587fcadd8e3ec385\nTag: implemented-in::perl, interface::commandline, role::program,\n scope::utility, security::ids, use::scanning\nSection: admin\nPriority: optional\nFilename: pool/main/c/checksecurity/checksecurity_2.0.16+nmu3_all.deb\nSize: 26668\nMD5sum: 619c9150ac48a0a8393e7ae10e541d51\nSHA256: 8ce708dc0f1d0d026f6d707a1e9d3a3a9014d42d8fea0bbf26a499b3781f6da5"
+}

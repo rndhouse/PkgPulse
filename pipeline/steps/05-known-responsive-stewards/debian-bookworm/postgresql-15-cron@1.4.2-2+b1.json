@@ -1,0 +1,14 @@
+{
+  "package_id": "postgresql-15-cron@1.4.2-2+b1",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/citusdata/pg_cron",
+  "normalized_github_url": "https://github.com/citusdata/pg_cron",
+  "canonical_repo_url": "https://github.com/citusdata/pg_cron",
+  "canonical_repo_slug": "citusdata/pg_cron",
+  "requested_owner": "citusdata",
+  "url_kind": "repo",
+  "analysis_lane": "needs_github_resolution",
+  "reason_codes": [
+    "requested_repo_owner_not_in_known_responsive_steward_registry"
+  ]
+}

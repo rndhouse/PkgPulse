@@ -1,0 +1,8 @@
+{
+  "package_id": "science-psychophysics@1.14.5",
+  "homepage": "https://wiki.debian.org/DebianScience/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8bea1f4dc0712df8d32f6ec1c2aaa5b37c09108379ea3922ca7b4d28540f35c7",
+  "raw_entry": "Package: science-psychophysics\nSource: debian-science\nVersion: 1.14.5\nInstalled-Size: 31\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: science-config (= 1.14.5), science-tasks (= 1.14.5)\nRecommends: octave-psychtoolbox-3\nSuggests: psychopy, science-neuroscience-cognitive, visionegg\nDescription: Debian Science packages for Psychophysics\nHomepage: https://wiki.debian.org/DebianScience/\nDescription-md5: ab7c4d338cce5ad11e126d14864c6ffc\nTag: role::metapackage, suite::debian\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-science/science-psychophysics_1.14.5_all.deb\nSize: 10412\nMD5sum: 0d85acbde75bda54cfc2d0479a3ea1c0\nSHA256: 8bea1f4dc0712df8d32f6ec1c2aaa5b37c09108379ea3922ca7b4d28540f35c7"
+}

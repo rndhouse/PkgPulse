@@ -1,0 +1,8 @@
+{
+  "package_id": "gitweb@1:2.39.5-0+deb12u3",
+  "homepage": "https://git-scm.com/",
+  "maintainer": "Jonathan Nieder <jrnieder@gmail.com>",
+  "original_maintainer": null,
+  "sha256": "6e406b7801453d817cb671a37834f56089da10f7877c765d6b34cfee2dceed8b",
+  "raw_entry": "Package: gitweb\nSource: git\nVersion: 1:2.39.5-0+deb12u3\nInstalled-Size: 998\nMaintainer: Jonathan Nieder <jrnieder@gmail.com>\nArchitecture: all\nDepends: git (>> 1:2.39.5), git (<< 1:2.39.5-.), perl, libcgi-pm-perl\nRecommends: apache2 (>= 2.4.6-4~) | lynx | httpd, libhttp-date-perl | libtime-parsedate-perl\nSuggests: httpd-cgi | libcgi-fast-perl, git-doc\nBreaks: apache2.2-common (<< 2.3~)\nDescription: fast, scalable, distributed revision control system (web interface)\nMulti-Arch: foreign\nHomepage: https://git-scm.com/\nDescription-md5: 2140d89702ec1cd621b41c71a95a910a\nTag: devel::rcs, interface::web, role::program, use::browsing\nSection: vcs\nPriority: optional\nFilename: pool/main/g/git/gitweb_2.39.5-0+deb12u3_all.deb\nSize: 984788\nMD5sum: 48b318868511805679ce4f96fa540473\nSHA256: 6e406b7801453d817cb671a37834f56089da10f7877c765d6b34cfee2dceed8b"
+}

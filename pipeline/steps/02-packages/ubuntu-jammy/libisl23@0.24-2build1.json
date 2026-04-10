@@ -1,0 +1,8 @@
+{
+  "package_id": "libisl23@0.24-2build1",
+  "homepage": "http://isl.gforge.inria.fr/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "4cb0faab32c896165cf4ebe3c3ebce3176bf869453636d7fe8be89dccc2ae5af",
+  "raw_entry": "Package: libisl23\nArchitecture: amd64\nVersion: 0.24-2build1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: isl\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2159\nDepends: libc6 (>= 2.14), libgmp10 (>= 2:6.2.1+dfsg)\nBreaks: libisl-dbg (<< 0.19)\nReplaces: libisl-dbg (<< 0.19)\nFilename: pool/main/i/isl/libisl23_0.24-2build1_amd64.deb\nSize: 726854\nMD5sum: 408933ab46ed4888aeaec5db55e45773\nSHA1: ff662b858d933f659464a59444828df8895c098f\nSHA256: 4cb0faab32c896165cf4ebe3c3ebce3176bf869453636d7fe8be89dccc2ae5af\nSHA512: 1303032909a081a76fdaec75b80546c1c5face04bb01c7ea0105ce9cfd57e0c2fc64a623c2d549b8d61ad81046da3ff605bb2e6675c176bad3c9c6dc2648dc17\nHomepage: http://isl.gforge.inria.fr/\nDescription: manipulating sets and relations of integer points bounded by linear constraints\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-desktop-raspi, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: b718cf54a9174f62d55d1d78f6212d22\nBuild-Essential: yes"
+}

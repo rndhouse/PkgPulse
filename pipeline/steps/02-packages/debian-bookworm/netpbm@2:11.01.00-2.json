@@ -1,0 +1,8 @@
+{
+  "package_id": "netpbm@2:11.01.00-2",
+  "homepage": "https://netpbm.sourceforge.net/",
+  "maintainer": "Debian PhotoTools Maintainers <pkg-phototools-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "24f1ac9e424cfa097c38dc1108638762fd2f04f9e1182245382ed15bc3e04438",
+  "raw_entry": "Package: netpbm\nSource: netpbm-free\nVersion: 2:11.01.00-2\nInstalled-Size: 8200\nMaintainer: Debian PhotoTools Maintainers <pkg-phototools-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: pbmwbmp, pnmtopng\nDepends: libnetpbm11 (= 2:11.01.00-2), libc6 (>= 2.34), libjpeg62-turbo (>= 1.3.1), libpng16-16 (>= 1.6.2-1), libtiff6 (>= 4.0.3), libx11-6, libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)\nRecommends: ghostscript\nDescription: Graphics conversion tools between image formats\nMulti-Arch: foreign\nHomepage: https://netpbm.sourceforge.net/\nDescription-md5: 4d025b52e6499467b1af0bf4e4a44e07\nTag: implemented-in::c, implemented-in::shell, interface::commandline,\n role::program, scope::utility, use::converting,\n works-with-format::TODO, works-with-format::jpg,\n works-with-format::png, works-with-format::postscript,\n works-with::image, works-with::image:raster, works-with::text\nSection: graphics\nPriority: optional\nFilename: pool/main/n/netpbm-free/netpbm_11.01.00-2_amd64.deb\nSize: 2015280\nMD5sum: 9ba1192183eaeabdf64b7e9d59a53951\nSHA256: 24f1ac9e424cfa097c38dc1108638762fd2f04f9e1182245382ed15bc3e04438"
+}

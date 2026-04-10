@@ -1,0 +1,8 @@
+{
+  "package_id": "binutils-i686-kfreebsd-gnu@2.38-3ubuntu1",
+  "homepage": "https://www.gnu.org/software/binutils/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Matthias Klose <doko@debian.org>",
+  "sha256": "8eecbab6787572c933b81750b72944b273e8398ba4c3d676bf71fa97aa3cbe9a",
+  "raw_entry": "Package: binutils-i686-kfreebsd-gnu\nArchitecture: amd64\nVersion: 2.38-3ubuntu1\nMulti-Arch: allowed\nPriority: optional\nSection: devel\nSource: binutils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Matthias Klose <doko@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 14778\nProvides: binutils-i586-kfreebsd-gnu\nDepends: binutils-common (= 2.38-3ubuntu1), libc6 (>= 2.34), libgcc-s1 (>= 4.2), zlib1g (>= 1:1.1.4)\nSuggests: binutils-doc (= 2.38-3ubuntu1)\nBreaks: binutils (<< 2.29-6)\nReplaces: binutils (<< 2.29-6)\nFilename: pool/main/b/binutils/binutils-i686-kfreebsd-gnu_2.38-3ubuntu1_amd64.deb\nSize: 2779782\nMD5sum: 670225137778fc3fd36f1c730bb4a6bd\nSHA1: 9213217ea49a5242ba144d4c4bd0b4394b781b77\nSHA256: 8eecbab6787572c933b81750b72944b273e8398ba4c3d676bf71fa97aa3cbe9a\nSHA512: b19229f92fb23cf209fa26875d07aea9c8aac8575197509609aebf26f08bfa362c106c76be8876bf6acdaef485d1406ccaa82fe6b425cc97bc872e242bc20b57\nHomepage: https://www.gnu.org/software/binutils/\nDescription: GNU binary utilities, for i686-kfreebsd-gnu target\nDescription-md5: b101ac7fc9931a1a7099bf540f2d31fc"
+}

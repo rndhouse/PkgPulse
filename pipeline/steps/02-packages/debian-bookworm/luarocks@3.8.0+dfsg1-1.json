@@ -1,0 +1,8 @@
+{
+  "package_id": "luarocks@3.8.0+dfsg1-1",
+  "homepage": "https://luarocks.org/",
+  "maintainer": "Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "269cf79d76b67d55a540ae1de55f8420fb46e2f867d5309da4f1ee38bd07a1db",
+  "raw_entry": "Package: luarocks\nVersion: 3.8.0+dfsg1-1\nInstalled-Size: 1144\nMaintainer: Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: lua-any, lua5.1 | lua5.2 | lua5.3, liblua5.1-dev | liblua5.2-dev | liblua5.3-dev, wget, zip, unzip\nRecommends: lua-sec\nDescription: deployment and management system for Lua modules\nHomepage: https://luarocks.org/\nDescription-md5: b888f425d832481f23d488080ca87698\nTag: devel::packaging, implemented-in::lua, role::program\nSection: interpreters\nPriority: optional\nFilename: pool/main/l/luarocks/luarocks_3.8.0+dfsg1-1_all.deb\nSize: 147724\nMD5sum: 6bde2dd4b949294ba2c1cf6d1e5cbab6\nSHA256: 269cf79d76b67d55a540ae1de55f8420fb46e2f867d5309da4f1ee38bd07a1db"
+}

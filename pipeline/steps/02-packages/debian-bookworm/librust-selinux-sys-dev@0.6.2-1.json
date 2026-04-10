@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-selinux-sys-dev@0.6.2-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "1f37a22eeee7117d8a7c4cf9dd80a552a977cf05d771902d7de12b951f46a53f",
+  "raw_entry": "Package: librust-selinux-sys-dev\nSource: rust-selinux-sys\nVersion: 0.6.2-1\nInstalled-Size: 49\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-selinux-sys+default-dev (= 0.6.2-1), librust-selinux-sys+static-dev (= 0.6.2-1), librust-selinux-sys-0+default-dev (= 0.6.2-1), librust-selinux-sys-0+static-dev (= 0.6.2-1), librust-selinux-sys-0-dev (= 0.6.2-1), librust-selinux-sys-0.6+default-dev (= 0.6.2-1), librust-selinux-sys-0.6+static-dev (= 0.6.2-1), librust-selinux-sys-0.6-dev (= 0.6.2-1), librust-selinux-sys-0.6.2+default-dev (= 0.6.2-1), librust-selinux-sys-0.6.2+static-dev (= 0.6.2-1), librust-selinux-sys-0.6.2-dev (= 0.6.2-1)\nDepends: librust-bindgen-0+default-dev (>= 0.60-~~), librust-cc-1+default-dev, librust-dunce-1+default-dev, librust-walkdir-2+default-dev (>= 2.3-~~), libselinux1-dev\nDescription: Flexible Mandatory Access Control (MAC) for Linux - Rust source code\nMulti-Arch: same\nDescription-md5: 0c84380dc66c8a6c8b36af27b91946cc\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-selinux-sys/librust-selinux-sys-dev_0.6.2-1_amd64.deb\nSize: 11036\nMD5sum: f1b99005b25d7915578d8863fad4a30d\nSHA256: 1f37a22eeee7117d8a7c4cf9dd80a552a977cf05d771902d7de12b951f46a53f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "osmo-bsc@1.9.0-3+b1",
+  "homepage": "https://osmocom.org/projects/osmobsc",
+  "maintainer": "Debian Mobcom Maintainers <Debian-mobcom-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "104d9a8715e5cddb58ebbcabd828349a1c12cb3244041bf0f5af23e5fa3b1b75",
+  "raw_entry": "Package: osmo-bsc\nSource: osmo-bsc (1.9.0-3)\nVersion: 1.9.0-3+b1\nInstalled-Size: 1659\nMaintainer: Debian Mobcom Maintainers <Debian-mobcom-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: osmocom-bsc\nDepends: libc6 (>= 2.34), libosmo-mgcp-client9 (>= 1.9.0), libosmo-sigtran7 (>= 1.6.0), libosmoabis10 (>= 1.3.0), libosmocore19 (>= 1.7.0), libosmoctrl0 (>= 1.7.0), libosmogsm18 (>= 1.7.0), libosmonetif8 (>= 1.2.0), libosmovty9 (>= 1.7.0), libtalloc2 (>= 2.0.4~git20101213)\nSuggests: osmo-stp\nConflicts: osmocom-bsc\nDescription: GSM Base Station Controller\nHomepage: https://osmocom.org/projects/osmobsc\nDescription-md5: f92dd940224938657a28f718742af712\nSection: net\nPriority: optional\nFilename: pool/main/o/osmo-bsc/osmo-bsc_1.9.0-3+b1_amd64.deb\nSize: 504536\nMD5sum: 23a14d78bf181d9fb9008eea4cf4aaf5\nSHA256: 104d9a8715e5cddb58ebbcabd828349a1c12cb3244041bf0f5af23e5fa3b1b75"
+}

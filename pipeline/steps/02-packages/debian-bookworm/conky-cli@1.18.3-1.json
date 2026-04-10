@@ -1,0 +1,8 @@
+{
+  "package_id": "conky-cli@1.18.3-1",
+  "homepage": "https://github.com/brndnmtthws/conky",
+  "maintainer": "Vincent Cheng <vcheng@debian.org>",
+  "original_maintainer": null,
+  "sha256": "01468613d7948730520f1bd7e53fe6bfff78d4daaf7744c5cb892327f784cf97",
+  "raw_entry": "Package: conky-cli\nSource: conky\nVersion: 1.18.3-1\nInstalled-Size: 1113\nMaintainer: Vincent Cheng <vcheng@debian.org>\nArchitecture: amd64\nReplaces: conky-all, conky-std\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), liblua5.3-0, libncurses6 (>= 6), libstdc++6 (>= 11), libtinfo6 (>= 6)\nSuggests: apcupsd, moc, mpd\nConflicts: conky-all, conky-std\nDescription: highly configurable system monitor (basic version)\nHomepage: https://github.com/brndnmtthws/conky\nDescription-md5: c00e0b4a0278562b884599aa6b6db564\nTag: admin::monitoring, implemented-in::c, interface::graphical,\n interface::x11, role::program, scope::utility, uitoolkit::ncurses,\n use::monitor, x11::applet, x11::application\nSection: utils\nPriority: optional\nFilename: pool/main/c/conky/conky-cli_1.18.3-1_amd64.deb\nSize: 562480\nMD5sum: 1763f0823d5260bbdcf423a510b415dc\nSHA256: 01468613d7948730520f1bd7e53fe6bfff78d4daaf7744c5cb892327f784cf97"
+}

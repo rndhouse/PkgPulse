@@ -1,0 +1,8 @@
+{
+  "package_id": "exim4@4.96-15+deb12u7",
+  "homepage": "https://www.exim.org/",
+  "maintainer": "Exim4 Maintainers <pkg-exim4-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "437983baa06384fb8a308b042df860b828fb7ca4cf58c494a3217301b0c24a14",
+  "raw_entry": "Package: exim4\nVersion: 4.96-15+deb12u7\nInstalled-Size: 27\nMaintainer: Exim4 Maintainers <pkg-exim4-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: debconf (>= 1.4.69) | cdebconf (>= 0.39), exim4-base (<< 4.96-15+deb12u7.1), exim4-base (>= 4.96-15+deb12u7), exim4-daemon-light (>= 4.96-15+deb12u7) | exim4-daemon-heavy (>= 4.96-15+deb12u7) | exim4-daemon-custom (>= 4.96-15+deb12u7), debconf (>= 0.5) | debconf-2.0\nDescription: metapackage to ease Exim MTA (v4) installation\nHomepage: https://www.exim.org/\nDescription-md5: 458592f74d76e446735736c1d55ce615\nTag: implemented-in::c, interface::daemon, mail::delivery-agent, mail::smtp,\n mail::transport-agent, network::service, protocol::ipv6,\n protocol::smtp, protocol::ssl, role::dummy, role::metapackage,\n role::program, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/e/exim4/exim4_4.96-15+deb12u7_all.deb\nSize: 7196\nMD5sum: 3a2a98c85873f9c5b155137e639c2a3e\nSHA256: 437983baa06384fb8a308b042df860b828fb7ca4cf58c494a3217301b0c24a14"
+}

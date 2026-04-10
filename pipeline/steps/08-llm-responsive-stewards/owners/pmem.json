@@ -1,0 +1,63 @@
+{
+  "requested_owner": "pmem",
+  "package_count": 17,
+  "canonical_repo_count": 2,
+  "sample_repo_slugs": [
+    "pmem/ndctl",
+    "pmem/rpma"
+  ],
+  "sample_package_ids": [
+    "daxctl@76.1-1",
+    "libcxl-dev@72.1-1",
+    "libcxl-dev@76.1-1",
+    "libcxl1@72.1-1",
+    "libcxl1@76.1-1",
+    "libdaxctl-dev@72.1-1",
+    "libdaxctl-dev@76.1-1",
+    "libdaxctl1@72.1-1",
+    "libdaxctl1@76.1-1",
+    "libndctl-dev@72.1-1",
+    "libndctl-dev@76.1-1",
+    "libndctl6@72.1-1",
+    "libndctl6@76.1-1",
+    "librpma-dev@1.2.0-1",
+    "librpma0@1.2.0-1",
+    "ndctl@72.1-1",
+    "ndctl@76.1-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_alias_to_existing_responsive_steward",
+      "responsive_steward_name": "Intel",
+      "responsive_steward_kind": "corporation",
+      "suggested_responsive_steward_slug": "intel",
+      "suggested_primary_github_owner": "intel",
+      "suggested_github_owner_aliases": [
+        "pmem"
+      ],
+      "suggested_domains": [
+        "intel.com"
+      ],
+      "existing_registry_responsive_steward_slug": "intel",
+      "rationale": "Intel-backed persistent-memory project namespace maps cleanly to the existing Intel steward."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "pango1.0-tools@1.50.12+ds-1",
+  "homepage": "https://www.pango.org/",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "215aef274733add697c86671dfacfb4574bf0eb4ae3b7cd644fbf0c96917208f",
+  "raw_entry": "Package: pango1.0-tools\nSource: pango1.0\nVersion: 1.50.12+ds-1\nInstalled-Size: 144\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libpango1.0-dev (<< 1.42.4-4)\nDepends: libc6 (>= 2.34), libcairo2 (>= 1.12.10), libfontconfig1 (>= 2.13.0), libglib2.0-0 (>= 2.62.0), libharfbuzz0b (>= 5.1.0), libpango-1.0-0 (= 1.50.12+ds-1), libpangocairo-1.0-0 (= 1.50.12+ds-1), libpangoft2-1.0-0 (= 1.50.12+ds-1), libpangoxft-1.0-0 (= 1.50.12+ds-1), libx11-6, libxft2 (>> 2.1.1)\nSuggests: graphicsmagick\nBreaks: libpango1.0-dev (<< 1.42.4-4)\nDescription: Development utilities for Pango\nMulti-Arch: foreign\nHomepage: https://www.pango.org/\nDescription-md5: 936d5dc4980114c255e8591eaf33a5ce\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/pango1.0/pango1.0-tools_1.50.12+ds-1_amd64.deb\nSize: 40820\nMD5sum: d71d140a1ac24a07548eb1c6addefefa\nSHA256: 215aef274733add697c86671dfacfb4574bf0eb4ae3b7cd644fbf0c96917208f"
+}

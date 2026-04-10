@@ -1,0 +1,8 @@
+{
+  "package_id": "libunwind-14-dev@1:14.0.0-1ubuntu1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "sha256": "73cced4e8db27c6a938840e8b313c3f8a19e5bcaa31362fc84daefd76c26ecd4",
+  "raw_entry": "Package: libunwind-14-dev\nArchitecture: amd64\nVersion: 1:14.0.0-1ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: llvm-toolchain-14\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 248\nProvides: libunwind-x.y-dev\nDepends: libunwind-14 (= 1:14.0.0-1ubuntu1)\nConflicts: libunwind-x.y-dev\nBreaks: libunwind-dev\nReplaces: libunwind-dev, libunwind-x.y-dev\nFilename: pool/main/l/llvm-toolchain-14/libunwind-14-dev_14.0.0-1ubuntu1_amd64.deb\nSize: 38968\nMD5sum: 0b72ba7436b835e0c6d28fb9b468adc6\nSHA1: 569ef9d1008b55e766e27e50705833ad60a1eeb4\nSHA256: 73cced4e8db27c6a938840e8b313c3f8a19e5bcaa31362fc84daefd76c26ecd4\nSHA512: 7b0a03f70707d7f93841b61a20f8d434b23157457307697fd6f7c120422cb20357f78fd22209f3b31bf38df7661d73c0bdf67fd56d061d4270387b11a5d02c87\nHomepage: https://www.llvm.org/\nDescription: production-quality unwinder\nDescription-md5: 70dd0c847cdef69a0ce9c2191d54b77e"
+}

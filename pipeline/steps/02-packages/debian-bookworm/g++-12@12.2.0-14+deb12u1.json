@@ -1,0 +1,8 @@
+{
+  "package_id": "g++-12@12.2.0-14+deb12u1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "68b182badae4ace7d472f1393c559d3532a95a2d70817498b10bb481d2627251",
+  "raw_entry": "Package: g++-12\nSource: gcc-12\nVersion: 12.2.0-14+deb12u1\nInstalled-Size: 36161\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nProvides: c++-compiler, c++abi2-dev\nDepends: gcc-12-base (= 12.2.0-14+deb12u1), gcc-12 (= 12.2.0-14+deb12u1), libstdc++-12-dev (= 12.2.0-14+deb12u1), libc6 (>= 2.36), libgmp10 (>= 2:6.2.1+dfsg1), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: g++-12-multilib, gcc-12-doc (>= 12)\nDescription: GNU C++ compiler\nHomepage: http://gcc.gnu.org/\nDescription-md5: 0a3fad3367cb994bd16c61b0e16a8b9c\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12/g++-12_12.2.0-14+deb12u1_amd64.deb\nSize: 10694076\nMD5sum: ede728f14f007baad34334025a28ffb4\nSHA256: 68b182badae4ace7d472f1393c559d3532a95a2d70817498b10bb481d2627251"
+}

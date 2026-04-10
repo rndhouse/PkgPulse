@@ -1,0 +1,8 @@
+{
+  "package_id": "libspandsp-dev@0.0.6+dfsg-2+b1",
+  "homepage": "https://www.soft-switch.org/installing-spandsp.html",
+  "maintainer": "Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "69f38ac5b7ef13e3aa860c08ee66a3b6863081df417223ef691e2ee39cc5d899",
+  "raw_entry": "Package: libspandsp-dev\nSource: spandsp (0.0.6+dfsg-2)\nVersion: 0.0.6+dfsg-2+b1\nInstalled-Size: 2191\nMaintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libspandsp-doc (<< 0.0.6+dfsg-2)\nDepends: libjpeg-dev, libspandsp2 (= 0.0.6+dfsg-2+b1), libtiff-dev | libtiff5-dev\nBreaks: libspandsp-doc (<< 0.0.6+dfsg-2)\nDescription: Telephony signal processing library - development headers\nMulti-Arch: same\nHomepage: https://www.soft-switch.org/installing-spandsp.html\nDescription-md5: 7ecb24c6397c589890cc687797d45f9a\nTag: devel::library, hardware::modem, role::devel-lib, role::program\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/spandsp/libspandsp-dev_0.0.6+dfsg-2+b1_amd64.deb\nSize: 429404\nMD5sum: 89b0031ca3f50320924d0a54912c9c7a\nSHA256: 69f38ac5b7ef13e3aa860c08ee66a3b6863081df417223ef691e2ee39cc5d899"
+}

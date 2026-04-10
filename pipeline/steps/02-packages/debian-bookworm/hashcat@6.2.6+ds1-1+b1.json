@@ -1,0 +1,8 @@
+{
+  "package_id": "hashcat@6.2.6+ds1-1+b1",
+  "homepage": "https://hashcat.net/hashcat/",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "54e80fe377992e17747467839285128cee6fa490b6637f5e232361ed4dd28db5",
+  "raw_entry": "Package: hashcat\nSource: hashcat (6.2.6+ds1-1)\nVersion: 6.2.6+ds1-1+b1\nInstalled-Size: 82420\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nDepends: hashcat-data (>= 6.2.6+ds1-1), pocl-opencl-icd | opencl-icd, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libminizip1 (>= 1.1), libstdc++6 (>= 5), libxxhash0 (>= 0.6.5), zlib1g (>= 1:1.2.11.dfsg)\nSuggests: beignet-opencl-icd, nvidia-opencl-icd, mesa-opencl-icd\nDescription: World's fastest and most advanced password recovery utility\nHomepage: https://hashcat.net/hashcat/\nDescription-md5: f1e089a5d1e0917eeac42f63c095fa76\nSection: net\nPriority: optional\nFilename: pool/main/h/hashcat/hashcat_6.2.6+ds1-1+b1_amd64.deb\nSize: 9734760\nMD5sum: 7b95a4f6a2813008e58e16584d0e95bf\nSHA256: 54e80fe377992e17747467839285128cee6fa490b6637f5e232361ed4dd28db5"
+}

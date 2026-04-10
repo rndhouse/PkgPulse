@@ -1,0 +1,8 @@
+{
+  "package_id": "libedit-dev@3.1-20221030-2",
+  "homepage": "https://www.thrysoee.dk/editline/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "48bca9c65f1fbad257cdeeef235003b63136804cfe936d85ac311f2abb6c9764",
+  "raw_entry": "Package: libedit-dev\nSource: libedit\nVersion: 3.1-20221030-2\nInstalled-Size: 495\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libedit2 (= 3.1-20221030-2), libbsd-dev (>= 0.1.3), libncurses-dev | libtinfo-dev\nDescription: BSD editline and history libraries (development files)\nMulti-Arch: same\nHomepage: https://www.thrysoee.dk/editline/\nDescription-md5: d563680e6c8f51c40aea576bffaea165\nTag: devel::library, implemented-in::c, interface::text-mode,\n role::devel-lib, role::program, suite::bsd, uitoolkit::ncurses,\n use::editing\nSection: libdevel\nPriority: optional\nFilename: pool/main/libe/libedit/libedit-dev_3.1-20221030-2_amd64.deb\nSize: 113292\nMD5sum: bc2e144257c68da900b8e7d37622b81f\nSHA256: 48bca9c65f1fbad257cdeeef235003b63136804cfe936d85ac311f2abb6c9764"
+}

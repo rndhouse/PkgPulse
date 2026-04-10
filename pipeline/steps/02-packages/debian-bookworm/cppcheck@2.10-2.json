@@ -1,0 +1,8 @@
+{
+  "package_id": "cppcheck@2.10-2",
+  "homepage": "https://sourceforge.net/p/cppcheck/wiki/Home/",
+  "maintainer": "Joachim Reichel <reichel@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9bb8da72b7ffbf4221b68cc290be2f8a23a1454b68aa12cc085e815c3bc6bef2",
+  "raw_entry": "Package: cppcheck\nVersion: 2.10-2\nInstalled-Size: 9635\nMaintainer: Joachim Reichel <reichel@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.35), libgcc-s1 (>= 3.0), libpcre3, libstdc++6 (>= 11), libtinyxml2-9 (>= 8.0.0), python3:any, python3-pygments\nSuggests: cppcheck-gui, clang, clang-tidy\nDescription: tool for static C/C++ code analysis (CLI)\nHomepage: https://sourceforge.net/p/cppcheck/wiki/Home/\nDescription-md5: 9998bc10c93cd21710a4b0829a0bcc92\nTag: devel::lang:c, devel::lang:c++, devel::library, devel::testing-qa,\n implemented-in::c, implemented-in::c++, interface::commandline,\n role::devel-lib, role::program, scope::utility, security::TODO,\n use::analysing, use::checking, works-with::software:source\nSection: devel\nPriority: optional\nFilename: pool/main/c/cppcheck/cppcheck_2.10-2_amd64.deb\nSize: 2084380\nMD5sum: beb77ef018ba9467f0719ad3ef85115d\nSHA256: 9bb8da72b7ffbf4221b68cc290be2f8a23a1454b68aa12cc085e815c3bc6bef2"
+}

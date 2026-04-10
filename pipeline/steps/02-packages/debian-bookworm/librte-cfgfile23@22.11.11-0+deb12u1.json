@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-cfgfile23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/api/rte__cfgfile_8h.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f10b543900fc5d6ae259566f71e4e3ad1f82bc549266988f58e85980818ef854",
+  "raw_entry": "Package: librte-cfgfile23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 44\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-cfgfile runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/api/rte__cfgfile_8h.html\nDescription-md5: 24e5f832fe233d2fb73656ffb2780016\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-cfgfile23_22.11.11-0+deb12u1_amd64.deb\nSize: 17312\nMD5sum: 9519bf0b1d17635e739d4d0a2c6fe03e\nSHA256: f10b543900fc5d6ae259566f71e4e3ad1f82bc549266988f58e85980818ef854"
+}

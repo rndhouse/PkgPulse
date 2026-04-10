@@ -1,0 +1,8 @@
+{
+  "package_id": "slurm-wlm-emulator@22.05.8-4+deb12u3",
+  "homepage": "http://slurm.schedmd.com",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "692b5b42233fd32e3483fbf8eaea978a43a0510cb85d17d34e28aeb6f9825a62",
+  "raw_entry": "Package: slurm-wlm-emulator\nSource: slurm-wlm\nVersion: 22.05.8-4+deb12u3\nInstalled-Size: 1669\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libhwloc15 (>= 2.9.0), liblz4-1 (>= 0.0~r130), libnuma1 (>= 2.0.11), libpam0g (>= 0.99.7.1), slurmctld (= 22.05.8-4+deb12u3), slurmd (= 22.05.8-4+deb12u3)\nDescription: Slurm emulator\nHomepage: http://slurm.schedmd.com\nDescription-md5: 6e35deaac9a681e49040df99cac4901b\nSection: admin\nPriority: optional\nFilename: pool/main/s/slurm-wlm/slurm-wlm-emulator_22.05.8-4+deb12u3_amd64.deb\nSize: 610364\nMD5sum: d1a22f6d83cf947f3317bfff86ff6800\nSHA256: 692b5b42233fd32e3483fbf8eaea978a43a0510cb85d17d34e28aeb6f9825a62"
+}

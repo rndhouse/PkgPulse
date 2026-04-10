@@ -1,0 +1,8 @@
+{
+  "package_id": "lz4@1.9.4-1",
+  "homepage": "https://github.com/lz4/lz4",
+  "maintainer": "Nobuhiro Iwamatsu <iwamatsu@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e80f95e36453ced14839f6c5f128e43ac3471cadf3cf2fd0fa48cc21680f445d",
+  "raw_entry": "Package: lz4\nVersion: 1.9.4-1\nInstalled-Size: 242\nMaintainer: Nobuhiro Iwamatsu <iwamatsu@debian.org>\nArchitecture: amd64\nReplaces: liblz4-tool (<< 1.8.0-1)\nProvides: liblz4-tool\nDepends: libc6 (>= 2.34), liblz4-1 (= 1.9.4-1)\nConflicts: liblz4-tool (<< 1.8.0-1)\nDescription: Fast LZ compression algorithm library - tool\nMulti-Arch: foreign\nHomepage: https://github.com/lz4/lz4\nDescription-md5: 559a59fa22d506a3fde0f4eef6db1a8d\nSection: utils\nPriority: optional\nFilename: pool/main/l/lz4/lz4_1.9.4-1_amd64.deb\nSize: 92708\nMD5sum: 88eb45a0454b255a56ffa32bf450afbd\nSHA256: e80f95e36453ced14839f6c5f128e43ac3471cadf3cf2fd0fa48cc21680f445d"
+}

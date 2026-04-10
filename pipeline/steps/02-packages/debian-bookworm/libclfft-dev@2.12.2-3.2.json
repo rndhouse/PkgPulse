@@ -1,0 +1,8 @@
+{
+  "package_id": "libclfft-dev@2.12.2-3.2",
+  "homepage": "https://github.com/clMathLibraries/clFFT",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "081fc55bde86566086bbdcb81fec4346cc4f6cd59501db9cd3ca5e4475068d13",
+  "raw_entry": "Package: libclfft-dev\nSource: clfft\nVersion: 2.12.2-3.2\nInstalled-Size: 99\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libclfft2 (= 2.12.2-3.2), ocl-icd-opencl-dev | opencl-dev\nSuggests: libclfft-doc\nDescription: development files for clFFT\nMulti-Arch: same\nHomepage: https://github.com/clMathLibraries/clFFT\nDescription-md5: db93c1d801542a556a61eafb22afb75e\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/clfft/libclfft-dev_2.12.2-3.2_amd64.deb\nSize: 19756\nMD5sum: b8b34c88de57f510603528d53dc04440\nSHA256: 081fc55bde86566086bbdcb81fec4346cc4f6cd59501db9cd3ca5e4475068d13"
+}

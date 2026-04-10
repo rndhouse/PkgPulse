@@ -1,0 +1,8 @@
+{
+  "package_id": "gworkspace.app@1.0.0-1",
+  "homepage": "http://www.gnustep.org/experience/GWorkspace.html",
+  "maintainer": "Debian GNUstep maintainers <pkg-gnustep-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2cda14bfe2ce3251e610a26b8c0713fad87d4527a78000348167856754fededc",
+  "raw_entry": "Package: gworkspace.app\nSource: gworkspace\nVersion: 1.0.0-1\nInstalled-Size: 4900\nMaintainer: Debian GNUstep maintainers <pkg-gnustep-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: gworkspace-common (<< 1.0.0)\nDepends: gworkspace-common (= 1.0.0-1), gnustep-back0.29 (>= 0.29.0), gnustep-base-runtime (>= 1.28.0), gnustep-gui-runtime (>= 0.29.0), libc6 (>= 2.4), libgcc-s1 (>= 3.0), libgnustep-base1.28 (>= 1.28.0), libgnustep-gui0.29 (>= 0.29.0), libobjc4 (>= 4.6), libpopplerkit0, libsqlite3-0 (>= 3.5.9)\nRecommends: systempreferences.app, price.app, textedit.app, viewpdf.app, zipper.app, cynthiune.app\nSuggests: gworkspace-apps-wrappers\nBreaks: gworkspace-common (<< 1.0.0)\nDescription: GNUstep Workspace Manager\nHomepage: http://www.gnustep.org/experience/GWorkspace.html\nDescription-md5: e0359999aaf23d9bdfc711f3e41443c6\nTag: implemented-in::objc, interface::graphical, interface::x11,\n role::plugin, role::program, suite::gnustep, uitoolkit::gnustep,\n use::browsing, x11::applet, x11::application\nSection: gnustep\nPriority: optional\nFilename: pool/main/g/gworkspace/gworkspace.app_1.0.0-1_amd64.deb\nSize: 834572\nMD5sum: fbda5f17c32de9520b2587b3ac2d2b1d\nSHA256: 2cda14bfe2ce3251e610a26b8c0713fad87d4527a78000348167856754fededc"
+}

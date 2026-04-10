@@ -1,0 +1,8 @@
+{
+  "package_id": "libnextcloudsync0@3.7.3-1+deb12u2",
+  "homepage": "https://nextcloud.com/install/#install-clients",
+  "maintainer": "ownCloud for Debian maintainers <pkg-owncloud-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "df0e4464ded09601c93a6d619a5708d4f7aad2d9563ea452ebd2c2890b338e8d",
+  "raw_entry": "Package: libnextcloudsync0\nSource: nextcloud-desktop\nVersion: 3.7.3-1+deb12u2\nInstalled-Size: 2883\nMaintainer: ownCloud for Debian maintainers <pkg-owncloud-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.15.0~) | libqt5gui5-gles (>= 5.15.0~), libqt5keychain1 (>= 0.7.0), libqt5network5 (>= 5.15.1), libqt5svg5 (>= 5.6.0~beta), libqt5websockets5 (>= 5.6.0), libqt5widgets5 (>= 5.15.0~), libsqlite3-0 (>= 3.12.0), libssl3 (>= 3.0.0), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)\nDescription: Nextcloud folder synchronization - libraries\nMulti-Arch: same\nHomepage: https://nextcloud.com/install/#install-clients\nDescription-md5: 1c95ec7efdb6cd473a548e7a1a6a0129\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/n/nextcloud-desktop/libnextcloudsync0_3.7.3-1+deb12u2_amd64.deb\nSize: 832904\nMD5sum: be2f9965ec1921f7530d6a19f365a9b8\nSHA256: df0e4464ded09601c93a6d619a5708d4f7aad2d9563ea452ebd2c2890b338e8d"
+}

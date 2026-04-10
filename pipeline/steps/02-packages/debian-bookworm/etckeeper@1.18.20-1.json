@@ -1,0 +1,8 @@
+{
+  "package_id": "etckeeper@1.18.20-1",
+  "homepage": "https://etckeeper.branchable.com/",
+  "maintainer": "Antoine Beaupré <anarcat@debian.org>",
+  "original_maintainer": null,
+  "sha256": "dfc7aeab85a2e2edc6a7f06ba012c56b2148ef36d06cce44d4c86dbcecb30602",
+  "raw_entry": "Package: etckeeper\nVersion: 1.18.20-1\nInstalled-Size: 164\nMaintainer: Antoine Beaupré <anarcat@debian.org>\nArchitecture: all\nDepends: git | mercurial | brz | darcs, debconf (>= 0.5) | debconf-2.0\nRecommends: cron-daemon\nSuggests: sudo\nDescription: store /etc in git, mercurial, brz or darcs\nHomepage: https://etckeeper.branchable.com/\nDescription-md5: 2e917a7d908b47fce0b79ce02913ec8f\nTag: implemented-in::shell, role::program, scope::utility, use::configuring,\n use::storing, use::synchronizing, works-with::vcs\nSection: admin\nPriority: optional\nFilename: pool/main/e/etckeeper/etckeeper_1.18.20-1_all.deb\nSize: 43112\nMD5sum: 48c0baf7d5f3cbe5eeca564a6a67bcaa\nSHA256: dfc7aeab85a2e2edc6a7f06ba012c56b2148ef36d06cce44d4c86dbcecb30602"
+}

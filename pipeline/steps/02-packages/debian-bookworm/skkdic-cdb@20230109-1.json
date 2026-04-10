@@ -1,0 +1,8 @@
+{
+  "package_id": "skkdic-cdb@20230109-1",
+  "homepage": "https://skk-dev.github.io/dict/",
+  "maintainer": "Tatsuya Kinoshita <tats@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c6230e2b12e77ae263539a8004176a4baa8f003afcea43f1fb6980fe8b508015",
+  "raw_entry": "Package: skkdic-cdb\nSource: skkdic\nVersion: 20230109-1\nInstalled-Size: 8404\nMaintainer: Tatsuya Kinoshita <tats@debian.org>\nArchitecture: all\nSuggests: skktools, skkdic, skkdic-extra\nEnhances: skkserv\nConflicts: dbskkd-cdb (<< 1:1.01-7), dbskkd-cdb-dic\nDescription: standard dictionary file for SKK in cdb format for faster access\nMulti-Arch: foreign\nHomepage: https://skk-dev.github.io/dict/\nDescription-md5: 16f7c8a3492ff4bea3909e30df0c9783\nTag: culture::japanese, made-of::dictionary, role::app-data\nSection: utils\nPriority: optional\nFilename: pool/main/s/skkdic/skkdic-cdb_20230109-1_all.deb\nSize: 3002492\nMD5sum: 3f965c45920f08367b165057e68f77ef\nSHA256: c6230e2b12e77ae263539a8004176a4baa8f003afcea43f1fb6980fe8b508015"
+}

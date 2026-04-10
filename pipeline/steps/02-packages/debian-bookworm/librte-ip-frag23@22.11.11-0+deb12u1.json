@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-ip-frag23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/api/rte__ip__frag_8h.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9b135723e6ee966265257797538ec82ec360c724c1ef8d720cf67316ddf172c2",
+  "raw_entry": "Package: librte-ip-frag23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 60\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-ethdev23 (>= 17.11), librte-hash23 (>= 18.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-ip-frag runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/api/rte__ip__frag_8h.html\nDescription-md5: 8e0619477b175de9e8be55b1ba10fea1\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-ip-frag23_22.11.11-0+deb12u1_amd64.deb\nSize: 30436\nMD5sum: 14b6be0159aa40d0a8a3a91b6e14868f\nSHA256: 9b135723e6ee966265257797538ec82ec360c724c1ef8d720cf67316ddf172c2"
+}

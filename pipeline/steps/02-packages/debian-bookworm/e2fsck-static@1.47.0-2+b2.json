@@ -1,0 +1,8 @@
+{
+  "package_id": "e2fsck-static@1.47.0-2+b2",
+  "homepage": "http://e2fsprogs.sourceforge.net",
+  "maintainer": "Theodore Y. Ts'o <tytso@mit.edu>",
+  "original_maintainer": null,
+  "sha256": "2a4944f323de78fcb8bc77151d9ec3282525e6e205a7bec30912eef91aa13a4c",
+  "raw_entry": "Package: e2fsck-static\nSource: e2fsprogs (1.47.0-2)\nVersion: 1.47.0-2+b2\nInstalled-Size: 1866\nMaintainer: Theodore Y. Ts'o <tytso@mit.edu>\nArchitecture: amd64\nRecommends: sash | bash-static | zsh-static | busybox-static\nDescription: statically-linked version of the ext2/ext3/ext4 filesystem checker\nHomepage: http://e2fsprogs.sourceforge.net\nDescription-md5: 0f5fb4f2ba168adf31e7b0a640de0d89\nTag: admin::filesystem, implemented-in::c, interface::commandline,\n role::program, security::integrity, use::checking\nSection: admin\nPriority: optional\nFilename: pool/main/e/e2fsprogs/e2fsck-static_1.47.0-2+b2_amd64.deb\nSize: 743500\nMD5sum: 6c385538ea27589dba6b91158f74ee11\nSHA256: 2a4944f323de78fcb8bc77151d9ec3282525e6e205a7bec30912eef91aa13a4c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "modemmanager@1.20.4-1",
+  "homepage": "https://www.freedesktop.org/wiki/Software/ModemManager/",
+  "maintainer": "DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "bce346616b9e8812c8b43d0a94b8b778d9f890d830321ca8ab7d562eff181920",
+  "raw_entry": "Package: modemmanager\nVersion: 1.20.4-1\nInstalled-Size: 4445\nMaintainer: DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libglib2.0-0 (>= 2.55.2), libgudev-1.0-0 (>= 212), libmbim-glib4 (>= 1.28.0), libmbim-proxy, libmm-glib0 (>= 1.20.0), libpolkit-gobject-1-0 (>= 0.99), libqmi-glib5 (>= 1.32.0), libqmi-proxy, libqrtr-glib0 (>= 1.0.0), libsystemd0 (>= 209), polkitd | policykit-1\nRecommends: libmbim-utils, libqmi-utils, usb-modeswitch\nDescription: D-Bus service for managing modems\nHomepage: https://www.freedesktop.org/wiki/Software/ModemManager/\nDescription-md5: d48a5f95afd9e38267ce722df96fa4a2\nTag: hardware::modem, implemented-in::c, interface::daemon, role::program\nSection: comm\nPriority: optional\nFilename: pool/main/m/modemmanager/modemmanager_1.20.4-1_amd64.deb\nSize: 1007824\nMD5sum: 5d11ce20add9b97329c58e52c38fc892\nSHA256: bce346616b9e8812c8b43d0a94b8b778d9f890d830321ca8ab7d562eff181920"
+}

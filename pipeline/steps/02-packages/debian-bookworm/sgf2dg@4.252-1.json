@@ -1,0 +1,8 @@
+{
+  "package_id": "sgf2dg@4.252-1",
+  "homepage": "http://match.stanford.edu/bump/sgf2tex.html",
+  "maintainer": "Vincent Danjean <vdanjean@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4091339b8789014f2c9906bb9513aa8a087b7d39e3551091241f810038e1549c",
+  "raw_entry": "Package: sgf2dg\nVersion: 4.252-1\nInstalled-Size: 622\nMaintainer: Vincent Danjean <vdanjean@debian.org>\nArchitecture: amd64\nReplaces: sgf2tex (<< 4.00)\nDepends: libc6 (>= 2.4), perl\nRecommends: libpdf-create-perl, libpostscript-file-perl\nBreaks: sgf2tex (<< 4.00)\nDescription: Converts Smart Go Format (SGF) files to Go diagrams\nHomepage: http://match.stanford.edu/bump/sgf2tex.html\nDescription-md5: ea6f8464e7f394beda9376a1444f9136\nTag: game::board, role::program, use::converting, use::gameplaying\nSection: tex\nPriority: optional\nFilename: pool/main/s/sgf2dg/sgf2dg_4.252-1_amd64.deb\nSize: 172232\nMD5sum: 16b4d2159ab67e51599c873de440c800\nSHA256: 4091339b8789014f2c9906bb9513aa8a087b7d39e3551091241f810038e1549c"
+}

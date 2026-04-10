@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-powerpc64le-linux-gnu@4:11.2.0-1ubuntu1",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "4905641fef28f7d65f366faf26e8d7c85c512799ef1f501799ae5c2c88134cb7",
+  "raw_entry": "Package: gcc-powerpc64le-linux-gnu\nArchitecture: amd64\nVersion: 4:11.2.0-1ubuntu1\nMulti-Arch: foreign\nPriority: optional\nSection: devel\nSource: gcc-defaults (1.193ubuntu1)\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 25\nDepends: cpp-powerpc64le-linux-gnu (= 4:11.2.0-1ubuntu1), gcc-11-powerpc64le-linux-gnu (>= 11.2.0-1~)\nRecommends: libc6-dev-ppc64el-cross | libc-dev-ppc64el-cross\nSuggests: make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb-powerpc64le-linux-gnu, gcc-doc\nFilename: pool/main/g/gcc-defaults/gcc-powerpc64le-linux-gnu_11.2.0-1ubuntu1_amd64.deb\nSize: 1242\nMD5sum: 4f65627a3897267f4fe71999b3567b42\nSHA1: ea004cceab2a7cc80634321558e7f0f5059a44c0\nSHA256: 4905641fef28f7d65f366faf26e8d7c85c512799ef1f501799ae5c2c88134cb7\nSHA512: 13e28540ed8225dae2527036beab866031feafec28c0f42f379a6dc19044957d668ba4f71e7d1b878c038759cbd175ffc30d14107ded825c90d796f499d05f73\nDescription: GNU C compiler for the ppc64el architecture\nDescription-md5: 1df9b59dd3526c77f2a01a78470f8faa"
+}

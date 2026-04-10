@@ -1,0 +1,8 @@
+{
+  "package_id": "libsystemd0@252.39-1~deb12u1",
+  "homepage": "https://www.freedesktop.org/wiki/Software/systemd",
+  "maintainer": "Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "73e11ec58ce4e55c43cde8602f3c72169fb2a661f78279957133338cef9b414d",
+  "raw_entry": "Package: libsystemd0\nSource: systemd\nVersion: 252.39-1~deb12u1\nInstalled-Size: 908\nMaintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcap2 (>= 1:2.10), libgcrypt20 (>= 1.10.0), liblz4-1 (>= 0.0~r122), liblzma5 (>= 5.1.1alpha+20120614), libzstd1 (>= 1.5.2)\nDescription: systemd utility library\nMulti-Arch: same\nHomepage: https://www.freedesktop.org/wiki/Software/systemd\nDescription-md5: 9afc42993cf4bce87281097b6b9586c9\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/systemd/libsystemd0_252.39-1~deb12u1_amd64.deb\nSize: 332760\nMD5sum: 3de7537df662b3e5f22b9dabfafef6f5\nSHA256: 73e11ec58ce4e55c43cde8602f3c72169fb2a661f78279957133338cef9b414d"
+}

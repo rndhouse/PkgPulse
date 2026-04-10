@@ -1,0 +1,8 @@
+{
+  "package_id": "libgle3-dev@3.1.0-10",
+  "homepage": "https://www.linas.org/gle/",
+  "maintainer": "Jamie Wilkinson <jaq@debian.org>",
+  "original_maintainer": null,
+  "sha256": "19162b26f4afd6ebab8b9b67c4d908e73a9d52f6f652157768a58dfaf6fe9e33",
+  "raw_entry": "Package: libgle3-dev\nSource: gle\nVersion: 3.1.0-10\nInstalled-Size: 232\nMaintainer: Jamie Wilkinson <jaq@debian.org>\nArchitecture: amd64\nReplaces: libgle-dev (<= 3.0.7-2)\nProvides: libgle-dev\nDepends: libgle3 (= 3.1.0-10), libc6-dev, libgl1-mesa-dev | libgl-dev\nSuggests: gle-doc\nConflicts: glutg3-dev (<< 3.7-13), libgle-dev (<= 3.0.7-2)\nDescription: OpenGL tubing and extrusion library development files\nMulti-Arch: same\nHomepage: https://www.linas.org/gle/\nDescription-md5: 6477fba1ce73a5d809f5a0d0079173d1\nTag: devel::library, interface::3d, interface::graphical, interface::x11,\n role::devel-lib, role::documentation, role::program, x11::application,\n x11::library\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gle/libgle3-dev_3.1.0-10_amd64.deb\nSize: 56636\nMD5sum: a8c2b6faccb1463b39d2e87926c00156\nSHA256: 19162b26f4afd6ebab8b9b67c4d908e73a9d52f6f652157768a58dfaf6fe9e33"
+}

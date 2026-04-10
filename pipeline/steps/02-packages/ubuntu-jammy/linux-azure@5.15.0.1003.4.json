@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-azure@5.15.0.1003.4",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "cd9a79ce677de998b36f47672936fe57a918618fd3298c0c789da7f408fce8f5",
+  "raw_entry": "Package: linux-azure\nArchitecture: amd64\nVersion: 5.15.0.1003.4\nPriority: optional\nSection: metapackages\nSource: linux-meta-azure\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 9\nProvides: kernel-testing--linux-azure--full--azure, kernel-testing--linux-azure--full--preferred\nDepends: linux-image-azure (= 5.15.0.1003.4), linux-headers-azure (= 5.15.0.1003.4), linux-tools-azure (= 5.15.0.1003.4), linux-cloud-tools-azure (= 5.15.0.1003.4)\nFilename: pool/main/l/linux-meta-azure/linux-azure_5.15.0.1003.4_amd64.deb\nSize: 1714\nMD5sum: 7c6811cca9c976a056a02f02b9cb12f4\nSHA1: ed61643439eaa14aa3a10d4a4ea20f522bf99b49\nSHA256: cd9a79ce677de998b36f47672936fe57a918618fd3298c0c789da7f408fce8f5\nSHA512: 0f71f1f17293458a9f0d3bc336035affd14c865d1c5833f67a4a3880b8f31751ae7ef77fe87198295e9ac6c81cfc81d7e9914341b7eff839155b5cfbf3d0f2ca\nDescription: Complete Linux kernel for Azure systems.\nDescription-md5: 5d143c4091c2e7a303d314c0e24595f5"
+}

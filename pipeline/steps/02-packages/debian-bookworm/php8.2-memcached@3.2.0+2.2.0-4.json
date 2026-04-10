@@ -1,0 +1,8 @@
+{
+  "package_id": "php8.2-memcached@3.2.0+2.2.0-4",
+  "homepage": "http://pecl.php.net/package/memcached",
+  "maintainer": "Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c765f8fec9d9a59aee69b85bef9d653eade16b75aba048bd3baae8bb17b36adf",
+  "raw_entry": "Package: php8.2-memcached\nSource: php-memcached\nVersion: 3.2.0+2.2.0-4\nInstalled-Size: 145\nMaintainer: Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>\nArchitecture: amd64\nReplaces: php-memcached (<< 3.2.0+2.2.0-4~)\nProvides: php-memcached\nDepends: ucf, php8.2-common, php8.2-igbinary, php8.2-msgpack, phpapi-20220829, libc6 (>= 2.14), libmemcached11 (>= 1.0.18+), libsasl2-2 (>= 2.1.28+dfsg), zlib1g (>= 1:1.1.4)\nPre-Depends: php-common (>= 2:69~)\nBreaks: php-memcached (<< 3.2.0+2.2.0-4~)\nDescription: memcached extension module for PHP, uses libmemcached\nHomepage: http://pecl.php.net/package/memcached\nDescription-md5: 8dd75c15765c7e1abc72767ad4d0eaba\nSection: php\nPriority: optional\nFilename: pool/main/p/php-memcached/php8.2-memcached_3.2.0+2.2.0-4_amd64.deb\nSize: 42004\nMD5sum: acf8e71b3dae84fd48965434201e2d0e\nSHA256: c765f8fec9d9a59aee69b85bef9d653eade16b75aba048bd3baae8bb17b36adf"
+}

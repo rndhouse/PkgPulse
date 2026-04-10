@@ -1,0 +1,8 @@
+{
+  "package_id": "binutils-dev@2.40-2",
+  "homepage": "https://www.gnu.org/software/binutils/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "35066c624bd9d9f3d7fb9fee8f98556482a4fd0bbbf4a00a285fa877da350257",
+  "raw_entry": "Package: binutils-dev\nSource: binutils\nVersion: 2.40-2\nInstalled-Size: 29200\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: libbfd-dev, libc5-dev\nProvides: libbfd-dev\nDepends: binutils (= 2.40-2), libbinutils (= 2.40-2), libctf0 (= 2.40-2), libctf-nobfd0 (= 2.40-2)\nConflicts: libbfd-dev\nDescription: GNU binary utilities (BFD development files)\nHomepage: https://www.gnu.org/software/binutils/\nDescription-md5: ddc22c04156534b000b4f021b88a6023\nTag: devel::library, devel::machinecode, interface::commandline,\n role::devel-lib, role::program, scope::utility, suite::gnu\nSection: devel\nPriority: optional\nFilename: pool/main/b/binutils/binutils-dev_2.40-2_amd64.deb\nSize: 4174556\nMD5sum: 2fd5a48c887abc6873bc90ad4372dce1\nSHA256: 35066c624bd9d9f3d7fb9fee8f98556482a4fd0bbbf4a00a285fa877da350257"
+}

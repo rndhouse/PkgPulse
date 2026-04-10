@@ -1,0 +1,8 @@
+{
+  "package_id": "dctrl-tools@2.24-3+b1",
+  "homepage": "https://github.com/ajkaijanaho/dctrl-tools",
+  "maintainer": "Rhonda D'Vine <rhonda@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f49f4bb9c09d4a6004e1fc6477a6aa5c6732e3891835d8d80646877239aef40d",
+  "raw_entry": "Package: dctrl-tools\nSource: dctrl-tools (2.24-3)\nVersion: 2.24-3+b1\nInstalled-Size: 422\nMaintainer: Rhonda D'Vine <rhonda@debian.org>\nArchitecture: amd64\nReplaces: grep-dctrl\nProvides: grep-dctrl\nDepends: libc6 (>= 2.14)\nSuggests: apt, debtags\nConflicts: grep-dctrl\nDescription: Command-line tools to process Debian package information\nMulti-Arch: foreign\nHomepage: https://github.com/ajkaijanaho/dctrl-tools\nDescription-md5: 2be4fae2cb5697a030eba7e7ef050401\nTag: admin::package-management, devel::debian, implemented-in::c,\n interface::commandline, role::program, scope::utility, suite::debian,\n use::searching, use::synchronizing, works-with::software:package,\n works-with::text\nSection: utils\nPriority: optional\nFilename: pool/main/d/dctrl-tools/dctrl-tools_2.24-3+b1_amd64.deb\nSize: 103648\nMD5sum: edc1f9bcbba989b07acfb7364d2c85e1\nSHA256: f49f4bb9c09d4a6004e1fc6477a6aa5c6732e3891835d8d80646877239aef40d"
+}

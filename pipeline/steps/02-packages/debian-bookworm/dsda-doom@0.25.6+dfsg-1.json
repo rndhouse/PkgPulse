@@ -1,0 +1,8 @@
+{
+  "package_id": "dsda-doom@0.25.6+dfsg-1",
+  "homepage": "https://github.com/kraflab/dsda-doom",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "584170d2a6ae56969d7dfe6a547fca8fd6506b59872f9a978b6eaa3fbac9b165",
+  "raw_entry": "Package: dsda-doom\nVersion: 0.25.6+dfsg-1\nInstalled-Size: 3275\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: prboom-plus (<< 3:0.25.2-1~), prboom-plus-game-server (<< 3:0.25.2-1~)\nProvides: boom-engine, doom-engine, heretic-engine, hexen-engine\nDepends: libc6 (>= 2.34), libdumb1, libfluidsynth3 (>= 2.0.5), libgcc-s1 (>= 3.0), libgl1, libglu1-mesa | libglu1, libmad0 (>= 0.15.1b-3), libportmidi0, libsdl2-2.0-0 (>= 2.0.12), libsdl2-image-2.0-0 (>= 2.0.5), libsdl2-mixer-2.0-0 (>= 2.0.4), libstdc++6 (>= 5), libvorbisfile3 (>= 1.1.2), zlib1g (>= 1:1.1.4)\nRecommends: freedoom | game-data-packager\nSuggests: ffmpeg\nBreaks: prboom-plus (<< 3:0.25.2-1~), prboom-plus-game-server (<< 3:0.25.2-1~)\nDescription: Doom source port with a focus on demo recording and speedrunning\nHomepage: https://github.com/kraflab/dsda-doom\nDescription-md5: 7d14d21cc6aab9563d36209dd50da28f\nTag: uitoolkit::sdl\nSection: games\nPriority: optional\nFilename: pool/main/d/dsda-doom/dsda-doom_0.25.6+dfsg-1_amd64.deb\nSize: 996020\nMD5sum: 14c788b13532d2ec07a08a971f9e0920\nSHA256: 584170d2a6ae56969d7dfe6a547fca8fd6506b59872f9a978b6eaa3fbac9b165"
+}

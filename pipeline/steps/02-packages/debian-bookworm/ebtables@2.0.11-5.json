@@ -1,0 +1,8 @@
+{
+  "package_id": "ebtables@2.0.11-5",
+  "homepage": "https://netfilter.org/",
+  "maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "39d1d2585d9563fd9d59309b79e7b959ce0ec306475798a4f34f1affa7713ef0",
+  "raw_entry": "Package: ebtables\nVersion: 2.0.11-5\nInstalled-Size: 264\nMaintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: netbase (>= 6.0), libc6 (>= 2.33)\nRecommends: iptables, kmod\nDescription: Ethernet bridge frame table administration\nMulti-Arch: foreign\nHomepage: https://netfilter.org/\nDescription-md5: 1ee8adc32f9027f83fc2926324d15ddf\nTag: admin::kernel, devel::lang:c, devel::library, implemented-in::c,\n interface::commandline, network::firewall, protocol::ethernet,\n role::devel-lib, role::program, scope::utility, security::firewall,\n use::configuring\nSection: net\nPriority: optional\nFilename: pool/main/e/ebtables/ebtables_2.0.11-5_amd64.deb\nSize: 86504\nMD5sum: efdcb72676e26ccc493e237bf0fb842c\nSHA256: 39d1d2585d9563fd9d59309b79e7b959ce0ec306475798a4f34f1affa7713ef0"
+}

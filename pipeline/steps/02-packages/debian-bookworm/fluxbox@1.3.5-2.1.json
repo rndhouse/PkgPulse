@@ -1,0 +1,8 @@
+{
+  "package_id": "fluxbox@1.3.5-2.1",
+  "homepage": "http://fluxbox.org",
+  "maintainer": "Dmitry E. Oboukhov <unera@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d95256f327419cc3a918b245d40d4c34cae0bf16b32ba198dc03539daeb6d766",
+  "raw_entry": "Package: fluxbox\nVersion: 1.3.5-2.1\nInstalled-Size: 4008\nMaintainer: Dmitry E. Oboukhov <unera@debian.org>\nArchitecture: amd64\nProvides: x-window-manager\nDepends: menu (>= 2.1.19), libc6 (>= 2.33), libfontconfig1 (>= 2.12.6), libfribidi0 (>= 0.19.2), libgcc-s1 (>= 3.0), libimlib2 (>= 1.4.5), libstdc++6 (>= 11), libx11-6, libxext6, libxft2 (>> 2.1.1), libxinerama1, libxpm4, libxrandr2, libxrender1\nRecommends: xfonts-terminus, feh | eterm | hsetroot | xloadimage\nSuggests: fbpager, fbdesk, fbautostart\nDescription: Highly configurable and low resource X11 Window manager\nHomepage: http://fluxbox.org\nDescription-md5: 13990cdf4dc1b2dc117250b7023f2e58\nTag: implemented-in::c, interface::graphical, interface::x11, role::program,\n scope::application, uitoolkit::gtk, x11::window-manager\nSection: x11\nPriority: optional\nFilename: pool/main/f/fluxbox/fluxbox_1.3.5-2.1_amd64.deb\nSize: 1201620\nMD5sum: d38043c0c4889d235d586c302ed493cc\nSHA256: d95256f327419cc3a918b245d40d4c34cae0bf16b32ba198dc03539daeb6d766"
+}

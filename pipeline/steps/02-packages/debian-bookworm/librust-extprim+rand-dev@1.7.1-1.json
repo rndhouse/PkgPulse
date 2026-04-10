@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-extprim+rand-dev@1.7.1-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "d705c78c08da7f3f87bf24d2d9c07b6c1a20df35d7790bdec395c61e8729e61d",
+  "raw_entry": "Package: librust-extprim+rand-dev\nSource: rust-extprim\nVersion: 1.7.1-1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-extprim-1+rand-dev (= 1.7.1-1), librust-extprim-1.7+rand-dev (= 1.7.1-1), librust-extprim-1.7.1+rand-dev (= 1.7.1-1)\nDepends: librust-extprim-dev (= 1.7.1-1), librust-rand-0.8+default-dev | librust-rand-0.7+default-dev | librust-rand-0.6+default-dev\nDescription: Extra primitive types (u128, i128) - feature \"rand\"\nMulti-Arch: same\nDescription-md5: 13aca96df4754c32ff7c3b6ba86662f1\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-extprim/librust-extprim+rand-dev_1.7.1-1_amd64.deb\nSize: 1188\nMD5sum: ef9176c9c85eb5e21466013932f37e17\nSHA256: d705c78c08da7f3f87bf24d2d9c07b6c1a20df35d7790bdec395c61e8729e61d"
+}

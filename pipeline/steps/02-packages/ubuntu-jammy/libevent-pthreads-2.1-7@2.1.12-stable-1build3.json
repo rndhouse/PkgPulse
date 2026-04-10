@@ -1,0 +1,8 @@
+{
+  "package_id": "libevent-pthreads-2.1-7@2.1.12-stable-1build3",
+  "homepage": "https://libevent.org/",
+  "maintainer": "Balint Reczey <rbalint@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "078211a125a9ef5a9c7d24eb441761cefde8812b69889f7cee96824b0dc66831",
+  "raw_entry": "Package: libevent-pthreads-2.1-7\nArchitecture: amd64\nVersion: 2.1.12-stable-1build3\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: libevent\nOrigin: Ubuntu\nMaintainer: Balint Reczey <rbalint@ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 46\nDepends: libc6 (>= 2.34), libevent-core-2.1-7 (= 2.1.12-stable-1build3)\nFilename: pool/main/libe/libevent/libevent-pthreads-2.1-7_2.1.12-stable-1build3_amd64.deb\nSize: 7642\nMD5sum: 3795f22f6fb696972e80555b38ab91ab\nSHA1: 939ce50d4a7fc731f9639ca9fb54fc852ba3c57b\nSHA256: 078211a125a9ef5a9c7d24eb441761cefde8812b69889f7cee96824b0dc66831\nSHA512: 1447f03e36a33e9ae5920615ed270306c36e9a5f6afa10ed7c3a11a6a37bb927e4f5e804a5c12872144e5ea0b07f37b166ac418cf789d72df47a83fbe2720279\nHomepage: https://libevent.org/\nDescription: Asynchronous event notification library (pthreads)\nTask: lamp-server\nDescription-md5: 1a5d857791ab89f821f6bb92b9d541ca"
+}

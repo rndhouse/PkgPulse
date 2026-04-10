@@ -1,0 +1,8 @@
+{
+  "package_id": "esbuild@0.17.0-1+b2",
+  "homepage": "https://github.com/evanw/esbuild",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8e268f457e822553fd8de26712c459682c9f21c3b529fdc181515647a128b3a8",
+  "raw_entry": "Package: esbuild\nSource: golang-github-evanw-esbuild (0.17.0-1)\nVersion: 0.17.0-1+b2\nInstalled-Size: 20452\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: amd64\nProvides: node-esbuild (= 0.17.0-1+b2), node-esbuild-linux-x64, node-esbuild-wasm (= 0.17.0-1+b2)\nDepends: libc6 (>= 2.34)\nRecommends: nodejs\nDescription: extremely fast JavaScript bundler and minifier (program)\nHomepage: https://github.com/evanw/esbuild\nBuilt-Using: golang-1.19 (= 1.19.8-2), golang-golang-x-sys (= 0.3.0-1)\nDescription-md5: f7d7c17397288cf23e9634149eb121ad\nStatic-Built-Using: golang-1.19 (= 1.19.8-2), golang-golang-x-sys (= 0.3.0-1)\nSection: javascript\nPriority: optional\nFilename: pool/main/g/golang-github-evanw-esbuild/esbuild_0.17.0-1+b2_amd64.deb\nSize: 5404852\nMD5sum: 949375d22f5a7e635fa1011a009d3a03\nSHA256: 8e268f457e822553fd8de26712c459682c9f21c3b529fdc181515647a128b3a8"
+}

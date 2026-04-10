@@ -1,0 +1,8 @@
+{
+  "package_id": "electronics-microcontrollers@0.3",
+  "homepage": null,
+  "maintainer": "Debian Electronics Team <pkg-electronics-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "1a3a3ad16ef37628ecb2d1dbb07663329ed82214824644eaf4fd065fe61607c8",
+  "raw_entry": "Package: electronics-microcontrollers\nSource: debian-electronics\nVersion: 0.3\nInstalled-Size: 21\nMaintainer: Debian Electronics Team <pkg-electronics-devel@alioth-lists.debian.net>\nArchitecture: all\nDepends: electronics-tasks (= 0.3)\nRecommends: arduino, arduino-core, avarice, avra, avrdude, avrp, bossa, bossa-cli, emu8051, flashrom, gcc-arm-none-eabi, gcc-avr, gnusim8085, gputils, lpc21isp, lpctools, m16c-flash, mcu8051ide, microhope, mspdebug, openocd, sdcc, sdcc-ucsim, simulide, simulpic, teensy-loader-cli, uisp, usbprog\nSuggests: arduino-builder, cl-cluck, libjaylink-dev, nitpic\nDescription: Debian packages for dealing with microcontrollers\nDescription-md5: cfa88b4c4709d6eef8e5b16bc1b7f46e\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-electronics/electronics-microcontrollers_0.3_all.deb\nSize: 4640\nMD5sum: 67bb5eb200be2a560a4b510e1a461649\nSHA256: 1a3a3ad16ef37628ecb2d1dbb07663329ed82214824644eaf4fd065fe61607c8"
+}

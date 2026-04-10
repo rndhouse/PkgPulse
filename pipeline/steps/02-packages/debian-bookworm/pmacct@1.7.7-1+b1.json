@@ -1,0 +1,8 @@
+{
+  "package_id": "pmacct@1.7.7-1+b1",
+  "homepage": "http://www.pmacct.net/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "86a9e056cfcd9bb3b19b45f41e1161709e29e3302cecffe846e7aebce8003b90",
+  "raw_entry": "Package: pmacct\nSource: pmacct (1.7.7-1)\nVersion: 1.7.7-1+b1\nInstalled-Size: 12892\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libjansson4 (>= 2.14), libmariadb3 (>= 3.0.0), libmaxminddb0 (>= 1.0.2), libnetfilter-log1 (>= 0.0.15), libpcap0.8 (>= 1.0.0), libpq5 (>= 9.1~), librabbitmq4 (>= 0.6.0), librdkafka1 (>= 0.9.1), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 5.2), libzmq5 (>= 4.0.1+dfsg), net-tools, psmisc, lsb-base\nDescription: promiscuous mode traffic accountant\nHomepage: http://www.pmacct.net/\nDescription-md5: b114045585d5222f783ee07621e2fae4\nTag: admin::accounting, admin::configuring, devel::lang:sql,\n network::scanner, role::program, scope::utility, use::monitor,\n works-with::db\nSection: net\nPriority: optional\nFilename: pool/main/p/pmacct/pmacct_1.7.7-1+b1_amd64.deb\nSize: 1533500\nMD5sum: 1846cc142757ac1736fdffabe6e30070\nSHA256: 86a9e056cfcd9bb3b19b45f41e1161709e29e3302cecffe846e7aebce8003b90"
+}

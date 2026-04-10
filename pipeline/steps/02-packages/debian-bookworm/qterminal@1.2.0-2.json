@@ -1,0 +1,8 @@
+{
+  "package_id": "qterminal@1.2.0-2",
+  "homepage": "https://github.com/lxqt/qterminal",
+  "maintainer": "LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e1f4a9e4c0d67de3d4ebd0135032396a27f0ab76bddff1a0d551f32bff86ccff",
+  "raw_entry": "Package: qterminal\nVersion: 1.2.0-2\nInstalled-Size: 539\nMaintainer: LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: x-terminal-emulator\nDepends: libc6 (>= 2.34), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.0.2), libqt5gui5 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5widgets5 (>= 5.11.0~rc1), libqt5x11extras5 (>= 5.6.0), libqtermwidget5-1 (>= 1.2.0), libstdc++6 (>= 5), libx11-6\nRecommends: qterminal-l10n\nDescription: Lightweight Qt terminal emulator\nHomepage: https://github.com/lxqt/qterminal\nDescription-md5: 05db54684ae5fcd5755e97a4976bf8c2\nTag: uitoolkit::qt\nSection: x11\nPriority: optional\nFilename: pool/main/q/qterminal/qterminal_1.2.0-2_amd64.deb\nSize: 153068\nMD5sum: 8af8af8ea9c1536c471abd08fb848013\nSHA256: e1f4a9e4c0d67de3d4ebd0135032396a27f0ab76bddff1a0d551f32bff86ccff"
+}

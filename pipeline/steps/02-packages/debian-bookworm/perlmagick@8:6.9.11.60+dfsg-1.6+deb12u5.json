@@ -1,0 +1,8 @@
+{
+  "package_id": "perlmagick@8:6.9.11.60+dfsg-1.6+deb12u5",
+  "homepage": "https://www.imagemagick.org/",
+  "maintainer": "ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8e2aadc73b3d137e19f60a8adfbc4e5a2bcadd0ee830802fe117bd9bbfce6b96",
+  "raw_entry": "Package: perlmagick\nSource: imagemagick\nVersion: 8:6.9.11.60+dfsg-1.6+deb12u5\nInstalled-Size: 12\nMaintainer: ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>\nArchitecture: all\nDepends: imagemagick-6-common (= 8:6.9.11.60+dfsg-1.6+deb12u5), libimage-magick-perl\nPre-Depends: dpkg (>= 1.15.7.2)\nDescription: Perl interface to ImageMagick -- dummy package\nMulti-Arch: foreign\nHomepage: https://www.imagemagick.org/\nDescription-md5: 1f334da72af0f0bfe00d5b5136fed526\nTag: devel::lang:perl, devel::library, implemented-in::perl, role::app-data,\n role::program, role::shared-lib, works-with::image,\n works-with::image:raster\nSection: perl\nPriority: optional\nFilename: pool/main/i/imagemagick/perlmagick_6.9.11.60+dfsg-1.6+deb12u5_all.deb\nSize: 1360\nMD5sum: 1e6bf284ef80f240b25fa8732b151a12\nSHA256: 8e2aadc73b3d137e19f60a8adfbc4e5a2bcadd0ee830802fe117bd9bbfce6b96"
+}

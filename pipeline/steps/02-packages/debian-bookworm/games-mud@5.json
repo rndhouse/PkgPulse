@@ -1,0 +1,8 @@
+{
+  "package_id": "games-mud@5",
+  "homepage": "https://blends.debian.org/games/tasks/",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "35bc0add877964b8ef5520d421c3ee0041f2818faeac9fa9c76efba5c4bd8747",
+  "raw_entry": "Package: games-mud\nSource: debian-games\nVersion: 5\nInstalled-Size: 21\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: games-tasks (= 5)\nRecommends: crossfire-client, kildclient, manaplus, tf, tf5, tintin++, tinymux\nSuggests: minetest\nDescription: Debian's multi-user-dungeon games\nHomepage: https://blends.debian.org/games/tasks/\nDescription-md5: a84a8e1f5bddd1dbceeb3b0ce61ab79a\nTag: game::mud, interface::text-mode, protocol::telnet, role::metapackage,\n role::program, use::gameplaying\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-games/games-mud_5_all.deb\nSize: 5236\nMD5sum: 0dfc54413bf74522dd9066dc951cd0af\nSHA256: 35bc0add877964b8ef5520d421c3ee0041f2818faeac9fa9c76efba5c4bd8747"
+}

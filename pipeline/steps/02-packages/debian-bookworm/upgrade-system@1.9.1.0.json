@@ -1,0 +1,8 @@
+{
+  "package_id": "upgrade-system@1.9.1.0",
+  "homepage": null,
+  "maintainer": "Martin-Éric Racine <martin-eric.racine@iki.fi>",
+  "original_maintainer": null,
+  "sha256": "e4e52bbdf0078b343fab44d7a2805c651230369496dc2cbb6c89ee3d97a2ff78",
+  "raw_entry": "Package: upgrade-system\nVersion: 1.9.1.0\nInstalled-Size: 44\nMaintainer: Martin-Éric Racine <martin-eric.racine@iki.fi>\nArchitecture: all\nDepends: apt (>= 0.7.0), deborphan (>= 1.7.0)\nSuggests: apt-show-versions, debsums, unattended-upgrades\nDescription: command for upgrading and sanitizing a Debian system\nDescription-md5: 962e2d91ed40f3ed6f9cdfc21aa9b6a8\nTag: admin::package-management, implemented-in::shell,\n interface::commandline, role::program, scope::application,\n scope::utility, suite::debian, use::configuring, use::downloading,\n works-with::software:package\nSection: admin\nPriority: optional\nFilename: pool/main/u/upgrade-system/upgrade-system_1.9.1.0_all.deb\nSize: 17108\nMD5sum: 151805f04ece718483d5c28477dd9313\nSHA256: e4e52bbdf0078b343fab44d7a2805c651230369496dc2cbb6c89ee3d97a2ff78"
+}

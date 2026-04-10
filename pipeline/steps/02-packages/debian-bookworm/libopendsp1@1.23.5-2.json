@@ -1,0 +1,8 @@
+{
+  "package_id": "libopendsp1@1.23.5-2",
+  "homepage": "https://iliaplatone.github.io/OpenVLBI/",
+  "maintainer": "Debian Astronomy Team <debian-astro-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8087fbc191c324534ef08aaa54009e0ce2e647456550e36d9cc72a5ffcd9882a",
+  "raw_entry": "Package: libopendsp1\nSource: openvlbi\nVersion: 1.23.5-2\nInstalled-Size: 105\nMaintainer: Debian Astronomy Team <debian-astro-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libopenvlbi1 (<< 1.23)\nDepends: libc6 (>= 2.34), libcfitsio10 (>= 4.2.0~), libfftw3-double3 (>= 3.3.10), libjpeg62-turbo (>= 1.3.1), libpng16-16 (>= 1.6.2-1)\nBreaks: libopenvlbi1 (<< 1.23)\nDescription: OpenDSP signal processing library\nMulti-Arch: same\nHomepage: https://iliaplatone.github.io/OpenVLBI/\nDescription-md5: f383559e92ab6b618e1742a383b06058\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/openvlbi/libopendsp1_1.23.5-2_amd64.deb\nSize: 32392\nMD5sum: a23f1c96ada6e8b92a9c09a8016b564d\nSHA256: 8087fbc191c324534ef08aaa54009e0ce2e647456550e36d9cc72a5ffcd9882a"
+}

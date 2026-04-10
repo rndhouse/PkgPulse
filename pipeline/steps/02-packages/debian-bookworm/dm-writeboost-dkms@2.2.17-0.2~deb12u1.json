@@ -1,0 +1,8 @@
+{
+  "package_id": "dm-writeboost-dkms@2.2.17-0.2~deb12u1",
+  "homepage": "https://github.com/akiradeveloper/dm-writeboost",
+  "maintainer": "Dmitry Smirnov <onlyjob@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a2d82a08745b4adbb3a882ea8b5f5a97b9aaa7868639f37ccdb61b55f021d30b",
+  "raw_entry": "Package: dm-writeboost-dkms\nSource: dm-writeboost\nVersion: 2.2.17-0.2~deb12u1\nInstalled-Size: 138\nMaintainer: Dmitry Smirnov <onlyjob@debian.org>\nArchitecture: all\nDepends: dkms (>= 2.1.0.0)\nRecommends: kmod, dmsetup, writeboost\nDescription: log-structured caching for Linux\nHomepage: https://github.com/akiradeveloper/dm-writeboost\nDescription-md5: f31e3a9e5e9bd1dcfc6fc960a5d44843\nSection: kernel\nPriority: optional\nFilename: pool/main/d/dm-writeboost/dm-writeboost-dkms_2.2.17-0.2~deb12u1_all.deb\nSize: 33032\nMD5sum: 9f7d44d3c3a92153f2f9fa6290dbb6b9\nSHA256: a2d82a08745b4adbb3a882ea8b5f5a97b9aaa7868639f37ccdb61b55f021d30b"
+}

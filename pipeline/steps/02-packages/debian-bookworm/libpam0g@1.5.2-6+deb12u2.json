@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam0g@1.5.2-6+deb12u2",
+  "homepage": "http://www.linux-pam.org/",
+  "maintainer": "Sam Hartman <hartmans@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a06f889caf9e97ccf04dedec0905573916bc6ec3366ade2c6ef8900047fd5cc1",
+  "raw_entry": "Package: libpam0g\nSource: pam\nVersion: 1.5.2-6+deb12u2\nInstalled-Size: 215\nMaintainer: Sam Hartman <hartmans@debian.org>\nArchitecture: amd64\nReplaces: libpam0g-util\nDepends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), debconf (>= 0.5) | debconf-2.0\nSuggests: libpam-doc\nDescription: Pluggable Authentication Modules library\nMulti-Arch: same\nHomepage: http://www.linux-pam.org/\nDescription-md5: af00a40029e1e1d2ad04c042c3b18095\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/pam/libpam0g_1.5.2-6+deb12u2_amd64.deb\nSize: 92060\nMD5sum: fd3fc60786cc3e7e4b8b8a988815149e\nSHA256: a06f889caf9e97ccf04dedec0905573916bc6ec3366ade2c6ef8900047fd5cc1"
+}

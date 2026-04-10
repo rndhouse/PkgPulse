@@ -1,0 +1,8 @@
+{
+  "package_id": "xinit@1.4.0-1",
+  "homepage": null,
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "07e6c9d0cac709b568b07f6df0256e4753d45230ada10632c1b67ff471dd6590",
+  "raw_entry": "Package: xinit\nVersion: 1.4.0-1\nInstalled-Size: 84\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.11), libx11-6, coreutils (>= 7.4-1), x11-common, xauth\nRecommends: xserver-xorg | xserver, xterm | x-session-manager | x-window-manager | x-terminal-emulator\nDescription: X server initialisation tool\nDescription-md5: d1a59408a40e4b7d5f1e952907662c93\nTag: interface::commandline, interface::daemon, interface::graphical,\n interface::x11, network::server, role::program, x11::application\nSection: x11\nPriority: optional\nFilename: pool/main/x/xinit/xinit_1.4.0-1_amd64.deb\nSize: 50152\nMD5sum: 08f7234bbe83e81cb762098e55b5ebe3\nSHA256: 07e6c9d0cac709b568b07f6df0256e4753d45230ada10632c1b67ff471dd6590"
+}

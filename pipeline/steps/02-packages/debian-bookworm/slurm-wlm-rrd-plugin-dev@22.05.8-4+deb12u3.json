@@ -1,0 +1,8 @@
+{
+  "package_id": "slurm-wlm-rrd-plugin-dev@22.05.8-4+deb12u3",
+  "homepage": "http://slurm.schedmd.com",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a498cf25e8d9dce207626f0b7a6ad3f0ed9e7345f6487e588fcd59a63757b2fc",
+  "raw_entry": "Package: slurm-wlm-rrd-plugin-dev\nSource: slurm-wlm\nVersion: 22.05.8-4+deb12u3\nInstalled-Size: 88\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nReplaces: slurm-wlm-basic-plugins-dev (<< 22.05.7-1)\nDepends: slurm-wlm-basic-plugins-dev (= 22.05.8-4+deb12u3), slurm-wlm-rrd-plugin (= 22.05.8-4+deb12u3)\nBreaks: slurm-wlm-basic-plugins-dev (<< 22.05.7-1)\nDescription: Slurm RRD plugins development files\nHomepage: http://slurm.schedmd.com\nDescription-md5: 770d9fa74c770b015a2aa5952d45abae\nSection: devel\nPriority: optional\nFilename: pool/main/s/slurm-wlm/slurm-wlm-rrd-plugin-dev_22.05.8-4+deb12u3_amd64.deb\nSize: 21344\nMD5sum: 4f1561f06efc23414297f5acf8422326\nSHA256: a498cf25e8d9dce207626f0b7a6ad3f0ed9e7345f6487e588fcd59a63757b2fc"
+}

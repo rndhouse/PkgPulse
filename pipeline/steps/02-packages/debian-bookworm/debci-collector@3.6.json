@@ -1,0 +1,8 @@
+{
+  "package_id": "debci-collector@3.6",
+  "homepage": "http://ci.debian.net/",
+  "maintainer": "Debian CI team <team+ci@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8e103f0cf234878669a181da186e608bd999ba56ad910848180394bc3508ee2d",
+  "raw_entry": "Package: debci-collector\nSource: debci\nVersion: 3.6\nInstalled-Size: 74\nMaintainer: Debian CI team <team+ci@tracker.debian.org>\nArchitecture: all\nReplaces: debci (<< 2.6~)\nDepends: debci (= 3.6)\nRecommends: rabbitmq-server\nBreaks: debci (<< 2.6~)\nDescription: continuous integration system for Debian (collector daemon)\nHomepage: http://ci.debian.net/\nDescription-md5: 8c3977a7b69680497852f25220104f1f\nSection: devel\nPriority: optional\nFilename: pool/main/d/debci/debci-collector_3.6_all.deb\nSize: 21468\nMD5sum: d549406c247ca425ede6dd79ba9f9fc5\nSHA256: 8e103f0cf234878669a181da186e608bd999ba56ad910848180394bc3508ee2d"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "rpcbind@1.2.6-2build1",
+  "homepage": "http://sourceforge.net/projects/rpcbind/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Josue Ortega <josue@debian.org>",
+  "sha256": "40f5113c7d8711c2ac8ad50ffee7fa0890731e22da0a99bee3fbc6cdd1f451ac",
+  "raw_entry": "Package: rpcbind\nArchitecture: amd64\nVersion: 1.2.6-2build1\nPriority: optional\nSection: net\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Josue Ortega <josue@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 156\nProvides: portmap\nPre-Depends: init-system-helpers (>= 1.54~)\nDepends: libc6 (>= 2.34), libsystemd0, libtirpc3 (>= 1.0.2), libwrap0 (>= 7.6-4~), lsb-base (>= 4.1+Debian3), adduser\nConflicts: portmap\nBreaks: libc-bin (<< 2.16)\nReplaces: libc-bin (<< 2.16)\nFilename: pool/main/r/rpcbind/rpcbind_1.2.6-2build1_amd64.deb\nSize: 46608\nMD5sum: 51a95bb17c900070a65bbcec8a60752e\nSHA1: bf0a56d5340bcc1ea041e0ee6150ac45f67fda07\nSHA256: 40f5113c7d8711c2ac8ad50ffee7fa0890731e22da0a99bee3fbc6cdd1f451ac\nSHA512: 75ac379829006f0a2f95a0a00376edf9d5e808221243ce1cd91c14c822e01a7f72b9bd481439a50d5bc32babb0be5c9abf186809ddbab9470731d45b727f0466\nHomepage: http://sourceforge.net/projects/rpcbind/\nDescription: converts RPC program numbers into universal addresses\nDescription-md5: 595a8e4c17168e18f4843c47dfec5895"
+}

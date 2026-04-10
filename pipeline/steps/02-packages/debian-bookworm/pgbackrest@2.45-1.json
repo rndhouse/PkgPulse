@@ -1,0 +1,8 @@
+{
+  "package_id": "pgbackrest@2.45-1",
+  "homepage": "https://www.pgbackrest.org/",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0a31a68908563564023505056606ff1240bfbb4071f2bf3d8d4e94344654bdb0",
+  "raw_entry": "Package: pgbackrest\nVersion: 2.45-1\nInstalled-Size: 1035\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nDepends: postgresql-common, libbz2-1.0, libc6 (>= 2.34), liblz4-1 (>= 0.0~r127), libpq5, libssl3 (>= 3.0.0), libxml2 (>= 2.7.4), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: pgbackrest-doc, check-pgbackrest\nDescription: Reliable PostgreSQL Backup & Restore\nHomepage: https://www.pgbackrest.org/\nDescription-md5: 5f2d2bfe77ddb4d5cc07e62e055f8983\nSection: database\nPriority: optional\nFilename: pool/main/p/pgbackrest/pgbackrest_2.45-1_amd64.deb\nSize: 401952\nMD5sum: 468171a5fe61a36e35b5af638a8ac04c\nSHA256: 0a31a68908563564023505056606ff1240bfbb4071f2bf3d8d4e94344654bdb0"
+}

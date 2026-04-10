@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-bus-ifpga23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/guides/rawdevs/ifpga_rawdev.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4fc42ae0b21dcd8c67b6f1f2580ffdae97cfdfb6bdcc3ea74ead2e0e505123b5",
+  "raw_entry": "Package: librte-bus-ifpga23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 48\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.7), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-pci23 (>= 22.11~rc2), librte-rawdev23 (>= 22.11), librte-telemetry23 (>= 21.08)\nDescription: Data Plane Development Kit (librte-bus-ifpga runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/guides/rawdevs/ifpga_rawdev.html\nDescription-md5: 30ad062022b683e13b3839301b544dd1\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-bus-ifpga23_22.11.11-0+deb12u1_amd64.deb\nSize: 16700\nMD5sum: f93915dcbfc747a6f819758bc4dcf571\nSHA256: 4fc42ae0b21dcd8c67b6f1f2580ffdae97cfdfb6bdcc3ea74ead2e0e505123b5"
+}

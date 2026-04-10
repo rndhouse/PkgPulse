@@ -1,0 +1,8 @@
+{
+  "package_id": "gmp-ecm@7.0.5+ds-1",
+  "homepage": "https://gitlab.inria.fr/zimmerma/ecm",
+  "maintainer": "Debian Math Team <team+math@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "749207630a6f7802d21e9ab541bcffd1113f96ebc2d4cf8cb13ec2010604d5d0",
+  "raw_entry": "Package: gmp-ecm\nVersion: 7.0.5+ds-1\nInstalled-Size: 494\nMaintainer: Debian Math Team <team+math@tracker.debian.org>\nArchitecture: amd64\nReplaces: ecm (<< 1.00-2)\nDepends: libc6 (>= 2.7), libecm1 (>= 7.0.5+ds), libgmp10 (>= 2:6.2.1+dfsg)\nBreaks: ecm (<< 1.00-2)\nDescription: Factor integers using the Elliptic Curve Method\nMulti-Arch: foreign\nHomepage: https://gitlab.inria.fr/zimmerma/ecm\nDescription-md5: aa8a1ad2382ce8ce2808bef77751b023\nTag: field::mathematics, implemented-in::TODO, implemented-in::c,\n interface::commandline, role::program, science::calculation,\n scope::utility, use::calculating\nSection: math\nPriority: optional\nFilename: pool/main/g/gmp-ecm/gmp-ecm_7.0.5+ds-1_amd64.deb\nSize: 277328\nMD5sum: d7f11ab00f521f309406e53331098083\nSHA256: 749207630a6f7802d21e9ab541bcffd1113f96ebc2d4cf8cb13ec2010604d5d0"
+}

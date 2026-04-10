@@ -1,0 +1,8 @@
+{
+  "package_id": "natpmpc@20150609-7.1+b2",
+  "homepage": "http://miniupnp.free.fr/libnatpmp.html",
+  "maintainer": "Thomas Goirand <zigo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "46923fa61e1bff9bc3136177ad172227b4babfa22e9516a23d2fac5955fd91ee",
+  "raw_entry": "Package: natpmpc\nSource: libnatpmp (20150609-7.1)\nVersion: 20150609-7.1+b2\nInstalled-Size: 31\nMaintainer: Thomas Goirand <zigo@debian.org>\nArchitecture: amd64\nReplaces: natpmp-utils (<< 20150609)\nDepends: libc6 (>= 2.34), libnatpmp1 (>= 20150609)\nBreaks: natpmp-utils (<< 20150609)\nDescription: portable and fully compliant implementation of NAT-PMP (client)\nHomepage: http://miniupnp.free.fr/libnatpmp.html\nDescription-md5: 3e6836b51e54105ace203d12cfd308e2\nSection: net\nPriority: optional\nFilename: pool/main/libn/libnatpmp/natpmpc_20150609-7.1+b2_amd64.deb\nSize: 8600\nMD5sum: 62c3e682724e06fa5c381e224315ee3b\nSHA256: 46923fa61e1bff9bc3136177ad172227b4babfa22e9516a23d2fac5955fd91ee"
+}

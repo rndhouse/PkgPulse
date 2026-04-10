@@ -1,0 +1,8 @@
+{
+  "package_id": "libsmi2ldbl@0.4.8+dfsg2-16",
+  "homepage": "http://www.ibr.cs.tu-bs.de/projects/libsmi/",
+  "maintainer": "Vincent Bernat <bernat@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e3939603fa06f370f051289eab0e1cbd3f6c192f0e741e8fd8280f0760211359",
+  "raw_entry": "Package: libsmi2ldbl\nSource: libsmi\nVersion: 0.4.8+dfsg2-16\nInstalled-Size: 445\nMaintainer: Vincent Bernat <bernat@debian.org>\nArchitecture: amd64\nReplaces: libsmi0, libsmi1, libsmi2\nDepends: libc6 (>= 2.14)\nSuggests: snmp-mibs-downloader\nConflicts: libsmi0, libsmi1, libsmi2\nDescription: library to access SMI MIB information\nMulti-Arch: same\nHomepage: http://www.ibr.cs.tu-bs.de/projects/libsmi/\nDescription-md5: 6f50a74107845acd616a0ac7df918e68\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libs/libsmi/libsmi2ldbl_0.4.8+dfsg2-16_amd64.deb\nSize: 122784\nMD5sum: 70026326a68e179fadec55a79818bb59\nSHA256: e3939603fa06f370f051289eab0e1cbd3f6c192f0e741e8fd8280f0760211359"
+}

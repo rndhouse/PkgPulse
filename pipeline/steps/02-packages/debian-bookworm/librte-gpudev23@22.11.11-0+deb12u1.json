@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-gpudev23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/guides/gpus/overview.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ee75e5839abb4725c2f9ffdaa17394d34f36db258bbe5baeb7f7adeff406e7aa",
+  "raw_entry": "Package: librte-gpudev23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 57\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 18.05), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-gpudev runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/guides/gpus/overview.html\nDescription-md5: 672e4fdfe8dc00f57673ebed45bd1997\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-gpudev23_22.11.11-0+deb12u1_amd64.deb\nSize: 19960\nMD5sum: 108e0b56fce2c488f38dfa249f1a65a8\nSHA256: ee75e5839abb4725c2f9ffdaa17394d34f36db258bbe5baeb7f7adeff406e7aa"
+}

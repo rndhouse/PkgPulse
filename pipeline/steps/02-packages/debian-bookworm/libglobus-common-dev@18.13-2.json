@@ -1,0 +1,8 @@
+{
+  "package_id": "libglobus-common-dev@18.13-2",
+  "homepage": "https://github.com/gridcf/gct/",
+  "maintainer": "Mattias Ellert <mattias.ellert@physics.uu.se>",
+  "original_maintainer": null,
+  "sha256": "870947545b2f12e5e4708da0fd14366bdb7ef8014114a4cadd1ecfddac452c48",
+  "raw_entry": "Package: libglobus-common-dev\nSource: globus-common\nVersion: 18.13-2\nInstalled-Size: 338\nMaintainer: Mattias Ellert <mattias.ellert@physics.uu.se>\nArchitecture: amd64\nReplaces: globus-core (<< 10), libglobus-usage-dev (<< 6)\nDepends: libglobus-common0 (= 18.13-2), perl:any, libltdl-dev\nSuggests: libglobus-common-doc (= 18.13-2)\nConflicts: globus-core (<< 10), libglobus-usage-dev (<< 6)\nDescription: Grid Community Toolkit - Common Library Development Files\nMulti-Arch: same\nHomepage: https://github.com/gridcf/gct/\nDescription-md5: 26f9802a0897a7d169226316e94fd2f5\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/globus-common/libglobus-common-dev_18.13-2_amd64.deb\nSize: 48596\nMD5sum: b928484362054adaca92e23dcc97247d\nSHA256: 870947545b2f12e5e4708da0fd14366bdb7ef8014114a4cadd1ecfddac452c48"
+}

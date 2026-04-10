@@ -1,0 +1,8 @@
+{
+  "package_id": "proguard-cli@6.2.2-3",
+  "homepage": "http://proguard.sourceforge.net",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "07e8415788ed0c51ae950d6ec1f4ab55b32a60083b502dd7d814c2bb79fff0bb",
+  "raw_entry": "Package: proguard-cli\nSource: proguard\nVersion: 6.2.2-3\nInstalled-Size: 11\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: proguard (<< 5.3.2-1~)\nDepends: default-jre-headless | java5-runtime-headless, libproguard-java\nBreaks: proguard (<< 5.3.2-1~)\nDescription: Java class file shrinker, optimizer, and obfuscator (CLI)\nHomepage: http://proguard.sourceforge.net\nDescription-md5: e3411d0a27aa1797bc0792ab89265621\nSection: devel\nPriority: optional\nFilename: pool/main/p/proguard/proguard-cli_6.2.2-3_all.deb\nSize: 2872\nMD5sum: 4cde000d14f0998fd99a676c94cdb4c6\nSHA256: 07e8415788ed0c51ae950d6ec1f4ab55b32a60083b502dd7d814c2bb79fff0bb"
+}

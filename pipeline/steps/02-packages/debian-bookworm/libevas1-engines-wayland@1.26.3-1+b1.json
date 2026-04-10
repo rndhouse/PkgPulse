@@ -1,0 +1,8 @@
+{
+  "package_id": "libevas1-engines-wayland@1.26.3-1+b1",
+  "homepage": "https://www.enlightenment.org",
+  "maintainer": "Debian Pkg-e Team <pkg-e-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4121ba8409f8d797d318c7168804745e9df993a40ffea6c19edace6bfedf206e",
+  "raw_entry": "Package: libevas1-engines-wayland\nSource: efl (1.26.3-1)\nVersion: 1.26.3-1+b1\nInstalled-Size: 329\nMaintainer: Debian Pkg-e Team <pkg-e-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libevas-engines, libevas-engines-extras\nProvides: libevas1-engine\nDepends: libc6 (>= 2.34), libecore-evas1 (>= 1.26.3-0~eo), libecore-input1 (>= 1.26.3-0~eo), libecore-wl2-1 (>= 1.26.3-0~eo), libecore-x1 (>= 1.26.3-0~eo), libecore1 (>= 1.26.3-0~eo), libegl1, libeina1a (>= 1.26.3-0~eo), libevas1 (>= 1.26.3-0~eo), libgles2, libwayland-egl1 (>= 1.15.0), libwayland-server0 (>= 1.9.91), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0)\nBreaks: enlightenment (<< 0.24.0-1), libeina1a (<< 1.26.3)\nDescription: Evas module providing the Wayland engine\nMulti-Arch: same\nHomepage: https://www.enlightenment.org\nDescription-md5: 60966f89e6f9966b0db80cfbe9154307\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/efl/libevas1-engines-wayland_1.26.3-1+b1_amd64.deb\nSize: 105036\nMD5sum: 239bfa1756547d211b008774fe18a716\nSHA256: 4121ba8409f8d797d318c7168804745e9df993a40ffea6c19edace6bfedf206e"
+}

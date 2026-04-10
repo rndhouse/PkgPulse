@@ -1,0 +1,8 @@
+{
+  "package_id": "diatheke@1.9.0+dfsg-4+b4",
+  "homepage": "https://www.crosswire.org/sword/",
+  "maintainer": "CrossWire Packaging Team <pkg-crosswire-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "65b337d12905cf4a5b264423bba7bed5c9f06a152ac694846cf7f6d704ba230a",
+  "raw_entry": "Package: diatheke\nSource: sword (1.9.0+dfsg-4)\nVersion: 1.9.0+dfsg-4+b4\nInstalled-Size: 247\nMaintainer: CrossWire Packaging Team <pkg-crosswire-devel@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: sword-frontend\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 5), libsword1.9.0 (>= 1.9.0+dfsg)\nDescription: command line bible browsing and search tool\nMulti-Arch: foreign\nHomepage: https://www.crosswire.org/sword/\nDescription-md5: ff36e5e7d80e12c769fe3ae475c039a3\nTag: devel::lang:perl, devel::library, implemented-in::c,\n implemented-in::perl, interface::commandline, interface::web,\n role::devel-lib, role::program, scope::utility, use::searching,\n web::cgi, works-with-format::html, works-with::text\nSection: text\nPriority: optional\nFilename: pool/main/s/sword/diatheke_1.9.0+dfsg-4+b4_amd64.deb\nSize: 79880\nMD5sum: 2172515f7a4cb09ad274f66e6cb3c2e5\nSHA256: 65b337d12905cf4a5b264423bba7bed5c9f06a152ac694846cf7f6d704ba230a"
+}

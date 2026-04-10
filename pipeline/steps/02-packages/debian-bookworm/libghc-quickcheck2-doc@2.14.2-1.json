@@ -1,0 +1,8 @@
+{
+  "package_id": "libghc-quickcheck2-doc@2.14.2-1",
+  "homepage": "https://github.com/nick8325/quickcheck",
+  "maintainer": "Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ff582b5b337f0b71757570244c92b12a940d510fa283dc6efd0230a49d6e043a",
+  "raw_entry": "Package: libghc-quickcheck2-doc\nSource: haskell-quickcheck\nVersion: 2.14.2-1\nInstalled-Size: 6081\nMaintainer: Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libghc-quickcheck-doc (<< 2.1.0.1-6)\nDepends: haddock-interface-38, sgml-base (>= 1.28)\nRecommends: ghc-doc, libghc-quickcheck2-dev, libghc-random-doc, libjs-mathjax\nSuggests: libghc-quickcheck2-prof\nConflicts: libghc-quickcheck-doc (<< 2.1.0.1-6)\nDescription: Haskell automatic testing library for GHC; documentation\nHomepage: https://github.com/nick8325/quickcheck\nDescription-md5: e8ce978b93ab8a9a472d4e6d339b211d\nTag: devel::doc, devel::lang:haskell, devel::testing-qa, role::documentation\nSection: doc\nPriority: optional\nFilename: pool/main/h/haskell-quickcheck/libghc-quickcheck2-doc_2.14.2-1_all.deb\nSize: 285012\nMD5sum: effd4d1cfc01ee7c447248612e9d9d57\nSHA256: ff582b5b337f0b71757570244c92b12a940d510fa283dc6efd0230a49d6e043a"
+}

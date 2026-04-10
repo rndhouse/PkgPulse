@@ -1,0 +1,8 @@
+{
+  "package_id": "gpg-wks-server@2.2.40-1.1+deb12u2",
+  "homepage": "https://www.gnupg.org/",
+  "maintainer": "Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1876b0086c2cdb2847121d25c487886f262a22c0e8c04df3875d73b4fe765590",
+  "raw_entry": "Package: gpg-wks-server\nSource: gnupg2\nVersion: 2.2.40-1.1+deb12u2\nInstalled-Size: 658\nMaintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: gpg (= 2.2.40-1.1+deb12u2), gpg-agent (= 2.2.40-1.1+deb12u2), libc6 (>= 2.34), libgcrypt20 (>= 1.10.0), libgpg-error0 (>= 1.42)\nRecommends: gnupg (= 2.2.40-1.1+deb12u2)\nDescription: GNU privacy guard - Web Key Service server\nMulti-Arch: foreign\nHomepage: https://www.gnupg.org/\nDescription-md5: e2eb43281beac2769941e9e1f37dd8a2\nSection: utils\nPriority: optional\nFilename: pool/main/g/gnupg2/gpg-wks-server_2.2.40-1.1+deb12u2_amd64.deb\nSize: 531476\nMD5sum: bd0c7629bb588e5e9f99ef207547820c\nSHA256: 1876b0086c2cdb2847121d25c487886f262a22c0e8c04df3875d73b4fe765590"
+}

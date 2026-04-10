@@ -1,0 +1,8 @@
+{
+  "package_id": "dbus-x11@1.12.20-2ubuntu4",
+  "homepage": "https://dbus.freedesktop.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "sha256": "2187e0ff9ebc9286bb65d2c604b6b7fce7918c0110153cab74a8cbb6e3184120",
+  "raw_entry": "Package: dbus-x11\nArchitecture: amd64\nVersion: 1.12.20-2ubuntu4\nMulti-Arch: foreign\nPriority: optional\nSection: x11\nSource: dbus\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 161\nProvides: dbus-session-bus\nDepends: dbus, libc6 (>= 2.34), libdbus-1-3 (= 1.12.20-2ubuntu4), libx11-6\nFilename: pool/main/d/dbus/dbus-x11_1.12.20-2ubuntu4_amd64.deb\nSize: 22990\nMD5sum: 6bf9d7891ce7edb32868d45956ac8130\nSHA1: 321e1a7e63419ca1f2941a7d57b72d7c5d817bab\nSHA256: 2187e0ff9ebc9286bb65d2c604b6b7fce7918c0110153cab74a8cbb6e3184120\nSHA512: 2ad68aaee9cde7c9dbb370e25db606aa183b80baa3d83a29fb1769a38aeab6a61c745b4bdac3f0616ba74779b118b5bb42502238e1e600f70d8d79bb1806f528\nHomepage: https://dbus.freedesktop.org/\nDescription: simple interprocess messaging system (X11 deps)\nTask: ubuntu-live, ubuntu-wsl, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-live\nDescription-md5: 101d13ea029d06116b86761850faa2f3"
+}

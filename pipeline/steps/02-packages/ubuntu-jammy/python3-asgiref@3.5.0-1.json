@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-asgiref@3.5.0-1",
+  "homepage": "https://github.com/django/asgiref/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "sha256": "3eec0b3311b71d28649e1363ea6797093232517eb88fdeb816e1aaafcd6c2473",
+  "raw_entry": "Package: python3-asgiref\nArchitecture: all\nVersion: 3.5.0-1\nPriority: optional\nSection: python\nSource: python-asgiref\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Python Team <team+python@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 91\nDepends: python3-typing-extensions | python3 (>> 3.8), python3:any\nBreaks: python3-asgi-ipc (<< 2), python3-asgi-redis (<< 2), python3-daphne (<< 2), python3-django-channels (<< 2)\nFilename: pool/main/p/python-asgiref/python3-asgiref_3.5.0-1_all.deb\nSize: 23940\nMD5sum: 55653c0d393f418626188317b0b89f45\nSHA1: 94a5db8f1aa5837f02a9477910a2d2d745dce1ac\nSHA256: 3eec0b3311b71d28649e1363ea6797093232517eb88fdeb816e1aaafcd6c2473\nSHA512: fdd47b9b273eccee28f2eb441df64e5a7d9b87af845fcaf67458091ce2fc18ff4c7da3c6ff030c897046149a4241d1a07cd835c2149d48db5dbe9991eda7f42e\nHomepage: https://github.com/django/asgiref/\nDescription: ASGI in-memory channel layer (Python3 version)\nDescription-md5: c2b26cc335f46cd5a3cfc0d595e0055c"
+}

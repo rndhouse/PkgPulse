@@ -1,0 +1,8 @@
+{
+  "package_id": "flatzinc@6.2.0-5",
+  "homepage": "http://www.gecode.org/flatzinc.html",
+  "maintainer": "Kari Pahula <kaol@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1690fbdf83cb6a83ec2f9fa7978146a4e4c79ad9081527ddd713a60a1ae632b6",
+  "raw_entry": "Package: flatzinc\nSource: gecode\nVersion: 6.2.0-5\nInstalled-Size: 247\nMaintainer: Kari Pahula <kaol@debian.org>\nArchitecture: amd64\nReplaces: minizinc (<< 2.4.1)\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libgecode49, libgecodeflatzinc49, libgecodegist49, libstdc++6 (>= 5.2)\nRecommends: minizinc\nBreaks: minizinc (<< 2.4.1)\nDescription: constraint problem modelling language\nHomepage: http://www.gecode.org/flatzinc.html\nDescription-md5: ca31fe08e8cd4b702df21cd78963002e\nSection: devel\nPriority: optional\nFilename: pool/main/g/gecode/flatzinc_6.2.0-5_amd64.deb\nSize: 76220\nMD5sum: ad46090619871ff7b2673294ad689ada\nSHA256: 1690fbdf83cb6a83ec2f9fa7978146a4e4c79ad9081527ddd713a60a1ae632b6"
+}

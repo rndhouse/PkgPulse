@@ -1,0 +1,8 @@
+{
+  "package_id": "gstreamer1.0-packagekit@1.2.6-5",
+  "homepage": "https://www.freedesktop.org/software/PackageKit/",
+  "maintainer": "Matthias Klumpp <mak@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4882466dcd2a08dd41a8e139d2fe1994fc05f8c1c8baec8833d17341a3ab8e9a",
+  "raw_entry": "Package: gstreamer1.0-packagekit\nSource: packagekit\nVersion: 1.2.6-5\nInstalled-Size: 43\nMaintainer: Matthias Klumpp <mak@debian.org>\nArchitecture: amd64\nReplaces: gstreamer0.10-packagekit\nDepends: packagekit (= 1.2.6-5), libc6 (>= 2.34), libglib2.0-0 (>= 2.54), libgstreamer1.0-0 (>= 1.0.0), libpackagekit-glib2-18 (>= 0.9.4)\nRecommends: gnome-software | apper | packagekit-installer\nConflicts: gstreamer0.10-packagekit\nDescription: GStreamer plugin to install codecs using PackageKit\nHomepage: https://www.freedesktop.org/software/PackageKit/\nDescription-md5: d4c358565f52f6ba77fa2cb00080142c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/packagekit/gstreamer1.0-packagekit_1.2.6-5_amd64.deb\nSize: 12224\nMD5sum: bcc86c339945dbccd6b4ef345b4f690c\nSHA256: 4882466dcd2a08dd41a8e139d2fe1994fc05f8c1c8baec8833d17341a3ab8e9a"
+}

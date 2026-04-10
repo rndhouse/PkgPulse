@@ -1,0 +1,8 @@
+{
+  "package_id": "libwcs7@7.12+ds-1+b2",
+  "homepage": "https://www.atnf.csiro.au/people/mcalabre/WCS/",
+  "maintainer": "Debian Astronomy Team <debian-astro-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5f878a6b89fac39a86171b5f06cf279b4e136aaacf2e69a9565c15d3bf24195c",
+  "raw_entry": "Package: libwcs7\nSource: wcslib (7.12+ds-1)\nVersion: 7.12+ds-1+b2\nInstalled-Size: 1608\nMaintainer: Debian Astronomy Team <debian-astro-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.29)\nBreaks: python3-astropy (<= 4.2-3)\nDescription: Implementation of the FITS WCS standard\nMulti-Arch: same\nHomepage: https://www.atnf.csiro.au/people/mcalabre/WCS/\nDescription-md5: 23ad28edea2af35e49b0bcded8a8ff40\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/w/wcslib/libwcs7_7.12+ds-1+b2_amd64.deb\nSize: 280728\nMD5sum: 39942743313be0156963557f4dade507\nSHA256: 5f878a6b89fac39a86171b5f06cf279b4e136aaacf2e69a9565c15d3bf24195c"
+}

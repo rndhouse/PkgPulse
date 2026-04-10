@@ -1,0 +1,8 @@
+{
+  "package_id": "libreoffice-dev@4:7.4.7-1+deb12u10",
+  "homepage": "http://www.libreoffice.org",
+  "maintainer": "Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "664645b207de1b462747e93e5dfa8062bcad18e5af533a47d3309268eca15dbe",
+  "raw_entry": "Package: libreoffice-dev\nSource: libreoffice\nVersion: 4:7.4.7-1+deb12u10\nInstalled-Size: 1078\nMaintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>\nArchitecture: amd64\nReplaces: libreoffice-dev-common (<< 1:5.4.1~)\nDepends: libreoffice-core-nogui (= 4:7.4.7-1+deb12u10) | libreoffice-core (= 4:7.4.7-1+deb12u10), libreoffice-dev-common (= 4:7.4.7-1+deb12u10), cpp, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), libuno-sal3 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3 (>= 1.4.0)\nRecommends: g++, libreoffice-java-common (>= 4:7.4.7~), default-jre (>= 2:1.8) | java-runtime (>= 8) | java8-runtime | jre\nSuggests: libmythes-dev, libreoffice-dev-doc, libreofficekit-dev\nConflicts: libreoffice (<< 1:5.2.5-2~), libreoffice-dev-doc (<< 1:5.2.5-2~)\nBreaks: libreoffice-dev-common (<< 1:5.4.1~)\nDescription: office productivity suite -- SDK -- architecture-dependent parts\nHomepage: http://www.libreoffice.org\nDescription-md5: fa13d1087845b42e8db65349b0428d09\nTag: devel::library, role::devel-lib, suite::TODO\nSection: devel\nPriority: optional\nFilename: pool/main/libr/libreoffice/libreoffice-dev_7.4.7-1+deb12u10_amd64.deb\nSize: 348720\nMD5sum: b2d5e7f8a9a78ce849a3c52cd6013c35\nSHA256: 664645b207de1b462747e93e5dfa8062bcad18e5af533a47d3309268eca15dbe"
+}

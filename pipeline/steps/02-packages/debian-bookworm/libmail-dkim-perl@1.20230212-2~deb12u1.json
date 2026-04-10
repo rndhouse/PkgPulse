@@ -1,0 +1,8 @@
+{
+  "package_id": "libmail-dkim-perl@1.20230212-2~deb12u1",
+  "homepage": "https://dkimproxy.sourceforge.net",
+  "maintainer": "Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c4ff2ac9b298d8e9e4ca0ddf0759d68b48afaba8c0e37c66347f14c855764283",
+  "raw_entry": "Package: libmail-dkim-perl\nVersion: 1.20230212-2~deb12u1\nInstalled-Size: 464\nMaintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: perl:any, libcrypt-openssl-rsa-perl, libdigest-sha-perl, liberror-perl, libgetopt-long-descriptive-perl, libmail-authenticationresults-perl, libmailtools-perl, libnet-dns-perl\nDescription: module to cryptographically identify the sender of email\nHomepage: https://dkimproxy.sourceforge.net\nDescription-md5: b1421cf8c7be9adc4d6bcfe00d4713d2\nTag: devel::lang:perl, devel::library, implemented-in::perl, mail::filters,\n mail::smtp, protocol::smtp, role::devel-lib, role::program,\n security::authentication, security::cryptography, security::integrity,\n use::checking, works-with::mail, works-with::text, works-with::unicode\nSection: perl\nPriority: optional\nFilename: pool/main/libm/libmail-dkim-perl/libmail-dkim-perl_1.20230212-2~deb12u1_all.deb\nSize: 167472\nMD5sum: 54fdee1403e2b58ec42a0f4f7ce3781b\nSHA256: c4ff2ac9b298d8e9e4ca0ddf0759d68b48afaba8c0e37c66347f14c855764283"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-bstr+serde-dev@0.2.17-1+b1",
+  "homepage": "https://github.com/BurntSushi/bstr",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "9c16b6c025705aed3966476b2b1432828fc7cf877e7cc4ca23b33db0eb938210",
+  "raw_entry": "Package: librust-bstr+serde-dev\nSource: rust-bstr (0.2.17-1)\nVersion: 0.2.17-1+b1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-bstr+serde1-nostd-dev (= 0.2.17-1+b1), librust-bstr-0+serde-dev (= 0.2.17-1+b1), librust-bstr-0+serde1-nostd-dev (= 0.2.17-1+b1), librust-bstr-0.2+serde-dev (= 0.2.17-1+b1), librust-bstr-0.2+serde1-nostd-dev (= 0.2.17-1+b1), librust-bstr-0.2.17+serde-dev (= 0.2.17-1+b1), librust-bstr-0.2.17+serde1-nostd-dev (= 0.2.17-1+b1)\nDepends: librust-bstr-dev (= 0.2.17-1+b1), librust-serde-1-dev (>= 1.0.85-~~)\nDescription: String type that is not required to be valid UTF-8 - feature \"serde\" and 1 more\nMulti-Arch: same\nHomepage: https://github.com/BurntSushi/bstr\nDescription-md5: bb312d9af7487debbf4a1eb24879cef6\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-bstr/librust-bstr+serde-dev_0.2.17-1+b1_amd64.deb\nSize: 1288\nMD5sum: bd26e2c57e1e0eafa16cc1b40d15f6cd\nSHA256: 9c16b6c025705aed3966476b2b1432828fc7cf877e7cc4ca23b33db0eb938210"
+}

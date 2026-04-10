@@ -1,0 +1,8 @@
+{
+  "package_id": "samba-dev@2:4.17.12+dfsg-0+deb12u3",
+  "homepage": "https://www.samba.org",
+  "maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a35efecb9e39d7f896a7d00ae11e114373c240c9f7990e47b80617d61ec3844f",
+  "raw_entry": "Package: samba-dev\nSource: samba\nVersion: 2:4.17.12+dfsg-0+deb12u3\nInstalled-Size: 1802\nMaintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libwbclient-dev (<< 2:4.16.1+dfsg-7~)\nDepends: libc6-dev, libldb-dev (>= 2:2), libpopt-dev, libtalloc-dev, libtdb-dev, libtevent-dev, libwbclient-dev, samba-libs (= 2:4.17.12+dfsg-0+deb12u3)\nBreaks: libwbclient-dev (<< 2:4.16.1+dfsg-7~)\nDescription: tools for extending Samba\nMulti-Arch: same\nHomepage: https://www.samba.org\nDescription-md5: c8352d732d47c05669c4910ec031f562\nSection: devel\nPriority: optional\nFilename: pool/main/s/samba/samba-dev_4.17.12+dfsg-0+deb12u3_amd64.deb\nSize: 247036\nMD5sum: 6a000f6635b7b2887957380456e66a8d\nSHA256: a35efecb9e39d7f896a7d00ae11e114373c240c9f7990e47b80617d61ec3844f"
+}

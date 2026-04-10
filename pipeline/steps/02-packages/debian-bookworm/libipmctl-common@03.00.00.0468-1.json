@@ -1,0 +1,8 @@
+{
+  "package_id": "libipmctl-common@03.00.00.0468-1",
+  "homepage": "https://github.com/intel/ipmctl",
+  "maintainer": "Adam Borowski <kilobyte@angband.pl>",
+  "original_maintainer": null,
+  "sha256": "9ca3b9dbabb9207fd9b4b56cda27e482cc18cdf63b0d5b91387422e8fefee48f",
+  "raw_entry": "Package: libipmctl-common\nSource: ipmctl\nVersion: 03.00.00.0468-1\nInstalled-Size: 31\nMaintainer: Adam Borowski <kilobyte@angband.pl>\nArchitecture: all\nReplaces: libipmctl3, libipmctl4, libipmctl5 (<< 03.00.00.0421-2~)\nBreaks: libipmctl3, libipmctl4, libipmctl5 (<< 03.00.00.0421-2~)\nDescription: library for managing Intel Optane DC persistent memory modules\nMulti-Arch: foreign\nHomepage: https://github.com/intel/ipmctl\nDescription-md5: ae8cb5dab657966284e73fc8e6724f9b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/i/ipmctl/libipmctl-common_03.00.00.0468-1_all.deb\nSize: 6116\nMD5sum: c08fdc16323a1814f3357eb6d8595344\nSHA256: 9ca3b9dbabb9207fd9b4b56cda27e482cc18cdf63b0d5b91387422e8fefee48f"
+}

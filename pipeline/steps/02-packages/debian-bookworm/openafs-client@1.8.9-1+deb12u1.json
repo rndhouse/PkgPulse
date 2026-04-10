@@ -1,0 +1,8 @@
+{
+  "package_id": "openafs-client@1.8.9-1+deb12u1",
+  "homepage": "http://www.openafs.org/",
+  "maintainer": "Benjamin Kaduk <kaduk@mit.edu>",
+  "original_maintainer": null,
+  "sha256": "721a2d742aaa411bb4c57bc38b654289ccde492f9944da593fa9666d39ff1fcb",
+  "raw_entry": "Package: openafs-client\nSource: openafs\nVersion: 1.8.9-1+deb12u1\nInstalled-Size: 8553\nMaintainer: Benjamin Kaduk <kaduk@mit.edu>\nArchitecture: amd64\nDepends: libc6 (>= 2.36), libcrypt1 (>= 1:4.1.0), libhcrypto5-heimdal (>= 1.4.0+git20110226), libkrb5-26-heimdal (>= 1.4.0+git20110226), libncurses6 (>= 6), libroken19-heimdal (>= 1.7~git20150920), libtinfo6 (>= 6), debconf (>= 0.5) | debconf-2.0, lsb-base (>= 3.0-6)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: lsof, openafs-modules-dkms (>= 1.8.9-1+deb12u1) | openafs-modules-source (>= 1.8.9-1+deb12u1) | openafs-modules3\nSuggests: openafs-doc, openafs-krb5\nConflicts: arla\nBreaks: openafs-modules1, openafs-modules2\nDescription: AFS distributed filesystem client support\nHomepage: http://www.openafs.org/\nDescription-md5: 2d948f9c8a661ee8bc5d31e3f8cd9962\nTag: admin::filesystem, implemented-in::c, interface::commandline,\n interface::text-mode, network::client, protocol::kerberos,\n role::program, uitoolkit::ncurses, use::storing, works-with::file\nSection: net\nPriority: optional\nFilename: pool/main/o/openafs/openafs-client_1.8.9-1+deb12u1_amd64.deb\nSize: 2060728\nMD5sum: 8f82d639b8ab605ce0597c08213a55d7\nSHA256: 721a2d742aaa411bb4c57bc38b654289ccde492f9944da593fa9666d39ff1fcb"
+}

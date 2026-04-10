@@ -1,0 +1,8 @@
+{
+  "package_id": "bochs-sdl@2.7+dfsg-4+deb12u1",
+  "homepage": "http://bochs.sourceforge.net/",
+  "maintainer": "Stephen Kitt <skitt@debian.org>",
+  "original_maintainer": null,
+  "sha256": "657ecce5e5364f2589ae125fb605b836db79e9abbe16a500c7a05c7a84147a0e",
+  "raw_entry": "Package: bochs-sdl\nSource: bochs\nVersion: 2.7+dfsg-4+deb12u1\nInstalled-Size: 188\nMaintainer: Stephen Kitt <skitt@debian.org>\nArchitecture: amd64\nProvides: bochs-gui\nDepends: bochs (= 2.7+dfsg-4+deb12u1), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libsdl2-2.0-0 (>= 2.0.12), libstdc++6 (>= 5)\nDescription: SDL plugin for Bochs\nHomepage: http://bochs.sourceforge.net/\nDescription-md5: c1de9e8924d4d41e5077c82fed4d22e9\nTag: hardware::emulation, implemented-in::c++, interface::graphical,\n interface::x11, role::plugin, role::program, uitoolkit::sdl,\n x11::application\nSection: otherosfs\nPriority: optional\nFilename: pool/main/b/bochs/bochs-sdl_2.7+dfsg-4+deb12u1_amd64.deb\nSize: 106556\nMD5sum: ffb6a48fe93d101048566c58a930122b\nSHA256: 657ecce5e5364f2589ae125fb605b836db79e9abbe16a500c7a05c7a84147a0e"
+}

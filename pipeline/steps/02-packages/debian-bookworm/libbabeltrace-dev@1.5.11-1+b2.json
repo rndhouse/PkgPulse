@@ -1,0 +1,8 @@
+{
+  "package_id": "libbabeltrace-dev@1.5.11-1+b2",
+  "homepage": "https://www.efficios.com/babeltrace",
+  "maintainer": "Jon Bernard <jbernard@debian.org>",
+  "original_maintainer": null,
+  "sha256": "38d513327727f599976210d02402bcba750b08d9395f78bb0c69c15aa776f4f4",
+  "raw_entry": "Package: libbabeltrace-dev\nSource: babeltrace (1.5.11-1)\nVersion: 1.5.11-1+b2\nInstalled-Size: 1043\nMaintainer: Jon Bernard <jbernard@debian.org>\nArchitecture: amd64\nReplaces: libbabeltrace-ctf-dev (<< 1.5.3-2~)\nProvides: libbabeltrace-ctf-dev (= 1.5.11-1+b2)\nDepends: libbabeltrace1 (= 1.5.11-1+b2)\nBreaks: libbabeltrace-ctf-dev (<< 1.5.3-2~)\nDescription: Babeltrace development files\nMulti-Arch: same\nHomepage: https://www.efficios.com/babeltrace\nDescription-md5: ec7e3b7c6ed8d4af80f4b91bdcabf40b\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/b/babeltrace/libbabeltrace-dev_1.5.11-1+b2_amd64.deb\nSize: 204244\nMD5sum: a75993cdfd11f1a86c8c594dcaa4dfd6\nSHA256: 38d513327727f599976210d02402bcba750b08d9395f78bb0c69c15aa776f4f4"
+}

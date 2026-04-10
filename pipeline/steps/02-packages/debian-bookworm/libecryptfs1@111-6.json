@@ -1,0 +1,8 @@
+{
+  "package_id": "libecryptfs1@111-6",
+  "homepage": "https://launchpad.net/ecryptfs",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "57e0cda46d4afa3de58763d77711b6f4cdd1f6250aef05dde89e7335abd39240",
+  "raw_entry": "Package: libecryptfs1\nSource: ecryptfs-utils\nVersion: 111-6\nInstalled-Size: 159\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: libecryptfs0\nDepends: libc6 (>= 2.34), libkeyutils1 (>= 1.4), libnss3 (>= 2:3.13.4-2~)\nConflicts: libecryptfs0\nDescription: ecryptfs cryptographic filesystem (library)\nMulti-Arch: same\nHomepage: https://launchpad.net/ecryptfs\nDescription-md5: 4a1a99eed417db0df27642507e14a2e8\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/ecryptfs-utils/libecryptfs1_111-6_amd64.deb\nSize: 37036\nMD5sum: e28e169b0b7a77d6a7c30f4eb2067f77\nSHA256: 57e0cda46d4afa3de58763d77711b6f4cdd1f6250aef05dde89e7335abd39240"
+}

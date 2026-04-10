@@ -1,0 +1,8 @@
+{
+  "package_id": "ganeti@3.0.2-3",
+  "homepage": "http://www.ganeti.org/",
+  "maintainer": "Debian Ganeti Team <ganeti@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5d3bb4bbbf64fc1f0114fa186c53b53d0ae948941bb58fe09cc9a093e430e568",
+  "raw_entry": "Package: ganeti\nVersion: 3.0.2-3\nInstalled-Size: 401\nMaintainer: Debian Ganeti Team <ganeti@packages.debian.org>\nArchitecture: all\nReplaces: ganeti-haskell, ganeti-htools, ganeti2 (<< 2.7.0-2)\nProvides: ganeti-htools\nDepends: ganeti-3.0 (= 3.0.2-3), ganeti-haskell-3.0 (>= 3.0.2-3), ganeti-haskell-3.0 (<< 3.0.2-3.1~), ganeti-htools-3.0 (>= 3.0.2-3), ganeti-htools-3.0 (<< 3.0.2-3.1~), adduser, python3, lsb-base (>= 3.0-6)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: drbd-utils | drbd8-utils (>= 8.0.7), qemu-kvm | xen-system-amd64, fdisk, ganeti-instance-debootstrap, ndisc6\nSuggests: ganeti-doc, blktap-dkms, molly-guard\nConflicts: ganeti-htools\nBreaks: ganeti-haskell, ganeti2 (<< 2.7.0-2)\nDescription: cluster virtualization manager\nHomepage: http://www.ganeti.org/\nDescription-md5: 1cfa82fb400c69ad1e5d141436d47d89\nSection: admin\nPriority: optional\nFilename: pool/main/g/ganeti/ganeti_3.0.2-3_all.deb\nSize: 96212\nMD5sum: 41ceed97965b43f44cbfca14d24c9e44\nSHA256: 5d3bb4bbbf64fc1f0114fa186c53b53d0ae948941bb58fe09cc9a093e430e568"
+}

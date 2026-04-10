@@ -1,0 +1,8 @@
+{
+  "package_id": "gtranscribe@0.11-1",
+  "homepage": "https://github.com/innir/gtranscribe",
+  "maintainer": "Philip Rinn <rinni@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7e96ce78ec31eff5ad902f6b15ef8f6d2be54f2718dcda5a63f479edbc0f2d39",
+  "raw_entry": "Package: gtranscribe\nVersion: 0.11-1\nInstalled-Size: 182\nMaintainer: Philip Rinn <rinni@debian.org>\nArchitecture: all\nDepends: gir1.2-gdkpixbuf-2.0, gir1.2-glib-2.0, gir1.2-gspell-1, gir1.2-gst-plugins-base-1.0, gir1.2-gstreamer-1.0, gir1.2-gtk-3.0, gir1.2-gtksource-3.0, python3-dbus, python3-gi, python3:any\nRecommends: gstreamer1.0-plugins-bad\nDescription: simple GTK+ tool focused on easy transcription of spoken words\nHomepage: https://github.com/innir/gtranscribe\nDescription-md5: 4dc3e1ce9c2a61f1b31af5c7e044b5fd\nTag: implemented-in::python, interface::graphical, interface::x11,\n role::program, uitoolkit::gtk, use::TODO, works-with-format::mp3,\n works-with-format::mpc, works-with-format::oggvorbis,\n works-with-format::plaintext, works-with-format::wav,\n works-with::audio, works-with::text, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/g/gtranscribe/gtranscribe_0.11-1_all.deb\nSize: 24432\nMD5sum: 993589965f506cf64940fdc93f1b240e\nSHA256: 7e96ce78ec31eff5ad902f6b15ef8f6d2be54f2718dcda5a63f479edbc0f2d39"
+}

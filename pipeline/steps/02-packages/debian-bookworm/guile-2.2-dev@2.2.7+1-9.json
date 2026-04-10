@@ -1,0 +1,8 @@
+{
+  "package_id": "guile-2.2-dev@2.2.7+1-9",
+  "homepage": "http://www.gnu.org/software/guile/",
+  "maintainer": "Anthony Fok <foka@debian.org>",
+  "original_maintainer": null,
+  "sha256": "cfa8fa6600a2949a76d771d00afa7509e6562e9fa702fd04bf90a137763e3389",
+  "raw_entry": "Package: guile-2.2-dev\nSource: guile-2.2\nVersion: 2.2.7+1-9\nInstalled-Size: 3364\nMaintainer: Anthony Fok <foka@debian.org>\nArchitecture: amd64\nProvides: libguile-dev (= 2.2.7+1-9)\nDepends: guile-2.2:any (= 2.2.7+1-9), guile-2.2-libs (= 2.2.7+1-9), libc6-dev, libncurses-dev, libreadline6-dev, libltdl-dev, libgmp-dev, libgc-dev, pkg-config\nConflicts: guile-1.8, guile-3.0-dev (<< 3.0.1+1-2), libguile-dev (<< 2.2.7+1-4)\nDescription: Development files for Guile 2.2\nHomepage: http://www.gnu.org/software/guile/\nDescription-md5: f332612b79c2a0065fe4424a9541bb73\nTag: uitoolkit::ncurses\nSection: lisp\nPriority: optional\nFilename: pool/main/g/guile-2.2/guile-2.2-dev_2.2.7+1-9_amd64.deb\nSize: 596876\nMD5sum: 159d3ac1094c95ff9446bfb89c552f6a\nSHA256: cfa8fa6600a2949a76d771d00afa7509e6562e9fa702fd04bf90a137763e3389"
+}

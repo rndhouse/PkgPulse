@@ -1,0 +1,8 @@
+{
+  "package_id": "libcoarrays-mpich-dev@2.10.1-1+b1",
+  "homepage": "https://www.opencoarrays.org/",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ca5eed39cb921d69f129e431146a1ed21ec38d4ff77fa1b0903964df0405fc7b",
+  "raw_entry": "Package: libcoarrays-mpich-dev\nSource: open-coarrays (2.10.1-1)\nVersion: 2.10.1-1+b1\nInstalled-Size: 7955\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgfortran5 (>= 10), libmpich12 (>= 4.0.2-3+b1), gfortran | fortran-compiler, mpich, libcaf-mpich-3 (= 2.10.1-1+b1), libcoarrays-dev\nDescription: Co-Array Fortran libraries for - development files (MPICH)\nMulti-Arch: same\nHomepage: https://www.opencoarrays.org/\nDescription-md5: 26e66c932dd2e98f5060256749497024\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/o/open-coarrays/libcoarrays-mpich-dev_2.10.1-1+b1_amd64.deb\nSize: 471260\nMD5sum: 546ba975753c8ceaa84a801665a000a8\nSHA256: ca5eed39cb921d69f129e431146a1ed21ec38d4ff77fa1b0903964df0405fc7b"
+}

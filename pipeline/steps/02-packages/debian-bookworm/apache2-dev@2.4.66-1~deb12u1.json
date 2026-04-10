@@ -1,0 +1,8 @@
+{
+  "package_id": "apache2-dev@2.4.66-1~deb12u1",
+  "homepage": "https://httpd.apache.org/",
+  "maintainer": "Debian Apache Maintainers <debian-apache@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0dafa7694c5f111153711aca7e124b5cdceccad1080f7f1374e3d11ad8c4b7de",
+  "raw_entry": "Package: apache2-dev\nSource: apache2\nVersion: 2.4.66-1~deb12u1\nInstalled-Size: 1123\nMaintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>\nArchitecture: amd64\nProvides: dh-apache2\nDepends: debhelper (>= 10), libapr1-dev, libaprutil1-dev, libpcre2-dev, openssl, perl:any\nDescription: Apache HTTP Server (development headers)\nHomepage: https://httpd.apache.org/\nDescription-md5: 8ba6f3b272c39cc7a08a802594285f02\nTag: devel::lang:c, devel::lang:perl, devel::library, implemented-in::c,\n implemented-in::perl, protocol::http, role::devel-lib, role::program,\n suite::apache\nSection: httpd\nPriority: optional\nFilename: pool/main/a/apache2/apache2-dev_2.4.66-1~deb12u1_amd64.deb\nSize: 321936\nMD5sum: a498a20f62313e3c21d25ce60563011b\nSHA256: 0dafa7694c5f111153711aca7e124b5cdceccad1080f7f1374e3d11ad8c4b7de"
+}

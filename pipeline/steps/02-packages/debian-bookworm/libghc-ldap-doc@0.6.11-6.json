@@ -1,0 +1,8 @@
+{
+  "package_id": "libghc-ldap-doc@0.6.11-6",
+  "homepage": "https://github.com/ezyang/ldap-haskell",
+  "maintainer": "Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "55cfca9316a6c6e0b5da5639e86729c347787b029c247949ed2207f84900fe12",
+  "raw_entry": "Package: libghc-ldap-doc\nSource: ldap-haskell\nVersion: 0.6.11-6\nInstalled-Size: 734\nMaintainer: Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: ldap-haskell-doc (<< 0.6.6-2)\nProvides: ldap-haskell-doc\nDepends: haddock-interface-38, sgml-base (>= 1.28)\nRecommends: ghc-doc, libghc-ldap-dev, libjs-mathjax\nSuggests: libghc-ldap-prof\nConflicts: ldap-haskell-doc (<< 0.6.6-2)\nDescription: LDAP Interface for Haskell\nHomepage: https://github.com/ezyang/ldap-haskell\nDescription-md5: cb64d335b2985a7dfa3311b6093a9550\nTag: devel::doc, devel::lang:haskell, protocol::ldap, role::documentation\nSection: doc\nPriority: optional\nFilename: pool/main/l/ldap-haskell/libghc-ldap-doc_0.6.11-6_all.deb\nSize: 69288\nMD5sum: addf89ed0943ad10411184f60ba350b9\nSHA256: 55cfca9316a6c6e0b5da5639e86729c347787b029c247949ed2207f84900fe12"
+}

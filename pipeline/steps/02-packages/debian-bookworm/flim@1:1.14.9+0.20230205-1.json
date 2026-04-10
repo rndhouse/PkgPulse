@@ -1,0 +1,8 @@
+{
+  "package_id": "flim@1:1.14.9+0.20230205-1",
+  "homepage": "https://github.com/wanderlust/flim",
+  "maintainer": "Tatsuya Kinoshita <tats@debian.org>",
+  "original_maintainer": null,
+  "sha256": "095b4840949d7ac5021f884cfedd8767196cd904b3c2824e81e3739e2afe2398",
+  "raw_entry": "Package: flim\nVersion: 1:1.14.9+0.20230205-1\nInstalled-Size: 439\nMaintainer: Tatsuya Kinoshita <tats@debian.org>\nArchitecture: all\nReplaces: flim1.13\nDepends: emacsen-common, apel\nRecommends: emacs-nox | emacs\nSuggests: xemacs21-bin, semi, wl | wl-beta\nConflicts: flim1.13, semi-gnus (<< 1:6.10.13), tm\nBreaks: mu-cite (<< 8.1+0.20201103-1~), semi (<< 1.14.7~0.20201104-1~), wl (<< 2.15.9+0.20190205-5~), wl-beta (<< 2.15.9+0.20200822-1~)\nDescription: library about internet message for emacsen\nHomepage: https://github.com/wanderlust/flim\nDescription-md5: 85a1726dcc28903f2f9ab3651ebaa1d7\nTag: implemented-in::lisp, role::plugin, role::program, suite::emacs,\n use::converting, use::editing, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/f/flim/flim_1.14.9+0.20230205-1_all.deb\nSize: 134460\nMD5sum: 75ccda79a8896d1d99e8ad0c6509b7ff\nSHA256: 095b4840949d7ac5021f884cfedd8767196cd904b3c2824e81e3739e2afe2398"
+}

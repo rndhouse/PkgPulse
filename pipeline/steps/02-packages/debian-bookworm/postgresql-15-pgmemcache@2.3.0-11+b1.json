@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-pgmemcache@2.3.0-11+b1",
+  "homepage": "http://pgfoundry.org/projects/pgmemcache/",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8a001921bdac5944b00dd9a0e2a3ab85a712e8b98533e8a76294ec3b3445692a",
+  "raw_entry": "Package: postgresql-15-pgmemcache\nSource: pgmemcache (2.3.0-11)\nVersion: 2.3.0-11+b1\nInstalled-Size: 129\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nDepends: postgresql-15, postgresql-15-jit-llvm (>= 14), libc6 (>= 2.14), libmemcached11 (>= 1.0.18+), libsasl2-2 (>= 2.1.28+dfsg)\nDescription: PostgreSQL interface to memcached\nHomepage: http://pgfoundry.org/projects/pgmemcache/\nDescription-md5: 17588ad8096d2be814de0c2ec10b9819\nSection: database\nPriority: optional\nFilename: pool/main/p/pgmemcache/postgresql-15-pgmemcache_2.3.0-11+b1_amd64.deb\nSize: 52240\nMD5sum: 9ed1406452c7d7c2d0269cecc04cd4d9\nSHA256: 8a001921bdac5944b00dd9a0e2a3ab85a712e8b98533e8a76294ec3b3445692a"
+}

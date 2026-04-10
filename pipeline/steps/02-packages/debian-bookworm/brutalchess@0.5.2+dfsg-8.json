@@ -1,0 +1,8 @@
+{
+  "package_id": "brutalchess@0.5.2+dfsg-8",
+  "homepage": "http://brutalchess.sf.net/",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6a8eb05fa361edbe389729cfc09d3b0338df3015b39e6b0371dfd926cad16fe5",
+  "raw_entry": "Package: brutalchess\nVersion: 0.5.2+dfsg-8\nInstalled-Size: 2896\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: fonts-dejavu, libc6 (>= 2.14), libfreetype6 (>= 2.2.1), libgcc1 (>= 1:3.0), libgl1, libglu1-mesa | libglu1, libice6 (>= 1:1.0.0), libsdl-image1.2 (>= 1.2.10), libsdl1.2debian (>= 1.2.11), libsm6, libstdc++6 (>= 5.2), libx11-6, libxext6, libxi6, libxmu6, libxt6\nDescription: 3D chess game with reflection of the chessmen\nHomepage: http://brutalchess.sf.net/\nDescription-md5: afa805d0b41e660bf6a3b350d15f0d3a\nTag: game::board, game::board:chess, interface::3d, interface::graphical,\n interface::x11, role::program, uitoolkit::glut, uitoolkit::sdl,\n use::gameplaying, x11::application\nSection: games\nPriority: optional\nFilename: pool/main/b/brutalchess/brutalchess_0.5.2+dfsg-8_amd64.deb\nSize: 490464\nMD5sum: 6693f7275532f38b8de656b06c911b70\nSHA256: 6a8eb05fa361edbe389729cfc09d3b0338df3015b39e6b0371dfd926cad16fe5"
+}

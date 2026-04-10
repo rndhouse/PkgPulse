@@ -1,0 +1,8 @@
+{
+  "package_id": "libervia-tui@0.9.0~hg3993-4+deb12u1",
+  "homepage": "https://www.salut-a-toi.org/",
+  "maintainer": "Debian XMPP Maintainers <pkg-xmpp-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "708ee775148dcb6a94f3df77fa63f77fb5fd1d3aceafe6d27427aacd887a3e52",
+  "raw_entry": "Package: libervia-tui\nSource: libervia-backend\nVersion: 0.9.0~hg3993-4+deb12u1\nInstalled-Size: 210\nMaintainer: Debian XMPP Maintainers <pkg-xmpp-devel@lists.alioth.debian.org>\nArchitecture: all\nReplaces: sat-xmpp-primitivus (<< 0.8.0-1~)\nDepends: python3, libervia-backend (= 0.9.0~hg3993-4+deb12u1), python3-urwid, python3-urwid-satext (>= 0.8.0~), python3-dbus, python3-gi\nRecommends: python3-xlib\nBreaks: sat-xmpp-primitivus (<< 0.8.0-1~)\nDescription: Libervia XMPP-based communication and sharing tool (console interface)\nHomepage: https://www.salut-a-toi.org/\nDescription-md5: 885b94828a74afa5030aa0c648f0ee42\nSection: net\nPriority: optional\nFilename: pool/main/libe/libervia-backend/libervia-tui_0.9.0~hg3993-4+deb12u1_all.deb\nSize: 58192\nMD5sum: 5fe800a27b0d62c6dc10418e14ce568b\nSHA256: 708ee775148dcb6a94f3df77fa63f77fb5fd1d3aceafe6d27427aacd887a3e52"
+}

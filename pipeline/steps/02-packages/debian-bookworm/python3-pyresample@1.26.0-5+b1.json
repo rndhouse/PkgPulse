@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-pyresample@1.26.0-5+b1",
+  "homepage": "https://github.com/pytroll/pyresample",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2e1f494b98185b17915bed990acea8eec6b8b9eb9db845f95a44230df56e1e01",
+  "raw_entry": "Package: python3-pyresample\nSource: pyresample (1.26.0-5)\nVersion: 1.26.0-5+b1\nInstalled-Size: 2272\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: python-pyresample-test, python3-configobj, python3-numpy (>= 1:1.22.0), python3-pyproj (>= 2.3.1), python3-pykdtree, python3-rasterio, python3-yaml, python3 (<< 3.12), python3 (>= 3.11~), python3-numpy-abi9, python3-pkg-resources, python3:any, libc6 (>= 2.27)\nRecommends: python3-affine, python3-cartopy, python3-dask, python3-gdal, python3-matplotlib, python3-numexpr, python3-pil, python3-scipy, python3-shapely, python3-xarray, python3-zarr\nSuggests: python-pyresample-doc\nDescription: Resampling of remote sensing data in Python 3\nHomepage: https://github.com/pytroll/pyresample\nDescription-md5: 8668fad0cc8d3f4fcc4bc336c3364e7f\nTag: devel::lang:python, devel::library, implemented-in::python,\n role::devel-lib\nSection: python\nPriority: optional\nFilename: pool/main/p/pyresample/python3-pyresample_1.26.0-5+b1_amd64.deb\nSize: 429712\nMD5sum: ca827ba34271874f85e7597065183c85\nSHA256: 2e1f494b98185b17915bed990acea8eec6b8b9eb9db845f95a44230df56e1e01"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-compress-zlib23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/compressdevs/zlib.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b90c8f9e36146c70361b1c13e43f1e5272f5b70238e9e5a5122b89987e3b10d0",
+  "raw_entry": "Package: librte-compress-zlib23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 56\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-vdev23 (>= 22.11), librte-compressdev23 (>= 19.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-ring23 (>= 22.11), librte-telemetry23 (>= 21.08), zlib1g (>= 1:1.1.4)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-compress-zlib runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/compressdevs/zlib.html\nDescription-md5: a21712f04d223aba750617df39b5063d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-compress-zlib23_22.11.11-0+deb12u1_amd64.deb\nSize: 19520\nMD5sum: 4ec51d7739e4043b213248ac4ce67943\nSHA256: b90c8f9e36146c70361b1c13e43f1e5272f5b70238e9e5a5122b89987e3b10d0"
+}

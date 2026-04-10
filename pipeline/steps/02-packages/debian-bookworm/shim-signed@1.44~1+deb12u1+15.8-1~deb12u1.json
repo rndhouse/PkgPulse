@@ -1,0 +1,8 @@
+{
+  "package_id": "shim-signed@1.44~1+deb12u1+15.8-1~deb12u1",
+  "homepage": null,
+  "maintainer": "Debian EFI Team <debian-efi@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4525b3450756562543c2d4a92545a64f3ae379add26d86617b0bd28683856a42",
+  "raw_entry": "Package: shim-signed\nSource: shim-signed (1.44~1+deb12u1)\nVersion: 1.44~1+deb12u1+15.8-1~deb12u1\nInstalled-Size: 960\nMaintainer: Debian EFI Team <debian-efi@lists.debian.org>\nArchitecture: amd64\nDepends: shim-signed-common (>= 1.44~1+deb12u1), grub-efi-amd64-bin, shim-helpers-amd64-signed (>= 1+15.8+1~deb12u1), grub2-common (>= 2.06-13+deb12u1)\nDescription: Secure Boot chain-loading bootloader (Microsoft-signed binary)\nMulti-Arch: same\nBuilt-Using: shim (= 15.8-1~deb12u1)\nDescription-md5: a481805ba65b750cfdd6438a7d8539a2\nSection: utils\nPriority: optional\nFilename: pool/main/s/shim-signed/shim-signed_1.44~1+deb12u1+15.8-1~deb12u1_amd64.deb\nSize: 329248\nMD5sum: 0c08f826b35ff65dd4e1e9e8031b03a0\nSHA256: 4525b3450756562543c2d4a92545a64f3ae379add26d86617b0bd28683856a42"
+}

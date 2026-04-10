@@ -1,0 +1,8 @@
+{
+  "package_id": "linuxdoc-tools@0.9.82-1",
+  "homepage": "https://gitlab.com/agmartin/linuxdoc-tools",
+  "maintainer": "Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b107c7c73aea0b7c069aa6d1f7ab1f4e8db66ff4930cde1d744e413dcb83b677",
+  "raw_entry": "Package: linuxdoc-tools\nVersion: 0.9.82-1\nInstalled-Size: 1068\nMaintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: linuxdoc-sgml, sgml-tools\nProvides: linuxdoc-sgml\nDepends: libc6 (>= 2.14), libfl2 (>= 2.5.33), sgml-base (>= 1.28), perl:any, opensp, sgml-data, gawk | mawk\nSuggests: texinfo, info-browser, groff, texlive-latex-recommended, linuxdoc-tools-text, linuxdoc-tools-latex, linuxdoc-tools-info\nBreaks: linuxdoc-sgml, linuxdoc-tools-info (<< 0.9.20), linuxdoc-tools-latex (<< 0.9.20), linuxdoc-tools-text (<< 0.9.20), sgml-tools\nDescription: convert LinuxDoc SGML source into other formats\nMulti-Arch: foreign\nHomepage: https://gitlab.com/agmartin/linuxdoc-tools\nDescription-md5: fc0527f5bddaeae78d21fdee93a5f435\nTag: interface::commandline, role::program, scope::utility, use::checking,\n use::converting, works-with-format::docbook, works-with-format::sgml,\n works-with::text\nSection: text\nPriority: optional\nFilename: pool/main/l/linuxdoc-tools/linuxdoc-tools_0.9.82-1_amd64.deb\nSize: 492972\nMD5sum: 13fae974d3dad3496152e5cedcb796a9\nSHA256: b107c7c73aea0b7c069aa6d1f7ab1f4e8db66ff4930cde1d744e413dcb83b677"
+}

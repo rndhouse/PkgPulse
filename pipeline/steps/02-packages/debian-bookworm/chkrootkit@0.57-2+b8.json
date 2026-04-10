@@ -1,0 +1,8 @@
+{
+  "package_id": "chkrootkit@0.57-2+b8",
+  "homepage": "http://www.chkrootkit.org/",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5f788bed9477f941266b69ad91dbe8bf1a5e9759174f7e9d697748ad879cadb5",
+  "raw_entry": "Package: chkrootkit\nSource: chkrootkit (0.57-2)\nVersion: 0.57-2+b8\nInstalled-Size: 928\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34)\nRecommends: binutils, procps, iproute2 | net-tools, systemd-sysv | cron | anacron | cron-daemon, mailx, default-mta | mail-transport-agent\nEnhances: bcron, biff, bind9, bsdextrautils, busybox-syslogd, citadel-server, coreutils, courier-mta, cron, dma, esmtp-run, exim4-daemon-heavy, exim4-daemon-light, fetchmail, findutils, fingerd, finit-sysv, gpm, grep, hdparm, inetutils-syslogd, inetutils-telnetd, login, lsof, mailutils, masqmail, mingetty, msmtp-mta, net-tools, nullmailer, openbsd-inetd, opensmtpd, openssh-client, openssh-server, passwd, postfix, procps, psmisc, rpcbind, rsh-redone-server, runit-init, ssmtp, systemd-cron, systemd-sysv, sysvinit-core, sysvinit-utils, tar, tcm, tcpd, tcpdump, traceroute, util-linux\nDescription: rootkit detector\nHomepage: http://www.chkrootkit.org/\nBuilt-Using: glibc (= 2.36-9+deb12u13)\nDescription-md5: f02a67f0ef476e80255f1f6b3491753f\nTag: implemented-in::c, interface::commandline, role::program,\n scope::utility, security::ids\nSection: misc\nPriority: optional\nFilename: pool/main/c/chkrootkit/chkrootkit_0.57-2+b8_amd64.deb\nSize: 306540\nMD5sum: 5c76782944e6b52b1b6757663f92bd9e\nSHA256: 5f788bed9477f941266b69ad91dbe8bf1a5e9759174f7e9d697748ad879cadb5"
+}

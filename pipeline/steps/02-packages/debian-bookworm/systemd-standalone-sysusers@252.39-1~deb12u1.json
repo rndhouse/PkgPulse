@@ -1,0 +1,8 @@
+{
+  "package_id": "systemd-standalone-sysusers@252.39-1~deb12u1",
+  "homepage": "https://www.freedesktop.org/wiki/Software/systemd",
+  "maintainer": "Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5a7e74f5d9c5b014095fef79a1c2f305f630a83f78865256806865a8e34d1c0a",
+  "raw_entry": "Package: systemd-standalone-sysusers\nSource: systemd\nVersion: 252.39-1~deb12u1\nInstalled-Size: 260\nMaintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: systemd (<< 249.3-3), systemd-sysusers\nProvides: systemd-sysusers (= 252.39-1~deb12u1)\nDepends: libc6 (>= 2.34), libcap2 (>= 1:2.10), libcrypt1 (>= 1:4.4.0), libselinux1 (>= 3.1~)\nConflicts: systemd (<< 249.3-3), systemd-sysusers\nDescription: standalone sysusers binary for use in non-systemd systems\nHomepage: https://www.freedesktop.org/wiki/Software/systemd\nDescription-md5: 59eb167fc8fbdb9ddb8918d80524736d\nSection: admin\nPriority: optional\nFilename: pool/main/s/systemd/systemd-standalone-sysusers_252.39-1~deb12u1_amd64.deb\nSize: 127924\nMD5sum: 2d7a1c5253cca63045240c3eb9c2eced\nSHA256: 5a7e74f5d9c5b014095fef79a1c2f305f630a83f78865256806865a8e34d1c0a"
+}

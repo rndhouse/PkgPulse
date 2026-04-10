@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-node23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/prog_guide/graph_lib.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c87962f4c1686e57ed04bfdabdd45d9f6571aa8bb57a15783d8b8f075a4a4f68",
+  "raw_entry": "Package: librte-node23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 193\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-cryptodev23 (>= 18.05), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-graph23 (>= 20.11), librte-hash23 (>= 18.11), librte-kvargs23 (>= 18.08), librte-lpm23 (>= 22.11), librte-mbuf23 (>= 22.11), librte-mempool23 (>= 18.05), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nDescription: Data Plane Development Kit (librte-node runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/prog_guide/graph_lib.html\nDescription-md5: 3ff97126eae0de1a5bba78df0750b273\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-node23_22.11.11-0+deb12u1_amd64.deb\nSize: 46920\nMD5sum: fc0d3291dc208925c46603058fc3c605\nSHA256: c87962f4c1686e57ed04bfdabdd45d9f6571aa8bb57a15783d8b8f075a4a4f68"
+}

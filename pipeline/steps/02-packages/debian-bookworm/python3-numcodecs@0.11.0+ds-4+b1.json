@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-numcodecs@0.11.0+ds-4+b1",
+  "homepage": "https://github.com/zarr-developers/numcodecs",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ab412b39b562e4e0741d2c80ad7f00d951b0d804d4cf21dabf4f92a2e8002c4c",
+  "raw_entry": "Package: python3-numcodecs\nSource: numcodecs (0.11.0+ds-4)\nVersion: 0.11.0+ds-4+b1\nInstalled-Size: 1772\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: python3 (<< 3.12), python3 (>= 3.11~), python3-entrypoints, python3-numpy (>= 1:1.22.0), python3-numpy-abi9, python3:any, libblosc1 (>= 1.9.0), libc6 (>= 2.14), liblz4-1 (>= 1.8.0), libzstd1 (>= 1.5.2), libjs-sphinxdoc (>= 5.2), python3-typing-extensions\nRecommends: python3-msgpack, python3-pytest, python3-zfpy\nSuggests: www-browser\nDescription: buffer compression and transformation codecs for Python\nHomepage: https://github.com/zarr-developers/numcodecs\nDescription-md5: efccce064f7c6c71ce9472166c38d382\nSection: python\nPriority: optional\nFilename: pool/main/n/numcodecs/python3-numcodecs_0.11.0+ds-4+b1_amd64.deb\nSize: 259604\nMD5sum: 863fb49e731ffe8c3cf427c61d36cd93\nSHA256: ab412b39b562e4e0741d2c80ad7f00d951b0d804d4cf21dabf4f92a2e8002c4c"
+}

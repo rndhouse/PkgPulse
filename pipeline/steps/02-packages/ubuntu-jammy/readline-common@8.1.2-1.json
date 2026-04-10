@@ -1,0 +1,8 @@
+{
+  "package_id": "readline-common@8.1.2-1",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Matthias Klose <doko@debian.org>",
+  "sha256": "a78d02935f6107a12d3d349c25ce4f92fcdcbf6b65e37f1f5a13a9054b5b9e94",
+  "raw_entry": "Package: readline-common\nArchitecture: all\nVersion: 8.1.2-1\nMulti-Arch: foreign\nPriority: important\nSection: utils\nSource: readline\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Matthias Klose <doko@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 80\nDepends: dpkg (>= 1.15.4) | install-info\nSuggests: readline-doc\nConflicts: libreadline-common, libreadline5 (<< 5.0-11)\nReplaces: libreadline-common, libreadline4 (<< 4.3-16), libreadline5 (<< 5.0-11)\nFilename: pool/main/r/readline/readline-common_8.1.2-1_all.deb\nSize: 53544\nMD5sum: 3da5396e94130f486a30481e5b6b933b\nSHA1: 8da61fa524d7428494e75f9bd540054961879e7a\nSHA256: a78d02935f6107a12d3d349c25ce4f92fcdcbf6b65e37f1f5a13a9054b5b9e94\nSHA512: 78bbb46a95a0bcadb4732d1839267f55c9b892f544e07143ff89a903b38bd5f4fe4e3084d9a66cb1fccff1496b16c7b333e3b24b5a9d72bf3813a094fbcbf67d\nDescription: GNU readline and history libraries, common files\nTask: minimal, server-minimal\nDescription-md5: c8e28b105311ffa41fe6e8f86c041f82"
+}

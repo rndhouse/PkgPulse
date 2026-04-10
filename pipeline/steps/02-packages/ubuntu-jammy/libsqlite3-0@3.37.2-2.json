@@ -1,0 +1,8 @@
+{
+  "package_id": "libsqlite3-0@3.37.2-2",
+  "homepage": "https://www.sqlite.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "sha256": "000a1d5c0df0373c75fadbfea604afb6b1325bf866a3ce637ae0138abe6d556d",
+  "raw_entry": "Package: libsqlite3-0\nArchitecture: amd64\nVersion: 3.37.2-2\nMulti-Arch: same\nPriority: important\nSection: libs\nSource: sqlite3\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1602\nDepends: libc6 (>= 2.34)\nBreaks: python-migrate (<< 0.11.0-4~), python3-migrate (<< 0.11.0-4~)\nFilename: pool/main/s/sqlite3/libsqlite3-0_3.37.2-2_amd64.deb\nSize: 642972\nMD5sum: 20d62722d6a8dbfd57d9bd75a14214d4\nSHA1: 3e73131ea8594e9ecaccdc608ed13d4809000c37\nSHA256: 000a1d5c0df0373c75fadbfea604afb6b1325bf866a3ce637ae0138abe6d556d\nSHA512: beb31ca7b8b70174191bb6494e1d04de1cc7b1e4a9a495a1d4e694d7bf668334d1583be3d93fee48971df1308e2337af50c3d050b2623aee576f19fe9a0ad09e\nHomepage: https://www.sqlite.org/\nDescription: SQLite 3 shared library\nTask: minimal, server-minimal\nDescription-md5: 701b171ca60f3c96227ee4783a35419c"
+}

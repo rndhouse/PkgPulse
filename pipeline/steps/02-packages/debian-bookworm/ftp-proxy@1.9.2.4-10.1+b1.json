@@ -1,0 +1,8 @@
+{
+  "package_id": "ftp-proxy@1.9.2.4-10.1+b1",
+  "homepage": null,
+  "maintainer": "Roberto Lumbreras <rover@debian.org>",
+  "original_maintainer": null,
+  "sha256": "705d3d12f2218e70e836ef2ba940bb8f34f8ab247c0437b9163707bef4a91a36",
+  "raw_entry": "Package: ftp-proxy\nSource: proxy-suite (1.9.2.4-10.1)\nVersion: 1.9.2.4-10.1+b1\nInstalled-Size: 153\nMaintainer: Roberto Lumbreras <rover@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libcrypt1 (>= 1:4.1.0), libldap-2.5-0 (>= 2.5.4), libwrap0 (>= 7.6-4~)\nRecommends: ftp-proxy-doc\nDescription: application level proxy for the FTP protocol\nDescription-md5: 62e06e3e66504bb8dcc3df43dd9668ff\nTag: interface::daemon, network::server, protocol::ftp, role::program,\n use::proxying\nSection: net\nPriority: optional\nFilename: pool/main/p/proxy-suite/ftp-proxy_1.9.2.4-10.1+b1_amd64.deb\nSize: 62864\nMD5sum: bae3c892f73771a0bd9167d90dde9325\nSHA256: 705d3d12f2218e70e836ef2ba940bb8f34f8ab247c0437b9163707bef4a91a36"
+}

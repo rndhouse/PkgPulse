@@ -1,0 +1,8 @@
+{
+  "package_id": "semi@1.14.7~0.20230104-1",
+  "homepage": "https://github.com/wanderlust/semi",
+  "maintainer": "Tatsuya Kinoshita <tats@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e244ee697cd6e9866db28a8bd14502a84676680e0be7e6c6ef40d58bb7512bcd",
+  "raw_entry": "Package: semi\nVersion: 1.14.7~0.20230104-1\nInstalled-Size: 383\nMaintainer: Tatsuya Kinoshita <tats@debian.org>\nArchitecture: all\nReplaces: tm\nDepends: emacsen-common, apel, flim\nRecommends: emacs-nox | emacs\nSuggests: gnupg, mailcrypt, wl | wl-beta | t-gnus\nConflicts: tm, wemi\nBreaks: wl (<< 2.15.9+0.20190205-5~), wl-beta (<< 2.15.9+0.20200822-1~)\nDescription: library to provide MIME feature for emacsen\nHomepage: https://github.com/wanderlust/semi\nDescription-md5: 1e6de22ead436b59125e05547cee7d53\nTag: implemented-in::lisp, role::plugin, role::program, suite::emacs,\n works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/s/semi/semi_1.14.7~0.20230104-1_all.deb\nSize: 110536\nMD5sum: b0ab4409b00b97a5936c48035e36e295\nSHA256: e244ee697cd6e9866db28a8bd14502a84676680e0be7e6c6ef40d58bb7512bcd"
+}

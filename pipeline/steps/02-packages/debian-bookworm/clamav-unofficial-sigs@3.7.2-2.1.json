@@ -1,0 +1,8 @@
+{
+  "package_id": "clamav-unofficial-sigs@3.7.2-2.1",
+  "homepage": "http://sourceforge.net/projects/unofficial-sigs/",
+  "maintainer": "ClamAV Team <pkg-clamav-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "74ba89c3af8a9a001a65743d2181a970bde23f96ca29d2a9c05dcb7afd93b870",
+  "raw_entry": "Package: clamav-unofficial-sigs\nVersion: 3.7.2-2.1\nInstalled-Size: 164\nMaintainer: ClamAV Team <pkg-clamav-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: bind9-host | host, clamav, curl, dnsutils, gnupg, rsync\nSuggests: clamav-daemon (>= 0.94.dfsg.1)\nDescription: update script for 3rd-party clamav signatures\nHomepage: http://sourceforge.net/projects/unofficial-sigs/\nDescription-md5: 25cae5c730f952d7bbaaee3d1874cf69\nTag: implemented-in::shell, interface::commandline, mail::filters,\n role::program, scope::utility, security::antivirus, use::downloading,\n works-with::mail\nSection: utils\nPriority: optional\nFilename: pool/main/c/clamav-unofficial-sigs/clamav-unofficial-sigs_3.7.2-2.1_all.deb\nSize: 43652\nMD5sum: 1e31964ee6d99b661909c8fe290da253\nSHA256: 74ba89c3af8a9a001a65743d2181a970bde23f96ca29d2a9c05dcb7afd93b870"
+}

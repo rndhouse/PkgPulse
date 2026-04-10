@@ -1,0 +1,30 @@
+{
+  "requested_repo_slug": "0xd4d/de4dot",
+  "requested_repo_url": "https://github.com/0xd4d/de4dot",
+  "resolved_repo_slug": "de4dot/de4dot",
+  "resolved_repo_url": "https://github.com/de4dot/de4dot",
+  "maintenance_status": "archived",
+  "package_count": 1,
+  "package_refs": [
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "de4dot@3.1.41592.3405-2"
+    }
+  ],
+  "institution_inference": {
+    "institution_slug": "de4dot",
+    "owner_source": "resolved_repo_owner",
+    "requested_owner": "0xd4d",
+    "resolved_owner": "de4dot",
+    "owner_redirected": true,
+    "owner_aliases": [
+      "0xd4d"
+    ],
+    "homepage_domains": [],
+    "security_contact_domains": [],
+    "evidence_sources": [
+      "resolved_repo_owner",
+      "owner_redirect"
+    ]
+  }
+}

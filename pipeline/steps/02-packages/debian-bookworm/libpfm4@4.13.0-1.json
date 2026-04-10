@@ -1,0 +1,8 @@
+{
+  "package_id": "libpfm4@4.13.0-1",
+  "homepage": "https://perfmon2.sourceforge.net/",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "739c1255e9f39f6b094780ed02665eeb58abe5cfa7a156d83dfac45c34e8fe87",
+  "raw_entry": "Package: libpfm4\nVersion: 4.13.0-1\nInstalled-Size: 2723\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14)\nBreaks: libpapi5 (<< 5.5.1-2~), pcp (<< 3.11.10~)\nDescription: Library to program the performance monitoring events\nMulti-Arch: same\nHomepage: https://perfmon2.sourceforge.net/\nDescription-md5: 0bcc80034d18de9750e5f9ac06aedd9b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libp/libpfm4/libpfm4_4.13.0-1_amd64.deb\nSize: 294264\nMD5sum: 4da57fdd84d71afcef3ea2a650862bf5\nSHA256: 739c1255e9f39f6b094780ed02665eeb58abe5cfa7a156d83dfac45c34e8fe87"
+}

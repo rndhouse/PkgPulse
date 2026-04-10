@@ -1,0 +1,8 @@
+{
+  "package_id": "snmp@5.9.3+dfsg-2",
+  "homepage": "https://net-snmp.sourceforge.net/",
+  "maintainer": "Craig Small <csmall@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a03e1f739a2cbd8ef0a83b0dde24e3e3bca78a370d3edfbfb3ace5c3cc2ba304",
+  "raw_entry": "Package: snmp\nSource: net-snmp\nVersion: 5.9.3+dfsg-2\nInstalled-Size: 681\nMaintainer: Craig Small <csmall@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libsnmp40 (= 5.9.3+dfsg-2), libssl3 (>= 3.0.0), libsnmp-base\nRecommends: perl\nDescription: SNMP (Simple Network Management Protocol) applications\nHomepage: https://net-snmp.sourceforge.net/\nDescription-md5: ca9254c1be9e571fd6ae9298d0545de5\nTag: implemented-in::c, interface::commandline, network::service,\n protocol::snmp, role::program, scope::utility\nSection: net\nPriority: optional\nFilename: pool/main/n/net-snmp/snmp_5.9.3+dfsg-2_amd64.deb\nSize: 171952\nMD5sum: 4e5c04b453ee2c443ccfdd9d8c6ac96f\nSHA256: a03e1f739a2cbd8ef0a83b0dde24e3e3bca78a370d3edfbfb3ace5c3cc2ba304"
+}

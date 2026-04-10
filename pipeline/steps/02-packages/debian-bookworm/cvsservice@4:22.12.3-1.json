@@ -1,0 +1,8 @@
+{
+  "package_id": "cvsservice@4:22.12.3-1",
+  "homepage": "https://apps.kde.org/en/cervisia",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "27d5da659187cae01a1f30173f026ec78b8ba21c298bbc362e3c42c998c67817",
+  "raw_entry": "Package: cvsservice\nSource: cervisia\nVersion: 4:22.12.3-1\nInstalled-Size: 509\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: cervisia (<< 4:17.08.3-1~), libcvsservice0\nDepends: cvs, libc6 (>= 2.34), libkf5configcore5 (>= 4.97.0), libkf5coreaddons5 (>= 4.100.0), libkf5dbusaddons5 (>= 4.97.0), libkf5i18n5 (>= 4.97.0), libkf5su5 (>= 4.96.0), libkf5widgetsaddons5 (>= 4.96.0), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.15.0~), libqt5gui5 (>= 5.15.0~) | libqt5gui5-gles (>= 5.15.0~), libqt5widgets5 (>= 5.15.0~), libstdc++6 (>= 4.4)\nBreaks: cervisia (<< 4:17.08.3-1~), libcvsservice0\nDescription: D-Bus service for accessing CVS repositories\nHomepage: https://apps.kde.org/en/cervisia\nDescription-md5: 723db9ea6ebe6426ab2ec6ff91dc1c3e\nTag: implemented-in::c++, interface::commandline, interface::graphical,\n interface::x11, network::service, role::plugin, role::program,\n suite::kde, uitoolkit::qt, works-with::vcs, x11::application\nSection: vcs\nPriority: optional\nFilename: pool/main/c/cervisia/cvsservice_22.12.3-1_amd64.deb\nSize: 86236\nMD5sum: 7157cc639c33db0a6898ceb3f40ccf33\nSHA256: 27d5da659187cae01a1f30173f026ec78b8ba21c298bbc362e3c42c998c67817"
+}

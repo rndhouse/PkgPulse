@@ -1,0 +1,193 @@
+{
+  "analyzed_input_dir": "pipeline/steps/06-github-repositories",
+  "output_dir": "pipeline/steps/07-institutional-homes",
+  "total_repository_records": 10,
+  "total_package_refs": 15,
+  "institution_count": 10,
+  "institutions": [
+    {
+      "institution_slug": "23skidoo",
+      "repository_count": 1,
+      "package_count": 3,
+      "owner_aliases": [],
+      "homepage_domains": [],
+      "security_contact_domains": [],
+      "maintenance_status_counts": [
+        {
+          "status": "dormant",
+          "repository_count": 1
+        }
+      ],
+      "repository_slug_samples": [
+        "23Skidoo/raw-strings-qq"
+      ]
+    },
+    {
+      "institution_slug": "3mfconsortium",
+      "repository_count": 1,
+      "package_count": 3,
+      "owner_aliases": [],
+      "homepage_domains": [
+        {
+          "domain": "3mf.io",
+          "repository_count": 1
+        }
+      ],
+      "security_contact_domains": [],
+      "maintenance_status_counts": [
+        {
+          "status": "active",
+          "repository_count": 1
+        }
+      ],
+      "repository_slug_samples": [
+        "3MFConsortium/lib3mf"
+      ]
+    },
+    {
+      "institution_slug": "0xd4d",
+      "repository_count": 1,
+      "package_count": 2,
+      "owner_aliases": [],
+      "homepage_domains": [],
+      "security_contact_domains": [],
+      "maintenance_status_counts": [
+        {
+          "status": "active",
+          "repository_count": 1
+        }
+      ],
+      "repository_slug_samples": [
+        "0xd4d/dnlib"
+      ]
+    },
+    {
+      "institution_slug": "0compute",
+      "repository_count": 1,
+      "package_count": 1,
+      "owner_aliases": [],
+      "homepage_domains": [],
+      "security_contact_domains": [],
+      "maintenance_status_counts": [
+        {
+          "status": "archived",
+          "repository_count": 1
+        }
+      ],
+      "repository_slug_samples": [
+        "0compute/yanc"
+      ]
+    },
+    {
+      "institution_slug": "0llirocks",
+      "repository_count": 1,
+      "package_count": 1,
+      "owner_aliases": [],
+      "homepage_domains": [
+        {
+          "domain": "cvss-suite.0lli.rocks",
+          "repository_count": 1
+        }
+      ],
+      "security_contact_domains": [],
+      "maintenance_status_counts": [
+        {
+          "status": "active",
+          "repository_count": 1
+        }
+      ],
+      "repository_slug_samples": [
+        "0llirocks/cvss-suite"
+      ]
+    },
+    {
+      "institution_slug": "0xax",
+      "repository_count": 1,
+      "package_count": 1,
+      "owner_aliases": [],
+      "homepage_domains": [],
+      "security_contact_domains": [],
+      "maintenance_status_counts": [
+        {
+          "status": "dormant",
+          "repository_count": 1
+        }
+      ],
+      "repository_slug_samples": [
+        "0xAX/notificator"
+      ]
+    },
+    {
+      "institution_slug": "14rcole",
+      "repository_count": 1,
+      "package_count": 1,
+      "owner_aliases": [],
+      "homepage_domains": [],
+      "security_contact_domains": [],
+      "maintenance_status_counts": [
+        {
+          "status": "dormant",
+          "repository_count": 1
+        }
+      ],
+      "repository_slug_samples": [
+        "14rcole/gopopulate"
+      ]
+    },
+    {
+      "institution_slug": "3breadt",
+      "repository_count": 1,
+      "package_count": 1,
+      "owner_aliases": [],
+      "homepage_domains": [],
+      "security_contact_domains": [],
+      "maintenance_status_counts": [
+        {
+          "status": "active",
+          "repository_count": 1
+        }
+      ],
+      "repository_slug_samples": [
+        "3breadt/dd-plist"
+      ]
+    },
+    {
+      "institution_slug": "9fans",
+      "repository_count": 1,
+      "package_count": 1,
+      "owner_aliases": [
+        "0intro"
+      ],
+      "homepage_domains": [],
+      "security_contact_domains": [],
+      "maintenance_status_counts": [
+        {
+          "status": "dormant",
+          "repository_count": 1
+        }
+      ],
+      "repository_slug_samples": [
+        "9fans/drawterm"
+      ]
+    },
+    {
+      "institution_slug": "de4dot",
+      "repository_count": 1,
+      "package_count": 1,
+      "owner_aliases": [
+        "0xd4d"
+      ],
+      "homepage_domains": [],
+      "security_contact_domains": [],
+      "maintenance_status_counts": [
+        {
+          "status": "archived",
+          "repository_count": 1
+        }
+      ],
+      "repository_slug_samples": [
+        "de4dot/de4dot"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libpolly-14-dev@1:14.0.6-12",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bf340d23e6cb4205695bbf5705992906e5f3ec954ff574a8d8935acd7464012d",
+  "raw_entry": "Package: libpolly-14-dev\nSource: llvm-toolchain-14\nVersion: 1:14.0.6-12\nInstalled-Size: 12371\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libclang-common-14-dev (<< 1:14.0.6-10~exp5), libclang-rt-14-dev (<< 1:14.0.6-10~exp6)\nBreaks: libclang-common-14-dev (<< 1:14.0.6-10~exp5), libclang-rt-14-dev (<< 1:14.0.6-10~exp6)\nDescription: High-level loop and data-locality optimizer\nMulti-Arch: same\nHomepage: https://www.llvm.org/\nDescription-md5: 840a80a0b2b70b4ddca3d4d6f53126e7\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-14/libpolly-14-dev_14.0.6-12_amd64.deb\nSize: 1631328\nMD5sum: 2f8fd9918f657da2b0b86e18b5d55e71\nSHA256: bf340d23e6cb4205695bbf5705992906e5f3ec954ff574a8d8935acd7464012d"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-backtrace+verify-winapi-dev@0.3.67-2",
+  "homepage": "https://github.com/rust-lang/backtrace-rs",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "b9e5c976853144b32e88f2848d79483fcaf566bad556ec8b67aa994e58581e1d",
+  "raw_entry": "Package: librust-backtrace+verify-winapi-dev\nSource: rust-backtrace\nVersion: 0.3.67-2\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-backtrace-0+verify-winapi-dev (= 0.3.67-2), librust-backtrace-0.3+verify-winapi-dev (= 0.3.67-2), librust-backtrace-0.3.67+verify-winapi-dev (= 0.3.67-2)\nDepends: librust-backtrace-dev (= 0.3.67-2), librust-winapi-0.3+dbghelp-dev (>= 0.3.9-~~), librust-winapi-0.3+handleapi-dev (>= 0.3.9-~~), librust-winapi-0.3+libloaderapi-dev (>= 0.3.9-~~), librust-winapi-0.3+memoryapi-dev (>= 0.3.9-~~), librust-winapi-0.3+minwindef-dev (>= 0.3.9-~~), librust-winapi-0.3+processthreadsapi-dev (>= 0.3.9-~~), librust-winapi-0.3+synchapi-dev (>= 0.3.9-~~), librust-winapi-0.3+tlhelp32-dev (>= 0.3.9-~~), librust-winapi-0.3+winbase-dev (>= 0.3.9-~~), librust-winapi-0.3+winnt-dev (>= 0.3.9-~~)\nDescription: Acquire a backtrace at runtime - feature \"verify-winapi\"\nMulti-Arch: same\nHomepage: https://github.com/rust-lang/backtrace-rs\nDescription-md5: de44b7f43d7b6108c987b9f243616301\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-backtrace/librust-backtrace+verify-winapi-dev_0.3.67-2_amd64.deb\nSize: 1288\nMD5sum: 5793a36b6ee761ce877c2f16fe26a9ff\nSHA256: b9e5c976853144b32e88f2848d79483fcaf566bad556ec8b67aa994e58581e1d"
+}

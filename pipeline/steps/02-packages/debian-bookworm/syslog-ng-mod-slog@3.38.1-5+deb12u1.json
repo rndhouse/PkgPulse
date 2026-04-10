@@ -1,0 +1,8 @@
+{
+  "package_id": "syslog-ng-mod-slog@3.38.1-5+deb12u1",
+  "homepage": "https://www.syslog-ng.com/",
+  "maintainer": "syslog-ng maintainers <syslog-ng-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "569a8602f8c051c97d5bc4895c1d0d69cfefc24be2d9bc507a911992d6b16391",
+  "raw_entry": "Package: syslog-ng-mod-slog\nSource: syslog-ng\nVersion: 3.38.1-5+deb12u1\nInstalled-Size: 208\nMaintainer: syslog-ng maintainers <syslog-ng-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: syslog-ng-core (<< 3.28.1~)\nDepends: libc6 (>= 2.34), libglib2.0-0 (>= 2.31.8), libssl3 (>= 3.0.0), syslog-ng-core (>= 3.38.1-5+deb12u1), syslog-ng-core (<< 3.38.1-5+deb12u1.1~)\nBreaks: syslog-ng-core (<< 3.28.1~)\nDescription: Enhanced system logging daemon (secure logging plugin)\nMulti-Arch: foreign\nHomepage: https://www.syslog-ng.com/\nDescription-md5: 2be8ec9bd4bf2e6742066da89440f121\nSection: admin\nPriority: optional\nFilename: pool/main/s/syslog-ng/syslog-ng-mod-slog_3.38.1-5+deb12u1_amd64.deb\nSize: 47792\nMD5sum: 9b47bbb3ae8b4d17c3230b14d0802351\nSHA256: 569a8602f8c051c97d5bc4895c1d0d69cfefc24be2d9bc507a911992d6b16391"
+}

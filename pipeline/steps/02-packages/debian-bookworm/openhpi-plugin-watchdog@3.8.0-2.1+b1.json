@@ -1,0 +1,8 @@
+{
+  "package_id": "openhpi-plugin-watchdog@3.8.0-2.1+b1",
+  "homepage": "http://openhpi.org",
+  "maintainer": "Mohan Devarajulu <mohan.devarajulu@hpe.com>",
+  "original_maintainer": null,
+  "sha256": "940b24681442a07f752ba091af8351dbf55d49370b5e8404e926b89221891521",
+  "raw_entry": "Package: openhpi-plugin-watchdog\nSource: openhpi (3.8.0-2.1)\nVersion: 3.8.0-2.1+b1\nInstalled-Size: 61\nMaintainer: Mohan Devarajulu <mohan.devarajulu@hpe.com>\nArchitecture: amd64\nReplaces: libopenhpi, libopenhpi2, libopenhpi3 (<< 3.8.0-2~)\nDepends: libc6 (>= 2.2.5), libglib2.0-0 (>= 2.12.0), libopenhpi3 (= 3.8.0-2.1+b1)\nConflicts: libopenhpi, libopenhpi2\nBreaks: libopenhpi3 (<< 3.8.0-2~)\nDescription: OpenHPI plugin module for the Linux watchdog interface\nHomepage: http://openhpi.org\nDescription-md5: 9224ff188a1c0edd311c62fb464272a7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/openhpi/openhpi-plugin-watchdog_3.8.0-2.1+b1_amd64.deb\nSize: 33436\nMD5sum: c4ac73ed06916ecdc1d7a26beb75e95a\nSHA256: 940b24681442a07f752ba091af8351dbf55d49370b5e8404e926b89221891521"
+}

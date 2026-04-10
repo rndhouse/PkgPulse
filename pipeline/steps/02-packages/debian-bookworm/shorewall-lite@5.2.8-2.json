@@ -1,0 +1,8 @@
+{
+  "package_id": "shorewall-lite@5.2.8-2",
+  "homepage": "https://www.shorewall.org/",
+  "maintainer": "Debian Shorewall Team <team+shorewall@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "00ada462f427133f23b5b207d0e99b78ff5a008c59a965a530c61e409d44ede2",
+  "raw_entry": "Package: shorewall-lite\nSource: shorewall\nVersion: 5.2.8-2\nInstalled-Size: 71\nMaintainer: Debian Shorewall Team <team+shorewall@tracker.debian.org>\nArchitecture: all\nDepends: bc, iproute2, iptables, shorewall-core (= 5.2.8-2), init-system-helpers (>= 1.51)\nRecommends: wget\nSuggests: make, shorewall-doc\nConflicts: ferm, filtergen, guidedog, uif\nDescription: Shorewall (lite version), a high-level tool for configuring Netfilter\nHomepage: https://www.shorewall.org/\nDescription-md5: c42a2f5a35b01bb3f08f6ef73042287d\nTag: admin::configuring, implemented-in::shell, network::firewall,\n role::program, security::firewall, use::configuring\nSection: net\nPriority: optional\nFilename: pool/main/s/shorewall/shorewall-lite_5.2.8-2_all.deb\nSize: 18712\nMD5sum: 0a0a2858cefb9ee4bca65e52297c1245\nSHA256: 00ada462f427133f23b5b207d0e99b78ff5a008c59a965a530c61e409d44ede2"
+}

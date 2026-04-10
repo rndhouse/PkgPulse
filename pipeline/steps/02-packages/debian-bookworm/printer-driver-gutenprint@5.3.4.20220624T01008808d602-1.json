@@ -1,0 +1,8 @@
+{
+  "package_id": "printer-driver-gutenprint@5.3.4.20220624T01008808d602-1",
+  "homepage": "http://gimp-print.sourceforge.net/",
+  "maintainer": "Debian Printing Group <debian-printing@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "945965a1026a8e9fd3b739e39ded4ecd9057b3ac5b76c90a7ce1d008c37c31fb",
+  "raw_entry": "Package: printer-driver-gutenprint\nSource: gutenprint\nVersion: 5.3.4.20220624T01008808d602-1\nInstalled-Size: 1219\nMaintainer: Debian Printing Group <debian-printing@lists.debian.org>\nArchitecture: amd64\nDepends: cups, cups-client, cups-filters | ghostscript-cups (<< 9.08), libc6 (>= 2.34), libcups2 (>= 2.3~b6), libgutenprint9 (>= 5.3.1), libusb-1.0-0 (>= 2:1.0.12), zlib1g (>= 1:1.1.4)\nSuggests: gutenprint-doc (>= 5.3.4.20220624T01008808d602-1), gutenprint-locales (>= 5.3.4.20220624T01008808d602-1)\nDescription: printer drivers for CUPS\nHomepage: http://gimp-print.sourceforge.net/\nDescription-md5: 5f4c29079db880e202fde946549381ae\nTag: hardware::printer, use::driver\nSection: graphics\nPriority: optional\nFilename: pool/main/g/gutenprint/printer-driver-gutenprint_5.3.4.20220624T01008808d602-1_amd64.deb\nSize: 560092\nMD5sum: ad227e32a305e94e62482c0114c6a65a\nSHA256: 945965a1026a8e9fd3b739e39ded4ecd9057b3ac5b76c90a7ce1d008c37c31fb"
+}

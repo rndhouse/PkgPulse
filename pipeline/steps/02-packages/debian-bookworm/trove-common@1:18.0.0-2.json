@@ -1,0 +1,8 @@
+{
+  "package_id": "trove-common@1:18.0.0-2",
+  "homepage": "https://github.com/openstack/trove",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f3f86dc08d6ecd6bdf2e843fea375d41946a5228a76fb75382bb296c4c25335b",
+  "raw_entry": "Package: trove-common\nSource: openstack-trove\nVersion: 1:18.0.0-2\nInstalled-Size: 237\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, dbconfig-common, python3-trove (= 1:18.0.0-2), sqlite3, debconf (>= 0.5) | debconf-2.0\nDescription: Database as a Service for OpenStack - common files\nHomepage: https://github.com/openstack/trove\nDescription-md5: 9ad004194decad3733b21ee3a3d4f49a\nTag: admin::virtualization, implemented-in::python, role::app-data,\n suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/o/openstack-trove/trove-common_18.0.0-2_all.deb\nSize: 42656\nMD5sum: 710cb290e42e65d100264c703196084c\nSHA256: f3f86dc08d6ecd6bdf2e843fea375d41946a5228a76fb75382bb296c4c25335b"
+}

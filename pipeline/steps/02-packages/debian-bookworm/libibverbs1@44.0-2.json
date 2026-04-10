@@ -1,0 +1,8 @@
+{
+  "package_id": "libibverbs1@44.0-2",
+  "homepage": "https://github.com/linux-rdma/rdma-core",
+  "maintainer": "Benjamin Drung <bdrung@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "35054815259fee46173240254246d03b673a5cd5c528aaac96fd15ac428a8d59",
+  "raw_entry": "Package: libibverbs1\nSource: rdma-core\nVersion: 44.0-2\nInstalled-Size: 189\nMaintainer: Benjamin Drung <bdrung@ubuntu.com>\nArchitecture: amd64\nDepends: adduser, libc6 (>= 2.34), libnl-3-200 (>= 3.2.7), libnl-route-3-200 (>= 3.2.7)\nRecommends: ibverbs-providers\nBreaks: ibverbs-providers (<< 34~)\nDescription: Library for direct userspace use of RDMA (InfiniBand/iWARP)\nMulti-Arch: same\nHomepage: https://github.com/linux-rdma/rdma-core\nDescription-md5: 8cdb9c883867c94335417ed5085d7667\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/r/rdma-core/libibverbs1_44.0-2_amd64.deb\nSize: 60720\nMD5sum: e4cde2dc88513ea880331e9f800e4f88\nSHA256: 35054815259fee46173240254246d03b673a5cd5c528aaac96fd15ac428a8d59"
+}

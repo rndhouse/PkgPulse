@@ -1,0 +1,8 @@
+{
+  "package_id": "cryptsetup@2:2.6.1-4~deb12u2",
+  "homepage": "https://gitlab.com/cryptsetup/cryptsetup",
+  "maintainer": "Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "bef82c749c2f03d1f8c51d51090074b87d06852874dd35b3a237cd889bce0371",
+  "raw_entry": "Package: cryptsetup\nVersion: 2:2.6.1-4~deb12u2\nInstalled-Size: 410\nMaintainer: Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: cryptsetup-run (<< 2:2.1.0-6)\nDepends: cryptsetup-bin (>= 2:1.6.0), dmsetup, debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34)\nSuggests: cryptsetup-initramfs, dosfstools, keyutils, liblocale-gettext-perl\nBreaks: cryptsetup-run (<< 2:2.1.0-6)\nDescription: disk encryption support - startup scripts\nMulti-Arch: foreign\nHomepage: https://gitlab.com/cryptsetup/cryptsetup\nDescription-md5: 109c1fbecc9a2c070cf7023e889b3839\nTag: admin::boot, admin::filesystem, implemented-in::c,\n interface::commandline, role::program, scope::utility,\n security::cryptography, security::privacy, use::configuring\nSection: admin\nPriority: optional\nFilename: pool/main/c/cryptsetup/cryptsetup_2.6.1-4~deb12u2_amd64.deb\nSize: 212844\nMD5sum: 0f99bfe47166e9c0039b93de78192a1c\nSHA256: bef82c749c2f03d1f8c51d51090074b87d06852874dd35b3a237cd889bce0371"
+}

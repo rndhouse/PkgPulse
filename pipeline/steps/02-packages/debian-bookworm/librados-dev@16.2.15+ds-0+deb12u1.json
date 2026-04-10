@@ -1,0 +1,8 @@
+{
+  "package_id": "librados-dev@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "699be3ed4aba4e616b0ed4903a9d12167649957e9dfae9e03971cc86047b9da0",
+  "raw_entry": "Package: librados-dev\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 260\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nReplaces: librados1-dev, librados2-dev\nDepends: librados2 (= 16.2.15+ds-0+deb12u1), libboost-program-options1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)\nConflicts: librados1-dev, librados2-dev\nDescription: RADOS distributed object store client library (development files)\nHomepage: http://ceph.com/\nDescription-md5: 45a1795729f9041b2c4d34b965fbaee2\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/ceph/librados-dev_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 59104\nMD5sum: 5cfed01c6ac2e494e65b4f53bc3a288e\nSHA256: 699be3ed4aba4e616b0ed4903a9d12167649957e9dfae9e03971cc86047b9da0"
+}

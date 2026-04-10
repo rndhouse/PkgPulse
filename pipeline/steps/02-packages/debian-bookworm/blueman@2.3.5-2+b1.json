@@ -1,0 +1,8 @@
+{
+  "package_id": "blueman@2.3.5-2+b1",
+  "homepage": "https://github.com/blueman-project/blueman",
+  "maintainer": "Christopher Schramm <debian@cschramm.eu>",
+  "original_maintainer": null,
+  "sha256": "d0ae347c3f6cd7b71349132fb1b6f3f73cbc4a0343510c4a8f496d56f37cf219",
+  "raw_entry": "Package: blueman\nSource: blueman (2.3.5-2)\nVersion: 2.3.5-2+b1\nInstalled-Size: 3690\nMaintainer: Christopher Schramm <debian@cschramm.eu>\nArchitecture: amd64\nDepends: libbluetooth3 (>= 4.91), libc6 (>= 2.4), dconf-gsettings-backend | gsettings-backend, python3 (<< 3.12), python3 (>= 3.11~), python3:any, dbus (>= 1.9.18), default-dbus-session-bus | dbus-session-bus, bluez (>= 5.48), bluez-obexd, python3-gi (>= 3.27.2), notification-daemon, librsvg2-common, gnome-icon-theme | mate-icon-theme | elementary-xfce-icon-theme | adwaita-icon-theme | papirus-icon-theme, libpulse-mainloop-glib0, gir1.2-gtk-3.0 (>= 3.22), gir1.2-gdkpixbuf-2.0, gir1.2-glib-2.0, gir1.2-pango-1.0, python3-cairo, python3-gi-cairo, gir1.2-nm-1.0, polkitd\nRecommends: pulseaudio-module-bluetooth\nDescription: Graphical bluetooth manager\nHomepage: https://github.com/blueman-project/blueman\nDescription-md5: 0d53e070801b0cf7f6808bfd0b84a60f\nTag: interface::graphical, interface::x11, role::program, uitoolkit::gtk\nSection: x11\nPriority: optional\nFilename: pool/main/b/blueman/blueman_2.3.5-2+b1_amd64.deb\nSize: 1087080\nMD5sum: 27fe17187dd05e22daff8344b11a380c\nSHA256: d0ae347c3f6cd7b71349132fb1b6f3f73cbc4a0343510c4a8f496d56f37cf219"
+}

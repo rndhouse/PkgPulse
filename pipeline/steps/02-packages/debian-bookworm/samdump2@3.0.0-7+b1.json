@@ -1,0 +1,8 @@
+{
+  "package_id": "samdump2@3.0.0-7+b1",
+  "homepage": "http://ophcrack.sourceforge.net/",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b8799389c2a339d62d25e76390dbf67bf1ddf89e811c4c9ea8cd6e0c0072c500",
+  "raw_entry": "Package: samdump2\nSource: samdump2 (3.0.0-7)\nVersion: 3.0.0-7+b1\nInstalled-Size: 45\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nReplaces: bkhive (<< 3.0.0)\nDepends: libc6 (>= 2.14), libssl3 (>= 3.0.0)\nSuggests: ophcrack\nBreaks: bkhive (<< 3.0.0)\nDescription: Dump Windows 2k/NT/XP password hashes\nHomepage: http://ophcrack.sourceforge.net/\nDescription-md5: b188f87787fb45a1a26d81a5dbe2e2a1\nTag: implemented-in::c, interface::commandline, role::program,\n scope::utility, security::cryptography\nSection: admin\nPriority: optional\nFilename: pool/main/s/samdump2/samdump2_3.0.0-7+b1_amd64.deb\nSize: 17252\nMD5sum: e2be197821e93c9657b40d2d73896130\nSHA256: b8799389c2a339d62d25e76390dbf67bf1ddf89e811c4c9ea8cd6e0c0072c500"
+}

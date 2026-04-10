@@ -1,0 +1,14 @@
+{
+  "package_id": "awscli@2.9.19-1",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/aws/aws-cli",
+  "normalized_github_url": "https://github.com/aws/aws-cli",
+  "canonical_repo_url": "https://github.com/aws/aws-cli",
+  "canonical_repo_slug": "aws/aws-cli",
+  "requested_owner": "aws",
+  "url_kind": "repo",
+  "analysis_lane": "needs_github_resolution",
+  "reason_codes": [
+    "requested_repo_owner_not_in_known_institution_registry"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "grub-efi-amd64-bin@2.06-2ubuntu7",
+  "homepage": "https://www.gnu.org/software/grub/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "GRUB Maintainers <pkg-grub-devel@alioth-lists.debian.net>",
+  "sha256": "cc35dcc36963bf49f7a617acd16b2bac92bf67d050ef02927eb6315f421e2fb8",
+  "raw_entry": "Package: grub-efi-amd64-bin\nArchitecture: amd64\nVersion: 2.06-2ubuntu7\nMulti-Arch: foreign\nPriority: extra\nSection: admin\nSource: grub2-unsigned\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: GRUB Maintainers <pkg-grub-devel@alioth-lists.debian.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 7656\nDepends: grub-common (>= 2.02~beta2-9)\nRecommends: grub-efi-amd64-signed, efibootmgr\nReplaces: grub-common (<= 1.97~beta2-1), grub-efi-amd64 (<< 1.99-1), grub2 (<< 2.06-2ubuntu7)\nFilename: pool/main/g/grub2-unsigned/grub-efi-amd64-bin_2.06-2ubuntu7_amd64.deb\nSize: 807022\nMD5sum: 9e46077b878ed67fd5d41f6be7b50581\nSHA1: 4cf61fb24e712ce2b75e44f9f184f42a77df34c0\nSHA256: cc35dcc36963bf49f7a617acd16b2bac92bf67d050ef02927eb6315f421e2fb8\nSHA512: 1ef18f0d03802111e4a85d07c251e7a72a38d63f52e5a823a5a2565954dce578edc3fb8fe03461408c7a3c028648f83b28685f3bae4b8a64c725ab390893c7d3\nHomepage: https://www.gnu.org/software/grub/\nDescription: GRand Unified Bootloader, version 2 (EFI-AMD64 modules)\nTask: ubuntu-live, kubuntu-live, xubuntu-live, ubuntukylin-live, ubuntu-mate-live, ubuntu-budgie-live\nEfi-Vendor: ubuntu\nDescription-md5: f6ad99c32640061c96401d0bc70e2f8a"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "courier-imap@5.0.13+1.0.16-3+b6",
+  "homepage": "http://www.courier-mta.org/",
+  "maintainer": "Markus Wanner <markus@bluegap.ch>",
+  "original_maintainer": null,
+  "sha256": "5f0fe994e87887ce26936af6edef87ec3c61ccc78755cef98036dac17623dc8f",
+  "raw_entry": "Package: courier-imap\nSource: courier (1.0.16-3)\nVersion: 5.0.13+1.0.16-3+b6\nInstalled-Size: 544\nMaintainer: Markus Wanner <markus@bluegap.ch>\nArchitecture: amd64\nReplaces: courier-imap-ssl (<< 4.16.2+0.75.0-1~), imap-server\nProvides: imap-server\nDepends: courier-base (= 1.0.16-3+b6), debconf | debconf-2.0, gamin, default-mta | mail-transport-agent, sysvinit-utils (>= 2.88dsf-50) | init-d-script, courier-authlib (>= 0.71), libc6 (>= 2.34), libcourier-unicode4 (>= 2.1.2), libgamin0 | libfam0, libgdbm6 (>= 1.16), libidn12 (>= 1.13)\nSuggests: courier-doc, imap-client\nConflicts: imap-server\nBreaks: courier-imap-ssl (<< 4.16.2+0.75.0-1~)\nDescription: Courier mail server - IMAP server\nHomepage: http://www.courier-mta.org/\nDescription-md5: aedad44242f18297b70663ef077f0e63\nTag: interface::daemon, mail::imap, network::server, network::service,\n protocol::imap, role::program, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/c/courier/courier-imap_5.0.13+1.0.16-3+b6_amd64.deb\nSize: 228712\nMD5sum: 17cd12c69f39e8e787ab058a92b76014\nSHA256: 5f0fe994e87887ce26936af6edef87ec3c61ccc78755cef98036dac17623dc8f"
+}

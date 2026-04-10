@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-meep@1.25.0-2",
+  "homepage": "https://meep.readthedocs.io",
+  "maintainer": "Thorsten Alteholz <debian@alteholz.de>",
+  "original_maintainer": null,
+  "sha256": "260d460c25640c8f33dea9abd528a41b43cd03c67307fe4fed7af0bb10aed6e5",
+  "raw_entry": "Package: python3-meep\nSource: meep\nVersion: 1.25.0-2\nInstalled-Size: 3996\nMaintainer: Thorsten Alteholz <debian@alteholz.de>\nArchitecture: amd64\nDepends: libmeep30 (= 1.25.0-2), libblas3 | libblas.so.3, libc6 (>= 2.29), libctl7 (>= 4.5.0-8), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 3.0), liblapack3 | liblapack.so.3, libstdc++6 (>= 11), python3-numpy, python3\nConflicts: python3-meep-mpi-default, python3-meep-openmpi\nDescription: software package for FDTD simulation with Python\nHomepage: https://meep.readthedocs.io\nDescription-md5: 1c29e1e26b00e6212b5a7ce7483ddae1\nSection: python\nPriority: optional\nFilename: pool/main/m/meep/python3-meep_1.25.0-2_amd64.deb\nSize: 824764\nMD5sum: c1fab3838bf1ffecbb34c3c3a28ed952\nSHA256: 260d460c25640c8f33dea9abd528a41b43cd03c67307fe4fed7af0bb10aed6e5"
+}

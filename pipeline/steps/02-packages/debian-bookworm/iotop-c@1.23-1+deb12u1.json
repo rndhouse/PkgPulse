@@ -1,0 +1,8 @@
+{
+  "package_id": "iotop-c@1.23-1+deb12u1",
+  "homepage": "https://github.com/Tomas-M/iotop",
+  "maintainer": "Boian Bonev <bbonev@ipacct.com>",
+  "original_maintainer": null,
+  "sha256": "d50223fe8dd519e24c8bae6bc513340888b694e79060f0b4453aee7beaac4709",
+  "raw_entry": "Package: iotop-c\nVersion: 1.23-1+deb12u1\nInstalled-Size: 122\nMaintainer: Boian Bonev <bbonev@ipacct.com>\nArchitecture: amd64\nReplaces: iotop (<= 0.6-24-g733f3f8-1)\nDepends: libc6 (>= 2.34), libncursesw6 (>= 6), libtinfo6 (>= 6)\nBreaks: iotop (<= 0.6-24-g733f3f8-1)\nDescription: simple top-like I/O monitor (implemented in C)\nHomepage: https://github.com/Tomas-M/iotop\nDescription-md5: 1afe17066f5e5c2e1de7cf8ea89474f9\nTag: admin::benchmarking, admin::monitoring, implemented-in::c,\n interface::text-mode, role::program, scope::utility,\n uitoolkit::ncurses, use::measuring, use::monitor\nSection: admin\nPriority: optional\nFilename: pool/main/i/iotop-c/iotop-c_1.23-1+deb12u1_amd64.deb\nSize: 48016\nMD5sum: 3accc966d30ac3097b4a2c3a43bd0a03\nSHA256: d50223fe8dd519e24c8bae6bc513340888b694e79060f0b4453aee7beaac4709"
+}

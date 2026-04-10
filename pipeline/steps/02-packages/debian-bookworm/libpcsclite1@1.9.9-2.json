@@ -1,0 +1,8 @@
+{
+  "package_id": "libpcsclite1@1.9.9-2",
+  "homepage": "https://pcsclite.apdu.fr/",
+  "maintainer": "Ludovic Rousseau <rousseau@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d1bb373fad074443b83e96ed31800d5a12964daf820c1daeb701867da089a728",
+  "raw_entry": "Package: libpcsclite1\nSource: pcsc-lite\nVersion: 1.9.9-2\nInstalled-Size: 91\nMaintainer: Ludovic Rousseau <rousseau@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33)\nSuggests: pcscd (= 1.9.9-2)\nBreaks: libpcsclite-dev (<< 1.9.9-2), pcscd (<< 1.9.9-2)\nDescription: Middleware to access a smart card using PC/SC (library)\nMulti-Arch: same\nHomepage: https://pcsclite.apdu.fr/\nDescription-md5: 75c3114d0742624996e5bf79fc4618e6\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/pcsc-lite/libpcsclite1_1.9.9-2_amd64.deb\nSize: 49704\nMD5sum: 0c749d4e71f0bf9072486a5671fcc016\nSHA256: d1bb373fad074443b83e96ed31800d5a12964daf820c1daeb701867da089a728"
+}

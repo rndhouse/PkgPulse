@@ -1,0 +1,8 @@
+{
+  "package_id": "gftp-gtk@2.9.1~beta-1+b1",
+  "homepage": "http://www.gftp.org/",
+  "maintainer": "Andreas Rönnquist <gusnan@debian.org>",
+  "original_maintainer": null,
+  "sha256": "99f8e83a69e82d09fefc027b54a312d15743682f070b8cd75f91a6c3c7f422d3",
+  "raw_entry": "Package: gftp-gtk\nSource: gftp (2.9.1~beta-1)\nVersion: 2.9.1~beta-1+b1\nInstalled-Size: 589\nMaintainer: Andreas Rönnquist <gusnan@debian.org>\nArchitecture: amd64\nReplaces: gftp-common (<< 2.0.14-1)\nDepends: libc6 (>= 2.33), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.31.8), libgtk2.0-0 (>= 2.24.0), libssl3 (>= 3.0.0), gftp-common (= 2.9.1~beta-1)\nBreaks: gftp-common (<< 2.0.14-1)\nDescription: X/GTK+ FTP client\nHomepage: http://www.gftp.org/\nDescription-md5: a3dedb61c9b4885161f8e474b6af93be\nTag: interface::graphical, interface::x11, network::client, protocol::ftp,\n role::program, uitoolkit::gtk, use::downloading, works-with::file,\n x11::application\nSection: net\nPriority: optional\nFilename: pool/main/g/gftp/gftp-gtk_2.9.1~beta-1+b1_amd64.deb\nSize: 187364\nMD5sum: 0c07cefe7ade9634e18cead03dc8308a\nSHA256: 99f8e83a69e82d09fefc027b54a312d15743682f070b8cd75f91a6c3c7f422d3"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-biom-format@2.1.12-3+b1",
+  "homepage": "https://biom-format.org/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "82015644e695b13e8388f42e2cdca11469f7a7177b67d46e898e9a8486777df2",
+  "raw_entry": "Package: python3-biom-format\nSource: python-biom-format (2.1.12-3)\nVersion: 2.1.12-3+b1\nInstalled-Size: 738\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: biom-format-tools (<< 2.1.7+dfsg-3)\nProvides: biom-format-tools\nDepends: python3-h5py, python3-numpy (>= 1:1.22.0), python3-numpy-abi9, cython3, python3 (<< 3.12), python3 (>= 3.11~), python3-click, python3-pandas, python3-scipy, python3:any, libc6 (>= 2.4)\nSuggests: python-biom-format-doc\nBreaks: biom-format-tools (<< 2.1.7+dfsg-3)\nDescription: Biological Observation Matrix (BIOM) format (Python 3)\nHomepage: https://biom-format.org/\nDescription-md5: a8e1165fb97cc05bc8c23295225341cd\nSection: python\nPriority: optional\nFilename: pool/main/p/python-biom-format/python3-biom-format_2.1.12-3+b1_amd64.deb\nSize: 128444\nMD5sum: 787583840e9cb0b94628105ddf601286\nSHA256: 82015644e695b13e8388f42e2cdca11469f7a7177b67d46e898e9a8486777df2"
+}

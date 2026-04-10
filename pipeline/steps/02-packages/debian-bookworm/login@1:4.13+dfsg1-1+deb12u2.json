@@ -1,0 +1,8 @@
+{
+  "package_id": "login@1:4.13+dfsg1-1+deb12u2",
+  "homepage": "https://github.com/shadow-maint/shadow",
+  "maintainer": "Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f1cc45bf505a8457340dc3c36f3a01a1835aaf564d73d9d394afb8ccfb6595a0",
+  "raw_entry": "Package: login\nSource: shadow\nVersion: 1:4.13+dfsg1-1+deb12u2\nEssential: yes\nInstalled-Size: 2550\nMaintainer: Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>\nArchitecture: amd64\nPre-Depends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libpam0g (>= 0.99.7.1), libpam-runtime, libpam-modules\nConflicts: python-4suite (<< 0.99cvs20060405-1)\nDescription: system login tools\nMulti-Arch: foreign\nHomepage: https://github.com/shadow-maint/shadow\nDescription-md5: d0499c2dea8faa45484daa5ced2d38b5\nTag: admin::login, implemented-in::c, interface::commandline,\n interface::text-mode, role::program, security::authentication,\n use::login\nSection: admin\nPriority: required\nFilename: pool/main/s/shadow/login_4.13+dfsg1-1+deb12u2_amd64.deb\nSize: 616084\nMD5sum: 130685f9e00f54036ff10b0461bfb99f\nSHA256: f1cc45bf505a8457340dc3c36f3a01a1835aaf564d73d9d394afb8ccfb6595a0"
+}

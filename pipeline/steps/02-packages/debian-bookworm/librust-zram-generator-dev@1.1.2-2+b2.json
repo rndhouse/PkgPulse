@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-zram-generator-dev@1.1.2-2+b2",
+  "homepage": "https://github.com/systemd/zram-generator",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "a33696d6cde08b3bf295020f9ab946b64630961eb556af43d8b6531eabc66d61",
+  "raw_entry": "Package: librust-zram-generator-dev\nSource: rust-zram-generator (1.1.2-2)\nVersion: 1.1.2-2+b2\nInstalled-Size: 258\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-zram-generator+default-dev (= 1.1.2-2+b2), librust-zram-generator-1+default-dev (= 1.1.2-2+b2), librust-zram-generator-1-dev (= 1.1.2-2+b2), librust-zram-generator-1.1+default-dev (= 1.1.2-2+b2), librust-zram-generator-1.1-dev (= 1.1.2-2+b2), librust-zram-generator-1.1.2+default-dev (= 1.1.2-2+b2), librust-zram-generator-1.1.2-dev (= 1.1.2-2+b2)\nDepends: librust-anyhow-1+default-dev (>= 1.0.12-~~), librust-clap-2-dev (>= 2.33-~~), librust-fasteval-0.2-dev, librust-liboverdrop-0.0.2+default-dev, librust-log-0.4+default-dev, librust-log-0.4+std-dev, librust-rust-ini+default-dev (>= 0.15-~~)\nDescription: Systemd unit generator for zram swap devices - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/systemd/zram-generator\nDescription-md5: 93281c181ef07273a9209374924a18a4\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-zram-generator/librust-zram-generator-dev_1.1.2-2+b2_amd64.deb\nSize: 26976\nMD5sum: 6a7cf5ca7ce5a28fe092b540d9e9710f\nSHA256: a33696d6cde08b3bf295020f9ab946b64630961eb556af43d8b6531eabc66d61"
+}

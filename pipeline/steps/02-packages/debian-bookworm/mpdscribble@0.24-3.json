@@ -1,0 +1,8 @@
+{
+  "package_id": "mpdscribble@0.24-3",
+  "homepage": "https://www.musicpd.org/clients/mpdscribble/",
+  "maintainer": "mpd maintainers <pkg-mpd-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c4a1bdfd3608512cdcfc20ce2d047f8ef6f6c98f8435cd9b18dc84aeacfdab93",
+  "raw_entry": "Package: mpdscribble\nVersion: 0.24-3\nInstalled-Size: 191\nMaintainer: mpd maintainers <pkg-mpd-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: mpd-client\nDepends: libc6 (>= 2.34), libcurl3-gnutls (>= 7.16.3), libgcc-s1 (>= 3.0), libgcrypt20 (>= 1.10.0), libmpdclient2 (>= 2.11), libstdc++6 (>= 11), libsystemd0, debconf (>= 0.5) | debconf-2.0, ucf, adduser, lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: mpd\nDescription: Last.fm reporting client for mpd\nHomepage: https://www.musicpd.org/clients/mpdscribble/\nDescription-md5: ee9ed0183dff0c94649b757c0e640091\nTag: implemented-in::c, interface::daemon, network::client, protocol::http,\n role::program, use::entertaining\nSection: sound\nPriority: optional\nFilename: pool/main/m/mpdscribble/mpdscribble_0.24-3_amd64.deb\nSize: 60752\nMD5sum: dc10b8aade6d21ff507334e289249f4b\nSHA256: c4a1bdfd3608512cdcfc20ce2d047f8ef6f6c98f8435cd9b18dc84aeacfdab93"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-subtitles@1.8-1",
+  "homepage": "http://gnomesubtitles.org",
+  "maintainer": "Debian CLI Applications Team <pkg-cli-apps-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2ea6160926a6698b37b8c161f180187377ded21f7c10acb3a7e6564065c9c264",
+  "raw_entry": "Package: gnome-subtitles\nVersion: 1.8-1\nInstalled-Size: 7050\nMaintainer: Debian CLI Applications Team <pkg-cli-apps-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: dconf-gsettings-backend | gsettings-backend, mono-runtime (>= 4.0), libmono-i18n4.0-all (>= 4.0), libmono-posix4.0-cil (>= 4.0), libgtk-3-0 (>= 3.12), libgstreamer1.0-0, gstreamer1.0-gtk3, gstreamer1.0-plugins-good, gstreamer1.0-libav, libgtkspell3-3-0 (>= 3.0), enchant-2\nRecommends: gstreamer0.10-ffmpeg\nDescription: Subtitle editor for the GNOME Desktop environment\nHomepage: http://gnomesubtitles.org\nDescription-md5: 11be981b3b343e7c1df5cd3c0f83662f\nTag: implemented-in::c-sharp, interface::graphical, interface::x11,\n role::program, suite::gnome, uitoolkit::gtk, use::editing,\n works-with::video, x11::application\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gnome-subtitles/gnome-subtitles_1.8-1_amd64.deb\nSize: 1393620\nMD5sum: b335ec80507319574a94e2af03a7fea9\nSHA256: 2ea6160926a6698b37b8c161f180187377ded21f7c10acb3a7e6564065c9c264"
+}

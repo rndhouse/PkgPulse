@@ -1,0 +1,8 @@
+{
+  "package_id": "libavfilter8@7:5.1.8-0+deb12u1",
+  "homepage": "https://ffmpeg.org/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "591857199ff6559ad8c834863eccbe8339ae65039a2f9038df7639ed274952de",
+  "raw_entry": "Package: libavfilter8\nSource: ffmpeg\nVersion: 7:5.1.8-0+deb12u1\nInstalled-Size: 12408\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nDepends: libass9 (>= 1:0.13.6), libavcodec59 (= 7:5.1.8-0+deb12u1), libavformat59 (>= 7:5.0), libavutil57 (= 7:5.1.8-0+deb12u1), libbs2b0 (>= 3.1.0+dfsg), libc6 (>= 2.35), libflite1 (>= 1.4-release-9~), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.2.1), libfribidi0 (>= 0.19.2), liblilv-0-0 (>= 0.14.2~dfsg0), libmfx1 (>= 18.4.0), libmysofa1 (>= 0.7~), libplacebo208 (>= 4.208.0), libpocketsphinx3 (>= 0.8+5prealpha+1), libpostproc56 (>= 7:5.0), librubberband2 (>= 3.1.2+dfsg0), libsphinxbase3 (>= 0.8+5prealpha), libstdc++6 (>= 11), libswresample4 (>= 7:5.1), libswscale6 (>= 7:5.0), libva2 (>= 1.7.3), libvidstab1.1, libzimg2 (>= 0.3.1), libzmq5 (>= 3.2.3+dfsg), ocl-icd-libopencl1 | libopencl1, ocl-icd-libopencl1 (>= 1.0) | libopencl-1.2-1, zlib1g (>= 1:1.1.4)\nDescription: FFmpeg library containing media filters - runtime files\nMulti-Arch: same\nHomepage: https://ffmpeg.org/\nDescription-md5: d830215e6285a7d6c06650a8f1d8ce9e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/f/ffmpeg/libavfilter8_5.1.8-0+deb12u1_amd64.deb\nSize: 3709296\nMD5sum: 27828d69963f0bbf21c0928a7918e303\nSHA256: 591857199ff6559ad8c834863eccbe8339ae65039a2f9038df7639ed274952de"
+}

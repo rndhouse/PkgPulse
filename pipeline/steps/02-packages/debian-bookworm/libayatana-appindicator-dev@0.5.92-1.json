@@ -1,0 +1,8 @@
+{
+  "package_id": "libayatana-appindicator-dev@0.5.92-1",
+  "homepage": "https://github.com/AyatanaIndicators/libayatana-appindicator",
+  "maintainer": "Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5d4f2b7b13e1fc6511efc87952ac68287f377c48bdd432e2ddc968e6c692c84e",
+  "raw_entry": "Package: libayatana-appindicator-dev\nSource: libayatana-appindicator\nVersion: 0.5.92-1\nInstalled-Size: 120\nMaintainer: Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libappindicator-dev\nProvides: libappindicator-dev (= 12.10)\nDepends: libayatana-indicator-dev (>= 0.9.0), libdbusmenu-glib-dev, libgtk2.0-dev, gir1.2-ayatanaappindicator-0.1 (= 0.5.92-1), libayatana-appindicator1 (= 0.5.92-1)\nConflicts: libappindicator-dev\nDescription: Ayatana Application Indicators (development files, GTK-2+ version)\nHomepage: https://github.com/AyatanaIndicators/libayatana-appindicator\nDescription-md5: 49ee5d707cbfc9d5cda3a5e33a0e646a\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/liba/libayatana-appindicator/libayatana-appindicator-dev_0.5.92-1_amd64.deb\nSize: 16352\nMD5sum: 89ff789eceb07eeb1ca62e0cbf8f639a\nSHA256: 5d4f2b7b13e1fc6511efc87952ac68287f377c48bdd432e2ddc968e6c692c84e"
+}

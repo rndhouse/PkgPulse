@@ -1,0 +1,8 @@
+{
+  "package_id": "remctl-client@3.18-1+b7",
+  "homepage": "https://www.eyrie.org/~eagle/software/remctl/",
+  "maintainer": "Russ Allbery <rra@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7b535c65caf452811554bc26c336fd57ed685ca09655715ede9260b334d9265b",
+  "raw_entry": "Package: remctl-client\nSource: remctl (3.18-1)\nVersion: 3.18-1+b7\nInstalled-Size: 198\nMaintainer: Russ Allbery <rra@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libremctl1 (>= 3.1)\nDescription: Client for Kerberos-authenticated command execution\nMulti-Arch: foreign\nHomepage: https://www.eyrie.org/~eagle/software/remctl/\nDescription-md5: 2948387542975e10c8d65690c8e8ec30\nTag: implemented-in::c, interface::commandline, network::client,\n protocol::kerberos, role::program, security::authentication,\n security::cryptography\nSection: net\nPriority: optional\nFilename: pool/main/r/remctl/remctl-client_3.18-1+b7_amd64.deb\nSize: 93024\nMD5sum: 361280c203625d2a78f342fffe920ede\nSHA256: 7b535c65caf452811554bc26c336fd57ed685ca09655715ede9260b334d9265b"
+}

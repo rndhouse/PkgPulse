@@ -1,0 +1,8 @@
+{
+  "package_id": "glusterfs-cli@10.1-1",
+  "homepage": "https://www.gluster.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "sha256": "984826496a932aae922a96ca72d53706816cb9d8cf563128352898de366ed1bb",
+  "raw_entry": "Package: glusterfs-cli\nArchitecture: amd64\nVersion: 10.1-1\nMulti-Arch: foreign\nPriority: optional\nSection: admin\nSource: glusterfs\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Patrick Matthäi <pmatthaei@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 501\nDepends: libc6 (>= 2.34), libgfrpc0 (>= 10.1), libgfxdr0 (>= 10.1), libglusterd0 (>= 10.1), libglusterfs0 (>= 10.1), libreadline8 (>= 6.0), libtirpc3 (>= 1.1.4), libxml2 (>= 2.7.4)\nBreaks: glusterfs-server (<< 9.3-2)\nReplaces: glusterfs-server (<< 9.3-2)\nFilename: pool/main/g/glusterfs/glusterfs-cli_10.1-1_amd64.deb\nSize: 179350\nMD5sum: e8303cfedf28a492e814ec5cfa073318\nSHA1: 72eaf3bf8fccb5a7ad5226c6c38c3b83aa1a2c7d\nSHA256: 984826496a932aae922a96ca72d53706816cb9d8cf563128352898de366ed1bb\nSHA512: 52abd11e28056844b0b7485a1806ef776f759aa0abcc39bc111f522afc94c09aeabde68229178ff78ebd7e11787afe811766a3a5228c87d1dd1fcf94f96098c5\nHomepage: https://www.gluster.org/\nDescription: clustered file-system (cli package)\nDescription-md5: 8c23ca848b6b1c494f2defbfa18e36cd"
+}

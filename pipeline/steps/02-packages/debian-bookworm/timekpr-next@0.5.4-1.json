@@ -1,0 +1,8 @@
+{
+  "package_id": "timekpr-next@0.5.4-1",
+  "homepage": "https://launchpad.net/timekpr-next/",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5559147191f74c5402586091b8ae88dbbca5e8e3bd3b68a9a831378928aeb86d",
+  "raw_entry": "Package: timekpr-next\nVersion: 0.5.4-1\nInstalled-Size: 1810\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: amd64\nReplaces: timekpr, timekpr-beta, timekpr-next-beta\nProvides: timekpr\nDepends: gir1.2-gtk-3.0, libgtk-3-0, lxpolkit | lxqt-policykit | mate-polkit | policykit-1-gnome | polkit-kde-agent-1 | polkit-1-auth-agent, pkexec | policykit-1, python3, python3-dbus, python3-gi, python3-psutil (>= 3.4), systemd | systemd-shim, python3:any\nRecommends: gir1.2-ayatanaappindicator3-0.1\nSuggests: espeak, gnome-shell-extension-appindicator, python3-espeak\nConflicts: timekpr-next-beta\nDescription: Keep control of computer usage\nHomepage: https://launchpad.net/timekpr-next/\nDescription-md5: e7cb4ac68bfaac8e0acf62948c83b14b\nTag: uitoolkit::gtk\nSection: admin\nPriority: optional\nFilename: pool/main/t/timekpr-next/timekpr-next_0.5.4-1_amd64.deb\nSize: 271220\nMD5sum: aff25aae4c939ef6ea5d5d7f3610dda9\nSHA256: 5559147191f74c5402586091b8ae88dbbca5e8e3bd3b68a9a831378928aeb86d"
+}

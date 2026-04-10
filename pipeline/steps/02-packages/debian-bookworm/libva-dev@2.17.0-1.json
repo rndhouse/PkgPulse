@@ -1,0 +1,8 @@
+{
+  "package_id": "libva-dev@2.17.0-1",
+  "homepage": "https://01.org/linuxmedia/vaapi",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ea3ecdc7f01eb4519701ad17616dbd3e1afb28745d61f11f5af4d26bf6f7db4d",
+  "raw_entry": "Package: libva-dev\nSource: libva\nVersion: 2.17.0-1\nInstalled-Size: 704\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nProvides: dh-sequence-libva\nDepends: libva-drm2 (= 2.17.0-1), libva-glx2 (= 2.17.0-1), libva-wayland2 (= 2.17.0-1), libva-x11-2 (= 2.17.0-1), libva2 (= 2.17.0-1), libwayland-dev, libset-scalar-perl\nDescription: Video Acceleration (VA) API for Linux -- development files\nMulti-Arch: same\nHomepage: https://01.org/linuxmedia/vaapi\nDescription-md5: b05056c35234f58e18a1c20f8515cede\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libv/libva/libva-dev_2.17.0-1_amd64.deb\nSize: 122156\nMD5sum: cf2a1487ecff56e668456d0b64a8fdcc\nSHA256: ea3ecdc7f01eb4519701ad17616dbd3e1afb28745d61f11f5af4d26bf6f7db4d"
+}

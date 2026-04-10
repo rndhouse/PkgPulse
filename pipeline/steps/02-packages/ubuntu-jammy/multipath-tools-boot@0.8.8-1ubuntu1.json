@@ -1,0 +1,8 @@
+{
+  "package_id": "multipath-tools-boot@0.8.8-1ubuntu1",
+  "homepage": "http://christophe.varoqui.free.fr/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian DM Multipath Team <team+linux-blocks@tracker.debian.org>",
+  "sha256": "3676706dde2c014814b7f3ba3bffaf446df95cef27ba38867543c99fcffc1d29",
+  "raw_entry": "Package: multipath-tools-boot\nArchitecture: all\nVersion: 0.8.8-1ubuntu1\nPriority: extra\nSection: admin\nSource: multipath-tools\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian DM Multipath Team <team+linux-blocks@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 73\nDepends: debconf (>= 0.5) | debconf-2.0, initramfs-tools | linux-initramfs-tool, lsb-base, multipath-tools (>= 0.8.8-1ubuntu1), multipath-tools (<< 0.8.8-1ubuntu1.1~), kpartx-boot (= 0.8.8-1ubuntu1)\nFilename: pool/main/m/multipath-tools/multipath-tools-boot_0.8.8-1ubuntu1_all.deb\nSize: 8054\nMD5sum: bddc0c5f967fd712d17e9bcc0efa9cc9\nSHA1: 6b18f3c6bb63bc0ba88103e9494de4783cf09af8\nSHA256: 3676706dde2c014814b7f3ba3bffaf446df95cef27ba38867543c99fcffc1d29\nSHA512: 0678c3160e2725a63937d32a3c3d9b5c056600980a1f3103faa1744233db8b7e260ecbc76da854b0adcb83ce328fbd06ced79ebc96cba290a6f76e6e001de9ec\nHomepage: http://christophe.varoqui.free.fr/\nDescription: Support booting from multipath devices\nDescription-md5: 24b848655cff6a3dd257c2afda6cf91f"
+}

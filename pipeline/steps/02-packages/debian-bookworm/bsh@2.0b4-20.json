@@ -1,0 +1,8 @@
+{
+  "package_id": "bsh@2.0b4-20",
+  "homepage": "http://www.beanshell.org",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e990bac3e0d770a9674aa1bcb781e715053c4f2e635184043bec97f8ee51972e",
+  "raw_entry": "Package: bsh\nVersion: 2.0b4-20\nInstalled-Size: 24\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: default-jre-headless | java1-runtime-headless | java2-runtime-headless, libbsh-java (= 2.0b4-20), libjline-java\nSuggests: bsh-doc, default-jre | java1-runtime | java2-runtime\nEnhances: libbsf-java\nDescription: Java scripting environment (BeanShell) Version 2\nHomepage: http://www.beanshell.org\nDescription-md5: 7344effde5b85638644be4f2f28d5c66\nTag: devel::interpreter, devel::lang:java, implemented-in::java,\n interface::commandline, interface::shell, role::program, scope::utility\nSection: devel\nPriority: optional\nFilename: pool/main/b/bsh/bsh_2.0b4-20_all.deb\nSize: 8500\nMD5sum: 49468ca39ea516c9f161f49a3cf6677d\nSHA256: e990bac3e0d770a9674aa1bcb781e715053c4f2e635184043bec97f8ee51972e"
+}

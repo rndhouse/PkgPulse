@@ -1,0 +1,8 @@
+{
+  "package_id": "libfst22@1.7.9-5",
+  "homepage": "https://www.openfst.org/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "0f42867d5afb5b815a82ccca1ac26604b4e011536b063fb0407a7a7efa9f629c",
+  "raw_entry": "Package: libfst22\nSource: openfst\nVersion: 1.7.9-5\nInstalled-Size: 21842\nMaintainer: Debian Science Team <debian-science-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: libfst, libfst8\nProvides: libfst\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.4), libstdc++6 (>= 11)\nConflicts: libfst, libfst8\nDescription: weighted finite-state transducers library (runtime)\nHomepage: https://www.openfst.org/\nDescription-md5: 95663026d740dd22e28f2a1692cffcec\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/openfst/libfst22_1.7.9-5_amd64.deb\nSize: 2798904\nMD5sum: a32acf2211c5ca0688ac385a2ec731b9\nSHA256: 0f42867d5afb5b815a82ccca1ac26604b4e011536b063fb0407a7a7efa9f629c"
+}

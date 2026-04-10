@@ -1,0 +1,8 @@
+{
+  "package_id": "libwbclient0@2:4.15.5~dfsg-0ubuntu5",
+  "homepage": "http://www.samba.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "sha256": "dca14543d67dd8529b6461c1c76cfa393221a387793c77f7bde557d77c673233",
+  "raw_entry": "Package: libwbclient0\nArchitecture: amd64\nVersion: 2:4.15.5~dfsg-0ubuntu5\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: samba\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 856\nPre-Depends: dpkg (>= 1.15.6~)\nDepends: libbsd0 (>= 0.5.0), libc6 (>= 2.34), libgnutls30 (>= 3.7.0), libicu70 (>= 70.1-1~), libsystemd0, libtalloc2 (>= 2.3.3~), libtevent0 (>= 0.11.0~)\nBreaks: samba-libs (<< 2:4.11.0+dfsg-1~)\nFilename: pool/main/s/samba/libwbclient0_4.15.5~dfsg-0ubuntu5_amd64.deb\nSize: 265598\nMD5sum: 5d502b658e7354e094c944831e5fe4d7\nSHA1: b8c4080f6b0fbc5e5e2198cae3d10639de80a525\nSHA256: dca14543d67dd8529b6461c1c76cfa393221a387793c77f7bde557d77c673233\nSHA512: 3aafe47601fc24d4d0f97e291d8a374dee3ef716abdeb0dbf8833c7ace75fc3f0c0d8274b8e5b35b860ccf4e99acf9ef19c05ec3140194e20cb862e301b543a5\nHomepage: http://www.samba.org\nDescription: Samba winbind client library\nTask: ubuntu-desktop-minimal, samba-server, ubuntu-desktop, kubuntu-desktop, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 16c935b1d482f634b3879c2495e04db8"
+}

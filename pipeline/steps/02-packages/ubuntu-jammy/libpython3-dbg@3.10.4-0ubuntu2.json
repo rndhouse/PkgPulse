@@ -1,0 +1,8 @@
+{
+  "package_id": "libpython3-dbg@3.10.4-0ubuntu2",
+  "homepage": "https://www.python.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Matthias Klose <doko@debian.org>",
+  "sha256": "3eea6b5acef79bd4e0bd09ce455534c896cdf28ba38481f0b275a791f2d9684e",
+  "raw_entry": "Package: libpython3-dbg\nArchitecture: amd64\nVersion: 3.10.4-0ubuntu2\nMulti-Arch: same\nPriority: extra\nSection: debug\nSource: python3-defaults\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Matthias Klose <doko@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 53\nDepends: libpython3.10-dbg (>= 3.10.4-1~)\nBreaks: python3-dbg (<< 3.8.0-1)\nReplaces: python3-dbg (<< 3.8.0-1)\nFilename: pool/main/p/python3-defaults/libpython3-dbg_3.10.4-0ubuntu2_amd64.deb\nSize: 7250\nMD5sum: fe6d4ea70fb269a16c84c40cc8fa8290\nSHA1: 47aca262a681270d59f72345ed5210707a74ffe8\nSHA256: 3eea6b5acef79bd4e0bd09ce455534c896cdf28ba38481f0b275a791f2d9684e\nSHA512: d002bacfd40ea1f2c431c223d633cdd613fc97c62d028b5fcaaa997edb4627bf32ad924c730228b044abee34e3f187e6b899a52e5ba9df014dd3548dcc5978ca\nHomepage: https://www.python.org/\nDescription: debug build of the Python 3 Interpreter (version 3.10)\nDescription-md5: 9211a6b82b39313bb5dc8c370648fa71"
+}

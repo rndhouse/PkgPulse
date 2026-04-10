@@ -1,0 +1,8 @@
+{
+  "package_id": "indicator-sensors@1.3-1",
+  "homepage": "https://github.com/alexmurray/indicator-sensors",
+  "maintainer": "Graham Inggs <ginggs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7eeaf8ade5e135d11470454c363b0cbb48ed2c23e921fa34a4eeb3089b69e1cb",
+  "raw_entry": "Package: indicator-sensors\nVersion: 1.3-1\nInstalled-Size: 547\nMaintainer: Graham Inggs <ginggs@debian.org>\nArchitecture: amd64\nDepends: gir1.2-peas-1.0, dconf-gsettings-backend | gsettings-backend, libayatana-appindicator3-1 (>= 0.2.96), libc6 (>= 2.34), libgdk-pixbuf-2.0-0 (>= 2.22.0), libgirepository-1.0-1 (>= 0.9.2), libglib2.0-0 (>= 2.39.4), libgtk-3-0 (>= 3.0.0), libnotify4 (>= 0.7.2), libpeas-1.0-0 (>= 1.0.0), libsensors5 (>= 1:3.5.0), libudisks2-0 (>= 2.1.0), libx11-6, libxnvctrl0\nSuggests: lm-sensors\nDescription: Hardware sensors indicator\nHomepage: https://github.com/alexmurray/indicator-sensors\nDescription-md5: bd6c933cb9755b0c302dbdf404710f3a\nTag: uitoolkit::gtk\nSection: gnome\nPriority: optional\nFilename: pool/main/i/indicator-sensors/indicator-sensors_1.3-1_amd64.deb\nSize: 113952\nMD5sum: b31eb33e1957908ec172d5ccb017da11\nSHA256: 7eeaf8ade5e135d11470454c363b0cbb48ed2c23e921fa34a4eeb3089b69e1cb"
+}

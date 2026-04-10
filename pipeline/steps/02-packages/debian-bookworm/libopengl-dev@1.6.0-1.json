@@ -1,0 +1,8 @@
+{
+  "package_id": "libopengl-dev@1.6.0-1",
+  "homepage": "https://gitlab.freedesktop.org/glvnd/libglvnd",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "43d5cd7de2f591e27f95996f8484767f46b0bbc1b8a0ac58cc64987b99fb9369",
+  "raw_entry": "Package: libopengl-dev\nSource: libglvnd\nVersion: 1.6.0-1\nInstalled-Size: 21\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nReplaces: libglvnd-dev (<< 1.3.0-1)\nDepends: libopengl0 (= 1.6.0-1)\nBreaks: libglvnd-dev (<< 1.3.0-1)\nDescription: Vendor neutral GL dispatch library -- OpenGL development files\nMulti-Arch: same\nHomepage: https://gitlab.freedesktop.org/glvnd/libglvnd\nDescription-md5: 955083203fd22660c0b30440d61779d9\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libg/libglvnd/libopengl-dev_1.6.0-1_amd64.deb\nSize: 4936\nMD5sum: 5143fa3f43e5c1b501c1df7dd8ea1cc4\nSHA256: 43d5cd7de2f591e27f95996f8484767f46b0bbc1b8a0ac58cc64987b99fb9369"
+}

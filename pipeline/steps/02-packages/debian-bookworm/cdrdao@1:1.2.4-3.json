@@ -1,0 +1,8 @@
+{
+  "package_id": "cdrdao@1:1.2.4-3",
+  "homepage": "http://cdrdao.sourceforge.net/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f5589709a44eb7111823424ecd44a074d902182743a1066878f4a675b2f673c8",
+  "raw_entry": "Package: cdrdao\nVersion: 1:1.2.4-3\nInstalled-Size: 1210\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libao4 (>= 1.1.0), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2), libvorbisfile3 (>= 1.1.2)\nRecommends: libperl4-corelibs-perl | perl (<< 5.12.3-7)\nDescription: records CDs in Disk-At-Once (DAO) mode\nHomepage: http://cdrdao.sourceforge.net/\nDescription-md5: 27c1ea6fa8a4913e9dd3ddfb6c692c21\nTag: hardware::storage:cd, interface::commandline, role::program,\n scope::utility, use::storing, works-with-format::iso9660,\n works-with::archive\nSection: otherosfs\nPriority: optional\nFilename: pool/main/c/cdrdao/cdrdao_1.2.4-3_amd64.deb\nSize: 292260\nMD5sum: be3fec49f042613a80a4c0489076743c\nSHA256: f5589709a44eb7111823424ecd44a074d902182743a1066878f4a675b2f673c8"
+}

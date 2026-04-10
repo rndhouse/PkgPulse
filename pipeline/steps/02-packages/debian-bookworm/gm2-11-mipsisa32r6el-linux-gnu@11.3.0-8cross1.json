@@ -1,0 +1,8 @@
+{
+  "package_id": "gm2-11-mipsisa32r6el-linux-gnu@11.3.0-8cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5567a5f680ab41092b922d5107d88334f3ca57ae9a73beaa99f5fa46fa706fd0",
+  "raw_entry": "Package: gm2-11-mipsisa32r6el-linux-gnu\nSource: gcc-11-cross-mipsen (5+c3)\nVersion: 11.3.0-8cross1\nInstalled-Size: 25881\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-11-mipsisa32r6el-linux-gnu-base (>= 11), g++-11-mipsisa32r6el-linux-gnu (>= 11), libgm2-11-dev-mipsr6el-cross (>= 11), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgmp10 (>= 2:6.2.1+dfsg1), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libstdc++6 (>= 5), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nDescription: GNU Modula-2 compiler (cross compiler for mipsr6el architecture)\nMulti-Arch: foreign\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-11 (= 11.3.0-8)\nDescription-md5: 703d89827b27ac577b23a176d9b634a7\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-11-cross-mipsen/gm2-11-mipsisa32r6el-linux-gnu_11.3.0-8cross1_amd64.deb\nSize: 8013052\nMD5sum: 08a53a90dff7ca5b6ebee86f65f7478c\nSHA256: 5567a5f680ab41092b922d5107d88334f3ca57ae9a73beaa99f5fa46fa706fd0"
+}

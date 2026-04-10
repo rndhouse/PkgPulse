@@ -1,0 +1,8 @@
+{
+  "package_id": "libmagickwand-6.q16hdri-6@8:6.9.11.60+dfsg-1.6+deb12u5",
+  "homepage": "https://www.imagemagick.org/",
+  "maintainer": "ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "54cad5831792986240e810f5aa9bb08b470bde8159f515dc8fa6cf65c9044541",
+  "raw_entry": "Package: libmagickwand-6.q16hdri-6\nSource: imagemagick\nVersion: 8:6.9.11.60+dfsg-1.6+deb12u5\nInstalled-Size: 1382\nMaintainer: ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libgomp1 (>= 4.9), libmagickcore-6.q16hdri-6 (>= 8:6.9.11.24), libx11-6, imagemagick-6-common (>= 8:6.9.6.2+dfsg-3)\nPre-Depends: dpkg (>= 1.17.6)\nDescription: image manipulation library -- quantum depth Q16HDRI\nMulti-Arch: same\nHomepage: https://www.imagemagick.org/\nDescription-md5: bb13722c05450e5cf602707c87e455ad\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/i/imagemagick/libmagickwand-6.q16hdri-6_6.9.11.60+dfsg-1.6+deb12u5_amd64.deb\nSize: 410224\nMD5sum: 0cfa930de2210a7045d4affb3640d9ef\nSHA256: 54cad5831792986240e810f5aa9bb08b470bde8159f515dc8fa6cf65c9044541"
+}

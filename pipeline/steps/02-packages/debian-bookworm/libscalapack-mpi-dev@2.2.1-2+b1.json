@@ -1,0 +1,8 @@
+{
+  "package_id": "libscalapack-mpi-dev@2.2.1-2+b1",
+  "homepage": "http://www.netlib.org/scalapack/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e3bbff1103ea0d3ff7e611d85ed9b03c0e93de98413a32722031821aee8bc029",
+  "raw_entry": "Package: libscalapack-mpi-dev\nSource: scalapack (2.2.1-2)\nVersion: 2.2.1-2+b1\nInstalled-Size: 12\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libblacs-mpi-dev\nProvides: libblacs-mpi-dev\nDepends: libscalapack-openmpi-dev, mpi-default-dev\nSuggests: scalapack-doc\nDescription: Scalable Linear Algebra Package - Dev files for MPI\nMulti-Arch: same\nHomepage: http://www.netlib.org/scalapack/\nDescription-md5: 106a7835e1ec54e9515085e08a191f98\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/scalapack/libscalapack-mpi-dev_2.2.1-2+b1_amd64.deb\nSize: 4664\nMD5sum: 163a0fbd6dce4c0cd1b6a835b6f67737\nSHA256: e3bbff1103ea0d3ff7e611d85ed9b03c0e93de98413a32722031821aee8bc029"
+}

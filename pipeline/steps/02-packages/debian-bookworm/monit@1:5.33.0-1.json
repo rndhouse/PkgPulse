@@ -1,0 +1,8 @@
+{
+  "package_id": "monit@1:5.33.0-1",
+  "homepage": "https://mmonit.com/monit/",
+  "maintainer": "Fabio Augusto De Muzio Tobich <ftobich@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4caf1d24fa56f5ab4ce013a98e98f2493a8521ba68bfe9dc878a232c4dd4d42c",
+  "raw_entry": "Package: monit\nVersion: 1:5.33.0-1\nInstalled-Size: 1059\nMaintainer: Fabio Augusto De Muzio Tobich <ftobich@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.36), libcrypt1 (>= 1:4.1.0), libpam0g (>= 0.99.7.1), libssl3 (>= 3.0.0), zlib1g (>= 1:1.2.0)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: default-mta | postfix | mail-transport-agent, sysvinit-core\nDescription: utility for monitoring and managing daemons or similar programs\nHomepage: https://mmonit.com/monit/\nDescription-md5: 2230ee5609e2789db9ac60b0d3fbac89\nTag: admin::monitoring, implemented-in::c, interface::daemon,\n network::hiavailability, network::server, role::program, use::monitor,\n works-with::software:running\nSection: admin\nPriority: optional\nFilename: pool/main/m/monit/monit_5.33.0-1_amd64.deb\nSize: 364992\nMD5sum: c70f48d0f82c526f90e351512481dc37\nSHA256: 4caf1d24fa56f5ab4ce013a98e98f2493a8521ba68bfe9dc878a232c4dd4d42c"
+}

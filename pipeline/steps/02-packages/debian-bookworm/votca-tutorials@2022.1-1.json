@@ -1,0 +1,8 @@
+{
+  "package_id": "votca-tutorials@2022.1-1",
+  "homepage": "https://www.votca.org/",
+  "maintainer": "Debichem Team <debichem-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "928bac4df61db76829709281220452a78f2147536a7d322caecab5163113e7b2",
+  "raw_entry": "Package: votca-tutorials\nSource: votca\nVersion: 2022.1-1\nInstalled-Size: 163267\nMaintainer: Debichem Team <debichem-devel@lists.alioth.debian.org>\nArchitecture: all\nReplaces: votca-csg-tutorials (<< 2022~), votca-xtp-tutorials (<< 2022~)\nProvides: votca-csg-tutorials, votca-xtp-tutorials\nDepends: bash (>= 4)\nRecommends: python3:any\nBreaks: votca-csg-tutorials (<< 2022~), votca-xtp-tutorials (<< 2022~)\nDescription: VOTCA molecular dynamics analysis - tutorials\nMulti-Arch: foreign\nHomepage: https://www.votca.org/\nDescription-md5: 806ae48c7f79a4c666674d949f979233\nSection: science\nPriority: optional\nFilename: pool/main/v/votca/votca-tutorials_2022.1-1_all.deb\nSize: 33468984\nMD5sum: 6c37fe4fdd362ee1546401bdad319ea1\nSHA256: 928bac4df61db76829709281220452a78f2147536a7d322caecab5163113e7b2"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libgssapi3-heimdal@7.8.git20221117.28daf24+dfsg-2",
+  "homepage": "http://www.h5l.org/",
+  "maintainer": "Brian May <bam@debian.org>",
+  "original_maintainer": null,
+  "sha256": "46fa2caf72d0e74916f0fafd40c7235e4a49f37c10eef792416b9ed83b05ab68",
+  "raw_entry": "Package: libgssapi3-heimdal\nSource: heimdal\nVersion: 7.8.git20221117.28daf24+dfsg-2\nInstalled-Size: 303\nMaintainer: Brian May <bam@debian.org>\nArchitecture: amd64\nDepends: libasn1-8-heimdal (>= 1.4.0+git20110226), libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libhcrypto5-heimdal (>= 1.4.0+git20110226), libheimntlm0-heimdal (>= 1.4.0+git20110226), libkrb5-26-heimdal (>= 1.6~git20131117), libroken19-heimdal (>= 1.7~git20150920)\nConflicts: libgssapi3\nDescription: Heimdal Kerberos - GSSAPI support library\nMulti-Arch: same\nHomepage: http://www.h5l.org/\nDescription-md5: af366fc4a421c3a53900cab1af5922e2\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/h/heimdal/libgssapi3-heimdal_7.8.git20221117.28daf24+dfsg-2_amd64.deb\nSize: 102712\nMD5sum: 68a8a90102a1b3f5a5d23011feb4a66f\nSHA256: 46fa2caf72d0e74916f0fafd40c7235e4a49f37c10eef792416b9ed83b05ab68"
+}

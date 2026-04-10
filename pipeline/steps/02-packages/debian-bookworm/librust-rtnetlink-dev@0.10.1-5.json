@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-rtnetlink-dev@0.10.1-5",
+  "homepage": "https://github.com/little-dude/netlink",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "37056123ea9347461846d0534f8ef0ff10096ab4cbc932ce1a07b7580740b089",
+  "raw_entry": "Package: librust-rtnetlink-dev\nSource: rust-rtnetlink\nVersion: 0.10.1-5\nInstalled-Size: 251\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-rtnetlink-0-dev (= 0.10.1-5), librust-rtnetlink-0.10-dev (= 0.10.1-5), librust-rtnetlink-0.10.1-dev (= 0.10.1-5)\nDepends: librust-futures-0.3+default-dev (>= 0.3.11-~~), librust-log-0.4+default-dev (>= 0.4.8-~~), librust-netlink-packet-route-0.12+default-dev, librust-netlink-proto-0.10-dev, librust-nix-0+fs-dev (>= 0.24.1-~~), librust-nix-0+mount-dev (>= 0.24.1-~~), librust-nix-0+sched-dev (>= 0.24.1-~~), librust-nix-0+signal-dev (>= 0.24.1-~~), librust-thiserror-1+default-dev\nRecommends: librust-rtnetlink+tokio-socket-dev (= 0.10.1-5)\nSuggests: librust-rtnetlink+tokio-dev (= 0.10.1-5)\nDescription: Manipulate linux networking resources via netlink - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/little-dude/netlink\nDescription-md5: 5a47d0284bac228108c54edf1a13010e\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-rtnetlink/librust-rtnetlink-dev_0.10.1-5_amd64.deb\nSize: 32352\nMD5sum: 8407b5e5d8d6da6ed5b7ed709c60e79d\nSHA256: 37056123ea9347461846d0534f8ef0ff10096ab4cbc932ce1a07b7580740b089"
+}

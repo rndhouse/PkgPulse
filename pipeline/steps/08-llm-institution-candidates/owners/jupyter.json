@@ -1,0 +1,70 @@
+{
+  "requested_owner": "jupyter",
+  "package_count": 32,
+  "canonical_repo_count": 13,
+  "sample_repo_slugs": [
+    "jupyter/jupyter-packaging",
+    "jupyter/jupyter-sphinx-theme",
+    "jupyter/jupyter_client",
+    "jupyter/jupyter_console",
+    "jupyter/jupyter_core",
+    "jupyter/jupyter_kernel_test",
+    "jupyter/jupyter_server",
+    "jupyter/nbclient",
+    "jupyter/nbconvert",
+    "jupyter/nbformat",
+    "jupyter/notebook",
+    "jupyter/terminado",
+    "jupyter/testpath"
+  ],
+  "sample_package_ids": [
+    "jupyter-client@7.4.9-2",
+    "jupyter-console@6.4.4-2",
+    "jupyter-core@4.12.0-1",
+    "jupyter-nbconvert@6.5.3-3",
+    "jupyter-nbformat@5.5.0-1",
+    "jupyter-notebook@6.4.12-2.2",
+    "jupyter-server@1.23.3-1",
+    "jupyter-sphinx-theme-common@0.0.6+ds1-11",
+    "jupyter-sphinx-theme-doc@0.0.6+ds1-11",
+    "jupyter@4.12.0-1",
+    "python-jupyter-client-doc@7.4.9-2",
+    "python-jupyter-console-doc@6.4.4-2",
+    "python-jupyter-core-doc@4.12.0-1",
+    "python-nbclient-doc@0.7.2-1",
+    "python-nbconvert-doc@6.5.3-3",
+    "python-nbformat-doc@5.5.0-1",
+    "python-notebook-doc@6.4.12-2.2",
+    "python-terminado-doc@0.17.0-1",
+    "python-testpath-doc@0.6.0+dfsg-3",
+    "python3-jupyter-client@7.4.9-2"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-prompt.txt",
+  "registry_path": "pipeline/institutions.json",
+  "result_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-result.json",
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "likely_institutional_owner": true,
+      "confidence": "high",
+      "recommended_registry_action": "add_new_institution",
+      "institution_name": "Project Jupyter",
+      "institution_kind": "project_org",
+      "suggested_institution_slug": "project-jupyter",
+      "suggested_primary_github_owner": "jupyter",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [
+        "jupyter.org"
+      ],
+      "existing_registry_institution_slug": "",
+      "rationale": "Project Jupyter has durable public governance, its own official site, and long-standing externally reachable project identity beyond any single repository."
+    }
+  }
+}

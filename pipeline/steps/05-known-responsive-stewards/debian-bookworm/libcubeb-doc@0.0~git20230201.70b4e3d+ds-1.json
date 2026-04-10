@@ -1,0 +1,28 @@
+{
+  "package_id": "libcubeb-doc@0.0~git20230201.70b4e3d+ds-1",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/mozilla/cubeb",
+  "normalized_github_url": "https://github.com/mozilla/cubeb",
+  "canonical_repo_url": "https://github.com/mozilla/cubeb",
+  "canonical_repo_slug": "mozilla/cubeb",
+  "requested_owner": "mozilla",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_responsive_steward_registry"
+  ],
+  "known_responsive_steward": {
+    "responsive_steward_slug": "mozilla",
+    "display_name": "Mozilla",
+    "kind": "foundation",
+    "primary_github_owner": "mozilla",
+    "matched_github_owner": "mozilla",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "mozilla.org"
+    ],
+    "assumptions_applied": [
+      "known_responsive_steward_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

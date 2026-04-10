@@ -1,0 +1,8 @@
+{
+  "package_id": "sn@0.3.8-12",
+  "homepage": null,
+  "maintainer": "Robert James Clay <jame@rocasa.us>",
+  "original_maintainer": null,
+  "sha256": "c4e75265c79e18a973457faceb5f74dd5afd117429ef247e5fc323508fd6a8d2",
+  "raw_entry": "Package: sn\nVersion: 0.3.8-12\nInstalled-Size: 610\nMaintainer: Robert James Clay <jame@rocasa.us>\nArchitecture: amd64\nProvides: news-transport-system\nDepends: ed, default-mta | mail-transport-agent, heirloom-mailx | mailx, netbase, openbsd-inetd | inet-superserver, psmisc, tcpd, debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.14), zlib1g (>= 1:1.1.4)\nConflicts: news-transport-system\nDescription: Small NNTP server for leaf sites\nDescription-md5: b78bdba6d88113f991b411acab431cd9\nTag: interface::daemon, network::server, protocol::nntp, role::program\nSection: news\nPriority: optional\nFilename: pool/main/s/sn/sn_0.3.8-12_amd64.deb\nSize: 138532\nMD5sum: 5d5a214c872e231eebd0c4469191c3b9\nSHA256: c4e75265c79e18a973457faceb5f74dd5afd117429ef247e5fc323508fd6a8d2"
+}

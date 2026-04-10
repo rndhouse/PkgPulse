@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-paraview@5.11.0+dfsg-1+b1",
+  "homepage": "https://www.paraview.org/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fe0202e89bc274e38271b43ef7adf8785111437fede4c1597fcc203881526d79",
+  "raw_entry": "Package: python3-paraview\nSource: paraview (5.11.0+dfsg-1)\nVersion: 5.11.0+dfsg-1+b1\nInstalled-Size: 105915\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: paraview-python\nDepends: paraview (= 5.11.0+dfsg-1+b1), python3 (>= 3~), python3:any, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libopenmpi3 (>= 4.1.4), libpython3.11 (>= 3.11.0), libstdc++6 (>= 11)\nConflicts: python3-vtk9\nBreaks: paraview-python\nDescription: Parallel Visualization Application. python-support\nHomepage: https://www.paraview.org/\nDescription-md5: 22f1a0e82172ee811a05b35f38dad1a6\nSection: python\nPriority: optional\nFilename: pool/main/p/paraview/python3-paraview_5.11.0+dfsg-1+b1_amd64.deb\nSize: 10784380\nMD5sum: 6ad1a6ad391b760feb05fe6821e617a7\nSHA256: fe0202e89bc274e38271b43ef7adf8785111437fede4c1597fcc203881526d79"
+}

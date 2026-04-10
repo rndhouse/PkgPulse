@@ -1,0 +1,8 @@
+{
+  "package_id": "liblldb-15-dev@1:15.0.6-4+b1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7ad90da3a92cde9786f59f621f0d97674fc928171b169546c201709cfe22a60a",
+  "raw_entry": "Package: liblldb-15-dev\nSource: llvm-toolchain-15 (1:15.0.6-4)\nVersion: 1:15.0.6-4+b1\nInstalled-Size: 3330\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: lldb-15 (= 1:15.0.6-4+b1)\nDescription: Next generation, high-performance debugger, header files\nHomepage: https://www.llvm.org/\nDescription-md5: 8f3dc7f570ba958d1f7496e3e5195498\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-15/liblldb-15-dev_15.0.6-4+b1_amd64.deb\nSize: 524940\nMD5sum: ca912c027ad800b387455bc4049c1503\nSHA256: 7ad90da3a92cde9786f59f621f0d97674fc928171b169546c201709cfe22a60a"
+}

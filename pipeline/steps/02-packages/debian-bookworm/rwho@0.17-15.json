@@ -1,0 +1,8 @@
+{
+  "package_id": "rwho@0.17-15",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4c2ffb056dd66bc4105dcfda09832ea8215b17f1ee03fc9d15e88881f786fecb",
+  "raw_entry": "Package: rwho\nSource: netkit-rwho\nVersion: 0.17-15\nInstalled-Size: 51\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: netstd, ruptime\nDepends: rwhod, libc6 (>= 2.34)\nConflicts: ruptime\nDescription: Clients to query the rwho server\nDescription-md5: 42b7a3086700d4863106da7b0a9dba2c\nTag: interface::commandline, network::client, role::program, use::monitor\nSection: net\nPriority: optional\nFilename: pool/main/n/netkit-rwho/rwho_0.17-15_amd64.deb\nSize: 14104\nMD5sum: f431d248823394c102751ee7b171ad63\nSHA256: 4c2ffb056dd66bc4105dcfda09832ea8215b17f1ee03fc9d15e88881f786fecb"
+}

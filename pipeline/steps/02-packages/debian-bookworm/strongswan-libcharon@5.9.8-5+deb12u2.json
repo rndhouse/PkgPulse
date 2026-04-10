@@ -1,0 +1,8 @@
+{
+  "package_id": "strongswan-libcharon@5.9.8-5+deb12u2",
+  "homepage": "http://www.strongswan.org",
+  "maintainer": "strongSwan Maintainers <pkg-swan-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6dbf292ae99d3c1ac88faa7120ccc06a48aeb4b2a07d66e8765a62d5a1f5911c",
+  "raw_entry": "Package: strongswan-libcharon\nSource: strongswan\nVersion: 5.9.8-5+deb12u2\nInstalled-Size: 933\nMaintainer: strongSwan Maintainers <pkg-swan-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: strongswan-starter (<= 5.6.1-2)\nDepends: libstrongswan (= 5.9.8-5+deb12u2), libc6 (>= 2.34)\nRecommends: libcharon-extauth-plugins\nSuggests: libcharon-extra-plugins\nBreaks: strongswan-starter (<= 5.6.1-2)\nDescription: strongSwan charon library\nHomepage: http://www.strongswan.org\nDescription-md5: 7ee8a1dbaf495a152a7f4be5e054abca\nSection: net\nPriority: optional\nFilename: pool/main/s/strongswan/strongswan-libcharon_5.9.8-5+deb12u2_amd64.deb\nSize: 317660\nMD5sum: 471e24619f6b4dd6884c324852f84039\nSHA256: 6dbf292ae99d3c1ac88faa7120ccc06a48aeb4b2a07d66e8765a62d5a1f5911c"
+}

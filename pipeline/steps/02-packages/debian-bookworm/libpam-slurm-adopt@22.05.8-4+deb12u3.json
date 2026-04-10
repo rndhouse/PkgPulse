@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-slurm-adopt@22.05.8-4+deb12u3",
+  "homepage": "http://slurm.schedmd.com",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ff457a24dc16e026e5fb8d40bb2a807b70ebac0f261d2edb609c634eb1919b8e",
+  "raw_entry": "Package: libpam-slurm-adopt\nSource: slurm-wlm\nVersion: 22.05.8-4+deb12u3\nInstalled-Size: 99\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libslurm38 (>= 22.05.7)\nDescription: PAM module to authenticate users running a Slurm job and track their processes\nHomepage: http://slurm.schedmd.com\nDescription-md5: b2879f460905c22e7d0452e9df8102d0\nSection: admin\nPriority: optional\nFilename: pool/main/s/slurm-wlm/libpam-slurm-adopt_22.05.8-4+deb12u3_amd64.deb\nSize: 23328\nMD5sum: c25a1f2d1b081db8c89ac17f563c97a8\nSHA256: ff457a24dc16e026e5fb8d40bb2a807b70ebac0f261d2edb609c634eb1919b8e"
+}

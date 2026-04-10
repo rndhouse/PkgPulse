@@ -1,0 +1,8 @@
+{
+  "package_id": "strongswan-nm@5.9.8-5+deb12u2",
+  "homepage": "http://www.strongswan.org",
+  "maintainer": "strongSwan Maintainers <pkg-swan-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7830b41b3e15b53319c930c87ea90e6c29801ae7fdc0e2cc23ef750f3b67f442",
+  "raw_entry": "Package: strongswan-nm\nSource: strongswan\nVersion: 5.9.8-5+deb12u2\nInstalled-Size: 199\nMaintainer: strongSwan Maintainers <pkg-swan-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: network-manager-strongswan (<= 1.4.1-1~)\nDepends: libc6 (>= 2.34), libglib2.0-0 (>= 2.37.3), libnm0 (>= 1.2.0), libstrongswan (>= 5.9.8), strongswan-libcharon (>= 5.9.8)\nRecommends: network-manager-strongswan\nDescription: strongSwan plugin to interact with NetworkManager\nHomepage: http://www.strongswan.org\nDescription-md5: fe4e82468fec86f66c41601086865ec7\nTag: network::vpn, role::plugin, role::program, role::shared-lib\nSection: net\nPriority: optional\nFilename: pool/main/s/strongswan/strongswan-nm_5.9.8-5+deb12u2_amd64.deb\nSize: 91420\nMD5sum: 39eaa2e6ff7db44663c517158798fa4b\nSHA256: 7830b41b3e15b53319c930c87ea90e6c29801ae7fdc0e2cc23ef750f3b67f442"
+}

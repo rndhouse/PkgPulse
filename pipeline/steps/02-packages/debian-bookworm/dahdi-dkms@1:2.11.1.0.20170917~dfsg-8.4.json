@@ -1,0 +1,8 @@
+{
+  "package_id": "dahdi-dkms@1:2.11.1.0.20170917~dfsg-8.4",
+  "homepage": "http://www.asterisk.org/",
+  "maintainer": "Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8e74d2d44495aa6d68491f5da729819ae048a7bb29f1ba68c436d30d6dfe4a46",
+  "raw_entry": "Package: dahdi-dkms\nSource: dahdi-linux\nVersion: 1:2.11.1.0.20170917~dfsg-8.4\nInstalled-Size: 5791\nMaintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: dkms (>= 3.0.3-4~), make, libc6-dev, dpkg-dev, gcc, gawk\nRecommends: dahdi-linux\nDescription: DAHDI telephony interface (dkms kernel driver)\nHomepage: http://www.asterisk.org/\nDescription-md5: 0a543284ba872203e0188cd3627f1c7b\nSection: devel\nPriority: optional\nFilename: pool/main/d/dahdi-linux/dahdi-dkms_2.11.1.0.20170917~dfsg-8.4_all.deb\nSize: 756436\nMD5sum: ac4f5c935a1ad86fbcd293b1b379f600\nSHA256: 8e74d2d44495aa6d68491f5da729819ae048a7bb29f1ba68c436d30d6dfe4a46"
+}

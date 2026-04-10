@@ -1,0 +1,8 @@
+{
+  "package_id": "erlang-p1-pam@1.0.14-1",
+  "homepage": "https://github.com/processone/epam",
+  "maintainer": "Ejabberd Packaging Team <ejabberd@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "39b2dcf9ab962a2395721c8af1e16a1c30c74432db4838ebe53a4bc6f77e0c42",
+  "raw_entry": "Package: erlang-p1-pam\nVersion: 1.0.14-1\nInstalled-Size: 49\nMaintainer: Ejabberd Packaging Team <ejabberd@packages.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libpam0g (>= 0.99.7.1), erlang-base (>= 1:25.2.2+dfsg), erlang-abi (= 17.0)\nDescription: pam authentication and accounting management for Erlang\nMulti-Arch: allowed\nHomepage: https://github.com/processone/epam\nDescription-md5: 5dee9af133238c731122d801745925fa\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/erlang-p1-pam/erlang-p1-pam_1.0.14-1_amd64.deb\nSize: 15832\nMD5sum: 1bff9534ba2e6384dfbcc05ef6d3a923\nSHA256: 39b2dcf9ab962a2395721c8af1e16a1c30c74432db4838ebe53a4bc6f77e0c42"
+}

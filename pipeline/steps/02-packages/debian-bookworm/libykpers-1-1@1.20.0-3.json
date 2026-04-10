@@ -1,0 +1,8 @@
+{
+  "package_id": "libykpers-1-1@1.20.0-3",
+  "homepage": "https://developers.yubico.com/yubikey-personalization/",
+  "maintainer": "Debian Authentication Maintainers <team+auth@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0907c4f7a2210196acf84b86f4428f3b5b79554cd9d418e88328c4cf05c58fc4",
+  "raw_entry": "Package: libykpers-1-1\nSource: yubikey-personalization\nVersion: 1.20.0-3\nInstalled-Size: 144\nMaintainer: Debian Authentication Maintainers <team+auth@tracker.debian.org>\nArchitecture: amd64\nReplaces: yubikey-personalization (<< 1.12.0-4)\nDepends: libc6 (>= 2.25), libjson-c5 (>= 0.15), libusb-1.0-0 (>= 2:1.0.8), libyubikey0 (>= 1.5)\nRecommends: libyubikey-udev\nBreaks: yubikey-personalization (<< 1.12.0-4)\nDescription: Library for personalization of YubiKey OTP tokens\nMulti-Arch: same\nHomepage: https://developers.yubico.com/yubikey-personalization/\nDescription-md5: d9fcfe448bc8c3eff331b752a822aa21\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/y/yubikey-personalization/libykpers-1-1_1.20.0-3_amd64.deb\nSize: 66192\nMD5sum: 946a8c745a1ce28132601e6e5e1003d4\nSHA256: 0907c4f7a2210196acf84b86f4428f3b5b79554cd9d418e88328c4cf05c58fc4"
+}

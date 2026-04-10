@@ -1,0 +1,8 @@
+{
+  "package_id": "sweep@0.9.3-9+b1",
+  "homepage": "http://www.metadecks.org/software/sweep/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "aea8dc4fdb40fdb5e4d41e50ad022bbf14f1c8cb768dba5e993297be1119be6e",
+  "raw_entry": "Package: sweep\nSource: sweep (0.9.3-9)\nVersion: 0.9.3-9+b1\nInstalled-Size: 1616\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libasound2 (>= 1.0.16), libc6 (>= 2.15), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.35.9), libgtk2.0-0 (>= 2.24.0), libmad0 (>= 0.15.1b-3), libogg0 (>= 1.0rc3), libpango-1.0-0 (>= 1.14.0), libsamplerate0 (>= 0.1.7), libsndfile1 (>= 1.0.20), libspeex1 (>= 1.2~beta3-1), libvorbis0a (>= 1.1.2), libvorbisenc2 (>= 1.1.2), libvorbisfile3 (>= 1.1.2), libx11-6\nRecommends: cmt, fil-plugins, ladspa-plugin, mcp-plugins, swh-plugins, tap-plugins\nDescription: Audio editor and live playback tool\nHomepage: http://www.metadecks.org/software/sweep/\nDescription-md5: a659f601f4dfa27ccbb76a50a1e4fe0e\nTag: interface::graphical, interface::x11, role::program, scope::application,\n sound::player, uitoolkit::gtk, use::editing, use::playing,\n use::viewing, works-with-format::mp3, works-with-format::oggvorbis,\n works-with-format::wav, works-with::audio, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/s/sweep/sweep_0.9.3-9+b1_amd64.deb\nSize: 379876\nMD5sum: f2ae20f6c343d912678e9e439394ce45\nSHA256: aea8dc4fdb40fdb5e4d41e50ad022bbf14f1c8cb768dba5e993297be1119be6e"
+}

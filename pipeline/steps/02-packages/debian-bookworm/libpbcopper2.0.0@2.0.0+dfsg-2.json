@@ -1,0 +1,8 @@
+{
+  "package_id": "libpbcopper2.0.0@2.0.0+dfsg-2",
+  "homepage": "https://github.com/PacificBiosciences/pbcopper",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "37b5be241a161bf48f86e253f8cf992c6df348190bbda2c5f27e642133f4b3f8",
+  "raw_entry": "Package: libpbcopper2.0.0\nSource: pbcopper\nVersion: 2.0.0+dfsg-2\nInstalled-Size: 1912\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libpbcopper1.3.0 (>= 1.6)\nDepends: libc6 (>= 2.32), libgcc-s1 (>= 3.4), libstdc++6 (>= 12)\nBreaks: libpbcopper1.3.0 (>= 1.6)\nDescription: data structures, algorithms, and utilities for C++ applications\nMulti-Arch: same\nHomepage: https://github.com/PacificBiosciences/pbcopper\nDescription-md5: 12c9a1573b5e0c0d448a2c7b804a1f50\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/pbcopper/libpbcopper2.0.0_2.0.0+dfsg-2_amd64.deb\nSize: 605500\nMD5sum: 81b47b699191b1ed075b29338bcd195e\nSHA256: 37b5be241a161bf48f86e253f8cf992c6df348190bbda2c5f27e642133f4b3f8"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "live-build@3.0~a57-1ubuntu41",
+  "homepage": "http://live.debian.net/devel/live-build/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Live Project <debian-live@lists.debian.org>",
+  "sha256": "610f7a77b8bc945ee5c37d27002685de189bb737766eda6c93beb97cb5e43a91",
+  "raw_entry": "Package: live-build\nArchitecture: all\nVersion: 3.0~a57-1ubuntu41\nPriority: optional\nSection: misc\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Live Project <debian-live@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 833\nDepends: debootstrap | cdebootstrap | cdebootstrap-static, cpio, initramfs-tools\nSuggests: dosfstools, genisoimage, git, memtest86+ | memtest86, mtools, parted, squashfs-tools | mtd-tools, sudo | fakeroot, syslinux | grub, uuid-runtime, win32-loader, gnu-fdisk\nBreaks: livecd-rootfs (<< 2.75)\nFilename: pool/main/l/live-build/live-build_3.0~a57-1ubuntu41_all.deb\nSize: 131552\nMD5sum: f97e9e335953d1fc536369248e31589b\nSHA1: 5ffa5d1ba38e2a972662a88043b7e1d434272e45\nSHA256: 610f7a77b8bc945ee5c37d27002685de189bb737766eda6c93beb97cb5e43a91\nSHA512: 1706d5b3cc9437d1383567cd90edf1cf33099b71b7b1ea65c630ccc8fb4e16dea2200333c293bd9bc97f8ecee5bdfd322529c5b73fef7d165356549ef85c3044\nHomepage: http://live.debian.net/devel/live-build/\nDescription: Debian Live - System build scripts\nDescription-md5: 5e001429458ae01c34528832e328ea58"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libicu72@72.1-3+deb12u1",
+  "homepage": "https://icu.unicode.org/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f7f6f99c6d7b025914df2447fc93e11d22c44c0c8bdd8b6f36691c9e7ddcef88",
+  "raw_entry": "Package: libicu72\nSource: icu\nVersion: 72.1-3+deb12u1\nInstalled-Size: 36170\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: libiculx63 (<< 63.1-5)\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 12)\nBreaks: libiculx63 (<< 63.1-5), openttd (<< 1.8.0-2~)\nDescription: International Components for Unicode\nMulti-Arch: same\nHomepage: https://icu.unicode.org/\nDescription-md5: ea5cc55770d8f276c67880d90115d206\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/i/icu/libicu72_72.1-3+deb12u1_amd64.deb\nSize: 9376124\nMD5sum: 81a7519057b13803f30783061c4409b5\nSHA256: f7f6f99c6d7b025914df2447fc93e11d22c44c0c8bdd8b6f36691c9e7ddcef88"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-confluent-kafka@1.7.0-4",
+  "homepage": "https://github.com/confluentinc/confluent-kafka-python",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1fbc7a0278466f62da2ccccdce4d90c7ec6126a17305151bbd92fddd52f4de65",
+  "raw_entry": "Package: python3-confluent-kafka\nSource: python-confluent-kafka\nVersion: 1.7.0-4\nInstalled-Size: 375\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: amd64\nDepends: python3 (<< 3.12), python3 (>= 3.11~), python3:any, libc6 (>= 2.14), librdkafka1 (>= 1.6.0)\nSuggests: python3-avro, python3-jsonschema, python3-protobuf, python3-pyrsistent, python3-requests\nDescription: Python client to interact with Kafka - Python 3.x\nHomepage: https://github.com/confluentinc/confluent-kafka-python\nDescription-md5: 1a7a6a22dd36415d73a342e09a8a774c\nSection: python\nPriority: optional\nFilename: pool/main/p/python-confluent-kafka/python3-confluent-kafka_1.7.0-4_amd64.deb\nSize: 76096\nMD5sum: 817c3f16bf16ad9a1223c5e777546d70\nSHA256: 1fbc7a0278466f62da2ccccdce4d90c7ec6126a17305151bbd92fddd52f4de65"
+}

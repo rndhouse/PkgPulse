@@ -1,0 +1,8 @@
+{
+  "package_id": "postgrey@1.37-2",
+  "homepage": "http://postgrey.schweikert.ch/",
+  "maintainer": "Jordi Mallach <jordi@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a4f88a48c2750e412865b8e9cf173d0c32903bf3d5a9ce85d8961562d1097e5c",
+  "raw_entry": "Package: postgrey\nVersion: 1.37-2\nInstalled-Size: 157\nMaintainer: Jordi Mallach <jordi@debian.org>\nArchitecture: all\nDepends: adduser, ucf, libberkeleydb-perl, libnetaddr-ip-perl, libnet-dns-perl, libnet-server-perl, perl:any\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: libnet-rblclient-perl, libparse-syslog-perl, postfix | exim4\nDescription: greylisting implementation for Postfix\nHomepage: http://postgrey.schweikert.ch/\nDescription-md5: 441f663c8b671c35a058be05ae5b4e09\nTag: implemented-in::perl, interface::daemon, mail::filters, network::server,\n role::program, use::checking, works-with::db, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/p/postgrey/postgrey_1.37-2_all.deb\nSize: 50932\nMD5sum: fcffd9e88076053be65f2eb30054353d\nSHA256: a4f88a48c2750e412865b8e9cf173d0c32903bf3d5a9ce85d8961562d1097e5c"
+}

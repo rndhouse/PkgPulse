@@ -1,0 +1,8 @@
+{
+  "package_id": "glusterfs-server@10.1-1",
+  "homepage": "https://www.gluster.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "sha256": "3fb2046f7ef06c1097caa0876b87bd425696fa652d81abba7f932b2eccdbb20e",
+  "raw_entry": "Package: glusterfs-server\nArchitecture: amd64\nVersion: 10.1-1\nMulti-Arch: foreign\nPriority: optional\nSection: admin\nSource: glusterfs\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Patrick Matthäi <pmatthaei@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 166\nDepends: lsb-base (>= 3.0-6), glusterfs-common (>= 10.1-1), glusterfs-client (>= 10.1-1)\nRecommends: nfs-common, glusterfs-cli\nFilename: pool/main/g/glusterfs/glusterfs-server_10.1-1_amd64.deb\nSize: 22248\nMD5sum: eacacef133bb470d826fbd43c85a1b5d\nSHA1: 8ad30bad32fdd99f197518a675cd76dad2bc9e97\nSHA256: 3fb2046f7ef06c1097caa0876b87bd425696fa652d81abba7f932b2eccdbb20e\nSHA512: 39f429ae74f6103349623407021f7ac1a289bbd7824bfd479640b180102c6cfd1deb9d610db0e0fd635d43732c02bbc17e561039d2c749d26b5c034260ecb1d4\nHomepage: https://www.gluster.org/\nDescription: clustered file-system (server package)\nDescription-md5: c794626fba7151e1b7574272e5d6d159"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "nfs-ganesha-gluster@4.3-2",
+  "homepage": "https://github.com/nfs-ganesha/nfs-ganesha",
+  "maintainer": "Philippe Deniel <philippe.deniel@cea.fr>",
+  "original_maintainer": null,
+  "sha256": "86946de9a08bef4856b6e08dd7e6523630ed45f2cc9f2318a1e357030e0f0043",
+  "raw_entry": "Package: nfs-ganesha-gluster\nSource: nfs-ganesha\nVersion: 4.3-2\nInstalled-Size: 158\nMaintainer: Philippe Deniel <philippe.deniel@cea.fr>\nArchitecture: amd64\nDepends: libacl1 (>= 2.2.23), libc6 (>= 2.34), libgfapi0 (>= 10.3), liburcu8 (>= 0.13.0), nfs-ganesha (= 4.3-2), libglusterfs0 (>= 6.0)\nDescription: nfs-ganesha fsal gluster libraries\nMulti-Arch: same\nHomepage: https://github.com/nfs-ganesha/nfs-ganesha\nDescription-md5: b76418087471a8959cebe35597359b4e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/n/nfs-ganesha/nfs-ganesha-gluster_4.3-2_amd64.deb\nSize: 47760\nMD5sum: aeb6fdfaa29990ac96c2da1b2a2c9d29\nSHA256: 86946de9a08bef4856b6e08dd7e6523630ed45f2cc9f2318a1e357030e0f0043"
+}

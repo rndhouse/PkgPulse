@@ -1,0 +1,8 @@
+{
+  "package_id": "libnorm-dev@1.5.9+dfsg-2",
+  "homepage": "https://www.nrl.navy.mil/itd/ncs/products/norm",
+  "maintainer": "Luca Boccassi <bluca@debian.org>",
+  "original_maintainer": null,
+  "sha256": "81d8f97e9534887dd3c38c49172b76c7f333acd35f793f723fcd86032c505d4b",
+  "raw_entry": "Package: libnorm-dev\nSource: norm\nVersion: 1.5.9+dfsg-2\nInstalled-Size: 1950\nMaintainer: Luca Boccassi <bluca@debian.org>\nArchitecture: amd64\nDepends: libnorm1 (= 1.5.9+dfsg-2), libxml2-dev\nSuggests: libnorm-doc\nDescription: NACK-Oriented Reliable Multicast (NORM) library (development files)\nMulti-Arch: same\nHomepage: https://www.nrl.navy.mil/itd/ncs/products/norm\nDescription-md5: 52464e8b65c1b8b2e42bca782cadcbbf\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/n/norm/libnorm-dev_1.5.9+dfsg-2_amd64.deb\nSize: 391252\nMD5sum: d659489a11fb6f77a279e2e5cc92c28f\nSHA256: 81d8f97e9534887dd3c38c49172b76c7f333acd35f793f723fcd86032c505d4b"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-console@43.0-2",
+  "homepage": "https://gitlab.gnome.org/GNOME/console",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0017d1a8cbfeb7cf43a10d923bccf3c79d46ccb393150a4b459356626bfed9b7",
+  "raw_entry": "Package: gnome-console\nVersion: 43.0-2\nInstalled-Size: 663\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: kgx (<< 42~beta~)\nProvides: x-terminal-emulator\nDepends: dconf-gsettings-backend | gsettings-backend, libadwaita-1-0 (>= 1.2~beta), libc6 (>= 2.34), libglib2.0-0 (>= 2.72.0), libgtk-4-1 (>= 4.0.0), libgtop-2.0-11 (>= 2.22.3), libpango-1.0-0 (>= 1.14.0), libvte-2.91-gtk4-0 (>= 0.69.91), gsettings-desktop-schemas\nBreaks: kgx (<< 42~beta~)\nDescription: Simple user-friendly terminal emulator for the GNOME desktop\nHomepage: https://gitlab.gnome.org/GNOME/console\nDescription-md5: e710ea5763ba35fb4a920726062f2e48\nTag: uitoolkit::gtk\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gnome-console/gnome-console_43.0-2_amd64.deb\nSize: 135044\nMD5sum: caf4f9d4d68829afd1fa302eea30816d\nSHA256: 0017d1a8cbfeb7cf43a10d923bccf3c79d46ccb393150a4b459356626bfed9b7"
+}

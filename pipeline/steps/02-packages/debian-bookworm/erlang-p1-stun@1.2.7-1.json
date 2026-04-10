@@ -1,0 +1,8 @@
+{
+  "package_id": "erlang-p1-stun@1.2.7-1",
+  "homepage": "https://github.com/processone/stun",
+  "maintainer": "Ejabberd Packaging Team <ejabberd@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b0f84627e4708c581dad7cb06d015bf4607cea2a7fdb9fbe76f3a3c531e0eb7f",
+  "raw_entry": "Package: erlang-p1-stun\nVersion: 1.2.7-1\nInstalled-Size: 215\nMaintainer: Ejabberd Packaging Team <ejabberd@packages.debian.org>\nArchitecture: amd64\nDepends: erlang-base (>= 1:25.2.2+dfsg), erlang-abi (= 17.0), erlang-crypto (>= 1:25.2.2+dfsg), erlang-eunit (>= 1:25.2.2+dfsg), erlang-p1-tls (>= 1.1.16), erlang-p1-utils (>= 1.0.25)\nSuggests: stun-server | turn-server\nDescription: STUN library for Erlang\nMulti-Arch: allowed\nHomepage: https://github.com/processone/stun\nDescription-md5: 1d106179e1baae2c36e284d23fa59ad5\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/erlang-p1-stun/erlang-p1-stun_1.2.7-1_amd64.deb\nSize: 147772\nMD5sum: 0a7cc455ec5f854e4a02f6f38a92b06a\nSHA256: b0f84627e4708c581dad7cb06d015bf4607cea2a7fdb9fbe76f3a3c531e0eb7f"
+}

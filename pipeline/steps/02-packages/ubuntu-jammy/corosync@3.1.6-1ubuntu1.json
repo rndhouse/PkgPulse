@@ -1,0 +1,8 @@
+{
+  "package_id": "corosync@3.1.6-1ubuntu1",
+  "homepage": "https://corosync.github.io/corosync/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>",
+  "sha256": "79044d606f5b15e2ec8327fb8e4a3e9dd2ee34d983feb02db6c126073c217142",
+  "raw_entry": "Package: corosync\nArchitecture: amd64\nVersion: 3.1.6-1ubuntu1\nPriority: optional\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 702\nPre-Depends: init-system-helpers (>= 1.54~)\nDepends: libc6 (>= 2.34), libcfg7 (>= 3.1.1), libcmap4 (>= 2.99.3), libcorosync-common4 (>= 1.99.9), libcpg4 (>= 1.1.0), libknet1 (>= 1.18), libnozzle1 (>= 1.6), libqb100 (>= 2.0.3), libquorum5 (>= 1.99.9), libstatgrab10 (>= 0.92.1), libsystemd0, libvotequorum8 (>= 2.4.2), lsb-base (>= 3.0-6), adduser, xsltproc, libqb-dev\nFilename: pool/main/c/corosync/corosync_3.1.6-1ubuntu1_amd64.deb\nSize: 262958\nMD5sum: 9db36ec8e04eca12b2adf9ac7948d945\nSHA1: e6f3e72866e587446deaa72a1eaf15f1e15beb2b\nSHA256: 79044d606f5b15e2ec8327fb8e4a3e9dd2ee34d983feb02db6c126073c217142\nSHA512: ec94f08e015bd82a7646a40f1136ff5b13d9c19713bac1f51a364106f160a57b1803c6aba7fbf7cf12fd24d5ced73ad175919e8d282f4646f8cf208fb87dd25e\nHomepage: https://corosync.github.io/corosync/\nDescription: cluster engine daemon and utilities\nDescription-md5: 66e7e12ea9ecefc23cd13347b02ab6dc"
+}

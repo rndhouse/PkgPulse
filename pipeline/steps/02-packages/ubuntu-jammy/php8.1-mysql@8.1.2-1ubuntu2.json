@@ -1,0 +1,8 @@
+{
+  "package_id": "php8.1-mysql@8.1.2-1ubuntu2",
+  "homepage": "http://www.php.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian PHP Maintainers <team+pkg-php@tracker.debian.org>",
+  "sha256": "f7967da688237ff8b785bce52784b14a4a99b5a56ab63de51c8774f2bc9cf9be",
+  "raw_entry": "Package: php8.1-mysql\nArchitecture: amd64\nVersion: 8.1.2-1ubuntu2\nPriority: optional\nSection: php\nSource: php8.1\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 451\nProvides: php-mysqli, php-mysqlnd, php-pdo-mysql, php8.1-mysqli, php8.1-mysqlnd, php8.1-pdo-mysql\nDepends: php-common (>= 1:81~), ucf, php8.1-common (= 8.1.2-1ubuntu2), libc6 (>= 2.15)\nFilename: pool/main/p/php8.1/php8.1-mysql_8.1.2-1ubuntu2_amd64.deb\nSize: 130248\nMD5sum: dc6e89fcf7cdaa79dc74babfd927916e\nSHA1: 19712f5ab643e1e26c173e1a74741c47b4eb0dc0\nSHA256: f7967da688237ff8b785bce52784b14a4a99b5a56ab63de51c8774f2bc9cf9be\nSHA512: d04c6e74c79ae273532507e3baeb6a7a85a197ee5660b4e6793b83817ac80e3387590ffd9ca525e9e0fd9ebac22b40dce8b29c3f501747294d5958a2b6dd73b1\nHomepage: http://www.php.net/\nDescription: MySQL module for PHP\nTask: lamp-server\nDescription-md5: dba46097413040653c65df244b4f891f"
+}

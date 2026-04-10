@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-corepywrap@1.005-11+b1",
+  "homepage": "https://sw-tools.rcsb.org/apps/CORE-WRAPPER/index.html",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "75d79a66f7b1cac80b237d3b52cb41d4138fdda5e1ec7900390cfde7ba8ecb5f",
+  "raw_entry": "Package: python3-corepywrap\nSource: librcsb-core-wrapper (1.005-11)\nVersion: 1.005-11+b1\nInstalled-Size: 1374\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libboost-python1.74.0 (>= 1.74.0), libboost-python1.74.0-py311, libc6 (>= 2.32), libgcc-s1 (>= 3.0), librcsb-core-wrapper0 (= 1.005-11+b1), libstdc++6 (>= 11), python3 (<< 3.12), python3 (>= 3.11~)\nSuggests: librcsb-core-wrapper-doc\nDescription: library that exports C++ mmCIF accessors to Python3\nHomepage: https://sw-tools.rcsb.org/apps/CORE-WRAPPER/index.html\nDescription-md5: 34e3fc13d18482d169e2bddd5c43dcd6\nSection: python\nPriority: optional\nFilename: pool/main/libr/librcsb-core-wrapper/python3-corepywrap_1.005-11+b1_amd64.deb\nSize: 207252\nMD5sum: 44739b032a11ae6f6d115e4bb5a672d6\nSHA256: 75d79a66f7b1cac80b237d3b52cb41d4138fdda5e1ec7900390cfde7ba8ecb5f"
+}

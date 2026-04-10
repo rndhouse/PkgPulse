@@ -1,0 +1,8 @@
+{
+  "package_id": "gccgo-11-multilib-mipsel-linux-gnu@11.3.0-8cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7e2798d02d6475966b8d0d81dfa5ad901c5b17c88b5389d617813e6330631f7b",
+  "raw_entry": "Package: gccgo-11-multilib-mipsel-linux-gnu\nSource: gcc-11-cross-mipsen (5+c3)\nVersion: 11.3.0-8cross1\nInstalled-Size: 9\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-11-mipsel-linux-gnu-base (= 11.3.0-8cross1), gccgo-11-mipsel-linux-gnu (= 11.3.0-8cross1), gcc-11-multilib-mipsel-linux-gnu (= 11.3.0-8cross1), lib64go-11-dev-mipsel-cross (>= 11.3.0-8cross1), libn32go-11-dev-mipsel-cross (>= 11.3.0-8cross1)\nDescription: GNU Go compiler (multilib support) (cross compiler for mipsel architecture)\nMulti-Arch: foreign\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-11 (= 11.3.0-8)\nDescription-md5: a5ca73caf9a29e5a07321e8b7f726e84\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-11-cross-mipsen/gccgo-11-multilib-mipsel-linux-gnu_11.3.0-8cross1_amd64.deb\nSize: 1300\nMD5sum: e8eb46cb50733434dbff0d9b565a0f21\nSHA256: 7e2798d02d6475966b8d0d81dfa5ad901c5b17c88b5389d617813e6330631f7b"
+}

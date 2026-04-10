@@ -1,0 +1,8 @@
+{
+  "package_id": "truststore@0.12.1-1+b3",
+  "homepage": "https://github.com/smallstep/truststore",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2374dae4d14d2067c3632cf4c1e2a3c3f8195044addc7323487693ce7e72a2ca",
+  "raw_entry": "Package: truststore\nSource: golang-github-smallstep-truststore (0.12.1-1)\nVersion: 0.12.1-1+b3\nInstalled-Size: 2450\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: amd64\nReplaces: golang-truststore (<< 0.12.0~)\nDepends: libc6 (>= 2.34)\nBreaks: golang-truststore (<< 0.12.0~)\nDescription: Go application for local installation of development certificates\nHomepage: https://github.com/smallstep/truststore\nBuilt-Using: golang-1.19 (= 1.19.8-2)\nDescription-md5: 530370b66efb927bf7ddbcf4708cab0f\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-github-smallstep-truststore/truststore_0.12.1-1+b3_amd64.deb\nSize: 926708\nMD5sum: e270d542817f9c4cb4c62c02538df13e\nSHA256: 2374dae4d14d2067c3632cf4c1e2a3c3f8195044addc7323487693ce7e72a2ca"
+}

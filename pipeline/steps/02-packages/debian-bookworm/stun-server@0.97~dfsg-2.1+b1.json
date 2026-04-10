@@ -1,0 +1,8 @@
+{
+  "package_id": "stun-server@0.97~dfsg-2.1+b1",
+  "homepage": "http://sourceforge.net/projects/stun/",
+  "maintainer": "Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6c393f1ddfdce9caf8d434e56c1e7d6503ca27bfde77cb7ab61c4fe29e187910",
+  "raw_entry": "Package: stun-server\nSource: stun (0.97~dfsg-2.1)\nVersion: 0.97~dfsg-2.1+b1\nInstalled-Size: 86\nMaintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: stun (<< 0.97~dfsg-1)\nProvides: stun\nDepends: libc6 (>= 2.15), libgcc1 (>= 1:3.0), libstdc++6 (>= 4.4.0)\nRecommends: stun-client\nBreaks: stun (<< 0.97~dfsg-1)\nDescription: Server daemon for STUN\nHomepage: http://sourceforge.net/projects/stun/\nDescription-md5: 24472f2836639f74795d31181b18434f\nSection: net\nPriority: optional\nFilename: pool/main/s/stun/stun-server_0.97~dfsg-2.1+b1_amd64.deb\nSize: 27848\nMD5sum: 4f764f87b741a5fb9e24d2633e3fc0c7\nSHA256: 6c393f1ddfdce9caf8d434e56c1e7d6503ca27bfde77cb7ab61c4fe29e187910"
+}

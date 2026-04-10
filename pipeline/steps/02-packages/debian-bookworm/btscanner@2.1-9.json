@@ -1,0 +1,8 @@
+{
+  "package_id": "btscanner@2.1-9",
+  "homepage": "https://salsa.debian.org/pkg-security-team/btscanner",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "accf112655d93db8ef1d9799d8bda6152ca33eeac0e7c8ce9bbacfffd23344fd",
+  "raw_entry": "Package: btscanner\nVersion: 2.1-9\nInstalled-Size: 106\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nDepends: libbluetooth3 (>= 4.91), libc6 (>= 2.4), libncurses6 (>= 6), libtinfo6 (>= 6), libxml2 (>= 2.7.4), ieee-data, perl:any\nDescription: ncurses-based scanner for Bluetooth devices\nHomepage: https://salsa.debian.org/pkg-security-team/btscanner\nDescription-md5: cd17388937434d12c6c95cf8a83d33a2\nTag: hardware::TODO, implemented-in::c, interface::text-mode,\n network::scanner, role::program, scope::utility, uitoolkit::ncurses,\n use::scanning\nSection: net\nPriority: optional\nFilename: pool/main/b/btscanner/btscanner_2.1-9_amd64.deb\nSize: 33624\nMD5sum: b243a0113a000a45179c76239c446211\nSHA256: accf112655d93db8ef1d9799d8bda6152ca33eeac0e7c8ce9bbacfffd23344fd"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libhyperscan5@5.4.0-2",
+  "homepage": "https://01.org/hyperscan",
+  "maintainer": "Robert Haist <rha@debian.org>",
+  "original_maintainer": null,
+  "sha256": "870a0fcab8baf4753e4e3622d640e867e2fb62f1c4afeb5c4e62affe7f972b5a",
+  "raw_entry": "Package: libhyperscan5\nSource: hyperscan\nVersion: 5.4.0-2\nInstalled-Size: 16101\nMaintainer: Robert Haist <rha@debian.org>\nArchitecture: amd64\nReplaces: libhyperscan4 (>= 5)\nDepends: debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.29), libgcc-s1 (>= 3.4), libstdc++6 (>= 9)\nPre-Depends: debconf\nConflicts: libhyperscan4 (>= 5)\nDescription: High-performance regular expression matching library\nHomepage: https://01.org/hyperscan\nDescription-md5: 1bf5a9c4733852ce690fb00ee567305a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/h/hyperscan/libhyperscan5_5.4.0-2_amd64.deb\nSize: 2489076\nMD5sum: 873e1411ab4ec10e42a3c9d5e8ae69ca\nSHA256: 870a0fcab8baf4753e4e3622d640e867e2fb62f1c4afeb5c4e62affe7f972b5a"
+}

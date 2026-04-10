@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-parking-lot-core+deadlock-detection-dev@0.9.3-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "159556ffcaea34703d84ae6778220368961e7f124d4411daced0caf263db5ab5",
+  "raw_entry": "Package: librust-parking-lot-core+deadlock-detection-dev\nSource: rust-parking-lot-core\nVersion: 0.9.3-1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-parking-lot-core-0+deadlock-detection-dev (= 0.9.3-1), librust-parking-lot-core-0.9+deadlock-detection-dev (= 0.9.3-1), librust-parking-lot-core-0.9.3+deadlock-detection-dev (= 0.9.3-1)\nDepends: librust-parking-lot-core-dev (= 0.9.3-1), librust-parking-lot-core+petgraph-dev (= 0.9.3-1), librust-parking-lot-core+thread-id-dev (= 0.9.3-1)\nDescription: API for creating synchronization primitives - feature \"deadlock_detection\"\nMulti-Arch: same\nDescription-md5: dd3ba8e49d44aec2942cc7b23720b251\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-parking-lot-core/librust-parking-lot-core+deadlock-detection-dev_0.9.3-1_amd64.deb\nSize: 1228\nMD5sum: 7cd9b89eda7920580df112f3ff980280\nSHA256: 159556ffcaea34703d84ae6778220368961e7f124d4411daced0caf263db5ab5"
+}

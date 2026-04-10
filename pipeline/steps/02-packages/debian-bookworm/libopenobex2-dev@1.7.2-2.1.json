@@ -1,0 +1,8 @@
+{
+  "package_id": "libopenobex2-dev@1.7.2-2.1",
+  "homepage": "http://sourceforge.net/projects/openobex/",
+  "maintainer": "Nobuhiro Iwamatsu <iwamatsu@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8f4cc79b741188e19af65dbafbabcf24e8812057f48647cede62980bae5ee60b",
+  "raw_entry": "Package: libopenobex2-dev\nSource: libopenobex\nVersion: 1.7.2-2.1\nInstalled-Size: 1177\nMaintainer: Nobuhiro Iwamatsu <iwamatsu@debian.org>\nArchitecture: amd64\nProvides: libopenobex-dev\nDepends: libopenobex2 (= 1.7.2-2.1), libbluetooth-dev, libusb-1.0-0-dev\nSuggests: pkg-config\nConflicts: libopenobex-dev\nBreaks: libopenobex1-dev (<< 1.7.1-4)\nDescription: OBEX protocol library - development files\nHomepage: http://sourceforge.net/projects/openobex/\nDescription-md5: 4d31e157f562dcd3c965f79792a8e0a6\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libo/libopenobex/libopenobex2-dev_1.7.2-2.1_amd64.deb\nSize: 256848\nMD5sum: 831b6fb2e94c33dab253a8681d319ddc\nSHA256: 8f4cc79b741188e19af65dbafbabcf24e8812057f48647cede62980bae5ee60b"
+}

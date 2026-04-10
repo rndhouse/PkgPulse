@@ -1,0 +1,8 @@
+{
+  "package_id": "myspell-cs@20040229-5.3",
+  "homepage": null,
+  "maintainer": "Petr Čech <cech@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8bc40ba806f8cc63db4d550e78c3f5dbbfaaf61ee86b15ed831b3d0ad6443c64",
+  "raw_entry": "Package: myspell-cs\nSource: ispell-czech\nVersion: 20040229-5.3\nInstalled-Size: 3795\nMaintainer: Petr Čech <cech@debian.org>\nArchitecture: all\nReplaces: myspell-cs-cz\nProvides: myspell-cs-cz, myspell-dictionary, myspell-dictionary-cs\nDepends: dictionaries-common (>= 0.10) | openoffice.org-updatedicts\nConflicts: myspell-cs-cz, openoffice.org (<= 1.0.3-2)\nDescription: Czech dictionary for myspell\nDescription-md5: c031759b3234764e9db6056495829384\nTag: culture::czech, made-of::dictionary, role::app-data, use::checking\nSection: text\nPriority: optional\nFilename: pool/main/i/ispell-czech/myspell-cs_20040229-5.3_all.deb\nSize: 773812\nMD5sum: 447a8fe92f42607e8871015b798a5feb\nSHA256: 8bc40ba806f8cc63db4d550e78c3f5dbbfaaf61ee86b15ed831b3d0ad6443c64"
+}

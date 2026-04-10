@@ -1,0 +1,8 @@
+{
+  "package_id": "gconf2@3.2.6-8",
+  "homepage": "https://gitlab.gnome.org/Archive/gconf",
+  "maintainer": "Adrian Bunk <bunk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a72bfb8c48eea672527f7ea56b19d55efc7464dd6b682fac1e6ae7fc9871ad57",
+  "raw_entry": "Package: gconf2\nSource: gconf\nVersion: 3.2.6-8\nInstalled-Size: 598\nMaintainer: Adrian Bunk <bunk@debian.org>\nArchitecture: amd64\nDepends: gconf-service (= 3.2.6-8), libc6 (>= 2.34), libgconf-2-4 (>= 3.2.5), libglib2.0-0 (>= 2.31.8), libxml2 (>= 2.7.4), default-dbus-session-bus | dbus-session-bus, psmisc, python3:any\nSuggests: gconf-defaults-service\nDescription: GNOME configuration database system (support tools)\nMulti-Arch: foreign\nHomepage: https://gitlab.gnome.org/Archive/gconf\nDescription-md5: 1fdcdc51c6136210bb96e1a0d6dc4697\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gconf/gconf2_3.2.6-8_amd64.deb\nSize: 412872\nMD5sum: b1311fb312da30f141f7412674eaf6eb\nSHA256: a72bfb8c48eea672527f7ea56b19d55efc7464dd6b682fac1e6ae7fc9871ad57"
+}

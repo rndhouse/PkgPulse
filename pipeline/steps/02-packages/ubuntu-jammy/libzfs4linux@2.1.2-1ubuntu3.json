@@ -1,0 +1,8 @@
+{
+  "package_id": "libzfs4linux@2.1.2-1ubuntu3",
+  "homepage": "https://zfsonlinux.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian ZFS on Linux maintainers <pkg-zfsonlinux-devel@alioth-lists.debian.net>",
+  "sha256": "d09c337bb95e23b8a08dc1498d29c2f8b0d403dfef0b7839db1058511b579347",
+  "raw_entry": "Package: libzfs4linux\nArchitecture: amd64\nVersion: 2.1.2-1ubuntu3\nPriority: optional\nSection: libs\nSource: zfs-linux\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian ZFS on Linux maintainers <pkg-zfsonlinux-devel@alioth-lists.debian.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 634\nDepends: libblkid1 (>= 2.16), libc6 (>= 2.34), libnvpair3linux (>= 0.8.2), libssl3 (>= 3.0.0~~alpha1), libudev1 (>= 183), libuuid1 (>= 2.16), libuutil3linux (>= 0.8.2), zlib1g (>= 1:1.1.4)\nBreaks: libzfs2, libzfs4\nReplaces: libzfs2, libzfs4\nFilename: pool/main/z/zfs-linux/libzfs4linux_2.1.2-1ubuntu3_amd64.deb\nSize: 231494\nMD5sum: f92033d2fcdf83d9ab0a6cdfbd3b62f8\nSHA1: b8a18ee27167a9391f0f1531474299023ab48a44\nSHA256: d09c337bb95e23b8a08dc1498d29c2f8b0d403dfef0b7839db1058511b579347\nSHA512: 302e18cf7819fd1ad21d98c5041ea1efeb0f04d90c775b9b4b4b26a753111946bed176e653f3120f685601b5700a359642375d2c589547918677ce5fc6258632\nHomepage: https://zfsonlinux.org/\nDescription: OpenZFS filesystem library for Linux - general support\nTask: ubuntu-live, xubuntu-live, ubuntukylin-live, ubuntu-mate-live, ubuntu-budgie-live\nDescription-md5: 68404c691e40434a1c18cb823bdc6f84"
+}

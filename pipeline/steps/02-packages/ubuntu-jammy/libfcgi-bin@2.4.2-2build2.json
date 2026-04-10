@@ -1,0 +1,8 @@
+{
+  "package_id": "libfcgi-bin@2.4.2-2build2",
+  "homepage": "https://github.com/FastCGI-Archives",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Boris Pek <tehnick@debian.org>",
+  "sha256": "cf74030cd67ea5fa32d2b0f9838f999df793384c1d857be2fd1a9a8ed3bde99a",
+  "raw_entry": "Package: libfcgi-bin\nArchitecture: amd64\nVersion: 2.4.2-2build2\nMulti-Arch: foreign\nPriority: optional\nSection: utils\nSource: libfcgi\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Boris Pek <tehnick@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 36\nDepends: libc6 (>= 2.34), libfcgi0ldbl (>= 2.4.2)\nBreaks: libfcgi0ldbl (<< 2.4.0-8.4)\nReplaces: libfcgi0ldbl (<< 2.4.0-8.4)\nFilename: pool/main/libf/libfcgi/libfcgi-bin_2.4.2-2build2_amd64.deb\nSize: 11218\nMD5sum: a8efed208a6a0554de74d37078354670\nSHA1: 4659820036b43be78afd2bd3685781daa9857111\nSHA256: cf74030cd67ea5fa32d2b0f9838f999df793384c1d857be2fd1a9a8ed3bde99a\nSHA512: ae44938a4ea0495f25800694818c59a4a97a8e50ac37211a77b3e6b3e6e7d0215530c437868e7edd4bbd89313d6b12fb60defabbd257a906a670558a7445f259\nHomepage: https://github.com/FastCGI-Archives\nDescription: FastCGI bridge from CGI\nTask: lamp-server\nDescription-md5: 5c862c120fcc08699e2aeabe759d1e17"
+}

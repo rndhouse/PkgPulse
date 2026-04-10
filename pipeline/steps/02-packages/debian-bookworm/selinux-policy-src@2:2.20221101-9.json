@@ -1,0 +1,8 @@
+{
+  "package_id": "selinux-policy-src@2:2.20221101-9",
+  "homepage": "https://github.com/SELinuxProject/refpolicy/releases",
+  "maintainer": "Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9d479dec73ad54cf89308e1ada65c1dba019e0b1f8225f4ab620ec547cacd748",
+  "raw_entry": "Package: selinux-policy-src\nSource: refpolicy\nVersion: 2:2.20221101-9\nInstalled-Size: 955\nMaintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: checkpolicy (>= 3.4), gawk, make, policycoreutils (>= 3.4), policycoreutils-python-utils (>= 3.4), python3\nRecommends: policycoreutils-dev (>= 3.4), setools\nSuggests: logcheck, syslog-summary\nDescription: Source of the SELinux reference policy for customization\nHomepage: https://github.com/SELinuxProject/refpolicy/releases\nDescription-md5: c0c4d6c84939c6ae39a399036273ac07\nSection: admin\nPriority: optional\nFilename: pool/main/r/refpolicy/selinux-policy-src_2.20221101-9_all.deb\nSize: 970520\nMD5sum: 430b4db3485f688d7eb441c138cf64e0\nSHA256: 9d479dec73ad54cf89308e1ada65c1dba019e0b1f8225f4ab620ec547cacd748"
+}

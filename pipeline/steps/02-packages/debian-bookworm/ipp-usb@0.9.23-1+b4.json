@@ -1,0 +1,8 @@
+{
+  "package_id": "ipp-usb@0.9.23-1+b4",
+  "homepage": "https://github.com/OpenPrinting/ipp-usb",
+  "maintainer": "Debian Printing Team <debian-printing@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7aebf608f27e88eefe43defeee06523e323124d181a55b84743437c5c080ec8d",
+  "raw_entry": "Package: ipp-usb\nSource: ipp-usb (0.9.23-1)\nVersion: 0.9.23-1+b4\nInstalled-Size: 5469\nMaintainer: Debian Printing Team <debian-printing@lists.debian.org>\nArchitecture: amd64\nDepends: avahi-daemon, libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.34), libusb-1.0-0 (>= 2:1.0.16)\nDescription: Daemon for IPP over USB printer support\nMulti-Arch: foreign\nHomepage: https://github.com/OpenPrinting/ipp-usb\nBuilt-Using: golang-1.19 (= 1.19.8-2), golang-github-openprinting-goipp (= 1.0.0-2)\nDescription-md5: cc17a4063f77e85b0dfa661e79c165e2\nSection: comm\nPriority: optional\nFilename: pool/main/i/ipp-usb/ipp-usb_0.9.23-1+b4_amd64.deb\nSize: 1892948\nMD5sum: d7b24a87a24abad0e10bc8c5803d727b\nSHA256: 7aebf608f27e88eefe43defeee06523e323124d181a55b84743437c5c080ec8d"
+}

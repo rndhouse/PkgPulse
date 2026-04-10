@@ -1,0 +1,8 @@
+{
+  "package_id": "slurmd@22.05.8-4+deb12u3",
+  "homepage": "http://slurm.schedmd.com",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c88bf805e9770505eb08c78cbf09e9f09ce7eb2bd034f05f89965a2d658def0d",
+  "raw_entry": "Package: slurmd\nSource: slurm-wlm\nVersion: 22.05.8-4+deb12u3\nInstalled-Size: 593\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libhwloc15 (>= 2.9.0), liblz4-1 (>= 0.0~r130), libnuma1 (>= 2.0.11), libpam0g (>= 0.99.7.1), slurm-wlm-basic-plugins (= 22.05.8-4+deb12u3), ucf, munge\nDescription: Slurm compute node daemon\nHomepage: http://slurm.schedmd.com\nDescription-md5: c0b71b00caae130250a7d5fa4f22251c\nSection: admin\nPriority: optional\nFilename: pool/main/s/slurm-wlm/slurmd_22.05.8-4+deb12u3_amd64.deb\nSize: 198316\nMD5sum: b220a8b9bf0423eddb6402a4b32c2f61\nSHA256: c88bf805e9770505eb08c78cbf09e9f09ce7eb2bd034f05f89965a2d658def0d"
+}

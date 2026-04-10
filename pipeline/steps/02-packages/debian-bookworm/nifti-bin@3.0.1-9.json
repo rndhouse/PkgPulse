@@ -1,0 +1,8 @@
+{
+  "package_id": "nifti-bin@3.0.1-9",
+  "homepage": "https://github.com/NIFTI-Imaging/nifti_clib",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "788c425f1f5c61b6b4676064ef259483b9b177d19eacd1cd07fad38a9339990f",
+  "raw_entry": "Package: nifti-bin\nSource: nifticlib\nVersion: 3.0.1-9\nInstalled-Size: 298\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.7), libnifti2-2 (>= 3.0.1), libnifticdf2 (>= 3.0.1), libniftiio2 (>= 3.0.1), libznz3 (>= 3.0.1)\nDescription: tools shipped with the NIfTI library\nHomepage: https://github.com/NIFTI-Imaging/nifti_clib\nDescription-md5: e5640c12d4e3b949f9b90438d079b48b\nTag: field::medicine, field::medicine:imaging, implemented-in::c,\n implemented-in::c++, interface::commandline, role::program,\n role::shared-lib, scope::utility, use::checking, use::converting,\n works-with-format::TODO, works-with::TODO\nSection: utils\nPriority: optional\nFilename: pool/main/n/nifticlib/nifti-bin_3.0.1-9_amd64.deb\nSize: 76620\nMD5sum: d30d9755a4e0c96af63362ac13e8f93a\nSHA256: 788c425f1f5c61b6b4676064ef259483b9b177d19eacd1cd07fad38a9339990f"
+}

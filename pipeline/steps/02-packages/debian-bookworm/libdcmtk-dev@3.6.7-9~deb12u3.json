@@ -1,0 +1,8 @@
+{
+  "package_id": "libdcmtk-dev@3.6.7-9~deb12u3",
+  "homepage": "https://dicom.offis.de/dcmtk",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a3cdc857ab9d7f396f07932cd847f57666db4ae9543d8a16f13710321c039949",
+  "raw_entry": "Package: libdcmtk-dev\nSource: dcmtk\nVersion: 3.6.7-9~deb12u3\nInstalled-Size: 14265\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libdcmtk17-dev\nDepends: libdcmtk17 (= 3.6.7-9~deb12u3), libpng-dev, libssl-dev, libtiff-dev, libwrap0-dev, libxml2-dev\nSuggests: dcmtk-doc\nDescription: OFFIS DICOM toolkit development libraries and headers\nHomepage: https://dicom.offis.de/dcmtk\nDescription-md5: b8c9cda90a28213d8a8f178fc769fe1b\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/d/dcmtk/libdcmtk-dev_3.6.7-9~deb12u3_amd64.deb\nSize: 1013108\nMD5sum: ec6b29a1dbdfe9b0e3ee3c3565502540\nSHA256: a3cdc857ab9d7f396f07932cd847f57666db4ae9543d8a16f13710321c039949"
+}

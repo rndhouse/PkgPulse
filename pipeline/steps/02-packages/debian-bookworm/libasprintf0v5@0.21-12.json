@@ -1,0 +1,8 @@
+{
+  "package_id": "libasprintf0v5@0.21-12",
+  "homepage": "https://www.gnu.org/software/gettext/",
+  "maintainer": "Santiago Vila <sanvila@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b19b732d8d715d5c4a70626621874549ee44c42dacbdb81ab0bf78f4ab2a2e6c",
+  "raw_entry": "Package: libasprintf0v5\nSource: gettext\nVersion: 0.21-12\nInstalled-Size: 104\nMaintainer: Santiago Vila <sanvila@debian.org>\nArchitecture: amd64\nReplaces: gettext-base (<< 0.18.1.1-6), libasprintf0c2\nDepends: libc6 (>= 2.14), libstdc++6 (>= 5.2)\nBreaks: gettext-base (<< 0.18.1.1-6), libasprintf0c2\nDescription: use fprintf and friends in C++ - shared library\nMulti-Arch: same\nHomepage: https://www.gnu.org/software/gettext/\nDescription-md5: 219cd3f952d632bf9709be3cec1ed64c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gettext/libasprintf0v5_0.21-12_amd64.deb\nSize: 81504\nMD5sum: cd0040381fb2f470364e59616b422fdd\nSHA256: b19b732d8d715d5c4a70626621874549ee44c42dacbdb81ab0bf78f4ab2a2e6c"
+}

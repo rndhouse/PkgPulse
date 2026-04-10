@@ -1,0 +1,8 @@
+{
+  "package_id": "libid3-3.8.3v5@3.8.3-18",
+  "homepage": "http://id3lib.sourceforge.net/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "99cf318c456dd65c5217c5fbd8f6633c0f709e1db9cce309ff21a1500e7d83ba",
+  "raw_entry": "Package: libid3-3.8.3v5\nSource: id3lib3.8.3\nVersion: 3.8.3-18\nInstalled-Size: 346\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: libid3-3.8.3, libid3-3.8.3c2, libid3-3.8.3c2a\nDepends: libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2), zlib1g (>= 1:1.1.4)\nSuggests: libid3-tools\nConflicts: libid3-3.8.3, libid3-3.8.3c2, libid3-3.8.3c2a\nDescription: library for manipulating ID3v1 and ID3v2 tags\nMulti-Arch: same\nHomepage: http://id3lib.sourceforge.net/\nDescription-md5: 2dfdbad97305ddcdbe58e0b82fdea499\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/i/id3lib3.8.3/libid3-3.8.3v5_3.8.3-18_amd64.deb\nSize: 155640\nMD5sum: c2ddc6f8d171312a91904ecdea088a72\nSHA256: 99cf318c456dd65c5217c5fbd8f6633c0f709e1db9cce309ff21a1500e7d83ba"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-uncased-dev@0.9.6-2",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "af5b7f777608600222884029e11c4a8e48c81b2c63a2dc2feef441c5eb0d8578",
+  "raw_entry": "Package: librust-uncased-dev\nSource: rust-uncased\nVersion: 0.9.6-2\nInstalled-Size: 59\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-uncased+alloc-dev (= 0.9.6-2), librust-uncased+default-dev (= 0.9.6-2), librust-uncased-0+alloc-dev (= 0.9.6-2), librust-uncased-0+default-dev (= 0.9.6-2), librust-uncased-0-dev (= 0.9.6-2), librust-uncased-0.9+alloc-dev (= 0.9.6-2), librust-uncased-0.9+default-dev (= 0.9.6-2), librust-uncased-0.9-dev (= 0.9.6-2), librust-uncased-0.9.6+alloc-dev (= 0.9.6-2), librust-uncased-0.9.6+default-dev (= 0.9.6-2), librust-uncased-0.9.6-dev (= 0.9.6-2)\nDepends: librust-version-check-0.9+default-dev\nSuggests: librust-uncased+serde-dev (= 0.9.6-2), librust-uncased+with-serde-alloc-dev (= 0.9.6-2)\nDescription: Case-preserving, ASCII case-insensitive, no_std string types - Rust source code\nMulti-Arch: same\nDescription-md5: 0060de7bfd78c4683098c2b605c0721c\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-uncased/librust-uncased-dev_0.9.6-2_amd64.deb\nSize: 12088\nMD5sum: 5bef05b51c2de60050a9e4c35593ba4c\nSHA256: af5b7f777608600222884029e11c4a8e48c81b2c63a2dc2feef441c5eb0d8578"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "ruby-obexftp@0.24-9",
+  "homepage": "http://triq.net/obex",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6acf5b101ffe00be12868cc9f7e18a15da50bdab165c37e07ca4331dd2d1b509",
+  "raw_entry": "Package: ruby-obexftp\nSource: obexftp\nVersion: 0.24-9\nInstalled-Size: 60\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: libobexftp-ruby (<< 0.23-2~)\nProvides: libobexftp-ruby\nDepends: libobexftp0 (= 0.24-9), libc6 (>= 2.4), libruby3.1\nBreaks: libobexftp-ruby (<< 0.23-2~)\nDescription: ruby binding to the object exchange file transfer library\nHomepage: http://triq.net/obex\nDescription-md5: dc520555636c19317e0cda9c9735b8b2\nSection: ruby\nPriority: optional\nFilename: pool/main/o/obexftp/ruby-obexftp_0.24-9_amd64.deb\nSize: 18084\nMD5sum: a89912f780c456b02dbc21521b972077\nSHA256: 6acf5b101ffe00be12868cc9f7e18a15da50bdab165c37e07ca4331dd2d1b509"
+}

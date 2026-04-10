@@ -1,0 +1,8 @@
+{
+  "package_id": "libc-dev-bin@2.36-9+deb12u13",
+  "homepage": "https://www.gnu.org/software/libc/libc.html",
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7eff38f793edc47d006b65ca902eac63e5ab9f6d41b027e358870d9795207c9f",
+  "raw_entry": "Package: libc-dev-bin\nSource: glibc\nVersion: 2.36-9+deb12u13\nInstalled-Size: 93\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>> 2.36), libc6 (<< 2.37)\nRecommends: manpages, manpages-dev, libc-devtools (>> 2.36)\nDescription: GNU C Library: Development binaries\nMulti-Arch: foreign\nHomepage: https://www.gnu.org/software/libc/libc.html\nDescription-md5: ca03135a9e423d461176f64ae28a6e5c\nTag: devel::code-generator, devel::i18n, devel::library, devel::profiler,\n devel::rpc, devel::testing-qa, implemented-in::c,\n interface::commandline, role::devel-lib, role::program, scope::utility,\n suite::gnu, works-with::file, works-with::software:running\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/glibc/libc-dev-bin_2.36-9+deb12u13_amd64.deb\nSize: 47376\nMD5sum: 4a92dea00ee15b1cea1e52f04ccb4ac9\nSHA256: 7eff38f793edc47d006b65ca902eac63e5ab9f6d41b027e358870d9795207c9f"
+}

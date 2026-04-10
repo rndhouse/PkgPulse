@@ -1,0 +1,8 @@
+{
+  "package_id": "libppl-dev@1:1.2-8.1+b1",
+  "homepage": "http://www.cs.unipr.it/ppl/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6e2f077f6ac7ef6b9586eebfd6003988f7abe5070587a67026a5bec40d7f4e35",
+  "raw_entry": "Package: libppl-dev\nSource: ppl (1:1.2-8.1)\nVersion: 1:1.2-8.1+b1\nInstalled-Size: 20348\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libppl0.12-dev, libppl7 (<< 0.10~pre27-4), libppl9\nProvides: libppl-c-dev, libppl0.12-dev\nDepends: libppl-c4 (= 1:1.2-8.1+b1), libppl14 (= 1:1.2-8.1+b1)\nRecommends: libgmp-dev\nSuggests: libppl-doc\nConflicts: libppl0.10-dev, libppl0.11-dev, libppl0.12-dev\nBreaks: libppl7 (<< 0.10~pre27-4), libppl9\nDescription: Parma Polyhedra Library (development)\nMulti-Arch: same\nHomepage: http://www.cs.unipr.it/ppl/\nDescription-md5: 4fa45d1b24bb1abf6f705e66d3cc4f4a\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/ppl/libppl-dev_1.2-8.1+b1_amd64.deb\nSize: 2220172\nMD5sum: 0cbe7f0a83871d48e2e815451903191e\nSHA256: 6e2f077f6ac7ef6b9586eebfd6003988f7abe5070587a67026a5bec40d7f4e35"
+}

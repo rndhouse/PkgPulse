@@ -1,0 +1,8 @@
+{
+  "package_id": "libsndio7.0@1.9.0-0.3+b2",
+  "homepage": "https://www.sndio.org/",
+  "maintainer": "Peter Piwowarski <peterjpiwowarski@gmail.com>",
+  "original_maintainer": null,
+  "sha256": "c4cc979126cc558549db25d42e2849a9d5dcdf7928e0ece69c38c374021a078b",
+  "raw_entry": "Package: libsndio7.0\nSource: sndio (1.9.0-0.3)\nVersion: 1.9.0-0.3+b2\nInstalled-Size: 88\nMaintainer: Peter Piwowarski <peterjpiwowarski@gmail.com>\nArchitecture: amd64\nReplaces: libsndio7.1 (<= 1.8.1-1~exp2)\nDepends: libasound2 (>= 1.0.17), libbsd0 (>= 0.0), libc6 (>= 2.33)\nSuggests: sndiod\nBreaks: libsndio7.1 (<= 1.8.1-1~exp2)\nDescription: Small audio and MIDI framework from OpenBSD, runtime libraries\nMulti-Arch: same\nHomepage: https://www.sndio.org/\nDescription-md5: 6122badd0cc1f75ae2ed2b7670bdc7a0\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/sndio/libsndio7.0_1.9.0-0.3+b2_amd64.deb\nSize: 27312\nMD5sum: 766648dfa742bdd91c53430a50e40118\nSHA256: c4cc979126cc558549db25d42e2849a9d5dcdf7928e0ece69c38c374021a078b"
+}

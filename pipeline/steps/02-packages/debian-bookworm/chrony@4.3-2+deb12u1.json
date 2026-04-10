@@ -1,0 +1,8 @@
+{
+  "package_id": "chrony@4.3-2+deb12u1",
+  "homepage": "https://chrony.tuxfamily.org",
+  "maintainer": "Vincent Blut <vincent.debian@free.fr>",
+  "original_maintainer": null,
+  "sha256": "acf7dbd130f2e0dde47c7293a942a6cb8e2d44c0e1b11c97cfcf044b053d5405",
+  "raw_entry": "Package: chrony\nVersion: 4.3-2+deb12u1\nInstalled-Size: 638\nMaintainer: Vincent Blut <vincent.debian@free.fr>\nArchitecture: amd64\nReplaces: time-daemon\nProvides: time-daemon\nDepends: adduser, iproute2, tzdata, ucf, libc6 (>= 2.34), libcap2 (>= 1:2.10), libedit2 (>= 2.11-20080614-0), libgnutls30 (>= 3.7.5), libnettle8, libseccomp2 (>= 2.4.3-1~)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: dnsutils, networkd-dispatcher\nConflicts: time-daemon\nBreaks: network-manager (<< 1.20.0-1~)\nDescription: Versatile implementation of the Network Time Protocol\nHomepage: https://chrony.tuxfamily.org\nDescription-md5: f0bbbeab28dbc2e9fe201d3d79df8c96\nTag: implemented-in::c, interface::commandline, interface::daemon,\n interface::text-mode, network::server, network::service, role::program,\n uitoolkit::ncurses, use::configuring, use::monitor, use::timekeeping\nSection: net\nPriority: optional\nFilename: pool/main/c/chrony/chrony_4.3-2+deb12u1_amd64.deb\nSize: 288324\nMD5sum: aaf04feed4c75f8141bdacdab92b2a43\nSHA256: acf7dbd130f2e0dde47c7293a942a6cb8e2d44c0e1b11c97cfcf044b053d5405"
+}

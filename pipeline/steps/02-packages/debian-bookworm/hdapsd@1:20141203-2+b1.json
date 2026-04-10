@@ -1,0 +1,8 @@
+{
+  "package_id": "hdapsd@1:20141203-2+b1",
+  "homepage": "https://github.com/evgeni/hdapsd",
+  "maintainer": "Evgeni Golov <evgeni@debian.org>",
+  "original_maintainer": null,
+  "sha256": "129f1e24f013529b3d16f694da4208454104f193bf69bffadb5a544a5d9dba9d",
+  "raw_entry": "Package: hdapsd\nSource: hdapsd (1:20141203-2)\nVersion: 1:20141203-2+b1\nInstalled-Size: 84\nMaintainer: Evgeni Golov <evgeni@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libconfig9\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: tp-smapi-dkms\nDescription: HDAPS daemon for various laptops with motion sensors\nHomepage: https://github.com/evgeni/hdapsd\nDescription-md5: 6f2faf51121432f2b689e49627ed75e8\nTag: admin::hardware, hardware::laptop, implemented-in::c, interface::daemon,\n role::program\nSection: misc\nPriority: optional\nFilename: pool/main/h/hdapsd/hdapsd_20141203-2+b1_amd64.deb\nSize: 24212\nMD5sum: 020b2ebef16e685ac21d0deb4e890645\nSHA256: 129f1e24f013529b3d16f694da4208454104f193bf69bffadb5a544a5d9dba9d"
+}

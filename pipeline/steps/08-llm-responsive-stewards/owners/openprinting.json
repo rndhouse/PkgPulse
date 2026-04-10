@@ -1,0 +1,69 @@
+{
+  "requested_owner": "openprinting",
+  "package_count": 48,
+  "canonical_repo_count": 9,
+  "sample_repo_slugs": [
+    "OpenPrinting/cpdb-backend-cups",
+    "OpenPrinting/cpdb-backend-file",
+    "OpenPrinting/cpdb-libs",
+    "OpenPrinting/cups",
+    "OpenPrinting/goipp",
+    "OpenPrinting/ipp-usb",
+    "OpenPrinting/pycups",
+    "OpenPrinting/pyppd",
+    "OpenPrinting/system-config-printer"
+  ],
+  "sample_package_ids": [
+    "cpdb-backend-cups@1.1.1-1+b1",
+    "cpdb-backend-file@1.0.1-1+b1",
+    "cups-bsd@2.4.1op1-1ubuntu4",
+    "cups-bsd@2.4.2-3+deb12u9",
+    "cups-client@2.4.1op1-1ubuntu4",
+    "cups-client@2.4.2-3+deb12u9",
+    "cups-common@2.4.1op1-1ubuntu4",
+    "cups-common@2.4.2-3+deb12u9",
+    "cups-core-drivers@2.4.1op1-1ubuntu4",
+    "cups-core-drivers@2.4.2-3+deb12u9",
+    "cups-daemon@2.4.1op1-1ubuntu4",
+    "cups-daemon@2.4.2-3+deb12u9",
+    "cups-ipp-utils@2.4.1op1-1ubuntu4",
+    "cups-ipp-utils@2.4.2-3+deb12u9",
+    "cups-ppdc@2.4.1op1-1ubuntu4",
+    "cups-ppdc@2.4.2-3+deb12u9",
+    "cups-server-common@2.4.1op1-1ubuntu4",
+    "cups-server-common@2.4.2-3+deb12u9",
+    "cups@2.4.1op1-1ubuntu4",
+    "cups@2.4.2-3+deb12u9"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stderr.txt",
+  "batch_elapsed_ms": 283289,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "OpenPrinting",
+      "responsive_steward_kind": "project_org",
+      "suggested_responsive_steward_slug": "openprinting",
+      "suggested_primary_github_owner": "openprinting",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Durable public printing project with an obvious upstream home."
+    }
+  }
+}

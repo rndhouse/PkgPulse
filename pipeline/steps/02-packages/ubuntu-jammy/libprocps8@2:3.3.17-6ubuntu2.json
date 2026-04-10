@@ -1,0 +1,8 @@
+{
+  "package_id": "libprocps8@2:3.3.17-6ubuntu2",
+  "homepage": "https://gitlab.com/procps-ng/procps",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Craig Small <csmall@debian.org>",
+  "sha256": "704dc7268f7751e3ae34db684dd0ac4dbb1578b7ab677cc8b650781888505900",
+  "raw_entry": "Package: libprocps8\nArchitecture: amd64\nVersion: 2:3.3.17-6ubuntu2\nMulti-Arch: same\nPriority: required\nSection: libs\nSource: procps\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Craig Small <csmall@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 131\nDepends: libc6 (>= 2.34), libsystemd0 (>= 209)\nReplaces: procps (<< 1:3.3.2-1)\nFilename: pool/main/p/procps/libprocps8_3.3.17-6ubuntu2_amd64.deb\nSize: 35960\nMD5sum: 62582c8b5a741e11be4f486951ab051c\nSHA1: 7fd1805e4393b8bd99c895079ab2153fe5c305e0\nSHA256: 704dc7268f7751e3ae34db684dd0ac4dbb1578b7ab677cc8b650781888505900\nSHA512: 9599a743ca4457ad0387bf073c4a4e784d502dfb038e6067f111dee4666f33b97c0326f83af7929ab25a7d5c6e3417a278d3b6218576ebdf4d7cb753e8696a12\nHomepage: https://gitlab.com/procps-ng/procps\nDescription: library for accessing process information from /proc\nTask: minimal, server-minimal\nDescription-md5: b045ca4f14733c5441c2830741e9cb4e"
+}

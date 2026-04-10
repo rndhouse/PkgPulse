@@ -1,0 +1,8 @@
+{
+  "package_id": "libadasockets12-dev@1.12-8",
+  "homepage": "https://www.rfc1149.net/devel/adasockets.html",
+  "maintainer": "Phil Brooke <pjb@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d544b8e422661a9e486673665205d130c95cd4ed860ef2a3b2ee7bbf2e26f5da",
+  "raw_entry": "Package: libadasockets12-dev\nSource: adasockets\nVersion: 1.12-8\nInstalled-Size: 661\nMaintainer: Phil Brooke <pjb@debian.org>\nArchitecture: amd64\nReplaces: libadasockets10-dev, libadasockets11-dev, libadasockets8-dev, libadasockets9-dev\nDepends: gnat (<< 13), gnat (>= 12), libadasockets10 (= 1.12-8)\nBreaks: libadasockets10-dev, libadasockets11-dev, libadasockets8-dev, libadasockets9-dev\nDescription: bindings for socket services in Ada: development files\nHomepage: https://www.rfc1149.net/devel/adasockets.html\nDescription-md5: bf5cbd0bbddd9e74701099b5d13df0f4\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/a/adasockets/libadasockets12-dev_1.12-8_amd64.deb\nSize: 328392\nMD5sum: d0a3c6a99717f2b75c87c6decabe39a4\nSHA256: d544b8e422661a9e486673665205d130c95cd4ed860ef2a3b2ee7bbf2e26f5da"
+}

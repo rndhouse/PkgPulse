@@ -1,0 +1,8 @@
+{
+  "package_id": "libmedc11@4.1.0+repack-3+b4",
+  "homepage": "http://www.salome-platform.org/user-section/about/med",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "01403b7b50d8db1c3a3a1843069cf04fbac3543e3e74e52153357d4da393a9dc",
+  "raw_entry": "Package: libmedc11\nSource: med-fichier (4.1.0+repack-3)\nVersion: 4.1.0+repack-3+b4\nInstalled-Size: 1312\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libmedc1, libmedc1v5 (= 4.0.0+repack-1)\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libhdf5-openmpi-103-1 (>= 1.10.5), libstdc++6 (>= 5.2)\nSuggests: libmed-doc, libmed-tools\nBreaks: libmedc1, libmedc1v5 (= 4.0.0+repack-1)\nDescription: Library to exchange meshed data (C version)\nMulti-Arch: same\nHomepage: http://www.salome-platform.org/user-section/about/med\nDescription-md5: 240c8fa72a78b0c954354b94f28bb7cf\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/med-fichier/libmedc11_4.1.0+repack-3+b4_amd64.deb\nSize: 410416\nMD5sum: 36ca072b8187b9055e9b05cc28a37ea3\nSHA256: 01403b7b50d8db1c3a3a1843069cf04fbac3543e3e74e52153357d4da393a9dc"
+}

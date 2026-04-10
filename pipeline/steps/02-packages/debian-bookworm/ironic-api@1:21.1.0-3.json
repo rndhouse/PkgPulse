@@ -1,0 +1,8 @@
+{
+  "package_id": "ironic-api@1:21.1.0-3",
+  "homepage": "https://github.com/openstack/ironic",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "75fb4da320967d0dafb26087200d8566b66448d77202129e4edba0f31115f58a",
+  "raw_entry": "Package: ironic-api\nSource: ironic\nVersion: 1:21.1.0-3\nInstalled-Size: 135\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, debconf, ironic-common (= 1:21.1.0-3), python3-keystoneclient, python3-openstackclient, python3-pastescript, q-text-as-data, uwsgi-plugin-python3, debconf (>= 0.5) | debconf-2.0, lsb-base (>= 3.0.6)\nDescription: bare metal hypervisor API for OpenStack - API server\nHomepage: https://github.com/openstack/ironic\nDescription-md5: b97fce6888e562e8174eaa8b9c8b73cc\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/i/ironic/ironic-api_21.1.0-3_all.deb\nSize: 19660\nMD5sum: 5e51be3ca269a286fbecbcce62a3be47\nSHA256: 75fb4da320967d0dafb26087200d8566b66448d77202129e4edba0f31115f58a"
+}

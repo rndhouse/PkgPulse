@@ -1,0 +1,8 @@
+{
+  "package_id": "libapr1-dev@1.7.2-3+deb12u1",
+  "homepage": "https://apr.apache.org/",
+  "maintainer": "Debian Apache Maintainers <debian-apache@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7f36e2691fc52422ca4fbd2ef829e0fec904cc079e7bf82179b692c0e5afb586",
+  "raw_entry": "Package: libapr1-dev\nSource: apr\nVersion: 1.7.2-3+deb12u1\nInstalled-Size: 9373\nMaintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>\nArchitecture: amd64\nDepends: libapr1 (= 1.7.2-3+deb12u1), uuid-dev, libsctp-dev, python3:any\nConflicts: libapr0-dev, libapr1.0-dev\nDescription: Apache Portable Runtime Library - Development Headers\nHomepage: https://apr.apache.org/\nDescription-md5: 7242f99e86343755e74ffc6220d354b1\nTag: devel::lang:c, devel::library, implemented-in::c, role::devel-lib,\n suite::apache\nSection: libdevel\nPriority: optional\nFilename: pool/main/a/apr/libapr1-dev_1.7.2-3+deb12u1_amd64.deb\nSize: 753860\nMD5sum: b228dd79461d510f68a072027059044a\nSHA256: 7f36e2691fc52422ca4fbd2ef829e0fec904cc079e7bf82179b692c0e5afb586"
+}

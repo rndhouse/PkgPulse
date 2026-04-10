@@ -1,0 +1,8 @@
+{
+  "package_id": "libbluetooth3@5.64-0ubuntu1",
+  "homepage": "http://www.bluez.org",
+  "maintainer": "Ubuntu Bluetooth team <ubuntu-bluetooth@lists.ubuntu.com>",
+  "original_maintainer": "Debian Bluetooth Maintainers <pkg-bluetooth-maintainers@lists.alioth.debian.org>",
+  "sha256": "6bb201043d86d4c9ed809dbe3584a58d21cbb439745097a24695c72f11203493",
+  "raw_entry": "Package: libbluetooth3\nArchitecture: amd64\nVersion: 5.64-0ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: bluez\nOrigin: Ubuntu\nMaintainer: Ubuntu Bluetooth team <ubuntu-bluetooth@lists.ubuntu.com>\nOriginal-Maintainer: Debian Bluetooth Maintainers <pkg-bluetooth-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 263\nDepends: libc6 (>= 2.15), libudev1 (>= 183)\nConflicts: libsdp2 (<= 1.5-2)\nReplaces: libsdp2 (<= 1.5-2)\nFilename: pool/main/b/bluez/libbluetooth3_5.64-0ubuntu1_amd64.deb\nSize: 86934\nMD5sum: 697bd28bfd5c01908913b7f55577f3d8\nSHA1: 35591cd4ee9b916abf5757b62ec964ed6d885f58\nSHA256: 6bb201043d86d4c9ed809dbe3584a58d21cbb439745097a24695c72f11203493\nSHA512: 4b22528fe6b659f91d5ab7a2d1900be2205be02dfbe37ca46a948b50c5a55e6185f58c64d568e454c12d6130bff92c0ea22a255393ed1dc1f06184608d494613\nHomepage: http://www.bluez.org\nDescription: Library to use the BlueZ Linux Bluetooth stack\nTask: ubuntu-desktop-minimal, ubuntu-desktop, kubuntu-desktop, kubuntu-full, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 99ecfc643816cbb50cd9ae690a10287d"
+}

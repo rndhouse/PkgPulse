@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5service-dev@5.103.0-1",
+  "homepage": "https://invent.kde.org/frameworks/kservice",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "34b9c21eca2047dfa809787266fd03430b91402008c110bb3734baf322f63e16",
+  "raw_entry": "Package: libkf5service-dev\nSource: kservice\nVersion: 5.103.0-1\nInstalled-Size: 231\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: libkf5service5 (<< 5.12.0~)\nDepends: libkf5config-dev (>= 5.103.0~), libkf5coreaddons-dev (>= 5.103.0~), libkf5dbusaddons-dev (>= 5.103.0~), libkf5i18n-dev (>= 5.103.0~), libkf5service5 (= 5.103.0-1)\nRecommends: libkf5service-doc (= 5.103.0-1)\nBreaks: kded5-dev (<< 5.54), kio-dev (<< 5.28), libkf5emoticons-dev (<< 5.54), libkf5kcmutils-dev (<< 5.54), libkf5kio-dev (<< 5.54), libkf5plasma-dev (<< 5.54), libkf5service5 (<< 5.12.0~), libkf5textwidgets-dev (<< 5.54), plasma-framework-dev (<< 5.28)\nDescription: development files for kservice\nMulti-Arch: same\nHomepage: https://invent.kde.org/frameworks/kservice\nDescription-md5: 7b3a378f2958de5f74a482882ce83c7b\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/k/kservice/libkf5service-dev_5.103.0-1_amd64.deb\nSize: 37900\nMD5sum: 70a27d09d98e9dfd8142c204b239feca\nSHA256: 34b9c21eca2047dfa809787266fd03430b91402008c110bb3734baf322f63e16"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "ntfs-3g@1:2022.10.3-1+deb12u2",
+  "homepage": "https://github.com/tuxera/ntfs-3g/wiki",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4ff40ab474c9abf10fb2723d419884af9eafb301021a7c7770b67c015aca9780",
+  "raw_entry": "Package: ntfs-3g\nVersion: 1:2022.10.3-1+deb12u2\nInstalled-Size: 1470\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcrypt20 (>= 1.10.0), libgnutls30 (>= 3.7.2), libntfs-3g89 (= 1:2022.10.3-1+deb12u2), fuse3\nDescription: read/write NTFS driver for FUSE\nHomepage: https://github.com/tuxera/ntfs-3g/wiki\nDescription-md5: d38b96403238266210560bdd2ee0d28c\nTag: admin::filesystem, hardware::storage, implemented-in::c,\n interface::commandline, interface::shell, role::program, scope::utility\nSection: otherosfs\nPriority: optional\nFilename: pool/main/n/ntfs-3g/ntfs-3g_2022.10.3-1+deb12u2_amd64.deb\nSize: 405664\nMD5sum: 6178ff3dd71fb96fc718aca8af1c9b1a\nSHA256: 4ff40ab474c9abf10fb2723d419884af9eafb301021a7c7770b67c015aca9780"
+}

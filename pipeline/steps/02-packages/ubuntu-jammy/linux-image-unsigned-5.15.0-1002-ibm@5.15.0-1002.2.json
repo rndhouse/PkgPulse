@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-unsigned-5.15.0-1002-ibm@5.15.0-1002.2",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "dc247648438b5ecbe117b41eb616081b9938c274b764120545db6c01ddf393c2",
+  "raw_entry": "Package: linux-image-unsigned-5.15.0-1002-ibm\nArchitecture: amd64\nVersion: 5.15.0-1002.2\nPriority: optional\nSection: kernel\nSource: linux-ibm\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 10979\nProvides: aufs-dkms, fuse-module, linux-ibm-image, spl-dkms, spl-modules, zfs-dkms, zfs-modules\nDepends: kmod, linux-base (>= 4.5ubuntu1~16.04.1), linux-modules-5.15.0-1002-ibm\nRecommends: grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo, initramfs-tools | linux-initramfs-tool\nSuggests: fdutils, linux-ibm-doc-5.15.0 | linux-ibm-source-5.15.0, linux-ibm-tools, linux-headers-5.15.0-1002-ibm\nConflicts: linux-image-5.15.0-1002-ibm\nFilename: pool/main/l/linux-ibm/linux-image-unsigned-5.15.0-1002-ibm_5.15.0-1002.2_amd64.deb\nSize: 11151552\nMD5sum: 7658e5021096fae5ac9dd0e3f47007eb\nSHA1: e7da60fae82d8c4a2b06ea6782914a9c6d4509cc\nSHA256: dc247648438b5ecbe117b41eb616081b9938c274b764120545db6c01ddf393c2\nSHA512: 989365af3f0cd1e31efbb2b0a5b9d6a49457761b311d497eb927dad87aa128199798b1ca59c49ff8f626034f564ace674754af726d430c037d501c1e04f525a1\nDescription: Linux kernel image for version 5.15.0 on 64 bit x86 SMP\nDescription-md5: e111b6fe6615090126b4a3a5ab74db11"
+}

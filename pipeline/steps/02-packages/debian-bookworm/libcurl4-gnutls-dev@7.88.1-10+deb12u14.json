@@ -1,0 +1,8 @@
+{
+  "package_id": "libcurl4-gnutls-dev@7.88.1-10+deb12u14",
+  "homepage": "https://curl.se/",
+  "maintainer": "Alessandro Ghedini <ghedo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e823b9ebfe041771da870b59a7dbfe02102bb14322d71bea5762b60763b55334",
+  "raw_entry": "Package: libcurl4-gnutls-dev\nSource: curl\nVersion: 7.88.1-10+deb12u14\nInstalled-Size: 1753\nMaintainer: Alessandro Ghedini <ghedo@debian.org>\nArchitecture: amd64\nProvides: libcurl-dev, libcurl-ssl-dev, libcurl3-gnutls-dev, libcurl4-dev\nDepends: libcurl3-gnutls (= 7.88.1-10+deb12u14)\nSuggests: libcurl4-doc, libgnutls28-dev, libidn-dev, libkrb5-dev, libldap2-dev, librtmp-dev, libssh2-1-dev, pkg-config, zlib1g-dev\nConflicts: libcurl4-nss-dev, libcurl4-openssl-dev\nDescription: development files and documentation for libcurl (GnuTLS flavour)\nMulti-Arch: same\nHomepage: https://curl.se/\nDescription-md5: a780e9fd64d55eccc7d421f6da7dc01d\nTag: devel::doc, devel::library, protocol::ssl, role::devel-lib,\n role::documentation, suite::gnu\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/curl/libcurl4-gnutls-dev_7.88.1-10+deb12u14_amd64.deb\nSize: 486824\nMD5sum: 3d87156eaaf95efa6f42f44a34a75105\nSHA256: e823b9ebfe041771da870b59a7dbfe02102bb14322d71bea5762b60763b55334"
+}

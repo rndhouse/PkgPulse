@@ -1,0 +1,8 @@
+{
+  "package_id": "lava-dispatcher-host@2023.01-2",
+  "homepage": "https://www.lavasoftware.org/",
+  "maintainer": "Debian LAVA team <pkg-linaro-lava-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9a93f08e44168c4acec6493883bfdeca1e1de8e5c605ca46aecfc6d8b638d629",
+  "raw_entry": "Package: lava-dispatcher-host\nSource: lava\nVersion: 2023.01-2\nInstalled-Size: 122\nMaintainer: Debian LAVA team <pkg-linaro-lava-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: lava-common (= 2023.01-2), base-files (<< 11.1) | python3-bpfcc (>= 0.21), base-files (<< 11.1) | linux-headers-amd64 | linux-headers-arm64 | linux-headers-generic, base-files (<< 11.1) | bpftool | linux-tools-common, python3, python3-jinja2, python3-requests, python3-pyudev\nSuggests: udev\nDescription: LAVA dispatcher host tools\nMulti-Arch: foreign\nHomepage: https://www.lavasoftware.org/\nDescription-md5: 0ab3290455525453cfd5adfebb0e1518\nSection: net\nPriority: optional\nFilename: pool/main/l/lava/lava-dispatcher-host_2023.01-2_all.deb\nSize: 37368\nMD5sum: ae19d876c351c6695be69b4e363f119b\nSHA256: 9a93f08e44168c4acec6493883bfdeca1e1de8e5c605ca46aecfc6d8b638d629"
+}

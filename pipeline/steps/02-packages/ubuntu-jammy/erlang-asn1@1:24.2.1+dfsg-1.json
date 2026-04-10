@@ -1,0 +1,8 @@
+{
+  "package_id": "erlang-asn1@1:24.2.1+dfsg-1",
+  "homepage": "http://www.erlang.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Erlang Packagers <pkg-erlang-devel@lists.alioth.debian.org>",
+  "sha256": "0fa6272c03cd27e86efeb9b98bb6aa09047605781a1eb044d306c2da00c08b1a",
+  "raw_entry": "Package: erlang-asn1\nArchitecture: amd64\nVersion: 1:24.2.1+dfsg-1\nMulti-Arch: allowed\nPriority: optional\nSection: interpreters\nSource: erlang\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Erlang Packagers <pkg-erlang-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1193\nDepends: erlang-base (= 1:24.2.1+dfsg-1), libc6 (>= 2.14)\nSuggests: erlang, erlang-manpages, erlang-doc\nReplaces: erlang (<< 1:24.2.1+dfsg-1), erlang-base (<< 1:24.2.1+dfsg-1), erlang-base-hipe, erlang-dev (<< 1:24.2.1+dfsg-1), erlang-doc (>> 1:24.2.1+dfsg-999), erlang-doc (<< 1:24.2.1+dfsg), erlang-examples (<< 1:24.2.1+dfsg-1), erlang-manpages (<= 1:11.b.1-2), erlang-mode (<< 1:12.b.1-dfsg-2), erlang-nox (<< 1:24.2.1+dfsg-1), erlang-src (<< 1:24.2.1+dfsg-1), erlang-x11 (<< 1:24.2.1+dfsg-1)\nFilename: pool/main/e/erlang/erlang-asn1_24.2.1+dfsg-1_amd64.deb\nSize: 911006\nMD5sum: aa3afbb579ef76e845b78a7d87f37e6a\nSHA1: cf26c768ffc1595b31a009684b8411e533dd11c2\nSHA256: 0fa6272c03cd27e86efeb9b98bb6aa09047605781a1eb044d306c2da00c08b1a\nSHA512: ff6da901041eee20cc91fcdc4b7cbde28909bfc96925a922ba8ca5195ec4cfb21ce497e237131a3db54c9ece47b6f240735eda1d822e408026ba919d25aede46\nHomepage: http://www.erlang.org/\nDescription: Erlang/OTP modules for ASN.1 support\nDescription-md5: ee4d0b49672ea14e8a224f00c393a8c6"
+}

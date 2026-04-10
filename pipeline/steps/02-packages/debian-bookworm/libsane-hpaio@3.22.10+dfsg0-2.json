@@ -1,0 +1,8 @@
+{
+  "package_id": "libsane-hpaio@3.22.10+dfsg0-2",
+  "homepage": "https://developers.hp.com/hp-linux-imaging-and-printing",
+  "maintainer": "Debian Printing Team <debian-printing@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "88d1d20b3f9669ed0db2eaab10c05e287ed5ddaa4450966d14cfe32ff27e87d1",
+  "raw_entry": "Package: libsane-hpaio\nSource: hplip\nVersion: 3.22.10+dfsg0-2\nInstalled-Size: 1582\nMaintainer: Debian Printing Team <debian-printing@lists.debian.org>\nArchitecture: amd64\nReplaces: hplip (<< 3.17.10+repack0-5~)\nDepends: libc6 (>= 2.34), libcups2 (>= 1.6.0), libdbus-1-3 (>= 1.9.14), libhpmud0 (>= 3.22.10+dfsg0)\nRecommends: hplip (= 3.22.10+dfsg0-2), sane-utils\nBreaks: hplip (<< 3.17.10+repack0-5~)\nDescription: HP SANE backend for multi-function peripherals\nMulti-Arch: same\nHomepage: https://developers.hp.com/hp-linux-imaging-and-printing\nDescription-md5: 208dafbff3569d9b6dbc7f0b94df7754\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/h/hplip/libsane-hpaio_3.22.10+dfsg0-2_amd64.deb\nSize: 136596\nMD5sum: fa61a9341d6a41c67efa0d3b7463a159\nSHA256: 88d1d20b3f9669ed0db2eaab10c05e287ed5ddaa4450966d14cfe32ff27e87d1"
+}

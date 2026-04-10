@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-nfp23@22.11.11-0+deb12u1",
+  "homepage": "https://www.dpdk.org",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a3ffa6d863212f6dceb9936fce531613d4987503bc7a7e61cfc8cd593bcf817a",
+  "raw_entry": "Package: librte-net-nfp23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 228\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.28), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-bus-vdev23 (>= 22.11~rc2), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-hash23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 22.11), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11), librte-pci23 (>= 22.11~rc2), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-nfp runtime library)\nMulti-Arch: same\nHomepage: https://www.dpdk.org\nDescription-md5: 8ea2f7ac05b98fba613d6c6181083143\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-nfp23_22.11.11-0+deb12u1_amd64.deb\nSize: 83112\nMD5sum: 10949ba1768622e3b5eeb688b4cd7cde\nSHA256: a3ffa6d863212f6dceb9936fce531613d4987503bc7a7e61cfc8cd593bcf817a"
+}

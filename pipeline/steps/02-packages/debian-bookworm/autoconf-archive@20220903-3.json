@@ -1,0 +1,8 @@
+{
+  "package_id": "autoconf-archive@20220903-3",
+  "homepage": "https://www.gnu.org/software/autoconf-archive/",
+  "maintainer": "Bastien Roucariès <rouca@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9f13a50fa9038cb4381545b275f7440c0a40d43832046a7e7f515f47a4ecbac8",
+  "raw_entry": "Package: autoconf-archive\nVersion: 20220903-3\nInstalled-Size: 6053\nMaintainer: Bastien Roucariès <rouca@debian.org>\nArchitecture: all\nReplaces: autoconf-gl-macros (<< 20130609-1~), gnome-common (<< 3.14.0-2~)\nProvides: autoconf-gl-macros\nPre-Depends: dpkg (>= 1.17.5)\nRecommends: autoconf\nEnhances: autoconf\nBreaks: autoconf-gl-macros (<< 20130609-1~), gnome-common (<< 3.14.0-2~)\nDescription: Autoconf Macro Archive\nMulti-Arch: foreign\nHomepage: https://www.gnu.org/software/autoconf-archive/\nDescription-md5: f1137e4316b07832b8b243d2230725af\nTag: devel::buildtools, devel::code-generator, devel::lang:c, devel::library,\n implemented-in::TODO, implemented-in::c, interface::commandline,\n role::devel-lib, role::plugin, role::program, scope::utility,\n suite::gnu\nSection: devel\nPriority: optional\nFilename: pool/main/a/autoconf-archive/autoconf-archive_20220903-3_all.deb\nSize: 775392\nMD5sum: bbe788bfb7b215a065df72b479ce3fb3\nSHA256: 9f13a50fa9038cb4381545b275f7440c0a40d43832046a7e7f515f47a4ecbac8"
+}

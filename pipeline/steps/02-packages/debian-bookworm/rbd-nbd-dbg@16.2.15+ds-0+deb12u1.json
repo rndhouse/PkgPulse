@@ -1,0 +1,8 @@
+{
+  "package_id": "rbd-nbd-dbg@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e354038f75f9dd516c0e261cb1e02b0107aed885ded66df513904f341d93389e",
+  "raw_entry": "Package: rbd-nbd-dbg\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 3548\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: rbd-nbd (= 16.2.15+ds-0+deb12u1)\nDescription: debugging symbols for rbd-nbd\nHomepage: http://ceph.com/\nBuild-Ids: 3f3c1241fdcbd63559d40d926c86412b2f6f574b\nDescription-md5: 40b985703a027ee860f80a8fed25681d\nTag: role::debug-symbols\nSection: debug\nPriority: optional\nFilename: pool/main/c/ceph/rbd-nbd-dbg_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 3458740\nMD5sum: ace5687ec00b56f5829486d760a04ef8\nSHA256: e354038f75f9dd516c0e261cb1e02b0107aed885ded66df513904f341d93389e"
+}

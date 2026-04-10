@@ -1,0 +1,8 @@
+{
+  "package_id": "lemonldap-ng@2.16.1+ds-deb12u7",
+  "homepage": "https://lemonldap-ng.org/",
+  "maintainer": "Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1c01a622ef81b967a98bf12fd270f88856179a4258ff156e673494cbaf3df3ed",
+  "raw_entry": "Package: lemonldap-ng\nVersion: 2.16.1+ds-deb12u7\nInstalled-Size: 142\nMaintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>\nArchitecture: all\nProvides: openid-connect-provider, openid-connect-relying-party, saml-identity-provider, saml-service-provider\nDepends: lemonldap-ng-handler (= 2.16.1+ds-deb12u7), liblemonldap-ng-manager-perl (= 2.16.1+ds-deb12u7), liblemonldap-ng-portal-perl (= 2.16.1+ds-deb12u7)\nDescription: OpenID-Connect, CAS and SAML compatible Web-SSO system\nHomepage: https://lemonldap-ng.org/\nDescription-md5: d9956485953b0264aad783e87c61e25d\nTag: implemented-in::perl, interface::web, protocol::http, role::metapackage,\n role::program, security::TODO, security::authentication, suite::apache,\n web::application\nSection: perl\nPriority: optional\nFilename: pool/main/l/lemonldap-ng/lemonldap-ng_2.16.1+ds-deb12u7_all.deb\nSize: 75788\nMD5sum: 23904078c1f4d8ec6399657b309b4869\nSHA256: 1c01a622ef81b967a98bf12fd270f88856179a4258ff156e673494cbaf3df3ed"
+}

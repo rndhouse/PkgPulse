@@ -1,0 +1,8 @@
+{
+  "package_id": "netdata-plugins-bash@1.37.1-2",
+  "homepage": "https://github.com/netdata/netdata",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "617a22436d5bb7671f5f8d5789f8c635520a6346d8e14c300e8c63137e8c2361",
+  "raw_entry": "Package: netdata-plugins-bash\nSource: netdata\nVersion: 1.37.1-2\nInstalled-Size: 2353\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: all\nReplaces: netdata-core (<< 1.19.0-2~), netdata-core-no-sse (<< 1.19.0-2~)\nProvides: netdata-plugins\nDepends: netdata-core (>= 1.37.1-2) | netdata-core-no-sse (>= 1.37.1-2)\nSuggests: fping\nEnhances: netdata-core, netdata-core-no-sse\nBreaks: netdata-core (<< 1.19.0-2~), netdata-core-no-sse (<< 1.19.0-2~)\nDescription: real-time performance monitoring (bash plugins)\nMulti-Arch: foreign\nHomepage: https://github.com/netdata/netdata\nDescription-md5: 1209dfcb9f2c8255cac9c3588c5a0148\nSection: net\nPriority: optional\nFilename: pool/main/n/netdata/netdata-plugins-bash_1.37.1-2_all.deb\nSize: 753360\nMD5sum: f5388026f1dd0c7bc54e9ac256e8c460\nSHA256: 617a22436d5bb7671f5f8d5789f8c635520a6346d8e14c300e8c63137e8c2361"
+}

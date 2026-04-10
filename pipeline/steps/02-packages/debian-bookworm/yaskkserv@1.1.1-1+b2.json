@@ -1,0 +1,8 @@
+{
+  "package_id": "yaskkserv@1.1.1-1+b2",
+  "homepage": "http://umiushi.org/~wac/yaskkserv/",
+  "maintainer": "KURASHIKI Satoru <lurdan@gmail.com>",
+  "original_maintainer": null,
+  "sha256": "7112458fd64be9a02d1e9b54d2726611b4fcda2ee7a90b3f5641ac954828dda7",
+  "raw_entry": "Package: yaskkserv\nSource: yaskkserv (1.1.1-1)\nVersion: 1.1.1-1+b2\nInstalled-Size: 262\nMaintainer: KURASHIKI Satoru <lurdan@gmail.com>\nArchitecture: amd64\nReplaces: skkserv\nProvides: skkserv\nDepends: skkdic, lsb-base, libc6 (>= 2.34), libgnutls-openssl27 (>= 3.7.0), libstdc++6 (>= 4.1.1), libsystemd0\nRecommends: skkdic-extra\nEnhances: ddskk, ibus-skk, scim-skk, uim-skk\nConflicts: skkinput, skkserv\nDescription: small and fast SKK dictionary server intended for embedded use\nHomepage: http://umiushi.org/~wac/yaskkserv/\nDescription-md5: bedfa76d8ec39c4e0ec46bf366ae0adb\nTag: implemented-in::c++, role::program, works-with::dictionary\nSection: utils\nPriority: optional\nFilename: pool/main/y/yaskkserv/yaskkserv_1.1.1-1+b2_amd64.deb\nSize: 75432\nMD5sum: b44c3310e7df246db542671a6552cede\nSHA256: 7112458fd64be9a02d1e9b54d2726611b4fcda2ee7a90b3f5641ac954828dda7"
+}

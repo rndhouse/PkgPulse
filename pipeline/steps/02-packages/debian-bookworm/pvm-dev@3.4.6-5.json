@@ -1,0 +1,8 @@
+{
+  "package_id": "pvm-dev@3.4.6-5",
+  "homepage": "https://www.csm.ornl.gov/pvm/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "478fe1896d3565b4d832d5fa3bf28b341d5fe49f66ebc87ea7d6878c2ac88e9b",
+  "raw_entry": "Package: pvm-dev\nSource: pvm\nVersion: 3.4.6-5\nInstalled-Size: 1355\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libpvm3 (= 3.4.6-5), libreadline-dev, pvm, libc6 (>= 2.34)\nDescription: Parallel Virtual Machine - development files\nHomepage: https://www.csm.ornl.gov/pvm/\nDescription-md5: c67ae2551fd6eb0f24d0b4d6b6c32938\nTag: devel::lang:c, devel::lang:fortran, devel::library, hardware::emulation,\n implemented-in::c, interface::daemon, network::server, role::devel-lib,\n role::program\nSection: devel\nPriority: optional\nFilename: pool/main/p/pvm/pvm-dev_3.4.6-5_amd64.deb\nSize: 280880\nMD5sum: 21ba77260d9f669fb91d08a3c6f8e5df\nSHA256: 478fe1896d3565b4d832d5fa3bf28b341d5fe49f66ebc87ea7d6878c2ac88e9b"
+}

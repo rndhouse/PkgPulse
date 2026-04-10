@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-ipn3ke23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/nics/ipn3ke.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "af91df642cb44740ef237f3597beb03bf6c35243781cdf8602744723ae29e39a",
+  "raw_entry": "Package: librte-net-ipn3ke23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 96\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.34), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-ifpga23 (>= 22.11), librte-bus-pci23 (>= 20.11), librte-bus-vdev23 (>= 22.11~rc2), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 18.05), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-pci23 (>= 22.11~rc2), librte-rawdev23 (>= 22.11~rc2), librte-ring23 (>= 22.11~rc2), librte-sched23 (>= 18.05), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-ipn3ke runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/nics/ipn3ke.html\nDescription-md5: 4caf62b37e15cb79949c9456140a8386\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-ipn3ke23_22.11.11-0+deb12u1_amd64.deb\nSize: 32700\nMD5sum: 4d8529e98c920f6cd6a07e4fe0f69b2b\nSHA256: af91df642cb44740ef237f3597beb03bf6c35243781cdf8602744723ae29e39a"
+}

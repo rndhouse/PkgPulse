@@ -1,0 +1,8 @@
+{
+  "package_id": "mwm@2.3.8-3",
+  "homepage": "https://motif.ics.com/",
+  "maintainer": "Graham Inggs <ginggs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "88cfb730fd09107122e20af2c7c82085a3223477094a0a9c8c2adacf7e0b7318",
+  "raw_entry": "Package: mwm\nSource: motif\nVersion: 2.3.8-3\nInstalled-Size: 472\nMaintainer: Graham Inggs <ginggs@debian.org>\nArchitecture: amd64\nReplaces: motif-clients (<< 2.3.4)\nProvides: motif-clients, x-window-manager\nDepends: menu, libc6 (>= 2.28), libx11-6, libxext6, libxm4 (>= 2.3.4), libxt6\nPre-Depends: x11-common (>= 1:7.0.0)\nConflicts: lesstif-bin\nBreaks: motif-clients (<< 2.3.4)\nDescription: Motif Window Manager\nMulti-Arch: foreign\nHomepage: https://motif.ics.com/\nDescription-md5: e74ff6bde3ffa9f055e5ef78cf0c580f\nSection: x11\nPriority: optional\nFilename: pool/main/m/motif/mwm_2.3.8-3_amd64.deb\nSize: 201212\nMD5sum: c85e1b4131efaaaecfebe0e0400f45da\nSHA256: 88cfb730fd09107122e20af2c7c82085a3223477094a0a9c8c2adacf7e0b7318"
+}

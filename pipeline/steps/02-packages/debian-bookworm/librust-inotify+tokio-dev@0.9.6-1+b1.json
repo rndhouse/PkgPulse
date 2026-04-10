@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-inotify+tokio-dev@0.9.6-1+b1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "180feaa10bcdc87ac0cc9319ed8386b0dd064e6929224270596b2eedf8052fff",
+  "raw_entry": "Package: librust-inotify+tokio-dev\nSource: rust-inotify (0.9.6-1)\nVersion: 0.9.6-1+b1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-inotify-0+tokio-dev (= 0.9.6-1+b1), librust-inotify-0.9+tokio-dev (= 0.9.6-1+b1), librust-inotify-0.9.6+tokio-dev (= 0.9.6-1+b1)\nDepends: librust-inotify-dev (= 0.9.6-1+b1), librust-tokio-1+default-dev (>= 1.0.1-~~), librust-tokio-1+net-dev (>= 1.0.1-~~)\nDescription: Idiomatic wrapper for inotify - feature \"tokio\"\nMulti-Arch: same\nDescription-md5: d6bba41528f4e73a1baff5908c0f6408\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-inotify/librust-inotify+tokio-dev_0.9.6-1+b1_amd64.deb\nSize: 1192\nMD5sum: 06622a0df8e7e83be8e4793ea9ad0fef\nSHA256: 180feaa10bcdc87ac0cc9319ed8386b0dd064e6929224270596b2eedf8052fff"
+}

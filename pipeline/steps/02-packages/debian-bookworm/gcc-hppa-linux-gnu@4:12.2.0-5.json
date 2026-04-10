@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-hppa-linux-gnu@4:12.2.0-5",
+  "homepage": null,
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b4cf2248bebf7f4aa8acd0b01bd53a72626c0798f1c7eb4ccb3ed5a3b7d8907f",
+  "raw_entry": "Package: gcc-hppa-linux-gnu\nSource: gcc-defaults-ports (1.204)\nVersion: 4:12.2.0-5\nInstalled-Size: 25\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: cpp-hppa-linux-gnu (= 4:12.2.0-5), gcc-12-hppa-linux-gnu (>= 12.2.0-1~)\nRecommends: libc6-dev-hppa-cross | libc-dev-hppa-cross\nSuggests: make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb-hppa-linux-gnu, gcc-doc\nDescription: GNU C compiler for the hppa architecture\nMulti-Arch: foreign\nDescription-md5: 9b4cc0d6ef3204d23b1dfbb24fbea4a0\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-defaults-ports/gcc-hppa-linux-gnu_12.2.0-5_amd64.deb\nSize: 1468\nMD5sum: faf60d03be501a2dccbd7a2650620d79\nSHA256: b4cf2248bebf7f4aa8acd0b01bd53a72626c0798f1c7eb4ccb3ed5a3b7d8907f"
+}

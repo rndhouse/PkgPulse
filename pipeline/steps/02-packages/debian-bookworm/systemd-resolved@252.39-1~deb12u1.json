@@ -1,0 +1,8 @@
+{
+  "package_id": "systemd-resolved@252.39-1~deb12u1",
+  "homepage": "https://www.freedesktop.org/wiki/Software/systemd",
+  "maintainer": "Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "887199253022fdc0dbd734727ce20fc942b7e5250ceb6b25aea688d80b37b303",
+  "raw_entry": "Package: systemd-resolved\nSource: systemd\nVersion: 252.39-1~deb12u1\nInstalled-Size: 813\nMaintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: resolvconf, systemd (<< 251.3-2~)\nProvides: resolvconf\nDepends: libc6 (>= 2.34), libssl3 (>= 3.0.0), libsystemd-shared (= 252.39-1~deb12u1), systemd (= 252.39-1~deb12u1), default-dbus-system-bus | dbus-system-bus\nRecommends: libnss-myhostname, libnss-resolve\nSuggests: polkitd | policykit-1\nConflicts: resolvconf\nBreaks: systemd (<< 251.3-2~)\nDescription: systemd DNS resolver\nMulti-Arch: foreign\nHomepage: https://www.freedesktop.org/wiki/Software/systemd\nDescription-md5: 846dc3eb3129c6a17b29965b209c161e\nSection: admin\nPriority: optional\nFilename: pool/main/s/systemd/systemd-resolved_252.39-1~deb12u1_amd64.deb\nSize: 308256\nMD5sum: 1466c0da2f55a96816781866b98c44e6\nSHA256: 887199253022fdc0dbd734727ce20fc942b7e5250ceb6b25aea688d80b37b303"
+}

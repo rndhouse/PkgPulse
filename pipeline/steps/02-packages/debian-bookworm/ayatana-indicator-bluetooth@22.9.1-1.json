@@ -1,0 +1,8 @@
+{
+  "package_id": "ayatana-indicator-bluetooth@22.9.1-1",
+  "homepage": "https://github.com/AyatanaIndicators/ayatana-indicator-bluetooth",
+  "maintainer": "Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0fd20e4f1e5f4b41a91e78ab54f8e7183ca75d1cf52eecb6f26a4930fbae26d4",
+  "raw_entry": "Package: ayatana-indicator-bluetooth\nVersion: 22.9.1-1\nInstalled-Size: 568\nMaintainer: Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: gnome-bluetooth (<< 3.6.1-0ubuntu2), indicator-bluetooth\nDepends: dconf-gsettings-backend | gsettings-backend, init-system-helpers (>= 1.52), libayatana-common0 (>= 0.9.4), libc6 (>= 2.34), libglib2.0-0 (>= 2.37.3), bluez (>= 5), unity-control-center | mate-control-center | gnome-control-center | lomiri-system-settings, blueman | blueman-manager | lomiri-system-settings | gnome-bluetooth, ayatana-indicator-common\nBreaks: gnome-bluetooth (<< 3.6.1-0ubuntu2), indicator-bluetooth\nDescription: Ayatana Indicator for managing Bluetooth devices\nHomepage: https://github.com/AyatanaIndicators/ayatana-indicator-bluetooth\nDescription-md5: 7b0253c64074182fd96d32aef0f91224\nSection: misc\nPriority: optional\nFilename: pool/main/a/ayatana-indicator-bluetooth/ayatana-indicator-bluetooth_22.9.1-1_amd64.deb\nSize: 52768\nMD5sum: d0d897d9de46376d1d83c8578efa9932\nSHA256: 0fd20e4f1e5f4b41a91e78ab54f8e7183ca75d1cf52eecb6f26a4930fbae26d4"
+}

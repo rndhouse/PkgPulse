@@ -1,0 +1,8 @@
+{
+  "package_id": "libwxsqlite3-3.2-dev@3.4.1~dfsg-9+b2",
+  "homepage": "https://utelle.github.io/wxsqlite3/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "51803aa25138ecaabc13420f662f51204d3eeef987169824fa40b8a13cc8658b",
+  "raw_entry": "Package: libwxsqlite3-3.2-dev\nSource: wxsqlite3 (3.4.1~dfsg-9)\nVersion: 3.4.1~dfsg-9+b2\nInstalled-Size: 185\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: libwxsqlite3-3.0-dev (<< 3.4.1~dfsg-8)\nDepends: libsqlite3-dev, libwxgtk3.2-dev, libwxsqlite3-3.2-0 (= 3.4.1~dfsg-9+b2)\nRecommends: pkg-config\nSuggests: wxsqlite3-doc\nBreaks: libwxsqlite3-3.0-dev (<< 3.4.1~dfsg-8)\nDescription: Development files for wxSQLite3\nMulti-Arch: same\nHomepage: https://utelle.github.io/wxsqlite3/\nDescription-md5: 247356d40b303ec0106a717906b12bee\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/w/wxsqlite3/libwxsqlite3-3.2-dev_3.4.1~dfsg-9+b2_amd64.deb\nSize: 36628\nMD5sum: 6299bf5a9514c2e223696eb3b092c61c\nSHA256: 51803aa25138ecaabc13420f662f51204d3eeef987169824fa40b8a13cc8658b"
+}

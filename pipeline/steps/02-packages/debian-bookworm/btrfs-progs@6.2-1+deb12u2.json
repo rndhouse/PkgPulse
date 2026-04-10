@@ -1,0 +1,8 @@
+{
+  "package_id": "btrfs-progs@6.2-1+deb12u2",
+  "homepage": "http://btrfs.wiki.kernel.org/",
+  "maintainer": "Nicholas D Steeves <sten@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8b9f4223957c327ea355c66876014f8a0ba6c74964c237266442fffa02fbf62e",
+  "raw_entry": "Package: btrfs-progs\nVersion: 6.2-1+deb12u2\nInstalled-Size: 4483\nMaintainer: Nicholas D Steeves <sten@debian.org>\nArchitecture: amd64\nDepends: libblkid1 (>= 2.17.2), libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libext2fs2 (>= 1.42), liblzo2-2 (>= 2.02), libudev1 (>= 183), libuuid1 (>= 2.16), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.2.0)\nSuggests: duperemove\nBreaks: initramfs-tools (<< 0.137~)\nDescription: Checksumming Copy on Write Filesystem utilities\nMulti-Arch: foreign\nHomepage: http://btrfs.wiki.kernel.org/\nDescription-md5: df6e8f26b97f7706fc62b4566261d179\nTag: admin::filesystem, implemented-in::c, interface::commandline,\n role::program\nSection: admin\nPriority: optional\nFilename: pool/main/b/btrfs-progs/btrfs-progs_6.2-1+deb12u2_amd64.deb\nSize: 754760\nMD5sum: 198fc0a948682b9f0c0534f1f7aa683d\nSHA256: 8b9f4223957c327ea355c66876014f8a0ba6c74964c237266442fffa02fbf62e"
+}

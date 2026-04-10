@@ -1,0 +1,8 @@
+{
+  "package_id": "i2c-tools@4.3-2+b3",
+  "homepage": "https://www.kernel.org/pub/software/utils/i2c-tools/",
+  "maintainer": "Aurelien Jarno <aurel32@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d80ffe2114495bac88396334d74dde7c10d3ad75ea19b64f283e67aba08c8302",
+  "raw_entry": "Package: i2c-tools\nSource: i2c-tools (4.3-2)\nVersion: 4.3-2+b3\nInstalled-Size: 318\nMaintainer: Aurelien Jarno <aurel32@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libi2c0 (>= 4.0), perl:any, adduser, udev\nRecommends: read-edid\nSuggests: libi2c-dev, python3-smbus\nDescription: heterogeneous set of I2C tools for Linux\nHomepage: https://www.kernel.org/pub/software/utils/i2c-tools/\nDescription-md5: 675f45359e19feae2eb165a5b0b5bdd7\nTag: hardware::detection, role::program, scope::utility\nSection: utils\nPriority: optional\nFilename: pool/main/i/i2c-tools/i2c-tools_4.3-2+b3_amd64.deb\nSize: 79976\nMD5sum: d25376366a4a032581aa35aefd653ee1\nSHA256: d80ffe2114495bac88396334d74dde7c10d3ad75ea19b64f283e67aba08c8302"
+}

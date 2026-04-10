@@ -1,0 +1,8 @@
+{
+  "package_id": "dpkg-dev@1.21.1ubuntu2",
+  "homepage": "https://wiki.debian.org/Teams/Dpkg",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Dpkg Developers <debian-dpkg@lists.debian.org>",
+  "sha256": "a55a14586b7d577f47dab685e386395d92f1ad7522738dcb0636e29dca366601",
+  "raw_entry": "Package: dpkg-dev\nArchitecture: all\nVersion: 1.21.1ubuntu2\nMulti-Arch: foreign\nPriority: optional\nSection: utils\nSource: dpkg\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Dpkg Developers <debian-dpkg@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2488\nDepends: perl:any, libdpkg-perl (= 1.21.1ubuntu2), tar (>= 1.28-1), bzip2, xz-utils, patch (>= 2.7), make, binutils, lto-disabled-list\nRecommends: build-essential, gcc | c-compiler, fakeroot, gnupg, gpgv, libalgorithm-merge-perl\nSuggests: debian-keyring\nBreaks: debhelper (<< 10.10.1~)\nFilename: pool/main/d/dpkg/dpkg-dev_1.21.1ubuntu2_all.deb\nSize: 922120\nMD5sum: b140e1bbc0c6ce086283ca86d938d89a\nSHA1: fdbd3e3bc5575d70bf8d3cf339dd51f0fe78183b\nSHA256: a55a14586b7d577f47dab685e386395d92f1ad7522738dcb0636e29dca366601\nSHA512: c6732011f6095e4a65cb4151daf8e493d3470f7973c344168418178329e27693d2dd2a9c72fbaf2cc0c70d7dec3cec0a738a820504e3a982d056636a2beaabc7\nHomepage: https://wiki.debian.org/Teams/Dpkg\nDescription: Debian package development tools\nTask: ubuntustudio-video, ubuntu-mate-core, ubuntu-mate-desktop\nDescription-md5: 2eaf4b4a1cef9584869950f3a52106fc\nBuild-Essential: yes"
+}

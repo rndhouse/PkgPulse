@@ -1,0 +1,8 @@
+{
+  "package_id": "plasma-discover-backend-flatpak@5.27.5-2",
+  "homepage": "https://invent.kde.org/plasma/discover",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9ae836170ff20dbb830023c65093f4b1e5c1ed28a5cae93bcc8089e3e1cc4cde",
+  "raw_entry": "Package: plasma-discover-backend-flatpak\nSource: plasma-discover\nVersion: 5.27.5-2\nInstalled-Size: 421\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: plasma-discover (<< 5.19.4-2~)\nDepends: flatpak, plasma-discover (= 5.27.5-2), libappstreamqt2 (>= 0.16.1), libc6 (>= 2.14), libflatpak0 (>= 1.5.2), libglib2.0-0 (>= 2.55.1), libkf5configcore5 (>= 5.102.0~), libkf5coreaddons5 (>= 5.102.0~), libkf5i18n5 (>= 5.102.0~), libkf5kiogui5 (>= 5.102.0~), libkf5service-bin, libkf5service5 (>= 4.96.0), libqt5core5a (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~), libqt5network5 (>= 5.15.2~), libstdc++6 (>= 5)\nBreaks: plasma-discover (<< 5.19.4-2~)\nDescription: Discover software management suite - Flatpak backend\nHomepage: https://invent.kde.org/plasma/discover\nDescription-md5: cdd8d9b57583bd55acd9c15059d460ff\nTag: uitoolkit::qt\nSection: kde\nPriority: optional\nFilename: pool/main/p/plasma-discover/plasma-discover-backend-flatpak_5.27.5-2_amd64.deb\nSize: 117352\nMD5sum: e417665211a26ac24f731187ff567926\nSHA256: 9ae836170ff20dbb830023c65093f4b1e5c1ed28a5cae93bcc8089e3e1cc4cde"
+}

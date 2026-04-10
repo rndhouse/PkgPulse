@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-quickcheck+use-logging-dev@1.0.3-2",
+  "homepage": "https://github.com/BurntSushi/quickcheck",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "6aba3b2a3a6076aaa221e38de2b058e8ba37802f14fb21142dd22cb4c73da9bb",
+  "raw_entry": "Package: librust-quickcheck+use-logging-dev\nSource: rust-quickcheck\nVersion: 1.0.3-2\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-quickcheck-1+use-logging-dev (= 1.0.3-2), librust-quickcheck-1.0+use-logging-dev (= 1.0.3-2), librust-quickcheck-1.0.3+use-logging-dev (= 1.0.3-2)\nDepends: librust-quickcheck-dev (= 1.0.3-2), librust-env-logger-0.9-dev | librust-env-logger-0.8-dev (>= 0.8.2-~~), librust-log-0.4+default-dev\nDescription: Automatic property based testing with shrinking - feature \"use_logging\"\nMulti-Arch: same\nHomepage: https://github.com/BurntSushi/quickcheck\nDescription-md5: 615711282cbd232ae282ab912202cd0a\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-quickcheck/librust-quickcheck+use-logging-dev_1.0.3-2_amd64.deb\nSize: 1264\nMD5sum: d6230ccacb4319a2fbfc1e91d8f6cf3d\nSHA256: 6aba3b2a3a6076aaa221e38de2b058e8ba37802f14fb21142dd22cb4c73da9bb"
+}

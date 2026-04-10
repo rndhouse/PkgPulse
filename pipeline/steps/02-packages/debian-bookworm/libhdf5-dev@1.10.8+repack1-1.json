@@ -1,0 +1,8 @@
+{
+  "package_id": "libhdf5-dev@1.10.8+repack1-1",
+  "homepage": "http://hdfgroup.org/HDF5/",
+  "maintainer": "Gilles Filippini <pini@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1d4ab312400e0ce0ccbc2eafbb328303d0fd06d1c22d6df0d5ac8b3e9968e235",
+  "raw_entry": "Package: libhdf5-dev\nSource: hdf5\nVersion: 1.10.8+repack1-1\nInstalled-Size: 12599\nMaintainer: Gilles Filippini <pini@debian.org>\nArchitecture: amd64\nReplaces: libhdf5-serial-dev (<< 1.8.12-9~)\nProvides: libhdf5-serial-dev\nDepends: libhdf5-103-1 (= 1.10.8+repack1-1), libhdf5-fortran-102 (= 1.10.8+repack1-1), libhdf5-hl-100 (= 1.10.8+repack1-1), libhdf5-hl-fortran-100 (= 1.10.8+repack1-1), libhdf5-cpp-103-1 (= 1.10.8+repack1-1), libhdf5-hl-cpp-100 (= 1.10.8+repack1-1), zlib1g-dev, libjpeg-dev, libaec-dev, libcurl4-openssl-dev | libcurl-dev, libssl-dev, hdf5-helpers\nSuggests: libhdf5-doc\nBreaks: libhdf5-serial-dev (<< 1.8.12-9~)\nDescription: HDF5 - development files - serial version\nHomepage: http://hdfgroup.org/HDF5/\nDescription-md5: 362b5f6dc77ab06d0d5bb4bee15328bf\nTag: devel::lang:c, devel::library, implemented-in::c, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/h/hdf5/libhdf5-dev_1.10.8+repack1-1_amd64.deb\nSize: 2615036\nMD5sum: bf98d3dee24513370d7efdda453b134b\nSHA256: 1d4ab312400e0ce0ccbc2eafbb328303d0fd06d1c22d6df0d5ac8b3e9968e235"
+}

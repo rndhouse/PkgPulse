@@ -1,0 +1,8 @@
+{
+  "package_id": "libn32gcc-s1-mips-cross@12.2.0-14cross5",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5c83cfeffba671a75f79d93ff2bb837375d424af832caab1b686b3d6763768f8",
+  "raw_entry": "Package: libn32gcc-s1-mips-cross\nSource: gcc-12-cross-mipsen (3+c3)\nVersion: 12.2.0-14cross5\nInstalled-Size: 375\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nReplaces: libn32gcc1-mips-cross (<< 1:10)\nProvides: libn32gcc-s1-mips-dcv1, libn32gcc1-mips-cross (= 1:12.2.0-14)\nDepends: gcc-12-cross-base-mipsen (= 12.2.0-14cross5), libc6-mipsn32-mips-cross (>= 2.36)\nBreaks: libn32gcc1-mips-cross (<< 1:10)\nDescription: GCC support library (mips) (n32)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: e4cdd3a4afa37f05dd7d913a7af82447\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-mipsen/libn32gcc-s1-mips-cross_12.2.0-14cross5_all.deb\nSize: 67320\nMD5sum: b816dbae2bbd83fe23fcddb019d2b111\nSHA256: 5c83cfeffba671a75f79d93ff2bb837375d424af832caab1b686b3d6763768f8"
+}

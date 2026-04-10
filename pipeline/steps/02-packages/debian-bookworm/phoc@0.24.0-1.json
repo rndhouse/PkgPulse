@@ -1,0 +1,8 @@
+{
+  "package_id": "phoc@0.24.0-1",
+  "homepage": "https://gitlab.gnome.org/World/Phosh/phoc/",
+  "maintainer": "DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "f1c05647899a81a34b94beea71d01af004b7f21e2fe3ead5113650e1c46ba2d9",
+  "raw_entry": "Package: phoc\nVersion: 0.24.0-1\nInstalled-Size: 346\nMaintainer: DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: gsettings-desktop-schemas, mutter-common, dconf-gsettings-backend | gsettings-backend, libc6 (>= 2.34), libglib2.0-0 (>= 2.70.0), libgnome-desktop-3-20 (>= 3.17.92), libinput10 (>= 1.2.0), libpixman-1-0 (>= 0.25.2), libwayland-server0 (>= 1.14.91), libwlroots10 (>= 0.15.0), libxcb1, libxkbcommon0 (>= 0.7.0)\nRecommends: phosh, xwayland\nBreaks: phosh (<< 0.20.0~beta2)\nDescription: Wayland compositor for mobile phones\nHomepage: https://gitlab.gnome.org/World/Phosh/phoc/\nDescription-md5: 8af74e7fa571b4f8fe179e1d99da4f9f\nSection: x11\nPriority: optional\nFilename: pool/main/p/phoc/phoc_0.24.0-1_amd64.deb\nSize: 111436\nMD5sum: 482b2f56110a35a7fcaa600c1ff9aca2\nSHA256: f1c05647899a81a34b94beea71d01af004b7f21e2fe3ead5113650e1c46ba2d9"
+}

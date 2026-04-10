@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-ceph@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4e449c97f097b06be2fa765e16f06e8ed9028b72a3e9bdece3ad918fb51e6f52",
+  "raw_entry": "Package: python3-ceph\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 74\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: all\nDepends: python3-cephfs (<< 16.2.15+ds-0+deb12u1.1~), python3-cephfs (>= 16.2.15+ds-0+deb12u1), python3-rados (<< 16.2.15+ds-0+deb12u1.1~), python3-rados (>= 16.2.15+ds-0+deb12u1), python3-rbd (<< 16.2.15+ds-0+deb12u1.1~), python3-rbd (>= 16.2.15+ds-0+deb12u1), python3-rgw (<< 16.2.15+ds-0+deb12u1.1~), python3-rgw (>= 16.2.15+ds-0+deb12u1)\nDescription: Meta-package for all Python 3.x modules for the Ceph libraries\nHomepage: http://ceph.com/\nDescription-md5: 73168f4688e222dd80dcdae1068a35d8\nSection: python\nPriority: optional\nFilename: pool/main/c/ceph/python3-ceph_16.2.15+ds-0+deb12u1_all.deb\nSize: 26960\nMD5sum: cd3f70a6b811e5863e1e106c3f94d44b\nSHA256: 4e449c97f097b06be2fa765e16f06e8ed9028b72a3e9bdece3ad918fb51e6f52"
+}

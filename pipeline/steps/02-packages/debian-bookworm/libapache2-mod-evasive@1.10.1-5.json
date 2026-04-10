@@ -1,0 +1,8 @@
+{
+  "package_id": "libapache2-mod-evasive@1.10.1-5",
+  "homepage": "https://github.com/jzdziarski/mod_evasive",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4d868db72ccd56b820ff209291ad1bca0758d408c713369b1416c45d332497dd",
+  "raw_entry": "Package: libapache2-mod-evasive\nSource: libapache-mod-evasive\nVersion: 1.10.1-5\nInstalled-Size: 53\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), apache2-api-20120211, apache2-bin (>= 2.4.16), bsd-mailx | mailx\nDescription: evasive module to minimize HTTP DoS or brute force attacks\nHomepage: https://github.com/jzdziarski/mod_evasive\nDescription-md5: 366cd284d54b39351e1d15be1f1d1880\nTag: protocol::http, role::program, role::shared-lib, suite::apache\nSection: httpd\nPriority: optional\nFilename: pool/main/liba/libapache-mod-evasive/libapache2-mod-evasive_1.10.1-5_amd64.deb\nSize: 15248\nMD5sum: 8a9cdd174d49d77e07ce6a91a9022e06\nSHA256: 4d868db72ccd56b820ff209291ad1bca0758d408c713369b1416c45d332497dd"
+}

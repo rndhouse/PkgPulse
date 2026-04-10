@@ -1,0 +1,8 @@
+{
+  "package_id": "dovecot-ldap@1:2.3.19.1+dfsg1-2.1+deb12u1",
+  "homepage": "https://dovecot.org/",
+  "maintainer": "Dovecot Maintainers <dovecot@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d0a1bfcb9e941a15788061694a4cdd4d193ca73513577de80b1ccb1e2dbd4c82",
+  "raw_entry": "Package: dovecot-ldap\nSource: dovecot\nVersion: 1:2.3.19.1+dfsg1-2.1+deb12u1\nInstalled-Size: 1472\nMaintainer: Dovecot Maintainers <dovecot@packages.debian.org>\nArchitecture: amd64\nReplaces: dovecot-core (<< 1:2.2.26.0-1~)\nDepends: dovecot-core (= 1:2.3.19.1+dfsg1-2.1+deb12u1), ucf, libc6 (>= 2.4), libldap-2.5-0 (>= 2.5.4)\nBreaks: dovecot-core (<< 1:2.2.26.0-1~)\nDescription: secure POP3/IMAP server - LDAP support\nHomepage: https://dovecot.org/\nDescription-md5: cf9a560992c979e66145b609891e191d\nTag: protocol::ldap, role::plugin, role::shared-lib\nSection: mail\nPriority: optional\nFilename: pool/main/d/dovecot/dovecot-ldap_2.3.19.1+dfsg1-2.1+deb12u1_amd64.deb\nSize: 1393488\nMD5sum: e9f26a69b2de562c55f3454e4cfa9e23\nSHA256: d0a1bfcb9e941a15788061694a4cdd4d193ca73513577de80b1ccb1e2dbd4c82"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libmumps-64pord-scotch-5.5@5.5.1-1",
+  "homepage": "http://mumps-solver.org/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "307ed0db09b2fb15cc406acb20f2be73600bf3bfa8601a3053095e8be654c65b",
+  "raw_entry": "Package: libmumps-64pord-scotch-5.5\nSource: mumps\nVersion: 5.5.1-1\nInstalled-Size: 9923\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgfortran5 (>= 10), liblapack3 | liblapack.so.3, libscotch-7.0 (>= 7.0.1)\nDescription: Direct linear systems solver (64 bit) - Scotch-version shared libraries\nMulti-Arch: same\nHomepage: http://mumps-solver.org/\nDescription-md5: e2fea1f33f14732db6f96ed663716c14\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/mumps/libmumps-64pord-scotch-5.5_5.5.1-1_amd64.deb\nSize: 1858348\nMD5sum: 1c41ab000a3d4bd08afcc84c87e83de9\nSHA256: 307ed0db09b2fb15cc406acb20f2be73600bf3bfa8601a3053095e8be654c65b"
+}

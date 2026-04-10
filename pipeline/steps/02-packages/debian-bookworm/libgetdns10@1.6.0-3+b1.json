@@ -1,0 +1,8 @@
+{
+  "package_id": "libgetdns10@1.6.0-3+b1",
+  "homepage": "https://getdnsapi.net/",
+  "maintainer": "getdns packagers <getdns@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0c19001fc7ae57cd67a04d76395159cb31a0a129723d4fe3c61639169dd84b1e",
+  "raw_entry": "Package: libgetdns10\nSource: getdns (1.6.0-3)\nVersion: 1.6.0-3+b1\nInstalled-Size: 613\nMaintainer: getdns packagers <getdns@packages.debian.org>\nArchitecture: amd64\nReplaces: libgetdns0 (>= 0.1.5-1~)\nDepends: dns-root-data, libbsd0 (>= 0.2.0), libc6 (>= 2.33), libev4 (>= 1:4.04), libevent-core-2.1-7 (>= 2.1.8-stable), libidn2-0 (>= 2.0.0), libssl3 (>= 3.0.0), libunbound8 (>= 1.8.0), libuv1 (>= 1.4.2)\nBreaks: libgetdns0 (>= 0.1.5-1~)\nDescription: modern asynchronous DNS API (shared library)\nMulti-Arch: same\nHomepage: https://getdnsapi.net/\nDescription-md5: fd65a4eb8e5bb2f4ac237175c5959bbf\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/getdns/libgetdns10_1.6.0-3+b1_amd64.deb\nSize: 205900\nMD5sum: 67698f89cfad51a23de3b00d0356bc92\nSHA256: 0c19001fc7ae57cd67a04d76395159cb31a0a129723d4fe3c61639169dd84b1e"
+}

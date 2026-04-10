@@ -1,0 +1,8 @@
+{
+  "package_id": "libfl-dev@2.6.4-8.2",
+  "homepage": "https://github.com/westes/flex",
+  "maintainer": "Manoj Srivastava <srivasta@debian.org>",
+  "original_maintainer": null,
+  "sha256": "626ee739e1f1a05792c372eea8eb32e9aea83bc42b5d8566e6aae542467d5b8c",
+  "raw_entry": "Package: libfl-dev\nSource: flex\nVersion: 2.6.4-8.2\nInstalled-Size: 126\nMaintainer: Manoj Srivastava <srivasta@debian.org>\nArchitecture: amd64\nReplaces: flex (<< 2.5.39), flex-old\nDepends: flex (= 2.6.4-8.2), libfl2 (= 2.6.4-8.2)\nConflicts: flex-old\nBreaks: flex (<< 2.5.39)\nDescription: static library for flex (a fast lexical analyzer generator)\nMulti-Arch: same\nHomepage: https://github.com/westes/flex\nDescription-md5: 2bc496d6314c70a6ebaa00f0ce759933\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/f/flex/libfl-dev_2.6.4-8.2_amd64.deb\nSize: 85240\nMD5sum: 919f394ff1cce40acfe019b9766c29e1\nSHA256: 626ee739e1f1a05792c372eea8eb32e9aea83bc42b5d8566e6aae542467d5b8c"
+}

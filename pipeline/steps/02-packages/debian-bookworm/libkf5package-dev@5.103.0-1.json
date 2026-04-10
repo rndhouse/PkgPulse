@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5package-dev@5.103.0-1",
+  "homepage": "https://invent.kde.org/frameworks/kpackage",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e2755f860454e1392cf8e5696931afb8b319d6bc9668a4d5ef1ec75f454e8c63",
+  "raw_entry": "Package: libkf5package-dev\nSource: kpackage\nVersion: 5.103.0-1\nInstalled-Size: 94\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: extra-cmake-modules (>= 5.103.0~), kpackagetool5 (= 5.103.0-1), libkf5coreaddons-dev (>= 5.103.0~), libkf5package5 (= 5.103.0-1), qtbase5-dev (>= 5.15.2~)\nRecommends: libkf5package-doc (= 5.103.0-1)\nBreaks: libkf5declarative-dev (<< 5.54), libkf5plasma-dev (<< 5.54), plasma-framework-dev (<< 5.28)\nDescription: development files for kpackage\nMulti-Arch: same\nHomepage: https://invent.kde.org/frameworks/kpackage\nDescription-md5: 7af936f57f65556e8d58253e7b2bc3c5\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/k/kpackage/libkf5package-dev_5.103.0-1_amd64.deb\nSize: 17528\nMD5sum: 09642a31a1407a7142bcaaa75cd9f264\nSHA256: e2755f860454e1392cf8e5696931afb8b319d6bc9668a4d5ef1ec75f454e8c63"
+}

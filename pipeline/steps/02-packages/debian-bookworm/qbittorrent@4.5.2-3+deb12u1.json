@@ -1,0 +1,8 @@
+{
+  "package_id": "qbittorrent@4.5.2-3+deb12u1",
+  "homepage": "https://www.qbittorrent.org/",
+  "maintainer": "Christian Marillat <marillat@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e4382d7eea56fa1f2fd8e686ce1666e512af4a940c1ebef63aa8a354c8e12c34",
+  "raw_entry": "Package: qbittorrent\nVersion: 4.5.2-3+deb12u1\nInstalled-Size: 12020\nMaintainer: Christian Marillat <marillat@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.3), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.14.1), libqt5gui5 (>= 5.12.2) | libqt5gui5-gles (>= 5.12.2), libqt5network5 (>= 5.15.1), libqt5sql5 (>= 5.2.0), libqt5widgets5 (>= 5.15.1), libqt5xml5 (>= 5.2.0), libssl3 (>= 3.0.0), libstdc++6 (>= 11), libtorrent-rasterbar2.0 (>= 2.0.8), zlib1g (>= 1:1.2.0), libqt5sql5-sqlite\nDescription: bittorrent client based on libtorrent-rasterbar with a Qt5 GUI\nHomepage: https://www.qbittorrent.org/\nDescription-md5: 8b7198cba2f29588a45a5b59210f9f32\nTag: implemented-in::c++, interface::graphical, interface::x11,\n network::client, protocol::bittorrent, role::program, uitoolkit::qt,\n use::downloading, x11::application\nSection: net\nPriority: optional\nFilename: pool/main/q/qbittorrent/qbittorrent_4.5.2-3+deb12u1_amd64.deb\nSize: 7424012\nMD5sum: 78ad73b3980fd7268e884c155f86b2c1\nSHA256: e4382d7eea56fa1f2fd8e686ce1666e512af4a940c1ebef63aa8a354c8e12c34"
+}

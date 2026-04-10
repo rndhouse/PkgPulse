@@ -1,0 +1,8 @@
+{
+  "package_id": "libsquid-dev@1.9g+cvs20050121-12",
+  "homepage": "http://eddylab.org/software.html",
+  "maintainer": "Debian-Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "37580e4ad9a45ee4344b6978217684d3009caa03505836c19755f9312a57e131",
+  "raw_entry": "Package: libsquid-dev\nSource: biosquid\nVersion: 1.9g+cvs20050121-12\nInstalled-Size: 590\nMaintainer: Debian-Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: biosquid-dev\nProvides: biosquid-dev\nDepends: libsquid1 (= 1.9g+cvs20050121-12)\nBreaks: biosquid-dev\nDescription: biosquid headers and static library for biological sequence analysis\nHomepage: http://eddylab.org/software.html\nDescription-md5: 8b13f94be6ba372646e19b5b3703c3d5\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/b/biosquid/libsquid-dev_1.9g+cvs20050121-12_amd64.deb\nSize: 144520\nMD5sum: c77957e1f7f7953ed22ae8feb334842a\nSHA256: 37580e4ad9a45ee4344b6978217684d3009caa03505836c19755f9312a57e131"
+}

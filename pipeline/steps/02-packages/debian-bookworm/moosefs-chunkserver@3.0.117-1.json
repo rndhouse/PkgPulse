@@ -1,0 +1,8 @@
+{
+  "package_id": "moosefs-chunkserver@3.0.117-1",
+  "homepage": "http://moosefs.org/",
+  "maintainer": "Dmitry Smirnov <onlyjob@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2081500763c6d2dfc46b57f5261a8e4140968f26673a121c7b194d3ea9d54e1b",
+  "raw_entry": "Package: moosefs-chunkserver\nSource: moosefs\nVersion: 3.0.117-1\nInstalled-Size: 618\nMaintainer: Dmitry Smirnov <onlyjob@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), zlib1g (>= 1:1.1.4), lsb-base, moosefs-common (>= 3.0.117-1)\nConflicts: lizardfs-chunkserver (<< 3.12.0+dfsg-4)\nDescription: MooseFS - data server\nHomepage: http://moosefs.org/\nDescription-md5: faa741b8876d1e74e40394b9c4ee7f40\nSection: admin\nPriority: optional\nFilename: pool/main/m/moosefs/moosefs-chunkserver_3.0.117-1_amd64.deb\nSize: 218096\nMD5sum: cc51bcb8a7bfc6f3d1cee9baf40ed998\nSHA256: 2081500763c6d2dfc46b57f5261a8e4140968f26673a121c7b194d3ea9d54e1b"
+}

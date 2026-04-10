@@ -1,0 +1,8 @@
+{
+  "package_id": "open-infrastructure-compute-tools@20221223-3",
+  "homepage": "https://open-infrastructure.net/software/compute-tools",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "9d5212a8033441f86762b6ce6970935f29c0a2173d5c3f78fd9aecd2adc7f0dd",
+  "raw_entry": "Package: open-infrastructure-compute-tools\nVersion: 20221223-3\nInstalled-Size: 426\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: all\nReplaces: open-infrastructure-container-tools\nDepends: dbus, systemd-container, debconf (>= 0.5) | debconf-2.0\nRecommends: bash-completion, curl, mmdebstrap | debootstrap, logrotate, procps, pv, sudo\nSuggests: irker, plzip, python3-nwdiag | python-nwdiag\nEnhances: systemd-container\nBreaks: open-infrastructure-container-tools (<< 20221223-2~)\nDescription: manage systemd-nspawn containers\nHomepage: https://open-infrastructure.net/software/compute-tools\nDescription-md5: afca571bcacc1e37f18895f62b3f69ca\nSection: admin\nPriority: optional\nFilename: pool/main/o/open-infrastructure-compute-tools/open-infrastructure-compute-tools_20221223-3_all.deb\nSize: 106544\nMD5sum: 752a11716e2cd4b59c58134f542196a0\nSHA256: 9d5212a8033441f86762b6ce6970935f29c0a2173d5c3f78fd9aecd2adc7f0dd"
+}

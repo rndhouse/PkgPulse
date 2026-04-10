@@ -1,0 +1,8 @@
+{
+  "package_id": "libmagickcore-6.q16hdri-dev@8:6.9.11.60+dfsg-1.6+deb12u5",
+  "homepage": "https://www.imagemagick.org/",
+  "maintainer": "ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "760b638b5d147ebe4528f502e55c6ab98fe7625909e811005e23b9bfffef700d",
+  "raw_entry": "Package: libmagickcore-6.q16hdri-dev\nSource: imagemagick\nVersion: 8:6.9.11.60+dfsg-1.6+deb12u5\nInstalled-Size: 5129\nMaintainer: ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libmagickcore-dev (<< 8:6.8.3.10-1~)\nDepends: libmagickcore-6-arch-config (= 8:6.9.11.60+dfsg-1.6+deb12u5), libmagickcore-6.q16hdri-6 (= 8:6.9.11.60+dfsg-1.6+deb12u5), libmagickcore-6.q16hdri-6-extra (= 8:6.9.11.60+dfsg-1.6+deb12u5), libbz2-dev, libdjvulibre-dev, libexif-dev, libfreetype6-dev, libjpeg-dev, libopenjp2-7-dev, liblcms2-dev, liblqr-1-0-dev, libltdl-dev, libopenexr-dev, libpng-dev, librsvg2-dev, libtiff-dev, libwmf-dev, libx11-dev, libxext-dev, libxml2-dev, libxt-dev, zlib1g-dev, pkg-config\nPre-Depends: dpkg (>= 1.17.11)\nBreaks: libmagickcore-dev (<< 8:6.8.3.10-1~)\nDescription: low-level image manipulation library - development files (Q16HDRI)\nMulti-Arch: same\nHomepage: https://www.imagemagick.org/\nDescription-md5: 318e99730be581bdf46a9d774b773c39\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/i/imagemagick/libmagickcore-6.q16hdri-dev_6.9.11.60+dfsg-1.6+deb12u5_amd64.deb\nSize: 1117204\nMD5sum: 451a24a13199834e11a155e66d9dc227\nSHA256: 760b638b5d147ebe4528f502e55c6ab98fe7625909e811005e23b9bfffef700d"
+}

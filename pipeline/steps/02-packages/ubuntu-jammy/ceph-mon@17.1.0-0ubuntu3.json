@@ -1,0 +1,8 @@
+{
+  "package_id": "ceph-mon@17.1.0-0ubuntu3",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "sha256": "0803d05958bbd68200d1454f4fa140d7e9adcd287d4327fe84485f576f1fbed7",
+  "raw_entry": "Package: ceph-mon\nArchitecture: amd64\nVersion: 17.1.0-0ubuntu3\nPriority: optional\nSection: admin\nSource: ceph\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 18060\nDepends: ceph-base (= 17.1.0-0ubuntu3), libboost-program-options1.74.0 (>= 1.74.0), libc6 (>= 2.34), libgcc-s1 (>= 3.4), liblz4-1 (>= 0.0~r130), libnuma1 (>= 2.0.11), librados2 (>= 16.0.0), libsnappy1v5 (>= 1.1.8), libstdc++6 (>= 12), zlib1g (>= 1:1.1.4)\nBreaks: ceph (<< 10.2.2-0ubuntu2~)\nReplaces: ceph (<< 10.2.2-0ubuntu2~)\nFilename: pool/main/c/ceph/ceph-mon_17.1.0-0ubuntu3_amd64.deb\nSize: 4463668\nMD5sum: 4ec9024ef47f3c531af5a44a5c357bca\nSHA1: 2eede817c7df9bf7340228dd4aa5ec3fe26798c2\nSHA256: 0803d05958bbd68200d1454f4fa140d7e9adcd287d4327fe84485f576f1fbed7\nSHA512: 844c04c38cddf738234e87fe0868a4be44719d252c8578ed6bfeb6244ffa5d002bd61142bea12bac29aecfdf76c281e6510a23d590487331eee5d9d1deb576d8\nHomepage: http://ceph.com/\nDescription: monitor server for the ceph storage system\nDescription-md5: aa343322863ec9d4c967e6b512da062d"
+}

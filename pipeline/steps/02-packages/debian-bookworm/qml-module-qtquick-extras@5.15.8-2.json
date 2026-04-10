@@ -1,0 +1,8 @@
+{
+  "package_id": "qml-module-qtquick-extras@5.15.8-2",
+  "homepage": "https://doc.qt.io/qt-5/qtquickcontrols1-index.html",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e4223b290bbaaa2284466d49ce13854d283042949f3c05df44f1b407a19032c6",
+  "raw_entry": "Package: qml-module-qtquick-extras\nSource: qtquickcontrols-opensource-src\nVersion: 5.15.8-2\nInstalled-Size: 481\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: fonts-open-sans, qml-module-qtgraphicaleffects, qml-module-qtqml, qml-module-qtquick-layouts, qml-module-qtquick-window2, qml-module-qtquick2, libqt5qml5 (<< 5.15.9~), libqt5qml5 (>= 5.15.8+dfsg~), libc6 (>= 2.14), libqt5core5a (>= 5.15.8+dfsg~), libqt5gui5 (>= 5.15.8+dfsg~) | libqt5gui5-gles (>= 5.15.8+dfsg~), libqt5quick5 (>= 5.15.8+dfsg~) | libqt5quick5-gles (>= 5.15.8+dfsg~), libstdc++6 (>= 5)\nPre-Depends: dpkg (>= 1.15.6~)\nDescription: Qt 5 Quick Extras QML module\nMulti-Arch: same\nHomepage: https://doc.qt.io/qt-5/qtquickcontrols1-index.html\nDescription-md5: dbc9d9bceb6d3e80afde3289ce1df90d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/q/qtquickcontrols-opensource-src/qml-module-qtquick-extras_5.15.8-2_amd64.deb\nSize: 80412\nMD5sum: b8153279ba139b95a21fd16660f1962e\nSHA256: e4223b290bbaaa2284466d49ce13854d283042949f3c05df44f1b407a19032c6"
+}

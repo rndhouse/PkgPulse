@@ -1,0 +1,8 @@
+{
+  "package_id": "udunits-bin@2.2.28-5",
+  "homepage": "https://www.unidata.ucar.edu/software/udunits/",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c65e27497313d3646ebf4087c1fe939d6a47a52fead04c1a7d92bc8ada9804de",
+  "raw_entry": "Package: udunits-bin\nSource: udunits\nVersion: 2.2.28-5\nInstalled-Size: 177\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nReplaces: libudunits2-0 (<= 2.2.26-2)\nDepends: libc6 (>= 2.7), libudunits2-0 (>= 2.2.14)\nBreaks: libudunits2-0 (<= 2.2.26-2)\nDescription: Utility for handling units of physical quantities\nMulti-Arch: foreign\nHomepage: https://www.unidata.ucar.edu/software/udunits/\nDescription-md5: be52bef37b68f39f66da8bd9d7252602\nTag: implemented-in::c, role::program\nSection: utils\nPriority: optional\nFilename: pool/main/u/udunits/udunits-bin_2.2.28-5_amd64.deb\nSize: 138608\nMD5sum: 9bd63f4b1934c6e52cefd05a2857c926\nSHA256: c65e27497313d3646ebf4087c1fe939d6a47a52fead04c1a7d92bc8ada9804de"
+}

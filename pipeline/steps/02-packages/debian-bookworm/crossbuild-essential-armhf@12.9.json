@@ -1,0 +1,8 @@
+{
+  "package_id": "crossbuild-essential-armhf@12.9",
+  "homepage": null,
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "65b6956ce7e0e90bcb331f3eb5af858c4fd42c8c5784ea92a429605bbabbe42e",
+  "raw_entry": "Package: crossbuild-essential-armhf\nSource: build-essential\nVersion: 12.9\nInstalled-Size: 15\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: all\nDepends: gcc-arm-linux-gnueabihf (>= 4:10.2) | gcc:armhf, g++-arm-linux-gnueabihf (>= 4:10.2) | g++:armhf, dpkg-cross\nDescription: Informational list of cross-build-essential packages\nDescription-md5: 9b2629bcd07961cfcb27934f1371078a\nSection: devel\nPriority: optional\nFilename: pool/main/b/build-essential/crossbuild-essential-armhf_12.9_all.deb\nSize: 6708\nMD5sum: e0d2fa9ee039c2132a6452105e440850\nSHA256: 65b6956ce7e0e90bcb331f3eb5af858c4fd42c8c5784ea92a429605bbabbe42e"
+}

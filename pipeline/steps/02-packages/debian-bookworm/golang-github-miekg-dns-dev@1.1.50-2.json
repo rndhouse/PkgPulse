@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-github-miekg-dns-dev@1.1.50-2",
+  "homepage": "https://github.com/miekg/dns",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a722f465c3035661d4d6f0e67f11824c9f8d90e478bde7e458e3cce49cac4c01",
+  "raw_entry": "Package: golang-github-miekg-dns-dev\nSource: golang-github-miekg-dns\nVersion: 1.1.50-2\nInstalled-Size: 898\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: all\nReplaces: golang-dns-dev (<< 0.0~git20161006.0.fc4e1e2-1~)\nProvides: golang-dns-dev\nDepends: golang-golang-x-net-dev (>= 1:0.0+git20210726.c6fcb2d), golang-golang-x-sync-dev, golang-golang-x-sys-dev\nBreaks: golang-dns-dev (<< 0.0~git20161006.0.fc4e1e2-1~)\nDescription: DNS protocol library for Go\nMulti-Arch: foreign\nHomepage: https://github.com/miekg/dns\nDescription-md5: 58b37cec1e99292580e22e68dd024956\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-github-miekg-dns/golang-github-miekg-dns-dev_1.1.50-2_all.deb\nSize: 170964\nMD5sum: d2e2da62dd4d6f78d3d02969bdf6e0d6\nSHA256: a722f465c3035661d4d6f0e67f11824c9f8d90e478bde7e458e3cce49cac4c01"
+}

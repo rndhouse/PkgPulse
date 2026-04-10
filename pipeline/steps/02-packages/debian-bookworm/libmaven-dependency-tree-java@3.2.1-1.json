@@ -1,0 +1,8 @@
+{
+  "package_id": "libmaven-dependency-tree-java@3.2.1-1",
+  "homepage": "http://maven.apache.org",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1b5de993787ccfece870b3838cd7b1911d3ca30846c65871527af1a788e154fb",
+  "raw_entry": "Package: libmaven-dependency-tree-java\nSource: maven-dependency-tree\nVersion: 3.2.1-1\nInstalled-Size: 66\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: libmaven-parent-java (>= 35), libmaven-resolver-java (>= 1.6.3), libslf4j-java (>= 1.7.32)\nRecommends: libatinject-jsr330-api-java\nBreaks: libmaven-dependency-plugin-java (<< 3.0), libmaven-shade-plugin-java (<< 3.1.0-2~)\nDescription: Maven Dependency Tree\nHomepage: http://maven.apache.org\nDescription-md5: 7d206b04cad7972c178523d08b7718ff\nSection: java\nPriority: optional\nFilename: pool/main/m/maven-dependency-tree/libmaven-dependency-tree-java_3.2.1-1_all.deb\nSize: 34724\nMD5sum: f170876a20eec9d93cdc5b16ec158687\nSHA256: 1b5de993787ccfece870b3838cd7b1911d3ca30846c65871527af1a788e154fb"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libecpg-dev@15.15-0+deb12u1",
+  "homepage": "http://www.postgresql.org/",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1ab7eab903a9c61923828b66137f9dcdad2349cea319d0f113a09d79680b2caa",
+  "raw_entry": "Package: libecpg-dev\nSource: postgresql-15\nVersion: 15.15-0+deb12u1\nInstalled-Size: 1651\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nDepends: libecpg-compat3 (= 15.15-0+deb12u1), libecpg6 (= 15.15-0+deb12u1), libpgtypes3 (= 15.15-0+deb12u1), libpq-dev, libc6 (>= 2.34)\nDescription: development files for ECPG (Embedded PostgreSQL for C)\nHomepage: http://www.postgresql.org/\nDescription-md5: 5eb928e68d1075508e3d6a4d7fc6f514\nTag: devel::lang:c, devel::lang:sql, devel::library, implemented-in::c,\n protocol::kerberos, protocol::ssl, role::devel-lib, works-with::db\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/postgresql-15/libecpg-dev_15.15-0+deb12u1_amd64.deb\nSize: 298484\nMD5sum: 15ebea05c3ab09cad887a0717ff5660a\nSHA256: 1ab7eab903a9c61923828b66137f9dcdad2349cea319d0f113a09d79680b2caa"
+}

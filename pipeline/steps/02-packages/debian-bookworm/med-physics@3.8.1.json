@@ -1,0 +1,8 @@
+{
+  "package_id": "med-physics@3.8.1",
+  "homepage": null,
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c61fe7320fb732eb23c0954c1e3d12a281af2065ef9859907584029a91ce42d1",
+  "raw_entry": "Package: med-physics\nSource: debian-med\nVersion: 3.8.1\nInstalled-Size: 34\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nDepends: med-config (= 3.8.1), med-tasks (= 3.8.1)\nRecommends: biosig-tools, gdf-tools, octave, r-base\nSuggests: gate, libbiosig-dev, octave-biosig, openvibe, paw, paw++, paw-demos, python3-biosig, python3-multipletau\nDescription: Debian Med packages for medical physicists\nDescription-md5: 003114348b0e7da001da82d84afb76b7\nTag: field::biology, field::physics, role::metapackage, suite::debian\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-med/med-physics_3.8.1_all.deb\nSize: 9336\nMD5sum: 67bbe698d7b621b91386afaa0ec10aa2\nSHA256: c61fe7320fb732eb23c0954c1e3d12a281af2065ef9859907584029a91ce42d1"
+}

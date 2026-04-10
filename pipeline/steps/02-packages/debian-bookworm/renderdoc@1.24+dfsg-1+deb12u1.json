@@ -1,0 +1,8 @@
+{
+  "package_id": "renderdoc@1.24+dfsg-1+deb12u1",
+  "homepage": "https://renderdoc.org/",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "123ec947dce7174938e78153ac30b9b17bc4e9df5087fa4e907e9cb1808f9744",
+  "raw_entry": "Package: renderdoc\nVersion: 1.24+dfsg-1+deb12u1\nInstalled-Size: 28\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nReplaces: renderdoc (<< 1.11+dfsg-2~)\nDepends: librenderdoc (= 1.24+dfsg-1+deb12u1), python3-renderdoc (= 1.24+dfsg-1+deb12u1), renderdoccmd (= 1.24+dfsg-1+deb12u1), qrenderdoc (= 1.24+dfsg-1+deb12u1)\nBreaks: renderdoc (<< 1.11+dfsg-2~)\nDescription: Stand-alone graphics debugging tool -- metapackage\nHomepage: https://renderdoc.org/\nDescription-md5: 7a96c7b9ef87e05e355d75c5a78ab0a0\nTag: role::metapackage\nSection: graphics\nPriority: optional\nFilename: pool/main/r/renderdoc/renderdoc_1.24+dfsg-1+deb12u1_amd64.deb\nSize: 8796\nMD5sum: 9cf622b25822c7483425bf4a113540ac\nSHA256: 123ec947dce7174938e78153ac30b9b17bc4e9df5087fa4e907e9cb1808f9744"
+}

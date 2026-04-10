@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5itemviews-dev@5.103.0-1",
+  "homepage": "https://invent.kde.org/frameworks/kitemviews",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "72ab725d3bf8fc574e37da895a32eda9138ccfdfec3c7b69b28c3dd3a5ba1d96",
+  "raw_entry": "Package: libkf5itemviews-dev\nSource: kitemviews\nVersion: 5.103.0-1\nInstalled-Size: 152\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: libkf5itemviews5 (= 5.103.0-1), qtbase5-dev (>= 5.15.2~), libc6 (>= 2.14), libqt5core5a (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~), libstdc++6 (>= 5)\nRecommends: libkf5itemviews-doc (= 5.103.0-1)\nBreaks: kio-dev (<< 5.28), libkf5iconthemes-dev (<< 5.54), libkf5kcmutils-dev (<< 5.54), libkf5kio-dev (<< 5.54), libkf5xmlgui-dev (<< 5.54)\nDescription: Qt library with additional widgets for ItemModels\nHomepage: https://invent.kde.org/frameworks/kitemviews\nDescription-md5: a71197f2a0fdffeea21773d2856c3b10\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/k/kitemviews/libkf5itemviews-dev_5.103.0-1_amd64.deb\nSize: 27572\nMD5sum: 737818eaccd5d0ca65d85493fb6750d8\nSHA256: 72ab725d3bf8fc574e37da895a32eda9138ccfdfec3c7b69b28c3dd3a5ba1d96"
+}

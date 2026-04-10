@@ -1,0 +1,8 @@
+{
+  "package_id": "libgcc-s1-riscv64-cross@12.2.0-13cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "697c52d3d58795f0fddd88fa13df1882a70e64d1e66bfed743637882f59d5719",
+  "raw_entry": "Package: libgcc-s1-riscv64-cross\nSource: gcc-12-cross-ports (12)\nVersion: 12.2.0-13cross1\nInstalled-Size: 92\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nReplaces: libgcc1-riscv64-cross (<< 1:10)\nProvides: libgcc-s1-riscv64-dcv1, libgcc1-riscv64-cross (= 1:12.2.0-13)\nDepends: gcc-12-cross-base-ports (= 12.2.0-13cross1), libc6-riscv64-cross (>= 2.36)\nBreaks: libgcc1-riscv64-cross (<< 1:10)\nDescription: GCC support library (riscv64)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-13)\nDescription-md5: 477d3fda890f6445bbd199516aed7b4e\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-ports/libgcc-s1-riscv64-cross_12.2.0-13cross1_all.deb\nSize: 40912\nMD5sum: 08fd9d2753cd1b4c18094443267c2c0a\nSHA256: 697c52d3d58795f0fddd88fa13df1882a70e64d1e66bfed743637882f59d5719"
+}

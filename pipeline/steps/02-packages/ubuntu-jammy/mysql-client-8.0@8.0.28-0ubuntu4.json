@@ -1,0 +1,8 @@
+{
+  "package_id": "mysql-client-8.0@8.0.28-0ubuntu4",
+  "homepage": "http://dev.mysql.com/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>",
+  "sha256": "4e607a2a69da46aeeccec78b20ea007d815ea3088dd3b5056aadf42ccc4d7a03",
+  "raw_entry": "Package: mysql-client-8.0\nArchitecture: amd64\nVersion: 8.0.28-0ubuntu4\nPriority: optional\nSection: database\nSource: mysql-8.0\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 164\nProvides: virtual-mysql-client\nDepends: debianutils (>= 1.6), mysql-client-core-8.0, mysql-common (>= 5.5)\nConflicts: mariadb-client-10.1, mariadb-client-10.3, mysql-client-5.7, virtual-mysql-client\nFilename: pool/main/m/mysql-8.0/mysql-client-8.0_8.0.28-0ubuntu4_amd64.deb\nSize: 22716\nMD5sum: 46c6de55feee78d78c364d3613c43143\nSHA1: c0ce8805c6233dacef19d7dbd838229349ffe749\nSHA256: 4e607a2a69da46aeeccec78b20ea007d815ea3088dd3b5056aadf42ccc4d7a03\nSHA512: 95a016f1db23ee298371b993070e80fb177670e919218b344b425130957649ec25f3e3f2c83e5c49169758a95988fb69ee0aac9cb6b4b2ffc50f0500042b541d\nHomepage: http://dev.mysql.com/\nDescription: MySQL database client binaries\nTask: lamp-server\nDescription-md5: ffe884a5da09cb7b198d6de70b149317"
+}

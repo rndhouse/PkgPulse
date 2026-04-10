@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-pdump23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/howto/packet_capture_framework.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4efbf3172ef283e106035e6b7007a41083b517ef71c675c59a80ebd199dfc5fa",
+  "raw_entry": "Package: librte-pdump23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 56\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libelf1 (>= 0.131), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), libpcap0.8 (>= 0.9.8), librte-bpf23 (>= 22.11), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 22.11), librte-mempool23 (>= 18.05), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-pcapng23 (>= 21.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-pdump runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/howto/packet_capture_framework.html\nDescription-md5: 889496901115352e4b0e409e438f51c7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-pdump23_22.11.11-0+deb12u1_amd64.deb\nSize: 19912\nMD5sum: 8c3528ae9c23c02b77899f0a0872d1db\nSHA256: 4efbf3172ef283e106035e6b7007a41083b517ef71c675c59a80ebd199dfc5fa"
+}

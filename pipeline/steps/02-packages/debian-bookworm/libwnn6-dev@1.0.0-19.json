@@ -1,0 +1,8 @@
+{
+  "package_id": "libwnn6-dev@1.0.0-19",
+  "homepage": "https://www.omronsoft.co.jp/SP/pcunix/sdk/index.html",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b74fa23ecc15600631d27d37257e85da65c60ace69d134bcdfb24192e1d53474",
+  "raw_entry": "Package: libwnn6-dev\nSource: wnn6-sdk\nVersion: 1.0.0-19\nInstalled-Size: 490\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: wnn6-dev\nDepends: libwnn6-1 (= 1.0.0-19), libc6-dev\nConflicts: freewnn-jserver-dev, libwnn-dev, wnn-dev, wnn6-dev\nDescription: Header files and static library for Wnn6 client library\nHomepage: https://www.omronsoft.co.jp/SP/pcunix/sdk/index.html\nDescription-md5: 8b50857a8aa69f1f63b5feea782e67a1\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/w/wnn6-sdk/libwnn6-dev_1.0.0-19_amd64.deb\nSize: 115992\nMD5sum: 94f051a6501c8016a1f8a2370bfa3e89\nSHA256: b74fa23ecc15600631d27d37257e85da65c60ace69d134bcdfb24192e1d53474"
+}

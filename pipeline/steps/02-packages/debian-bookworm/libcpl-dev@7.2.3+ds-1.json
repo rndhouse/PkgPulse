@@ -1,0 +1,8 @@
+{
+  "package_id": "libcpl-dev@7.2.3+ds-1",
+  "homepage": "https://www.eso.org/sci/software/cpl/",
+  "maintainer": "Debian Astronomy Maintainers <debian-astro-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e51ab90900507c9c8209c3537538fe51e6e8bfc29952c7147e96e4ca2dd74662",
+  "raw_entry": "Package: libcpl-dev\nSource: cpl\nVersion: 7.2.3+ds-1\nInstalled-Size: 475\nMaintainer: Debian Astronomy Maintainers <debian-astro-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libcext-dev, libcfitsio-dev, libcplcore26 (= 7.2.3+ds-1), libcpldfs26 (= 7.2.3+ds-1), libcpldrs26 (= 7.2.3+ds-1), libcplui26 (= 7.2.3+ds-1), wcslib-dev\nSuggests: libcpl-doc\nDescription: ESO library for automated astronomical data-reduction\nHomepage: https://www.eso.org/sci/software/cpl/\nDescription-md5: 231da2850196f5814401fe70a32cc870\nTag: devel::lang:c, devel::library, field::astronomy, implemented-in::c,\n role::devel-lib, role::program, science::calculation,\n works-with::image, works-with::image:raster\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/cpl/libcpl-dev_7.2.3+ds-1_amd64.deb\nSize: 103180\nMD5sum: d4b5872ffd2cb6be80b04ae3ab6452f2\nSHA256: e51ab90900507c9c8209c3537538fe51e6e8bfc29952c7147e96e4ca2dd74662"
+}

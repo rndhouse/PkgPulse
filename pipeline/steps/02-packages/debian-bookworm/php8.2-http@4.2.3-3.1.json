@@ -1,0 +1,8 @@
+{
+  "package_id": "php8.2-http@4.2.3-3.1",
+  "homepage": "http://pecl.php.net/package/pecl_http",
+  "maintainer": "Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8e6e3768f8b28ee5e47205ecdce13c5a76ba1fe82ba7ccd33091093239ad9f28",
+  "raw_entry": "Package: php8.2-http\nSource: php-pecl-http\nVersion: 4.2.3-3.1\nInstalled-Size: 623\nMaintainer: Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>\nArchitecture: amd64\nReplaces: php-http (<< 4.2.3-3.1~)\nProvides: php-http, php-pecl-http\nDepends: php8.2-common, phpapi-20220829, libc6 (>= 2.14), libcurl4 (>= 7.16.3), libevent-2.1-7 (>= 2.1.8-stable), libicu72 (>= 72.1~rc-1~), libssl3 (>= 3.0.0), zlib1g (>= 1:1.2.0)\nPre-Depends: php-common (>= 2:69~)\nBreaks: php-http (<< 4.2.3-3.1~)\nDescription: PECL HTTP module for PHP Extended HTTP Support\nHomepage: http://pecl.php.net/package/pecl_http\nDescription-md5: 0b40d8a018799b2b33f6309d412a1f7c\nSection: web\nPriority: optional\nFilename: pool/main/p/php-pecl-http/php8.2-http_4.2.3-3.1_amd64.deb\nSize: 169308\nMD5sum: 3f724b3749fa5f2229b3fc760c3c4711\nSHA256: 8e6e3768f8b28ee5e47205ecdce13c5a76ba1fe82ba7ccd33091093239ad9f28"
+}

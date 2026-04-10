@@ -1,0 +1,8 @@
+{
+  "package_id": "tex-common@6.18",
+  "homepage": null,
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "030eb9e841914787ae91d33b24289e5c95029db4ba89d8cb67bb43d29f1513d0",
+  "raw_entry": "Package: tex-common\nVersion: 6.18\nInstalled-Size: 144\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: all\nReplaces: dvipdfmx, tetex-base (<= 3.0-10)\nProvides: dh-sequence-tex\nDepends: ucf\nSuggests: debhelper\nBreaks: cm-super-minimal (<< 0.3.4-12), context-doc-nonfree (<= 2012.06.27-1), gregoriotex (<= 2.0-1.1), itrans (<= 5.3-10), jadetex (<= 3.13-12), ko.tex-base (<= 0.1.0+20071012-1), ko.tex-extra (<= 0.1.0+20071012-1), latex-cjk-chinese (<< 4.8.2+git20111216-2), latex-cjk-chinese-arphic-bkai00mp (<= 1.21+nmu1), latex-cjk-chinese-arphic-bsmi00lp (<= 1.21+nmu1), latex-cjk-chinese-arphic-gbsn00lp (<= 1.21+nmu1), latex-cjk-chinese-arphic-gkai00mp (<= 1.21+nmu1), latex-cjk-thai (<= 4.8.2+git20111216-1), latex-fonts-sipa-arundina (<= 0.2.0-1), latex-fonts-thai-tlwg (<= 1:0.5.0-1), latex-sanskrit (<= 2.2-8), luatex (<< 0.70.1), musixtex (<= 1:0.115-2), scalable-cyrfonts-tex (<= 4.15), tetex-base (<< 2007), texlive-binaries (<< 2015), texlive-common (<< 2010), texlive-lang-arab (<< 2012), thailatex (<< 2013)\nDescription: common infrastructure for building and installing TeX\nMulti-Arch: foreign\nDescription-md5: 9c5d58c83f2a52331afe0a8e3cd67376\nTag: role::TODO, works-with-format::tex, works-with::text\nSection: tex\nPriority: optional\nFilename: pool/main/t/tex-common/tex-common_6.18_all.deb\nSize: 32480\nMD5sum: f64f2c64fe0d0b4f357aa8de29051496\nSHA256: 030eb9e841914787ae91d33b24289e5c95029db4ba89d8cb67bb43d29f1513d0"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "mp3cd@1.27.0-5",
+  "homepage": "https://outflux.net/software/pkgs/mp3cd/",
+  "maintainer": "Kees Cook <kees@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b597df0a8f8d2e67ce253b9acaae85f3f368d8d5e4676bea00e9dd69faf9ffdd",
+  "raw_entry": "Package: mp3cd\nVersion: 1.27.0-5\nInstalled-Size: 50\nMaintainer: Kees Cook <kees@debian.org>\nArchitecture: all\nDepends: perl:any, libconfig-simple-perl, cdrdao, sox (>= 14.1.0-1), libsox-fmt-mp3, normalize-audio, gstreamer1.0-tools\nRecommends: flac, vorbis-tools, gstreamer1.0-plugins-good, mplayer\nDescription: Burns normalized audio CDs from lists of MP3s/WAVs/Oggs/FLACs\nHomepage: https://outflux.net/software/pkgs/mp3cd/\nDescription-md5: 656edcb8125a57555cf19cc26a9eb7ea\nTag: hardware::storage:cd, interface::commandline, role::program,\n scope::utility, works-with-format::iso9660, works-with-format::mp3,\n works-with-format::oggvorbis, works-with::archive, works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/m/mp3cd/mp3cd_1.27.0-5_all.deb\nSize: 20300\nMD5sum: 657c0ea43cc9ff8037f95a19e9c81470\nSHA256: b597df0a8f8d2e67ce253b9acaae85f3f368d8d5e4676bea00e9dd69faf9ffdd"
+}

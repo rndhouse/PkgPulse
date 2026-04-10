@@ -1,0 +1,8 @@
+{
+  "package_id": "libmatekbd4@1.26.0-1+deb12u1",
+  "homepage": "http://www.mate-desktop.org/",
+  "maintainer": "Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "34c4d73db64589eead9cb240d656aa05e1c85b528b0ef4c335608244cd71270d",
+  "raw_entry": "Package: libmatekbd4\nSource: libmatekbd\nVersion: 1.26.0-1+deb12u1\nInstalled-Size: 146\nMaintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>\nArchitecture: amd64\nReplaces: libmatekbd\nProvides: libmatekbd\nDepends: iso-codes, libmatekbd-common (= 1.26.0-1+deb12u1), libc6 (>= 2.14), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.37.3), libgtk-3-0 (>= 3.19.12), libpango-1.0-0 (>= 1.18.0), libpangocairo-1.0-0 (>= 1.22.0), libx11-6, libxklavier16 (>= 5.0)\nConflicts: libmatekbd\nBreaks: libmatekbd\nDescription: MATE library to manage keyboard configuration\nMulti-Arch: same\nHomepage: http://www.mate-desktop.org/\nDescription-md5: 9a1c8c8e2f16cc90311d6a8a0e172942\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libm/libmatekbd/libmatekbd4_1.26.0-1+deb12u1_amd64.deb\nSize: 40752\nMD5sum: 06e4c44799404ad699b200a90edc82c7\nSHA256: 34c4d73db64589eead9cb240d656aa05e1c85b528b0ef4c335608244cd71270d"
+}

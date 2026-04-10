@@ -1,0 +1,8 @@
+{
+  "package_id": "stressant-meta@0.7.0",
+  "homepage": "https://gitlab.com/anarcat/stressant",
+  "maintainer": "Antoine Beaupré <anarcat@debian.org>",
+  "original_maintainer": null,
+  "sha256": "388b6960a42e231c8b1cb17f3c1be0108014645923f413b6453873554cfeb565",
+  "raw_entry": "Package: stressant-meta\nSource: stressant\nVersion: 0.7.0\nInstalled-Size: 10\nMaintainer: Antoine Beaupré <anarcat@debian.org>\nArchitecture: all\nDepends: stressant, f3, hdparm, nwipe\nSuggests: stressant-doc, blktool, bonnie++, chntpw, cryptsetup, diskscan, dosfstools, e2tools, eject, fatresize, foremost, gddrescue, gdisk, hfsplus, hfsprogs, hfsutils, i7z, lm-sensors, lsof, lsscsi, lvm2, memtest86+, mtd-utils, parted, partimage, pciutils, screen, scrub, sdparm, sg3-utils, s-tui, smartmontools, smp-utils, testdisk, tofrodos, u-boot-tools, wodim\nDescription: stress-testing, benchmarking and recovery tools (meta-package)\nHomepage: https://gitlab.com/anarcat/stressant\nDescription-md5: 3552f38af4a9a87643a8d5df34b0a6af\nSection: admin\nPriority: optional\nFilename: pool/main/s/stressant/stressant-meta_0.7.0_all.deb\nSize: 3688\nMD5sum: 25d8e5b19c250f52996b5da4c396e8d2\nSHA256: 388b6960a42e231c8b1cb17f3c1be0108014645923f413b6453873554cfeb565"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "murano-common@1:14.0.0-3",
+  "homepage": "https://github.com/openstack/murano",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f96c233cfe4b20b86609ec0b5b1a325cf66a1f37dd0fba8215b3e2f7498c44b1",
+  "raw_entry": "Package: murano-common\nSource: murano\nVersion: 1:14.0.0-3\nInstalled-Size: 317\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, dbconfig-common, debconf, python3-murano (= 1:14.0.0-3), sqlite3, debconf (>= 0.5) | debconf-2.0, python3:any\nRecommends: python3-ldap\nDescription: cloud-ready application catalog - common files\nHomepage: https://github.com/openstack/murano\nDescription-md5: a77762d02e3eadc0d73cf02aa801f65e\nTag: admin::virtualization, implemented-in::python, role::app-data,\n suite::openstack, system::cloud, system::virtual\nSection: python\nPriority: optional\nFilename: pool/main/m/murano/murano-common_14.0.0-3_all.deb\nSize: 95348\nMD5sum: c46b5934823d501e4b78b323cee825c0\nSHA256: f96c233cfe4b20b86609ec0b5b1a325cf66a1f37dd0fba8215b3e2f7498c44b1"
+}

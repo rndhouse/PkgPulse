@@ -1,0 +1,8 @@
+{
+  "package_id": "xemacs21-bin@21.4.24-11",
+  "homepage": "http://www.xemacs.org/",
+  "maintainer": "Mark Brown <broonie@debian.org>",
+  "original_maintainer": null,
+  "sha256": "70a1c040bcf344ee0344cc645b84731053ac3af9e73a71f7bb47d3424512d61f",
+  "raw_entry": "Package: xemacs21-bin\nSource: xemacs21\nVersion: 21.4.24-11\nInstalled-Size: 2155\nMaintainer: Mark Brown <broonie@debian.org>\nArchitecture: amd64\nDepends: xemacs21-support (= 21.4.24-11), libc6 (>= 2.34), libxau6 (>= 1:1.0.9)\nConflicts: suidmanager (<< 0.50)\nDescription: highly customizable text editor -- support binaries\nHomepage: http://www.xemacs.org/\nDescription-md5: cd9d2687758c9d5efd80dd58a6a462cb\nTag: devel::editor, interface::graphical, interface::text-mode,\n interface::x11, network::client, network::server, protocol::http,\n role::program, suite::emacs, uitoolkit::ncurses, use::editing,\n works-with-format::html, works-with::dtp, works-with::mail,\n works-with::text, x11::application\nSection: editors\nPriority: optional\nFilename: pool/main/x/xemacs21/xemacs21-bin_21.4.24-11_amd64.deb\nSize: 399380\nMD5sum: 6a6ba2ae00c87c64cde5831d08865e3a\nSHA256: 70a1c040bcf344ee0344cc645b84731053ac3af9e73a71f7bb47d3424512d61f"
+}

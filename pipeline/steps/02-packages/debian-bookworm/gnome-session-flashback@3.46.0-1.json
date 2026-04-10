@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-session-flashback@3.46.0-1",
+  "homepage": "https://wiki.gnome.org/Projects/GnomeFlashback",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "83cfcab2a9779036498751ed3403ca41837d832d9fba94ae4408fc75583171da",
+  "raw_entry": "Package: gnome-session-flashback\nSource: gnome-flashback\nVersion: 3.46.0-1\nInstalled-Size: 57\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: gnome-flashback-common (<< 3.35.2-1~)\nProvides: x-session-manager\nDepends: gnome-flashback (>= 3.36.3), gnome-panel (>= 3.14), gnome-session-bin (>= 3.33.92), gnome-session-common, gnome-settings-daemon (>= 3.33.90), metacity (>= 1:3.30.1), dconf-gsettings-backend | gsettings-backend\nRecommends: gnome-power-manager\nSuggests: desktop-base, gnome-keyring, gnome-user-docs\nBreaks: gnome-flashback-common (<< 3.35.2-1~)\nDescription: traditional desktop session based on GNOME technologies\nHomepage: https://wiki.gnome.org/Projects/GnomeFlashback\nDescription-md5: 0fc4b8527ae43ce181716c6a4b8658ca\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gnome-flashback/gnome-session-flashback_3.46.0-1_all.deb\nSize: 14248\nMD5sum: e2b74579ad777edfb4e0d3f0b7f58c86\nSHA256: 83cfcab2a9779036498751ed3403ca41837d832d9fba94ae4408fc75583171da"
+}

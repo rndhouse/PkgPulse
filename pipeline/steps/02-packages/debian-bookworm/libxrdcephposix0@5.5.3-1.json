@@ -1,0 +1,8 @@
+{
+  "package_id": "libxrdcephposix0@5.5.3-1",
+  "homepage": "http://xrootd.org/",
+  "maintainer": "Mattias Ellert <mattias.ellert@physics.uu.se>",
+  "original_maintainer": null,
+  "sha256": "80b10948944331834fc89a1258a6e4d56b0edbc9defeb055062f50b13ebbfa36",
+  "raw_entry": "Package: libxrdcephposix0\nSource: xrootd\nVersion: 5.5.3-1\nInstalled-Size: 106\nMaintainer: Mattias Ellert <mattias.ellert@physics.uu.se>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), librados2 (>= 16.2.11+ds), libradosstriper1 (>= 0.87), libstdc++6 (>= 5.2), libxrdutils3 (>= 5.5.3)\nDescription: Ceph posix library for xrootd\nMulti-Arch: same\nHomepage: http://xrootd.org/\nDescription-md5: 7887081c0cc1aa085846a9b024444c2d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/x/xrootd/libxrdcephposix0_5.5.3-1_amd64.deb\nSize: 31376\nMD5sum: b2de2b5046e2df676abebeea0a3437b7\nSHA256: 80b10948944331834fc89a1258a6e4d56b0edbc9defeb055062f50b13ebbfa36"
+}

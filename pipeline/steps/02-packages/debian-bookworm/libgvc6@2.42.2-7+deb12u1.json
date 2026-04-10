@@ -1,0 +1,8 @@
+{
+  "package_id": "libgvc6@2.42.2-7+deb12u1",
+  "homepage": "https://www.graphviz.org/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "fd10c9da5646dbc2e3216fc2b565fd482c199d08e1b1e78b63f921453f943c01",
+  "raw_entry": "Package: libgvc6\nSource: graphviz\nVersion: 2.42.2-7+deb12u1\nInstalled-Size: 1903\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: libgv-php5\nDepends: libc6 (>= 2.35), libcairo2 (>= 1.15.8), libcdt5, libcgraph6, libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.0), libgd3 (>= 2.1.0~alpha~), libglib2.0-0 (>= 2.16.0), libgts-0.7-5 (>= 0.7.6), libltdl7 (>= 2.4.7), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libpangoft2-1.0-0 (>= 1.14.0), libpathplan4, libstdc++6 (>= 5.2), libwebp7 (>= 1.2.4), libx11-6, zlib1g (>= 1:1.1.4)\nBreaks: libgv-php5\nDescription: rich set of graph drawing tools - gvc library\nHomepage: https://www.graphviz.org/\nDescription-md5: 87da8308b382f4072b1022b48b3d7368\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/graphviz/libgvc6_2.42.2-7+deb12u1_amd64.deb\nSize: 678788\nMD5sum: 790d8d35e57df60a13fc6c42c6c34940\nSHA256: fd10c9da5646dbc2e3216fc2b565fd482c199d08e1b1e78b63f921453f943c01"
+}

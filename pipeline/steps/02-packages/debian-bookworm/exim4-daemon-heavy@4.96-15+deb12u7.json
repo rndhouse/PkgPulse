@@ -1,0 +1,8 @@
+{
+  "package_id": "exim4-daemon-heavy@4.96-15+deb12u7",
+  "homepage": "https://www.exim.org/",
+  "maintainer": "Exim4 Maintainers <pkg-exim4-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "07786b920ae7130d4b37e4235da33a8b19614ea8fbb5b7be5a35e8fd08de6da0",
+  "raw_entry": "Package: exim4-daemon-heavy\nSource: exim4\nVersion: 4.96-15+deb12u7\nInstalled-Size: 1652\nMaintainer: Exim4 Maintainers <pkg-exim4-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: exim4-base (<= 4.61-1), mail-transport-agent\nProvides: exim4-localscanapi-6.0, mail-transport-agent\nDepends: exim4-base (>= 4.96), debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libdb5.3, libgnutls-dane0 (>= 3.7.0), libgnutls30 (>= 3.7.5), libidn12 (>= 1.13), libidn2-0 (>= 0.6), libldap-2.5-0 (>= 2.5.4), libmariadb3 (>= 3.0.0), libnsl2 (>= 1.0), libpam0g (>= 0.99.7.1), libpcre2-8-0 (>= 10.22), libperl5.36 (>= 5.36.0), libpq5, libsasl2-2 (>= 2.1.28+dfsg), libspf2-2 (>= 1.2.8~), libsqlite3-0 (>= 3.5.9)\nConflicts: mail-transport-agent\nBreaks: clamav-daemon (<< 0.95)\nDescription: Exim MTA (v4) daemon with extended features, including exiscan-acl\nHomepage: https://www.exim.org/\nDescription-md5: 29c4b395a92bdc12932f151c3643a602\nTag: implemented-in::c, interface::daemon, mail::delivery-agent, mail::smtp,\n mail::transport-agent, network::server, network::service,\n protocol::ipv6, protocol::smtp, protocol::ssl, role::program,\n works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/e/exim4/exim4-daemon-heavy_4.96-15+deb12u7_amd64.deb\nSize: 665020\nMD5sum: e8fbf27cc3edeb38221534b3aa56ada7\nSHA256: 07786b920ae7130d4b37e4235da33a8b19614ea8fbb5b7be5a35e8fd08de6da0"
+}

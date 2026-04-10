@@ -1,0 +1,8 @@
+{
+  "package_id": "libpmemobj1@1.12.1-2",
+  "homepage": "https://pmem.io/pmdk/",
+  "maintainer": "Adam Borowski <kilobyte@angband.pl>",
+  "original_maintainer": null,
+  "sha256": "e31d01a9898cf73309a342e78b6e02897ffc7476109fdd97f8422ca68d92dda0",
+  "raw_entry": "Package: libpmemobj1\nSource: pmdk\nVersion: 1.12.1-2\nInstalled-Size: 334\nMaintainer: Adam Borowski <kilobyte@angband.pl>\nArchitecture: amd64\nDepends: libpmem1 (= 1.12.1-2), libc6 (>= 2.34), libdaxctl1 (>= 64), libndctl6 (>= 64)\nDescription: Persistent Memory object store support library\nMulti-Arch: same\nHomepage: https://pmem.io/pmdk/\nDescription-md5: 7ba84bd5e05127b370be21b770e51e73\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/pmdk/libpmemobj1_1.12.1-2_amd64.deb\nSize: 129232\nMD5sum: e815d8d6338f1a95caef00864fb4f987\nSHA256: e31d01a9898cf73309a342e78b6e02897ffc7476109fdd97f8422ca68d92dda0"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "fp-utils-3.2.2@3.2.2+dfsg-20",
+  "homepage": "https://www.freepascal.org/",
+  "maintainer": "Pascal Packaging Team <pkg-pascal-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "06bc1e99a87b808ec84421829e81394a3c9ab630a597032c8a60b0a1af02b144",
+  "raw_entry": "Package: fp-utils-3.2.2\nSource: fpc\nVersion: 3.2.2+dfsg-20\nInstalled-Size: 40864\nMaintainer: Pascal Packaging Team <pkg-pascal-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: fp-compiler-3.2.2 (<= 3.0.4+dfsg-11), fpc (<= 3.2.2+dfsg-0)\nProvides: fp-utils\nDepends: fpc-source-3.2.2, libc6 (>= 2.34)\nRecommends: fp-compiler-3.2.2 (= 3.2.2+dfsg-20)\nBreaks: fp-compiler-3.2.2 (<= 3.0.4+dfsg-11), fpc (<= 3.2.2+dfsg-0)\nDescription: Free Pascal - utilities\nMulti-Arch: foreign\nHomepage: https://www.freepascal.org/\nDescription-md5: bff84a46907553f97fdee849a7e5a5cf\nSection: devel\nPriority: optional\nFilename: pool/main/f/fpc/fp-utils-3.2.2_3.2.2+dfsg-20_amd64.deb\nSize: 5197988\nMD5sum: 19fa74e8535ab0d260e2d84915c7bbc8\nSHA256: 06bc1e99a87b808ec84421829e81394a3c9ab630a597032c8a60b0a1af02b144"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "nagstamon@3.10.1+ds1-6",
+  "homepage": "https://nagstamon.de/",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f175012578cba5870f21a0a8b81da82aa076969a2d162357ca86674586c8a9f6",
+  "raw_entry": "Package: nagstamon\nVersion: 3.10.1+ds1-6\nInstalled-Size: 1633\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nDepends: python3:any, python3-pkg-resources, python3-bs4, python3-lxml, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, pyqt6-dev-tools, python3-requests, python3-requests-kerberos, python3-psutil, python3-dbus.mainloop.pyqt6, python3-keyring, python3-ewmh, python3-dateutil\nRecommends: python3-secretstorage\nDescription: Nagios status monitor which takes place in systray or on desktop\nHomepage: https://nagstamon.de/\nDescription-md5: 0af6b7784700eee5fa173d6eb3ea6bc6\nTag: admin::monitoring, implemented-in::python, interface::graphical,\n interface::x11, network::client, protocol::http, role::program,\n scope::utility, uitoolkit::qt, use::monitor, x11::applet,\n x11::application\nSection: utils\nPriority: optional\nFilename: pool/main/n/nagstamon/nagstamon_3.10.1+ds1-6_all.deb\nSize: 374404\nMD5sum: 1e8108e26ea290caf720fc09663199fb\nSHA256: f175012578cba5870f21a0a8b81da82aa076969a2d162357ca86674586c8a9f6"
+}

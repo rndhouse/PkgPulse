@@ -1,0 +1,8 @@
+{
+  "package_id": "libxtensor-dev@0.24.3-1",
+  "homepage": "https://github.com/xtensor-stack/xtensor",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8849269320a19da455160476b6feabbdc848d49f4fa80b017324603945039fe1",
+  "raw_entry": "Package: libxtensor-dev\nSource: xtensor\nVersion: 0.24.3-1\nInstalled-Size: 1878\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: xtensor-dev (<< 0.22.0-4~)\nDepends: xtl-dev (>= 0.7.0~), xtl-dev (<< 0.8), nlohmann-json3-dev (>= 3.1.1~)\nRecommends: libxsimd-dev (>= 8.0.3~)\nSuggests: xtensor-doc\nBreaks: xtensor-dev (<< 0.22.0-4~)\nDescription: multi-dimensional arrays with broadcasting and lazy computing\nMulti-Arch: same\nHomepage: https://github.com/xtensor-stack/xtensor\nDescription-md5: dd582678609d57b6732e0a84e4a2cd66\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/x/xtensor/libxtensor-dev_0.24.3-1_amd64.deb\nSize: 188992\nMD5sum: 06baf1b64f301f553df1d7f42aa44eac\nSHA256: 8849269320a19da455160476b6feabbdc848d49f4fa80b017324603945039fe1"
+}

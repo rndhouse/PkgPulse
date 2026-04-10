@@ -1,0 +1,8 @@
+{
+  "package_id": "android-sdk-libsparse-utils@1:29.0.6-28",
+  "homepage": "https://developer.android.com/studio/releases/platform-tools",
+  "maintainer": "Android Tools Maintainers <android-tools-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "24279a10d4aef1414f09ec65a978f3fcd2869a05d382a8a2378bd7d88c43c195",
+  "raw_entry": "Package: android-sdk-libsparse-utils\nSource: android-platform-tools (29.0.6-28)\nVersion: 1:29.0.6-28\nInstalled-Size: 101\nMaintainer: Android Tools Maintainers <android-tools-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: android-tools-fsutils, append2simg (<< 1:10.0.0+r36-1~), img2simg (<< 1:10.0.0+r36-1~), simg2img (<< 1:10.0.0+r36-1~)\nDepends: android-libbase (= 1:29.0.6-28), android-liblog (>= 29.0.6), android-libsparse (= 1:29.0.6-28), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 4.1.1), python3\nBreaks: android-tools-fsutils, append2simg (<< 1:10.0.0+r36-1~), img2simg (<< 1:10.0.0+r36-1~), simg2img (<< 1:10.0.0+r36-1~)\nDescription: Android sparse image creation tool\nMulti-Arch: foreign\nHomepage: https://developer.android.com/studio/releases/platform-tools\nDescription-md5: e30e2e41695b4ac048f36bf6a745e4fa\nSection: utils\nPriority: optional\nFilename: pool/main/a/android-platform-tools/android-sdk-libsparse-utils_29.0.6-28_amd64.deb\nSize: 20988\nMD5sum: d24d9bbf49d26f865d102f2467f639e8\nSHA256: 24279a10d4aef1414f09ec65a978f3fcd2869a05d382a8a2378bd7d88c43c195"
+}

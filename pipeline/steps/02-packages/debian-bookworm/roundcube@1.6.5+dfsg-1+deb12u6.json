@@ -1,0 +1,8 @@
+{
+  "package_id": "roundcube@1.6.5+dfsg-1+deb12u6",
+  "homepage": "https://www.roundcube.net/",
+  "maintainer": "Debian Roundcube Maintainers <pkg-roundcube-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "f68820d1ffbf933d54a6dbde951ed6117ccba937c49aca5184d9635abee57082",
+  "raw_entry": "Package: roundcube\nVersion: 1.6.5+dfsg-1+deb12u6\nInstalled-Size: 9\nMaintainer: Debian Roundcube Maintainers <pkg-roundcube-maintainers@alioth-lists.debian.net>\nArchitecture: all\nDepends: roundcube-core (= 1.6.5+dfsg-1+deb12u6)\nPre-Depends: dpkg (>= 1.17.14)\nBreaks: roundcube-core (<< 1.1.1+dfsg.1-1)\nDescription: skinnable AJAX based webmail solution for IMAP servers - metapackage\nHomepage: https://www.roundcube.net/\nDescription-md5: d6553eaac17c025256cb902a265e252d\nTag: implemented-in::php, interface::web, mail::imap, protocol::http,\n protocol::imap, protocol::smtp, role::app-data, role::metapackage,\n role::program, web::application, works-with::mail\nSection: web\nPriority: optional\nFilename: pool/main/r/roundcube/roundcube_1.6.5+dfsg-1+deb12u6_all.deb\nSize: 1292\nMD5sum: daa8205a086285dcbec95d79190c63db\nSHA256: f68820d1ffbf933d54a6dbde951ed6117ccba937c49aca5184d9635abee57082"
+}

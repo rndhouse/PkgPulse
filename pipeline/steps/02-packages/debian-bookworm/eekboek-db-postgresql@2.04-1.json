@@ -1,0 +1,8 @@
+{
+  "package_id": "eekboek-db-postgresql@2.04-1",
+  "homepage": "https://www.eekboek.nl/",
+  "maintainer": "Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a3f3c4f92a6ac877756c31d0d8223616820658d6edd53f875e2055a7ad28f91e",
+  "raw_entry": "Package: eekboek-db-postgresql\nSource: eekboek\nVersion: 2.04-1\nInstalled-Size: 48\nMaintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: perl:any, eekboek (= 2.04-1), libdbd-pg-perl\nSuggests: postgresql\nDescription: PostgreSQL database driver for EekBoek\nHomepage: https://www.eekboek.nl/\nDescription-md5: 6a1f6e1f137d6e3c1e2262c7f438150f\nTag: culture::dutch, field::finance, implemented-in::perl,\n implemented-in::python, office::finance, protocol::db:psql,\n role::plugin, suite::TODO, works-with::db\nSection: perl\nPriority: optional\nFilename: pool/main/e/eekboek/eekboek-db-postgresql_2.04-1_all.deb\nSize: 32976\nMD5sum: 59157f4428f697a2903cb8eee9991dae\nSHA256: a3f3c4f92a6ac877756c31d0d8223616820658d6edd53f875e2055a7ad28f91e"
+}

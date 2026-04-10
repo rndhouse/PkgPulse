@@ -1,0 +1,8 @@
+{
+  "package_id": "libgphobos2-mipsel-cross@11.3.0-8cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "df335b854741049779774cdc9b794b57edbf28c627c4f1d46297377938e9d354",
+  "raw_entry": "Package: libgphobos2-mipsel-cross\nSource: gcc-11-cross-mipsen (5+c3)\nVersion: 11.3.0-8cross1\nInstalled-Size: 10182\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nReplaces: libgphobos68-mipsel-cross\nDepends: gcc-11-cross-base-mipsen (= 11.3.0-8cross1), libc6-mipsel-cross (>= 2.35), libgcc-s1-mipsel-cross\nBreaks: dub (<< 1.16.0-1~)\nDescription: Phobos D standard library (runtime library)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-11 (= 11.3.0-8)\nDescription-md5: 2086a0c7f5831c82fec492e812bdd6c1\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-11-cross-mipsen/libgphobos2-mipsel-cross_11.3.0-8cross1_all.deb\nSize: 1376260\nMD5sum: 7c2713f64aa8d22ab3aa400a58c1258f\nSHA256: df335b854741049779774cdc9b794b57edbf28c627c4f1d46297377938e9d354"
+}

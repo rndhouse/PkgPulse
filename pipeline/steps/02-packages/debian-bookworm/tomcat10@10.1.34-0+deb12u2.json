@@ -1,0 +1,8 @@
+{
+  "package_id": "tomcat10@10.1.34-0+deb12u2",
+  "homepage": "http://tomcat.apache.org",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "946d4b899079747d6560927994a69a078e39f64fa041a9bf5d141fee758d6b38",
+  "raw_entry": "Package: tomcat10\nVersion: 10.1.34-0+deb12u2\nInstalled-Size: 299\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: systemd (>= 238) | systemd-sysusers, systemd (>= 238) | systemd-tmpfiles, tomcat10-common (>= 10.1.34-0+deb12u2), ucf\nRecommends: libtcnative-1 (>= 1.2.18)\nSuggests: tomcat10-admin (>= 10.1.34-0+deb12u2), tomcat10-docs (>= 10.1.34-0+deb12u2), tomcat10-examples (>= 10.1.34-0+deb12u2), tomcat10-user (>= 10.1.34-0+deb12u2)\nDescription: Apache Tomcat 10 - Servlet and JSP engine\nHomepage: http://tomcat.apache.org\nDescription-md5: 5d0788e81ac7f887bdae1b324136d714\nSection: java\nPriority: optional\nFilename: pool/main/t/tomcat10/tomcat10_10.1.34-0+deb12u2_all.deb\nSize: 42348\nMD5sum: e0a4b15b65cb16d6f0d2d3d802c3a0e0\nSHA256: 946d4b899079747d6560927994a69a078e39f64fa041a9bf5d141fee758d6b38"
+}

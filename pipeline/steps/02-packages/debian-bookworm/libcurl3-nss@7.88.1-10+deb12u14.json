@@ -1,0 +1,8 @@
+{
+  "package_id": "libcurl3-nss@7.88.1-10+deb12u14",
+  "homepage": "https://curl.se/",
+  "maintainer": "Alessandro Ghedini <ghedo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e740361fdd9f32b010c379c6c1d8ff7b06cc3aac60569c5b36b3e86e0f00a561",
+  "raw_entry": "Package: libcurl3-nss\nSource: curl\nVersion: 7.88.1-10+deb12u14\nInstalled-Size: 852\nMaintainer: Alessandro Ghedini <ghedo@debian.org>\nArchitecture: amd64\nDepends: libbrotli1 (>= 0.6.0), libc6 (>= 2.34), libgssapi-krb5-2 (>= 1.17), libidn2-0 (>= 0.6), libldap-2.5-0 (>= 2.5.4), libnghttp2-14 (>= 1.50.0), libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.66), libpsl5 (>= 0.16.0), librtmp1 (>= 2.3), libssh2-1 (>= 1.7.0), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4), nss-plugin-pem\nRecommends: ca-certificates\nDescription: easy-to-use client-side URL transfer library (NSS flavour)\nMulti-Arch: same\nHomepage: https://curl.se/\nDescription-md5: 459d2b4fbb16cf9975276e1d24a7ffe8\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/curl/libcurl3-nss_7.88.1-10+deb12u14_amd64.deb\nSize: 395396\nMD5sum: 2aff1d735f09c81bbfd845e160966b4b\nSHA256: e740361fdd9f32b010c379c6c1d8ff7b06cc3aac60569c5b36b3e86e0f00a561"
+}

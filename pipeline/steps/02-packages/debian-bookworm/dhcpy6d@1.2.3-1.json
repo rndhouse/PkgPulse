@@ -1,0 +1,8 @@
+{
+  "package_id": "dhcpy6d@1.2.3-1",
+  "homepage": "https://dhcpy6d.de/",
+  "maintainer": "Axel Beckert <abe@debian.org>",
+  "original_maintainer": null,
+  "sha256": "37aa6c7073e84b147abe2b4abcb560530f141f9b57fca43dea3996baa00a0b97",
+  "raw_entry": "Package: dhcpy6d\nVersion: 1.2.3-1\nInstalled-Size: 457\nMaintainer: Axel Beckert <abe@debian.org>\nArchitecture: all\nDepends: adduser, python3-distro, python3-dnspython, sysvinit-utils (>= 3.05-4~), python3:any, ucf\nPre-Depends: dpkg (>= 1.16.5), init-system-helpers (>= 1.54~)\nSuggests: python3-mysqldb, python3-psycopg2\nDescription: MAC address aware DHCPv6 server written in Python\nHomepage: https://dhcpy6d.de/\nDescription-md5: 7d9e22e80d134efacee19ed0bb1d057d\nTag: implemented-in::python, interface::daemon, network::configuration,\n network::server, protocol::dhcp, protocol::ipv6, role::program,\n scope::utility, use::configuring\nSection: utils\nPriority: optional\nFilename: pool/main/d/dhcpy6d/dhcpy6d_1.2.3-1_all.deb\nSize: 80828\nMD5sum: 0f125d7ffd1c32fdcf62666b82b3e5fc\nSHA256: 37aa6c7073e84b147abe2b4abcb560530f141f9b57fca43dea3996baa00a0b97"
+}

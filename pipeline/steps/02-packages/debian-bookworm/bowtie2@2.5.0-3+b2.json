@@ -1,0 +1,8 @@
+{
+  "package_id": "bowtie2@2.5.0-3+b2",
+  "homepage": "https://bowtie-bio.sourceforge.net/bowtie2",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "912b735ff18880f34fce0059c5437fcc4f30f18f4c8b3ae9ecd17ed4a8f6c562",
+  "raw_entry": "Package: bowtie2\nSource: bowtie2 (2.5.0-3)\nVersion: 2.5.0-3+b2\nInstalled-Size: 5512\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: python3, libc6 (>= 2.34), libgcc-s1 (>= 3.4), libstdc++6 (>= 12), zlib1g (>= 1:1.2.6), perl:any\nSuggests: bowtie2-examples\nDescription: ultrafast memory-efficient short read aligner\nHomepage: https://bowtie-bio.sourceforge.net/bowtie2\nBuilt-Using: simde (= 0.7.4~rc2-2)\nDescription-md5: a4a641e19bb5b2750860b5cde2b844a2\nTag: biology::nucleic-acids, field::biology, field::biology:bioinformatics,\n implemented-in::c++, interface::commandline, role::program,\n use::comparing, works-with::biological-sequence\nSection: science\nPriority: optional\nFilename: pool/main/b/bowtie2/bowtie2_2.5.0-3+b2_amd64.deb\nSize: 1409228\nMD5sum: 638dfc09397c27dd2f719efa423b43e5\nSHA256: 912b735ff18880f34fce0059c5437fcc4f30f18f4c8b3ae9ecd17ed4a8f6c562"
+}

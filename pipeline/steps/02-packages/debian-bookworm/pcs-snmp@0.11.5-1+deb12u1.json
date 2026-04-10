@@ -1,0 +1,8 @@
+{
+  "package_id": "pcs-snmp@0.11.5-1+deb12u1",
+  "homepage": "https://github.com/ClusterLabs/pcs",
+  "maintainer": "Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "496cb68914199184c150fca09a18996e2e73044b8c9d267a5d30fd704e2a0973",
+  "raw_entry": "Package: pcs-snmp\nSource: pcs\nVersion: 0.11.5-1+deb12u1\nInstalled-Size: 87\nMaintainer: Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: pcs (<< 0.9.165-3)\nDepends: pcs, python3:any, python3-pyagentx, snmpd\nPre-Depends: init-system-helpers (>= 1.54~)\nBreaks: pcs (<< 0.9.165-3)\nDescription: Pacemaker Configuration System SNMP agent\nHomepage: https://github.com/ClusterLabs/pcs\nDescription-md5: 6fbceb85c0388ccbe279bece6a40961a\nSection: admin\nPriority: optional\nFilename: pool/main/p/pcs/pcs-snmp_0.11.5-1+deb12u1_all.deb\nSize: 30324\nMD5sum: 9b92f95e00f402c7bec5c0325616c3b6\nSHA256: 496cb68914199184c150fca09a18996e2e73044b8c9d267a5d30fd704e2a0973"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "openafs-dbserver@1.8.9-1+deb12u1",
+  "homepage": "http://www.openafs.org/",
+  "maintainer": "Benjamin Kaduk <kaduk@mit.edu>",
+  "original_maintainer": null,
+  "sha256": "57b35c31e4ff9243a1cfd0dda6e41e7bb20bbc2f4bb16a70de2340982cd4c251",
+  "raw_entry": "Package: openafs-dbserver\nSource: openafs\nVersion: 1.8.9-1+deb12u1\nInstalled-Size: 1982\nMaintainer: Benjamin Kaduk <kaduk@mit.edu>\nArchitecture: amd64\nDepends: libc6 (>= 2.36), libhcrypto5-heimdal (>= 1.4.0+git20110226), libroken19-heimdal (>= 1.7~git20150920), perl:any, openafs-fileserver\nRecommends: openafs-client\nSuggests: openafs-doc\nDescription: AFS distributed filesystem database server\nHomepage: http://www.openafs.org/\nDescription-md5: 900518e8d991aca7a295eb31861c8d53\nTag: admin::filesystem, implemented-in::c, interface::daemon,\n network::server, protocol::kerberos, role::program, works-with::db,\n works-with::file\nSection: net\nPriority: optional\nFilename: pool/main/o/openafs/openafs-dbserver_1.8.9-1+deb12u1_amd64.deb\nSize: 578944\nMD5sum: ae52ff52eebe0f1999dd9d568d5e44f2\nSHA256: 57b35c31e4ff9243a1cfd0dda6e41e7bb20bbc2f4bb16a70de2340982cd4c251"
+}

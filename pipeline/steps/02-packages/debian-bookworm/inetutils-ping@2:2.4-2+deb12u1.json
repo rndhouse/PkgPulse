@@ -1,0 +1,8 @@
+{
+  "package_id": "inetutils-ping@2:2.4-2+deb12u1",
+  "homepage": "https://www.gnu.org/software/inetutils/",
+  "maintainer": "Guillem Jover <guillem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1c01e971c98b7d05286cde3a7e2adb7a6feed2bccf56a4579876f553365ae989",
+  "raw_entry": "Package: inetutils-ping\nSource: inetutils\nVersion: 2:2.4-2+deb12u1\nInstalled-Size: 213\nMaintainer: Guillem Jover <guillem@debian.org>\nArchitecture: amd64\nProvides: ping\nDepends: libc6 (>= 2.34), netbase\nConflicts: ping\nDescription: ICMP echo tool\nHomepage: https://www.gnu.org/software/inetutils/\nDescription-md5: 6200ee972698b85f830ed80937e3d9da\nTag: admin::monitoring, implemented-in::c, interface::commandline,\n network::scanner, protocol::ip, protocol::ipv6, role::program,\n scope::utility, suite::gnu, use::monitor, use::scanning\nSection: net\nPriority: optional\nFilename: pool/main/i/inetutils/inetutils-ping_2.4-2+deb12u1_amd64.deb\nSize: 85956\nMD5sum: a7012ac2116100ec191ed56fe0690df5\nSHA256: 1c01e971c98b7d05286cde3a7e2adb7a6feed2bccf56a4579876f553365ae989"
+}

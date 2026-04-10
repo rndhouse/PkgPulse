@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-meta-dma@22.11.11-0+deb12u1",
+  "homepage": "https://www.dpdk.org",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "54d6d72fc719f9c69d6fdd1f1ee0c251c05eabb97388c446dbd2c4b6ed44f7e7",
+  "raw_entry": "Package: librte-meta-dma\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 21\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: librte-dma-cnxk23 (= 22.11.11-0+deb12u1), librte-dma-dpaa2-23 (= 22.11.11-0+deb12u1), librte-dma-dpaa23 (= 22.11.11-0+deb12u1), librte-dma-hisilicon23 (= 22.11.11-0+deb12u1), librte-dma-idxd23 (= 22.11.11-0+deb12u1), librte-dma-ioat23 (= 22.11.11-0+deb12u1), librte-dma-skeleton23 (= 22.11.11-0+deb12u1)\nDescription: Data Plane Development Kit (dma libraries)\nMulti-Arch: same\nHomepage: https://www.dpdk.org\nDescription-md5: 92ad5827f85e6310962e58f01a070c1f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-meta-dma_22.11.11-0+deb12u1_amd64.deb\nSize: 11672\nMD5sum: 1bfa4d0154db03ae683eff15c20a6e15\nSHA256: 54d6d72fc719f9c69d6fdd1f1ee0c251c05eabb97388c446dbd2c4b6ed44f7e7"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-table23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/api/rte__table_8h.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1870dc85288c9c129d6bc64c64b442ea56b98b85940ed62acf8c9b633850c914",
+  "raw_entry": "Package: librte-table23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 167\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), libpcap0.8 (>= 0.9.8), librte-acl23 (>= 22.11), librte-cryptodev23 (>= 18.05), librte-eal23 (>= 22.11), librte-ethdev23 (>= 17.11), librte-eventdev23 (>= 20.08), librte-hash23 (>= 22.11), librte-ip-frag23 (>= 18.11), librte-kvargs23 (>= 18.08), librte-lpm23 (>= 22.11), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 18.05), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-port23 (>= 19.11), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-sched23 (>= 18.05), librte-telemetry23 (>= 21.08), librte-timer23 (>= 19.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-table runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/api/rte__table_8h.html\nDescription-md5: fabf0f94a3ff5d1a7ebd4ffe86892aa9\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-table23_22.11.11-0+deb12u1_amd64.deb\nSize: 63980\nMD5sum: 5ce8ff0bf6a2ff09b81f6256060f4244\nSHA256: 1870dc85288c9c129d6bc64c64b442ea56b98b85940ed62acf8c9b633850c914"
+}

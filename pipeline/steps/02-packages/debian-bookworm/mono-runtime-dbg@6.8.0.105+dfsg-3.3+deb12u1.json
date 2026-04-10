@@ -1,0 +1,8 @@
+{
+  "package_id": "mono-runtime-dbg@6.8.0.105+dfsg-3.3+deb12u1",
+  "homepage": "http://www.mono-project.com/",
+  "maintainer": "Debian Mono Group <pkg-mono-group@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "84cf7f9bd77edcccb10373c9cf9d3881e8528e85fd21b23b7de0bfe1861e161f",
+  "raw_entry": "Package: mono-runtime-dbg\nSource: mono\nVersion: 6.8.0.105+dfsg-3.3+deb12u1\nInstalled-Size: 43178\nMaintainer: Debian Mono Group <pkg-mono-group@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: mono-jit-dbg (<< 2.4)\nDepends: mono-runtime-sgen (= 6.8.0.105+dfsg-3.3+deb12u1), mono-runtime-boehm (= 6.8.0.105+dfsg-3.3+deb12u1)\nRecommends: gdb\nConflicts: mono-jit-dbg (<< 2.4)\nDescription: Mono runtime, debugging symbols\nHomepage: http://www.mono-project.com/\nDescription-md5: 0f5b756bd9c313fa705058f5c7b6d0a6\nTag: role::debug-symbols\nSection: debug\nPriority: optional\nFilename: pool/main/m/mono/mono-runtime-dbg_6.8.0.105+dfsg-3.3+deb12u1_amd64.deb\nSize: 13541228\nMD5sum: 9842272545ff49ad9776027fc7d7c5d7\nSHA256: 84cf7f9bd77edcccb10373c9cf9d3881e8528e85fd21b23b7de0bfe1861e161f"
+}

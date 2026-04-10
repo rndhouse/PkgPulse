@@ -1,0 +1,8 @@
+{
+  "package_id": "wv@1.2.9-5",
+  "homepage": "http://www.abisource.com/projects/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "be237b7bd7d0d7868ce7c2e7d8840bccef6ebe0cb67e4c310f907978821ddc99",
+  "raw_entry": "Package: wv\nVersion: 1.2.9-5\nInstalled-Size: 741\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libglib2.0-0 (>= 2.12.0), libgsf-1-114 (>= 1.14.8), libwmf-0.2-7 (>= 0.2.12), libwmflite-0.2-7 (>= 0.2.12), libwv-1.2-4 (= 1.2.9-5)\nSuggests: texlive, ghostscript, elinks | links | lynx, imagemagick, gv | postscript-viewer\nDescription: Programs for accessing Microsoft Word documents\nHomepage: http://www.abisource.com/projects/\nDescription-md5: ac3b8e93e79aa7cf0a031ee32b6f2e35\nTag: role::program, role::shared-lib, scope::utility, use::converting,\n use::viewing, works-with-format::pdf, works-with-format::postscript,\n works-with-format::tex, works-with::db, works-with::dtp,\n works-with::spreadsheet, works-with::text\nSection: text\nPriority: optional\nFilename: pool/main/w/wv/wv_1.2.9-5_amd64.deb\nSize: 68556\nMD5sum: d34a17b3624209b8502ab328911c6153\nSHA256: be237b7bd7d0d7868ce7c2e7d8840bccef6ebe0cb67e4c310f907978821ddc99"
+}

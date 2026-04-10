@@ -1,0 +1,8 @@
+{
+  "package_id": "libmagics++-dev@4.13.0-1",
+  "homepage": "https://software.ecmwf.int/wiki/display/MAGP/Magics",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e87d097ce201989219cdbcee90cbbdd41ce0dba272e5aaf5273890080047e664",
+  "raw_entry": "Package: libmagics++-dev\nSource: magics++\nVersion: 4.13.0-1\nInstalled-Size: 577\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nDepends: libmagplus3v5 (= 4.13.0-1), python3, libmagics++-metview-dev, libterralib-dev, magics++, libodc-dev\nRecommends: pkg-config\nDescription: Development files for ECMWF  plotting software MAGICS++\nMulti-Arch: same\nHomepage: https://software.ecmwf.int/wiki/display/MAGP/Magics\nDescription-md5: baa5d623da7de3a3bfd720cd69bd1fcf\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/m/magics++/libmagics++-dev_4.13.0-1_amd64.deb\nSize: 109964\nMD5sum: 78f71716e9af8c418a79bf023ebfc377\nSHA256: e87d097ce201989219cdbcee90cbbdd41ce0dba272e5aaf5273890080047e664"
+}

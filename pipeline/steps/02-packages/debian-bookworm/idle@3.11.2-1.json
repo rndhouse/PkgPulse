@@ -1,0 +1,8 @@
+{
+  "package_id": "idle@3.11.2-1",
+  "homepage": "https://www.python.org/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4c8e4c651d096f2bd7844b7a7015b827b44e1e653ee50760cfb86ed22ba7c4b5",
+  "raw_entry": "Package: idle\nSource: python3-defaults\nVersion: 3.11.2-1\nInstalled-Size: 19\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: all\nReplaces: idle3 (<< 3.6.2-2)\nDepends: python3 (>= 3.11.2-1), python3-tk, idle-python3.11\nEnhances: python3\nBreaks: idle3 (<< 3.6.2-2)\nDescription: IDE for Python using Tkinter (default version)\nHomepage: https://www.python.org/\nDescription-md5: 19913fb9648ff335696b67afadaf3659\nTag: admin::user-management, devel::compiler, devel::ide, devel::lang:pascal,\n devel::lang:python, hardware::laptop, interface::commandline,\n interface::daemon, interface::graphical, interface::x11,\n network::server, protocol::irc, role::dummy, role::metapackage,\n role::program, scope::utility, uitoolkit::tk, use::chatting,\n use::editing, use::monitor, use::transmission,\n works-with::software:running, works-with::software:source,\n x11::application\nSection: python\nPriority: optional\nFilename: pool/main/p/python3-defaults/idle_3.11.2-1_all.deb\nSize: 2824\nMD5sum: 454f122ee60f0d4d683a4fee5ffe9145\nSHA256: 4c8e4c651d096f2bd7844b7a7015b827b44e1e653ee50760cfb86ed22ba7c4b5"
+}

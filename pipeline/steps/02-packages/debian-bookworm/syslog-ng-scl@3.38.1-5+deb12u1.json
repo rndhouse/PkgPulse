@@ -1,0 +1,8 @@
+{
+  "package_id": "syslog-ng-scl@3.38.1-5+deb12u1",
+  "homepage": "https://www.syslog-ng.com/",
+  "maintainer": "syslog-ng maintainers <syslog-ng-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "d94f7ed046cbefac711a070259f6b508e7d677317f8af847418ab8a9bb9cdade",
+  "raw_entry": "Package: syslog-ng-scl\nSource: syslog-ng\nVersion: 3.38.1-5+deb12u1\nInstalled-Size: 220\nMaintainer: syslog-ng maintainers <syslog-ng-maintainers@alioth-lists.debian.net>\nArchitecture: all\nReplaces: syslog-ng-core (<< 3.38.1~), syslog-ng-mod-extra (<< 3.38.1~), syslog-ng-mod-graphite (<< 3.38.1~), syslog-ng-mod-rdkafka (<< 3.38.1~), syslog-ng-mod-snmp (<< 3.38.1~)\nProvides: syslog-ng-mod-extra\nDepends: syslog-ng-core (>= 3.38.1-5+deb12u1), syslog-ng-core (<< 3.38.1-5+deb12u1.1~)\nBreaks: syslog-ng-core (<< 3.38.1~), syslog-ng-mod-extra (<< 3.38.1~), syslog-ng-mod-graphite (<< 3.38.1~), syslog-ng-mod-rdkafka (<< 3.38.1~), syslog-ng-mod-snmp (<< 3.38.1~)\nDescription: Enhanced system logging daemon (scl files)\nMulti-Arch: foreign\nHomepage: https://www.syslog-ng.com/\nDescription-md5: dd3a43803375db820bc1736ec1041b67\nSection: admin\nPriority: optional\nFilename: pool/main/s/syslog-ng/syslog-ng-scl_3.38.1-5+deb12u1_all.deb\nSize: 34068\nMD5sum: b997a05aed87fa8e60441c1b15be8e15\nSHA256: d94f7ed046cbefac711a070259f6b508e7d677317f8af847418ab8a9bb9cdade"
+}

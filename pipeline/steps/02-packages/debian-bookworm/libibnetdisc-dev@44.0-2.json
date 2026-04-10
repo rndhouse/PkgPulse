@@ -1,0 +1,8 @@
+{
+  "package_id": "libibnetdisc-dev@44.0-2",
+  "homepage": "https://github.com/linux-rdma/rdma-core",
+  "maintainer": "Benjamin Drung <bdrung@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "f5561686ecd2c80fe2fe5d6d15124442d7d33b5991bdf199143a6d9683ae9726",
+  "raw_entry": "Package: libibnetdisc-dev\nSource: rdma-core\nVersion: 44.0-2\nInstalled-Size: 168\nMaintainer: Benjamin Drung <bdrung@ubuntu.com>\nArchitecture: amd64\nReplaces: infiniband-diags (<< 2.0.0)\nDepends: libibnetdisc5 (= 44.0-2)\nBreaks: infiniband-diags (<< 2.0.0)\nDescription: InfiniBand diagnostics library headers\nMulti-Arch: same\nHomepage: https://github.com/linux-rdma/rdma-core\nDescription-md5: c98c5a53c35a3d2dca5b6f71d22f5782\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/r/rdma-core/libibnetdisc-dev_44.0-2_amd64.deb\nSize: 43552\nMD5sum: 374fb29f3aa19af10622a34ea2ecd62f\nSHA256: f5561686ecd2c80fe2fe5d6d15124442d7d33b5991bdf199143a6d9683ae9726"
+}

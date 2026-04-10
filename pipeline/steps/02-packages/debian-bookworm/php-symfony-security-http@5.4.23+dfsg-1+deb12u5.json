@@ -1,0 +1,8 @@
+{
+  "package_id": "php-symfony-security-http@5.4.23+dfsg-1+deb12u5",
+  "homepage": "https://symfony.com/doc/5.4/components/security.html",
+  "maintainer": "Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "41a41b067edeb951bad2d087e5254a5b5665ef8e1a75d0e598b74bea6552e643",
+  "raw_entry": "Package: php-symfony-security-http\nSource: symfony\nVersion: 5.4.23+dfsg-1+deb12u5\nInstalled-Size: 521\nMaintainer: Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>\nArchitecture: all\nDepends: php-common, php-symfony-deprecation-contracts, php-symfony-security-core, php-symfony-http-foundation, php-symfony-http-kernel, php-mbstring, php-symfony-property-access\nSuggests: php-symfony-security-csrf, php-symfony-routing\nBreaks: php-symfony-event-dispatcher (<< 4.3~~), php-symfony-security-bundle (<< 5.3~~), php-symfony-security-csrf (<< 4.4~~)\nDescription: infrastructure for authorization systems - HTTP integration\nHomepage: https://symfony.com/doc/5.4/components/security.html\nDescription-md5: da1542edfad89a40abb8cec26eae7f2b\nSection: php\nPriority: optional\nFilename: pool/main/s/symfony/php-symfony-security-http_5.4.23+dfsg-1+deb12u5_all.deb\nSize: 66792\nMD5sum: b37cd7500542370c559dc0cb431bcb8d\nSHA256: 41a41b067edeb951bad2d087e5254a5b5665ef8e1a75d0e598b74bea6552e643"
+}

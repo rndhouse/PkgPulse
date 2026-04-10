@@ -1,0 +1,8 @@
+{
+  "package_id": "gobjc-12-i686-linux-gnu@12.2.0-14cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "68a1cf584d15de23b359ece0e8c09a46588930f1f96e8eca64c8e62b6a4664e2",
+  "raw_entry": "Package: gobjc-12-i686-linux-gnu\nSource: gcc-12-cross (15)\nVersion: 12.2.0-14cross1\nInstalled-Size: 32817\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nProvides: objc-compiler-i686-linux-gnu\nDepends: gcc-12-i686-linux-gnu-base (= 12.2.0-14cross1), gcc-12-i686-linux-gnu (= 12.2.0-14cross1), libc6-dev-i386-cross (>= 2.23-1~), libc6 (>= 2.36), libgmp10 (>= 2:6.2.1+dfsg1), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4), libobjc-12-dev-i386-cross (>= 12)\nSuggests: gobjc-12-multilib-i686-linux-gnu, gcc-12-doc (>= 12)\nDescription: GNU Objective-C compiler\nMulti-Arch: foreign\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: ef51de6b57526dc4a161944678606486\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross/gobjc-12-i686-linux-gnu_12.2.0-14cross1_amd64.deb\nSize: 9482584\nMD5sum: 382a2eff36865395ad861cbed995af78\nSHA256: 68a1cf584d15de23b359ece0e8c09a46588930f1f96e8eca64c8e62b6a4664e2"
+}

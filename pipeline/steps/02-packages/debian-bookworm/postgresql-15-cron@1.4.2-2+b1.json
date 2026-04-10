@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-cron@1.4.2-2+b1",
+  "homepage": "https://github.com/citusdata/pg_cron",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "517a508b75775758a53d568aa2f0658fa9c5661cb9815e525f69b4dd0d13d59d",
+  "raw_entry": "Package: postgresql-15-cron\nSource: pg-cron (1.4.2-2)\nVersion: 1.4.2-2+b1\nInstalled-Size: 236\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nDepends: postgresql-15, postgresql-15-jit-llvm (>= 14), libc6 (>= 2.14), libpq5 (>= 9.0~)\nDescription: Run periodic jobs in PostgreSQL\nHomepage: https://github.com/citusdata/pg_cron\nDescription-md5: b733e29764720cd3b047e4ca93764fb2\nSection: database\nPriority: optional\nFilename: pool/main/p/pg-cron/postgresql-15-cron_1.4.2-2+b1_amd64.deb\nSize: 101860\nMD5sum: 0cf08f3e710dc53195d18c53d605a6f9\nSHA256: 517a508b75775758a53d568aa2f0658fa9c5661cb9815e525f69b4dd0d13d59d"
+}

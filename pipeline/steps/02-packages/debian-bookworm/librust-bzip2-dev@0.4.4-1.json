@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-bzip2-dev@0.4.4-1",
+  "homepage": "https://github.com/alexcrichton/bzip2-rs",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "e2f44f96dc844c82101d2883be4c4378680c8f2631a34d87aab6ec52948dd944",
+  "raw_entry": "Package: librust-bzip2-dev\nSource: rust-bzip2\nVersion: 0.4.4-1\nInstalled-Size: 113\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-bzip2+default-dev (= 0.4.4-1), librust-bzip2+static-dev (= 0.4.4-1), librust-bzip2-0+default-dev (= 0.4.4-1), librust-bzip2-0+static-dev (= 0.4.4-1), librust-bzip2-0-dev (= 0.4.4-1), librust-bzip2-0.4+default-dev (= 0.4.4-1), librust-bzip2-0.4+static-dev (= 0.4.4-1), librust-bzip2-0.4-dev (= 0.4.4-1), librust-bzip2-0.4.4+default-dev (= 0.4.4-1), librust-bzip2-0.4.4+static-dev (= 0.4.4-1), librust-bzip2-0.4.4-dev (= 0.4.4-1)\nDepends: librust-bzip2-sys-0.1+default-dev (>= 0.1.11-~~), librust-bzip2-sys-0.1+static-dev (>= 0.1.11-~~), librust-libc-0.2+default-dev\nDescription: Bindings to libbzip2 (compression & decompression) - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/alexcrichton/bzip2-rs\nDescription-md5: 82274c965943e975cc02327bbcedda9d\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-bzip2/librust-bzip2-dev_0.4.4-1_amd64.deb\nSize: 34328\nMD5sum: 09ee008a4ef77114c9a54b5661541d1a\nSHA256: e2f44f96dc844c82101d2883be4c4378680c8f2631a34d87aab6ec52948dd944"
+}

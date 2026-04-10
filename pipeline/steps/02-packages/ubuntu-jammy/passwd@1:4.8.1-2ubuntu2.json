@@ -1,0 +1,8 @@
+{
+  "package_id": "passwd@1:4.8.1-2ubuntu2",
+  "homepage": "https://github.com/shadow-maint/shadow",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>",
+  "sha256": "f01db9b073c3fbbab986247184cb8f6f5480424b4a7d0f096e200953a54ca3d1",
+  "raw_entry": "Package: passwd\nArchitecture: amd64\nVersion: 1:4.8.1-2ubuntu2\nMulti-Arch: foreign\nPriority: required\nSection: admin\nSource: shadow\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2321\nDepends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), libsemanage2 (>= 2.0.3), libpam-modules\nRecommends: sensible-utils\nFilename: pool/main/s/shadow/passwd_4.8.1-2ubuntu2_amd64.deb\nSize: 766558\nMD5sum: 6a6dd4e0e4bb4dc0f1efaae8832e5af6\nSHA1: eefe5ad91111245fdd08c0de530caf5790df8215\nSHA256: f01db9b073c3fbbab986247184cb8f6f5480424b4a7d0f096e200953a54ca3d1\nSHA512: 5fe7ee5625b7ae3a9f32a77762a0d0f529a3efea3aeb61e551ffadfdf0a4f8ce86a395fc7d8f7b4b643f3c7cdfa669cada22acc2de576c8493c19411607342bf\nHomepage: https://github.com/shadow-maint/shadow\nDescription: change and administer password and group data\nTask: minimal, server-minimal\nDescription-md5: 5bbd70e421ed3367a8299e53bd7afed4"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libcephfs-dev@17.1.0-0ubuntu3",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "sha256": "535097ad43563d79515d5552343b6a463292ce6a3af8ff00aa63649be132fe4d",
+  "raw_entry": "Package: libcephfs-dev\nArchitecture: amd64\nVersion: 17.1.0-0ubuntu3\nPriority: optional\nSection: libdevel\nSource: ceph\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 194\nDepends: libcephfs2 (= 17.1.0-0ubuntu3)\nConflicts: libceph-dev, libceph1-dev, libcephfs2-dev\nReplaces: libceph-dev, libceph1-dev, libcephfs2-dev\nFilename: pool/main/c/ceph/libcephfs-dev_17.1.0-0ubuntu3_amd64.deb\nSize: 31196\nMD5sum: ae129b9aac8bb17ed07533a05b9b5e80\nSHA1: 88e88253843292a591c09b5e24982811df64ebf4\nSHA256: 535097ad43563d79515d5552343b6a463292ce6a3af8ff00aa63649be132fe4d\nSHA512: 0f393a6b09d474b9b53bfbc80b48b8e2cce73349daff03dbbeb6dae5aa9c231a7f77bcdf0232a30b81d90eec81c43a6aed7fb0eade71909b82a2ed5929b26c83\nHomepage: http://ceph.com/\nDescription: Ceph distributed file system client library (development files)\nDescription-md5: 199cb94b0f0e5b28605c8e915275ab44"
+}

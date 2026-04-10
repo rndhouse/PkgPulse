@@ -1,0 +1,8 @@
+{
+  "package_id": "libosdgpu3.5.0@3.5.0-2",
+  "homepage": "http://graphics.pixar.com/opensubdiv/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "18bedc2e89f15f7428442402201776ab4f432a9abffe00e77a2b68f62431f3b3",
+  "raw_entry": "Package: libosdgpu3.5.0\nSource: opensubdiv\nVersion: 3.5.0-2\nInstalled-Size: 833\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nReplaces: libosdgpu3.4.0 (<< 3.4.3-2)\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libosdcpu3.5.0 (>= 3.5.0), libstdc++6 (>= 5.2)\nBreaks: libosdgpu3.4.0 (<< 3.4.3-2)\nDescription: high performance subdivision surface (subdiv) library - GPU runtime\nMulti-Arch: same\nHomepage: http://graphics.pixar.com/opensubdiv/\nDescription-md5: 5540105c543d600614d04a8e68f84479\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/opensubdiv/libosdgpu3.5.0_3.5.0-2_amd64.deb\nSize: 134992\nMD5sum: 9f01063d042d835a29945579b920b307\nSHA256: 18bedc2e89f15f7428442402201776ab4f432a9abffe00e77a2b68f62431f3b3"
+}

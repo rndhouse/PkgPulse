@@ -1,0 +1,8 @@
+{
+  "package_id": "libdap-dev@3.20.11-1",
+  "homepage": "https://www.opendap.org/",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2e7406b6c10cb5bca0c00a19ffbc49ccf2758de4ad44865ceb0bc86d5802901d",
+  "raw_entry": "Package: libdap-dev\nSource: libdap\nVersion: 3.20.11-1\nInstalled-Size: 6340\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nReplaces: libdap-bin (<< 3.20.7-6~)\nDepends: libdap27 (= 3.20.11-1), libdapserver7v5 (= 3.20.11-1), libdapclient6v5 (= 3.20.11-1), libxml2-dev, libcurl4-gnutls-dev | libcurl-dev, uuid-dev, pkg-config, libtirpc-dev\nBreaks: libdap-bin (<< 3.20.7-6~)\nDescription: Development files (headers and static libraries) for libdap\nHomepage: https://www.opendap.org/\nDescription-md5: 444c53dd9056a47893cd494802a1e752\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libd/libdap/libdap-dev_3.20.11-1_amd64.deb\nSize: 951820\nMD5sum: 48443b66fe25fdb8344d57037a6ba567\nSHA256: 2e7406b6c10cb5bca0c00a19ffbc49ccf2758de4ad44865ceb0bc86d5802901d"
+}

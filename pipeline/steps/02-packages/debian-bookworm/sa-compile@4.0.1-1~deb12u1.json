@@ -1,0 +1,8 @@
+{
+  "package_id": "sa-compile@4.0.1-1~deb12u1",
+  "homepage": "https://www.spamassassin.org/",
+  "maintainer": "Noah Meyerhans <noahm@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e92aa7afdc0026ac3d9cc61d351cb6ef4aade038f415697daff2fc77c0bf2e01",
+  "raw_entry": "Package: sa-compile\nSource: spamassassin\nVersion: 4.0.1-1~deb12u1\nInstalled-Size: 68\nMaintainer: Noah Meyerhans <noahm@debian.org>\nArchitecture: all\nDepends: spamassassin (= 4.0.1-1~deb12u1), re2c, gcc, libc6-dev, make\nEnhances: spamassassin\nDescription: Tools for compiling SpamAssassin rules into C\nMulti-Arch: foreign\nHomepage: https://www.spamassassin.org/\nDescription-md5: 4b3f9d42fcff1aff87d28f86f9496c4e\nSection: mail\nPriority: optional\nFilename: pool/main/s/spamassassin/sa-compile_4.0.1-1~deb12u1_all.deb\nSize: 32652\nMD5sum: 50f72a328ece3a9ec4409748b29ec472\nSHA256: e92aa7afdc0026ac3d9cc61d351cb6ef4aade038f415697daff2fc77c0bf2e01"
+}

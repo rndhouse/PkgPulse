@@ -1,0 +1,8 @@
+{
+  "package_id": "llvm-14-dev@1:14.0.6-12",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6c71241d22d0c0d7515f3dee3f5f2cad5566e35dca8796d55937375b6fcc27f6",
+  "raw_entry": "Package: llvm-14-dev\nSource: llvm-toolchain-14\nVersion: 1:14.0.6-12\nInstalled-Size: 271679\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.2.5), libgcc-s1 (>= 3.0), libllvm14 (= 1:14.0.6-12), libstdc++6 (>= 4.1.1), libffi-dev, llvm-14 (= 1:14.0.6-12), libtinfo-dev, llvm-14-tools (= 1:14.0.6-12), libclang-cpp14 (= 1:14.0.6-12), libz3-dev, libxml2-dev\nDescription: Modular compiler and toolchain technologies, libraries and headers\nHomepage: https://www.llvm.org/\nDescription-md5: 29f654aa391c01f742a2023c872d7a49\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-14/llvm-14-dev_14.0.6-12_amd64.deb\nSize: 33880032\nMD5sum: e4961b4ec7bbd12e54cddd0d87f9970a\nSHA256: 6c71241d22d0c0d7515f3dee3f5f2cad5566e35dca8796d55937375b6fcc27f6"
+}

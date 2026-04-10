@@ -1,0 +1,8 @@
+{
+  "package_id": "libpq-dev@15.15-0+deb12u1",
+  "homepage": "http://www.postgresql.org/",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9d3009c8e8fa42f8dbfa4d2fb6a780f32a08c28586e2207a03b315568635a7db",
+  "raw_entry": "Package: libpq-dev\nSource: postgresql-15\nVersion: 15.15-0+deb12u1\nInstalled-Size: 584\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nDepends: libpq5 (= 15.15-0+deb12u1), libssl-dev\nSuggests: postgresql-doc-15\nDescription: header files for libpq5 (PostgreSQL library)\nHomepage: http://www.postgresql.org/\nDescription-md5: 7f4362b106aae6b219ccc880faa1f04c\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/postgresql-15/libpq-dev_15.15-0+deb12u1_amd64.deb\nSize: 148512\nMD5sum: 957bd48c1a034c0a0ff8214ba3caebf6\nSHA256: 9d3009c8e8fa42f8dbfa4d2fb6a780f32a08c28586e2207a03b315568635a7db"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "mate-power-manager@1.26.0-2+deb12u1",
+  "homepage": "http://www.mate-desktop.org/",
+  "maintainer": "Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "59fd005b421b340065f4c06317bc2ea22a903352ce9d7c86b0e2f11907857c1e",
+  "raw_entry": "Package: mate-power-manager\nVersion: 1.26.0-2+deb12u1\nInstalled-Size: 460\nMaintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>\nArchitecture: amd64\nDepends: default-dbus-session-bus | dbus-session-bus, mate-notification-daemon | notification-daemon, mate-power-manager-common (= 1.26.0-2+deb12u1), policykit-1, systemd | elogind | consolekit, upower, libc6 (>= 2.34), libcairo2 (>= 1.10.0), libcanberra-gtk3-0 (>= 0.25), libcanberra0 (>= 0.2), libdbus-1-3 (>= 1.9.14), libdbus-glib-1-2 (>= 0.88), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.39.4), libgtk-3-0 (>= 3.21.4), libmate-panel-applet-4-1 (>= 1.18), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libsecret-1-0 (>= 0.11), libupower-glib3 (>= 0.99.8), libx11-6, libxext6, libxrandr2 (>= 2:1.2.99.2)\nSuggests: mate-polkit\nDescription: power management tool for the MATE desktop\nHomepage: http://www.mate-desktop.org/\nDescription-md5: f246ba641ea3cccc901d1bef08b0b160\nTag: uitoolkit::gtk\nSection: x11\nPriority: optional\nFilename: pool/main/m/mate-power-manager/mate-power-manager_1.26.0-2+deb12u1_amd64.deb\nSize: 122708\nMD5sum: 1f01b725dde9ca9171a9d89edf5d31ca\nSHA256: 59fd005b421b340065f4c06317bc2ea22a903352ce9d7c86b0e2f11907857c1e"
+}

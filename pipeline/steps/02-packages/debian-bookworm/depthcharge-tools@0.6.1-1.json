@@ -1,0 +1,8 @@
+{
+  "package_id": "depthcharge-tools@0.6.1-1",
+  "homepage": "https://github.com/alpernebbi/depthcharge-tools",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "36faf46bc0d7d335a557fc4ba88e03b404cfb23f63090204b0f9f8bc0bbf81c8",
+  "raw_entry": "Package: depthcharge-tools\nVersion: 0.6.1-1\nInstalled-Size: 400\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nDepends: python3-pkg-resources, python3:any (>= 3.7~), linux-base, u-boot-tools, device-tree-compiler, vboot-utils, vboot-kernel-utils, cgpt, lz4, xz-utils\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: zstd, bzip2, lzop\nDescription: Tools for ChromeOS firmware/bootloader integration\nHomepage: https://github.com/alpernebbi/depthcharge-tools\nDescription-md5: 70c62673d5679827323d1e25f5a49a7e\nSection: admin\nPriority: optional\nFilename: pool/main/d/depthcharge-tools/depthcharge-tools_0.6.1-1_all.deb\nSize: 83696\nMD5sum: 0fbed01e20c2b97ce601234f7d870539\nSHA256: 36faf46bc0d7d335a557fc4ba88e03b404cfb23f63090204b0f9f8bc0bbf81c8"
+}

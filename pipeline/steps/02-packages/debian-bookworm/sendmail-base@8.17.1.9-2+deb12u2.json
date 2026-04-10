@@ -1,0 +1,8 @@
+{
+  "package_id": "sendmail-base@8.17.1.9-2+deb12u2",
+  "homepage": "http://www.sendmail.org",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "27bbfdffb0ed0f6c51b28b1c0e85bf7eaf13ea7e610eb0ede9ea0c012ed31239",
+  "raw_entry": "Package: sendmail-base\nSource: sendmail\nVersion: 8.17.1.9-2+deb12u2\nInstalled-Size: 842\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: m4, make, adduser, netbase, lockfile-progs, perl:any\nRecommends: postfix-mta-sts-resolver\nSuggests: sendmail-doc, ca-certificates, logcheck, logrotate, resolvconf\nDescription: powerful, efficient, and scalable Mail Transport Agent (arch independent files)\nHomepage: http://www.sendmail.org\nDescription-md5: 1a36418cb6016085148007182cf41ed0\nTag: interface::daemon, mail::smtp, mail::transport-agent, protocol::ipv6,\n protocol::smtp, role::app-data, role::program, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/s/sendmail/sendmail-base_8.17.1.9-2+deb12u2_all.deb\nSize: 338292\nMD5sum: 21e976c5761ba74da9dcfb4bcbdea113\nSHA256: 27bbfdffb0ed0f6c51b28b1c0e85bf7eaf13ea7e610eb0ede9ea0c012ed31239"
+}

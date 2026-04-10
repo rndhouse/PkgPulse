@@ -1,0 +1,8 @@
+{
+  "package_id": "liballegro4.4@2:4.4.3.1-3",
+  "homepage": "http://www.liballeg.org",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "734ceefeb81880a6c609217d1a37ddd6c9691941eac598f9d32ab0083dd52d34",
+  "raw_entry": "Package: liballegro4.4\nSource: allegro4.4\nVersion: 2:4.4.3.1-3\nInstalled-Size: 1182\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: liballegro4.4-plugin-alsa (<= 2:4.4.2-4)\nDepends: libasound2 (>= 1.0.16), libc6 (>= 2.33), libx11-6, libxcursor1 (>> 1.1.2), libxext6, libxpm4, libxxf86dga1, libxxf86vm1\nBreaks: liballegro4.4-plugin-alsa (<= 2:4.4.2-4)\nDescription: portable library for cross-platform game and multimedia development\nMulti-Arch: same\nHomepage: http://www.liballeg.org\nDescription-md5: 0b55a0d3ce990915ca710be119686ac7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/a/allegro4.4/liballegro4.4_4.4.3.1-3_amd64.deb\nSize: 435668\nMD5sum: 6b73c57b3b5d04341072a496b84bdb5e\nSHA256: 734ceefeb81880a6c609217d1a37ddd6c9691941eac598f9d32ab0083dd52d34"
+}

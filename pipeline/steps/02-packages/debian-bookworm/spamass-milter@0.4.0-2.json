@@ -1,0 +1,8 @@
+{
+  "package_id": "spamass-milter@0.4.0-2",
+  "homepage": "https://savannah.nongnu.org/projects/spamass-milt/",
+  "maintainer": "Don Armstrong <don@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8007a61f32f9882a8c203855bf9e580ae33d5b30163ec196af4c0c42f0e9336b",
+  "raw_entry": "Package: spamass-milter\nVersion: 0.4.0-2\nInstalled-Size: 124\nMaintainer: Don Armstrong <don@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libmilter1.0.1, libstdc++6 (>= 5.2), spamc, adduser\nRecommends: spamassassin, sendmail | postfix\nDescription: milter for filtering mail through spamassassin\nHomepage: https://savannah.nongnu.org/projects/spamass-milt/\nDescription-md5: 34fb2325cec6e9fda50bb6cddec02542\nTag: implemented-in::c++, interface::daemon, mail::filters, protocol::smtp,\n role::program, use::scanning, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/s/spamass-milter/spamass-milter_0.4.0-2_amd64.deb\nSize: 50724\nMD5sum: dd0b712467bf31955e3f111e8ed8b99b\nSHA256: 8007a61f32f9882a8c203855bf9e580ae33d5b30163ec196af4c0c42f0e9336b"
+}

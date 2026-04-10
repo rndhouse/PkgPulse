@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-mysql-fdw@2.8.0-4",
+  "homepage": "https://github.com/EnterpriseDB/mysql_fdw",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "beedf9ed2af768ffd9d8c52dc303cf21ee5ff8db1d7cd31d6877081791359968",
+  "raw_entry": "Package: postgresql-15-mysql-fdw\nSource: postgresql-mysql-fdw\nVersion: 2.8.0-4\nInstalled-Size: 272\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nDepends: default-libmysqlclient-dev | libmysqlclient-dev, postgresql-15, libc6 (>= 2.34)\nDescription: Postgres 15 Foreign Data Wrapper for MySQL\nHomepage: https://github.com/EnterpriseDB/mysql_fdw\nDescription-md5: 5ddd3c440c463e262dc6dce4313d46e8\nSection: database\nPriority: optional\nFilename: pool/main/p/postgresql-mysql-fdw/postgresql-15-mysql-fdw_2.8.0-4_amd64.deb\nSize: 132968\nMD5sum: 7acf9a056a6786d8ac58e1e13f7fcd36\nSHA256: beedf9ed2af768ffd9d8c52dc303cf21ee5ff8db1d7cd31d6877081791359968"
+}

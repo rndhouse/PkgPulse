@@ -1,0 +1,8 @@
+{
+  "package_id": "libapache2-mod-log-sql@1.100-16.3+b1",
+  "homepage": "http://www.outoforder.cc/projects/apache/mod_log_sql/",
+  "maintainer": "Thomas Goirand <zigo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e7c9a33762eab5e98f77f408b50dfb7e0e87a313c9a56b9229c3a5e66c6be39b",
+  "raw_entry": "Package: libapache2-mod-log-sql\nSource: libapache-mod-log-sql (1.100-16.3)\nVersion: 1.100-16.3+b1\nInstalled-Size: 209\nMaintainer: Thomas Goirand <zigo@debian.org>\nArchitecture: amd64\nDepends: apache2-api-20120211, apache2-bin (>= 2.4.16), libc6 (>= 2.4)\nRecommends: perl\nDescription: Use SQL to store/write your Apache queries logs - Base\nHomepage: http://www.outoforder.cc/projects/apache/mod_log_sql/\nDescription-md5: 0abfd07fc9a75cb22efda6bc762330ea\nTag: admin::logging, role::shared-lib, suite::apache\nSection: httpd\nPriority: optional\nFilename: pool/main/liba/libapache-mod-log-sql/libapache2-mod-log-sql_1.100-16.3+b1_amd64.deb\nSize: 60444\nMD5sum: 8b3ee34bd2ea4abcb11eff20168fd04e\nSHA256: e7c9a33762eab5e98f77f408b50dfb7e0e87a313c9a56b9229c3a5e66c6be39b"
+}

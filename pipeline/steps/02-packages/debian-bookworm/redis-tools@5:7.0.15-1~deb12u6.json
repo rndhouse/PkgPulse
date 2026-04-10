@@ -1,0 +1,8 @@
+{
+  "package_id": "redis-tools@5:7.0.15-1~deb12u6",
+  "homepage": "https://redis.io/",
+  "maintainer": "Chris Lamb <lamby@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c03ed20468a8fd755f50896c7f57a5d1c8df95c404aa92c91b237574ad599b1f",
+  "raw_entry": "Package: redis-tools\nSource: redis\nVersion: 5:7.0.15-1~deb12u6\nInstalled-Size: 5837\nMaintainer: Chris Lamb <lamby@debian.org>\nArchitecture: amd64\nReplaces: redis-server (<< 2:2.6.16-1)\nDepends: adduser, libatomic1 (>= 4.8), libc6 (>= 2.34), libjemalloc2 (>= 3.5.0), liblzf1 (>= 1.5), libssl3 (>= 3.0.0), libsystemd0\nSuggests: ruby-redis\nBreaks: redis-server (<< 2:2.6.16-1)\nDescription: Persistent key-value database with network interface (client)\nHomepage: https://redis.io/\nDescription-md5: 73e12355ae0942ddf9ddc6d068f95d50\nSection: database\nPriority: optional\nFilename: pool/main/r/redis/redis-tools_7.0.15-1~deb12u6_amd64.deb\nSize: 991092\nMD5sum: 88f6e2440195b7bdcd5c2e31053de8d1\nSHA256: c03ed20468a8fd755f50896c7f57a5d1c8df95c404aa92c91b237574ad599b1f"
+}

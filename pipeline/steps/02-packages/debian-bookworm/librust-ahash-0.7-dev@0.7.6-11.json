@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-ahash-0.7-dev@0.7.6-11",
+  "homepage": "https://github.com/tkaitchuck/ahash",
+  "maintainer": "Jonas Smedegaard <dr@jones.dk>",
+  "original_maintainer": null,
+  "sha256": "2cca9d0cb19fb614c2627b487aceb4214db3ad683fcb1c28dfcea3de5619e379",
+  "raw_entry": "Package: librust-ahash-0.7-dev\nSource: rust-ahash-0.7\nVersion: 0.7.6-11\nInstalled-Size: 2047\nMaintainer: Jonas Smedegaard <dr@jones.dk>\nArchitecture: all\nReplaces: librust-ahash-dev (<< 0.8)\nProvides: librust-ahash-0.7+compile-time-rng-dev (= 0.7.6-11), librust-ahash-0.7+default-dev (= 0.7.6-11), librust-ahash-0.7+std-dev (= 0.7.6-11), librust-ahash-0.7.6-dev (= 0.7.6-11)\nDepends: librust-const-random-0.1+default-dev (>= 0.1.8), librust-getrandom-0.2+default-dev (>= 0.2.3), librust-once-cell-1+alloc-dev (>= 1.8), librust-version-check-0.9+default-dev\nBreaks: librust-ahash-dev (<< 0.8)\nDescription: non-cryptographic hash function - Rust source code\nMulti-Arch: foreign\nHomepage: https://github.com/tkaitchuck/ahash\nDescription-md5: 320121ba7698b3f790d3f0b55086887d\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-ahash-0.7/librust-ahash-0.7-dev_0.7.6-11_all.deb\nSize: 476712\nMD5sum: 0d353a5b1cbcca4168d87ea649bae122\nSHA256: 2cca9d0cb19fb614c2627b487aceb4214db3ad683fcb1c28dfcea3de5619e379"
+}

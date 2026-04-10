@@ -1,0 +1,8 @@
+{
+  "package_id": "mariadb-plugin-rocksdb@1:10.11.14-0+deb12u2",
+  "homepage": "https://mariadb.org/",
+  "maintainer": "Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8bede4465ffc5dc2f24b76ad038640ae739590bf17beeadc3f000e4753923f17",
+  "raw_entry": "Package: mariadb-plugin-rocksdb\nSource: mariadb\nVersion: 1:10.11.14-0+deb12u2\nInstalled-Size: 15271\nMaintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: mariadb-rocksdb-engine-10.2, mariadb-rocksdb-engine-10.3\nDepends: mariadb-server (= 1:10.11.14-0+deb12u2), python3:any, rocksdb-tools, libc6 (>= 2.34), libgcc-s1 (>= 3.4), liblz4-1 (>= 0.0~r130), libsnappy1v5 (>= 1.1.9), libstdc++6 (>= 12), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.2.0)\nRecommends: python3-mysqldb\nBreaks: mariadb-rocksdb-engine-10.2, mariadb-rocksdb-engine-10.3\nDescription: RocksDB storage engine for MariaDB\nHomepage: https://mariadb.org/\nDescription-md5: 62060ced380e290f5317ab8409c6fd1a\nSection: database\nPriority: optional\nFilename: pool/main/m/mariadb/mariadb-plugin-rocksdb_10.11.14-0+deb12u2_amd64.deb\nSize: 4376092\nMD5sum: 1264eda3aba603af48549ec4b0f31ca9\nSHA256: 8bede4465ffc5dc2f24b76ad038640ae739590bf17beeadc3f000e4753923f17"
+}

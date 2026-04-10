@@ -1,0 +1,8 @@
+{
+  "package_id": "systemd-oomd@252.39-1~deb12u1",
+  "homepage": "https://www.freedesktop.org/wiki/Software/systemd",
+  "maintainer": "Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "68f43c2d4ca1a490e2988b83d30f04a9c2983628d5b7c237e22b55c05c0713cf",
+  "raw_entry": "Package: systemd-oomd\nSource: systemd\nVersion: 252.39-1~deb12u1\nInstalled-Size: 186\nMaintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: systemd (<< 250.2-2~)\nDepends: libc6 (>= 2.34), libsystemd-shared (= 252.39-1~deb12u1), systemd | systemd-standalone-sysusers | systemd-sysusers\nBreaks: systemd (<< 250.2-2~)\nDescription: userspace out-of-memory (OOM) killer\nHomepage: https://www.freedesktop.org/wiki/Software/systemd\nDescription-md5: 2250389a2113f869d77c032878886a16\nSection: admin\nPriority: optional\nFilename: pool/main/s/systemd/systemd-oomd_252.39-1~deb12u1_amd64.deb\nSize: 68584\nMD5sum: b107f8f0720495e733f2af919d5a60de\nSHA256: 68f43c2d4ca1a490e2988b83d30f04a9c2983628d5b7c237e22b55c05c0713cf"
+}

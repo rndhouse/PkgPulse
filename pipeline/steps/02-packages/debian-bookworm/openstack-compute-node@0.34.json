@@ -1,0 +1,8 @@
+{
+  "package_id": "openstack-compute-node@0.34",
+  "homepage": "https://salsa.debian.org/openstack-team/debian/openstack-meta-packages",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "16b4c55399484410bbc148e4b36a878451a2eea367da4543a7e3be41bf93721e",
+  "raw_entry": "Package: openstack-compute-node\nSource: openstack-meta-packages\nVersion: 0.34\nInstalled-Size: 8\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: ceilometer-agent-compute, neutron-plugin-openvswitch-agent, nova-compute, nova-compute-kvm | nova-compute-qemu, novnc, ntp, openstack-pkg-tools\nPre-Depends: default-mysql-client | mysql-client\nDescription: Metapackage to install an Openstack compute node\nHomepage: https://salsa.debian.org/openstack-team/debian/openstack-meta-packages\nDescription-md5: e13e75b9bea0a7232cbf8a05dce4b201\nSection: net\nPriority: optional\nFilename: pool/main/o/openstack-meta-packages/openstack-compute-node_0.34_all.deb\nSize: 2632\nMD5sum: c284cc322db763ebdd426741837ac77e\nSHA256: 16b4c55399484410bbc148e4b36a878451a2eea367da4543a7e3be41bf93721e"
+}

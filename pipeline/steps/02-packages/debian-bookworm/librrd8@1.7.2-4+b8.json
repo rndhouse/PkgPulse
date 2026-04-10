@@ -1,0 +1,8 @@
+{
+  "package_id": "librrd8@1.7.2-4+b8",
+  "homepage": "https://oss.oetiker.ch/rrdtool/",
+  "maintainer": "Debian RRDtool Team <team+rrdtool@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "78e7ebbe67a5ea68ad43b77bd94928b4e43c3357c2d820cbd4fb1e89d71ec067",
+  "raw_entry": "Package: librrd8\nSource: rrdtool (1.7.2-4)\nVersion: 1.7.2-4+b8\nInstalled-Size: 482\nMaintainer: Debian RRDtool Team <team+rrdtool@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libdbi1 (>= 0.8.4), libglib2.0-0 (>= 2.28.0), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libpng16-16 (>= 1.6.2-1), libxml2 (>= 2.7.4)\nRecommends: fonts-dejavu-core | ttf-bitstream-vera\nDescription: time-series data storage and display system (runtime library)\nMulti-Arch: same\nHomepage: https://oss.oetiker.ch/rrdtool/\nDescription-md5: d5b7c32e4795a0b81d59077ab31ec1fb\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/r/rrdtool/librrd8_1.7.2-4+b8_amd64.deb\nSize: 242228\nMD5sum: d81339ea6f35b3fa8e20e6d64d71f00e\nSHA256: 78e7ebbe67a5ea68ad43b77bd94928b4e43c3357c2d820cbd4fb1e89d71ec067"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "sg3-utils-udev@1.46-1build1",
+  "homepage": "http://sg.danny.cz/sg/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Ritesh Raj Sarraf <rrs@debian.org>",
+  "sha256": "895cf70ae8bf24221682f6a4dddfd429791d6be76023751774a284b47e602f60",
+  "raw_entry": "Package: sg3-utils-udev\nArchitecture: all\nVersion: 1.46-1build1\nPriority: optional\nSection: admin\nSource: sg3-utils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Ritesh Raj Sarraf <rrs@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 34\nDepends: sg3-utils, initramfs-tools-core, initramfs-tools | linux-initramfs-tool\nFilename: pool/main/s/sg3-utils/sg3-utils-udev_1.46-1build1_all.deb\nSize: 5908\nMD5sum: c60ec92210390a6a54b03d8ef94b480b\nSHA1: 810b6985add27f993f93c1b6d5f9c9ab69b3423d\nSHA256: 895cf70ae8bf24221682f6a4dddfd429791d6be76023751774a284b47e602f60\nSHA512: 4a4c6d4c91354b7292ecc31b642d7e69a8106c85ab227b797aa540313d750064b61eccc106c6dda74222ec6df79f768c89e6e0ce0293b0c5508384b2c8e5a091\nHomepage: http://sg.danny.cz/sg/\nDescription: utilities for devices using the SCSI command set (udev rules)\nTask: server-minimal, cloud-image, server, ubuntu-server-raspi\nDescription-md5: 87416537455a5a02df1c54118389c5ae"
+}

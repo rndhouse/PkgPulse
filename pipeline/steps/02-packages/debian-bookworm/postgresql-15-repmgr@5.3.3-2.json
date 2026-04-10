@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-repmgr@5.3.3-2",
+  "homepage": "https://www.repmgr.org/",
+  "maintainer": "Marco Nenciarini <mnencia@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e74b41a5efc77a34d713a51541d7764cd060edb46e64278f17c30a60877ab3b8",
+  "raw_entry": "Package: postgresql-15-repmgr\nSource: repmgr\nVersion: 5.3.3-2\nInstalled-Size: 1006\nMaintainer: Marco Nenciarini <mnencia@debian.org>\nArchitecture: amd64\nDepends: postgresql-15, repmgr-common (>= 5.3.3-2), libc6 (>= 2.34), libpq5 (>= 9.3~)\nSuggests: rsync\nDescription: replication manager for PostgreSQL 15\nHomepage: https://www.repmgr.org/\nDescription-md5: b5f1b32e086005d2c04219671faced47\nSection: database\nPriority: optional\nFilename: pool/main/r/repmgr/postgresql-15-repmgr_5.3.3-2_amd64.deb\nSize: 247220\nMD5sum: 0a5ace88c8f43488d7569802118d2884\nSHA256: e74b41a5efc77a34d713a51541d7764cd060edb46e64278f17c30a60877ab3b8"
+}

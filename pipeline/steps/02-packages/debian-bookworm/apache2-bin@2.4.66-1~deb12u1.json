@@ -1,0 +1,8 @@
+{
+  "package_id": "apache2-bin@2.4.66-1~deb12u1",
+  "homepage": "https://httpd.apache.org/",
+  "maintainer": "Debian Apache Maintainers <debian-apache@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4b7a77f9e848f8074318e82654f6524d91177c2c7f5a97f178c6c512c4e82108",
+  "raw_entry": "Package: apache2-bin\nSource: apache2\nVersion: 2.4.66-1~deb12u1\nInstalled-Size: 5144\nMaintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>\nArchitecture: amd64\nProvides: apache2-api-20120211, apache2-api-20120211-openssl1.1\nDepends: perl:any, libapr1 (>= 1.7.0), libaprutil1 (>= 1.6.0), libaprutil1-dbd-sqlite3 | libaprutil1-dbd-mysql | libaprutil1-dbd-odbc | libaprutil1-dbd-pgsql | libaprutil1-dbd-freetds, libaprutil1-ldap, libbrotli1 (>= 0.6.0), libc6 (>= 2.36), libcrypt1 (>= 1:4.1.0), libcurl4 (>= 7.28.0), libjansson4 (>= 2.14), libldap-2.5-0 (>= 2.5.4), liblua5.3-0, libnghttp2-14 (>= 1.50.0), libpcre2-8-0 (>= 10.22), libssl3 (>= 3.0.0), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)\nSuggests: apache2-doc, apache2-suexec-pristine | apache2-suexec-custom, www-browser\nDescription: Apache HTTP Server (modules and other binary files)\nHomepage: https://httpd.apache.org/\nDescription-md5: 37901ca6bbb9305b61d0920ecc08204f\nTag: implemented-in::c, interface::daemon, network::server, network::service,\n protocol::http, protocol::ipv6, role::program, suite::apache,\n web::server, works-with-format::html, works-with::text\nSection: httpd\nPriority: optional\nFilename: pool/main/a/apache2/apache2-bin_2.4.66-1~deb12u1_amd64.deb\nSize: 1400456\nMD5sum: a787d7b98cf35632fe8b77e8b29878a4\nSHA256: 4b7a77f9e848f8074318e82654f6524d91177c2c7f5a97f178c6c512c4e82108"
+}

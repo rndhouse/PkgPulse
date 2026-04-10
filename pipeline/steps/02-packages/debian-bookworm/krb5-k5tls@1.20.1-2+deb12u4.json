@@ -1,0 +1,8 @@
+{
+  "package_id": "krb5-k5tls@1.20.1-2+deb12u4",
+  "homepage": "https://web.mit.edu/kerberos/",
+  "maintainer": "Sam Hartman <hartmans@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4a211380267ff401a9901a3f623812543816449c97764ab824037f99fedd0949",
+  "raw_entry": "Package: krb5-k5tls\nSource: krb5\nVersion: 1.20.1-2+deb12u4\nInstalled-Size: 100\nMaintainer: Sam Hartman <hartmans@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.17), libkrb5-3 (>= 1.13~alpha1+dfsg~), libkrb5support0 (>= 1.15~beta1), libssl3 (>= 3.0.0)\nDescription: TLS plugin for MIT Kerberos\nMulti-Arch: same\nHomepage: https://web.mit.edu/kerberos/\nDescription-md5: 5699670af87b8b1548415421a790b2b8\nSection: net\nPriority: optional\nFilename: pool/main/k/krb5/krb5-k5tls_1.20.1-2+deb12u4_amd64.deb\nSize: 19572\nMD5sum: daa0317f1f1fc60377ab82904bba1168\nSHA256: 4a211380267ff401a9901a3f623812543816449c97764ab824037f99fedd0949"
+}

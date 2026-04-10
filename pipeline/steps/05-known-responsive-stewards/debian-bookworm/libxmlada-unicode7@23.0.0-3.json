@@ -1,0 +1,28 @@
+{
+  "package_id": "libxmlada-unicode7@23.0.0-3",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/AdaCore/xmlada",
+  "normalized_github_url": "https://github.com/AdaCore/xmlada",
+  "canonical_repo_url": "https://github.com/AdaCore/xmlada",
+  "canonical_repo_slug": "AdaCore/xmlada",
+  "requested_owner": "adacore",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_responsive_steward_registry"
+  ],
+  "known_responsive_steward": {
+    "responsive_steward_slug": "adacore",
+    "display_name": "AdaCore",
+    "kind": "corporation",
+    "primary_github_owner": "adacore",
+    "matched_github_owner": "adacore",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "adacore.com"
+    ],
+    "assumptions_applied": [
+      "known_responsive_steward_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

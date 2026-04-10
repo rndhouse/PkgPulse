@@ -1,0 +1,8 @@
+{
+  "package_id": "openvswitch-common@3.1.0-2+deb12u1",
+  "homepage": "http://openvswitch.org/",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "834c1ae20e36e843f44dd524b8a942f134cbc45cc9702012949bce42f6b41ddc",
+  "raw_entry": "Package: openvswitch-common\nSource: openvswitch\nVersion: 3.1.0-2+deb12u1\nInstalled-Size: 12850\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: amd64\nReplaces: openvswitch-switch (<< 2.13.0~git20200212.15ae9db33-0ubuntu2~)\nDepends: openssl, python3:any, libbpf1 (>= 1:0.7.0), libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), libnuma1 (>= 2.0.11), libssl3 (>= 3.0.0), libunbound8 (>= 1.8.0), libxdp1 (>= 1.2.9~)\nSuggests: ethtool, openvswitch-doc\nBreaks: openvswitch-switch (<< 2.13.0~git20200212.15ae9db33-0ubuntu2~)\nDescription: Open vSwitch common components\nHomepage: http://openvswitch.org/\nDescription-md5: 592fb336c66a49b36ec2d6b8873eb66a\nSection: net\nPriority: optional\nFilename: pool/main/o/openvswitch/openvswitch-common_3.1.0-2+deb12u1_amd64.deb\nSize: 1913756\nMD5sum: 582bdb2c3b67ff2fb6d9c0149d887d35\nSHA256: 834c1ae20e36e843f44dd524b8a942f134cbc45cc9702012949bce42f6b41ddc"
+}

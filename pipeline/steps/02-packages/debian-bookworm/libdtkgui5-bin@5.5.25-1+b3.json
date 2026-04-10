@@ -1,0 +1,8 @@
+{
+  "package_id": "libdtkgui5-bin@5.5.25-1+b3",
+  "homepage": "https://github.com/linuxdeepin/dtkgui",
+  "maintainer": "Debian Deepin Packaging Team <pkg-deepin-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1eada2b8ed8ad631e7bf62e4028bbc5e0d57d439466656ce3bc5813fbac6e969",
+  "raw_entry": "Package: libdtkgui5-bin\nSource: dtkgui (5.5.25-1)\nVersion: 5.5.25-1+b3\nInstalled-Size: 130\nMaintainer: Debian Deepin Packaging Team <pkg-deepin-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libdtkgui5 (= 5.5.25-1+b3), libc6 (>= 2.34), libdtkcore5 (>= 5.5.33~), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5widgets5 (>= 5.0.2), libstdc++6 (>= 6), libx11-6\nDescription: Deepin Tool Kit Gui utilities\nHomepage: https://github.com/linuxdeepin/dtkgui\nDescription-md5: a9c2a98611715ca681805702745340fd\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/d/dtkgui/libdtkgui5-bin_5.5.25-1+b3_amd64.deb\nSize: 30332\nMD5sum: b8b3fe9fcc3d3d52727f4592c8e17305\nSHA256: 1eada2b8ed8ad631e7bf62e4028bbc5e0d57d439466656ce3bc5813fbac6e969"
+}

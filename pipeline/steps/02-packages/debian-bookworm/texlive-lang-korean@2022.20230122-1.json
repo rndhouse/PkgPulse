@@ -1,0 +1,8 @@
+{
+  "package_id": "texlive-lang-korean@2022.20230122-1",
+  "homepage": "http://www.tug.org/texlive/",
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "65a86c0c1f41c5c1a668935510c3d617845668d5f6060dead257f9fd5a6e80df",
+  "raw_entry": "Package: texlive-lang-korean\nSource: texlive-lang\nVersion: 2022.20230122-1\nInstalled-Size: 59271\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: all\nProvides: ko.tex\nDepends: tex-common (>= 6.13), fonts-baekmuk, fonts-unfonts-core, fonts-unfonts-extra, texlive-base (>= 2022.20220405), texlive-binaries (>= 2022.20220321), texlive-lang-cjk (>= 2022.20220405)\nConflicts: ko.tex-bin\nBreaks: texlive-base (<< 2022.20220405)\nDescription: TeX Live: Korean\nMulti-Arch: foreign\nHomepage: http://www.tug.org/texlive/\nDescription-md5: 3b87e0b8e9a3ba3154a9315365a9e873\nSection: tex\nPriority: optional\nFilename: pool/main/t/texlive-lang/texlive-lang-korean_2022.20230122-1_all.deb\nSize: 44472168\nMD5sum: 561265dbbd1832980c99a4b32bf8a459\nSHA256: 65a86c0c1f41c5c1a668935510c3d617845668d5f6060dead257f9fd5a6e80df"
+}

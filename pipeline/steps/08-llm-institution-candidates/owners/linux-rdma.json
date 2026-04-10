@@ -1,0 +1,61 @@
+{
+  "requested_owner": "linux-rdma",
+  "package_count": 40,
+  "canonical_repo_count": 5,
+  "sample_repo_slugs": [
+    "linux-rdma/ibsim",
+    "linux-rdma/opensm",
+    "linux-rdma/perftest",
+    "linux-rdma/qperf",
+    "linux-rdma/rdma-core"
+  ],
+  "sample_package_ids": [
+    "ibacm@44.0-2",
+    "ibsim-utils@0.10-2",
+    "ibverbs-providers@39.0-1",
+    "ibverbs-providers@44.0-2",
+    "ibverbs-utils@44.0-2",
+    "infiniband-diags@44.0-2",
+    "libibmad-dev@39.0-1",
+    "libibmad-dev@44.0-2",
+    "libibmad5@39.0-1",
+    "libibmad5@44.0-2",
+    "libibnetdisc-dev@39.0-1",
+    "libibnetdisc-dev@44.0-2",
+    "libibnetdisc5@39.0-1",
+    "libibnetdisc5@44.0-2",
+    "libibumad-dev@39.0-1",
+    "libibumad-dev@44.0-2",
+    "libibumad3@39.0-1",
+    "libibumad3@44.0-2",
+    "libibverbs-dev@39.0-1",
+    "libibverbs-dev@44.0-2"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-prompt.txt",
+  "registry_path": "pipeline/institutions.json",
+  "result_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-result.json",
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "likely_institutional_owner": false,
+      "confidence": "medium",
+      "recommended_registry_action": "no_registry_change",
+      "institution_name": "linux-rdma",
+      "institution_kind": "unknown",
+      "suggested_institution_slug": "",
+      "suggested_primary_github_owner": "linux-rdma",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_institution_slug": "",
+      "rationale": "`linux-rdma` is a collaborative technical project namespace, but the evidence does not show a distinct institution behind it."
+    }
+  }
+}

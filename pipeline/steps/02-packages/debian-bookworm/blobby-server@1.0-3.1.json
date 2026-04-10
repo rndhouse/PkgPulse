@@ -1,0 +1,8 @@
+{
+  "package_id": "blobby-server@1.0-3.1",
+  "homepage": "http://sourceforge.net/projects/blobby/",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b099b7c942202dc2b087d3b5ca8b691aa8c267561b9608c8947067d3aff3f4d4",
+  "raw_entry": "Package: blobby-server\nSource: blobby\nVersion: 1.0-3.1\nInstalled-Size: 529\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), liblua5.2-0 (>= 5.2.4), libphysfs1 (>= 3.0.2), libsdl2-2.0-0 (>= 2.0.12), libstdc++6 (>= 11), libtinyxml2.6.2v5 (>= 2.6.2), blobby-data (>= 1.0-3.1)\nDescription: Volleyball game with blobs (server)\nHomepage: http://sourceforge.net/projects/blobby/\nDescription-md5: 26efc2ab12235c2fb7b5ad72f33fed0e\nTag: implemented-in::c++, interface::daemon, interface::graphical,\n interface::x11, network::server, role::program, uitoolkit::sdl,\n use::gameplaying, x11::application\nSection: games\nPriority: optional\nFilename: pool/main/b/blobby/blobby-server_1.0-3.1_amd64.deb\nSize: 160332\nMD5sum: 6747dc0e413d6081cad03c3f24917af0\nSHA256: b099b7c942202dc2b087d3b5ca8b691aa8c267561b9608c8947067d3aff3f4d4"
+}

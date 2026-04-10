@@ -1,0 +1,8 @@
+{
+  "package_id": "aptitude@0.8.13-5",
+  "homepage": "https://wiki.debian.org/Aptitude",
+  "maintainer": "Aptitude Development Team <aptitude-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2e60dc4f739128ccd75a8a49a344a0e22f3c71592ca0225c91d466a712224b10",
+  "raw_entry": "Package: aptitude\nVersion: 0.8.13-5\nInstalled-Size: 4268\nMaintainer: Aptitude Development Team <aptitude-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: aptitude-common (= 0.8.13-5), libapt-pkg6.0 (>= 1.9.0), libboost-iostreams1.74.0 (>= 1.74.0), libc6 (>= 2.33), libcwidget4 (>= 0.5.18-1), libgcc-s1 (>= 3.0), libncursesw6 (>= 6.1+20180210), libsigc++-2.0-0v5 (>= 2.8.0), libsqlite3-0 (>= 3.6.5), libstdc++6 (>= 11), libtinfo6 (>= 6.1+20180210), libxapian30 (>= 1.4.19~)\nRecommends: libdpkg-perl, sensible-utils\nSuggests: apt-xapian-index, aptitude-doc-en | aptitude-doc, debtags, tasksel\nDescription: terminal-based package manager\nMulti-Arch: foreign\nHomepage: https://wiki.debian.org/Aptitude\nDescription-md5: 6077c8b6794c43d6b34dfc9169fe4ee5\nTag: admin::configuring, admin::package-management, implemented-in::c++,\n interface::commandline, interface::text-mode, role::program,\n scope::application, suite::debian, uitoolkit::ncurses, use::browsing,\n use::configuring, use::downloading, use::searching,\n works-with::software:package\nSection: admin\nPriority: optional\nFilename: pool/main/a/aptitude/aptitude_0.8.13-5_amd64.deb\nSize: 1369052\nMD5sum: 82d9eb5463765ad51919d59a614321c3\nSHA256: 2e60dc4f739128ccd75a8a49a344a0e22f3c71592ca0225c91d466a712224b10"
+}

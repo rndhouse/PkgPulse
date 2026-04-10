@@ -1,0 +1,8 @@
+{
+  "package_id": "manila-common@1:15.1.0-2",
+  "homepage": "https://github.com/openstack/manila",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6c1031e84d8489f16f97d5ab74341558521a882bdf9dcbe46cd51a0f1e983308",
+  "raw_entry": "Package: manila-common\nSource: manila\nVersion: 1:15.1.0-2\nInstalled-Size: 373\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, dbconfig-common, python3-manila (= 1:15.1.0-2), debconf (>= 0.5) | debconf-2.0, python3:any\nDescription: OpenStack shared file system as a service - common files\nHomepage: https://github.com/openstack/manila\nDescription-md5: 0e77db467cebc7f7f047bc3559b071e8\nTag: admin::virtualization, implemented-in::python, role::app-data,\n suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/m/manila/manila-common_15.1.0-2_all.deb\nSize: 61608\nMD5sum: 6cec68ec8872227ac831c5833e9abaea\nSHA256: 6c1031e84d8489f16f97d5ab74341558521a882bdf9dcbe46cd51a0f1e983308"
+}

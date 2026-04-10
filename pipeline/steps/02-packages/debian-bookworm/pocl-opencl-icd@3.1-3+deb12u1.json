@@ -1,0 +1,8 @@
+{
+  "package_id": "pocl-opencl-icd@3.1-3+deb12u1",
+  "homepage": "http://portablecl.org",
+  "maintainer": "Debian OpenCL Maintainers <pkg-opencl-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8a781d26aa5ee3131d58e29b76d6e894fab676b44f6048162be7f6e24e157a98",
+  "raw_entry": "Package: pocl-opencl-icd\nSource: pocl\nVersion: 3.1-3+deb12u1\nInstalled-Size: 44\nMaintainer: Debian OpenCL Maintainers <pkg-opencl-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: opencl-icd, opencl-icd-1.1-1, opencl-icd-1.2-1\nDepends: libpocl2 (= 3.1-3+deb12u1)\nDescription: pocl ICD\nMulti-Arch: same\nHomepage: http://portablecl.org\nDescription-md5: 4258670334653aa715a62c48695316e8\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/pocl/pocl-opencl-icd_3.1-3+deb12u1_amd64.deb\nSize: 23880\nMD5sum: 910b614e30cb4ecf1792b85e693cf3fc\nSHA256: 8a781d26aa5ee3131d58e29b76d6e894fab676b44f6048162be7f6e24e157a98"
+}

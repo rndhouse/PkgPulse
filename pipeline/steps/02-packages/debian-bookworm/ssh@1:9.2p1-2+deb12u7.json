@@ -1,0 +1,8 @@
+{
+  "package_id": "ssh@1:9.2p1-2+deb12u7",
+  "homepage": "https://www.openssh.com/",
+  "maintainer": "Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1c0e381d59d0520fcd4ab7d654ed4c7bb89e91590fb26aeab5267ebcd84e8972",
+  "raw_entry": "Package: ssh\nSource: openssh\nVersion: 1:9.2p1-2+deb12u7\nInstalled-Size: 183\nMaintainer: Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>\nArchitecture: all\nDepends: openssh-client (>= 1:9.2p1-2+deb12u7), openssh-server (>= 1:9.2p1-2+deb12u7)\nDescription: secure shell client and server (metapackage)\nMulti-Arch: foreign\nHomepage: https://www.openssh.com/\nDescription-md5: b00e309365895c14a10af55945efb136\nTag: interface::shell, network::client, network::server, protocol::ip,\n protocol::ipv6, protocol::ssh, role::dummy, role::metapackage,\n role::program, scope::utility, security::cryptography, use::login\nSection: net\nPriority: optional\nFilename: pool/main/o/openssh/ssh_9.2p1-2+deb12u7_all.deb\nSize: 174580\nMD5sum: b3eb52e0c199f72b6679e484e0539771\nSHA256: 1c0e381d59d0520fcd4ab7d654ed4c7bb89e91590fb26aeab5267ebcd84e8972"
+}

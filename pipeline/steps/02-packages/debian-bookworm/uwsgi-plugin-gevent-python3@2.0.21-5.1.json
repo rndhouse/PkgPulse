@@ -1,0 +1,8 @@
+{
+  "package_id": "uwsgi-plugin-gevent-python3@2.0.21-5.1",
+  "homepage": "http://projects.unbit.it/uwsgi/",
+  "maintainer": "uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2b92ed5d67613aa49dbb87cb7e0e801d830d92a0bfec050c2f6c4dbe6725dca4",
+  "raw_entry": "Package: uwsgi-plugin-gevent-python3\nSource: uwsgi\nVersion: 2.0.21-5.1\nInstalled-Size: 68\nMaintainer: uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: python3-gevent, uwsgi-plugin-greenlet-python3 (= 2.0.21-5.1), uwsgi-plugin-python3 (= 2.0.21-5.1), libc6 (>= 2.34)\nDescription: gevent plugin for uWSGI (Python 3)\nHomepage: http://projects.unbit.it/uwsgi/\nDescription-md5: 25fe2e43e9d914bb79b68dd32242078a\nSection: httpd\nPriority: optional\nFilename: pool/main/u/uwsgi/uwsgi-plugin-gevent-python3_2.0.21-5.1_amd64.deb\nSize: 28260\nMD5sum: cdaaf6afb9aeba7999bb96d838be474e\nSHA256: 2b92ed5d67613aa49dbb87cb7e0e801d830d92a0bfec050c2f6c4dbe6725dca4"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libprotobuf-dev@3.21.12-3",
+  "homepage": "https://github.com/google/protobuf/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "bf0781e953328be40e377cb4fca877e3cd54931629fba75e82fe602e742ee3b9",
+  "raw_entry": "Package: libprotobuf-dev\nSource: protobuf\nVersion: 3.21.12-3\nInstalled-Size: 11770\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nProvides: protobuf-api-32-0\nDepends: zlib1g-dev, libprotobuf32 (= 3.21.12-3), libprotobuf-lite32 (= 3.21.12-3)\nBreaks: protobuf-compiler (>> 3.21.12-3), protobuf-compiler (<< 3.21.12-3)\nDescription: protocol buffers C++ library (development files) and proto files\nMulti-Arch: same\nHomepage: https://github.com/google/protobuf/\nDescription-md5: 549e168dd516caf2a98fd49561c8ca60\nTag: devel::lang:c++, devel::library, implemented-in::c++, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/protobuf/libprotobuf-dev_3.21.12-3_amd64.deb\nSize: 1283076\nMD5sum: dcfaca0134b7112fa43bb6cc137bbd64\nSHA256: bf0781e953328be40e377cb4fca877e3cd54931629fba75e82fe602e742ee3b9"
+}

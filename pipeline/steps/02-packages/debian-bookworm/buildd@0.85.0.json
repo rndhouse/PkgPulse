@@ -1,0 +1,8 @@
+{
+  "package_id": "buildd@0.85.0",
+  "homepage": null,
+  "maintainer": "sbuild maintainers <sbuild@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d436f80a12f3c724842b5754a51b37f9ffe6b23a20ac468b575eee3e32b10216",
+  "raw_entry": "Package: buildd\nSource: sbuild\nVersion: 0.85.0\nInstalled-Size: 288\nMaintainer: sbuild maintainers <sbuild@packages.debian.org>\nArchitecture: all\nReplaces: sbuild, ubuntu-dev-tools (<= 0.83)\nDepends: adduser, cron, default-mta | mail-transport-agent, devscripts, dupload, libsbuild-perl, libyaml-tiny-perl, lsb-base (>= 3.0-6), sbuild (<< 0.85.0.1~), sbuild (>= 0.85.0), schroot, perl:any\nRecommends: sudo\nSuggests: wanna-build\nBreaks: ubuntu-dev-tools (<= 0.83)\nDescription: Daemon for automatically building Debian binary packages from Debian sources\nDescription-md5: 8cc8847a1a7d3580faaf822122f7dcd9\nTag: devel::buildtools, devel::debian, implemented-in::perl,\n interface::commandline, interface::daemon, role::program,\n scope::utility, works-with::software:source\nSection: devel\nPriority: optional\nFilename: pool/main/s/sbuild/buildd_0.85.0_all.deb\nSize: 71384\nMD5sum: 9d9e9a84c27b89408706675a2e1b0456\nSHA256: d436f80a12f3c724842b5754a51b37f9ffe6b23a20ac468b575eee3e32b10216"
+}

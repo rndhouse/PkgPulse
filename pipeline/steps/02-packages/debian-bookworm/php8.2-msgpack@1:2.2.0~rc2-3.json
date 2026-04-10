@@ -1,0 +1,8 @@
+{
+  "package_id": "php8.2-msgpack@1:2.2.0~rc2-3",
+  "homepage": "http://pecl.php.net/package/msgpack",
+  "maintainer": "Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "567b2404448c8fba448c6a22da159c7d299befea7d45485a7e6461a72d5cf935",
+  "raw_entry": "Package: php8.2-msgpack\nSource: php-msgpack\nVersion: 1:2.2.0~rc2-3\nInstalled-Size: 104\nMaintainer: Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>\nArchitecture: amd64\nReplaces: php-msgpack (<< 1:2.2.0~rc2-3~)\nProvides: php-msgpack\nDepends: php8.2-common, phpapi-20220829, libc6 (>= 2.14)\nPre-Depends: php-common (>= 2:69~)\nBreaks: php-msgpack (<< 1:2.2.0~rc2-3~)\nDescription: PHP extension for interfacing with MessagePack\nHomepage: http://pecl.php.net/package/msgpack\nDescription-md5: 16b5d9a1e0edd6877260e0935e49be18\nSection: php\nPriority: optional\nFilename: pool/main/p/php-msgpack/php8.2-msgpack_2.2.0~rc2-3_amd64.deb\nSize: 28980\nMD5sum: 6dbeee1ea5610035962e644cbeb9cafc\nSHA256: 567b2404448c8fba448c6a22da159c7d299befea7d45485a7e6461a72d5cf935"
+}

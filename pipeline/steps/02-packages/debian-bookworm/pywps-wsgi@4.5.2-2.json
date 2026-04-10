@@ -1,0 +1,8 @@
+{
+  "package_id": "pywps-wsgi@4.5.2-2",
+  "homepage": "https://pywps.org",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6719dadbdcc9963a70c0a2457b0a0b8403688d6c21743d66d1aeda82a68ec4e0",
+  "raw_entry": "Package: pywps-wsgi\nSource: pywps\nVersion: 4.5.2-2\nInstalled-Size: 32\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: all\nReplaces: pywps (<< 4.0.0-2~)\nDepends: libapache2-mod-wsgi-py3 | httpd-wsgi\nRecommends: apache2 (>= 2.4.6-4~) | httpd\nBreaks: pywps (<< 4.0.0-2~)\nDescription: Implementation of OGC's Web Processing Service - WSGI example\nHomepage: https://pywps.org\nDescription-md5: d224b84a7b92be3d05c0266dba419874\nTag: implemented-in::python, role::program, web::cgi\nSection: web\nPriority: optional\nFilename: pool/main/p/pywps/pywps-wsgi_4.5.2-2_all.deb\nSize: 7948\nMD5sum: 98395b34f309e389a5acdea0c0d5146c\nSHA256: 6719dadbdcc9963a70c0a2457b0a0b8403688d6c21743d66d1aeda82a68ec4e0"
+}

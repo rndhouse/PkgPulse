@@ -1,0 +1,8 @@
+{
+  "package_id": "dmsetup@2:1.02.185-2",
+  "homepage": "https://sourceware.org/lvm2/",
+  "maintainer": "Debian LVM Team <team+lvm@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c73fc490b93c83550ed272de69ec96c5da30d4456b889f9e93c7fd8e53860b85",
+  "raw_entry": "Package: dmsetup\nSource: lvm2 (2.03.16-2)\nVersion: 2:1.02.185-2\nInstalled-Size: 246\nMaintainer: Debian LVM Team <team+lvm@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libdevmapper1.02.1 (>= 2:1.02.181)\nDescription: Linux Kernel Device Mapper userspace library\nMulti-Arch: foreign\nHomepage: https://sourceware.org/lvm2/\nDescription-md5: 53b782cbc29445e9c389c933898e1153\nTag: admin::filesystem, implemented-in::c, interface::commandline,\n role::program, scope::utility, use::configuring\nSection: admin\nPriority: optional\nFilename: pool/main/l/lvm2/dmsetup_1.02.185-2_amd64.deb\nSize: 82040\nMD5sum: 0cf37f6e610cbe0bfeff16477cab5abb\nSHA256: c73fc490b93c83550ed272de69ec96c5da30d4456b889f9e93c7fd8e53860b85"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-cxx-gen-dev@0.7.87-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "daed7fa8e94f21531af0d02a9d222a176f00af3c46a41b594db21d8cbcefde8f",
+  "raw_entry": "Package: librust-cxx-gen-dev\nSource: rust-cxx-gen\nVersion: 0.7.87-1\nInstalled-Size: 382\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-cxx-gen+default-dev (= 0.7.87-1), librust-cxx-gen-0+default-dev (= 0.7.87-1), librust-cxx-gen-0-dev (= 0.7.87-1), librust-cxx-gen-0.7+default-dev (= 0.7.87-1), librust-cxx-gen-0.7-dev (= 0.7.87-1), librust-cxx-gen-0.7.87+default-dev (= 0.7.87-1), librust-cxx-gen-0.7.87-dev (= 0.7.87-1)\nDepends: librust-codespan-reporting-0.11+default-dev, librust-proc-macro2-1+span-locations-dev (>= 1.0.39-~~), librust-quote-1-dev, librust-syn-1+clone-impls-dev (>= 1.0.95-~~), librust-syn-1+full-dev (>= 1.0.95-~~), librust-syn-1+parsing-dev (>= 1.0.95-~~), librust-syn-1+printing-dev (>= 1.0.95-~~)\nDescription: C++ code generator for integrating `cxx` crate into higher level tools - Rust source code\nMulti-Arch: same\nDescription-md5: dffccf987029ac876aaa27bb269cf0ca\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-cxx-gen/librust-cxx-gen-dev_0.7.87-1_amd64.deb\nSize: 61636\nMD5sum: 2f4c4ffc2b1f9e367d7aea21d146dfcf\nSHA256: daed7fa8e94f21531af0d02a9d222a176f00af3c46a41b594db21d8cbcefde8f"
+}

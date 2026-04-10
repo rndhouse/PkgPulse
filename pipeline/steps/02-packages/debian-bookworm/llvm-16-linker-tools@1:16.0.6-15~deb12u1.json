@@ -1,0 +1,8 @@
+{
+  "package_id": "llvm-16-linker-tools@1:16.0.6-15~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1d6473a0dd1bb35441d50324866992f041b61236ad741a9ca0e907c357af860c",
+  "raw_entry": "Package: llvm-16-linker-tools\nSource: llvm-toolchain-16\nVersion: 1:16.0.6-15~deb12u1\nInstalled-Size: 4246\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libllvm16, libstdc++6 (>= 11)\nDescription: Modular compiler and toolchain technologies - Plugins\nHomepage: https://www.llvm.org/\nDescription-md5: 34d6480db2d150315f7bca6065772d03\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-16/llvm-16-linker-tools_16.0.6-15~deb12u1_amd64.deb\nSize: 1235240\nMD5sum: 24d1059aa23e1d834de703378e8794b3\nSHA256: 1d6473a0dd1bb35441d50324866992f041b61236ad741a9ca0e907c357af860c"
+}

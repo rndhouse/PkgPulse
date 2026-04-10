@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-pil.imagetk@9.4.0-1.1+deb12u1",
+  "homepage": "http://python-pillow.github.io/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ae9499562186cb49237d49ca30f7a47573322ec4bc0b6d53159de7ceb4da9c82",
+  "raw_entry": "Package: python3-pil.imagetk\nSource: pillow\nVersion: 9.4.0-1.1+deb12u1\nInstalled-Size: 102\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: python3-imaging-tk (<< 1.1.7+2.0.0-1.1)\nDepends: python3-pil (= 9.4.0-1.1+deb12u1), python3-tk (>= 3.4.1-2), python3 (<< 3.12), python3 (>= 3.11~), python3:any, libc6 (>= 2.34)\nSuggests: python-pil-doc\nBreaks: python3-imaging-tk (<< 1.1.7+2.0.0-1.1)\nDescription: Python Imaging Library - ImageTk Module (Python3)\nMulti-Arch: same\nHomepage: http://python-pillow.github.io/\nDescription-md5: ea3aa1a359c8f5a637ed1b909420a7d4\nSection: python\nPriority: optional\nFilename: pool/main/p/pillow/python3-pil.imagetk_9.4.0-1.1+deb12u1_amd64.deb\nSize: 74180\nMD5sum: 7eda3dbdc4e0967321dec75b2dbf4b0d\nSHA256: ae9499562186cb49237d49ca30f7a47573322ec4bc0b6d53159de7ceb4da9c82"
+}

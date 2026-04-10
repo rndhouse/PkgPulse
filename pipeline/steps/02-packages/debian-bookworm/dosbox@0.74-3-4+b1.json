@@ -1,0 +1,8 @@
+{
+  "package_id": "dosbox@0.74-3-4+b1",
+  "homepage": "https://www.dosbox.com/",
+  "maintainer": "Stephen Kitt <skitt@debian.org>",
+  "original_maintainer": null,
+  "sha256": "798bb29a9144617bd545e17a44e06feace1d21188ecedc9d4baf1c54e8c4b30a",
+  "raw_entry": "Package: dosbox\nSource: dosbox (0.74-3-4)\nVersion: 0.74-3-4+b1\nInstalled-Size: 2671\nMaintainer: Stephen Kitt <skitt@debian.org>\nArchitecture: amd64\nDepends: libasound2 (>= 1.0.16), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgl1, libpng16-16 (>= 1.6.2-1), libsdl-net1.2, libsdl-sound1.2 (>= 1.0.1), libsdl1.2debian (>= 1.2.15), libstdc++6 (>= 11), libx11-6, zlib1g (>= 1:1.1.4)\nDescription: x86 emulator with Tandy/Herc/CGA/EGA/VGA/SVGA graphics, sound and DOS\nMulti-Arch: foreign\nHomepage: https://www.dosbox.com/\nDescription-md5: bf24db8d2283b937c9ed1ed4eb441903\nTag: game::TODO, hardware::emulation, implemented-in::c,\n interface::graphical, interface::x11, role::program, uitoolkit::sdl,\n use::gameplaying, x11::application\nSection: otherosfs\nPriority: optional\nFilename: pool/main/d/dosbox/dosbox_0.74-3-4+b1_amd64.deb\nSize: 902332\nMD5sum: 9917d9f2b20cd271c1a97b3b33637f49\nSHA256: 798bb29a9144617bd545e17a44e06feace1d21188ecedc9d4baf1c54e8c4b30a"
+}

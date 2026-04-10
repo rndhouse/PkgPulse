@@ -1,0 +1,8 @@
+{
+  "package_id": "libsemanage-dev@3.3-1build2",
+  "homepage": "https://selinuxproject.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>",
+  "sha256": "53d8ac0fe48b7fba322c066d69f6da6bc82b8133a069be5f389cb328c7c09062",
+  "raw_entry": "Package: libsemanage-dev\nArchitecture: amd64\nVersion: 3.3-1build2\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: libsemanage\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 772\nDepends: libbz2-dev, libselinux1-dev (>= 3.3), libsemanage2 (= 3.3-1build2), libsepol-dev (>= 3.3)\nBreaks: libsemanage1-dev (<< 3.2)\nReplaces: libsemanage1-dev (<< 3.2)\nFilename: pool/main/libs/libsemanage/libsemanage-dev_3.3-1build2_amd64.deb\nSize: 129814\nMD5sum: bc4cd7790d57b161fa2e89bc8b3ac419\nSHA1: c9659b1ac90f1db6fc1bcaaf300cae3c77f71686\nSHA256: 53d8ac0fe48b7fba322c066d69f6da6bc82b8133a069be5f389cb328c7c09062\nSHA512: 2aff64ca386d1d055ecbd1ea9e8e117b544fe25208f9a9f36245321010b23443b8b6c68052ff8f51e3dc492039ade3ea7c0eb5187434cc4ae617d9a58d68a34e\nHomepage: https://selinuxproject.org\nDescription: Header files and libraries for SELinux policy manipulation\nDescription-md5: 303bd4372e6052211e2f9b4e60af2b0d"
+}

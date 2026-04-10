@@ -1,0 +1,8 @@
+{
+  "package_id": "ddd@1:3.3.12-5.4",
+  "homepage": "http://www.gnu.org/software/ddd/",
+  "maintainer": "Daniel Schepler <schepler@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a435296f6d9e03051386783a498fb671414c9a58ebe9c8fd968fe1eba726f2d4",
+  "raw_entry": "Package: ddd\nVersion: 1:3.3.12-5.4\nInstalled-Size: 4105\nMaintainer: Daniel Schepler <schepler@debian.org>\nArchitecture: amd64\nReplaces: ddd-dmotif, ddd-smotif\nDepends: libc6 (>= 2.35), libgcc-s1 (>= 3.0), libstdc++6 (>= 9), libtinfo6 (>= 6), libx11-6, libxaw7 (>= 2:1.0.14), libxm4 (>= 2.3.4), libxmu6 (>= 2:1.1.3), libxpm4, libxt6\nRecommends: gdb (>= 7.1), sensible-utils\nSuggests: ddd-doc, perl (>= 5.8.0), pydb, info, glibc-doc, xterm, x11-utils, gnuplot, rsh-client, cups-bsd | lpr\nConflicts: ddd-dmotif, ddd-smotif\nDescription: Data Display Debugger, a graphical debugger frontend\nHomepage: http://www.gnu.org/software/ddd/\nDescription-md5: 99412659cdd3cea2e73b7607c5694cdf\nTag: devel::debugger, devel::lang:ada, devel::lang:c, devel::lang:c++,\n devel::lang:fortran, devel::lang:java, devel::lang:pascal,\n devel::lang:perl, devel::lang:python, devel::library,\n implemented-in::c, implemented-in::perl, interface::graphical,\n interface::x11, role::devel-lib, role::program, suite::gnu,\n uitoolkit::athena, uitoolkit::motif, uitoolkit::ncurses, use::checking,\n x11::application\nSection: devel\nPriority: optional\nFilename: pool/main/d/ddd/ddd_3.3.12-5.4_amd64.deb\nSize: 1312528\nMD5sum: 0afcb506d260df3c180925395ac435da\nSHA256: a435296f6d9e03051386783a498fb671414c9a58ebe9c8fd968fe1eba726f2d4"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "multistrap@2.2.11",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8d02e566569c5365f0378215132c91f5b6376bd44f05cbf0b9f61a610872a82f",
+  "raw_entry": "Package: multistrap\nVersion: 2.2.11\nInstalled-Size: 284\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: perl:any, apt, libconfig-auto-perl, liblocale-gettext-perl, libparse-debian-packages-perl\nSuggests: fakeroot\nDescription: multiple repository bootstrap based on apt\nDescription-md5: 00da7af986f3f1e607d2550468b78068\nTag: admin::filesystem, devel::buildtools, devel::packaging,\n implemented-in::perl, interface::commandline, role::program,\n scope::utility, suite::debian, use::downloading,\n works-with::software:package\nSection: admin\nPriority: optional\nFilename: pool/main/m/multistrap/multistrap_2.2.11_all.deb\nSize: 124160\nMD5sum: 15148b67e538702cc07b9b3c2d7a9ed0\nSHA256: 8d02e566569c5365f0378215132c91f5b6376bd44f05cbf0b9f61a610872a82f"
+}

@@ -1,0 +1,60 @@
+{
+  "requested_owner": "emersion",
+  "package_count": 15,
+  "canonical_repo_count": 14,
+  "sample_repo_slugs": [
+    "emersion/go-imap",
+    "emersion/go-imap-idle",
+    "emersion/go-imap-sortthread",
+    "emersion/go-maildir",
+    "emersion/go-mbox",
+    "emersion/go-message",
+    "emersion/go-milter",
+    "emersion/go-msgauth",
+    "emersion/go-pgpmail",
+    "emersion/go-sasl",
+    "emersion/go-smtp",
+    "emersion/go-textwrapper",
+    "emersion/wlr-randr",
+    "emersion/xdg-desktop-portal-wlr"
+  ],
+  "sample_package_ids": [
+    "go-msgauth@0.6.6-2+b5",
+    "golang-github-emersion-go-imap-dev@1.2.0-2",
+    "golang-github-emersion-go-imap-idle-dev@0.0~git20201224.6f42b90-2",
+    "golang-github-emersion-go-imap-sortthread-dev@1.2.0-2",
+    "golang-github-emersion-go-maildir-dev@0.2.0-2",
+    "golang-github-emersion-go-mbox-dev@1.0.3-2",
+    "golang-github-emersion-go-message-dev@0.15.0-1",
+    "golang-github-emersion-go-milter-dev@0.3.3-2",
+    "golang-github-emersion-go-msgauth-dev@0.6.6-2",
+    "golang-github-emersion-go-pgpmail-dev@0.2.0-2",
+    "golang-github-emersion-go-sasl-dev@0.0~git20191210.430746e-3",
+    "golang-github-emersion-go-smtp-dev@0.12.1-1",
+    "golang-github-emersion-go-textwrapper-dev@0.0~git20160606.d0e65e5-2",
+    "wlr-randr@0.2.0-2",
+    "xdg-desktop-portal-wlr@0.7.0-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "source_batch_id": "batch-0003",
+  "source_record_path": "pipeline/steps/08-llm-responsive-stewards/owners/emersion.json",
+  "profile": {
+    "status": "completed",
+    "owner_type": "user",
+    "login": "emersion",
+    "display_name": "Simon Ser",
+    "profile_url": "https://github.com/emersion",
+    "public_email": "contact@emersion.fr",
+    "website_url": "https://emersion.fr",
+    "location": "France",
+    "bio": "I work on open-source software. \r\n\r\nMost of my other contributions are on Codeberg and gitlab.freedesktop.org.",
+    "public_repo_count": 277,
+    "followers": 2121,
+    "following": 67,
+    "site_admin": false,
+    "created_at": "2010-12-02T17:55:50Z",
+    "updated_at": "2026-02-12T08:45:23Z"
+  }
+}

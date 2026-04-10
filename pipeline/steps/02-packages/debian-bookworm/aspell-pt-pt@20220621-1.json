@@ -1,0 +1,8 @@
+{
+  "package_id": "aspell-pt-pt@20220621-1",
+  "homepage": "https://natura.di.uminho.pt/wiki/doku.php?id=dicionarios:main#ispell",
+  "maintainer": "Agustin Martin Domingo <agmartin@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5c9bffcb78a3f8b3a504090c05775764f089ea10f699ac3981166237ef65c89d",
+  "raw_entry": "Package: aspell-pt-pt\nSource: ispell.pt\nVersion: 20220621-1\nInstalled-Size: 175\nMaintainer: Agustin Martin Domingo <agmartin@debian.org>\nArchitecture: all\nProvides: aspell-dictionary\nDepends: aspell, dictionaries-common (>= 1.23~)\nBreaks: aspell-pt-common (<< 1.0)\nDescription: European Portuguese dictionary for GNU Aspell\nMulti-Arch: foreign\nHomepage: https://natura.di.uminho.pt/wiki/doku.php?id=dicionarios:main#ispell\nDescription-md5: 1a83cd048e8df3ea23accfb425d4f5da\nTag: culture::portuguese, made-of::dictionary, role::app-data, suite::gnu,\n use::checking\nSection: text\nPriority: optional\nFilename: pool/main/i/ispell.pt/aspell-pt-pt_20220621-1_all.deb\nSize: 122984\nMD5sum: eafc7510f19731ae4a304d82982c6ca9\nSHA256: 5c9bffcb78a3f8b3a504090c05775764f089ea10f699ac3981166237ef65c89d"
+}

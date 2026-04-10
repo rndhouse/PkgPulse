@@ -1,0 +1,8 @@
+{
+  "package_id": "charliecloud-runtime@0.31-1",
+  "homepage": "https://hpc.github.io/charliecloud/",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d4b6801c4568c6d9e8c084cb79ccf62436e6522b065e873ad6136a77f908b3a8",
+  "raw_entry": "Package: charliecloud-runtime\nSource: charliecloud\nVersion: 0.31-1\nInstalled-Size: 149\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nReplaces: charliecloud (<< 0.16-1)\nDepends: charliecloud-common, python3, squashfuse, libc6 (>= 2.34), libfuse3-3 (>= 3.2.3), libsquashfuse0 (>= 0.1.103)\nSuggests: charliecloud-builders, charliecloud-doc\nBreaks: charliecloud (<< 0.16-1)\nDescription: user-defined software stacks (UDSS) for HPC centers (runtime tools)\nHomepage: https://hpc.github.io/charliecloud/\nDescription-md5: 695addde1653bc5f0f6abee3f887dda0\nSection: admin\nPriority: optional\nFilename: pool/main/c/charliecloud/charliecloud-runtime_0.31-1_amd64.deb\nSize: 47708\nMD5sum: 2e08297b6c9e9d4a9d15b6880ecbd924\nSHA256: d4b6801c4568c6d9e8c084cb79ccf62436e6522b065e873ad6136a77f908b3a8"
+}

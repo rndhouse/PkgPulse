@@ -1,0 +1,8 @@
+{
+  "package_id": "ndctl@76.1-1",
+  "homepage": "https://github.com/pmem/ndctl",
+  "maintainer": "Adam Borowski <kilobyte@angband.pl>",
+  "original_maintainer": null,
+  "sha256": "54b7879c5db66f7532584f113c20f83fdc0b2c610acdc3a8a37a9b57a7d2bc0f",
+  "raw_entry": "Package: ndctl\nVersion: 76.1-1\nInstalled-Size: 549\nMaintainer: Adam Borowski <kilobyte@angband.pl>\nArchitecture: amd64\nProvides: cxl-cli\nDepends: libc6 (>= 2.34), libcxl1 (>= 75), libdaxctl1 (>= 71), libiniparser1 (>= 4.0), libjson-c5 (>= 0.15), libkeyutils1 (>= 1.4), libndctl6 (>= 75), libtraceevent1 (>= 5.4), libtracefs1 (>= 1.2.0), libuuid1 (>= 2.16)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: Utility for managing the nvdimm subsystem\nMulti-Arch: foreign\nHomepage: https://github.com/pmem/ndctl\nDescription-md5: 888151a5b46add97a31421edecf22eff\nSection: admin\nPriority: optional\nFilename: pool/main/n/ndctl/ndctl_76.1-1_amd64.deb\nSize: 218832\nMD5sum: 7e35091b9f7186f244ed205db6833f69\nSHA256: 54b7879c5db66f7532584f113c20f83fdc0b2c610acdc3a8a37a9b57a7d2bc0f"
+}

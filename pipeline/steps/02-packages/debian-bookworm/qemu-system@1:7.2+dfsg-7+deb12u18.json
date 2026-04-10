@@ -1,0 +1,8 @@
+{
+  "package_id": "qemu-system@1:7.2+dfsg-7+deb12u18",
+  "homepage": "http://www.qemu.org/",
+  "maintainer": "Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e5b1a57cf2c1c5bf00a5214e63cd9c9291f50fe7e4802745fdf121448afe8dea",
+  "raw_entry": "Package: qemu-system\nSource: qemu\nVersion: 1:7.2+dfsg-7+deb12u18\nInstalled-Size: 80\nMaintainer: Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: qemu-system-arm, qemu-system-mips, qemu-system-ppc, qemu-system-sparc, qemu-system-x86, qemu-system-misc\nDescription: QEMU full system emulation binaries\nMulti-Arch: foreign\nHomepage: http://www.qemu.org/\nDescription-md5: e4c58b37c60d1fc987e614cbc6f62355\nTag: admin::virtualization, hardware::emulation, implemented-in::c,\n implemented-in::python, interface::commandline, interface::framebuffer,\n interface::graphical, interface::shell, interface::text-mode,\n interface::x11, role::program, role::shared-lib, scope::application,\n suite::openstack, system::cloud, system::virtual, uitoolkit::ncurses,\n uitoolkit::sdl, x11::application\nSection: otherosfs\nPriority: optional\nFilename: pool/main/q/qemu/qemu-system_7.2+dfsg-7+deb12u18_amd64.deb\nSize: 53132\nMD5sum: fb2049e60b56e87b67aac065e2ea3850\nSHA256: e5b1a57cf2c1c5bf00a5214e63cd9c9291f50fe7e4802745fdf121448afe8dea"
+}

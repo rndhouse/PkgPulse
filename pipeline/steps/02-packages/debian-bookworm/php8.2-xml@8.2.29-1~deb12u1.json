@@ -1,0 +1,8 @@
+{
+  "package_id": "php8.2-xml@8.2.29-1~deb12u1",
+  "homepage": "http://www.php.net/",
+  "maintainer": "Debian PHP Maintainers <team+pkg-php@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fb27cc08eece30f85b9005be97f5be5ef4c577496b72e52bd32c90cc1ff16a3e",
+  "raw_entry": "Package: php8.2-xml\nSource: php8.2\nVersion: 8.2.29-1~deb12u1\nInstalled-Size: 469\nMaintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>\nArchitecture: amd64\nReplaces: php8.2-xsl (<< 7.0.3-6~)\nProvides: php-dom, php-simplexml, php-xml, php-xmlreader, php-xmlwriter, php-xsl, php8.2-dom, php8.2-simplexml, php8.2-xmlreader, php8.2-xmlwriter, php8.2-xsl\nDepends: php-common (>= 1:81~), ucf, php8.2-common (= 8.2.29-1~deb12u1), libc6 (>= 2.33), libxml2 (>= 2.9.0), libxslt1.1 (>= 1.1.25)\nBreaks: php8.2-xsl (<< 7.0.3-6~)\nDescription: DOM, SimpleXML, XML, and XSL module for PHP\nHomepage: http://www.php.net/\nDescription-md5: 9dffe9f3f61ff368673fc5a2dcd65841\nSection: php\nPriority: optional\nFilename: pool/main/p/php8.2/php8.2-xml_8.2.29-1~deb12u1_amd64.deb\nSize: 112896\nMD5sum: 156e50446faa01a32043e4d67e064d1b\nSHA256: fb27cc08eece30f85b9005be97f5be5ef4c577496b72e52bd32c90cc1ff16a3e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-vmxnet3-23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/guides/nics/vmxnet3.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "518a1da984dae009de4b9bb5b57cd14be2dd31a6d384cce8034b6b404694cc07",
+  "raw_entry": "Package: librte-net-vmxnet3-23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 96\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-bus-vdev23 (>= 22.11~rc2), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 22.11), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11), librte-pci23 (>= 22.11~rc2), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-vmxnet3 runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/guides/nics/vmxnet3.html\nDescription-md5: 3e02b0e9c0145d04826f27219585530f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-vmxnet3-23_22.11.11-0+deb12u1_amd64.deb\nSize: 34040\nMD5sum: 8a04c9bdc1479a213444b7234ff81d18\nSHA256: 518a1da984dae009de4b9bb5b57cd14be2dd31a6d384cce8034b6b404694cc07"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "claws-mail-archiver-plugin@4.1.1-2+b1",
+  "homepage": "https://www.claws-mail.org",
+  "maintainer": "Ricardo Mones <mones@debian.org>",
+  "original_maintainer": null,
+  "sha256": "53279da44b40e39acd502dd41a840f286c336de0b8197954a7afb509fd229146",
+  "raw_entry": "Package: claws-mail-archiver-plugin\nSource: claws-mail (4.1.1-2)\nVersion: 4.1.1-2+b1\nInstalled-Size: 365\nMaintainer: Ricardo Mones <mones@debian.org>\nArchitecture: amd64\nDepends: libarchive13 (>= 3.2.1), libc6 (>= 2.33), libglib2.0-0 (>= 2.35.8), libgtk-3-0 (>= 3.0.0), claws-mail (= 4.1.1-2+b1)\nEnhances: claws-mail-vcalendar-plugin\nDescription: Archiver plugin for Claws Mail\nMulti-Arch: same\nHomepage: https://www.claws-mail.org\nDescription-md5: 94bf682ad3a2ffe62004d3a22e4d9e3b\nTag: implemented-in::c, interface::commandline, interface::graphical,\n interface::x11, role::plugin, role::program, scope::utility,\n uitoolkit::gtk, use::compressing, use::storing,\n works-with-format::TODO, works-with-format::tar,\n works-with-format::zip, works-with::archive, works-with::mail,\n x11::application\nSection: mail\nPriority: optional\nFilename: pool/main/c/claws-mail/claws-mail-archiver-plugin_4.1.1-2+b1_amd64.deb\nSize: 305108\nMD5sum: cecf6866b4a6d36176110c01bfcf8805\nSHA256: 53279da44b40e39acd502dd41a840f286c336de0b8197954a7afb509fd229146"
+}

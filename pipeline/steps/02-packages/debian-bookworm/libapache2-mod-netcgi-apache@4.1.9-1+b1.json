@@ -1,0 +1,8 @@
+{
+  "package_id": "libapache2-mod-netcgi-apache@4.1.9-1+b1",
+  "homepage": "http://projects.camlcity.org/projects/ocamlnet.html",
+  "maintainer": "Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8065bd324fbb3ffb6e7ae7cea260a549608debb82e731cb4a31f4834d991dc83",
+  "raw_entry": "Package: libapache2-mod-netcgi-apache\nSource: ocamlnet (4.1.9-1)\nVersion: 4.1.9-1+b1\nInstalled-Size: 1173\nMaintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>\nArchitecture: amd64\nReplaces: libapache2-mod-ocamlnet (<< 3.6)\nProvides: libapache2-mod-ocamlnet\nDepends: libocamlnet-ocaml-dev (= 4.1.9-1+b1), libc6 (>= 2.33), apache2-api-20120211, apache2-bin (>= 2.4.16)\nBreaks: libapache2-mod-ocamlnet (<< 3.6)\nDescription: OCaml application-level Internet libraries - netcgi2 Apache2 connector\nHomepage: http://projects.camlcity.org/projects/ocamlnet.html\nDescription-md5: 0c0de36bd4098c36644a0b2c3988d000\nSection: httpd\nPriority: optional\nFilename: pool/main/o/ocamlnet/libapache2-mod-netcgi-apache_4.1.9-1+b1_amd64.deb\nSize: 191056\nMD5sum: 175ac2a2e9e4f7e26bd5ec168dfa48ed\nSHA256: 8065bd324fbb3ffb6e7ae7cea260a549608debb82e731cb4a31f4834d991dc83"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libegl-dev@1.6.0-1",
+  "homepage": "https://gitlab.freedesktop.org/glvnd/libglvnd",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0ec9bffb024527dfb61eaeae44966e2b5b3114b3dc315b4117b0df95b1c96ef8",
+  "raw_entry": "Package: libegl-dev\nSource: libglvnd\nVersion: 1.6.0-1\nInstalled-Size: 118\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nReplaces: libegl1-mesa-dev (<< 19.3.0~rc6-1), libglvnd-dev (<< 1.3.0-1)\nDepends: libegl1 (= 1.6.0-1), libgl-dev, libx11-dev\nBreaks: libegl1-mesa-dev (<< 19.3.0~rc6-1), libglvnd-dev (<< 1.3.0-1)\nDescription: Vendor neutral GL dispatch library -- EGL development files\nMulti-Arch: same\nHomepage: https://gitlab.freedesktop.org/glvnd/libglvnd\nDescription-md5: 47806736893d4bb421a432d04d058a58\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libg/libglvnd/libegl-dev_1.6.0-1_amd64.deb\nSize: 19064\nMD5sum: 78834cb62a328b99d31d2c150cb652bc\nSHA256: 0ec9bffb024527dfb61eaeae44966e2b5b3114b3dc315b4117b0df95b1c96ef8"
+}

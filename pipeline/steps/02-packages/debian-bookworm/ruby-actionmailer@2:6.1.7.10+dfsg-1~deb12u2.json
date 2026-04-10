@@ -1,0 +1,8 @@
+{
+  "package_id": "ruby-actionmailer@2:6.1.7.10+dfsg-1~deb12u2",
+  "homepage": "https://rubyonrails.org/",
+  "maintainer": "Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e01a7e8e6900d83758c73c7825649d06a64f7dfbe7474cd15b8414686fd30749",
+  "raw_entry": "Package: ruby-actionmailer\nSource: rails\nVersion: 2:6.1.7.10+dfsg-1~deb12u2\nInstalled-Size: 166\nMaintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: ruby:any (>= 1:2.5.0), ruby-actionpack (= 2:6.1.7.10+dfsg-1~deb12u2), ruby-actionview (= 2:6.1.7.10+dfsg-1~deb12u2), ruby-activejob (= 2:6.1.7.10+dfsg-1~deb12u2), ruby-mail (<< 3.0), ruby-rails-dom-testing (<< 3.0), ruby-rails-dom-testing (>= 2.0)\nBreaks: ruby-sidekiq (<< 6.0~)\nDescription: email composition, delivery framework (part of Rails)\nHomepage: https://rubyonrails.org/\nDescription-md5: 7ad2c478a4ca26f1f7d3cea1a494aaa7\nSection: ruby\nPriority: optional\nFilename: pool/main/r/rails/ruby-actionmailer_6.1.7.10+dfsg-1~deb12u2_all.deb\nSize: 43344\nMD5sum: 033f43f0608f72131523d7e13ea5772f\nSHA256: e01a7e8e6900d83758c73c7825649d06a64f7dfbe7474cd15b8414686fd30749"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gconf-defaults-service@3.2.6-8",
+  "homepage": "https://gitlab.gnome.org/Archive/gconf",
+  "maintainer": "Adrian Bunk <bunk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8a79a3d495a5e55c29c01ab8fd2762d2d34651272ca93fbc12a031b5886fcc5c",
+  "raw_entry": "Package: gconf-defaults-service\nSource: gconf\nVersion: 3.2.6-8\nInstalled-Size: 425\nMaintainer: Adrian Bunk <bunk@debian.org>\nArchitecture: amd64\nReplaces: gconf2-common (<< 2.24.0-3)\nDepends: gconf-service, libc6 (>= 2.34), libdbus-1-3 (>= 1.9.14), libdbus-glib-1-2 (>= 0.88), libgconf-2-4 (>= 3.2.5), libglib2.0-0 (>= 2.37.3), libpolkit-gobject-1-0 (>= 0.94), default-dbus-session-bus | dbus-session-bus, gconf2-common (= 3.2.6-8)\nConflicts: gconf2-common (<< 2.24.0-3), libgconf2-4 (<< 2.24.0-3)\nBreaks: gconf-editor (<< 2.28)\nDescription: GNOME configuration database system (system defaults service)\nMulti-Arch: foreign\nHomepage: https://gitlab.gnome.org/Archive/gconf\nDescription-md5: 1b835b7f7bb1078e5e4ad82ddeb99b7e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gconf/gconf-defaults-service_3.2.6-8_amd64.deb\nSize: 359824\nMD5sum: a2ba8727fdf0cf658edc03d39f4d846c\nSHA256: 8a79a3d495a5e55c29c01ab8fd2762d2d34651272ca93fbc12a031b5886fcc5c"
+}

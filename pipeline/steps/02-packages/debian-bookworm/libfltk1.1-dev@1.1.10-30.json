@@ -1,0 +1,8 @@
+{
+  "package_id": "libfltk1.1-dev@1.1.10-30",
+  "homepage": "https://www.fltk.org/",
+  "maintainer": "Aaron M. Ucko <ucko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "95b355dc7184a112e010edaa86dd8843c11cb57053d7e7776b30878bc4fefb75",
+  "raw_entry": "Package: libfltk1.1-dev\nSource: fltk1.1\nVersion: 1.1.10-30\nInstalled-Size: 2306\nMaintainer: Aaron M. Ucko <ucko@debian.org>\nArchitecture: amd64\nReplaces: libfltk-dev\nProvides: libfltk-dev\nDepends: libfltk1.1 (= 1.1.10-30), libx11-dev, debconf (>= 0.5) | debconf-2.0\nRecommends: libgl-dev\nSuggests: fltk1.1-doc, fluid, libglu1-mesa-dev | libglu-dev, libjpeg-dev, libpng-dev, libxext-dev, libxft-dev, libxinerama-dev, zlib1g-dev | libz-dev\nConflicts: libfltk-dev\nDescription: Fast Light Toolkit - development files\nHomepage: https://www.fltk.org/\nDescription-md5: fd19f539170e49b3078fef85e7a556c0\nTag: devel::lang:c++, devel::library, implemented-in::c++, interface::3d,\n interface::graphical, interface::x11, role::devel-lib, role::program,\n uitoolkit::fltk, works-with-format::jpg, works-with-format::png,\n works-with::image, works-with::image:raster, x11::application\nSection: libdevel\nPriority: optional\nFilename: pool/main/f/fltk1.1/libfltk1.1-dev_1.1.10-30_amd64.deb\nSize: 482272\nMD5sum: a37b9c9d51df617af136088709947604\nSHA256: 95b355dc7184a112e010edaa86dd8843c11cb57053d7e7776b30878bc4fefb75"
+}

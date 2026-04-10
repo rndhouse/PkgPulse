@@ -1,0 +1,8 @@
+{
+  "package_id": "libxerces-c-dev@3.2.4+debian-1",
+  "homepage": "https://xerces.apache.org/xerces-c/",
+  "maintainer": "William Blough <bblough@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ed47fdede00fdb948f5e4d23fb57dfdf6d0d7237099c78c6a5f3aaebea183837",
+  "raw_entry": "Package: libxerces-c-dev\nSource: xerces-c\nVersion: 3.2.4+debian-1\nInstalled-Size: 17137\nMaintainer: William Blough <bblough@debian.org>\nArchitecture: amd64\nProvides: libxerces-c3-dev\nDepends: libc6-dev | libc-dev, libicu-dev, libxerces-c3.2 (= 3.2.4+debian-1)\nSuggests: libxerces-c-doc\nConflicts: libxerces-c2-dev, libxerces25-dev, libxerces26-dev, libxerces27-dev, libxerces28-dev\nDescription: validating XML parser library for C++ (development files)\nMulti-Arch: same\nHomepage: https://xerces.apache.org/xerces-c/\nDescription-md5: 54e05289a6d996ad3256abcc6103997c\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/x/xerces-c/libxerces-c-dev_3.2.4+debian-1_amd64.deb\nSize: 1682528\nMD5sum: 09d5d12a4e507249187e5b729e2b6049\nSHA256: ed47fdede00fdb948f5e4d23fb57dfdf6d0d7237099c78c6a5f3aaebea183837"
+}

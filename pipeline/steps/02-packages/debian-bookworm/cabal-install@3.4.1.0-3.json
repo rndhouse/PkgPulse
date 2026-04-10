@@ -1,0 +1,8 @@
+{
+  "package_id": "cabal-install@3.4.1.0-3",
+  "homepage": "https://www.haskell.org/cabal/",
+  "maintainer": "Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c3444a3c10a7eca7e13b5dd0ae317b31bfa17b052fa8ed9cd35a4a7a76e5525c",
+  "raw_entry": "Package: cabal-install\nSource: haskell-cabal-install\nVersion: 3.4.1.0-3\nInstalled-Size: 25764\nMaintainer: Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: ghc (>= 8.4.3), sgml-base (>= 1.28), libc6 (>= 2.33), libffi8 (>= 3.4), libgmp10 (>= 2:6.2.1+dfsg1), zlib1g (>= 1:1.1.4)\nRecommends: curl | wget\nDescription: command-line interface for Cabal and Hackage\nHomepage: https://www.haskell.org/cabal/\nDescription-md5: 4478c796a8d4a5f67f5bbfa55b6cce07\nTag: devel::buildtools, devel::lang:haskell, implemented-in::haskell,\n interface::commandline, role::program, scope::utility,\n works-with::software:package, works-with::software:source\nSection: haskell\nPriority: optional\nFilename: pool/main/h/haskell-cabal-install/cabal-install_3.4.1.0-3_amd64.deb\nSize: 3843356\nMD5sum: 68ec3c1e014bcfa37cdf759f1cbf3fcd\nSHA256: c3444a3c10a7eca7e13b5dd0ae317b31bfa17b052fa8ed9cd35a4a7a76e5525c"
+}

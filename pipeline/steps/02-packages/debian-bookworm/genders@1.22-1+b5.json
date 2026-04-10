@@ -1,0 +1,8 @@
+{
+  "package_id": "genders@1.22-1+b5",
+  "homepage": "https://computing.llnl.gov/linux/genders.html",
+  "maintainer": "Brian Pellin <bpellin@debian.org>",
+  "original_maintainer": null,
+  "sha256": "0e31f33b133a0fe9b7856e25f35d12e05845fad1fc52e485bcb0f5b2bd921860",
+  "raw_entry": "Package: genders\nSource: genders (1.22-1)\nVersion: 1.22-1+b5\nInstalled-Size: 100\nMaintainer: Brian Pellin <bpellin@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgenders0\nSuggests: rdist\nConflicts: pdsh (<< 2.8-1-1)\nDescription: cluster configuration management database tools\nHomepage: https://computing.llnl.gov/linux/genders.html\nDescription-md5: 05788d4e0fe4eae94f19b79462bf87d7\nTag: admin::cluster, admin::configuring, admin::file-distribution,\n implemented-in::perl, interface::commandline, network::configuration,\n role::program, scope::utility, use::configuring\nSection: admin\nPriority: optional\nFilename: pool/main/g/genders/genders_1.22-1+b5_amd64.deb\nSize: 42024\nMD5sum: b08e8bada23e4a474856762a8ffad464\nSHA256: 0e31f33b133a0fe9b7856e25f35d12e05845fad1fc52e485bcb0f5b2bd921860"
+}

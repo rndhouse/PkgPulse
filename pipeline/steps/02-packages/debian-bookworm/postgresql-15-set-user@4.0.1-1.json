@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-set-user@4.0.1-1",
+  "homepage": "https://github.com/pgaudit/set_user",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1180f2783824606b77d3ea7ada8d3746141872968940f743b985b78b701a2d32",
+  "raw_entry": "Package: postgresql-15-set-user\nSource: postgresql-set-user\nVersion: 4.0.1-1\nInstalled-Size: 106\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nDepends: postgresql-15, postgresql-15-jit-llvm (>= 14), libc6 (>= 2.4)\nDescription: PostgreSQL privilege escalation with enhanced logging and control\nHomepage: https://github.com/pgaudit/set_user\nDescription-md5: 23b81c8e3218300711a8a62a54ac4370\nSection: database\nPriority: optional\nFilename: pool/main/p/postgresql-set-user/postgresql-15-set-user_4.0.1-1_amd64.deb\nSize: 40112\nMD5sum: 070b104e147868975565a53291578de0\nSHA256: 1180f2783824606b77d3ea7ada8d3746141872968940f743b985b78b701a2d32"
+}

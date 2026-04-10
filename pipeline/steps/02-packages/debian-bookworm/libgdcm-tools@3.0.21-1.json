@@ -1,0 +1,8 @@
+{
+  "package_id": "libgdcm-tools@3.0.21-1",
+  "homepage": "http://gdcm.sourceforge.net/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "aee2c2d5b4bc5dfbd05b78a4b82eb18dac42b74a8a8247d9de2137f19889079b",
+  "raw_entry": "Package: libgdcm-tools\nSource: gdcm\nVersion: 3.0.21-1\nInstalled-Size: 1790\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgdcm3.0 (>= 3.0.21), libpoppler126 (>= 22.12.0), libstdc++6 (>= 11), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)\nRecommends: pvrg-jpeg\nSuggests: dcmtk, dicom3tools\nDescription: Grassroots DICOM tools and utilities\nMulti-Arch: foreign\nHomepage: http://gdcm.sourceforge.net/\nDescription-md5: 5962cf235e98740ad42e83b188215dcd\nTag: field::medicine:imaging, implemented-in::c++, interface::commandline,\n protocol::ssl, role::program, scope::utility, use::converting,\n works-with::image, works-with::image:raster\nSection: utils\nPriority: optional\nFilename: pool/main/g/gdcm/libgdcm-tools_3.0.21-1_amd64.deb\nSize: 479024\nMD5sum: dc60493dca86053cd7dbb61ee19b4b7a\nSHA256: aee2c2d5b4bc5dfbd05b78a4b82eb18dac42b74a8a8247d9de2137f19889079b"
+}

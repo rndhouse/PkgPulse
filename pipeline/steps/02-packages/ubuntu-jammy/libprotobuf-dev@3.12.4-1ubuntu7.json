@@ -1,0 +1,8 @@
+{
+  "package_id": "libprotobuf-dev@3.12.4-1ubuntu7",
+  "homepage": "https://github.com/google/protobuf/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "sha256": "7679da20dfd49ebea61edac37ba69190fd497eb1e37cd692e73311fa07654888",
+  "raw_entry": "Package: libprotobuf-dev\nArchitecture: amd64\nVersion: 3.12.4-1ubuntu7\nMulti-Arch: same\nPriority: extra\nSection: libdevel\nSource: protobuf\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 11196\nProvides: protobuf-api-23-0\nDepends: zlib1g-dev, libprotobuf23 (= 3.12.4-1ubuntu7), libprotobuf-lite23 (= 3.12.4-1ubuntu7)\nBreaks: protobuf-compiler (>> 3.12.4-1ubuntu7), protobuf-compiler (<< 3.12.4-1ubuntu7)\nFilename: pool/main/p/protobuf/libprotobuf-dev_3.12.4-1ubuntu7_amd64.deb\nSize: 1345736\nMD5sum: 97e1cbbd1223a7baeafbe0d4f397d58f\nSHA1: 3b2980f3d962c19dd00fb9512b9c8eb4b950120f\nSHA256: 7679da20dfd49ebea61edac37ba69190fd497eb1e37cd692e73311fa07654888\nSHA512: 9d601b07d8092fbdbd05add04f4f408395b2a26e6c36b6698aa5768357a30c3d2f66f043e8121851f8e64f2030f379cf98c70c4513baf26f408096df2acbaef3\nHomepage: https://github.com/google/protobuf/\nDescription: protocol buffers C++ library (development files) and proto files\nDescription-md5: 549e168dd516caf2a98fd49561c8ca60"
+}

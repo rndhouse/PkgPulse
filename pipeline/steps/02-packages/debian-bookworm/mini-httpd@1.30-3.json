@@ -1,0 +1,8 @@
+{
+  "package_id": "mini-httpd@1.30-3",
+  "homepage": "https://www.acme.com/software/mini_httpd",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "58199615ccf805ddc9e4b65ba77390eaade21b40cfbb7a9e482b7690edd79ef7",
+  "raw_entry": "Package: mini-httpd\nVersion: 1.30-3\nInstalled-Size: 123\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nProvides: httpd, httpd-cgi\nDepends: libc6 (>= 2.33), libcrypt1 (>= 1:4.1.0), libssl3 (>= 3.0.0), lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: apache2-utils\nDescription: Small HTTP server\nHomepage: https://www.acme.com/software/mini_httpd\nDescription-md5: 7d12143ac090f2ecfad5af7f3b598365\nSection: httpd\nPriority: optional\nFilename: pool/main/m/mini-httpd/mini-httpd_1.30-3_amd64.deb\nSize: 44560\nMD5sum: 8ea883ea1dd132175dcebb0d7bde2d8f\nSHA256: 58199615ccf805ddc9e4b65ba77390eaade21b40cfbb7a9e482b7690edd79ef7"
+}

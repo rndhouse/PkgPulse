@@ -1,0 +1,8 @@
+{
+  "package_id": "libcoarrays-openmpi-dev@2.10.1-1+b1",
+  "homepage": "https://www.opencoarrays.org/",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ed62029ebb24264fd6c6959e7496368ac241c8f7856c81776d57f42f6efd118e",
+  "raw_entry": "Package: libcoarrays-openmpi-dev\nSource: open-coarrays (2.10.1-1)\nVersion: 2.10.1-1+b1\nInstalled-Size: 8596\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgfortran5 (>= 10), libopenmpi3 (>= 4.1.4), gfortran | fortran-compiler, openmpi-bin, libcaf-openmpi-3 (= 2.10.1-1+b1), libcoarrays-dev\nDescription: Co-Array Fortran libraries  - development files (OpenMPI)\nMulti-Arch: same\nHomepage: https://www.opencoarrays.org/\nDescription-md5: 521eab5b3cd3a12d232bdf03341cde88\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/o/open-coarrays/libcoarrays-openmpi-dev_2.10.1-1+b1_amd64.deb\nSize: 463204\nMD5sum: 22832d09ad6ef02063684dc305198308\nSHA256: ed62029ebb24264fd6c6959e7496368ac241c8f7856c81776d57f42f6efd118e"
+}

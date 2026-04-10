@@ -1,0 +1,8 @@
+{
+  "package_id": "sylph-searcher@1.2.0-15",
+  "homepage": "https://sylpheed.sraoss.jp/",
+  "maintainer": "Hideki Yamane <henrich@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2a8e91dd911389c4a8cd6f2c5354974a1e3d0be32bec007042da4207bbbf573b",
+  "raw_entry": "Package: sylph-searcher\nVersion: 1.2.0-15\nInstalled-Size: 173\nMaintainer: Hideki Yamane <henrich@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libglib2.0-0 (>= 2.12.0), libgtk2.0-0 (>= 2.8.0), libmecab2 (>= 0.996), libpq5, libsylph1 (>= 1.1.0), unidic-mecab | mecab-naist-jdic | mecab-ipadic\nSuggests: sylpheed | claws-mail | mutt | wl\nDescription: Full-text search program for Sylpheed or MH folders\nHomepage: https://sylpheed.sraoss.jp/\nDescription-md5: 19a7c625932457f73553ef9f25b1ff81\nTag: implemented-in::c, interface::graphical, interface::x11, role::program,\n uitoolkit::gtk, use::searching, works-with::mail, x11::application\nSection: mail\nPriority: optional\nFilename: pool/main/s/sylph-searcher/sylph-searcher_1.2.0-15_amd64.deb\nSize: 45940\nMD5sum: 4a601cb7a6e6bae01c0acb26af8ad9dc\nSHA256: 2a8e91dd911389c4a8cd6f2c5354974a1e3d0be32bec007042da4207bbbf573b"
+}

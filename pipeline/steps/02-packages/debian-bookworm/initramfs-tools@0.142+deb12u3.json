@@ -1,0 +1,8 @@
+{
+  "package_id": "initramfs-tools@0.142+deb12u3",
+  "homepage": null,
+  "maintainer": "Debian kernel team <debian-kernel@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6d2fc5c238d48add823e3551af8574011e12fa11f9429a356f9c4d9d1e1ece57",
+  "raw_entry": "Package: initramfs-tools\nVersion: 0.142+deb12u3\nInstalled-Size: 58\nMaintainer: Debian kernel team <debian-kernel@lists.debian.org>\nArchitecture: all\nProvides: linux-initramfs-tool\nDepends: initramfs-tools-core (= 0.142+deb12u3), linux-base\nSuggests: bash-completion\nConflicts: linux-initramfs-tool, usplash (<< 0.5.50)\nBreaks: e2fsprogs (<< 1.42.13), initscripts (<< 2.88dsf-59.3~), upstart\nDescription: generic modular initramfs generator (automation)\nMulti-Arch: foreign\nDescription-md5: f406a6ad4452bdc36e9957a711143c2e\nTag: admin::boot, admin::filesystem, admin::install, admin::kernel,\n devel::lang:c, devel::library, implemented-in::c,\n implemented-in::shell, interface::commandline, role::devel-lib,\n role::program, scope::application, scope::utility, works-with::archive\nSection: utils\nPriority: optional\nFilename: pool/main/i/initramfs-tools/initramfs-tools_0.142+deb12u3_all.deb\nSize: 16028\nMD5sum: e166c411262b8053445d09bfbc29bafb\nSHA256: 6d2fc5c238d48add823e3551af8574011e12fa11f9429a356f9c4d9d1e1ece57"
+}

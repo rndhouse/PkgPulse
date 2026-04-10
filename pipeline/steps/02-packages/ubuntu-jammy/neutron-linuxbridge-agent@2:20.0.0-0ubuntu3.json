@@ -1,0 +1,8 @@
+{
+  "package_id": "neutron-linuxbridge-agent@2:20.0.0-0ubuntu3",
+  "homepage": "https://opendev.org/openstack/neutron",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Chuck Short <zulcss@ubuntu.com>",
+  "sha256": "7dd0aa88d10d5870551fcbf17711562a52a5abd5c8ceada22c368a36973b33de",
+  "raw_entry": "Package: neutron-linuxbridge-agent\nArchitecture: all\nVersion: 2:20.0.0-0ubuntu3\nPriority: optional\nSection: net\nSource: neutron\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Chuck Short <zulcss@ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 63\nDepends: bridge-utils, conntrack, ebtables, python3-neutron (= 2:20.0.0-0ubuntu3)\nFilename: pool/main/n/neutron/neutron-linuxbridge-agent_20.0.0-0ubuntu3_all.deb\nSize: 5740\nMD5sum: c494f48a163982e81211721752a37e06\nSHA1: 9f1a991cfcc66f5df834101b7dc641c029751985\nSHA256: 7dd0aa88d10d5870551fcbf17711562a52a5abd5c8ceada22c368a36973b33de\nSHA512: d8085d2ecc7eee3b5ca06e6a184cfcd148fb6d89ca687a1f2a3ded92a1c24fe188a859dcb1de4eb5e70526b18893574b3da81cc0387034d7c1f8966253b95b53\nHomepage: https://opendev.org/openstack/neutron\nDescription: Neutron is a virtual network service for Openstack - linuxbridge agent\nDescription-md5: 7438b6586091536457c1094f075e5bfb"
+}

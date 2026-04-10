@@ -1,0 +1,8 @@
+{
+  "package_id": "cpufrequtils@008-2",
+  "homepage": "http://kernel.org/pub/linux/utils/kernel/cpufreq/cpufrequtils.html",
+  "maintainer": "Seunghun Han <kkamagui@gmail.com>",
+  "original_maintainer": null,
+  "sha256": "cc910c68306974cd9887e5df3e7f6c3841de04b4c42932eaf41a9cbefea761f6",
+  "raw_entry": "Package: cpufrequtils\nVersion: 008-2\nInstalled-Size: 179\nMaintainer: Seunghun Han <kkamagui@gmail.com>\nArchitecture: amd64\nDepends: libc6 (>= 2.7), libcpufreq0 (>= 006), debconf (>= 0.5) | debconf-2.0, lsb-base (>= 3.0)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: utilities to deal with the cpufreq Linux kernel feature\nHomepage: http://kernel.org/pub/linux/utils/kernel/cpufreq/cpufrequtils.html\nDescription-md5: 52dad6bb1cd00cd7cfe3ebb7d3ae3f80\nTag: admin::hardware, admin::kernel, admin::power-management, devel::lang:c,\n devel::library, hardware::detection, hardware::power,\n implemented-in::c, implemented-in::shell, interface::commandline,\n role::devel-lib, role::program, scope::utility, use::configuring,\n use::monitor\nSection: admin\nPriority: optional\nFilename: pool/main/c/cpufrequtils/cpufrequtils_008-2_amd64.deb\nSize: 36572\nMD5sum: 5d7adc578cd7ecc135e6715796763f4a\nSHA256: cc910c68306974cd9887e5df3e7f6c3841de04b4c42932eaf41a9cbefea761f6"
+}

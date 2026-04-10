@@ -1,0 +1,8 @@
+{
+  "package_id": "libcurl4-nss-dev@7.88.1-10+deb12u14",
+  "homepage": "https://curl.se/",
+  "maintainer": "Alessandro Ghedini <ghedo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "57e1c5be1e60d928a98078543af8f5dfcf3f5474445d818f5215a6c566808ac1",
+  "raw_entry": "Package: libcurl4-nss-dev\nSource: curl\nVersion: 7.88.1-10+deb12u14\nInstalled-Size: 1780\nMaintainer: Alessandro Ghedini <ghedo@debian.org>\nArchitecture: amd64\nProvides: libcurl-dev, libcurl-ssl-dev, libcurl3-nss-dev, libcurl4-dev\nDepends: libcurl3-nss (= 7.88.1-10+deb12u14)\nSuggests: libcurl4-doc, libidn-dev, libkrb5-dev, libldap2-dev, libnss3-dev, librtmp-dev, libssh2-1-dev, pkg-config, zlib1g-dev\nConflicts: libcurl4-gnutls-dev, libcurl4-openssl-dev\nDescription: development files and documentation for libcurl (NSS flavour)\nMulti-Arch: same\nHomepage: https://curl.se/\nDescription-md5: b83e9196a054062dc76fc2a693802052\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/curl/libcurl4-nss-dev_7.88.1-10+deb12u14_amd64.deb\nSize: 496512\nMD5sum: a20dbced5c6ff0482c8ae43d30c75292\nSHA256: 57e1c5be1e60d928a98078543af8f5dfcf3f5474445d818f5215a6c566808ac1"
+}

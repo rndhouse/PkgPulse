@@ -1,0 +1,8 @@
+{
+  "package_id": "bacula-director@9.6.7-7",
+  "homepage": "https://www.bacula.org/",
+  "maintainer": "Debian Bacula Team <pkg-bacula-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "302dc8f3a63d80722940f5eb0a5b6319bb1d495360a03592f7bbf22a7ef573ec",
+  "raw_entry": "Package: bacula-director\nSource: bacula\nVersion: 9.6.7-7\nInstalled-Size: 1164\nMaintainer: Debian Bacula Team <pkg-bacula-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: bacula-common (<< 9.6.4-1)\nDepends: bacula-common (= 9.6.7-7), bacula-director-pgsql (= 9.6.7-7) | bacula-director-mysql (= 9.6.7-7) | bacula-director-sqlite3 (= 9.6.7-7), bsd-mailx | mailx, sysvinit-utils (>= 3.05-1), ucf, libc6 (>= 2.34), libstdc++6 (>= 5)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: bacula-doc\nBreaks: bacula-common (<< 9.6.4-1)\nDescription: network backup service - Director daemon\nHomepage: https://www.bacula.org/\nDescription-md5: 6f0024bae002141382406db5c20bf965\nSection: admin\nPriority: optional\nFilename: pool/main/b/bacula/bacula-director_9.6.7-7_amd64.deb\nSize: 326428\nMD5sum: 2cad0bfab076ad86e15e8385058d5fbc\nSHA256: 302dc8f3a63d80722940f5eb0a5b6319bb1d495360a03592f7bbf22a7ef573ec"
+}

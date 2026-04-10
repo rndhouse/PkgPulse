@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-kni22@21.11-1build1",
+  "homepage": "https://dpdk.org/doc/api/rte__kni_8h.html",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "sha256": "ad3649fde550b451039bdc7ce388c15ebfc416b6264786a67beae33438e8a2f9",
+  "raw_entry": "Package: librte-kni22\nArchitecture: amd64\nVersion: 21.11-1build1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: dpdk\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 68\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal22 (>= 21.11), librte-ethdev22 (>= 21.11), librte-kvargs22 (>= 18.08), librte-mbuf22 (>= 19.08), librte-mempool22 (>= 21.11), librte-meter22 (>= 21.11), librte-net22 (>= 21.11), librte-pci22 (>= 21.11), librte-ring22 (>= 21.11), librte-telemetry22 (>= 21.08)\nConflicts: libdpdk0\nFilename: pool/main/d/dpdk/librte-kni22_21.11-1build1_amd64.deb\nSize: 11514\nMD5sum: dbe087762e8dafbc73b8bc60a73d748e\nSHA1: e65364f23be2eec05ccd9486d5c50ff382c22c81\nSHA256: ad3649fde550b451039bdc7ce388c15ebfc416b6264786a67beae33438e8a2f9\nSHA512: 6fef6ae9f29b7f25e8a2c6792b7e2855340fee805e5832ef35df37b02902bae41b372da61922b4e6dafdcd13721e51112aa996da23f03867209e4ca67f56ab16\nHomepage: https://dpdk.org/doc/api/rte__kni_8h.html\nDescription: Data Plane Development Kit (librte-kni runtime library)\nDescription-md5: f35a6dea027cf03a588de5ed4cdcf7f4"
+}

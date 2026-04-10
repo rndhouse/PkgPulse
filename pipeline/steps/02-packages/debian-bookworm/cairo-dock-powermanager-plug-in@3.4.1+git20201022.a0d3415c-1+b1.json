@@ -1,0 +1,8 @@
+{
+  "package_id": "cairo-dock-powermanager-plug-in@3.4.1+git20201022.a0d3415c-1+b1",
+  "homepage": "http://www.glx-dock.org/",
+  "maintainer": "Debian Cairo-dock Maintainers <team+pkg-cairo-dock-devel@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e1ea630b02d7c341d1c32be0a7bcc2822b041120f7ceef1337b71c608d92f0d6",
+  "raw_entry": "Package: cairo-dock-powermanager-plug-in\nSource: cairo-dock-plug-ins (3.4.1+git20201022.a0d3415c-1)\nVersion: 3.4.1+git20201022.a0d3415c-1+b1\nInstalled-Size: 157\nMaintainer: Debian Cairo-dock Maintainers <team+pkg-cairo-dock-devel@tracker.debian.org>\nArchitecture: amd64\nReplaces: cairo-dock-powermanager-plugin (<< 2.4.0~2-1)\nDepends: libc6 (>= 2.4), libcairo2 (>= 1.8.0), libglib2.0-0 (>= 2.14.0), libgtk-3-0 (>= 3.0.0), libupower-glib3 (>= 0.99.0), sgml-base (>= 1.28), cairo-dock-plug-in-data (= 3.4.1+git20201022.a0d3415c-1), gnome-power-manager\nBreaks: cairo-dock-powermanager-plugin (<< 2.4.0~2-1)\nDescription: Powermanager plug-in for Cairo-dock\nHomepage: http://www.glx-dock.org/\nDescription-md5: 51bfbc3ef4cde600a0b942c7d6d81e70\nTag: role::plugin, uitoolkit::gtk\nSection: x11\nPriority: optional\nFilename: pool/main/c/cairo-dock-plug-ins/cairo-dock-powermanager-plug-in_3.4.1+git20201022.a0d3415c-1+b1_amd64.deb\nSize: 52984\nMD5sum: 9aeb881371969211344bbb4d6e2ca4f7\nSHA256: e1ea630b02d7c341d1c32be0a7bcc2822b041120f7ceef1337b71c608d92f0d6"
+}

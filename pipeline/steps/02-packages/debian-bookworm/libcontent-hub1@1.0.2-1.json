@@ -1,0 +1,8 @@
+{
+  "package_id": "libcontent-hub1@1.0.2-1",
+  "homepage": "https://gitlab.com/ubports/development/core/content-hub",
+  "maintainer": "Debian UBports Team <team+ubports@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b568906740ad391e1602d696d60c92b7200611c9e47fca234ceb491714bae4b3",
+  "raw_entry": "Package: libcontent-hub1\nSource: content-hub\nVersion: 1.0.2-1\nInstalled-Size: 640\nMaintainer: Debian UBports Team <team+ubports@tracker.debian.org>\nArchitecture: amd64\nDepends: libapparmor1 (>= 2.8.94), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.39.91), liblomiri-api0 (>= 0.1.1), liblomiri-app-launch0 (>= 0.1.1), liblomiri-download-manager-client0 (>= 0.1.0), libnotify4 (>= 0.7.0), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.14.1), libstdc++6 (>= 5.2)\nSuggests: content-hub\nDescription: content sharing/picking library for Lomiri\nMulti-Arch: same\nHomepage: https://gitlab.com/ubports/development/core/content-hub\nDescription-md5: fbcaf2b370eec57923892a2824cb9e15\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/content-hub/libcontent-hub1_1.0.2-1_amd64.deb\nSize: 188548\nMD5sum: d978abd8d3d1710d1ff2aadbd9e6c77f\nSHA256: b568906740ad391e1602d696d60c92b7200611c9e47fca234ceb491714bae4b3"
+}

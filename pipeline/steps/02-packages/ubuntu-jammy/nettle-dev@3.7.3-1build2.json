@@ -1,0 +1,8 @@
+{
+  "package_id": "nettle-dev@3.7.3-1build2",
+  "homepage": "http://www.lysator.liu.se/~nisse/nettle/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Magnus Holmgren <holmgren@debian.org>",
+  "sha256": "db777cdf399dfce3206cfa15c2f8cfcab70c1aad82da546b5f0e3cb8211e515e",
+  "raw_entry": "Package: nettle-dev\nArchitecture: amd64\nVersion: 3.7.3-1build2\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: nettle\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Magnus Holmgren <holmgren@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2804\nDepends: libnettle8 (= 3.7.3-1build2), libhogweed6 (= 3.7.3-1build2), libgmp-dev, dpkg (>= 1.15.4) | install-info\nConflicts: libnettle-dev\nReplaces: libnettle-dev\nFilename: pool/main/n/nettle/nettle-dev_3.7.3-1build2_amd64.deb\nSize: 1135160\nMD5sum: 4bec23f1b59f0706b42c6194a954e3ff\nSHA1: 767c05287b54c644e0955d4c7c741a5d5c1eb62c\nSHA256: db777cdf399dfce3206cfa15c2f8cfcab70c1aad82da546b5f0e3cb8211e515e\nSHA512: 42d17330425b355fe6811c7c600a3ebcd2e2116c73a3042670414e5fe0ed8e636c4c58a438a461029ecd3dc8d14f39c62ad5211b9d814235b114985e55d632b4\nHomepage: http://www.lysator.liu.se/~nisse/nettle/\nDescription: low level cryptographic library (development files)\nDescription-md5: 71d39c111aac4d3815d7606eac8b4fe3"
+}

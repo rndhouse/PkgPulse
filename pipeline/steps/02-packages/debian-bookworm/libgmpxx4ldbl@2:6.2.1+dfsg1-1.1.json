@@ -1,0 +1,8 @@
+{
+  "package_id": "libgmpxx4ldbl@2:6.2.1+dfsg1-1.1",
+  "homepage": "https://gmplib.org/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7ded88b1fa365fb63d2ff46cdcefb3766aa6d52d98ff084f63d3e62e8511c76b",
+  "raw_entry": "Package: libgmpxx4ldbl\nSource: gmp\nVersion: 2:6.2.1+dfsg1-1.1\nInstalled-Size: 371\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libgmp3\nDepends: libc6 (>= 2.4), libgcc-s1 (>= 3.0), libgmp10 (>= 2:6.2.1+dfsg1), libstdc++6 (>= 5.2)\nConflicts: libgmp3, libgmpxx4\nDescription: Multiprecision arithmetic library (C++ bindings)\nMulti-Arch: same\nHomepage: https://gmplib.org/\nDescription-md5: 0066a3c29cda07ddd72dc17f19d92017\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gmp/libgmpxx4ldbl_6.2.1+dfsg1-1.1_amd64.deb\nSize: 338440\nMD5sum: 39d27d05b4c898b58bf6643534a3f56a\nSHA256: 7ded88b1fa365fb63d2ff46cdcefb3766aa6d52d98ff084f63d3e62e8511c76b"
+}

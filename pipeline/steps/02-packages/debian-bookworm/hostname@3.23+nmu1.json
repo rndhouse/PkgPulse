@@ -1,0 +1,8 @@
+{
+  "package_id": "hostname@3.23+nmu1",
+  "homepage": null,
+  "maintainer": "Michael Meskes <meskes@debian.org>",
+  "original_maintainer": null,
+  "sha256": "17d9a2f3c05004499d80e180d2440fd716f84c32b65f09d96c9a024af4d1d0e7",
+  "raw_entry": "Package: hostname\nVersion: 3.23+nmu1\nEssential: yes\nInstalled-Size: 46\nMaintainer: Michael Meskes <meskes@debian.org>\nArchitecture: amd64\nReplaces: nis (<< 3.17-30)\nPre-Depends: libc6 (>= 2.34)\nBreaks: nis (<< 3.17-30)\nDescription: utility to set/show the host name or domain name\nDescription-md5: a5a22acc3c69a7f40f07f1a8dfc93af1\nTag: implemented-in::c, interface::commandline, role::program,\n scope::utility, use::configuring\nSection: admin\nPriority: required\nFilename: pool/main/h/hostname/hostname_3.23+nmu1_amd64.deb\nSize: 10500\nMD5sum: fa27a5add564eec66b15b32435e541de\nSHA256: 17d9a2f3c05004499d80e180d2440fd716f84c32b65f09d96c9a024af4d1d0e7"
+}

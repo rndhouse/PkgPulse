@@ -1,0 +1,8 @@
+{
+  "package_id": "binutils-s390x-linux-gnu@2.38-3ubuntu1",
+  "homepage": "https://www.gnu.org/software/binutils/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Matthias Klose <doko@debian.org>",
+  "sha256": "af138195a68b573a474affdf757503c24c863ae2a954aef8d481b7af2cdc547c",
+  "raw_entry": "Package: binutils-s390x-linux-gnu\nArchitecture: amd64\nVersion: 2.38-3ubuntu1\nMulti-Arch: allowed\nPriority: extra\nSection: devel\nSource: binutils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Matthias Klose <doko@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 12808\nDepends: binutils-common (= 2.38-3ubuntu1), libc6 (>= 2.34), libgcc-s1 (>= 4.2), zlib1g (>= 1:1.1.4)\nSuggests: binutils-doc (= 2.38-3ubuntu1)\nBreaks: binutils (<< 2.29-6)\nReplaces: binutils (<< 2.29-6)\nFilename: pool/main/b/binutils/binutils-s390x-linux-gnu_2.38-3ubuntu1_amd64.deb\nSize: 2619886\nMD5sum: d3ac5d7f736aabaceb8f910043942571\nSHA1: b3e080c8aa051647767a1eac9e5737d9505c8ddb\nSHA256: af138195a68b573a474affdf757503c24c863ae2a954aef8d481b7af2cdc547c\nSHA512: 45e63e9db74da0d2e2a41a0324e914486e82e85b54070d4f49901ba4ac6c20594aad03c2a58f22702f27221761d22a01403b5b0f011b2801b411ac1bf0f16266\nHomepage: https://www.gnu.org/software/binutils/\nDescription: GNU binary utilities, for s390x-linux-gnu target\nDescription-md5: a07b5b107e1d44646d8360ce1fb6f221"
+}

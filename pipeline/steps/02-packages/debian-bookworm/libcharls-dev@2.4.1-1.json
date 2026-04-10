@@ -1,0 +1,8 @@
+{
+  "package_id": "libcharls-dev@2.4.1-1",
+  "homepage": "https://github.com/team-charls/charls",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cfa06ab49ea784b34af770da3e169a8000de7f745cdc932406863c6d366d08f3",
+  "raw_entry": "Package: libcharls-dev\nSource: charls\nVersion: 2.4.1-1\nInstalled-Size: 165\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libdcmtk-dev (<< 3.6.5-1~)\nDepends: libcharls2 (= 2.4.1-1)\nBreaks: libdcmtk-dev (<< 3.6.5-1~)\nDescription: Implementation of the JPEG-LS standard (development libraries)\nMulti-Arch: same\nHomepage: https://github.com/team-charls/charls\nDescription-md5: 6cc1704433851fe1c0588bd63fbdfaf5\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/charls/libcharls-dev_2.4.1-1_amd64.deb\nSize: 29224\nMD5sum: ff8d681d8701639b55a0d0bc34e84cce\nSHA256: cfa06ab49ea784b34af770da3e169a8000de7f745cdc932406863c6d366d08f3"
+}

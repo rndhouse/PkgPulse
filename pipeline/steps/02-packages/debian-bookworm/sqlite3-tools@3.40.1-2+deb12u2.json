@@ -1,0 +1,8 @@
+{
+  "package_id": "sqlite3-tools@3.40.1-2+deb12u2",
+  "homepage": "https://www.sqlite.org/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "76c8392a550b06a326d6fc6d0bcd49e78e32eef91f668b6b5490440a60e47f7f",
+  "raw_entry": "Package: sqlite3-tools\nSource: sqlite3\nVersion: 3.40.1-2+deb12u2\nInstalled-Size: 8442\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: sqlite3 (<< 3.37.0)\nDepends: libc6 (>= 2.34), libtcl8.6 (>= 8.6.0)\nSuggests: sqlite3-doc\nConflicts: emboss\nBreaks: sqlite3 (<< 3.37.0)\nDescription: Command line interface for SQLite 3 (tools)\nMulti-Arch: foreign\nHomepage: https://www.sqlite.org/\nDescription-md5: cd466a59cb15b533621fe0d296878c24\nSection: database\nPriority: optional\nFilename: pool/main/s/sqlite3/sqlite3-tools_3.40.1-2+deb12u2_amd64.deb\nSize: 1361760\nMD5sum: e4f6436716d53f6ee1574554623ed7ee\nSHA256: 76c8392a550b06a326d6fc6d0bcd49e78e32eef91f668b6b5490440a60e47f7f"
+}

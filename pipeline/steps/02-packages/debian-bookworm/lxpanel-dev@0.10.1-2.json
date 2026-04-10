@@ -1,0 +1,8 @@
+{
+  "package_id": "lxpanel-dev@0.10.1-2",
+  "homepage": "http://www.lxde.org/",
+  "maintainer": "Debian LXDE Maintainers <pkg-lxde-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "513302e263f382bb76974dc6586c16177732f37a357afde458c433e68aa15a76",
+  "raw_entry": "Package: lxpanel-dev\nSource: lxpanel\nVersion: 0.10.1-2\nInstalled-Size: 79\nMaintainer: Debian LXDE Maintainers <pkg-lxde-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: lxpanel (<< 0.8.2)\nDepends: lxpanel (= 0.10.1-2), libgtk2.0-dev, libfm-gtk-dev (>= 1.2.0)\nBreaks: lxpanel (<< 0.8.2)\nDescription: LXDE panel (plugins development files)\nHomepage: http://www.lxde.org/\nDescription-md5: cd04b5d8e1ae716d3ba6a7588e2ac078\nTag: uitoolkit::gtk\nSection: x11\nPriority: optional\nFilename: pool/main/l/lxpanel/lxpanel-dev_0.10.1-2_amd64.deb\nSize: 30392\nMD5sum: d4acd1a3ac88c78311eb196103859391\nSHA256: 513302e263f382bb76974dc6586c16177732f37a357afde458c433e68aa15a76"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libfmt-dev@9.1.0+ds1-2",
+  "homepage": "https://fmt.dev/",
+  "maintainer": "Shengjing Zhu <zhsj@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c8fa00dd0269e6eda9fd06668df3d720de4b5a1f647dcd3c6e0ba63f0cbf2150",
+  "raw_entry": "Package: libfmt-dev\nSource: fmtlib\nVersion: 9.1.0+ds1-2\nInstalled-Size: 633\nMaintainer: Shengjing Zhu <zhsj@debian.org>\nArchitecture: amd64\nDepends: libfmt9 (= 9.1.0+ds1-2)\nSuggests: libfmt-doc\nConflicts: libcppformat1-dev, libcppformat2-dev, libfmt3-dev\nBreaks: libspdlog-dev (<< 1:1.9.2+ds-0.1)\nDescription: fast type-safe C++ formatting library -- development files\nMulti-Arch: same\nHomepage: https://fmt.dev/\nDescription-md5: 7963a4ca548a609af43ee9bd78ee3acd\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/f/fmtlib/libfmt-dev_9.1.0+ds1-2_amd64.deb\nSize: 171348\nMD5sum: 3de3820e85a4a89b8a98a6dfcae2bfd9\nSHA256: c8fa00dd0269e6eda9fd06668df3d720de4b5a1f647dcd3c6e0ba63f0cbf2150"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "php8.2-cli@8.2.29-1~deb12u1",
+  "homepage": "http://www.php.net/",
+  "maintainer": "Debian PHP Maintainers <team+pkg-php@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "eac828ef50676d57795dc61639f70ae6ea570962153b43a183bf6968d142f87f",
+  "raw_entry": "Package: php8.2-cli\nSource: php8.2\nVersion: 8.2.29-1~deb12u1\nInstalled-Size: 5585\nMaintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>\nArchitecture: amd64\nProvides: php-cli, php-json, php8.2-json, phpapi-20220829\nDepends: libedit2 (>= 2.11-20080614-4), libmagic1, media-types | mime-support, php8.2-common (= 8.2.29-1~deb12u1), php8.2-opcache, php8.2-readline, tzdata, ucf, libargon2-1 (>= 0~20171227), libc6 (>= 2.35), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.18), libssl3 (>= 3.0.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)\nSuggests: php-pear\nDescription: command-line interpreter for the PHP scripting language\nHomepage: http://www.php.net/\nDescription-md5: 863ef0577392567b18d4d0fe134613e6\nSection: php\nPriority: optional\nFilename: pool/main/p/php8.2/php8.2-cli_8.2.29-1~deb12u1_amd64.deb\nSize: 1738468\nMD5sum: bdf7ec0a785226e079204d4228566268\nSHA256: eac828ef50676d57795dc61639f70ae6ea570962153b43a183bf6968d142f87f"
+}

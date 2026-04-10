@@ -1,0 +1,8 @@
+{
+  "package_id": "lib32go-11-dev-amd64-cross@11.3.0-11cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "baa795cfa7f21ad060300141b053fda891ccd64212dc607d4117352b031f2aff",
+  "raw_entry": "Package: lib32go-11-dev-amd64-cross\nSource: gcc-11-cross (17)\nVersion: 11.3.0-11cross1\nInstalled-Size: 73577\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nDepends: gcc-11-cross-base (>= 11.3.0-11), lib32gcc-11-dev-amd64-cross (= 11.3.0-11cross1), lib32go19-amd64-cross (>= 11.3.0-11cross1)\nDescription: Runtime library for GNU Go applications (32bit development files)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-11 (= 11.3.0-11)\nDescription-md5: 0d206625198081e48dfdda7b339c3c73\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gcc-11-cross/lib32go-11-dev-amd64-cross_11.3.0-11cross1_all.deb\nSize: 14665548\nMD5sum: f22bd9872b2f9ccfc44e33c3284f5a95\nSHA256: baa795cfa7f21ad060300141b053fda891ccd64212dc607d4117352b031f2aff"
+}

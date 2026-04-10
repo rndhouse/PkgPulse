@@ -1,0 +1,8 @@
+{
+  "package_id": "click@0.5.0-9",
+  "homepage": "https://gitlab.com/ubports/development/core/click/",
+  "maintainer": "Debian UBports Team <team+ubports@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "765ef9fe01950631b5155acddc27adc365ad8bbe5f716a43a2a98d50b0a5941a",
+  "raw_entry": "Package: click\nVersion: 0.5.0-9\nInstalled-Size: 67\nMaintainer: Debian UBports Team <team+ubports@tracker.debian.org>\nArchitecture: amd64\nReplaces: click-package, packagekit-plugin-click\nProvides: click-package, packagekit-plugin-click\nDepends: adduser, python3-click-package (= 0.5.0-9), init-system-helpers (>= 1.52), python3:any, libc6 (>= 2.34)\nRecommends: click-apparmor\nSuggests: click-reviewers-tools (>= 0.9), lomiri-app-launch-tools\nConflicts: click-package, packagekit-plugin-click\nDescription: tool for handling (and building) Click packages\nHomepage: https://gitlab.com/ubports/development/core/click/\nDescription-md5: 619bace0e0417a4845a2053730801c9e\nSection: admin\nPriority: optional\nFilename: pool/main/c/click/click_0.5.0-9_amd64.deb\nSize: 15144\nMD5sum: ca270451022d13b387827180bfc101b3\nSHA256: 765ef9fe01950631b5155acddc27adc365ad8bbe5f716a43a2a98d50b0a5941a"
+}

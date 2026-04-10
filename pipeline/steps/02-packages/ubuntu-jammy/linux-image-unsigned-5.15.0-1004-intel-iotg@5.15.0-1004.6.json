@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-unsigned-5.15.0-1004-intel-iotg@5.15.0-1004.6",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "32e1c917b363080131e23ee3e7ffaa949405bc5987043e130e2cda9d7d24c8ad",
+  "raw_entry": "Package: linux-image-unsigned-5.15.0-1004-intel-iotg\nArchitecture: amd64\nVersion: 5.15.0-1004.6\nPriority: optional\nSection: kernel\nSource: linux-intel-iotg\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 11114\nProvides: fuse-module, ivtv-modules, kvm-api-4, linux-image, redhat-cluster-modules, spl-dkms, spl-modules, v4l2loopback-dkms, v4l2loopback-modules, virtualbox-guest-modules, zfs-dkms, zfs-modules\nDepends: kmod, linux-base (>= 4.5ubuntu1~16.04.1), linux-modules-5.15.0-1004-intel-iotg\nRecommends: grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo, initramfs-tools | linux-initramfs-tool\nSuggests: fdutils, linux-doc | linux-intel-iotg-source-5.15.0, linux-intel-iotg-tools, linux-headers-5.15.0-1004-intel-iotg, linux-modules-extra-5.15.0-1004-intel-iotg\nConflicts: linux-image-5.15.0-1004-intel-iotg\nFilename: pool/main/l/linux-intel-iotg/linux-image-unsigned-5.15.0-1004-intel-iotg_5.15.0-1004.6_amd64.deb\nSize: 11172032\nMD5sum: 1f0f8a44ab5c72c8194a332625fb20a6\nSHA1: 483db802b66b51a306ff68cf0036cb79acdcdf4a\nSHA256: 32e1c917b363080131e23ee3e7ffaa949405bc5987043e130e2cda9d7d24c8ad\nSHA512: 0cca34533c84ebce2ef303c451cbf7395c1c227b5f91d78e41226d61f353d4955ed0db78e3ecde7894262f180cc492f3321aa7fcece50a9e9f2e0d4d857defbb\nDescription: Linux kernel image for version 5.15.0 on 64 bit x86 SMP\nDescription-md5: 5a79d0e57d0118508ba31563b73dbf20"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "globus-gridftp-server-progs@13.24-3",
+  "homepage": "https://github.com/gridcf/gct/",
+  "maintainer": "Mattias Ellert <mattias.ellert@physics.uu.se>",
+  "original_maintainer": null,
+  "sha256": "ef9aae52935ed656a8130efe6db547ff4a3c76ec06f40d832f8003f7b42d991c",
+  "raw_entry": "Package: globus-gridftp-server-progs\nSource: globus-gridftp-server\nVersion: 13.24-3\nInstalled-Size: 151\nMaintainer: Mattias Ellert <mattias.ellert@physics.uu.se>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libglobus-common0 (>= 17), libglobus-gfork0 (>= 3), libglobus-gridftp-server6 (>= 13), libglobus-gssapi-gsi4 (>= 13), libglobus-xio0 (>= 5), libltdl7 (>= 2.4.7), perl:any, lsb-base (>= 3.0-6)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: Grid Community Toolkit - Globus GridFTP Server Programs\nMulti-Arch: foreign\nHomepage: https://github.com/gridcf/gct/\nDescription-md5: e51f9a20d893ee7a31a85b380d9f372f\nSection: net\nPriority: optional\nFilename: pool/main/g/globus-gridftp-server/globus-gridftp-server-progs_13.24-3_amd64.deb\nSize: 41520\nMD5sum: 6e807f8d9e62e4df2246e1e03b68e1d3\nSHA256: ef9aae52935ed656a8130efe6db547ff4a3c76ec06f40d832f8003f7b42d991c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libcap-dev@1:2.66-4+deb12u2+b2",
+  "homepage": "https://sites.google.com/site/fullycapable/",
+  "maintainer": "Christian Kastner <ckk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e5a9036e3a3f7753866fdf562d7774df7240381ab2dec80cacd61519a94d4b73",
+  "raw_entry": "Package: libcap-dev\nSource: libcap2 (1:2.66-4+deb12u2)\nVersion: 1:2.66-4+deb12u2+b2\nInstalled-Size: 2779\nMaintainer: Christian Kastner <ckk@debian.org>\nArchitecture: amd64\nProvides: libcap2-dev\nDepends: libcap2 (= 1:2.66-4+deb12u2+b2), libc6 (>= 2.34)\nSuggests: manpages-dev\nDescription: POSIX 1003.1e capabilities (development)\nMulti-Arch: same\nHomepage: https://sites.google.com/site/fullycapable/\nBuilt-Using: glibc (= 2.36-9+deb12u13)\nDescription-md5: 71a80949663716b327d81d7b814ba91a\nTag: devel::lang:c, devel::library, implemented-in::c, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libc/libcap2/libcap-dev_2.66-4+deb12u2+b2_amd64.deb\nSize: 523872\nMD5sum: c62a980fbd8be8c332bb866b7f8e5fbf\nSHA256: e5a9036e3a3f7753866fdf562d7774df7240381ab2dec80cacd61519a94d4b73"
+}

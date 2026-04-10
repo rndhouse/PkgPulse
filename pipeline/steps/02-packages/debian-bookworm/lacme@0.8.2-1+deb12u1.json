@@ -1,0 +1,8 @@
+{
+  "package_id": "lacme@0.8.2-1+deb12u1",
+  "homepage": "https://git.guilhem.org/lacme/about/",
+  "maintainer": "Guilhem Moulin <guilhem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "264f41b84e4c23af85c6aaa4c1e7be51a1b24de4aa675b762bbcc9a7557ea28b",
+  "raw_entry": "Package: lacme\nVersion: 0.8.2-1+deb12u1\nInstalled-Size: 138\nMaintainer: Guilhem Moulin <guilhem@debian.org>\nArchitecture: all\nDepends: adduser, libconfig-tiny-perl, libjson-perl, libnet-ssleay-perl, libtimedate-perl, libwww-perl, openssl (>= 1.1.0~), perl:any\nRecommends: lacme-accountd (>= 0.8.0), liblwp-protocol-https-perl\nDescription: ACME client written with process isolation and minimal privileges in mind\nHomepage: https://git.guilhem.org/lacme/about/\nDescription-md5: a0b80771ed319035711e8edc81c6efa1\nSection: utils\nPriority: optional\nFilename: pool/main/l/lacme/lacme_0.8.2-1+deb12u1_all.deb\nSize: 49076\nMD5sum: e5aece4aff0f4f7bc0cb47977c634277\nSHA256: 264f41b84e4c23af85c6aaa4c1e7be51a1b24de4aa675b762bbcc9a7557ea28b"
+}

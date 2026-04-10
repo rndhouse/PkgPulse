@@ -1,0 +1,8 @@
+{
+  "package_id": "libcurl4-gnutls-dev@7.81.0-1",
+  "homepage": "https://curl.haxx.se",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Alessandro Ghedini <ghedo@debian.org>",
+  "sha256": "b84f6d5856679ee2348079c7871c6c367e38f62e12ee9b45f9880168dbf03e92",
+  "raw_entry": "Package: libcurl4-gnutls-dev\nArchitecture: amd64\nVersion: 7.81.0-1\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: curl\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Alessandro Ghedini <ghedo@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1623\nProvides: libcurl-dev, libcurl-ssl-dev, libcurl3-gnutls-dev, libcurl4-dev\nDepends: libcurl3-gnutls (= 7.81.0-1)\nSuggests: libcurl4-doc, libgnutls28-dev, libidn11-dev, libkrb5-dev, libldap2-dev, librtmp-dev, libssh2-1-dev, pkg-config, zlib1g-dev\nConflicts: libcurl4-nss-dev, libcurl4-openssl-dev\nFilename: pool/main/c/curl/libcurl4-gnutls-dev_7.81.0-1_amd64.deb\nSize: 377504\nMD5sum: ca1fba4608509d347d12ac7df5a4c1fb\nSHA1: 07ecdf929f5fba915bff99c6cca76416e49b035b\nSHA256: b84f6d5856679ee2348079c7871c6c367e38f62e12ee9b45f9880168dbf03e92\nSHA512: 2f93f2ee4f85a2a4e7debf8e7e78b443a87939f8e8b48927b5f0ebd3b7fcfaa182277f2a3984e28605aaeb1779aacfc0fd91659633795ce23d477e9510bacca3\nHomepage: https://curl.haxx.se\nDescription: development files and documentation for libcurl (GnuTLS flavour)\nDescription-md5: a780e9fd64d55eccc7d421f6da7dc01d"
+}

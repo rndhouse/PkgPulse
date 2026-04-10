@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-pyzfs@2.1.2-1ubuntu3",
+  "homepage": "https://zfsonlinux.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian ZFS on Linux maintainers <pkg-zfsonlinux-devel@alioth-lists.debian.net>",
+  "sha256": "7c5830c63666ad92b97d73a7b39a130edf6d932ae84be7846223100845c8c61c",
+  "raw_entry": "Package: python3-pyzfs\nArchitecture: amd64\nVersion: 2.1.2-1ubuntu3\nPriority: optional\nSection: python\nSource: zfs-linux\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian ZFS on Linux maintainers <pkg-zfsonlinux-devel@alioth-lists.debian.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 426\nDepends: python3-cffi, zfsutils-linux (= 2.1.2-1ubuntu3), python3-cffi-backend-api-min (<= 9729), python3-cffi-backend-api-max (>= 9729), python3:any\nFilename: pool/main/z/zfs-linux/python3-pyzfs_2.1.2-1ubuntu3_amd64.deb\nSize: 57340\nMD5sum: 4345d4a7d6559387d3c8e83b9066c1bf\nSHA1: 734909c8a168aab97f9fef16ec4a564ee9b80b44\nSHA256: 7c5830c63666ad92b97d73a7b39a130edf6d932ae84be7846223100845c8c61c\nSHA512: dc0c60081603a3be9d38eaba06b7a8151e109bff4ac2c9824e44cf9c45230980df820b2892e95f168f5b3adb65d6c3bb95906b8f56215eccfccbc38b46911ffa\nHomepage: https://zfsonlinux.org/\nDescription: wrapper for libzfs_core C library\nDescription-md5: cc3c162e8790777a7a60f39c29c8ee89"
+}

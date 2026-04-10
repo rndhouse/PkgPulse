@@ -1,0 +1,8 @@
+{
+  "package_id": "libolm-dev@3.2.13~dfsg-1",
+  "homepage": "https://gitlab.matrix.org/matrix-org/olm/",
+  "maintainer": "Matrix Packaging Team <pkg-matrix-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5a6b54f4aedbd33589a9c7f1f6f194ec6d7d0ef90069161dc292a281011e95bb",
+  "raw_entry": "Package: libolm-dev\nSource: olm\nVersion: 3.2.13~dfsg-1\nInstalled-Size: 96\nMaintainer: Matrix Packaging Team <pkg-matrix-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libolm3 (= 3.2.13~dfsg-1), pkg-config\nDescription: development files for the olm Double Ratchet implementation\nMulti-Arch: same\nHomepage: https://gitlab.matrix.org/matrix-org/olm/\nDescription-md5: 0a0513828bf064c12b6827769091e760\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/o/olm/libolm-dev_3.2.13~dfsg-1_amd64.deb\nSize: 23872\nMD5sum: d8f0448826db44a958107e118d608ea4\nSHA256: 5a6b54f4aedbd33589a9c7f1f6f194ec6d7d0ef90069161dc292a281011e95bb"
+}

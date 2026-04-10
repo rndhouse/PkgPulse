@@ -1,0 +1,8 @@
+{
+  "package_id": "socklog-run@2.1.0+repack-5",
+  "homepage": "http://smarden.org/socklog",
+  "maintainer": "Mathieu Mirmont <mat@parad0x.org>",
+  "original_maintainer": null,
+  "sha256": "dcc76b15389681141210eb8483b0f788ee7fea8c421cdf1701caf4ea2be64d2a",
+  "raw_entry": "Package: socklog-run\nSource: socklog\nVersion: 2.1.0+repack-5\nInstalled-Size: 70\nMaintainer: Mathieu Mirmont <mat@parad0x.org>\nArchitecture: amd64\nProvides: linux-kernel-log-daemon, system-log-daemon\nDepends: socklog (= 2.1.0+repack-5), runit, runit-helper (>= 2.14.0~), sysuser-helper (>= 1.3.3)\nRecommends: ipsvd, mailx\nConflicts: linux-kernel-log-daemon, system-log-daemon\nBreaks: runit (<< 2.1.2-51~)\nDescription: system and kernel logging services - runit services\nHomepage: http://smarden.org/socklog\nDescription-md5: ff83493ae4bcfd2e204e5ecf7b81ee68\nTag: admin::kernel, admin::logging, devel::lang:c, devel::library,\n implemented-in::c, interface::daemon, role::app-data, role::devel-lib,\n role::program, works-with::logfile\nSection: admin\nPriority: optional\nFilename: pool/main/s/socklog/socklog-run_2.1.0+repack-5_amd64.deb\nSize: 9824\nMD5sum: f2c0085392f8dcce9614183a2944e79b\nSHA256: dcc76b15389681141210eb8483b0f788ee7fea8c421cdf1701caf4ea2be64d2a"
+}

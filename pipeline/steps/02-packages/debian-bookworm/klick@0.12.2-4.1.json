@@ -1,0 +1,8 @@
+{
+  "package_id": "klick@0.12.2-4.1",
+  "homepage": "http://das.nasophon.de/klick/",
+  "maintainer": "Debian Multimedia Maintainers <pkg-multimedia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "23cddeafb9b8c20bbee0ccfc0f2b643c209b97b45110a9edb07b764b4f0b94a4",
+  "raw_entry": "Package: klick\nVersion: 0.12.2-4.1\nInstalled-Size: 524\nMaintainer: Debian Multimedia Maintainers <pkg-multimedia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.29), libgcc-s1 (>= 3.0), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, liblo7 (>= 0.26~repack), librubberband2 (>= 1.8.2), libsamplerate0 (>= 0.1.7), libsndfile1 (>= 1.0.20), libstdc++6 (>= 9)\nSuggests: gtklick\nDescription: advanced metronome for JACK\nHomepage: http://das.nasophon.de/klick/\nDescription-md5: a99e5dd01cee6b322948e1f455f1c271\nTag: field::arts, implemented-in::c++, interface::graphical, interface::x11,\n role::program, use::learning, use::synchronizing, use::timekeeping,\n works-with::audio, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/k/klick/klick_0.12.2-4.1_amd64.deb\nSize: 161556\nMD5sum: d9a5f7691e9a31bf6836d2d99b6d39d7\nSHA256: 23cddeafb9b8c20bbee0ccfc0f2b643c209b97b45110a9edb07b764b4f0b94a4"
+}

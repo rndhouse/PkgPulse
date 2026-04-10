@@ -1,0 +1,8 @@
+{
+  "package_id": "libicu70@70.1-2",
+  "homepage": "https://icu.unicode.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "sha256": "58a154f6307289813da2276f900498ef536ae7c0522d2cf31a3c3c5cf62dfd9a",
+  "raw_entry": "Package: libicu70\nArchitecture: amd64\nVersion: 70.1-2\nMulti-Arch: same\nPriority: important\nSection: libs\nSource: icu\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 34444\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 5.2)\nBreaks: libiculx63 (<< 63.1-5), openttd (<< 1.8.0-2~)\nReplaces: libiculx63 (<< 63.1-5)\nFilename: pool/main/i/icu/libicu70_70.1-2_amd64.deb\nSize: 10581942\nMD5sum: d41a8819ad109781b6d2297d9b9f174c\nSHA1: 077c615d8844f77d691cddeec5cdfb542303a810\nSHA256: 58a154f6307289813da2276f900498ef536ae7c0522d2cf31a3c3c5cf62dfd9a\nSHA512: a6315482d93606e375c272718d2458870b95e4ed4b672ea8640cf7bc2d2c2f41aea13b798b1e417e1ffc472a90c6aad150d3d293aa9bddec48e39106e4042807\nHomepage: https://icu.unicode.org/\nDescription: International Components for Unicode\nTask: minimal, server-minimal\nDescription-md5: ea5cc55770d8f276c67880d90115d206"
+}

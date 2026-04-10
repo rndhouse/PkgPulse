@@ -1,0 +1,8 @@
+{
+  "package_id": "libvirt-daemon-system@9.0.0-4+deb12u2",
+  "homepage": "https://libvirt.org/",
+  "maintainer": "Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d3d02ef84b33fdad2cd0e204ec469467d6da3e340124508ab38e70e86f4c78e1",
+  "raw_entry": "Package: libvirt-daemon-system\nSource: libvirt\nVersion: 9.0.0-4+deb12u2\nInstalled-Size: 415\nMaintainer: Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: adduser, gettext-base, iptables | firewalld, libvirt-clients (= 9.0.0-4+deb12u2), libvirt-daemon (= 9.0.0-4+deb12u2), libvirt-daemon-config-network (= 9.0.0-4+deb12u2), libvirt-daemon-config-nwfilter (= 9.0.0-4+deb12u2), libvirt-daemon-system-systemd (= 9.0.0-4+deb12u2) | libvirt-daemon-system-sysv (= 9.0.0-4+deb12u2), logrotate, polkitd (>= 121+compat0.1-2), debconf (>= 0.5) | debconf-2.0\nRecommends: dmidecode, dnsmasq-base, iproute2, mdevctl, parted\nSuggests: apparmor, auditd, nfs-common, open-iscsi, pm-utils, systemd, systemtap, zfsutils\nDescription: Libvirt daemon configuration files\nHomepage: https://libvirt.org/\nDescription-md5: da7cc4d36dd1ad0862cb38e713552e24\nSection: admin\nPriority: optional\nFilename: pool/main/libv/libvirt/libvirt-daemon-system_9.0.0-4+deb12u2_amd64.deb\nSize: 131948\nMD5sum: b6fd4604026f0f78586532da32f2819a\nSHA256: d3d02ef84b33fdad2cd0e204ec469467d6da3e340124508ab38e70e86f4c78e1"
+}

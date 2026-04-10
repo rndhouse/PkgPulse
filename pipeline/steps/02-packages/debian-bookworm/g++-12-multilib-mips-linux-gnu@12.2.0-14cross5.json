@@ -1,0 +1,8 @@
+{
+  "package_id": "g++-12-multilib-mips-linux-gnu@12.2.0-14cross5",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f9d0082ec65cb7ed12cb09faa2e5fc804eb00044498176c21ba00c8bffb8a5b3",
+  "raw_entry": "Package: g++-12-multilib-mips-linux-gnu\nSource: gcc-12-cross-mipsen (3+c3)\nVersion: 12.2.0-14cross5\nInstalled-Size: 6\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-12-mips-linux-gnu-base (= 12.2.0-14cross5), g++-12-mips-linux-gnu (= 12.2.0-14cross5), gcc-12-multilib-mips-linux-gnu (= 12.2.0-14cross5), lib64stdc++-12-dev-mips-cross (>= 12.2.0-14cross5), libn32stdc++-12-dev-mips-cross (>= 12.2.0-14cross5)\nSuggests: lib64stdc++6-12-dbg-mips-cross (>= 12.2.0-14cross5), libn32stdc++6-12-dbg-mips-cross (>= 12.2.0-14cross5)\nDescription: GNU C++ compiler (multilib support) (cross compiler for mips architecture)\nMulti-Arch: foreign\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: f1a14ea5c44a1b00e7ce244533431ce6\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-mipsen/g++-12-multilib-mips-linux-gnu_12.2.0-14cross5_amd64.deb\nSize: 1140\nMD5sum: f7faae21d07a1dc1dd56faad1dbd9014\nSHA256: f9d0082ec65cb7ed12cb09faa2e5fc804eb00044498176c21ba00c8bffb8a5b3"
+}

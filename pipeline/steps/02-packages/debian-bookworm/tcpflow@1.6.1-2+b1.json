@@ -1,0 +1,8 @@
+{
+  "package_id": "tcpflow@1.6.1-2+b1",
+  "homepage": "https://github.com/simsong/tcpflow",
+  "maintainer": "Dima Kogan <dkogan@debian.org>",
+  "original_maintainer": null,
+  "sha256": "bdd2ddf35a69fb326b6202157f3394158fc6efa7268b2e6602679f337a8659fe",
+  "raw_entry": "Package: tcpflow\nSource: tcpflow (1.6.1-2)\nVersion: 1.6.1-2+b1\nInstalled-Size: 807\nMaintainer: Dima Kogan <dkogan@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.0), libhttp-parser2.9 (>= 2.1), libpcap0.8 (>= 0.9.8), libssl3 (>= 3.0.0), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)\nSuggests: tcpdump\nConflicts: tcpflow-nox\nDescription: TCP flow recorder\nMulti-Arch: foreign\nHomepage: https://github.com/simsong/tcpflow\nDescription-md5: 8b5d860e2da32a9ce8f2c9689abca505\nTag: admin::monitoring, implemented-in::c, interface::commandline,\n network::scanner, protocol::ip, role::program, scope::utility,\n use::monitor, use::storing, works-with::file,\n works-with::network-traffic\nSection: net\nPriority: optional\nFilename: pool/main/t/tcpflow/tcpflow_1.6.1-2+b1_amd64.deb\nSize: 284656\nMD5sum: 2ead35d67e10e0510644f379c2795afd\nSHA256: bdd2ddf35a69fb326b6202157f3394158fc6efa7268b2e6602679f337a8659fe"
+}

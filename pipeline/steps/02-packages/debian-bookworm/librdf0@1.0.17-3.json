@@ -1,0 +1,8 @@
+{
+  "package_id": "librdf0@1.0.17-3",
+  "homepage": "http://librdf.org/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "303b93251fcb74875cda3a687b745c92bd494cae6131284a37fc4f3df47e5e07",
+  "raw_entry": "Package: librdf0\nSource: redland\nVersion: 1.0.17-3\nInstalled-Size: 288\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libdb5.3, libltdl7 (>= 2.4.7), libraptor2-0 (>= 2.0.15), librasqal3 (>= 0.9.31)\nSuggests: librdf-storage-mysql, librdf-storage-postgresql, librdf-storage-sqlite, librdf-storage-virtuoso, redland-utils\nDescription: Redland Resource Description Framework (RDF) library\nMulti-Arch: same\nHomepage: http://librdf.org/\nDescription-md5: 8df36c881ba51cb293c533fb7cfa9486\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/r/redland/librdf0_1.0.17-3_amd64.deb\nSize: 105080\nMD5sum: 072df68196ab7b2e9e52251def427f89\nSHA256: 303b93251fcb74875cda3a687b745c92bd494cae6131284a37fc4f3df47e5e07"
+}

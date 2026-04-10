@@ -1,0 +1,8 @@
+{
+  "package_id": "lomoco@1.0.0-4",
+  "homepage": "http://www.lomoco.org/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "93241f8062d384c54c8266874ff08bac018540e0a01c1b0b1704b2d0794a11b7",
+  "raw_entry": "Package: lomoco\nVersion: 1.0.0-4\nInstalled-Size: 68\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.7), libusb-0.1-4 (>= 2:0.1.12)\nRecommends: udev\nBreaks: udev (<< 136-1)\nDescription: Logitech Mouse Control for USB mice\nHomepage: http://www.lomoco.org/\nDescription-md5: 4e64cebbe05f073fc2844e0ef4cbfeb1\nTag: admin::hardware, hardware::input:mouse, hardware::usb,\n implemented-in::c, interface::commandline, role::program,\n scope::utility, use::configuring\nSection: utils\nPriority: optional\nFilename: pool/main/l/lomoco/lomoco_1.0.0-4_amd64.deb\nSize: 17024\nMD5sum: 1a476ecb6737a114fa75c30e98203753\nSHA256: 93241f8062d384c54c8266874ff08bac018540e0a01c1b0b1704b2d0794a11b7"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "manila-api@1:15.1.0-2",
+  "homepage": "https://github.com/openstack/manila",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cf2b1841d428f593de0e2d7994c14797de5389e0664b0e3f40383c6eb9a4bcc9",
+  "raw_entry": "Package: manila-api\nSource: manila\nVersion: 1:15.1.0-2\nInstalled-Size: 159\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, debconf, manila-common (= 1:15.1.0-2), python3-keystoneclient, python3-openstackclient, python3-pastescript, q-text-as-data, uwsgi-plugin-python3, debconf (>= 0.5) | debconf-2.0, lsb-base\nDescription: OpenStack shared file system as a service - API server\nHomepage: https://github.com/openstack/manila\nDescription-md5: e019ff74f222e5a806576572dc17f259\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/m/manila/manila-api_15.1.0-2_all.deb\nSize: 25432\nMD5sum: 8709d4a03e0e1d436f6952e80de1e5b6\nSHA256: cf2b1841d428f593de0e2d7994c14797de5389e0664b0e3f40383c6eb9a4bcc9"
+}

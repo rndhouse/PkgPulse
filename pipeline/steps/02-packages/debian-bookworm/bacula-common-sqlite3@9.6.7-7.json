@@ -1,0 +1,8 @@
+{
+  "package_id": "bacula-common-sqlite3@9.6.7-7",
+  "homepage": "https://www.bacula.org/",
+  "maintainer": "Debian Bacula Team <pkg-bacula-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d6a31ba434c951efe727a0a87794dc6c885ae058f0488ee3bd2a756fe905f0a2",
+  "raw_entry": "Package: bacula-common-sqlite3\nSource: bacula\nVersion: 9.6.7-7\nInstalled-Size: 44\nMaintainer: Debian Bacula Team <pkg-bacula-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: bacula-common (= 9.6.7-7), libc6 (>= 2.33), libsqlite3-0 (>= 3.5.9)\nConflicts: bacula-common-mysql, bacula-common-pgsql\nDescription: network backup service - SQLite v3 common files\nHomepage: https://www.bacula.org/\nDescription-md5: 5dd5383fa711d37f105290c46d19905e\nTag: role::app-data, role::shared-lib\nSection: admin\nPriority: optional\nFilename: pool/main/b/bacula/bacula-common-sqlite3_9.6.7-7_amd64.deb\nSize: 9384\nMD5sum: fe88f0da711f5f35e949eef60d249ab6\nSHA256: d6a31ba434c951efe727a0a87794dc6c885ae058f0488ee3bd2a756fe905f0a2"
+}

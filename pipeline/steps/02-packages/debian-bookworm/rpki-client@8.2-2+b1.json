@@ -1,0 +1,8 @@
+{
+  "package_id": "rpki-client@8.2-2+b1",
+  "homepage": null,
+  "maintainer": "Marco d'Itri <md@linux.it>",
+  "original_maintainer": null,
+  "sha256": "f94d7f2b1b02545bdcf45a58324388d3bcd1feff77060cc6b09ced8482e048c6",
+  "raw_entry": "Package: rpki-client\nSource: rpki-client (8.2-2)\nVersion: 8.2-2+b1\nInstalled-Size: 276\nMaintainer: Marco d'Itri <md@linux.it>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libexpat1 (>= 2.0.1), libssl3 (>= 3.0.0), libtls26 (>= 3.5.0), adduser, rsync, rpki-trust-anchors\nDescription: OpenBSD RPKI validator\nMulti-Arch: foreign\nDescription-md5: 7fd033d9d48604dc78700e4369903059\nTag: implemented-in::c, interface::commandline, interface::daemon,\n network::client, role::program, security::cryptography, system::server\nSection: net\nPriority: optional\nFilename: pool/main/r/rpki-client/rpki-client_8.2-2+b1_amd64.deb\nSize: 98744\nMD5sum: d66ad8a69afbfbfa41093bfe63e425d9\nSHA256: f94d7f2b1b02545bdcf45a58324388d3bcd1feff77060cc6b09ced8482e048c6"
+}

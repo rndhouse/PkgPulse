@@ -1,0 +1,8 @@
+{
+  "package_id": "freeradius-iodbc@3.2.1+dfsg-4+deb12u1",
+  "homepage": "http://www.freeradius.org/",
+  "maintainer": "Debian FreeRADIUS Packaging Team <pkg-freeradius-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ba68a44ca3779ce4ee94bbebb41b62dc515a9ed4f06b5262c6773cc44ed2e77f",
+  "raw_entry": "Package: freeradius-iodbc\nSource: freeradius\nVersion: 3.2.1+dfsg-4+deb12u1\nInstalled-Size: 40\nMaintainer: Debian FreeRADIUS Packaging Team <pkg-freeradius-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: freeradius (= 3.2.1+dfsg-4+deb12u1), libc6 (>= 2.4), libiodbc2 (>= 3.52.7)\nDescription: iODBC module for FreeRADIUS server\nHomepage: http://www.freeradius.org/\nDescription-md5: 6347edefac75f466ab02895aecb1a016\nTag: implemented-in::c, protocol::radius, role::plugin,\n security::authentication, works-with::db\nSection: net\nPriority: optional\nFilename: pool/main/f/freeradius/freeradius-iodbc_3.2.1+dfsg-4+deb12u1_amd64.deb\nSize: 12780\nMD5sum: e12e7643e43a05e651f5218778cfdcd2\nSHA256: ba68a44ca3779ce4ee94bbebb41b62dc515a9ed4f06b5262c6773cc44ed2e77f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-errno-dev@0.2.8-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "7f03f31583839e3f2584dd03eac2ac9215d8a789e57b670b64afc4496f206fe5",
+  "raw_entry": "Package: librust-errno-dev\nSource: rust-errno\nVersion: 0.2.8-1\nInstalled-Size: 55\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-errno+default-dev (= 0.2.8-1), librust-errno+std-dev (= 0.2.8-1), librust-errno-0+default-dev (= 0.2.8-1), librust-errno-0+std-dev (= 0.2.8-1), librust-errno-0-dev (= 0.2.8-1), librust-errno-0.2+default-dev (= 0.2.8-1), librust-errno-0.2+std-dev (= 0.2.8-1), librust-errno-0.2-dev (= 0.2.8-1), librust-errno-0.2.8+default-dev (= 0.2.8-1), librust-errno-0.2.8+std-dev (= 0.2.8-1), librust-errno-0.2.8-dev (= 0.2.8-1)\nDepends: librust-libc-0.2+default-dev, librust-winapi-0.3+default-dev, librust-winapi-0.3+errhandlingapi-dev, librust-winapi-0.3+minwindef-dev, librust-winapi-0.3+ntdef-dev, librust-winapi-0.3+winbase-dev\nDescription: Cross-platform interface to the `errno` variable - Rust source code\nMulti-Arch: same\nDescription-md5: 70f56ca772445de392854c088093f058\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-errno/librust-errno-dev_0.2.8-1_amd64.deb\nSize: 11436\nMD5sum: 5ec575c20209bea6c5746931797c748c\nSHA256: 7f03f31583839e3f2584dd03eac2ac9215d8a789e57b670b64afc4496f206fe5"
+}

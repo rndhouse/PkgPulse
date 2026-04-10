@@ -1,0 +1,8 @@
+{
+  "package_id": "sigviewer@0.6.4-3",
+  "homepage": "https://github.com/cbrnr/sigviewer",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c02ea557985e07c0b7bca9aaeff7d587c1a4d38a26dc26fdb3e5c518907d6cd7",
+  "raw_entry": "Package: sigviewer\nVersion: 0.6.4-3\nInstalled-Size: 1149\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbiosig3 (>= 2.4.0), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.8.0) | libqt5gui5-gles (>= 5.8.0), libqt5widgets5 (>= 5.14.1), libqt5xml5 (>= 5.0.2), libstdc++6 (>= 5.2), libxdf0 (>= 0.99.8+dfsg)\nDescription: GUI viewer for biosignals such as EEG, EMG, and ECG\nHomepage: https://github.com/cbrnr/sigviewer\nDescription-md5: 0f761d9cdc193ea8908da18483565159\nTag: field::medicine, implemented-in::c++, interface::graphical,\n interface::x11, role::program, uitoolkit::qt, use::viewing,\n x11::application\nSection: science\nPriority: optional\nFilename: pool/main/s/sigviewer/sigviewer_0.6.4-3_amd64.deb\nSize: 347980\nMD5sum: b2a4ca26be90a734855f22e517097b5c\nSHA256: c02ea557985e07c0b7bca9aaeff7d587c1a4d38a26dc26fdb3e5c518907d6cd7"
+}

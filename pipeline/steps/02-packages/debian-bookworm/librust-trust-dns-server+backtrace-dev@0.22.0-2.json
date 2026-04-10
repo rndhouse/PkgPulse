@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-trust-dns-server+backtrace-dev@0.22.0-2",
+  "homepage": "http://www.trust-dns.org/index.html",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "7e59de71b97481b75f35d888ed1ea324c484033091422431e8901145c1b03a1f",
+  "raw_entry": "Package: librust-trust-dns-server+backtrace-dev\nSource: rust-trust-dns-server\nVersion: 0.22.0-2\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-trust-dns-server-0+backtrace-dev (= 0.22.0-2), librust-trust-dns-server-0.22+backtrace-dev (= 0.22.0-2), librust-trust-dns-server-0.22.0+backtrace-dev (= 0.22.0-2)\nDepends: librust-trust-dns-server-dev (= 0.22.0-2), librust-trust-dns-proto-0.22+backtrace-dev\nDescription: Trust-DNS is a safe and secure DNS server with DNSSec support - feature \"backtrace\"\nMulti-Arch: same\nHomepage: http://www.trust-dns.org/index.html\nDescription-md5: 30eadea0f941422c7a26ef30b4293b21\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-trust-dns-server/librust-trust-dns-server+backtrace-dev_0.22.0-2_amd64.deb\nSize: 1448\nMD5sum: 96c48b3c364207378a8a60958278cf6d\nSHA256: 7e59de71b97481b75f35d888ed1ea324c484033091422431e8901145c1b03a1f"
+}

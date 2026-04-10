@@ -1,0 +1,8 @@
+{
+  "package_id": "djview@3.5.28-2.2~deb12u1",
+  "homepage": "http://djvu.sourceforge.net/",
+  "maintainer": "Barak A. Pearlmutter <bap@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c16c2b77b93d945fbad3a872daa48a70dc3903db2696e38b13de3d332a3f5d98",
+  "raw_entry": "Package: djview\nSource: djvulibre\nVersion: 3.5.28-2.2~deb12u1\nInstalled-Size: 19\nMaintainer: Barak A. Pearlmutter <bap@debian.org>\nArchitecture: all\nDepends: djview4 | djview3\nDescription: Transition package, djview3 to djview4\nHomepage: http://djvu.sourceforge.net/\nDescription-md5: 70f803a157a01cd392d199dbc03dfe1f\nTag: interface::commandline, interface::graphical, interface::x11,\n role::dummy, role::program, scope::application, uitoolkit::qt,\n use::viewing, works-with::image, works-with::image:raster,\n x11::application\nSection: graphics\nPriority: optional\nFilename: pool/main/d/djvulibre/djview_3.5.28-2.2~deb12u1_all.deb\nSize: 8004\nMD5sum: c59c8eb3cd67aa7d58bb9f123be65fd6\nSHA256: c16c2b77b93d945fbad3a872daa48a70dc3903db2696e38b13de3d332a3f5d98"
+}

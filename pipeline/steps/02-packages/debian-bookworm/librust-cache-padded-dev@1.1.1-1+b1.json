@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-cache-padded-dev@1.1.1-1+b1",
+  "homepage": "https://github.com/stjepang/cache-padded",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "cb3648affd47ac005823a800179e95058ac95375407b7306c428e744723e0374",
+  "raw_entry": "Package: librust-cache-padded-dev\nSource: rust-cache-padded (1.1.1-1)\nVersion: 1.1.1-1+b1\nInstalled-Size: 51\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-cache-padded+default-dev (= 1.1.1-1+b1), librust-cache-padded-1+default-dev (= 1.1.1-1+b1), librust-cache-padded-1-dev (= 1.1.1-1+b1), librust-cache-padded-1.1+default-dev (= 1.1.1-1+b1), librust-cache-padded-1.1-dev (= 1.1.1-1+b1), librust-cache-padded-1.1.1+default-dev (= 1.1.1-1+b1), librust-cache-padded-1.1.1-dev (= 1.1.1-1+b1)\nDescription: Prevent false sharing by padding and aligning to the length of a cache line - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/stjepang/cache-padded\nDescription-md5: b505126d6371c9b31ed418ef3ccd7397\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-cache-padded/librust-cache-padded-dev_1.1.1-1+b1_amd64.deb\nSize: 10904\nMD5sum: c7cdbdaebcc63b489a6cac1ca8e659c6\nSHA256: cb3648affd47ac005823a800179e95058ac95375407b7306c428e744723e0374"
+}

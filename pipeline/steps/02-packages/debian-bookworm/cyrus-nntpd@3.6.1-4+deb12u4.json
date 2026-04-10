@@ -1,0 +1,8 @@
+{
+  "package_id": "cyrus-nntpd@3.6.1-4+deb12u4",
+  "homepage": "https://www.cyrusimap.org/",
+  "maintainer": "Debian Cyrus Team <team+cyrus@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f139e40a0e2402472a7864d1b767f1cb95e71f7eb53815f4fec9f20bb3a1ebd7",
+  "raw_entry": "Package: cyrus-nntpd\nSource: cyrus-imapd\nVersion: 3.6.1-4+deb12u4\nInstalled-Size: 319\nMaintainer: Debian Cyrus Team <team+cyrus@tracker.debian.org>\nArchitecture: amd64\nProvides: news-transport-system\nDepends: cyrus-common (= 3.6.1-4+deb12u4), libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libsasl2-2 (>= 2.1.28+dfsg), libssl3 (>= 3.0.0), libwrap0 (>= 7.6-4~), zlib1g (>= 1:1.1.4)\nConflicts: news-transport-system\nDescription: Cyrus mail system - NNTP support\nHomepage: https://www.cyrusimap.org/\nDescription-md5: bcca7012a9781e9e61073187c18156df\nTag: interface::daemon, network::server, protocol::nntp, role::metapackage,\n role::program\nSection: mail\nPriority: optional\nFilename: pool/main/c/cyrus-imapd/cyrus-nntpd_3.6.1-4+deb12u4_amd64.deb\nSize: 141932\nMD5sum: d1514ea79a71ef13a3b1efab5b8d43c3\nSHA256: f139e40a0e2402472a7864d1b767f1cb95e71f7eb53815f4fec9f20bb3a1ebd7"
+}

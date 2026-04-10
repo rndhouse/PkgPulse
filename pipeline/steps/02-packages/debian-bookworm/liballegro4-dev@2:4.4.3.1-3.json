@@ -1,0 +1,8 @@
+{
+  "package_id": "liballegro4-dev@2:4.4.3.1-3",
+  "homepage": "http://www.liballeg.org",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5035a605e701100b687455e1cab25b46a29e4d4c2aec952cf225276c439ffc5d",
+  "raw_entry": "Package: liballegro4-dev\nSource: allegro4.4\nVersion: 2:4.4.3.1-3\nInstalled-Size: 1242\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: liballegro-dev, liballegro-dev-common, liballegro4.2-dev, liballegro4a\nProvides: liballegro-dev, liballegro4.2-dev\nDepends: liballegro4.4 (= 2:4.4.3.1-3), libc6 (>= 2.33), libjpgalleg4.4 (>= 2:4.4.3.1), libxext-dev, libx11-dev, libxpm-dev, libxxf86vm-dev, libxcursor-dev\nConflicts: liballegro-dev, liballegro-dev-common, liballegro4.2-dev, liballegro4a\nDescription: development files for the Allegro library\nHomepage: http://www.liballeg.org\nDescription-md5: 5b17ce6a77ff7eb24483c5ae33ba5961\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/a/allegro4.4/liballegro4-dev_4.4.3.1-3_amd64.deb\nSize: 293740\nMD5sum: 424f7d5b0ebb57d869fbd7ac48086355\nSHA256: 5035a605e701100b687455e1cab25b46a29e4d4c2aec952cf225276c439ffc5d"
+}

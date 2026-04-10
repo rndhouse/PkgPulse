@@ -1,0 +1,8 @@
+{
+  "package_id": "inadyn@2.10.0-1",
+  "homepage": "https://github.com/troglobit/inadyn",
+  "maintainer": "Benda Xu <orv@debian.org>",
+  "original_maintainer": null,
+  "sha256": "487a1bfb38d9e22258ed20c27afd5f09121c1497fe45b6a6764f25ae7bb55910",
+  "raw_entry": "Package: inadyn\nVersion: 2.10.0-1\nInstalled-Size: 205\nMaintainer: Benda Xu <orv@debian.org>\nArchitecture: amd64\nProvides: dyndns-client\nDepends: sysvinit-utils (>= 3.0.5), libc6 (>= 2.34), libconfuse2 (>= 3.2.1~), libgnutls30 (>= 3.7.5), libnettle8\nPre-Depends: adduser, init-system-helpers (>= 1.54~)\nDescription: simple and small dynamic DNS client with HTTPS support\nHomepage: https://github.com/troglobit/inadyn\nDescription-md5: d6c47a5da371e00048230ae872f134a0\nTag: implemented-in::c, interface::commandline, interface::daemon,\n network::service, protocol::dns, role::program\nSection: net\nPriority: optional\nFilename: pool/main/i/inadyn/inadyn_2.10.0-1_amd64.deb\nSize: 79028\nMD5sum: 4b6a48116df5c76e9a15fe1029191c08\nSHA256: 487a1bfb38d9e22258ed20c27afd5f09121c1497fe45b6a6764f25ae7bb55910"
+}

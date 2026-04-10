@@ -1,0 +1,8 @@
+{
+  "package_id": "libfabric-dev@1.17.0-3",
+  "homepage": "https://ofiwg.github.io/libfabric/",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c5ebcf597fd912fdb6a07aa3b21bbfcf1abf016f10add737fa3cc1bf995b5e9c",
+  "raw_entry": "Package: libfabric-dev\nSource: libfabric\nVersion: 1.17.0-3\nInstalled-Size: 3817\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nReplaces: libfabric1 (<< 1.6.1-4)\nDepends: libfabric1 (= 1.17.0-3)\nBreaks: libfabric1 (<< 1.6.1-4)\nDescription: Development files for libfabric1\nMulti-Arch: same\nHomepage: https://ofiwg.github.io/libfabric/\nDescription-md5: 581f437ed44039a7cbaa9cd510300bce\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libf/libfabric/libfabric-dev_1.17.0-3_amd64.deb\nSize: 912268\nMD5sum: 18be9cce191662184cc31454d9f77db8\nSHA256: c5ebcf597fd912fdb6a07aa3b21bbfcf1abf016f10add737fa3cc1bf995b5e9c"
+}

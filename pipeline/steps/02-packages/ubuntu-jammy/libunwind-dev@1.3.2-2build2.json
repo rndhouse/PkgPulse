@@ -1,0 +1,8 @@
+{
+  "package_id": "libunwind-dev@1.3.2-2build2",
+  "homepage": "http://www.nongnu.org/libunwind",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Adrian Bunk <bunk@debian.org>",
+  "sha256": "ad45cae5f2d2e3ee2ff9d7941ac9fc251d4452e24ce8a79b7d5abfda892cb78f",
+  "raw_entry": "Package: libunwind-dev\nArchitecture: amd64\nVersion: 1.3.2-2build2\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: libunwind\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Adrian Bunk <bunk@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 5983\nProvides: libunwind8-dev\nDepends: libunwind8 (= 1.3.2-2build2), liblzma-dev\nConflicts: libunwind1-dev, libunwind7-dev\nReplaces: libunwind8-dev (<< 1.1-3.2)\nFilename: pool/main/libu/libunwind/libunwind-dev_1.3.2-2build2_amd64.deb\nSize: 1881594\nMD5sum: 8e6b2d07216126bf5b2f55db1d7cad24\nSHA1: 9dede1ef4ad17246807861c2c25fc18f564bcfa8\nSHA256: ad45cae5f2d2e3ee2ff9d7941ac9fc251d4452e24ce8a79b7d5abfda892cb78f\nSHA512: 1b977ab36668dab0686ad19b3b41ec705db78b2719ae05d20a5d810b99ea7a66f7ddbd66db7708d10ff01e5df49b003986180a9ead0499c1bfc9741e7247ff2b\nHomepage: http://www.nongnu.org/libunwind\nDescription: library to determine the call-chain of a program - development\nDescription-md5: 968fa5fbcdf32543dedc4d9d40405c26"
+}

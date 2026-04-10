@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-client-14@14.2-1ubuntu1",
+  "homepage": "http://www.postgresql.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "sha256": "89f005da94a0a7ba6c10675eca54325202f803f56d44c2d8a192d63a45794b79",
+  "raw_entry": "Package: postgresql-client-14\nArchitecture: amd64\nVersion: 14.2-1ubuntu1\nMulti-Arch: foreign\nPriority: optional\nSection: database\nSource: postgresql-14\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 3796\nProvides: postgresql-client\nDepends: libpq5 (>= 14.2), postgresql-client-common (>= 182~), sensible-utils, libc6 (>= 2.34), libreadline8 (>= 6.0), libssl3 (>= 3.0.0~~alpha1), zlib1g (>= 1:1.1.4)\nSuggests: postgresql-14, postgresql-doc-14\nFilename: pool/main/p/postgresql-14/postgresql-client-14_14.2-1ubuntu1_amd64.deb\nSize: 1216590\nMD5sum: 7983461f97c77f68048290adad935fb2\nSHA1: b7ea03ad6b1d62788523362ea683c062e9a3ff8f\nSHA256: 89f005da94a0a7ba6c10675eca54325202f803f56d44c2d8a192d63a45794b79\nSHA512: d6e311e296dad9b01873825067eda322d603eb6459ebb8220e136e391d11d76b0c97f807aebbad4ab64f3afb62ba33e847fb18b0d3de0beef934d8709767bb92\nHomepage: http://www.postgresql.org/\nDescription: front-end programs for PostgreSQL 14\nTask: postgresql-server\nDescription-md5: bc455e17ffcb437c0e862750b57060d0"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "terser@5.16.5-2",
+  "homepage": "https://terser.org/",
+  "maintainer": "Debian Javascript Maintainers <pkg-javascript-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "76868241b725cd8fe1f9f154dcac96e561509930979f01f7de60d694896c5155",
+  "raw_entry": "Package: terser\nSource: node-terser\nVersion: 5.16.5-2\nInstalled-Size: 32\nMaintainer: Debian Javascript Maintainers <pkg-javascript-devel@lists.alioth.debian.org>\nArchitecture: all\nReplaces: uglifyjs.terser (<< 4.8.0-1~)\nDepends: node-commander (>= 7), node-terser (= 5.16.5-2), nodejs:any\nRecommends: node-source-map-support\nSuggests: node-acorn\nBreaks: uglifyjs.terser (<< 4.8.0-1~)\nDescription: parser/mangler/compressor for ES6+ - CLI tool\nMulti-Arch: foreign\nHomepage: https://terser.org/\nDescription-md5: fffba1807075157f85104d975686268c\nSection: javascript\nPriority: optional\nFilename: pool/main/n/node-terser/terser_5.16.5-2_all.deb\nSize: 16532\nMD5sum: 4167320a921e460b05892e297420f619\nSHA256: 76868241b725cd8fe1f9f154dcac96e561509930979f01f7de60d694896c5155"
+}

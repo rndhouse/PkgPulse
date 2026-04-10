@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-mingw-w64-i686-posix-runtime@12.2.0-14+deb12u1+25.2+b1",
+  "homepage": "https://www.gnu.org/software/gcc/",
+  "maintainer": "Stephen Kitt <skitt@debian.org>",
+  "original_maintainer": null,
+  "sha256": "efff508ea51549bbc91c9f40206e5007a08a33c78e805b898ddd9edb5573fba6",
+  "raw_entry": "Package: gcc-mingw-w64-i686-posix-runtime\nSource: gcc-mingw-w64 (25.2)\nVersion: 12.2.0-14+deb12u1+25.2+b1\nInstalled-Size: 47953\nMaintainer: Stephen Kitt <skitt@debian.org>\nArchitecture: amd64\nReplaces: g++-mingw-w64-i686 (<< 9.3.0-8+22), gcc-mingw-w64-i686 (<< 9.3.0-8+22), gfortran-mingw-w64-i686 (<< 9.3.0-8+22), gnat-mingw-w64-i686 (<< 9.3.0-8+22), gobjc-mingw-w64-i686 (<< 9.3.0-8+22)\nDepends: gcc-mingw-w64-base (= 12.2.0-14+deb12u1+25.2+b1)\nBreaks: g++-mingw-w64-i686 (<< 9.3.0-8+22), gcc-mingw-w64-i686 (<< 9.3.0-8+22), gfortran-mingw-w64-i686 (<< 9.3.0-8+22), gnat-mingw-w64-i686 (<< 9.3.0-8+22), gobjc-mingw-w64-i686 (<< 9.3.0-8+22)\nDescription: GNU Compiler Collection for MinGW-w64, i686/POSIX\nHomepage: https://www.gnu.org/software/gcc/\nBuilt-Using: gcc-12 (= 12.2.0-14+deb12u1)\nDescription-md5: 8cf4db2a61554a8b638d718263fa1896\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-mingw-w64/gcc-mingw-w64-i686-posix-runtime_12.2.0-14+deb12u1+25.2+b1_amd64.deb\nSize: 11490476\nMD5sum: 63bb7b4c8737f5e162b6c98f16e187b4\nSHA256: efff508ea51549bbc91c9f40206e5007a08a33c78e805b898ddd9edb5573fba6"
+}

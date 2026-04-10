@@ -1,0 +1,8 @@
+{
+  "package_id": "busybox-static@1:1.35.0-4+b7",
+  "homepage": "http://www.busybox.net",
+  "maintainer": "Debian Install System Team <debian-boot@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "614744fe5088e932c6521fa3cca7d507b1992f6944cc8d8c25768decdd9bfaf8",
+  "raw_entry": "Package: busybox-static\nSource: busybox (1:1.35.0-4)\nVersion: 1:1.35.0-4+b7\nInstalled-Size: 2023\nMaintainer: Debian Install System Team <debian-boot@lists.debian.org>\nArchitecture: amd64\nReplaces: busybox\nProvides: busybox\nConflicts: busybox\nDescription: Standalone rescue shell with tons of builtin utilities\nHomepage: http://www.busybox.net\nBuilt-Using: glibc (= 2.36-9+deb12u13)\nDescription-md5: 1ccce12e08e4aa13a2e6bdd5ffb85b65\nTag: admin::recovery, interface::shell, role::program, scope::utility,\n use::login, works-with::file\nSection: shells\nPriority: optional\nFilename: pool/main/b/busybox/busybox-static_1.35.0-4+b7_amd64.deb\nSize: 927704\nMD5sum: 3268438913ee7cbdb1e3dd7f7fda433a\nSHA256: 614744fe5088e932c6521fa3cca7d507b1992f6944cc8d8c25768decdd9bfaf8"
+}

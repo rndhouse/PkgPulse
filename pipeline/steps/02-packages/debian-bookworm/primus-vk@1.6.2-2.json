@@ -1,0 +1,8 @@
+{
+  "package_id": "primus-vk@1.6.2-2",
+  "homepage": "https://github.com/felixdoerre/primus_vk",
+  "maintainer": "Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "971de68a38d949b2add943a0eb15018fea0110c6b897f28de06f82c4b8dbb0bb",
+  "raw_entry": "Package: primus-vk\nVersion: 1.6.2-2\nInstalled-Size: 18\nMaintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>\nArchitecture: all\nReplaces: primus-vk-nvidia (<< 1.4-2~)\nDepends: primus, libprimus-vk1\nSuggests: primus-vk-nvidia\nBreaks: primus-vk-nvidia (<< 1.4-2~)\nDescription: Vulkan layer for GPU offloading\nHomepage: https://github.com/felixdoerre/primus_vk\nDescription-md5: f31384e21e05aff86907e8c0495ecc4f\nSection: utils\nPriority: optional\nFilename: pool/main/p/primus-vk/primus-vk_1.6.2-2_all.deb\nSize: 4184\nMD5sum: 2fb88bbad17057e6a13befbd26cd5ee7\nSHA256: 971de68a38d949b2add943a0eb15018fea0110c6b897f28de06f82c4b8dbb0bb"
+}

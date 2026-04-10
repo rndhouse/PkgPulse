@@ -1,0 +1,8 @@
+{
+  "package_id": "cinnamon-session@5.6.0-1",
+  "homepage": "http://cinnamon.linuxmint.com",
+  "maintainer": "Debian Cinnamon Team <debian-cinnamon@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "78506febc05383ea91074ac6bd5a67a623597f57ea26e3811b161ceeccd11a36",
+  "raw_entry": "Package: cinnamon-session\nVersion: 5.6.0-1\nInstalled-Size: 444\nMaintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>\nArchitecture: amd64\nProvides: x-session-manager\nDepends: cinnamon-desktop-data (>= 5.2), cinnamon-session-common (= 5.6.0-1), default-dbus-session-bus | dbus-session-bus, upower, dconf-gsettings-backend | gsettings-backend, libc6 (>= 2.34), libcairo2 (>= 1.2.4), libcanberra0 (>= 0.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libgl1, libglib2.0-0 (>= 2.45.3), libgtk-3-0 (>= 3.0.0), libice6 (>= 1:1.0.0), libsm6, libsystemd0, libx11-6, libxapp1 (>= 1.0.4), libxau6 (>= 1:1.0.9), libxcomposite1 (>= 1:0.4.5), libxext6, libxrender1, libxtst6\nRecommends: cinnamon-l10n (>= 5.2)\nBreaks: cinnamon (<< 5.2~), cinnamon-core (<< 5.2~)\nDescription: Cinnamon Session Manager - Minimal runtime\nHomepage: http://cinnamon.linuxmint.com\nDescription-md5: 0361118c974a1d7833385553aa7c1bab\nTag: uitoolkit::gtk\nSection: x11\nPriority: optional\nFilename: pool/main/c/cinnamon-session/cinnamon-session_5.6.0-1_amd64.deb\nSize: 117804\nMD5sum: 5fda35326168468b577122404b18da14\nSHA256: 78506febc05383ea91074ac6bd5a67a623597f57ea26e3811b161ceeccd11a36"
+}

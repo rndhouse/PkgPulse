@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-common-idpf23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/nics/idpf.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d9eec59c813c31a7e64337bfcf962d445589c013a0d8030031ff5ff15e46b588",
+  "raw_entry": "Package: librte-common-idpf23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 63\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-telemetry23 (>= 21.08)\nDescription: Data Plane Development Kit (librte-common-idpf runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/nics/idpf.html\nDescription-md5: 0b8f1d574338a6c32e192929277e0500\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-common-idpf23_22.11.11-0+deb12u1_amd64.deb\nSize: 20480\nMD5sum: 55e9b7a735fe37dd1e341b2d212c0055\nSHA256: d9eec59c813c31a7e64337bfcf962d445589c013a0d8030031ff5ff15e46b588"
+}

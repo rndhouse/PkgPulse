@@ -1,0 +1,8 @@
+{
+  "package_id": "grml-debootstrap@0.103",
+  "homepage": "https://grml.org/grml-debootstrap/",
+  "maintainer": "Grml Team <team@grml.org>",
+  "original_maintainer": null,
+  "sha256": "11e42540ce31406c840280f03803ffb15374eb5ad69f777f623f4d5116fe6619",
+  "raw_entry": "Package: grml-debootstrap\nVersion: 0.103\nInstalled-Size: 311\nMaintainer: Grml Team <team@grml.org>\nArchitecture: all\nDepends: debian-archive-keyring, debootstrap (>= 0.3.3.3) | cdebootstrap (>= 0.3.16), e2fsprogs, fdisk | util-linux (<< 2.29.2-3~), gawk, kmod\nRecommends: dialog, kpartx, parted, qemu-utils\nDescription: wrapper around debootstrap for installing pure Debian\nHomepage: https://grml.org/grml-debootstrap/\nDescription-md5: 637b80e290fb0ee3d778af7f1a53dfd7\nSection: admin\nPriority: optional\nFilename: pool/main/g/grml-debootstrap/grml-debootstrap_0.103_all.deb\nSize: 152924\nMD5sum: f1d012d11e0225ca65615fba67da474d\nSHA256: 11e42540ce31406c840280f03803ffb15374eb5ad69f777f623f4d5116fe6619"
+}

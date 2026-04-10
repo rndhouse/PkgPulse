@@ -1,0 +1,8 @@
+{
+  "package_id": "libvirt-daemon-driver-qemu@9.0.0-4+deb12u2",
+  "homepage": "https://libvirt.org/",
+  "maintainer": "Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8559d4b17056ae3308e1c67f6600326aac9fcad1a9eb1d40d9556e968b15b5b7",
+  "raw_entry": "Package: libvirt-daemon-driver-qemu\nSource: libvirt\nVersion: 9.0.0-4+deb12u2\nInstalled-Size: 2098\nMaintainer: Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libvirt-clients (<< 6.9.0-2~)\nDepends: libvirt0 (= 9.0.0-4+deb12u2), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libglib2.0-0 (>= 2.43.2), libgnutls30 (>= 3.7.0), libselinux1 (>= 3.1~), libxml2 (>= 2.7.4)\nRecommends: swtpm, swtpm-tools\nBreaks: libvirt-clients (<< 6.9.0-2~)\nDescription: Virtualization daemon QEMU connection driver\nHomepage: https://libvirt.org/\nDescription-md5: ccb5ee8b1a53290fdedfd923601bb4e0\nSection: admin\nPriority: optional\nFilename: pool/main/libv/libvirt/libvirt-daemon-driver-qemu_9.0.0-4+deb12u2_amd64.deb\nSize: 780828\nMD5sum: cb2bddfa84e3042fae48acc7d7b688dd\nSHA256: 8559d4b17056ae3308e1c67f6600326aac9fcad1a9eb1d40d9556e968b15b5b7"
+}

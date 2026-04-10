@@ -1,0 +1,8 @@
+{
+  "package_id": "libmikmod-dev@3.3.11.1-7",
+  "homepage": "http://mikmod.sf.net/",
+  "maintainer": "Stephen Kitt <skitt@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5f586a3a3c70db12343f7ba6415a12048f94f893f8dabcca43fbe9e393f4986d",
+  "raw_entry": "Package: libmikmod-dev\nSource: libmikmod\nVersion: 3.3.11.1-7\nInstalled-Size: 920\nMaintainer: Stephen Kitt <skitt@debian.org>\nArchitecture: amd64\nReplaces: libmikmod-config (<< 3.3.11.1-5)\nDepends: libc6-dev, libmikmod3 (= 3.3.11.1-7)\nBreaks: libmikmod-config (<< 3.3.11.1-5)\nDescription: Portable sound library - development files\nMulti-Arch: same\nHomepage: http://mikmod.sf.net/\nDescription-md5: 9decf0eef32854cd26522f5a1ae8e9e1\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libm/libmikmod/libmikmod-dev_3.3.11.1-7_amd64.deb\nSize: 223824\nMD5sum: b7b4d3053fd713142e4deea7f29454ea\nSHA256: 5f586a3a3c70db12343f7ba6415a12048f94f893f8dabcca43fbe9e393f4986d"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-cgfs@1:5.0.2-1+deb12u3+b1",
+  "homepage": "https://linuxcontainers.org/",
+  "maintainer": "pkg-lxc <pkg-lxc-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d8187cd41117420b1f1f6e874fbcd4246f17cbefadd9f518678e36d2476a99cc",
+  "raw_entry": "Package: libpam-cgfs\nSource: lxc (1:5.0.2-1+deb12u3)\nVersion: 1:5.0.2-1+deb12u3+b1\nInstalled-Size: 62\nMaintainer: pkg-lxc <pkg-lxc-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libpam-runtime, libc6 (>= 2.34), libcap2 (>= 1:2.10), libgcc-s1 (>= 3.3.1), libpam0g (>= 0.99.7.1), libseccomp2 (>= 0.0.0~20120605), libselinux1 (>= 3.1~)\nConflicts: libpam-cgm\nDescription: PAM module for managing cgroups for LXC\nMulti-Arch: same\nHomepage: https://linuxcontainers.org/\nDescription-md5: e709f3eddd48d5ce8595be4d003fd4f5\nSection: admin\nPriority: optional\nFilename: pool/main/l/lxc/libpam-cgfs_5.0.2-1+deb12u3+b1_amd64.deb\nSize: 24068\nMD5sum: 79d3195513534121a344d72ca97b6530\nSHA256: d8187cd41117420b1f1f6e874fbcd4246f17cbefadd9f518678e36d2476a99cc"
+}

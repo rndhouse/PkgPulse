@@ -1,0 +1,8 @@
+{
+  "package_id": "fgallery@1.9.1+ds-1",
+  "homepage": "https://www.thregr.org/~wavexx/software/fgallery/",
+  "maintainer": "Debian PhotoTools Maintainers <pkg-phototools-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7fe568f91e1524ba4ad26ba11c6bf2da7abb0a724b6d8e77791450be056a19a1",
+  "raw_entry": "Package: fgallery\nVersion: 1.9.1+ds-1\nInstalled-Size: 169\nMaintainer: Debian PhotoTools Maintainers <pkg-phototools-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: libimage-exiftool-perl, libjson-perl, imagemagick, exiftran | libjpeg-turbo-progs, libjs-mootools, zip | p7zip-full\nRecommends: liblcms2-utils, facedetect\nSuggests: jpegoptim, pngcrush\nDescription: static HTML+JavaScript photo album generator\nHomepage: https://www.thregr.org/~wavexx/software/fgallery/\nDescription-md5: f40c5a95d52e2898ca3955038df417d6\nTag: implemented-in::perl, interface::commandline, interface::web,\n role::program, scope::application, use::browsing, use::organizing,\n web::application, works-with-format::jpg, works-with-format::png,\n works-with-format::tiff, works-with::image, works-with::image:raster\nSection: web\nPriority: optional\nFilename: pool/main/f/fgallery/fgallery_1.9.1+ds-1_all.deb\nSize: 103472\nMD5sum: b737dbd8265327318eb27fc7536bd480\nSHA256: 7fe568f91e1524ba4ad26ba11c6bf2da7abb0a724b6d8e77791450be056a19a1"
+}

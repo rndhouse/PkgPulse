@@ -1,0 +1,64 @@
+{
+  "requested_owner": "rhinstaller",
+  "package_count": 15,
+  "canonical_repo_count": 5,
+  "sample_repo_slugs": [
+    "rhinstaller/dasbus",
+    "rhinstaller/efivar",
+    "rhinstaller/fwupdate",
+    "rhinstaller/isomd5sum",
+    "rhinstaller/pesign"
+  ],
+  "sample_package_ids": [
+    "efivar@37-6",
+    "efivar@37-6ubuntu2",
+    "fwupdate@12-7",
+    "isomd5sum@1:1.2.3-5+b4",
+    "libefiboot-dev@37-6",
+    "libefiboot-dev@37-6ubuntu2",
+    "libefiboot1@37-6",
+    "libefiboot1@37-6ubuntu2",
+    "libefivar-dev@37-6",
+    "libefivar-dev@37-6ubuntu2",
+    "libefivar1@37-6",
+    "libefivar1@37-6ubuntu2",
+    "pesign@0.112-6",
+    "python3-dasbus@1.7-1",
+    "python3-pyisomd5sum@1:1.2.3-5+b4"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_alias_to_existing_responsive_steward",
+      "responsive_steward_name": "Red Hat",
+      "responsive_steward_kind": "corporation",
+      "suggested_responsive_steward_slug": "red-hat",
+      "suggested_primary_github_owner": "redhat",
+      "suggested_github_owner_aliases": [
+        "rhinstaller"
+      ],
+      "suggested_domains": [
+        "redhat.com"
+      ],
+      "existing_registry_responsive_steward_slug": "red-hat",
+      "rationale": "Red Hat installer project namespace maps cleanly to the existing Red Hat steward."
+    }
+  }
+}

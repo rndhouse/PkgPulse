@@ -1,0 +1,71 @@
+{
+  "requested_owner": "voxpupuli",
+  "package_count": 15,
+  "canonical_repo_count": 15,
+  "sample_repo_slugs": [
+    "voxpupuli/facterdb",
+    "voxpupuli/hiera-eyaml",
+    "voxpupuli/json-schemad",
+    "voxpupuli/librarian",
+    "voxpupuli/librarian-puppet",
+    "voxpupuli/metadata-json-lint",
+    "voxpupuli/puppet-alternatives",
+    "voxpupuli/puppet-collectd",
+    "voxpupuli/puppet-corosync",
+    "voxpupuli/puppet-posix-acl",
+    "voxpupuli/puppet-rabbitmq",
+    "voxpupuli/puppet-ssh_keygen",
+    "voxpupuli/puppet-syntax",
+    "voxpupuli/pypuppetdb",
+    "voxpupuli/rspec-puppet-facts"
+  ],
+  "sample_package_ids": [
+    "facterdb@1.12.1-1",
+    "hiera-eyaml@3.3.0-1",
+    "librarian-puppet@3.0.1-1",
+    "metadata-json-lint@3.0.0-2",
+    "puppet-module-puppetlabs-rabbitmq@8.5.0-7",
+    "puppet-module-voxpupuli-alternatives@3.0.0-5",
+    "puppet-module-voxpupuli-collectd@11.0.0-4",
+    "puppet-module-voxpupuli-corosync@6.0.1-3",
+    "puppet-module-voxpupuli-posix-acl@1.0.1-3",
+    "puppet-module-voxpupuli-ssh-keygen@2.0.1-4",
+    "python3-pypuppetdb@2.2.0-1",
+    "ruby-json-schema@2.8.1-4",
+    "ruby-librarian@0.6.4-4",
+    "ruby-puppet-syntax@3.2.1-1",
+    "ruby-rspec-puppet-facts@2.0.3-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "Vox Pupuli",
+      "responsive_steward_kind": "community_org",
+      "suggested_responsive_steward_slug": "voxpupuli",
+      "suggested_primary_github_owner": "voxpupuli",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [
+        "voxpupuli.org"
+      ],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Established community-maintained Puppet ecosystem org."
+    }
+  }
+}

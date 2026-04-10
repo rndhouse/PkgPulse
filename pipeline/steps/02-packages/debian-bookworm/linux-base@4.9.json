@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-base@4.9",
+  "homepage": null,
+  "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "98be49c7067b058535496222a03a559b0fc205befa5b4e7ca5e1043ce708109a",
+  "raw_entry": "Package: linux-base\nVersion: 4.9\nInstalled-Size: 77\nMaintainer: Debian Kernel Team <debian-kernel@lists.debian.org>\nArchitecture: all\nReplaces: kernel-common (<= 13.018+nmu1)\nDepends: debconf (>= 0.5) | debconf-2.0\nBreaks: kernel-common (<= 13.018+nmu1), linux-perf (<< 5.16.2-1~exp1)\nDescription: Linux image base package\nMulti-Arch: foreign\nDescription-md5: 441643227abc8006d7ae05aa2312ff51\nTag: admin::boot, devel::lang:perl, devel::library, implemented-in::c,\n implemented-in::perl, implemented-in::shell, role::devel-lib,\n role::metapackage, role::program\nSection: kernel\nPriority: optional\nFilename: pool/main/l/linux-base/linux-base_4.9_all.deb\nSize: 31784\nMD5sum: 85b95cf515416ea18c856b37f7d41971\nSHA256: 98be49c7067b058535496222a03a559b0fc205befa5b4e7ca5e1043ce708109a"
+}

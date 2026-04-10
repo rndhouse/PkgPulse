@@ -1,0 +1,8 @@
+{
+  "package_id": "libaa-bin@1.4p5-50",
+  "homepage": "http://aa-project.sourceforge.net/aalib/",
+  "maintainer": "Jonathan Carter <jcc@debian.org>",
+  "original_maintainer": null,
+  "sha256": "268571e8c059ac548b1fced540a3dcd9d4027f5e440ee3fe6dc0a3b5572fadab",
+  "raw_entry": "Package: libaa-bin\nSource: aalib\nVersion: 1.4p5-50\nInstalled-Size: 81\nMaintainer: Jonathan Carter <jcc@debian.org>\nArchitecture: amd64\nReplaces: aalib-bin\nProvides: aalib-bin\nDepends: libaa1 (= 1.4p5-50), libc6 (>= 2.4)\nConflicts: aalib-bin\nDescription: sample programs using aalib\nHomepage: http://aa-project.sourceforge.net/aalib/\nDescription-md5: aceb0e45b1024860e2efa4f03f15d19a\nTag: devel::examples, implemented-in::c, role::program, uitoolkit::ncurses,\n use::converting, use::entertaining, use::playing, use::viewing,\n works-with::audio, works-with::image, works-with::video\nSection: text\nPriority: optional\nFilename: pool/main/a/aalib/libaa-bin_1.4p5-50_amd64.deb\nSize: 9216\nMD5sum: 184bccccfd56b845da06b7624283652c\nSHA256: 268571e8c059ac548b1fced540a3dcd9d4027f5e440ee3fe6dc0a3b5572fadab"
+}

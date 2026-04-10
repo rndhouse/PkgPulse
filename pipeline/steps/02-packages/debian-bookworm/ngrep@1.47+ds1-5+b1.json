@@ -1,0 +1,8 @@
+{
+  "package_id": "ngrep@1.47+ds1-5+b1",
+  "homepage": "https://github.com/jpr5/ngrep",
+  "maintainer": "Romain Francoise <rfrancoise@debian.org>",
+  "original_maintainer": null,
+  "sha256": "432677e68618112ab6e686bceb22b9432067cb7ccfd77d32c9b34e0fbf07f384",
+  "raw_entry": "Package: ngrep\nSource: ngrep (1.47+ds1-5)\nVersion: 1.47+ds1-5+b1\nInstalled-Size: 78\nMaintainer: Romain Francoise <rfrancoise@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libnet1 (>= 1.1.2.1), libpcap0.8 (>= 0.9.8), libpcre2-8-0 (>= 10.22)\nDescription: grep for network traffic\nHomepage: https://github.com/jpr5/ngrep\nDescription-md5: 8a3f8312388527a9d518e8ed9294e2ba\nTag: interface::commandline, network::scanner, role::program, scope::utility,\n use::searching\nSection: net\nPriority: optional\nFilename: pool/main/n/ngrep/ngrep_1.47+ds1-5+b1_amd64.deb\nSize: 39844\nMD5sum: c7f6ec1a9e19c698f46027c8854b5d70\nSHA256: 432677e68618112ab6e686bceb22b9432067cb7ccfd77d32c9b34e0fbf07f384"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "mumps-test@5.5.1-1",
+  "homepage": "http://mumps-solver.org/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3386c0d4529c9dd42f33437927f13a873da08b31d4788248accde7a0b9bf5656",
+  "raw_entry": "Package: mumps-test\nSource: mumps\nVersion: 5.5.1-1\nInstalled-Size: 119\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgfortran5 (>= 10), libmumps-5.5 (>= 5.5.1), libopenmpi3 (>= 4.1.4)\nSuggests: mpi-default-bin\nDescription: Example/test binaries using MUMPS\nHomepage: http://mumps-solver.org/\nDescription-md5: 8d200f9cb9fe070eeca2c4e4e51c0ab7\nSection: math\nPriority: optional\nFilename: pool/main/m/mumps/mumps-test_5.5.1-1_amd64.deb\nSize: 34040\nMD5sum: 2dfab3aefbadb36871acd173d857dd42\nSHA256: 3386c0d4529c9dd42f33437927f13a873da08b31d4788248accde7a0b9bf5656"
+}

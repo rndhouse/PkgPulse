@@ -1,0 +1,8 @@
+{
+  "package_id": "avrdude@7.1+dfsg-3",
+  "homepage": "https://github.com/avrdudes/avrdude/",
+  "maintainer": "Milan Kupcevic <milan@debian.org>",
+  "original_maintainer": null,
+  "sha256": "efce51a97f5f8c13f08e872c1508fa9afc8721778b9f78f1c80c922070308451",
+  "raw_entry": "Package: avrdude\nVersion: 7.1+dfsg-3\nInstalled-Size: 1607\nMaintainer: Milan Kupcevic <milan@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libelf1 (>= 0.142), libftdi1, libhidapi-libusb0 (>= 0.8.0~rc1+git20140201.3a66d4e+dfsg), libreadline8 (>= 6.0), libusb-0.1-4 (>= 2:0.1.12)\nSuggests: dfu-programmer, avrdude-doc\nDescription: software for programming Atmel AVR microcontrollers\nHomepage: https://github.com/avrdudes/avrdude/\nDescription-md5: 39f53585d0a5d8a4c5c1d57f7789eace\nTag: devel::machinecode, field::electronics, hardware::embedded,\n implemented-in::c, interface::commandline, role::program,\n scope::utility, uitoolkit::ncurses\nSection: electronics\nPriority: optional\nFilename: pool/main/a/avrdude/avrdude_7.1+dfsg-3_amd64.deb\nSize: 409280\nMD5sum: a783f1d8afe19988ca99aec21f9e0f87\nSHA256: efce51a97f5f8c13f08e872c1508fa9afc8721778b9f78f1c80c922070308451"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libxine2@1.2.13-1",
+  "homepage": "https://sourceforge.net/projects/xine/",
+  "maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8a314b43679e1f91756b706032512c68c132f72e98f26884c34ad147137ede15",
+  "raw_entry": "Package: libxine2\nSource: xine-lib-1.2\nVersion: 1.2.13-1\nInstalled-Size: 6\nMaintainer: Patrick Matthäi <pmatthaei@debian.org>\nArchitecture: amd64\nDepends: libxine2-bin (= 1.2.13-1), libxine2-plugins (= 1.2.13-1) | libxine2-misc-plugins (= 1.2.13-1)\nRecommends: libxine2-ffmpeg\nSuggests: libxine2-doc, xine-ui\nDescription: xine media player library – metapackage\nMulti-Arch: same\nHomepage: https://sourceforge.net/projects/xine/\nDescription-md5: 957a2236c5b1f440d30843f5b2e99399\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/x/xine-lib-1.2/libxine2_1.2.13-1_amd64.deb\nSize: 1316\nMD5sum: fbc4ab86c0521fb43ff2342d27881dbd\nSHA256: 8a314b43679e1f91756b706032512c68c132f72e98f26884c34ad147137ede15"
+}

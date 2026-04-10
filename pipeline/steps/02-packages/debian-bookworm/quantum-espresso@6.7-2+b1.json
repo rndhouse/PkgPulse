@@ -1,0 +1,8 @@
+{
+  "package_id": "quantum-espresso@6.7-2+b1",
+  "homepage": "http://www.quantum-espresso.org/",
+  "maintainer": "Debichem Team <debichem-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "368d8a8caafa07d184948f2eb8ba9b4becc324c2d3f7df64557ab81df384a8d5",
+  "raw_entry": "Package: quantum-espresso\nSource: espresso (6.7-2)\nVersion: 6.7-2+b1\nInstalled-Size: 280367\nMaintainer: Debichem Team <debichem-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libblas3 | libblas.so.3, libc6 (>= 2.33), libfftw3-double3 (>= 3.3.5), libgcc-s1 (>= 4.0), libgfortran5 (>= 10), liblapack3 | liblapack.so.3, libopenmpi3 (>= 4.1.2), libscalapack-openmpi2.2 (>= 2.2.1)\nRecommends: quantum-espresso-data\nDescription: Electronic-Structure and Ab-Initio Molecular Dynamics Suite\nHomepage: http://www.quantum-espresso.org/\nDescription-md5: b487171011d797e0b2f3c854945317fd\nTag: role::program\nSection: science\nPriority: optional\nFilename: pool/main/e/espresso/quantum-espresso_6.7-2+b1_amd64.deb\nSize: 47638100\nMD5sum: 5db8907cb84ce86c8f968b5a4ec4a0b1\nSHA256: 368d8a8caafa07d184948f2eb8ba9b4becc324c2d3f7df64557ab81df384a8d5"
+}

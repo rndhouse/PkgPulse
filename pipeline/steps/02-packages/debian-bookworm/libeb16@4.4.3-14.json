@@ -1,0 +1,8 @@
+{
+  "package_id": "libeb16@4.4.3-14",
+  "homepage": "http://www.sra.co.jp/people/m-kasahr/eb/",
+  "maintainer": "Tatsuya Kinoshita <tats@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9dc2a4852c42dda04d56f1c320e7a3850f1a6f582ff8a15f8673aee18d71833a",
+  "raw_entry": "Package: libeb16\nSource: eb\nVersion: 4.4.3-14\nInstalled-Size: 282\nMaintainer: Tatsuya Kinoshita <tats@debian.org>\nArchitecture: amd64\nReplaces: libeb, libeb12, libeb13, libeb4, libeb5, libeb6, libeb7\nDepends: libc6 (>= 2.15), zlib1g (>= 1:1.1.4)\nSuggests: libeb16-dev, eb-utils, eb-doc\nConflicts: eb-utils (<= 4.3-1), libeb, libeb12, libeb13, libeb4, libeb5, libeb6, libeb7\nDescription: C library for accessing electronic books (runtime files)\nMulti-Arch: same\nHomepage: http://www.sra.co.jp/people/m-kasahr/eb/\nDescription-md5: ef3d59afc86c5ba1446132c71a86882a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/eb/libeb16_4.4.3-14_amd64.deb\nSize: 95400\nMD5sum: 85bcf51ae35537cd3c7c380220372f33\nSHA256: 9dc2a4852c42dda04d56f1c320e7a3850f1a6f582ff8a15f8673aee18d71833a"
+}

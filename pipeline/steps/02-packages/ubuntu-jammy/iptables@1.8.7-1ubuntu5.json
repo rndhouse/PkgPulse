@@ -1,0 +1,8 @@
+{
+  "package_id": "iptables@1.8.7-1ubuntu5",
+  "homepage": "https://www.netfilter.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "sha256": "26daf66f7a951678f08f89c2bf2b4afabd20e8b7a1978e763c8899c05820ef7f",
+  "raw_entry": "Package: iptables\nArchitecture: amd64\nVersion: 1.8.7-1ubuntu5\nMulti-Arch: foreign\nPriority: standard\nSection: net\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2837\nDepends: libip4tc2 (= 1.8.7-1ubuntu5), libip6tc2 (= 1.8.7-1ubuntu5), libxtables12 (= 1.8.7-1ubuntu5), netbase (>= 6.0), libc6 (>= 2.34), libmnl0 (>= 1.0.3-4~), libnetfilter-conntrack3 (>= 1.0.6), libnfnetlink0, libnftnl11 (>= 1.1.5)\nSuggests: firewalld, kmod, nftables\nBreaks: iptables-nftables-compat (<< 1.6.2~)\nReplaces: iptables-nftables-compat (<< 1.6.2~)\nFilename: pool/main/i/iptables/iptables_1.8.7-1ubuntu5_amd64.deb\nSize: 455292\nMD5sum: 0b0833957ee809f7f2238563eaabc08b\nSHA1: 72068a96fe27249631a2e6f429330acc51b8c19b\nSHA256: 26daf66f7a951678f08f89c2bf2b4afabd20e8b7a1978e763c8899c05820ef7f\nSHA512: 960511db243aeb7ccb8a13b8626108a121b5b510a6424fa661e9a49c07156239bfc73b3c22c9b8d15d08b11ff031823647484e91fef5e73f3e7ef8ab5900d325\nHomepage: https://www.netfilter.org/\nDescription: administration tools for packet filtering and NAT\nTask: standard\nDescription-md5: 36afb86c9baa5ee22ce73b982a9e4bf0"
+}

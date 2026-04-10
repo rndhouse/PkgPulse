@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-apparmor@3.0.8-3",
+  "homepage": "https://apparmor.net/",
+  "maintainer": "Debian AppArmor Team <pkg-apparmor-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b16a5823b4455896d50fb212ad1410842e67d8eef26f00e98cd885eee3125736",
+  "raw_entry": "Package: libpam-apparmor\nSource: apparmor\nVersion: 3.0.8-3\nInstalled-Size: 41\nMaintainer: Debian AppArmor Team <pkg-apparmor-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libapparmor1 (>= 2.6~devel), libc6 (>= 2.4), libpam0g (>= 0.99.7.1)\nDescription: changehat AppArmor library as a PAM module\nHomepage: https://apparmor.net/\nDescription-md5: 918c214ce48cc6f3fc9db6a4756692b1\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/a/apparmor/libpam-apparmor_3.0.8-3_amd64.deb\nSize: 16428\nMD5sum: d3e3a1d458f70271eb0abaf1613cdeb7\nSHA256: b16a5823b4455896d50fb212ad1410842e67d8eef26f00e98cd885eee3125736"
+}

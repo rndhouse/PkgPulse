@@ -1,0 +1,8 @@
+{
+  "package_id": "libopencl-clang-14-dev@14.0.0-4",
+  "homepage": "https://github.com/intel/opencl-clang",
+  "maintainer": "Debian OpenCL team <pkg-opencl-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cfe8430fbf8b00d3f7ad5da5f006caf6c8232ed2ec9b2c0f8e001e7ab925d1d1",
+  "raw_entry": "Package: libopencl-clang-14-dev\nSource: opencl-clang-14\nVersion: 14.0.0-4\nInstalled-Size: 20\nMaintainer: Debian OpenCL team <pkg-opencl-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libopencl-clang-dev (<< 13.0.0-2~), libopencl-clang-x.y-dev\nProvides: libopencl-clang-x.y-dev\nDepends: libopencl-clang14 (= 14.0.0-4)\nConflicts: libopencl-clang-x.y-dev\nBreaks: libopencl-clang-dev (<< 13.0.0-2~)\nDescription: thin wrapper for clang -- development files\nMulti-Arch: same\nHomepage: https://github.com/intel/opencl-clang\nDescription-md5: a3778115ad90d0947318a4ca025d1360\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/o/opencl-clang-14/libopencl-clang-14-dev_14.0.0-4_amd64.deb\nSize: 5516\nMD5sum: 98e497dd90b12c0273bbaaea1ce23f36\nSHA256: cfe8430fbf8b00d3f7ad5da5f006caf6c8232ed2ec9b2c0f8e001e7ab925d1d1"
+}

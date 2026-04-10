@@ -1,0 +1,8 @@
+{
+  "package_id": "wireshark-qt@4.0.17-0+deb12u1",
+  "homepage": "https://www.wireshark.org/",
+  "maintainer": "Balint Reczey <balint@balintreczey.hu>",
+  "original_maintainer": null,
+  "sha256": "4362d99fa589fa22e4fedef9b0a9b58a14be88b5742f94e44c1eadbe5a684720",
+  "raw_entry": "Package: wireshark-qt\nSource: wireshark\nVersion: 4.0.17-0+deb12u1\nInstalled-Size: 9387\nMaintainer: Balint Reczey <balint@balintreczey.hu>\nArchitecture: amd64\nReplaces: wireshark (<< 2.0.0~), wireshark-gtk (<< 3.0.0~)\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgcrypt20 (>= 1.10.0), libglib2.0-0 (>= 2.67.3), libminizip1 (>= 1.1), libnl-3-200 (>= 3.2.21), libnl-genl-3-200 (>= 3.2.7), libnl-route-3-200 (>= 3.2.7), libpcap0.8 (>= 1.5.1), libpcre2-8-0 (>= 10.22), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5multimedia5 (>= 5.6.0~beta), libqt5printsupport5 (>= 5.2.0), libqt5widgets5 (>= 5.15.1), libspeexdsp1 (>= 1.2.1), libstdc++6 (>= 11), libwireshark16 (>= 4.0.0), libwiretap13 (>= 3.5.1), libwsutil14 (>= 3.7.2), zlib1g (>= 1:1.1.4), wireshark-common (= 4.0.17-0+deb12u1), libqt5svg5\nRecommends: libqt5multimedia5-plugins\nBreaks: wireshark (<< 2.0.0~), wireshark-gtk (<< 3.0.0~)\nDescription: network traffic analyzer - Qt version\nHomepage: https://www.wireshark.org/\nDescription-md5: 4aa78d5ff5497c82e96e6e723d3c5af6\nTag: uitoolkit::qt\nSection: net\nPriority: optional\nFilename: pool/main/w/wireshark/wireshark-qt_4.0.17-0+deb12u1_amd64.deb\nSize: 4218080\nMD5sum: 5ece93018e41666f277c78953fa201aa\nSHA256: 4362d99fa589fa22e4fedef9b0a9b58a14be88b5742f94e44c1eadbe5a684720"
+}

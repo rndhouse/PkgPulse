@@ -1,0 +1,8 @@
+{
+  "package_id": "libpython3.11-stdlib@3.11.2-6+deb12u6",
+  "homepage": null,
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "409f354d3d5d5b605a5d2d359936e6c2262b6c8f2bb120ec530bc69cb318fac4",
+  "raw_entry": "Package: libpython3.11-stdlib\nSource: python3.11\nVersion: 3.11.2-6+deb12u6\nInstalled-Size: 8329\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: python3-gdbm (<< 3.9.9-1~)\nDepends: libpython3.11-minimal (= 3.11.2-6+deb12u6), media-types | mime-support, libbz2-1.0, libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libdb5.3, libffi8 (>= 3.4), liblzma5 (>= 5.1.1alpha+20120614), libncursesw6 (>= 6.1), libnsl2 (>= 1.0), libreadline8 (>= 7.0~beta), libsqlite3-0 (>= 3.36.0), libtinfo6 (>= 6), libtirpc3 (>= 1.0.2), libuuid1 (>= 2.20.1)\nBreaks: python3-gdbm (<< 3.9.9-1~)\nDescription: Interactive high-level object-oriented language (standard library, version 3.11)\nMulti-Arch: same\nDescription-md5: 41c666a330b08b8fcf8ac78687a72b26\nTag: uitoolkit::ncurses\nSection: python\nPriority: optional\nFilename: pool/main/p/python3.11/libpython3.11-stdlib_3.11.2-6+deb12u6_amd64.deb\nSize: 1798500\nMD5sum: a45c8d12a11e8ca44e191331917d6c37\nSHA256: 409f354d3d5d5b605a5d2d359936e6c2262b6c8f2bb120ec530bc69cb318fac4"
+}

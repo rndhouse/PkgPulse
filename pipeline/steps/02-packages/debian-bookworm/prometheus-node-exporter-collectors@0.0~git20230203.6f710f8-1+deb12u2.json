@@ -1,0 +1,8 @@
+{
+  "package_id": "prometheus-node-exporter-collectors@0.0~git20230203.6f710f8-1+deb12u2",
+  "homepage": "https://github.com/prometheus-community/node-exporter-textfile-collector-scripts",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9b859261317100e543e0de097c78c336cc6071162e7413e5d12f80c7eb010cc1",
+  "raw_entry": "Package: prometheus-node-exporter-collectors\nVersion: 0.0~git20230203.6f710f8-1+deb12u2\nInstalled-Size: 136\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: all\nReplaces: prometheus-node-exporter (<< 0.18.1+ds-2~)\nDepends: daemon | systemd-sysv, moreutils, prometheus-node-exporter, python3-apt\nRecommends: ipmitool, jq, nvme-cli, python3, smartmontools\nBreaks: prometheus-node-exporter (<< 0.18.1+ds-2~)\nDescription: Supplemental textfile collector scripts for Prometheus node_exporter\nHomepage: https://github.com/prometheus-community/node-exporter-textfile-collector-scripts\nDescription-md5: a0e33c65384acc786c0e717e0ee65c4e\nSection: net\nPriority: optional\nFilename: pool/main/p/prometheus-node-exporter-collectors/prometheus-node-exporter-collectors_0.0~git20230203.6f710f8-1+deb12u2_all.deb\nSize: 28872\nMD5sum: 26e135399788b680a2048c075239cc3e\nSHA256: 9b859261317100e543e0de097c78c336cc6071162e7413e5d12f80c7eb010cc1"
+}

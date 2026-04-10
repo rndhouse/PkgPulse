@@ -1,0 +1,8 @@
+{
+  "package_id": "mlir-16-tools@1:16.0.6-15~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "73a991148b4b81ea4bfd68b29a06fd00517ab857ef64e12b73ab91de3fd95a35",
+  "raw_entry": "Package: mlir-16-tools\nSource: llvm-toolchain-16\nVersion: 1:16.0.6-15~deb12u1\nInstalled-Size: 105865\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.36), libgcc-s1 (>= 3.3), libllvm16, libstdc++6 (>= 12), libtinfo6 (>= 6), libz3-4 (>= 4.8.12), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nDescription: Multi-Level Intermediate Representation tools\nHomepage: https://www.llvm.org/\nDescription-md5: d0b5aeb3d29bd335ae224dda484fdc7a\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-16/mlir-16-tools_16.0.6-15~deb12u1_amd64.deb\nSize: 18282004\nMD5sum: b5da6d0518845cb5dc287f00dcd4ffdb\nSHA256: 73a991148b4b81ea4bfd68b29a06fd00517ab857ef64e12b73ab91de3fd95a35"
+}

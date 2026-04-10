@@ -1,0 +1,8 @@
+{
+  "package_id": "xarchiver@1:0.5.4.20-2",
+  "homepage": "https://github.com/ib/xarchiver",
+  "maintainer": "Markus Koschany <apo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d9ae040d883b8fba0463592b12712e554cf787fa1ae8c6ffbcea44d4549c0a1b",
+  "raw_entry": "Package: xarchiver\nVersion: 1:0.5.4.20-2\nInstalled-Size: 1648\nMaintainer: Markus Koschany <apo@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.41.1), libgtk-3-0 (>= 3.0.0)\nRecommends: bzip2, p7zip-full, unzip, xdg-utils, xz-utils\nSuggests: arj, binutils, cpio, lbzip2, lhasa, liblz4-tool, lrzip, lzip, lzop, ncompress, pbzip2, pigz, plzip, rar, unar, zip, zstd\nDescription: GTK+ frontend for most used compression formats\nHomepage: https://github.com/ib/xarchiver\nDescription-md5: 42d170d04c8829cf8ece865b469fd3e4\nTag: implemented-in::c, interface::commandline, interface::graphical,\n interface::x11, role::program, scope::utility, uitoolkit::gtk,\n use::compressing, use::storing, works-with-format::tar,\n works-with-format::zip, works-with::archive, works-with::file,\n x11::application\nSection: x11\nPriority: optional\nFilename: pool/main/x/xarchiver/xarchiver_0.5.4.20-2_amd64.deb\nSize: 473052\nMD5sum: 533efc73e45fdc7f99aea2f5ee80f5cb\nSHA256: d9ae040d883b8fba0463592b12712e554cf787fa1ae8c6ffbcea44d4549c0a1b"
+}

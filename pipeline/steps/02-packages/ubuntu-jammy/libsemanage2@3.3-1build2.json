@@ -1,0 +1,8 @@
+{
+  "package_id": "libsemanage2@3.3-1build2",
+  "homepage": "https://selinuxproject.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>",
+  "sha256": "0ab2748fce09293ca2c4c1214460409f834be1736ec1b1841927302efd8fa9da",
+  "raw_entry": "Package: libsemanage2\nArchitecture: amd64\nVersion: 3.3-1build2\nMulti-Arch: same\nPriority: required\nSection: libs\nSource: libsemanage\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 300\nDepends: libsemanage-common (>= 3.3-1build2), libaudit1 (>= 1:2.2.1), libbz2-1.0, libc6 (>= 2.33), libselinux1 (>= 3.3), libsepol2 (>= 3.3)\nBreaks: policycoreutils (<< 3.0)\nFilename: pool/main/libs/libsemanage/libsemanage2_3.3-1build2_amd64.deb\nSize: 92630\nMD5sum: 74fdb00378d9732b941c2c37e0bd1d26\nSHA1: 20fa0b2c90797d057f7ff16a21f7188d70c21691\nSHA256: 0ab2748fce09293ca2c4c1214460409f834be1736ec1b1841927302efd8fa9da\nSHA512: c75a0e51ac3e68fac9164deaa853ab99b2510cdebf529845531bb9914726c94c279d8d981887f0af1f0bdf8769cea1658c39dfa3564327e190238b0cdb59d1d9\nHomepage: https://selinuxproject.org\nDescription: SELinux policy management library\nTask: minimal, server-minimal\nDescription-md5: 8998b538051f37f69c5f1bf9a005fa56"
+}

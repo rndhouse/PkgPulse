@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-rt-amd64-dbg@6.1.159-1",
+  "homepage": "https://www.kernel.org/",
+  "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2c7cd51c85c4d70b5a7a6fcfc865d8a09906a5de68beaa76fd8702f1a1fd93de",
+  "raw_entry": "Package: linux-image-rt-amd64-dbg\nSource: linux\nVersion: 6.1.159-1\nInstalled-Size: 13\nMaintainer: Debian Kernel Team <debian-kernel@lists.debian.org>\nArchitecture: amd64\nProvides: linux-latest-image-dbg\nDepends: linux-image-6.1.0-42-rt-amd64-dbg (= 6.1.159-1)\nDescription: Debugging symbols for Linux rt-amd64 configuration (meta-package)\nHomepage: https://www.kernel.org/\nDescription-md5: 8018dd5995396d044276eb5a83634c3c\nSection: kernel\nPriority: optional\nFilename: pool/main/l/linux/linux-image-rt-amd64-dbg_6.1.159-1_amd64.deb\nSize: 1316\nMD5sum: 4d00a63e072c4d67b1d44ba951dc7a86\nSHA256: 2c7cd51c85c4d70b5a7a6fcfc865d8a09906a5de68beaa76fd8702f1a1fd93de"
+}

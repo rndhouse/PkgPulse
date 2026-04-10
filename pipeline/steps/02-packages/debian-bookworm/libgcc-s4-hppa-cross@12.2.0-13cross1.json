@@ -1,0 +1,8 @@
+{
+  "package_id": "libgcc-s4-hppa-cross@12.2.0-13cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c1f479f9cd7bc28ce7a00c703669b2a49d3af16cd2e698228367e5d46c5bc170",
+  "raw_entry": "Package: libgcc-s4-hppa-cross\nSource: gcc-12-cross-ports (12)\nVersion: 12.2.0-13cross1\nInstalled-Size: 98\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nReplaces: libgcc4-hppa-cross (<< 1:10)\nProvides: libgcc4-hppa-cross (= 1:12.2.0-13)\nDepends: gcc-12-cross-base-ports (= 12.2.0-13cross1), libc6-hppa-cross (>= 2.36)\nBreaks: libgcc4-hppa-cross (<< 1:10)\nDescription: GCC support library (hppa)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-13)\nDescription-md5: 7025f57159a1cf219666461fd810564f\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-ports/libgcc-s4-hppa-cross_12.2.0-13cross1_all.deb\nSize: 29176\nMD5sum: 4e8e7e51a2414ef3d03df68875d4dc41\nSHA256: c1f479f9cd7bc28ce7a00c703669b2a49d3af16cd2e698228367e5d46c5bc170"
+}

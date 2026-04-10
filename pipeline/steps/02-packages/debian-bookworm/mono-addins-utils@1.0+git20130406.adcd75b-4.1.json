@@ -1,0 +1,8 @@
+{
+  "package_id": "mono-addins-utils@1.0+git20130406.adcd75b-4.1",
+  "homepage": "http://www.mono-project.com/Mono.Addins",
+  "maintainer": "Debian CLI Libraries Team <pkg-cli-libs-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a462ddef1af5bdd087553ef03966ab3b712e6a246b81c3e78790f9409fec2443",
+  "raw_entry": "Package: mono-addins-utils\nSource: mono-addins\nVersion: 1.0+git20130406.adcd75b-4.1\nInstalled-Size: 32\nMaintainer: Debian CLI Libraries Team <pkg-cli-libs-team@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libmono-addins0.2-cil (<< 0.4-6)\nDepends: mono-runtime (>= 3.0~), libmono-addins0.2-cil (>= 1.0), libmono-corlib4.5-cil (>= 5.18.0.240)\nConflicts: libmono-addins0.2-cil (<< 0.4-6)\nDescription: Command-line utility for Mono.Addins management\nHomepage: http://www.mono-project.com/Mono.Addins\nDescription-md5: 5968ad4996d70b07f5a6e3a27071106e\nSection: cli-mono\nPriority: optional\nFilename: pool/main/m/mono-addins/mono-addins-utils_1.0+git20130406.adcd75b-4.1_all.deb\nSize: 13528\nMD5sum: 0cb6551f4a011622d76eedde979e777b\nSHA256: a462ddef1af5bdd087553ef03966ab3b712e6a246b81c3e78790f9409fec2443"
+}

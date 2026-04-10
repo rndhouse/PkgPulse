@@ -1,0 +1,8 @@
+{
+  "package_id": "dh-dist-zilla@1.4.1",
+  "homepage": "https://github.com/elmar/dh-dist-zilla",
+  "maintainer": "Elmar S. Heeb <elmar@heebs.ch>",
+  "original_maintainer": null,
+  "sha256": "7af5b7e2237e65a0991bf4e78fea6dcbdb0068b8a7ec66c2a36a62a8cbf70831",
+  "raw_entry": "Package: dh-dist-zilla\nVersion: 1.4.1\nInstalled-Size: 39\nMaintainer: Elmar S. Heeb <elmar@heebs.ch>\nArchitecture: all\nProvides: dh-sequence-dist-zilla\nDepends: debhelper (>= 7), debhelper (<< 10.10.6~) | debhelper (>= 11.1.3~), libdist-zilla-perl, perl:any\nRecommends: devscripts\nSuggests: libdist-zilla-app-command-authordebs-perl, pristine-tar, xz-utils\nEnhances: debhelper, libdist-zilla-perl\nDescription: debhelper add-on to call dzil build and clean up after the build\nMulti-Arch: foreign\nHomepage: https://github.com/elmar/dh-dist-zilla\nDescription-md5: b703da6339cf972a39e3ae765d34f628\nTag: devel::buildtools, devel::debian, devel::lang:perl, devel::library,\n devel::packaging, implemented-in::perl, interface::commandline,\n role::program, scope::utility, works-with::software:source\nSection: devel\nPriority: optional\nFilename: pool/main/d/dh-dist-zilla/dh-dist-zilla_1.4.1_all.deb\nSize: 17928\nMD5sum: 6cd81fc280c755fbbc65d0cebb118c5b\nSHA256: 7af5b7e2237e65a0991bf4e78fea6dcbdb0068b8a7ec66c2a36a62a8cbf70831"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libmatchbox1@1.12+git20170224-2",
+  "homepage": "https://www.yoctoproject.org/software-item/matchbox/",
+  "maintainer": "Moray Allan <moray@debian.org>",
+  "original_maintainer": null,
+  "sha256": "58465b09a8567f79817a994682f1ba540eec16c5699d7ece2d9748a7f8eec89f",
+  "raw_entry": "Package: libmatchbox1\nSource: libmatchbox\nVersion: 1.12+git20170224-2\nInstalled-Size: 134\nMaintainer: Moray Allan <moray@debian.org>\nArchitecture: amd64\nReplaces: matchbox (<< 1:0.8.2)\nDepends: libc6 (>= 2.15), libglib2.0-0 (>= 2.12.0), libjpeg62-turbo (>= 1.3.1), libpango-1.0-0 (>= 1.14.0), libpangoxft-1.0-0 (>= 1.14.0), libpng16-16 (>= 1.6.2-1), libx11-6, libxext6, libxft2 (>> 2.1.1)\nDescription: shared library for Matchbox Project applications [runtime]\nMulti-Arch: same\nHomepage: https://www.yoctoproject.org/software-item/matchbox/\nDescription-md5: 43f7e83b7704824f6044bb370492d2a9\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libm/libmatchbox/libmatchbox1_1.12+git20170224-2_amd64.deb\nSize: 52584\nMD5sum: b7ba982aa2ecc3dd0a0487a24d7b7c37\nSHA256: 58465b09a8567f79817a994682f1ba540eec16c5699d7ece2d9748a7f8eec89f"
+}

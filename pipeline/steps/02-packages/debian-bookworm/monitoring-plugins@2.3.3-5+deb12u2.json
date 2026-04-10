@@ -1,0 +1,8 @@
+{
+  "package_id": "monitoring-plugins@2.3.3-5+deb12u2",
+  "homepage": "https://www.monitoring-plugins.org",
+  "maintainer": "Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1cfa093998650807f384bf6af8acc2a46b7e7c0409b2961ae14a9559b66bb955",
+  "raw_entry": "Package: monitoring-plugins\nVersion: 2.3.3-5+deb12u2\nInstalled-Size: 33\nMaintainer: Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>\nArchitecture: all\nProvides: nagios-plugins\nDepends: monitoring-plugins-basic, monitoring-plugins-standard\nSuggests: icinga2, nagios-plugins-contrib\nDescription: Plugins for nagios compatible monitoring systems (metapackage)\nHomepage: https://www.monitoring-plugins.org\nDescription-md5: b40d74d84d0014181bbf82cd9cb4e665\nTag: admin::monitoring, role::metapackage, role::program\nSection: net\nPriority: optional\nFilename: pool/main/m/monitoring-plugins/monitoring-plugins_2.3.3-5+deb12u2_all.deb\nSize: 10940\nMD5sum: f6563708ab4d2a5b2401f45322389889\nSHA256: 1cfa093998650807f384bf6af8acc2a46b7e7c0409b2961ae14a9559b66bb955"
+}

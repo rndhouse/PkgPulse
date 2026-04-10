@@ -1,0 +1,8 @@
+{
+  "package_id": "sup-mail@1.1-1",
+  "homepage": "https://sup-heliotrope.github.io/",
+  "maintainer": "Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5c1dd82f9158806ff7b3e1cb6b5c9bd2d74a95021d358621047e198040082ed2",
+  "raw_entry": "Package: sup-mail\nVersion: 1.1-1\nInstalled-Size: 592\nMaintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: mail-reader\nDepends: ruby:any, ruby, ruby-ncurses (>= 1.4.0), ruby-rubymail (>= 1.1.2), ruby-rubymail (<< 2), ruby-highline, ruby-optimist, ruby-lockfile, ruby-mime-types (>> 2.0), ruby-locale (>= 2.0), ruby-chronic, ruby-unicode (>= 0.4.4), ruby-unicode-display-width, ruby-xapian\nRecommends: ruby-gpgme\nDescription: thread-centric mailer with tagging and fast search\nHomepage: https://sup-heliotrope.github.io/\nDescription-md5: 2208e23246db6174fe72bb8ff2dbcdf9\nTag: interface::commandline, role::program, uitoolkit::ncurses,\n works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/s/sup-mail/sup-mail_1.1-1_amd64.deb\nSize: 152480\nMD5sum: 6274806167d55626012ad54e7c0805ed\nSHA256: 5c1dd82f9158806ff7b3e1cb6b5c9bd2d74a95021d358621047e198040082ed2"
+}

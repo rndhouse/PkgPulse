@@ -1,0 +1,8 @@
+{
+  "package_id": "sleepd@2.11",
+  "homepage": "https://kitenet.net/~joey/code/sleepd/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "80b0677a258ab16dcf19c749bda75db1c9fe8033123005863d8506e0c85282a8",
+  "raw_entry": "Package: sleepd\nVersion: 2.11\nInstalled-Size: 86\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: apm-sleep\nProvides: apm-sleep\nDepends: libc6 (>= 2.15), libglib2.0-0 (>= 2.22.0), libupower-glib3 (>= 0.99.0), lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: pm-utils, upower\nConflicts: apm-sleep\nDescription: puts an inactive or low battery laptop to sleep\nHomepage: https://kitenet.net/~joey/code/sleepd/\nDescription-md5: aeb00a90f2b2795ea947367718ae3a62\nTag: admin::power-management, hardware::power, implemented-in::c,\n role::program\nSection: admin\nPriority: optional\nFilename: pool/main/s/sleepd/sleepd_2.11_amd64.deb\nSize: 25852\nMD5sum: f2b109ba8467203367d800a1a2a13c69\nSHA256: 80b0677a258ab16dcf19c749bda75db1c9fe8033123005863d8506e0c85282a8"
+}

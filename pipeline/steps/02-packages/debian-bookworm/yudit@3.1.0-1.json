@@ -1,0 +1,8 @@
+{
+  "package_id": "yudit@3.1.0-1",
+  "homepage": "https://www.yudit.org",
+  "maintainer": "Hideki Yamane <henrich@debian.org>",
+  "original_maintainer": null,
+  "sha256": "38e62f345baf051950c3831ac599b4d9fbb788129e0ca9f96d2c623ac0e42c59",
+  "raw_entry": "Package: yudit\nVersion: 3.1.0-1\nInstalled-Size: 3244\nMaintainer: Hideki Yamane <henrich@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 5), libx11-6, yudit-common (= 3.1.0-1)\nRecommends: unifont, gv, libhunspell-1.7-0, hunspell-en-us | hunspell-dictionary\nSuggests: yudit-doc, ttf-mscorefonts-installer, fonts-vlgothic | fonts-japanese-gothic, fonts-freefont-ttf\nDescription: Unicode text editor (arch-dependent binaries)\nHomepage: https://www.yudit.org\nDescription-md5: fff604832e460cc6f75a26e74865e585\nTag: interface::graphical, interface::x11, role::program, scope::utility,\n uitoolkit::xlib, use::converting, use::editing, works-with::text,\n x11::application\nSection: editors\nPriority: optional\nFilename: pool/main/y/yudit/yudit_3.1.0-1_amd64.deb\nSize: 774004\nMD5sum: ab493023c5660fbbab004a8a550b6b62\nSHA256: 38e62f345baf051950c3831ac599b4d9fbb788129e0ca9f96d2c623ac0e42c59"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "cephadm@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "518d732adf0ee19bd1604d77579b71a10eac072b97a1876f2feb2ea40a7313a2",
+  "raw_entry": "Package: cephadm\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 430\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: adduser, lvm2, python3:any\nRecommends: podman (>= 2.0.2) | docker.io\nDescription: utility to bootstrap ceph daemons with systemd and containers\nHomepage: http://ceph.com/\nDescription-md5: bcb0bc17aafe2a9393d85f7ff98d4413\nSection: admin\nPriority: optional\nFilename: pool/main/c/ceph/cephadm_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 99292\nMD5sum: 90765e1b653f67730da574ac52a274cf\nSHA256: 518d732adf0ee19bd1604d77579b71a10eac072b97a1876f2feb2ea40a7313a2"
+}

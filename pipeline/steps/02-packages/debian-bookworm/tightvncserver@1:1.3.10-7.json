@@ -1,0 +1,8 @@
+{
+  "package_id": "tightvncserver@1:1.3.10-7",
+  "homepage": "https://www.tightvnc.com",
+  "maintainer": "Debian Remote Maintainers <debian-remote@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4af880a60f234a43a861cff2a5ef9306c99455917492466c9ddf83de725345f3",
+  "raw_entry": "Package: tightvncserver\nSource: tightvnc\nVersion: 1:1.3.10-7\nInstalled-Size: 1739\nMaintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>\nArchitecture: amd64\nProvides: vnc-server, xserver\nDepends: tightvncpasswd (>= 1:1.3.10-7), x11-common | xserver-common, x11-utils, xauth, perl:any, libc6 (>= 2.35), libjpeg62-turbo (>= 1.3.1), libx11-6, zlib1g (>= 1:1.1.4)\nRecommends: x11-xserver-utils, xfonts-base\nSuggests: tightvnc-java\nDescription: virtual network computing server software\nHomepage: https://www.tightvnc.com\nDescription-md5: 212aadc6932fc1ffc49df1c9619bc26a\nTag: hardware::emulation, interface::daemon, network::server,\n network::service, role::program, use::login, use::viewing\nSection: x11\nPriority: optional\nFilename: pool/main/t/tightvnc/tightvncserver_1.3.10-7_amd64.deb\nSize: 672272\nMD5sum: 78f8ace37c3d70afc1e3897942ee8fd2\nSHA256: 4af880a60f234a43a861cff2a5ef9306c99455917492466c9ddf83de725345f3"
+}

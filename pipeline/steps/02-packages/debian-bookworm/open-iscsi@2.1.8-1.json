@@ -1,0 +1,8 @@
+{
+  "package_id": "open-iscsi@2.1.8-1",
+  "homepage": "https://www.open-iscsi.com/",
+  "maintainer": "Debian iSCSI Maintainers <open-iscsi@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c0d34fd7e1290c6c65d227da423e68bb54f46575f60b5c563d873a2340fe1858",
+  "raw_entry": "Package: open-iscsi\nVersion: 2.1.8-1\nInstalled-Size: 1423\nMaintainer: Debian iSCSI Maintainers <open-iscsi@packages.debian.org>\nArchitecture: amd64\nDepends: debconf (>= 0.5) | debconf-2.0, init-system-helpers (>= 1.51), libc6 (>= 2.34), libisns0, libkmod2 (>= 5~), libmount1 (>= 2.24.2), libopeniscsiusr (>= 2.1.8), libssl3 (>= 3.0.0), libsystemd0, udev\nPre-Depends: debconf | debconf-2.0\nRecommends: busybox | busybox-static, finalrd (>= 3)\nDescription: iSCSI initiator tools\nMulti-Arch: foreign\nHomepage: https://www.open-iscsi.com/\nDescription-md5: 067891012a9e049900724bddbc58bf8f\nTag: admin::kernel, devel::lang:c, devel::library, hardware::storage,\n implemented-in::c, interface::commandline, interface::daemon,\n network::client, network::configuration, network::server, protocol::ip,\n role::devel-lib, role::program, scope::application, scope::utility,\n use::storing\nSection: net\nPriority: optional\nFilename: pool/main/o/open-iscsi/open-iscsi_2.1.8-1_amd64.deb\nSize: 312236\nMD5sum: 4471fda8e7bb1338eef71a6e13c3ef17\nSHA256: c0d34fd7e1290c6c65d227da423e68bb54f46575f60b5c563d873a2340fe1858"
+}

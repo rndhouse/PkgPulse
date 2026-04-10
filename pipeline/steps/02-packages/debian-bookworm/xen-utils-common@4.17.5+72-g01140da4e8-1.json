@@ -1,0 +1,8 @@
+{
+  "package_id": "xen-utils-common@4.17.5+72-g01140da4e8-1",
+  "homepage": "https://xenproject.org/",
+  "maintainer": "Debian Xen Team <pkg-xen-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6919ccbf26703ea7ed0368db7ef96b00c47fc6da37d3a9a0de57e2ff4c7bd281",
+  "raw_entry": "Package: xen-utils-common\nSource: xen\nVersion: 4.17.5+72-g01140da4e8-1\nInstalled-Size: 665\nMaintainer: Debian Xen Team <pkg-xen-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: sysvinit-utils (>= 3.05-4~) | lsb-base, udev, xenstore-utils, libc6 (>= 2.34), libxenhypfs1 (>= 4.17.5+72-g01140da4e8), libxenstore4 (>= 4.16.0), python3:any, ucf\nSuggests: xen-doc\nDescription: Xen administrative tools - common files\nHomepage: https://xenproject.org/\nDescription-md5: 1f4106fa79ae4eaa3fa5874a33091fc9\nTag: admin::virtualization, implemented-in::python, interface::commandline,\n role::program, suite::openstack, system::cloud, system::virtual\nSection: kernel\nPriority: optional\nFilename: pool/main/x/xen/xen-utils-common_4.17.5+72-g01140da4e8-1_amd64.deb\nSize: 276360\nMD5sum: 976996e138b21c8b54df3642a83d7fdc\nSHA256: 6919ccbf26703ea7ed0368db7ef96b00c47fc6da37d3a9a0de57e2ff4c7bd281"
+}

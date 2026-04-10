@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-freezer@13.0.0-2",
+  "homepage": "https://wiki.openstack.org/wiki/Freezer",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "13930f8aa157f5dcb159a0fd7100678b47a738266c64d599a9b73a17906d4ebe",
+  "raw_entry": "Package: python3-freezer\nSource: freezer\nVersion: 13.0.0-2\nInstalled-Size: 825\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: python3-apscheduler, python3-botocore, python3-cinderclient, python3-cryptography (>= 2.5), python3-freezerclient, python3-glanceclient, python3-keystoneauth1, python3-keystoneclient, python3-neutronclient, python3-novaclient, python3-os-brick, python3-oslo.config, python3-oslo.log, python3-oslo.serialization, python3-oslo.service, python3-oslo.utils, python3-paramiko, python3-psutil, python3-pymongo, python3-pymysql, python3-swiftclient, python3-pbr, python3-pkg-resources, python3:any\nDescription: OpenStack backup restore and disaster recovery service - Python files\nHomepage: https://wiki.openstack.org/wiki/Freezer\nDescription-md5: 34f37bbe07ecc81dd92e64328a049bf6\nSection: python\nPriority: optional\nFilename: pool/main/f/freezer/python3-freezer_13.0.0-2_all.deb\nSize: 111392\nMD5sum: 2c007bd526a109fe1a6ea0be6998b844\nSHA256: 13930f8aa157f5dcb159a0fd7100678b47a738266c64d599a9b73a17906d4ebe"
+}

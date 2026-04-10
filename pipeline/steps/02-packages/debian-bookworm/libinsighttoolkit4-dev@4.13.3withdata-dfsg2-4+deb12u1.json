@@ -1,0 +1,8 @@
+{
+  "package_id": "libinsighttoolkit4-dev@4.13.3withdata-dfsg2-4+deb12u1",
+  "homepage": "http://www.itk.org/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "405dbf3dad95124a9b3d35f9fe3a06994d334ced5642b138be68fe50529326ad",
+  "raw_entry": "Package: libinsighttoolkit4-dev\nSource: insighttoolkit4\nVersion: 4.13.3withdata-dfsg2-4+deb12u1\nInstalled-Size: 27737\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libinsighttoolkit-dev\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libinsighttoolkit4.13 (= 4.13.3withdata-dfsg2-4+deb12u1), libstdc++6 (>= 11), libgdcm-dev, libdcmtk-dev, libhdf5-dev, libdouble-conversion-dev, libexpat-dev, libnifti-dev, libminc-dev\nRecommends: libfftw3-dev, uuid-dev\nSuggests: insighttoolkit4-examples\nConflicts: libinsighttoolkit-dev\nDescription: Image processing toolkit for registration and segmentation - development\nHomepage: http://www.itk.org/\nDescription-md5: 7c77a9e39520070c554c11fd98779e8a\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/i/insighttoolkit4/libinsighttoolkit4-dev_4.13.3withdata-dfsg2-4+deb12u1_amd64.deb\nSize: 2988736\nMD5sum: 4096bf72d22d4bbe604bcf97b373cce3\nSHA256: 405dbf3dad95124a9b3d35f9fe3a06994d334ced5642b138be68fe50529326ad"
+}

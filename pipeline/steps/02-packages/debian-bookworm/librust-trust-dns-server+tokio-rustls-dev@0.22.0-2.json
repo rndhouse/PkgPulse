@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-trust-dns-server+tokio-rustls-dev@0.22.0-2",
+  "homepage": "http://www.trust-dns.org/index.html",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "c448c42858aada3875b36d87241ced41001f3045db40d657a55756cbb21c5054",
+  "raw_entry": "Package: librust-trust-dns-server+tokio-rustls-dev\nSource: rust-trust-dns-server\nVersion: 0.22.0-2\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-trust-dns-server-0+tokio-rustls-dev (= 0.22.0-2), librust-trust-dns-server-0.22+tokio-rustls-dev (= 0.22.0-2), librust-trust-dns-server-0.22.0+tokio-rustls-dev (= 0.22.0-2)\nDepends: librust-trust-dns-server-dev (= 0.22.0-2), librust-tokio-rustls-0.23+default-dev\nDescription: Trust-DNS is a safe and secure DNS server with DNSSec support - feature \"tokio-rustls\"\nMulti-Arch: same\nHomepage: http://www.trust-dns.org/index.html\nDescription-md5: 57789736d209e7ae9b9fb66881a3d12e\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-trust-dns-server/librust-trust-dns-server+tokio-rustls-dev_0.22.0-2_amd64.deb\nSize: 1456\nMD5sum: 37cd2a9464d3a17b9976fd6ccabc8675\nSHA256: c448c42858aada3875b36d87241ced41001f3045db40d657a55756cbb21c5054"
+}

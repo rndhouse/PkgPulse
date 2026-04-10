@@ -1,0 +1,8 @@
+{
+  "package_id": "mount@2.37.2-4ubuntu3",
+  "homepage": "https://www.kernel.org/pub/linux/utils/util-linux/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "util-linux packagers <util-linux@packages.debian.org>",
+  "sha256": "0f7242d9ffbc6a1147a633f0cff1de1476f436fe72846501d9232b63845dfdc3",
+  "raw_entry": "Package: mount\nArchitecture: amd64\nVersion: 2.37.2-4ubuntu3\nMulti-Arch: foreign\nPriority: required\nSection: admin\nSource: util-linux\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: util-linux packagers <util-linux@packages.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 389\nPre-Depends: libblkid1 (>= 2.17.2), libc6 (>= 2.34), libmount1 (>= 2.37.2), libselinux1 (>= 3.1~), libsmartcols1 (>= 2.33)\nSuggests: nfs-common\nFilename: pool/main/u/util-linux/mount_2.37.2-4ubuntu3_amd64.deb\nSize: 114234\nMD5sum: b70e6e884dfa56dd9b10146269c5064a\nSHA1: 4d83584dd70d791eb0ca196f11800e7eee0003f3\nSHA256: 0f7242d9ffbc6a1147a633f0cff1de1476f436fe72846501d9232b63845dfdc3\nSHA512: c27bd7d1a89867945f91c90b66b9e303008437fd2eaa79959b1025011a5b540eca8e4e857496ea363840496c46730e005bedf725191a17b4b57212029a44d733\nHomepage: https://www.kernel.org/pub/linux/utils/util-linux/\nDescription: tools for mounting and manipulating filesystems\nTask: minimal, server-minimal\nDescription-md5: 90e187380786a435bb9c85b37afa2c5f"
+}

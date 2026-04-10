@@ -1,0 +1,8 @@
+{
+  "package_id": "fastqtl@2.184+v7+dfsg-3",
+  "homepage": "http://fastqtl.sourceforge.net/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "41e01478add499380395f24be3073b75b4ca871e7419ee3928375f6505681680",
+  "raw_entry": "Package: fastqtl\nVersion: 2.184+v7+dfsg-3\nInstalled-Size: 772\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libblas3 | libblas.so.3, libboost-iostreams1.74.0 (>= 1.74.0), libboost-program-options1.74.0 (>= 1.74.0), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgsl27 (>= 2.7.1), libhts3 (>= 1.10), libstdc++6 (>= 11), r-mathlib, python3:any, python3\nRecommends: r-cran-qvalue, r-cran-tools, r-cran-argparser\nSuggests: fastqtl-doc\nDescription: Quantitative Trait Loci (QTL) mapper in cis for molecular phenotypes\nHomepage: http://fastqtl.sourceforge.net/\nDescription-md5: 99b28ce00f41a878b63333da47a6ceb9\nTag: field::biology, field::biology:bioinformatics, interface::commandline,\n role::program, use::analysing\nSection: science\nPriority: optional\nFilename: pool/main/f/fastqtl/fastqtl_2.184+v7+dfsg-3_amd64.deb\nSize: 234176\nMD5sum: 5f9392edcb81db313488789b4f1ae777\nSHA256: 41e01478add499380395f24be3073b75b4ca871e7419ee3928375f6505681680"
+}

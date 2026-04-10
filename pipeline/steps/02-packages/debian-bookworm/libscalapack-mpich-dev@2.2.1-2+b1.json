@@ -1,0 +1,8 @@
+{
+  "package_id": "libscalapack-mpich-dev@2.2.1-2+b1",
+  "homepage": "http://www.netlib.org/scalapack/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "95077a6edd8075bba0166ce55606295b80c29f017bacfb533e66ca5a14fc223b",
+  "raw_entry": "Package: libscalapack-mpich-dev\nSource: scalapack (2.2.1-2)\nVersion: 2.2.1-2+b1\nInstalled-Size: 30\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libblacs-mpi-dev\nProvides: libblacs-mpi-dev\nDepends: libscalapack-mpich2.2 (= 2.2.1-2+b1)\nSuggests: scalapack-doc\nBreaks: libscalapack-mpi-dev (<< 2.0.2-1)\nDescription: Scalable Linear Algebra Package - Dev files for MPICH\nMulti-Arch: same\nHomepage: http://www.netlib.org/scalapack/\nDescription-md5: d49bb3464a6f4301dd1ee6ddaac5ec9e\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: extra\nFilename: pool/main/s/scalapack/libscalapack-mpich-dev_2.2.1-2+b1_amd64.deb\nSize: 9532\nMD5sum: 9a870439a4496dad92b49c9bfa5a038c\nSHA256: 95077a6edd8075bba0166ce55606295b80c29f017bacfb533e66ca5a14fc223b"
+}

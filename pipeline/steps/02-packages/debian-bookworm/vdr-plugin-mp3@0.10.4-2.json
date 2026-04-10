@@ -1,0 +1,8 @@
+{
+  "package_id": "vdr-plugin-mp3@0.10.4-2",
+  "homepage": "https://github.com/vdr-projects/vdr-plugin-mp3",
+  "maintainer": "Debian VDR Team <pkg-vdr-dvb-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "13ca433386dbad64a52f38969edc9649c2e7b62312ee02babf3a0e7faaf8debc",
+  "raw_entry": "Package: vdr-plugin-mp3\nVersion: 0.10.4-2\nInstalled-Size: 459\nMaintainer: Debian VDR Team <pkg-vdr-dvb-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libgcc-s1 (>= 3.0), libid3tag0 (>= 0.15.1b), libmad0 (>= 0.15.1b-3), libsndfile1 (>= 1.0.20), libstdc++6 (>= 5), libvorbisfile3 (>= 1.1.2), vdr-abi-2.6.0-debian, eject\nSuggests: mjpegtools (>= 1:1.8.0), netpbm\nDescription: MP3 playback plugin for VDR\nHomepage: https://github.com/vdr-projects/vdr-plugin-mp3\nDescription-md5: a8fe744348e8049784d633cdb35ff977\nTag: hardware::storage, hardware::storage:cd, hardware::video, role::plugin,\n role::program, sound::player, use::playing, use::storing,\n works-with-format::iso9660, works-with-format::mp3,\n works-with-format::oggvorbis, works-with::archive, works-with::audio,\n works-with::video\nSection: video\nPriority: optional\nFilename: pool/main/v/vdr-plugin-mp3/vdr-plugin-mp3_0.10.4-2_amd64.deb\nSize: 142504\nMD5sum: 9a87cc099e6277a4a5b8b43b56370ee7\nSHA256: 13ca433386dbad64a52f38969edc9649c2e7b62312ee02babf3a0e7faaf8debc"
+}

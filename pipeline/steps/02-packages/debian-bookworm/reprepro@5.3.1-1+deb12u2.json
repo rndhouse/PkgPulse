@@ -1,0 +1,8 @@
+{
+  "package_id": "reprepro@5.3.1-1+deb12u2",
+  "homepage": null,
+  "maintainer": "Bastian Germann <bage@debian.org>",
+  "original_maintainer": null,
+  "sha256": "800e74b02a865dff388baacacb64eea41ce313161d9265561842df2c6510de4e",
+  "raw_entry": "Package: reprepro\nVersion: 5.3.1-1+deb12u2\nInstalled-Size: 1193\nMaintainer: Bastian Germann <bage@debian.org>\nArchitecture: amd64\nDepends: libarchive13 (>= 3.0.4), libbz2-1.0, libc6 (>= 2.34), libdb5.3, libgpg-error0 (>= 1.14), libgpgme11 (>= 1.2.0), liblzma5 (>= 5.1.1alpha+20120614), zlib1g (>= 1:1.2.0.2), zstd\nRecommends: apt (>= 0.9.4)\nSuggests: pinentry-curses, gnupg-agent, inoticoming, lzip (>= 1.11-2)\nDescription: Debian package repository producer\nDescription-md5: 906badd8b28c01d174ccfdfa4460ec5d\nTag: admin::file-distribution, admin::package-management, devel::debian,\n implemented-in::c, interface::commandline, role::program,\n scope::utility, security::authentication, suite::debian,\n use::organizing, use::synchronizing, works-with::software:package\nSection: utils\nPriority: optional\nFilename: pool/main/r/reprepro/reprepro_5.3.1-1+deb12u2_amd64.deb\nSize: 444640\nMD5sum: 84776d81f0a637bd75689a4457c965bf\nSHA256: 800e74b02a865dff388baacacb64eea41ce313161d9265561842df2c6510de4e"
+}

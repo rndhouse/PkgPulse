@@ -1,0 +1,8 @@
+{
+  "package_id": "hostname@3.23ubuntu2",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Michael Meskes <meskes@debian.org>",
+  "sha256": "cec0448fef88a43a3c232fd9df555ca4c468cf5e16ddf3a1b0a5f7b7f076e413",
+  "raw_entry": "Package: hostname\nArchitecture: amd64\nVersion: 3.23ubuntu2\nPriority: required\nEssential: yes\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Michael Meskes <meskes@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 51\nPre-Depends: libc6 (>= 2.34)\nBreaks: nis (<< 3.17-30)\nReplaces: nis (<< 3.17-30)\nFilename: pool/main/h/hostname/hostname_3.23ubuntu2_amd64.deb\nSize: 11414\nMD5sum: 4f152498dcecf469076e75a2996f5f9a\nSHA1: d8170d30f0983e1f61b6ed457cad20b17b1d74ed\nSHA256: cec0448fef88a43a3c232fd9df555ca4c468cf5e16ddf3a1b0a5f7b7f076e413\nSHA512: 5ef6f3aefbcc540ba90fd164f99539ccb0043e302a525a1ef979a63752569f6031aee60c0527e63545b6c9e88d15cd4a38c784a3e4b22a33905cbf1a5e6375e0\nDescription: utility to set/show the host name or domain name\nTask: minimal\nDescription-md5: a5a22acc3c69a7f40f07f1a8dfc93af1"
+}

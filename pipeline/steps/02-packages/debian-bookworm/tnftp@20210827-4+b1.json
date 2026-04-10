@@ -1,0 +1,8 @@
+{
+  "package_id": "tnftp@20210827-4+b1",
+  "homepage": "http://en.wikipedia.org/wiki/Tnftp",
+  "maintainer": "xiao sheng wen <atzlinux@sina.com>",
+  "original_maintainer": null,
+  "sha256": "1e0e148b0c2d15f84c8c02a7ee0d149f81798875510ac11e341808507122fbff",
+  "raw_entry": "Package: tnftp\nSource: tnftp (20210827-4)\nVersion: 20210827-4+b1\nInstalled-Size: 257\nMaintainer: xiao sheng wen <atzlinux@sina.com>\nArchitecture: amd64\nReplaces: lukemftp\nProvides: ftp\nDepends: libc6 (>= 2.33), libedit2 (>= 2.11-20080614-0), libssl3 (>= 3.0.0)\nConflicts: lukemftp\nDescription: enhanced ftp client\nHomepage: http://en.wikipedia.org/wiki/Tnftp\nDescription-md5: 1fd59b4fc4c14b40448f44fa1a25a8fd\nTag: network::client, protocol::ftp, role::program, uitoolkit::ncurses,\n use::downloading, works-with::file\nSection: net\nPriority: optional\nFilename: pool/main/t/tnftp/tnftp_20210827-4+b1_amd64.deb\nSize: 127808\nMD5sum: b9c3cc8a1dbf508bd16ce679057a7bd3\nSHA256: 1e0e148b0c2d15f84c8c02a7ee0d149f81798875510ac11e341808507122fbff"
+}

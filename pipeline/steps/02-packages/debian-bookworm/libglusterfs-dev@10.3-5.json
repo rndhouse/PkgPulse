@@ -1,0 +1,8 @@
+{
+  "package_id": "libglusterfs-dev@10.3-5",
+  "homepage": "https://www.gluster.org/",
+  "maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b0d56ff41fc703facbb9ec0e535fb44d0f993ac9f1ae37a5ad0703e3ecf02e0c",
+  "raw_entry": "Package: libglusterfs-dev\nSource: glusterfs\nVersion: 10.3-5\nInstalled-Size: 3922\nMaintainer: Patrick Matthäi <pmatthaei@debian.org>\nArchitecture: amd64\nReplaces: gluster-common (<< 5.2-2)\nDepends: libgfapi0 (= 10.3-5), libgfchangelog0 (= 10.3-5), libgfrpc0 (= 10.3-5), libgfxdr0 (= 10.3-5), libglusterfs0 (= 10.3-5), libglusterd0 (= 10.3-5), libacl1-dev\nDescription: Development files for GlusterFS libraries\nHomepage: https://www.gluster.org/\nDescription-md5: 572e6b5c5824230e05799660f98c8cb5\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/glusterfs/libglusterfs-dev_10.3-5_amd64.deb\nSize: 3227776\nMD5sum: 4d1fb5908f20da11afba21dff91d6a53\nSHA256: b0d56ff41fc703facbb9ec0e535fb44d0f993ac9f1ae37a5ad0703e3ecf02e0c"
+}

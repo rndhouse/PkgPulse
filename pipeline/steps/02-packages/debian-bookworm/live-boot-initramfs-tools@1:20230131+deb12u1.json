@@ -1,0 +1,8 @@
+{
+  "package_id": "live-boot-initramfs-tools@1:20230131+deb12u1",
+  "homepage": "https://wiki.debian.org/DebianLive",
+  "maintainer": "Debian Live Maintainers <debian-live@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9db04522667076ea69310c2dfb06d7bcbdf7a996e75ad759713cf601bc0c70a5",
+  "raw_entry": "Package: live-boot-initramfs-tools\nSource: live-boot\nVersion: 1:20230131+deb12u1\nInstalled-Size: 25\nMaintainer: Debian Live Maintainers <debian-live@lists.debian.org>\nArchitecture: all\nReplaces: live-boot-backend\nProvides: live-boot-backend\nDepends: busybox | busybox-initramfs, initramfs-tools, udev\nConflicts: live-boot-backend\nDescription: Live System Boot Components (initramfs-tools backend)\nHomepage: https://wiki.debian.org/DebianLive\nDescription-md5: ab3c4051182e0b5d42b09b8d8e1db73d\nSection: misc\nPriority: optional\nFilename: pool/main/l/live-boot/live-boot-initramfs-tools_20230131+deb12u1_all.deb\nSize: 5908\nMD5sum: a675a43b98244fd9c14a0a5b4d525cd6\nSHA256: 9db04522667076ea69310c2dfb06d7bcbdf7a996e75ad759713cf601bc0c70a5"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "signond-dev@8.61-1",
+  "homepage": "https://gitlab.com/accounts-sso/signond",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0455bb6cda2c491312dcb77947909e3fd0ad76a3e83913cfffbc66eecbf57ba3",
+  "raw_entry": "Package: signond-dev\nSource: signond\nVersion: 8.61-1\nInstalled-Size: 191\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: signon-saslplugin-dev (<< 8.40)\nDepends: qtbase5-dev, signond (= 8.61-1)\nBreaks: signon-saslplugin-dev (<< 8.40)\nDescription: Single Sign On framework - development files\nHomepage: https://gitlab.com/accounts-sso/signond\nDescription-md5: 52eebd36f40671d107b8b95722c66d5f\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/signond/signond-dev_8.61-1_amd64.deb\nSize: 34260\nMD5sum: d8d9b8c7451128a7dbfd4b97fb3b3f0c\nSHA256: 0455bb6cda2c491312dcb77947909e3fd0ad76a3e83913cfffbc66eecbf57ba3"
+}

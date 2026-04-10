@@ -1,0 +1,8 @@
+{
+  "package_id": "rpcsvc-proto@1.4.3-1",
+  "homepage": "https://github.com/thkukuk/rpcsvc-proto",
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "32ac0692694f8a34cc90c895f4fc739680fb2ef0e2d4870a68833682bf1c81a3",
+  "raw_entry": "Package: rpcsvc-proto\nVersion: 1.4.3-1\nInstalled-Size: 246\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: amd64\nReplaces: libc-dev-bin (<< 2.31-14), libc6-dev (<< 2.31-14)\nDepends: libc6 (>= 2.34)\nBreaks: libc-dev-bin (<< 2.31-14), libc6-dev (<< 2.31-14)\nDescription: RPC protocol compiler and definitions\nMulti-Arch: foreign\nHomepage: https://github.com/thkukuk/rpcsvc-proto\nDescription-md5: 261aa7dfbb9510cb95d956b3096e2485\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/r/rpcsvc-proto/rpcsvc-proto_1.4.3-1_amd64.deb\nSize: 63268\nMD5sum: 863959fc5bf804d0e575681f5b1ba374\nSHA256: 32ac0692694f8a34cc90c895f4fc739680fb2ef0e2d4870a68833682bf1c81a3"
+}

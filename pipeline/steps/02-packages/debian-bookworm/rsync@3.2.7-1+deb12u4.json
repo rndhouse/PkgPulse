@@ -1,0 +1,8 @@
+{
+  "package_id": "rsync@3.2.7-1+deb12u4",
+  "homepage": "https://rsync.samba.org/",
+  "maintainer": "Paul Slootman <paul@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1a79989697192d04b2f52201c8fd22a7ee0fafea4b606bd05a5f66e291a4347d",
+  "raw_entry": "Package: rsync\nVersion: 3.2.7-1+deb12u4\nInstalled-Size: 781\nMaintainer: Paul Slootman <paul@debian.org>\nArchitecture: amd64\nDepends: lsb-base, libacl1 (>= 2.2.23), libc6 (>= 2.34), liblz4-1 (>= 0.0~r130), libpopt0 (>= 1.14), libssl3 (>= 3.0.0), libxxhash0 (>= 0.8.0), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: openssh-client, openssh-server, python3, python3-braceexpand\nDescription: fast, versatile, remote (and local) file-copying tool\nMulti-Arch: foreign\nHomepage: https://rsync.samba.org/\nDescription-md5: 3bf40f318d2abfed74fa472aaff46d5f\nTag: admin::backup, admin::file-distribution, implemented-in::c,\n interface::commandline, interface::daemon, network::client,\n network::server, protocol::ip, protocol::ipv6, role::program,\n use::comparing, use::downloading, use::synchronizing, works-with::file\nSection: net\nPriority: optional\nFilename: pool/main/r/rsync/rsync_3.2.7-1+deb12u4_amd64.deb\nSize: 419256\nMD5sum: 89320968f6982097950b2cbe394f747d\nSHA256: 1a79989697192d04b2f52201c8fd22a7ee0fafea4b606bd05a5f66e291a4347d"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "med-practice@3.8.1",
+  "homepage": null,
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7c93c4079e642b762c50f2421ada4221d07f15645f220453b6d0b61a82c5e205",
+  "raw_entry": "Package: med-practice\nSource: debian-med\nVersion: 3.8.1\nInstalled-Size: 30\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nDepends: med-config (= 3.8.1), med-tasks (= 3.8.1)\nRecommends: entangle, gnumed-client, gnumed-server, libchipcard-tools, orthanc, orthanc-wsi, oscar, qrisk2, r-cran-medadherence\nSuggests: clearhealth, elementalclinic, elexis, freeb, freediams, freemed, freemedforms-emr, freeshim, ginkgocadx, libctapimkt1, medintux, mirrormed, mirth, openemr, openpms, openrep, proteus, remitt, resmedicinae, sqlclinic, thera-pi, tinyheb\nDescription: Debian Med packages for practice management\nDescription-md5: ddc99a2bce2bc9d29d1774a5b0436adc\nTag: field::medicine, role::metapackage, suite::debian\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-med/med-practice_3.8.1_all.deb\nSize: 9160\nMD5sum: 811779eaaef8ac1c4b73663777b9266e\nSHA256: 7c93c4079e642b762c50f2421ada4221d07f15645f220453b6d0b61a82c5e205"
+}

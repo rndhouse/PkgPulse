@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-kombu@5.2.3-1",
+  "homepage": "https://github.com/celery/kombu/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "sha256": "e9f0b20f5febfd790ebec1f587bb23b71fd905ad51310c6167edccc333833299",
+  "raw_entry": "Package: python3-kombu\nArchitecture: all\nVersion: 5.2.3-1\nPriority: optional\nSection: python\nSource: kombu\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Python Team <team+python@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 691\nDepends: python3-amqp (>= 5.0.0), python3-anyjson (>= 0.3.3), python3-vine, python3-cached-property | python3 (>> 3.8), python3-importlib-metadata | python3 (>> 3.8), python3:any\nRecommends: python3-yaml\nSuggests: python-kombu-doc, python3-boto, python3-django, python3-pymongo, python3-redis, python3-sqlalchemy\nBreaks: python3-celery (<< 5.0)\nFilename: pool/main/k/kombu/python3-kombu_5.2.3-1_all.deb\nSize: 136636\nMD5sum: b573446afe5c0a502b234dfb7bfc2e33\nSHA1: 40288bf1221caefd7c5701cd186054391be68fbc\nSHA256: e9f0b20f5febfd790ebec1f587bb23b71fd905ad51310c6167edccc333833299\nSHA512: 052fcf5f1f5a90ae67dd25045bb88680af5b1a159245090af2b04fdfa320c5d3f6a532aeb19bf11222d40ca2dc0ae7121939c14f54caac6ab4737055edcf65f8\nHomepage: https://github.com/celery/kombu/\nDescription: AMQP Messaging Framework for Python (Python3 version)\nDescription-md5: 2004c1a0042e19c29ff918a570c3a4d0"
+}

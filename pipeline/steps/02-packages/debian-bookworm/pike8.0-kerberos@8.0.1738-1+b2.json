@@ -1,0 +1,8 @@
+{
+  "package_id": "pike8.0-kerberos@8.0.1738-1+b2",
+  "homepage": "http://pike.lysator.liu.se/",
+  "maintainer": "Magnus Holmgren <holmgren@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2a3e885f34a134b5f251487143fd28d9fbd7d5936ca776aa9ca31b8d9f072748",
+  "raw_entry": "Package: pike8.0-kerberos\nSource: pike8.0 (8.0.1738-1)\nVersion: 8.0.1738-1+b2\nInstalled-Size: 96\nMaintainer: Magnus Holmgren <holmgren@debian.org>\nArchitecture: amd64\nReplaces: pike8.0-core (<< 8.0.28-4~)\nDepends: libc6 (>= 2.14), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.6.dfsg.2), pike8.0-core (= 8.0.1738-1+b2)\nBreaks: pike8.0-core (<< 8.0.28-4~)\nDescription: Kerberos and GSSAPI modules for Pike\nHomepage: http://pike.lysator.liu.se/\nDescription-md5: 6d20aea5e75f743b43857741d40654bd\nSection: interpreters\nPriority: optional\nFilename: pool/main/p/pike8.0/pike8.0-kerberos_8.0.1738-1+b2_amd64.deb\nSize: 27432\nMD5sum: ace819a0bb0104057de86603f8a99c70\nSHA256: 2a3e885f34a134b5f251487143fd28d9fbd7d5936ca776aa9ca31b8d9f072748"
+}

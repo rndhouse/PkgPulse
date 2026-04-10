@@ -1,0 +1,8 @@
+{
+  "package_id": "libkdb5-10@1.19.2-2",
+  "homepage": "http://web.mit.edu/kerberos/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Sam Hartman <hartmans@debian.org>",
+  "sha256": "aa3826db0c4d766ae50d3daeca63c0b26e5797b875d819c56dba4dfbe26695b1",
+  "raw_entry": "Package: libkdb5-10\nArchitecture: amd64\nVersion: 1.19.2-2\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: krb5\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Sam Hartman <hartmans@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 183\nDepends: libc6 (>= 2.33), libcom-err2 (>= 1.43.9), libgssrpc4 (>= 1.7dfsg~alpha1), libk5crypto3 (>= 1.7+dfsg), libkrb5-3 (>= 1.14+dfsg), libkrb5support0 (>= 1.15~beta1)\nSuggests: krb5-doc, krb5-user\nBreaks: krb5-kdc (= 1.13~alpha1+dfsg-1), libkadm5srv-mit8 (<< 1.11+dfsg~)\nFilename: pool/main/k/krb5/libkdb5-10_1.19.2-2_amd64.deb\nSize: 40510\nMD5sum: c2b3c284ec78b629272984a33a351f94\nSHA1: cbd0a43ca873f73fdff8d572c72865dfb54e3726\nSHA256: aa3826db0c4d766ae50d3daeca63c0b26e5797b875d819c56dba4dfbe26695b1\nSHA512: 82f899c8a22232f21d25fcbd6bacda782025c5abfdf35f2a92d8c767c18f99ab458ac2fd81c4eae4ea0af5012d0ee175a35a924208c1c3fd0cb47a4cb92437c1\nHomepage: http://web.mit.edu/kerberos/\nDescription: MIT Kerberos runtime libraries - Kerberos database\nDescription-md5: 339dba7d5a44f05699e73cc493c3def3"
+}

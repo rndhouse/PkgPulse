@@ -1,0 +1,8 @@
+{
+  "package_id": "normalize-audio@0.7.7-17",
+  "homepage": "https://normalize.nongnu.org/",
+  "maintainer": "Joachim Reichel <reichel@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7aed707d2114b7b22542fbb8ea8f508d76395a31bb8457af14a2470375417da5",
+  "raw_entry": "Package: normalize-audio\nVersion: 0.7.7-17\nInstalled-Size: 151\nMaintainer: Joachim Reichel <reichel@debian.org>\nArchitecture: amd64\nReplaces: normalize\nDepends: libaudiofile1 (>= 0.3.6), libc6 (>= 2.34), libmad0 (>= 0.15.1b-3), perl:any\nRecommends: vorbis-tools, flac\nSuggests: mpg321\nConflicts: normalize\nDescription: adjusts the volume of WAV, MP3 and OGG files to a standard volume level\nHomepage: https://normalize.nongnu.org/\nDescription-md5: daa780a8185f2f5daad2ff7145fff874\nTag: interface::commandline, role::program, scope::utility, use::converting,\n works-with-format::wav, works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/n/normalize-audio/normalize-audio_0.7.7-17_amd64.deb\nSize: 51384\nMD5sum: a0056b8cf6a948aa47b4ff76b5b062c2\nSHA256: 7aed707d2114b7b22542fbb8ea8f508d76395a31bb8457af14a2470375417da5"
+}

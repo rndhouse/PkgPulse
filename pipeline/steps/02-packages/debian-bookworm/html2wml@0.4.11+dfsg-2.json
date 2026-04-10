@@ -1,0 +1,8 @@
+{
+  "package_id": "html2wml@0.4.11+dfsg-2",
+  "homepage": "http://htmlwml.sourceforge.net/",
+  "maintainer": "Werner Heuser <wehe@debian.org>",
+  "original_maintainer": null,
+  "sha256": "498020408e65fb21007724c96bd78a3fafb997c4fd1e529937b2d126b355fd42",
+  "raw_entry": "Package: html2wml\nVersion: 0.4.11+dfsg-2\nInstalled-Size: 202\nMaintainer: Werner Heuser <wehe@debian.org>\nArchitecture: all\nDepends: libcgi-pm-perl, libhtml-parser-perl, libtext-template-perl, liburi-perl, libwww-perl, perl\nRecommends: libxml-parser-perl, tidy\nSuggests: httpd-cgi | httpd, iceweasel, wap-wml-tools, wapua\nEnhances: httpd-cgi\nDescription: converts HTML pages to WML (WAP) or i-mode pages\nHomepage: http://htmlwml.sourceforge.net/\nDescription-md5: 47fb0af34fc89f8e3f7f4104cc172114\nTag: implemented-in::perl, interface::commandline, role::program,\n scope::utility, use::converting, use::text-formatting,\n works-with-format::html, works-with::text\nSection: web\nPriority: optional\nFilename: pool/main/h/html2wml/html2wml_0.4.11+dfsg-2_all.deb\nSize: 48200\nMD5sum: 2a0adc53e1604ce28fb3eeaf416396f1\nSHA256: 498020408e65fb21007724c96bd78a3fafb997c4fd1e529937b2d126b355fd42"
+}

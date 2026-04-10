@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-binary-heap-plus+serde-dev@0.4.1-1+b1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "fe17bd8a06582eac7a15b447e91a9eef4cba86a074b8ff8b2331da410ef23dc0",
+  "raw_entry": "Package: librust-binary-heap-plus+serde-dev\nSource: rust-binary-heap-plus (0.4.1-1)\nVersion: 0.4.1-1+b1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-binary-heap-plus-0+serde-dev (= 0.4.1-1+b1), librust-binary-heap-plus-0.4+serde-dev (= 0.4.1-1+b1), librust-binary-heap-plus-0.4.1+serde-dev (= 0.4.1-1+b1)\nDepends: librust-binary-heap-plus-dev (= 0.4.1-1+b1), librust-serde-1+default-dev (>= 1.0.116-~~), librust-serde-1+derive-dev (>= 1.0.116-~~)\nDescription: Enhanced version of std::collections::BinaryHeap - feature \"serde\"\nMulti-Arch: same\nDescription-md5: 9a1ff0127a3b8071ea65324e28063e8c\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-binary-heap-plus/librust-binary-heap-plus+serde-dev_0.4.1-1+b1_amd64.deb\nSize: 1228\nMD5sum: 30d117420bd5fb7f03fa90e5683f1638\nSHA256: fe17bd8a06582eac7a15b447e91a9eef4cba86a074b8ff8b2331da410ef23dc0"
+}

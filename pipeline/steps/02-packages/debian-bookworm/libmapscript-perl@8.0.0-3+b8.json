@@ -1,0 +1,8 @@
+{
+  "package_id": "libmapscript-perl@8.0.0-3+b8",
+  "homepage": "https://mapserver.org",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "17d2d0df26d2c9387d4e14a2711ba448162d4423018d92a2528e442bb23ef606",
+  "raw_entry": "Package: libmapscript-perl\nSource: mapserver (8.0.0-3)\nVersion: 8.0.0-3+b8\nInstalled-Size: 1307\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: perl-mapscript\nProvides: perl-mapscript\nDepends: perl (>= 5.36.0-7), perlapi-5.36.0, libc6 (>= 2.14), libmapserver2 (>= 8.0.0), libperl5.36 (>= 5.36.0)\nSuggests: mapserver-bin, mapserver-doc\nConflicts: perl-mapscript\nDescription: Perl MapServer module\nHomepage: https://mapserver.org\nDescription-md5: 23a573748b9459aeca549f3899cc3a39\nTag: devel::lang:perl, devel::library, field::geography, implemented-in::c,\n implemented-in::c++, implemented-in::perl, role::devel-lib\nSection: perl\nPriority: optional\nFilename: pool/main/m/mapserver/libmapscript-perl_8.0.0-3+b8_amd64.deb\nSize: 255560\nMD5sum: 97d753c440ed51b66a67bf6454913729\nSHA256: 17d2d0df26d2c9387d4e14a2711ba448162d4423018d92a2528e442bb23ef606"
+}

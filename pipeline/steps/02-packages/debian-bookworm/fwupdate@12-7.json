@@ -1,0 +1,8 @@
+{
+  "package_id": "fwupdate@12-7",
+  "homepage": "https://github.com/rhinstaller/fwupdate",
+  "maintainer": "Debian EFI <debian-efi@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cbde40a07fc58c941781942600b0f871e8c59ea84f8b8aae200b35d3cdd9a9d8",
+  "raw_entry": "Package: fwupdate\nVersion: 12-7\nInstalled-Size: 13\nMaintainer: Debian EFI <debian-efi@lists.debian.org>\nArchitecture: amd64\nDepends: fwupd\nBreaks: fwupdate-amd64-signed-template (<< 12-5), fwupdate-arm64-signed-template (<< 12-5), fwupdate-armhf-signed-template (<< 12-5), fwupdate-i386-signed-template (<< 12-5), fwupdate-signed, libfwup-dev (<< 12-5), libfwup1 (<< 12-5)\nDescription: Transitional package for fwupd\nHomepage: https://github.com/rhinstaller/fwupdate\nDescription-md5: e66ac7d8cabdca74901822fe463887c4\nSection: admin\nPriority: optional\nFilename: pool/main/f/fwupdate/fwupdate_12-7_amd64.deb\nSize: 5512\nMD5sum: 43865d80f0e42b2f97733e39f4ab3a09\nSHA256: cbde40a07fc58c941781942600b0f871e8c59ea84f8b8aae200b35d3cdd9a9d8"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libcfitsio-dev@4.2.0-3",
+  "homepage": "https://heasarc.gsfc.nasa.gov/fitsio/fitsio.html",
+  "maintainer": "Debian Astronomy Maintainers <debian-astro-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5495ef0b37bc7735f64ae6787f68815eac4dd50e5dd9f2c98f2c988949ccce5c",
+  "raw_entry": "Package: libcfitsio-dev\nSource: cfitsio\nVersion: 4.2.0-3\nInstalled-Size: 2798\nMaintainer: Debian Astronomy Maintainers <debian-astro-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libcfitsio3-dev (<< 3.340-3)\nDepends: libcfitsio10 (= 4.2.0-3)\nRecommends: libcfitsio-doc\nBreaks: libcfitsio3-dev (<< 3.340-3)\nDescription: library for I/O with FITS format data files (development files)\nMulti-Arch: same\nHomepage: https://heasarc.gsfc.nasa.gov/fitsio/fitsio.html\nDescription-md5: 903890f49cc81b412671de3c4ba7ea56\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/cfitsio/libcfitsio-dev_4.2.0-3_amd64.deb\nSize: 614092\nMD5sum: bffa47356b84b8a6bd783c4ca1c5fb6c\nSHA256: 5495ef0b37bc7735f64ae6787f68815eac4dd50e5dd9f2c98f2c988949ccce5c"
+}

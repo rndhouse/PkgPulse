@@ -1,0 +1,8 @@
+{
+  "package_id": "libjson-validator-perl@5.14+dfsg-1",
+  "homepage": "https://metacpan.org/release/JSON-Validator",
+  "maintainer": "Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "94234c11ba5a8376942d5881b8b20fd24bd7158d108768a55763689b6add61fa",
+  "raw_entry": "Package: libjson-validator-perl\nVersion: 5.14+dfsg-1\nInstalled-Size: 252\nMaintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: sreview-web (<< 0.6.1-2)\nDepends: perl:any, libmojolicious-perl, libyaml-libyaml-perl, openapi-specification\nRecommends: libcpanel-json-xs-perl, libdata-validate-domain-perl, libdata-validate-ip-perl, libnet-idn-encode-perl, libscalar-list-utils-perl, libsereal-encoder-perl\nBreaks: libmojolicious-plugin-openapi-perl (<< 5.02), sreview-web (<< 0.6.1-2)\nDescription: module to validate data against a JSON schema\nHomepage: https://metacpan.org/release/JSON-Validator\nDescription-md5: 8fd0432230bc184da37b273d7f72ebc4\nTag: devel::lang:perl, devel::library, implemented-in::perl\nSection: perl\nPriority: optional\nFilename: pool/main/libj/libjson-validator-perl/libjson-validator-perl_5.14+dfsg-1_all.deb\nSize: 88080\nMD5sum: f36b701c045d1e200d00b4ee2fa0bf7e\nSHA256: 94234c11ba5a8376942d5881b8b20fd24bd7158d108768a55763689b6add61fa"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-icu@2.8.1-0ubuntu2",
+  "homepage": "https://gitlab.pyicu.org/main/pyicu",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "sha256": "33466ed614519904883d23a42256106e99ee9493cb00aa4815d305f615fafa6b",
+  "raw_entry": "Package: python3-icu\nArchitecture: amd64\nVersion: 2.8.1-0ubuntu2\nPriority: optional\nSection: python\nSource: pyicu\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2715\nProvides: python3.10-icu\nDepends: libc6 (>= 2.33), libgcc-s1 (>= 3.3.1), libicu70 (>= 70.1-1~), libstdc++6 (>= 5), python3 (<< 3.11), python3 (>= 3.10~), python3:any\nFilename: pool/main/p/pyicu/python3-icu_2.8.1-0ubuntu2_amd64.deb\nSize: 540124\nMD5sum: f96ea17aae52c886df5207ad3e1f3d06\nSHA1: b65fe8b41b37c5a77f2dd0392811881b8b919a9e\nSHA256: 33466ed614519904883d23a42256106e99ee9493cb00aa4815d305f615fafa6b\nSHA512: 4326d085f152a3843ba5a198237b79c4e2a41866df91d9fa34142c6809fa35f7dc880363234424d0f7857ad66c1464b82570eeda0cefb06dc16fb25f7a43de6e\nHomepage: https://gitlab.pyicu.org/main/pyicu\nDescription: Python 3 extension wrapping the ICU C++ API\nTask: ubuntu-live, kubuntu-live, xubuntu-live, ubuntukylin-live, ubuntu-mate-live, ubuntu-budgie-live\nPython-Version: 3.10\nDescription-md5: c132dca8ad04ede752c4adc35460cd93"
+}

@@ -1,0 +1,60 @@
+{
+  "requested_owner": "obsidiansystems",
+  "package_count": 15,
+  "canonical_repo_count": 4,
+  "sample_repo_slugs": [
+    "obsidiansystems/constraints-extras",
+    "obsidiansystems/dependent-map",
+    "obsidiansystems/dependent-sum",
+    "obsidiansystems/prim-uniq"
+  ],
+  "sample_package_ids": [
+    "libghc-constraints-extras-dev@0.3.2.1-1+b2",
+    "libghc-constraints-extras-doc@0.3.2.1-1",
+    "libghc-constraints-extras-prof@0.3.2.1-1+b2",
+    "libghc-dependent-map-dev@0.4.0.0-2+b2",
+    "libghc-dependent-map-doc@0.4.0.0-2",
+    "libghc-dependent-map-prof@0.4.0.0-2+b2",
+    "libghc-dependent-sum-dev@0.7.1.0-2+b3",
+    "libghc-dependent-sum-doc@0.7.1.0-2",
+    "libghc-dependent-sum-prof@0.7.1.0-2+b3",
+    "libghc-dependent-sum-template-dev@0.1.1.1-1+b4",
+    "libghc-dependent-sum-template-doc@0.1.1.1-1",
+    "libghc-dependent-sum-template-prof@0.1.1.1-1+b4",
+    "libghc-prim-uniq-dev@0.2-2+b1",
+    "libghc-prim-uniq-doc@0.2-2",
+    "libghc-prim-uniq-prof@0.2-2+b1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "Obsidian Systems",
+      "responsive_steward_kind": "corporation",
+      "suggested_responsive_steward_slug": "obsidiansystems",
+      "suggested_primary_github_owner": "obsidiansystems",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [
+        "obsidiansystems.com"
+      ],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Commercial steward with an established upstream engineering presence."
+    }
+  }
+}

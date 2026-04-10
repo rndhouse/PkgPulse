@@ -1,0 +1,8 @@
+{
+  "package_id": "fcitx-libs-dev@1:4.2.9.9-1",
+  "homepage": "https://github.com/fcitx/fcitx",
+  "maintainer": "Debian Input Method Team <debian-input-method@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bc05cbef19f53f7c31fd6f69f45a7cea38d326ab5951abe58a2ee3ed28a5e959",
+  "raw_entry": "Package: fcitx-libs-dev\nSource: fcitx\nVersion: 1:4.2.9.9-1\nInstalled-Size: 828\nMaintainer: Debian Input Method Team <debian-input-method@lists.debian.org>\nArchitecture: amd64\nReplaces: fcitx (<< 1:4.2.9.9)\nDepends: fcitx-bin (>= 1:4.2.9.9-1), gir1.2-fcitx-1.0 (= 1:4.2.9.9-1), libfcitx-config4 (= 1:4.2.9.9-1), libfcitx-core0 (= 1:4.2.9.9-1), libfcitx-gclient1 (= 1:4.2.9.9-1), libfcitx-utils0 (= 1:4.2.9.9-1)\nBreaks: fcitx (<< 1:4.2.9.9)\nDescription: Flexible Input Method Framework - library development files\nHomepage: https://github.com/fcitx/fcitx\nDescription-md5: 7208b7351d39fb1f95d5beab3481a564\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/f/fcitx/fcitx-libs-dev_4.2.9.9-1_amd64.deb\nSize: 130404\nMD5sum: 393e45a20da9125705ec6b8940bd160f\nSHA256: bc05cbef19f53f7c31fd6f69f45a7cea38d326ab5951abe58a2ee3ed28a5e959"
+}

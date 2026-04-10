@@ -1,0 +1,8 @@
+{
+  "package_id": "libapache2-mod-wsgi-py3@4.9.0-1build1",
+  "homepage": "http://www.modwsgi.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "sha256": "f80a275ed356787052838eadaefe3da37b1498649fa15e56ef2b3fa47d6d8b54",
+  "raw_entry": "Package: libapache2-mod-wsgi-py3\nArchitecture: amd64\nVersion: 4.9.0-1build1\nPriority: optional\nSection: httpd\nSource: mod-wsgi\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Python Team <team+python@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 297\nProvides: httpd-wsgi3\nDepends: apache2-api-20120211, apache2-bin (>= 2.4.16), python3 (>= 3.10), python3 (<< 3.11), libc6 (>= 2.14), libpython3.10 (>= 3.10.0)\nConflicts: libapache2-mod-wsgi\nFilename: pool/main/m/mod-wsgi/libapache2-mod-wsgi-py3_4.9.0-1build1_amd64.deb\nSize: 105500\nMD5sum: 1b38f76f1eabde12d171ce8635bf713a\nSHA1: 91a57cb35cf191f34577fd07d840de166f279d0e\nSHA256: f80a275ed356787052838eadaefe3da37b1498649fa15e56ef2b3fa47d6d8b54\nSHA512: 76ab83318eae6af3903032030c38a1b40d5f3d119c06bf47384e99c0737c29cd7befd2ee7a99a2cebff5a2ed9e3544ecf77a118623aad77be64736d80bddd6c2\nHomepage: http://www.modwsgi.org/\nDescription: Python 3 WSGI adapter module for Apache\nDescription-md5: 9804c7965adca269cbc58c4a8eb236d8"
+}

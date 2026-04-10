@@ -1,0 +1,8 @@
+{
+  "package_id": "pollinate@4.33-3ubuntu2",
+  "homepage": "http://launchpad.net/pollinate",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Thorsten Alteholz <debian@alteholz.de>",
+  "sha256": "c19b5e221484531400a696bace11c1adc79a7da4cd36e9db063d19ce6a8412b3",
+  "raw_entry": "Package: pollinate\nArchitecture: all\nVersion: 4.33-3ubuntu2\nPriority: optional\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Thorsten Alteholz <debian@alteholz.de>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 92\nDepends: curl, adduser, xxd | vim-common\nBreaks: pollen (<< 4.21-1)\nReplaces: pollen (<< 4.21-1)\nFilename: pool/main/p/pollinate/pollinate_4.33-3ubuntu2_all.deb\nSize: 22624\nMD5sum: 8cdda6cfe6dabd57e16e2c96acdd247f\nSHA1: cd54fee14f59730de63a0877c41d48aa6625f314\nSHA256: c19b5e221484531400a696bace11c1adc79a7da4cd36e9db063d19ce6a8412b3\nSHA512: 04e399ea82b492336c98d9430f8518a586c0b2f813ee4d50f8b4d7a73058662b4d5c6f2f61cdf01d50b4a8bf4ec32b9e1757ab104e553523d6a5de4aefea9e61\nHomepage: http://launchpad.net/pollinate\nDescription: seed the pseudo random number generator\nTask: server-minimal, cloud-image, server, ubuntu-server-raspi\nDescription-md5: eff6822748707d1918e5af33c749eb2f"
+}

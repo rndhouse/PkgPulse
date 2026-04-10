@@ -1,0 +1,8 @@
+{
+  "package_id": "seaview@1:5.0.5-2",
+  "homepage": "https://doua.prabi.fr/software/seaview",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d544fbac0f880ba11974cd642d7283791baaecc1193db0e9dab2500c95bd3185",
+  "raw_entry": "Package: seaview\nVersion: 1:5.0.5-2\nInstalled-Size: 1011\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libfltk-images1.3, libfltk1.3 (>= 1.3.4), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2), zlib1g (>= 1:1.1.4)\nRecommends: clustalo, muscle, phyml\nDescription: Multiplatform interface for sequence alignment and phylogeny\nHomepage: https://doua.prabi.fr/software/seaview\nDescription-md5: a82e7d5dbc9d5aa2cf6662e48d7aa245\nTag: field::biology, field::biology:bioinformatics, implemented-in::c,\n implemented-in::c++, interface::commandline, interface::graphical,\n interface::x11, network::client, protocol::TODO, role::program,\n scope::utility, uitoolkit::fltk, use::TODO, use::comparing,\n use::editing, use::printing, use::viewing,\n works-with-format::plaintext, works-with::biological-sequence,\n x11::application\nSection: science\nPriority: optional\nFilename: pool/main/s/seaview/seaview_5.0.5-2_amd64.deb\nSize: 391944\nMD5sum: 912129facad63dc2c553309ede46a82a\nSHA256: d544fbac0f880ba11974cd642d7283791baaecc1193db0e9dab2500c95bd3185"
+}

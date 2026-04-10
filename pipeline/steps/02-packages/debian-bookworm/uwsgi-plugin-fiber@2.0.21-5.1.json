@@ -1,0 +1,8 @@
+{
+  "package_id": "uwsgi-plugin-fiber@2.0.21-5.1",
+  "homepage": "http://projects.unbit.it/uwsgi/",
+  "maintainer": "uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "19cc7d1575dc8975673c0ac4a619fb6c59e79e0b1bcf0c1f58f00b184856ad79",
+  "raw_entry": "Package: uwsgi-plugin-fiber\nSource: uwsgi\nVersion: 2.0.21-5.1\nInstalled-Size: 47\nMaintainer: uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: uwsgi-core (= 2.0.21-5.1), uwsgi-plugin-rack-ruby3.1 (= 2.0.21-5.1), libc6 (>= 2.4)\nDescription: Fiber plugin for uWSGI\nHomepage: http://projects.unbit.it/uwsgi/\nDescription-md5: 3c18066e74ed567dd0cb6d745a34fe54\nTag: role::plugin\nSection: web\nPriority: optional\nFilename: pool/main/u/uwsgi/uwsgi-plugin-fiber_2.0.21-5.1_amd64.deb\nSize: 21856\nMD5sum: 1e756df53803489cc08cf0ec5e9e25a4\nSHA256: 19cc7d1575dc8975673c0ac4a619fb6c59e79e0b1bcf0c1f58f00b184856ad79"
+}

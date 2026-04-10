@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-unsigned-5.15.0-24-lowlatency@5.15.0-24.24",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "e50af21c5b35571a684cffdd7108ce77c523aa4a05fa21c7172a05b7ac576304",
+  "raw_entry": "Package: linux-image-unsigned-5.15.0-24-lowlatency\nArchitecture: amd64\nVersion: 5.15.0-24.24\nPriority: optional\nSection: kernel\nSource: linux-lowlatency\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 11136\nProvides: fuse-module, ivtv-modules, kvm-api-4, linux-image, redhat-cluster-modules, spl-dkms, spl-modules, v4l2loopback-dkms, v4l2loopback-modules, virtualbox-guest-modules, zfs-dkms, zfs-modules\nDepends: kmod, linux-base (>= 4.5ubuntu1~16.04.1), linux-modules-5.15.0-24-lowlatency\nRecommends: grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo, initramfs-tools | linux-initramfs-tool\nSuggests: fdutils, linux-doc | linux-lowlatency-source-5.15.0, linux-lowlatency-tools, linux-headers-5.15.0-24-lowlatency, linux-modules-extra-5.15.0-24-lowlatency\nConflicts: linux-image-5.15.0-24-lowlatency\nFilename: pool/main/l/linux-lowlatency/linux-image-unsigned-5.15.0-24-lowlatency_5.15.0-24.24_amd64.deb\nSize: 11212992\nMD5sum: d1f0f52d61967daf879079b6afa27c63\nSHA1: 3d80b38ad17febb025b190503005c94e459aa400\nSHA256: e50af21c5b35571a684cffdd7108ce77c523aa4a05fa21c7172a05b7ac576304\nSHA512: 818540008168a9caba0d0c2483bfa9815de45651d4fdc84f4a58e0ec6d1e6743d0b7f7ae9d0b8e47f1987b624f586345300b2ade56e403e00f86977c4ef62248\nDescription: Linux kernel image for version 5.15.0 on 64 bit x86 SMP\nDescription-md5: 835296a3ad2aeec9d251947e328577f0"
+}

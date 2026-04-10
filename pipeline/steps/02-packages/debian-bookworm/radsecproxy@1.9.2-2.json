@@ -1,0 +1,8 @@
+{
+  "package_id": "radsecproxy@1.9.2-2",
+  "homepage": "https://radsecproxy.github.io/",
+  "maintainer": "Sven Hartge <sven@svenhartge.de>",
+  "original_maintainer": null,
+  "sha256": "0014d27784e154a027084128d64e975dcd2ccb417332d7af440cd9cf4e8d54c4",
+  "raw_entry": "Package: radsecproxy\nVersion: 1.9.2-2\nInstalled-Size: 265\nMaintainer: Sven Hartge <sven@svenhartge.de>\nArchitecture: amd64\nProvides: radius-server\nDepends: libc6 (>= 2.34), libnettle8, libssl3 (>= 3.0.0), adduser\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: RADIUS protocol proxy supporting RadSec\nHomepage: https://radsecproxy.github.io/\nDescription-md5: 29c8b16ab5ef6fbfc97624ba02df3402\nTag: protocol::radius, role::program, use::proxying\nSection: net\nPriority: optional\nFilename: pool/main/r/radsecproxy/radsecproxy_1.9.2-2_amd64.deb\nSize: 98200\nMD5sum: 8ec6f2d0391022e5a0ccd71859648446\nSHA256: 0014d27784e154a027084128d64e975dcd2ccb417332d7af440cd9cf4e8d54c4"
+}

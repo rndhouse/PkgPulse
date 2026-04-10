@@ -1,0 +1,8 @@
+{
+  "package_id": "libdune-uggrid-dev@2.9.0-2",
+  "homepage": "https://gitlab.dune-project.org/staging/dune-uggrid/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "797c34782964465d6e0791f54483a208646af0edfc7e49677ef0dd05711ff6ed",
+  "raw_entry": "Package: libdune-uggrid-dev\nSource: dune-uggrid\nVersion: 2.9.0-2\nInstalled-Size: 2172\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libug-dev\nProvides: libdune-uggrid-2.9.0\nDepends: libc6 (>= 2.33), libdune-common-2.9.0, libgcc-s1 (>= 3.0), libopenmpi3 (>= 4.1.4), libstdc++6 (>= 11), libdune-common-dev (>= 2.9.0)\nConflicts: libug-dev\nDescription: software framework for finite element methods (development files)\nMulti-Arch: same\nHomepage: https://gitlab.dune-project.org/staging/dune-uggrid/\nDescription-md5: 4cc3595f160bf1d2aba339076078ab0d\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/d/dune-uggrid/libdune-uggrid-dev_2.9.0-2_amd64.deb\nSize: 491692\nMD5sum: 4bf9918524e2874074c22330a7d7452c\nSHA256: 797c34782964465d6e0791f54483a208646af0edfc7e49677ef0dd05711ff6ed"
+}

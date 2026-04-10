@@ -1,0 +1,8 @@
+{
+  "package_id": "libnfsidmap1@1:2.6.2-4+deb12u1",
+  "homepage": "https://linux-nfs.org/",
+  "maintainer": "Debian kernel team <debian-kernel@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ac06d355b1effb7786313eacc762963457354caad6bce60d2053a90581c21e3b",
+  "raw_entry": "Package: libnfsidmap1\nSource: nfs-utils\nVersion: 1:2.6.2-4+deb12u1\nInstalled-Size: 276\nMaintainer: Debian kernel team <debian-kernel@lists.debian.org>\nArchitecture: amd64\nReplaces: libnfsidmap-regex, libnfsidmap2 (<< 0.25-7~)\nProvides: libnfsidmap-regex, libnfsidmap2\nDepends: libc6 (>= 2.34), libldap-2.5-0 (>= 2.5.4)\nConflicts: libnfsidmap-regex, libnfsidmap2\nBreaks: libnfsidmap-regex, libnfsidmap2 (<< 0.25-7~)\nDescription: NFS idmapping library\nMulti-Arch: same\nHomepage: https://linux-nfs.org/\nDescription-md5: 856ba2c52c6a37e20e52ec3ea4b76269\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/n/nfs-utils/libnfsidmap1_2.6.2-4+deb12u1_amd64.deb\nSize: 54896\nMD5sum: d44d626ea70243a9c3a31f99f1972525\nSHA256: ac06d355b1effb7786313eacc762963457354caad6bce60d2053a90581c21e3b"
+}

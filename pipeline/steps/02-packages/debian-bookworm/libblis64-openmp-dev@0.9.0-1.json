@@ -1,0 +1,8 @@
+{
+  "package_id": "libblis64-openmp-dev@0.9.0-1",
+  "homepage": "https://github.com/flame/blis",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "587e951d75a8c31ca1749e6bd7c7abc53ab083230dde37666cbfa1bbeae91c35",
+  "raw_entry": "Package: libblis64-openmp-dev\nSource: blis\nVersion: 0.9.0-1\nInstalled-Size: 16218\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libblas64.so, libblis64.so\nDepends: libblis64-4-openmp (= 0.9.0-1)\nDescription: BLAS-like Library Instantiation Software Framework (dev,64bit,openmp)\nMulti-Arch: same\nHomepage: https://github.com/flame/blis\nDescription-md5: f6cefe69655516b84fa7957a3b404e1f\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/b/blis/libblis64-openmp-dev_0.9.0-1_amd64.deb\nSize: 2642424\nMD5sum: 7e090cbed9ea71055333fce4e411ffdf\nSHA256: 587e951d75a8c31ca1749e6bd7c7abc53ab083230dde37666cbfa1bbeae91c35"
+}

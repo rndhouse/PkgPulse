@@ -1,0 +1,8 @@
+{
+  "package_id": "gdc-12-powerpc-linux-gnu@12.2.0-13cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fb5cfc5f3b4608fe140435610e079d0f5ee9c2920769ec5f26f463e3da1b133a",
+  "raw_entry": "Package: gdc-12-powerpc-linux-gnu\nSource: gcc-12-cross-ports (12)\nVersion: 12.2.0-13cross1\nInstalled-Size: 30735\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nReplaces: gdc (<< 4.4.6-5)\nDepends: gcc-12-powerpc-linux-gnu-base (>= 12), g++-12-powerpc-linux-gnu (>= 12), gdc-12 (>= 12), libgphobos-12-dev-powerpc-cross (>= 12), libc6 (>= 2.36), libgmp10 (>= 2:6.2.1+dfsg1), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nDescription: GNU D compiler (version 2) (cross compiler for powerpc architecture)\nMulti-Arch: foreign\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-13)\nDescription-md5: b7505a290b440d6bd565f9a0a4513c63\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-ports/gdc-12-powerpc-linux-gnu_12.2.0-13cross1_amd64.deb\nSize: 9481820\nMD5sum: d56cd8d15e52155fa8cf571bf99d71c2\nSHA256: fb5cfc5f3b4608fe140435610e079d0f5ee9c2920769ec5f26f463e3da1b133a"
+}

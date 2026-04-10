@@ -1,0 +1,8 @@
+{
+  "package_id": "ceph-mds-dbg@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "eadcfd3b380a7445dc91d0e5617c83e0eae78d7be6eeb857dbbb35153cf1f69e",
+  "raw_entry": "Package: ceph-mds-dbg\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 100627\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: ceph-mds (= 16.2.15+ds-0+deb12u1)\nDescription: debugging symbols for ceph-mds\nHomepage: http://ceph.com/\nBuild-Ids: cba05cd8621324db28fa017a59bbd820611edfb1\nDescription-md5: d1b111ecc71ce4cb46baec646413f7f3\nTag: role::debug-symbols\nSection: debug\nPriority: optional\nFilename: pool/main/c/ceph/ceph-mds-dbg_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 101093012\nMD5sum: ac4af92c087ab3044b790163079e0ffd\nSHA256: eadcfd3b380a7445dc91d0e5617c83e0eae78d7be6eeb857dbbb35153cf1f69e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "xrootd-server@5.5.3-1",
+  "homepage": "http://xrootd.org/",
+  "maintainer": "Mattias Ellert <mattias.ellert@physics.uu.se>",
+  "original_maintainer": null,
+  "sha256": "5d98425a9aa60447c3b600dec362740e7e5d674a9b4539532e3258297fafc16b",
+  "raw_entry": "Package: xrootd-server\nSource: xrootd\nVersion: 5.5.3-1\nInstalled-Size: 1403\nMaintainer: Mattias Ellert <mattias.ellert@physics.uu.se>\nArchitecture: amd64\nDepends: xrootd-plugins (= 5.5.3-1), xrootd-server-plugins (= 5.5.3-1), expect, logrotate, adduser, perl:any, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libreadline8 (>= 6.0), libstdc++6 (>= 11), libxrdapputils2 (>= 5.5.3), libxrdcl3 (>= 5.5.3), libxrdcrypto2 (>= 5.5.3), libxrdserver3 (>= 5.5.3), libxrdutils3 (>= 5.5.3)\nDescription: Extended ROOT file server\nMulti-Arch: foreign\nHomepage: http://xrootd.org/\nDescription-md5: 9e7cee47b818a4e8bab91179f2467087\nSection: net\nPriority: optional\nFilename: pool/main/x/xrootd/xrootd-server_5.5.3-1_amd64.deb\nSize: 361140\nMD5sum: b3fa77684d88cca99858b957ff05cb9c\nSHA256: 5d98425a9aa60447c3b600dec362740e7e5d674a9b4539532e3258297fafc16b"
+}

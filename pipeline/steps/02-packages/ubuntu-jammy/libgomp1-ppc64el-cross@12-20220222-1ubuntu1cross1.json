@@ -1,0 +1,8 @@
+{
+  "package_id": "libgomp1-ppc64el-cross@12-20220222-1ubuntu1cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "6785b702a5d10256c34bf05ba440bae529dba39f44a3eab371b759a72f05cd81",
+  "raw_entry": "Package: libgomp1-ppc64el-cross\nArchitecture: all\nVersion: 12-20220222-1ubuntu1cross1\nBuilt-Using: gcc-12 (= 12-20220222-1ubuntu1)\nPriority: extra\nSection: devel\nSource: gcc-12-cross (5ubuntu2)\nOrigin: Ubuntu\nMaintainer: Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 398\nDepends: gcc-12-cross-base (>= 12-20220222-1ubuntu1), libc6-ppc64el-cross (>= 2.35)\nFilename: pool/main/g/gcc-12-cross/libgomp1-ppc64el-cross_12-20220222-1ubuntu1cross1_all.deb\nSize: 138646\nMD5sum: 003a6524f2d0ae000fbc6e995a68ff4b\nSHA1: 3c928df01e7ea043b691197d077abc03edbe1535\nSHA256: 6785b702a5d10256c34bf05ba440bae529dba39f44a3eab371b759a72f05cd81\nSHA512: 40f3f926ccce52d49edb6b186b415adbf9ce152d51472b80bca58734b0ca7d96b64bd2f8e3116361e0d0cb169e4d3ecaff7c2d73b56caa0c5debea1ca04c3148\nHomepage: http://gcc.gnu.org/\nDescription: GCC OpenMP (GOMP) support library\nDescription-md5: 9651123458dd1bf3c162dfb6a6292ff4"
+}

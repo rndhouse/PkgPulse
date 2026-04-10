@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-debconf@1.5.79ubuntu1",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debconf Developers <debconf-devel@lists.alioth.debian.org>",
+  "sha256": "44f1bd20aea263af1215f1bfbdcb3791a0ab0c884ac6f9d0fcc8ed16a542dc3c",
+  "raw_entry": "Package: python3-debconf\nArchitecture: all\nVersion: 1.5.79ubuntu1\nPriority: optional\nSection: python\nSource: debconf\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debconf Developers <debconf-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 18\nDepends: debconf (= 1.5.79ubuntu1), python3:any\nBreaks: debconf (<< 1.5.64)\nReplaces: debconf (<< 1.5.64)\nFilename: pool/main/d/debconf/python3-debconf_1.5.79ubuntu1_all.deb\nSize: 3914\nMD5sum: df6cd836291fea9c3560c131d62e92ce\nSHA1: 5d04a1d3da0feb416ff631dba0a381c3cd674081\nSHA256: 44f1bd20aea263af1215f1bfbdcb3791a0ab0c884ac6f9d0fcc8ed16a542dc3c\nSHA512: 9e634adffddd0f35f3ca47a71a1cdbf673026b1ca07fa8bc4e72e5989c386034a4002fa70f36d248abf707bb72322d6a7c03210828a56ec64d3a2371e1957fdb\nDescription: interact with debconf from Python 3\nTask: ubuntu-desktop-minimal, ubuntu-desktop, cloud-image, server, ubuntu-server-raspi, kubuntu-live, xubuntu-desktop, lubuntu-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 6eb68ef192205a26cb3bc6cddf1fd404"
+}

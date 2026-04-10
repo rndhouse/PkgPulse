@@ -1,0 +1,8 @@
+{
+  "package_id": "libmariadbd-dev@1:10.11.14-0+deb12u2",
+  "homepage": "https://mariadb.org/",
+  "maintainer": "Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c269c9f941084e2dafb6ae5cff04733b604a420998791b25a4e3f9628be89c4d",
+  "raw_entry": "Package: libmariadbd-dev\nSource: mariadb\nVersion: 1:10.11.14-0+deb12u2\nInstalled-Size: 48310\nMaintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libmariadb-dev (<< 1:10.4), libmysqld-dev\nProvides: libmysqld-dev\nDepends: libmariadb-dev (= 1:10.11.14-0+deb12u2), libmariadbd19 (= 1:10.11.14-0+deb12u2)\nBreaks: libmariadb-dev (<< 1:10.4), libmysqld-dev\nDescription: MariaDB embedded database, development files\nHomepage: https://mariadb.org/\nDescription-md5: f1579889611a2ce406c3c321e37d32d9\nTag: devel::lang:c++, devel::library, implemented-in::c++,\n protocol::db:mysql, role::devel-lib, works-with::db\nSection: libdevel\nPriority: optional\nFilename: pool/main/m/mariadb/libmariadbd-dev_10.11.14-0+deb12u2_amd64.deb\nSize: 6677928\nMD5sum: 948e7121ae907e0dd4d01b73a7405b5f\nSHA256: c269c9f941084e2dafb6ae5cff04733b604a420998791b25a4e3f9628be89c4d"
+}

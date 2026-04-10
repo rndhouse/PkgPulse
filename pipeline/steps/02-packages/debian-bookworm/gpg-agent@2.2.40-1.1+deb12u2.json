@@ -1,0 +1,8 @@
+{
+  "package_id": "gpg-agent@2.2.40-1.1+deb12u2",
+  "homepage": "https://www.gnupg.org/",
+  "maintainer": "Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3f6b29302a0c0478358efb7e6d7b98e5a246db4287659494975423e482328caa",
+  "raw_entry": "Package: gpg-agent\nSource: gnupg2\nVersion: 2.2.40-1.1+deb12u2\nInstalled-Size: 1349\nMaintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: gnupg-agent (<< 2.1.21-4)\nProvides: gnupg-agent\nDepends: gpgconf (= 2.2.40-1.1+deb12u2), pinentry-curses | pinentry, init-system-helpers (>= 1.52), libassuan0 (>= 2.5.1), libc6 (>= 2.34), libgcrypt20 (>= 1.10.0), libgpg-error0 (>= 1.42), libnpth0 (>= 0.90)\nRecommends: gnupg (= 2.2.40-1.1+deb12u2)\nSuggests: dbus-user-session, libpam-systemd, pinentry-gnome3, scdaemon\nBreaks: gnupg-agent (<< 2.1.21-4)\nDescription: GNU privacy guard - cryptographic agent\nMulti-Arch: foreign\nHomepage: https://www.gnupg.org/\nDescription-md5: 6c5c3942a5ec2e08c337466bd44b6cde\nTag: implemented-in::TODO, role::program, security::cryptography,\n security::privacy\nSection: utils\nPriority: optional\nFilename: pool/main/g/gnupg2/gpg-agent_2.2.40-1.1+deb12u2_amd64.deb\nSize: 694596\nMD5sum: 63e9134c00bab36b6d85ae8b206c0265\nSHA256: 3f6b29302a0c0478358efb7e6d7b98e5a246db4287659494975423e482328caa"
+}

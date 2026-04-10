@@ -1,0 +1,8 @@
+{
+  "package_id": "libgcc-11-dev-i386-cross@11.3.0-11cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c180912411140c5b28df1598813a1794a6b86135381196913e59f5710cf843e3",
+  "raw_entry": "Package: libgcc-11-dev-i386-cross\nSource: gcc-11-cross (17)\nVersion: 11.3.0-11cross1\nInstalled-Size: 10034\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nReplaces: libtsan0-i386-cross (<< 11.2.0-11)\nDepends: gcc-11-cross-base (>= 11.3.0-11), libgcc-s1-i386-cross (>= 11.3.0-11cross1), libgomp1-i386-cross (>= 11.3.0-11cross1), libitm1-i386-cross (>= 11.3.0-11cross1), libatomic1-i386-cross (>= 11.3.0-11cross1), libasan6-i386-cross (>= 11.3.0-11cross1), libubsan1-i386-cross (>= 11.3.0-11cross1), libquadmath0-i386-cross (>= 11.3.0-11cross1)\nRecommends: libc6-dev-i386-cross (>= 2.23-1~)\nBreaks: libtsan0-i386-cross (<< 11.2.0-11)\nDescription: GCC support library (development files)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-11 (= 11.3.0-11)\nDescription-md5: 4ab7cb439b47e1d0796fbaf8447229ac\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gcc-11-cross/libgcc-11-dev-i386-cross_11.3.0-11cross1_all.deb\nSize: 2335144\nMD5sum: d244dac95ec8fd7329d561f46ce483ab\nSHA256: c180912411140c5b28df1598813a1794a6b86135381196913e59f5710cf843e3"
+}

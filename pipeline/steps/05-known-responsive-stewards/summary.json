@@ -1,0 +1,139 @@
+{
+  "analyzed_input_dir": "pipeline/steps/04-github-homepages",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "output_dir": "pipeline/steps/05-known-responsive-stewards",
+  "registry_version": 1,
+  "applied_assumption_ids": [
+    "known_responsive_steward_owner_not_redirected_to_unknown_owner"
+  ],
+  "known_responsive_steward_count": 17,
+  "total_github_package_records": 21701,
+  "canonical_repo_records": 20875,
+  "fast_path_package_records": 979,
+  "fast_path_canonical_repositories": 456,
+  "needs_github_resolution_package_records": 20722,
+  "needs_github_resolution_canonical_repositories": 12686,
+  "distinct_fast_path_responsive_stewards": 16,
+  "matched_primary_owner_records": 967,
+  "matched_alias_owner_records": 12,
+  "written_records": 0,
+  "skipped_records": 21701,
+  "top_responsive_stewards": [
+    {
+      "responsive_steward_slug": "openinfra-foundation",
+      "display_name": "OpenInfra Foundation",
+      "package_count": 409,
+      "canonical_repo_count": 150
+    },
+    {
+      "responsive_steward_slug": "google",
+      "display_name": "Google",
+      "package_count": 198,
+      "canonical_repo_count": 96
+    },
+    {
+      "responsive_steward_slug": "intel",
+      "display_name": "Intel",
+      "package_count": 71,
+      "canonical_repo_count": 32
+    },
+    {
+      "responsive_steward_slug": "puppet",
+      "display_name": "Puppet",
+      "package_count": 60,
+      "canonical_repo_count": 53
+    },
+    {
+      "responsive_steward_slug": "rust-project",
+      "display_name": "Rust Project",
+      "package_count": 60,
+      "canonical_repo_count": 14
+    },
+    {
+      "responsive_steward_slug": "adacore",
+      "display_name": "AdaCore",
+      "package_count": 57,
+      "canonical_repo_count": 10
+    },
+    {
+      "responsive_steward_slug": "hashicorp",
+      "display_name": "HashiCorp",
+      "package_count": 42,
+      "canonical_repo_count": 41
+    },
+    {
+      "responsive_steward_slug": "mozilla",
+      "display_name": "Mozilla",
+      "package_count": 19,
+      "canonical_repo_count": 11
+    },
+    {
+      "responsive_steward_slug": "microsoft",
+      "display_name": "Microsoft",
+      "package_count": 17,
+      "canonical_repo_count": 13
+    },
+    {
+      "responsive_steward_slug": "docker",
+      "display_name": "Docker",
+      "package_count": 14,
+      "canonical_repo_count": 11
+    },
+    {
+      "responsive_steward_slug": "cloudflare",
+      "display_name": "Cloudflare",
+      "package_count": 13,
+      "canonical_repo_count": 10
+    },
+    {
+      "responsive_steward_slug": "kubernetes",
+      "display_name": "Kubernetes",
+      "package_count": 6,
+      "canonical_repo_count": 5
+    },
+    {
+      "responsive_steward_slug": "canonical",
+      "display_name": "Canonical",
+      "package_count": 6,
+      "canonical_repo_count": 4
+    },
+    {
+      "responsive_steward_slug": "apache-software-foundation",
+      "display_name": "Apache Software Foundation",
+      "package_count": 4,
+      "canonical_repo_count": 3
+    },
+    {
+      "responsive_steward_slug": "grafana-labs",
+      "display_name": "Grafana Labs",
+      "package_count": 2,
+      "canonical_repo_count": 2
+    },
+    {
+      "responsive_steward_slug": "gitlab",
+      "display_name": "GitLab",
+      "package_count": 1,
+      "canonical_repo_count": 1
+    }
+  ],
+  "input_summaries": [
+    {
+      "input_name": "debian-bookworm",
+      "total_github_package_records": 20877,
+      "canonical_repo_records": 20087,
+      "fast_path_package_records": 864,
+      "needs_github_resolution_package_records": 20013,
+      "written_records": 0,
+      "skipped_records": 20877
+    },
+    {
+      "input_name": "ubuntu-jammy",
+      "total_github_package_records": 824,
+      "canonical_repo_records": 788,
+      "fast_path_package_records": 115,
+      "needs_github_resolution_package_records": 709,
+      "written_records": 0,
+      "skipped_records": 824
+    }
+  ]
+}

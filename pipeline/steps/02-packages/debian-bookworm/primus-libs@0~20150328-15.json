@@ -1,0 +1,8 @@
+{
+  "package_id": "primus-libs@0~20150328-15",
+  "homepage": "https://github.com/amonakov/primus",
+  "maintainer": "Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "762631bd74237c2be29959425fd7ce388da2328f51de61075532b299fbb7c239",
+  "raw_entry": "Package: primus-libs\nSource: primus\nVersion: 0~20150328-15\nInstalled-Size: 272\nMaintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglapi-mesa (>= 22.3.2), libstdc++6 (>= 5.2), libx11-6, libgl1, libglx-mesa0\nRecommends: primus-libs:i386 (= 0~20150328-15), libprimus-vk1\nConflicts: primus-libs-ia32\nDescription: shared libraries for primus\nMulti-Arch: same\nHomepage: https://github.com/amonakov/primus\nDescription-md5: b71ee40c3470c4f6e2ff4d610f5fa30e\nSection: utils\nPriority: optional\nFilename: pool/main/p/primus/primus-libs_0~20150328-15_amd64.deb\nSize: 50604\nMD5sum: e9b90f36fe857d76b73d2b7204b7f75e\nSHA256: 762631bd74237c2be29959425fd7ce388da2328f51de61075532b299fbb7c239"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "sssd-ad-common@2.8.2-4+deb12u1",
+  "homepage": "https://github.com/SSSD/sssd",
+  "maintainer": "Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "e541b4210784c60b7a7ca96508dc8119800f90f9a9956847abf77f1441afac9b",
+  "raw_entry": "Package: sssd-ad-common\nSource: sssd\nVersion: 2.8.2-4+deb12u1\nInstalled-Size: 256\nMaintainer: Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: sssd-common (= 2.8.2-4+deb12u1), libc6 (>= 2.34), libldb2 (>= 0.9.21), libpopt0 (>= 1.14), libselinux1 (>= 3.1~), libsss-idmap0 (>= 2.8.2), libsystemd0, libtalloc2 (>= 2.0.4~git20101213), libtdb1 (>= 1.2.7+git20101214), libtevent0 (>= 0.9.9), samba-libs (>> 2:4.17.12+dfsg-0+deb12u1~)\nDescription: System Security Services Daemon -- PAC responder\nHomepage: https://github.com/SSSD/sssd\nDescription-md5: dbd13e6ad445d781c84f0033e8c07ed7\nSection: utils\nPriority: optional\nFilename: pool/main/s/sssd/sssd-ad-common_2.8.2-4+deb12u1_amd64.deb\nSize: 76836\nMD5sum: 0207dd9a8f83e8e0a6be54465b0af7ff\nSHA256: e541b4210784c60b7a7ca96508dc8119800f90f9a9956847abf77f1441afac9b"
+}

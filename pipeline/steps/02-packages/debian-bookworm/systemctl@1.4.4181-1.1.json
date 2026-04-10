@@ -1,0 +1,8 @@
+{
+  "package_id": "systemctl@1.4.4181-1.1",
+  "homepage": "https://github.com/gdraheim/docker-systemctl-replacement",
+  "maintainer": "Dmitry Smirnov <onlyjob@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9538e028d11a96e1e9294b8542bb36884bd2e27c202b2fab00369031cda7df8f",
+  "raw_entry": "Package: systemctl\nSource: docker-systemctl-replacement\nVersion: 1.4.4181-1.1\nInstalled-Size: 272\nMaintainer: Dmitry Smirnov <onlyjob@debian.org>\nArchitecture: all\nDepends: python3:any\nRecommends: procps\nSuggests: tini | dumb-init\nConflicts: systemd\nDescription: daemonless \"systemctl\" command to manage services without systemd\nHomepage: https://github.com/gdraheim/docker-systemctl-replacement\nDescription-md5: 365260d0ce4d4a9f51b3dc0038b375bf\nSection: admin\nPriority: optional\nFilename: pool/main/d/docker-systemctl-replacement/systemctl_1.4.4181-1.1_all.deb\nSize: 79836\nMD5sum: 138f9860d5276ba1830533e8829761e2\nSHA256: 9538e028d11a96e1e9294b8542bb36884bd2e27c202b2fab00369031cda7df8f"
+}

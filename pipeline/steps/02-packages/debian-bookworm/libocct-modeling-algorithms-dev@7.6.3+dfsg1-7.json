@@ -1,0 +1,8 @@
+{
+  "package_id": "libocct-modeling-algorithms-dev@7.6.3+dfsg1-7",
+  "homepage": "https://www.opencascade.com/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "45a6ba66fadd1850cb79d83cedb619e2b9951b8451eed461334d2d472160516b",
+  "raw_entry": "Package: libocct-modeling-algorithms-dev\nSource: opencascade\nVersion: 7.6.3+dfsg1-7\nInstalled-Size: 8937\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: liboce-modeling-dev\nDepends: libocct-foundation-dev (<< 7.6.3+dfsg1-7+1~), libocct-foundation-dev (>= 7.6.3+dfsg1-7), libocct-modeling-algorithms-7.6 (<< 7.6.3+dfsg1-7+1~), libocct-modeling-algorithms-7.6 (>= 7.6.3+dfsg1-7)\nConflicts: liboce-modeling-dev\nDescription: Open CASCADE Technology geometrical & topological algorithms module - dev files\nMulti-Arch: same\nHomepage: https://www.opencascade.com/\nDescription-md5: 02e43bffbf6d5f5f2d5e4ba574962523\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/o/opencascade/libocct-modeling-algorithms-dev_7.6.3+dfsg1-7_amd64.deb\nSize: 833400\nMD5sum: ae7eeaad8a8dd69dc8a831ede4982f19\nSHA256: 45a6ba66fadd1850cb79d83cedb619e2b9951b8451eed461334d2d472160516b"
+}

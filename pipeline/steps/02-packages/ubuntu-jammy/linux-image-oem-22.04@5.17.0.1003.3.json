@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-oem-22.04@5.17.0.1003.3",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "9b425267dea81fc14a3bbcd735e24dc093f328ac24ddd22164d21164ea01be79",
+  "raw_entry": "Package: linux-image-oem-22.04\nArchitecture: amd64\nVersion: 5.17.0.1003.3\nPriority: optional\nSection: kernel\nSource: linux-meta-oem-5.17\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 9\nProvides: virtualbox-guest-modules (= 5.17.0-1003), wireguard-modules (= 1.0.0), zfs-modules (= 2.1.2-1ubuntu3)\nDepends: linux-image-5.17.0-1003-oem, linux-firmware, intel-microcode, amd64-microcode\nRecommends: thermald\nFilename: pool/main/l/linux-meta-oem-5.17/linux-image-oem-22.04_5.17.0.1003.3_amd64.deb\nSize: 2226\nMD5sum: 810f64c51d62034dd3811bed2a138f73\nSHA1: e470539f963d0dd9ac3530db2fe39c554be0d058\nSHA256: 9b425267dea81fc14a3bbcd735e24dc093f328ac24ddd22164d21164ea01be79\nSHA512: 85058cadee7b1187727e1ee8a9bd31d12555a24c9d1d5351bbca94dfb4d298e793636eb70454fa134dad6b45ec7a4949148f867bd7aad0cb9182e12c2379ac5b\nDescription: OEM Linux kernel image\nDescription-md5: 3dde93b5bdac4bce49c7cb3c374d0dd5"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libinput-pad-1.0-1@1.0.99.20210817-2+b1",
+  "homepage": "https://github.com/fujiwarat/input-pad/wiki",
+  "maintainer": "Debian Input Method Team <debian-input-method@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "263dadf3624aaf340c4aa360f721ebc90ae2ef7ae1de3463f86c452610fdb3bf",
+  "raw_entry": "Package: libinput-pad-1.0-1\nSource: input-pad (1.0.99.20210817-2)\nVersion: 1.0.99.20210817-2+b1\nInstalled-Size: 660\nMaintainer: Debian Input Method Team <debian-input-method@lists.debian.org>\nArchitecture: amd64\nReplaces: libinput-pad0, libinput-pad1\nDepends: libc6 (>= 2.4), libcairo2 (>= 1.2.4), libglib2.0-0 (>= 2.37.3), libgtk-3-0 (>= 3.11.5), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libx11-6, libxkbfile1 (>= 1:1.1.0), libxklavier16 (>= 5.0), libxml2 (>= 2.7.4)\nEnhances: libinput-pad-xtest\nConflicts: libinput-pad0, libinput-pad1\nDescription: On-screen Input Pad to Send Characters with Mouse - libs\nHomepage: https://github.com/fujiwarat/input-pad/wiki\nDescription-md5: 70fcdc1e985ccde17c594e20f1679445\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/i/input-pad/libinput-pad-1.0-1_1.0.99.20210817-2+b1_amd64.deb\nSize: 125120\nMD5sum: 2eea1bc3b9fffd49eac6ed353d4b2aa7\nSHA256: 263dadf3624aaf340c4aa360f721ebc90ae2ef7ae1de3463f86c452610fdb3bf"
+}

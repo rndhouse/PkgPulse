@@ -1,0 +1,8 @@
+{
+  "package_id": "bind9-host@1:9.18.41-1~deb12u1",
+  "homepage": "https://www.isc.org/downloads/bind/",
+  "maintainer": "Debian DNS Team <team+dns@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cfa7349b41ea6283edd70c62728ded42129d9f69fc30c023698bfa968e2959e0",
+  "raw_entry": "Package: bind9-host\nSource: bind9\nVersion: 1:9.18.41-1~deb12u1\nInstalled-Size: 144\nMaintainer: Debian DNS Team <team+dns@tracker.debian.org>\nArchitecture: amd64\nReplaces: bind-host (<< 1:9.13.6~)\nProvides: host\nDepends: bind9-libs (= 1:9.18.41-1~deb12u1), libc6 (>= 2.34), libidn2-0 (>= 2.0.0), libjemalloc2 (>= 3.5.0)\nBreaks: bind-host (<< 1:9.13.6~)\nDescription: DNS Lookup Utility\nHomepage: https://www.isc.org/downloads/bind/\nDescription-md5: 2dd2359e6a96f700ef352e6924685162\nTag: implemented-in::c, interface::commandline, network::client,\n network::service, protocol::dns, protocol::ssl, role::program\nSection: net\nPriority: standard\nFilename: pool/main/b/bind9/bind9-host_9.18.41-1~deb12u1_amd64.deb\nSize: 54708\nMD5sum: 814201a68d4e11750de8c1bb234bb129\nSHA256: cfa7349b41ea6283edd70c62728ded42129d9f69fc30c023698bfa968e2959e0"
+}

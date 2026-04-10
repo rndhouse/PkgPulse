@@ -1,0 +1,8 @@
+{
+  "package_id": "libndctl6@72.1-1",
+  "homepage": "https://github.com/pmem/ndctl",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Adam Borowski <kilobyte@angband.pl>",
+  "sha256": "32c064c1760dff9fcaacae1d1774960e3c86c16384c0da243a2173b75b9d6fce",
+  "raw_entry": "Package: libndctl6\nArchitecture: amd64\nVersion: 72.1-1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: ndctl\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Adam Borowski <kilobyte@angband.pl>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 190\nDepends: libc6 (>= 2.33), libdaxctl1 (>= 72), libkmod2 (>= 5~), libudev1 (>= 183), libuuid1 (>= 2.16)\nFilename: pool/main/n/ndctl/libndctl6_72.1-1_amd64.deb\nSize: 57676\nMD5sum: 6ad5bb8e8d5886b66cb4f85e1aa91f85\nSHA1: eedb9745f46dcf7826c8e4151e47927ecddcb04e\nSHA256: 32c064c1760dff9fcaacae1d1774960e3c86c16384c0da243a2173b75b9d6fce\nSHA512: 8c1ed7410f9b5d05bd50d5b1ac9908c462e456c6c8a4064a210026d39f9df11e5af84c1c4534ca860dd61b3f187b24d7e37f8d2808a49d3e35c10ef2d2ed3cd9\nHomepage: https://github.com/pmem/ndctl\nDescription: Utility library for managing the libnvdimm subsystem\nTask: ubuntu-desktop-raspi\nDescription-md5: be101c95ae8ae0ae3c6321dc3c812536"
+}

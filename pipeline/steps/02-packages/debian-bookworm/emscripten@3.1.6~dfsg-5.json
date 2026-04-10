@@ -1,0 +1,8 @@
+{
+  "package_id": "emscripten@3.1.6~dfsg-5",
+  "homepage": "http://emscripten.org/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "43742f32443a7a5510f6c5d1d2603f07c0ff555b3464f2438ab7ba7fdc85c8fd",
+  "raw_entry": "Package: emscripten\nVersion: 3.1.6~dfsg-5\nInstalled-Size: 805446\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nProvides: node-types-emscripten (= 1.39.6~3.1.6~dfsg-5)\nDepends: binaryen, clang-14, lld-14, llvm-14, node-acorn, nodejs (>= 12), python3:any\nRecommends: libjs-d3, python3-numpy\nSuggests: adb, automake, closure-compiler, cmake, emscripten-doc, make, python3-ply, scons, wabt (>= 1.0.24-2~)\nDescription: LLVM-to-JavaScript Compiler\nHomepage: http://emscripten.org/\nDescription-md5: 46339f12bf7f0c234a5b61dbc48f3ab3\nSection: devel\nPriority: optional\nFilename: pool/main/e/emscripten/emscripten_3.1.6~dfsg-5_all.deb\nSize: 108965144\nMD5sum: 233fed73d26a32ebd1a0f4e50ea426b2\nSHA256: 43742f32443a7a5510f6c5d1d2603f07c0ff555b3464f2438ab7ba7fdc85c8fd"
+}

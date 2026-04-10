@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-hash23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/api/rte__hash_8h.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e3a21ab0844f344a0873309380e73ecb97bb7bd1c59e54582a92b50a78347dbc",
+  "raw_entry": "Package: librte-hash23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 98\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 18.05), librte-net23 (>= 22.11~rc2), librte-rcu23 (>= 22.11), librte-ring23 (>= 22.11), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-hash runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/api/rte__hash_8h.html\nDescription-md5: 608791e86f28b0e496499582f7bbd633\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-hash23_22.11.11-0+deb12u1_amd64.deb\nSize: 42644\nMD5sum: 16f068cbb20277b6a8cc17950c34af3c\nSHA256: e3a21ab0844f344a0873309380e73ecb97bb7bd1c59e54582a92b50a78347dbc"
+}

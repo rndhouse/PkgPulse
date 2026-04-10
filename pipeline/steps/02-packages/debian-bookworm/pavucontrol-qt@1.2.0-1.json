@@ -1,0 +1,8 @@
+{
+  "package_id": "pavucontrol-qt@1.2.0-1",
+  "homepage": "https://github.com/lxqt/pavucontrol-qt",
+  "maintainer": "LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9f83de3de690023cd8b800ac7b9e946de5c9e0e9b64b7b2d62390236cbe7a91c",
+  "raw_entry": "Package: pavucontrol-qt\nVersion: 1.2.0-1\nInstalled-Size: 262\nMaintainer: LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libglib2.0-0 (>= 2.16.0), libpulse-mainloop-glib0 (>= 0.99.1), libpulse0 (>= 4.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5widgets5 (>= 5.0.2), libstdc++6 (>= 11), pulseaudio | pipewire-pulse\nRecommends: pavucontrol-qt-l10n\nDescription: Qt port of volume control pavucontrol\nHomepage: https://github.com/lxqt/pavucontrol-qt\nDescription-md5: 23d75c026ee434bccef3a8e54cd8772c\nTag: uitoolkit::qt\nSection: utils\nPriority: optional\nFilename: pool/main/p/pavucontrol-qt/pavucontrol-qt_1.2.0-1_amd64.deb\nSize: 72020\nMD5sum: 7d270f65a6a261131986b492bbc7a31a\nSHA256: 9f83de3de690023cd8b800ac7b9e946de5c9e0e9b64b7b2d62390236cbe7a91c"
+}

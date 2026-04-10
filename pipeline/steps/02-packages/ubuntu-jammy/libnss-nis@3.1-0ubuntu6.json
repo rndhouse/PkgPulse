@@ -1,0 +1,8 @@
+{
+  "package_id": "libnss-nis@3.1-0ubuntu6",
+  "homepage": "https://github.com/thkukuk/libnss_nis",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "sha256": "2351c0e6e9b36ee75a32519e63662358cda683b3127502559f7209b4dd699dd0",
+  "raw_entry": "Package: libnss-nis\nArchitecture: amd64\nVersion: 3.1-0ubuntu6\nMulti-Arch: same\nPriority: optional\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 84\nDepends: libc6 (>= 2.14), libnsl2 (>= 1.0)\nBreaks: libc6 (<< 2.32)\nReplaces: libc6 (<< 2.32)\nFilename: pool/main/libn/libnss-nis/libnss-nis_3.1-0ubuntu6_amd64.deb\nSize: 27332\nMD5sum: 84b55d5e64e0bfee14ebd5f654174895\nSHA1: 50946c925a0143ae01613a62b58ef19f5d0967ba\nSHA256: 2351c0e6e9b36ee75a32519e63662358cda683b3127502559f7209b4dd699dd0\nSHA512: 86670e2265014d9f426677f5322e7f445950dcf62cf682fe5fcec42edd21057fb224db9a2aa2e773f3b131e11ab976f78bd343ab51dadcd7511ca03e654fa928\nHomepage: https://github.com/thkukuk/libnss_nis\nDescription: NSS module for using NIS as a naming service\nDescription-md5: 565c2da031d683347dde58984d1547f2"
+}

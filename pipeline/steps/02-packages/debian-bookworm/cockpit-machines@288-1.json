@@ -1,0 +1,8 @@
+{
+  "package_id": "cockpit-machines@288-1",
+  "homepage": "https://github.com/cockpit-project/cockpit-machines",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1dafc9053513b60a1d87cf53c9c54b31a42bf60b8e5a583cbc1e2d5d69952c4a",
+  "raw_entry": "Package: cockpit-machines\nVersion: 288-1\nInstalled-Size: 1105\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: cockpit-bridge (>= 215), libvirt-daemon-system, libvirt-clients | libvirt-bin, libvirt-dbus\nRecommends: virtinst (>= 3.0.0), python3-gi, gir1.2-libosinfo-1.0, qemu-block-extra\nDescription: Cockpit user interface for virtual machines\nMulti-Arch: foreign\nHomepage: https://github.com/cockpit-project/cockpit-machines\nDescription-md5: 0eb6768a5275b934fab3627c568646c9\nSection: admin\nPriority: optional\nFilename: pool/main/c/cockpit-machines/cockpit-machines_288-1_all.deb\nSize: 1102536\nMD5sum: cf5427368e8326aeb7fb8b8f6a0d144b\nSHA256: 1dafc9053513b60a1d87cf53c9c54b31a42bf60b8e5a583cbc1e2d5d69952c4a"
+}

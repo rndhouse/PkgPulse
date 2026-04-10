@@ -1,0 +1,8 @@
+{
+  "package_id": "cyrus-common@3.6.1-4+deb12u4",
+  "homepage": "https://www.cyrusimap.org/",
+  "maintainer": "Debian Cyrus Team <team+cyrus@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "24b060a803cbb55a01d1a982a07ec27553b5cfbf1f29f14a03547a293be6a5f4",
+  "raw_entry": "Package: cyrus-common\nSource: cyrus-imapd\nVersion: 3.6.1-4+deb12u4\nInstalled-Size: 5682\nMaintainer: Debian Cyrus Team <team+cyrus@tracker.debian.org>\nArchitecture: amd64\nDepends: adduser, db-util, e2fsprogs, default-mta | mail-transport-agent, gawk, libsasl2-modules, lsb-base, netbase, debconf (>= 0.5) | debconf-2.0, perl:any, libc6 (>= 2.34), libclamav12 (>= 1.2.1), libcom-err2 (>= 1.43.9), libgcc-s1 (>= 3.0), libical3 (>= 3.0.0), libicu72 (>= 72.1~rc-1~), libjansson4 (>= 2.14), libkrb5-3 (>= 1.6.dfsg.2), libldap-2.5-0 (>= 2.5.4), libpcre3, libpq5, libsasl2-2 (>= 2.1.28+dfsg), libsqlite3-0 (>= 3.6.0), libssl3 (>= 3.0.0), libstdc++6 (>= 5.2), libwrap0 (>= 7.6-4~), libxapian30 (>= 1.4.19~), libxml2 (>= 2.7.4), libzephyr4, zlib1g (>= 1:1.2.6)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: cyrus-imapd | cyrus-pop3d | cyrus-murder | cyrus-nntpd | cyrus-admin | cyrus-caldav\nSuggests: apt-listchanges, cyrus-admin, cyrus-caldav, cyrus-clients, cyrus-doc, cyrus-imapd, cyrus-murder, cyrus-nntpd, cyrus-pop3d, cyrus-replication, sasl2-bin\nDescription: Cyrus mail system - common files\nHomepage: https://www.cyrusimap.org/\nDescription-md5: ce477374fcdec4eb4b04c5e339e4a360\nSection: mail\nPriority: optional\nFilename: pool/main/c/cyrus-imapd/cyrus-common_3.6.1-4+deb12u4_amd64.deb\nSize: 1312296\nMD5sum: 24ff72aa52ed0137fc9089330790e9bd\nSHA256: 24b060a803cbb55a01d1a982a07ec27553b5cfbf1f29f14a03547a293be6a5f4"
+}

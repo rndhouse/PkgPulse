@@ -1,0 +1,8 @@
+{
+  "package_id": "biometric-auth@0.9.71-1+b1",
+  "homepage": "https://github.com/ukui/biometric-authentication.git",
+  "maintainer": "Kylin Team <team+kylin@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b474810dfc0e603418bb801b6dd972da162877454c76dcc1a87548df40af5371",
+  "raw_entry": "Package: biometric-auth\nSource: biometric-authentication (0.9.71-1)\nVersion: 0.9.71-1+b1\nInstalled-Size: 133\nMaintainer: Kylin Team <team+kylin@tracker.debian.org>\nArchitecture: amd64\nProvides: bio-app-api-0.11\nDepends: libbiometric0 (= 0.9.71-1+b1), systemd, libc6 (>= 2.34), libglib2.0-0 (>= 2.37.3), libpolkit-gobject-1-0 (>= 0.99), libusb-1.0-0 (>= 2:1.0.9)\nDescription: Biometric Authentication Service\nHomepage: https://github.com/ukui/biometric-authentication.git\nDescription-md5: 651df2ae9bb39ef0ccf5e2b139bfdf0c\nTag: uitoolkit::gtk\nSection: admin\nPriority: optional\nFilename: pool/main/b/biometric-authentication/biometric-auth_0.9.71-1+b1_amd64.deb\nSize: 27180\nMD5sum: 9decdcbb0aab1dcd6707a45f68ef15ef\nSHA256: b474810dfc0e603418bb801b6dd972da162877454c76dcc1a87548df40af5371"
+}

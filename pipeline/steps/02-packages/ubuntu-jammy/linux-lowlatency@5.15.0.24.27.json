@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-lowlatency@5.15.0.24.27",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "a081d83c94a65bae51009c8cf773df1d4c9af8a30c800dbbdfde675ab6fa41b0",
+  "raw_entry": "Package: linux-lowlatency\nArchitecture: amd64\nVersion: 5.15.0.24.27\nPriority: optional\nSection: kernel\nSource: linux-meta-lowlatency\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 19\nProvides: kernel-testing--linux-lowlatency--full--lowlatency\nDepends: linux-image-lowlatency (= 5.15.0.24.27), linux-headers-lowlatency (= 5.15.0.24.27)\nFilename: pool/main/l/linux-meta-lowlatency/linux-lowlatency_5.15.0.24.27_amd64.deb\nSize: 1674\nMD5sum: e08e933415dc13b8f4cb614b915363c6\nSHA1: 0659b1b58b88f8d9238d1926f99d556a16dd3fef\nSHA256: a081d83c94a65bae51009c8cf773df1d4c9af8a30c800dbbdfde675ab6fa41b0\nSHA512: f1ad8b511a700d22d5d21930f79aa1234c1c325a9b4c63926e0d04549d904dcfe33c3d87e849ae37bd0e2dcf3256b0c32646892a7bd936967d28896c5010d4d8\nDescription: Complete lowlatency Linux kernel\nDescription-md5: b52e19b8044c25aff9dce108f24e2ee9"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5notifications5@5.103.0-1",
+  "homepage": "https://invent.kde.org/frameworks/knotifications",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cd28813bdfa11b3bc007160fa7fd06d969901671ed2dd2e2d2db444632facd0d",
+  "raw_entry": "Package: libkf5notifications5\nSource: knotifications\nVersion: 5.103.0-1\nInstalled-Size: 413\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: libkf5notifications-data (= 5.103.0-1), libc6 (>= 2.14), libcanberra0 (>= 0.2), libdbusmenu-qt5-2 (>= 0.3.2), libkf5configcore5 (>= 5.103.0~), libkf5coreaddons5 (>= 5.103.0~), libkf5windowsystem5 (>= 5.103.0~), libqt5core5a (>= 5.15.2~), libqt5dbus5 (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~), libqt5texttospeech5 (>= 5.8.0~alpha), libqt5widgets5 (>= 5.15.2~), libqt5x11extras5 (>= 5.15.2~), libstdc++6 (>= 5)\nBreaks: frameworkintegration (<< 5.54), kio (<< 5.54), libkf5kdelibs4support5 (<< 5.54), libkf5kdelibs4support5-bin (<< 5.42), libkf5khtml5 (<< 5.54), libkf5plasma5 (<< 5.54), libkf5wallet-bin (<< 5.54), libkwalletbackend5-5 (<< 5.54), plasma-framework (<< 5.54)\nDescription: Framework for desktop notifications\nMulti-Arch: same\nHomepage: https://invent.kde.org/frameworks/knotifications\nDescription-md5: f95c090e891ee3efe7a9a2c0613f1ac4\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/knotifications/libkf5notifications5_5.103.0-1_amd64.deb\nSize: 112684\nMD5sum: ae2ad1716aa8d6e81b9122c9a167a824\nSHA256: cd28813bdfa11b3bc007160fa7fd06d969901671ed2dd2e2d2db444632facd0d"
+}

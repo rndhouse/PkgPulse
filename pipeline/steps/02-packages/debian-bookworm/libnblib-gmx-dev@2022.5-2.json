@@ -1,0 +1,8 @@
+{
+  "package_id": "libnblib-gmx-dev@2022.5-2",
+  "homepage": "https://www.gromacs.org/",
+  "maintainer": "Debichem Team <debichem-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c96e473e53493c536cac1b9717db855a6080f4468631e13eaa3e6fbf10265f8a",
+  "raw_entry": "Package: libnblib-gmx-dev\nSource: gromacs\nVersion: 2022.5-2\nInstalled-Size: 174\nMaintainer: Debichem Team <debichem-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libgromacs-dev (<< 2021~beta2-2), libnblib-dev (<< 2022-1)\nDepends: libnblib-gmx0 (= 2022.5-2)\nRecommends: libgromacs-dev (= 2022.5-2)\nSuggests: gromacs (= 2022.5-2)\nBreaks: libgromacs-dev (<< 2021~beta2-2), libnblib-dev (<< 2022-1)\nDescription: GROMACS molecular dynamics sim, NB-LIB development kit\nHomepage: https://www.gromacs.org/\nDescription-md5: dc27cd189c67f6f5e8570c76bbb9230c\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gromacs/libnblib-gmx-dev_2022.5-2_amd64.deb\nSize: 32168\nMD5sum: aec223941191899f1958c962b87cde0b\nSHA256: c96e473e53493c536cac1b9717db855a6080f4468631e13eaa3e6fbf10265f8a"
+}

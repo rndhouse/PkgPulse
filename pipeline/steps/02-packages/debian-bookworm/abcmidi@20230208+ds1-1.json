@@ -1,0 +1,8 @@
+{
+  "package_id": "abcmidi@20230208+ds1-1",
+  "homepage": "https://ifdo.ca/~seymour/runabc/top.html",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b4b177976324fb5a7b50108c5f1c35ae9a4b3c3897dbcc88c3683559a8aadda4",
+  "raw_entry": "Package: abcmidi\nVersion: 20230208+ds1-1\nInstalled-Size: 967\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nReplaces: abcmidi-yaps\nDepends: libc6 (>= 2.34)\nSuggests: abcm2ps, timidity | pmidi, postscript-viewer\nConflicts: abcmidi-yaps\nDescription: converter from ABC to MIDI format and back\nHomepage: https://ifdo.ca/~seymour/runabc/top.html\nDescription-md5: 698e90e5569ad6cf07f3d57abc0b5f7a\nTag: interface::commandline, role::program, scope::utility, sound::midi,\n use::converting, use::playing, works-with::audio,\n works-with::music-notation\nSection: sound\nPriority: optional\nFilename: pool/main/a/abcmidi/abcmidi_20230208+ds1-1_amd64.deb\nSize: 450944\nMD5sum: 3c90b4a4e27b8b79eabae4e042018248\nSHA256: b4b177976324fb5a7b50108c5f1c35ae9a4b3c3897dbcc88c3683559a8aadda4"
+}

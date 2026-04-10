@@ -1,0 +1,8 @@
+{
+  "package_id": "gettext@0.21-12",
+  "homepage": "https://www.gnu.org/software/gettext/",
+  "maintainer": "Santiago Vila <sanvila@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8c1f9d43575373ce311f51d00a13afbb4888d63aa559a93a3472f5d77513b60c",
+  "raw_entry": "Package: gettext\nVersion: 0.21-12\nInstalled-Size: 5825\nMaintainer: Santiago Vila <sanvila@debian.org>\nArchitecture: amd64\nDepends: gettext-base, libc6 (>= 2.34), libgomp1 (>= 6), libunistring2 (>= 1.0), libxml2 (>= 2.9.1)\nRecommends: curl | wget | lynx\nSuggests: autopoint, gettext-doc, libasprintf-dev, libgettextpo-dev\nBreaks: autopoint (<= 0.17-11)\nDescription: GNU Internationalization utilities\nMulti-Arch: foreign\nHomepage: https://www.gnu.org/software/gettext/\nDescription-md5: 0db85b3962766eeef57d5324263a308e\nTag: devel::i18n, devel::library, interface::commandline, role::devel-lib,\n role::program, role::shared-lib, scope::utility, suite::gnu,\n uitoolkit::ncurses, use::converting, works-with-format::po,\n works-with::text\nSection: devel\nPriority: optional\nFilename: pool/main/g/gettext/gettext_0.21-12_amd64.deb\nSize: 1300056\nMD5sum: 7d86485592359941e707aa94090cb46b\nSHA256: 8c1f9d43575373ce311f51d00a13afbb4888d63aa559a93a3472f5d77513b60c"
+}

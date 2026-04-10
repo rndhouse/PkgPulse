@@ -1,0 +1,8 @@
+{
+  "package_id": "libgupnp-1.6-dev@1.6.3-1",
+  "homepage": "https://wiki.gnome.org/Projects/GUPnP",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ae08d544b2d62a67879aff893c4adfa7b7f41ae60aad126b54fdc5cd5a3ea55f",
+  "raw_entry": "Package: libgupnp-1.6-dev\nSource: gupnp\nVersion: 1.6.3-1\nInstalled-Size: 637\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: gir-repository-dev (<= 0.6.5-5), gupnp-vala (<< 0.10.5)\nDepends: libgupnp-1.6-0 (= 1.6.3-1), gir1.2-gupnp-1.6 (= 1.6.3-1), libglib2.0-dev (>= 2.58), libgssdp-1.6-dev (>= 1.6.2), libsoup-3.0-dev, libxml2-dev, uuid-dev, python3:any\nSuggests: libgupnp-doc\nBreaks: gir-repository-dev (<= 0.6.5-5), gupnp-vala (<< 0.10.5)\nDescription: GObject-based library for UPnP (development files)\nMulti-Arch: same\nHomepage: https://wiki.gnome.org/Projects/GUPnP\nDescription-md5: 9c718c86c32a941db80bc691b1180e2f\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gupnp/libgupnp-1.6-dev_1.6.3-1_amd64.deb\nSize: 61908\nMD5sum: 08453f576ce2e0ae9ad3233ec5c5e2c7\nSHA256: ae08d544b2d62a67879aff893c4adfa7b7f41ae60aad126b54fdc5cd5a3ea55f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-trove-dashboard@19.0.0-1",
+  "homepage": "https://opendev.org/openstack/trove-dashboard",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5de3bfd4d3cc94e6879f9f76bd3966dd61bb2512bdd22156dee6733b60594d0b",
+  "raw_entry": "Package: python3-trove-dashboard\nSource: trove-dashboard\nVersion: 19.0.0-1\nInstalled-Size: 570\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: openstack-dashboard (>= 3:20.0.0+git2020.09.21.27036cc0eb), python3-django, python3-oslo.log, python3-pbr, python3-swiftclient, python3-troveclient, python3-django-horizon, python3:any\nBreaks: python3-django-horizon (<< 3:19.2.0-2~)\nDescription: Database as a Service for OpenStack - dashboard plugin\nHomepage: https://opendev.org/openstack/trove-dashboard\nDescription-md5: 9da4f1d68607c9ca5c59c75e80e86c64\nSection: python\nPriority: optional\nFilename: pool/main/t/trove-dashboard/python3-trove-dashboard_19.0.0-1_all.deb\nSize: 63040\nMD5sum: 2806ca6f1d4a4ca3d2dcd87e4f84f0fb\nSHA256: 5de3bfd4d3cc94e6879f9f76bd3966dd61bb2512bdd22156dee6733b60594d0b"
+}

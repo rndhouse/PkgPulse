@@ -1,0 +1,8 @@
+{
+  "package_id": "walldns@1:1.05-15+b2",
+  "homepage": "http://cr.yp.to/djbdns.html",
+  "maintainer": "Peter Pentchev <roam@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1fe1bb6b15301c8037f580adc22afd412afcb4f51e2d6121c76668e1c4dc355c",
+  "raw_entry": "Package: walldns\nSource: djbdns (1:1.05-15)\nVersion: 1:1.05-15+b2\nInstalled-Size: 81\nMaintainer: Peter Pentchev <roam@debian.org>\nArchitecture: amd64\nDepends: init-system-helpers (>= 1.51), runit-helper (>= 2.14.0~), sysuser-helper (<< 2.0), libc6 (>= 2.34)\nRecommends: daemon, runit\nBreaks: runit (<< 2.1.2-46~)\nDescription: reverse DNS wall\nMulti-Arch: foreign\nHomepage: http://cr.yp.to/djbdns.html\nDescription-md5: c3c1c3c8641cf22754ab9b089ec38dbb\nSection: net\nPriority: optional\nFilename: pool/main/d/djbdns/walldns_1.05-15+b2_amd64.deb\nSize: 22836\nMD5sum: c738528fe3b37ea7cbcd54039a5e096b\nSHA256: 1fe1bb6b15301c8037f580adc22afd412afcb4f51e2d6121c76668e1c4dc355c"
+}

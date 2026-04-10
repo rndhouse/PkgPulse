@@ -1,0 +1,8 @@
+{
+  "package_id": "elpa-gnuplot-mode@1:0.8.0+git20230101.1.b57caf8-1",
+  "homepage": "https://github.com/emacs-gnuplot/gnuplot",
+  "maintainer": "Debian Emacsen team <debian-emacsen@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c226cfe6ccb7cd4ad512b2ac974fb8775ebb0eccf5d98f60ff02bb664777db50",
+  "raw_entry": "Package: elpa-gnuplot-mode\nSource: gnuplot-mode\nVersion: 1:0.8.0+git20230101.1.b57caf8-1\nInstalled-Size: 432\nMaintainer: Debian Emacsen team <debian-emacsen@lists.debian.org>\nArchitecture: all\nReplaces: gnuplot-mode (<< 1:0.8.0~git20230101.1.b57caf8-1)\nProvides: gnuplot-mode\nDepends: dh-elpa-helper, emacsen-common, gnuplot-qt | gnuplot-x11 | gnuplot\nRecommends: emacs (>= 46.0), gnuplot-doc\nEnhances: emacs\nBreaks: gnuplot-mode (<< 1:0.8.0~git20230101.1.b57caf8-1)\nDescription: Gnuplot mode for Emacs\nHomepage: https://github.com/emacs-gnuplot/gnuplot\nDescription-md5: 4cee4712f86059de3f89b2d094edd5b7\nSection: lisp\nPriority: optional\nFilename: pool/main/g/gnuplot-mode/elpa-gnuplot-mode_0.8.0+git20230101.1.b57caf8-1_all.deb\nSize: 208500\nMD5sum: 70bae44be3bd5efdf18f0f0503dbd1c8\nSHA256: c226cfe6ccb7cd4ad512b2ac974fb8775ebb0eccf5d98f60ff02bb664777db50"
+}

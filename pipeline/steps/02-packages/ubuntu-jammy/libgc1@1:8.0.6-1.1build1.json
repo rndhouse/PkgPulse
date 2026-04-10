@@ -1,0 +1,8 @@
+{
+  "package_id": "libgc1@1:8.0.6-1.1build1",
+  "homepage": "http://www.hboehm.info/gc/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Christoph Egger <christoph@debian.org>",
+  "sha256": "1779ab41418db7e740e50f3d9d2ba21023c6fa02f25dc518ae49f06226a802cc",
+  "raw_entry": "Package: libgc1\nArchitecture: amd64\nVersion: 1:8.0.6-1.1build1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: libgc\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Christoph Egger <christoph@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 405\nDepends: libc6 (>= 2.34), libstdc++6 (>= 4.1.1)\nConflicts: libgc1c2\nReplaces: libgc1c2\nFilename: pool/main/libg/libgc/libgc1_8.0.6-1.1build1_amd64.deb\nSize: 96760\nMD5sum: 60372832678bde2bc44cbc092d53b8cc\nSHA1: 905d64ff8897424bdda5d4c04cb78d618b7a2767\nSHA256: 1779ab41418db7e740e50f3d9d2ba21023c6fa02f25dc518ae49f06226a802cc\nSHA512: 63001eecc0cd217bbe765650e948ffef8379db59ac1b2e51dda928d4584fb64771a9035c5f55a12bc6c3df841f0eea1cfcb4bf9ca49d311e4790a883b58c29ea\nHomepage: http://www.hboehm.info/gc/\nDescription: conservative garbage collector for C and C++\nTask: ubuntu-desktop, ubuntu-desktop-raspi, kubuntu-desktop, kubuntu-full, lubuntu-desktop, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: fb0bc4e8a25a8d1d4508437085e3f5c8"
+}

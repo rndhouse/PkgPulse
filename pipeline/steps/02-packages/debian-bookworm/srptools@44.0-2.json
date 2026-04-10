@@ -1,0 +1,8 @@
+{
+  "package_id": "srptools@44.0-2",
+  "homepage": "https://github.com/linux-rdma/rdma-core",
+  "maintainer": "Benjamin Drung <bdrung@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "64367541ee24657338833291ee076bc4a13f683b2eec7da0a1fc2467c2b6d897",
+  "raw_entry": "Package: srptools\nSource: rdma-core\nVersion: 44.0-2\nInstalled-Size: 150\nMaintainer: Benjamin Drung <bdrung@ubuntu.com>\nArchitecture: amd64\nDepends: lsb-base (>= 3.2-14~), rdma-core (>= 15), udev, libc6 (>= 2.34), libibumad3 (>= 1.3.9), libibverbs1 (>= 20)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: Tools for Infiniband attached storage (SRP)\nHomepage: https://github.com/linux-rdma/rdma-core\nDescription-md5: 359f7ef78d69ef1e4b5d82e9e3e1f800\nTag: hardware::storage, implemented-in::c, role::program, scope::utility\nSection: net\nPriority: optional\nFilename: pool/main/r/rdma-core/srptools_44.0-2_amd64.deb\nSize: 43324\nMD5sum: 9a6d0339ef99e6aa9f95cb9d18453118\nSHA256: 64367541ee24657338833291ee076bc4a13f683b2eec7da0a1fc2467c2b6d897"
+}

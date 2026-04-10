@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-unsigned-5.15.0-25-generic@5.15.0-25.25",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "ac69df20790c48217eb1386ef81fd10d3f20a4ede4dab81cc107c65d29549fa0",
+  "raw_entry": "Package: linux-image-unsigned-5.15.0-25-generic\nArchitecture: amd64\nVersion: 5.15.0-25.25\nPriority: optional\nSection: kernel\nSource: linux\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 11109\nProvides: fuse-module, ivtv-modules, kvm-api-4, linux-image, redhat-cluster-modules, spl-dkms, spl-modules, v4l2loopback-dkms, v4l2loopback-modules, virtualbox-guest-modules, zfs-dkms, zfs-modules\nDepends: kmod, linux-base (>= 4.5ubuntu1~16.04.1), linux-modules-5.15.0-25-generic\nRecommends: grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo, initramfs-tools | linux-initramfs-tool\nSuggests: fdutils, linux-doc | linux-source-5.15.0, linux-tools, linux-headers-5.15.0-25-generic, linux-modules-extra-5.15.0-25-generic\nConflicts: linux-image-5.15.0-25-generic\nFilename: pool/main/l/linux/linux-image-unsigned-5.15.0-25-generic_5.15.0-25.25_amd64.deb\nSize: 11172032\nMD5sum: 3a44a1824325397a49a2f381704845f5\nSHA1: 9a0abef3828b4561d5dc5ffdeae780f1f08094d1\nSHA256: ac69df20790c48217eb1386ef81fd10d3f20a4ede4dab81cc107c65d29549fa0\nSHA512: a16fb32e8b416c6ab73ba8ddb47c5df61018729eea14ab3499b1960bf6bca39d5df9cf4449991e4b0e016b397233f973b3d9e70bb7fc4fe1aa99bf9d7791cc38\nDescription: Linux kernel image for version 5.15.0 on 64 bit x86 SMP\nDescription-md5: 9199f7de3f48ca5192156a309c2d6638"
+}

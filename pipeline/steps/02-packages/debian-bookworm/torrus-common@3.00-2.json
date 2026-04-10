@@ -1,0 +1,8 @@
+{
+  "package_id": "torrus-common@3.00-2",
+  "homepage": "http://torrus.org/",
+  "maintainer": "Torrus maintainers <torrus@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8d8311870304518000cb04a7385628dc0f5117fe46066282e4399094f22dde38",
+  "raw_entry": "Package: torrus-common\nSource: torrus\nVersion: 3.00-2\nInstalled-Size: 3283\nMaintainer: Torrus maintainers <torrus@packages.debian.org>\nArchitecture: all\nReplaces: torrus-apache2\nProvides: torrus-apache2\nDepends: adduser, rrdtool, perl, redis, libredis-fast-perl, libgit-objectstore-perl, libjson-perl, libcache-ref-perl, libxml-libxml-perl, libnet-snmp-perl, libproc-daemon-perl, librrds-perl, libcgi-fast-perl, libapache-session-perl, libtemplate-perl, libtimedate-perl\nPre-Depends: dpkg (>= 1.15.7.2)\nSuggests: libapache2-mod-fcgid | libapache2-mod-fastcgi | lighttpd, libcrypt-des-perl, libdigest-hmac-perl, libio-socket-inet6-perl\nConflicts: torrus-apache2\nDescription: Universal front-end for Round-Robin Databases (common files)\nHomepage: http://torrus.org/\nDescription-md5: 45b428cecbbe43e98408ebb3c5bd1f5b\nTag: admin::monitoring, devel::lang:perl, devel::library, implemented-in::c,\n implemented-in::perl, interface::web, protocol::snmp, role::devel-lib,\n role::program, scope::application, use::monitor, use::scanning,\n web::application, web::cgi, works-with::network-traffic\nSection: net\nPriority: optional\nFilename: pool/main/t/torrus/torrus-common_3.00-2_all.deb\nSize: 542692\nMD5sum: 85d57efb9cddadc957769430c1cc1844\nSHA256: 8d8311870304518000cb04a7385628dc0f5117fe46066282e4399094f22dde38"
+}

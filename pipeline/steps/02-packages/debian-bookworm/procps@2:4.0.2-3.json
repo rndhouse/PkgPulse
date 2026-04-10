@@ -1,0 +1,8 @@
+{
+  "package_id": "procps@2:4.0.2-3",
+  "homepage": "https://gitlab.com/procps-ng/procps",
+  "maintainer": "Craig Small <csmall@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d9d0e75779cb79af869181f17b93c5c263a2b89cac6a0193c436160a4483ddc1",
+  "raw_entry": "Package: procps\nVersion: 2:4.0.2-3\nInstalled-Size: 2091\nMaintainer: Craig Small <csmall@debian.org>\nArchitecture: amd64\nReplaces: manpages-de (<< 4.9.1-2), manpages-fr (<< 4.9.1-2), manpages-fr-extra (<< 20151231+nmu1), manpages-pl (<< 1:4.9.1-2)\nProvides: watch\nDepends: libc6 (>= 2.34), libncursesw6 (>= 6), libproc2-0 (>= 2:4.0.2), libtinfo6 (>= 6), init-system-helpers (>= 1.29~)\nRecommends: psmisc\nBreaks: guymager (<= 0.5.9-1), manpages-de (<< 4.9.1-2), manpages-fr (<< 4.9.1-2), manpages-fr-extra (<< 20151231+nmu1), manpages-pl (<< 1:4.9.1-2), open-vm-tools (<= 2011.12.20-562307-1)\nDescription: /proc file system utilities\nMulti-Arch: foreign\nHomepage: https://gitlab.com/procps-ng/procps\nDescription-md5: 943f3288c1aaa379fca73a3ff1a35278\nTag: admin::monitoring, implemented-in::c, interface::commandline,\n interface::text-mode, role::program, scope::utility,\n uitoolkit::ncurses, use::checking, use::monitor,\n works-with::software:running\nSection: admin\nPriority: important\nFilename: pool/main/p/procps/procps_4.0.2-3_amd64.deb\nSize: 708712\nMD5sum: 3ec3649d38e1ade32c96ece131efa0e6\nSHA256: d9d0e75779cb79af869181f17b93c5c263a2b89cac6a0193c436160a4483ddc1"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "mailutils@1:3.15-4",
+  "homepage": "https://www.gnu.org/software/mailutils/",
+  "maintainer": "Jordi Mallach <jordi@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1f50dec7ba2855ed8a7745696025f5982fd2b36a9d4d357209dc1f7e89e0f195",
+  "raw_entry": "Package: mailutils\nVersion: 1:3.15-4\nInstalled-Size: 948\nMaintainer: Jordi Mallach <jordi@debian.org>\nArchitecture: amd64\nProvides: mail-reader, mailx\nDepends: mailutils-common (= 1:3.15-4), libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libfribidi0 (>= 0.19.2), libgnutls30 (>= 3.7.0), libgsasl18 (>= 1.1), libldap-2.5-0 (>= 2.5.4), libmailutils9, libncurses6 (>= 6), libpam0g (>= 0.99.7.1), libreadline8 (>= 6.0), libtinfo6 (>= 6), libunistring2 (>= 0.9.7)\nRecommends: default-mta | mail-transport-agent\nSuggests: mailutils-mh, mailutils-doc\nBreaks: elm-me+ (<< 2.4pl25ME+99c-3), heirloom-mailx (<< 12.3-3)\nDescription: GNU mailutils utilities for handling mail\nHomepage: https://www.gnu.org/software/mailutils/\nDescription-md5: 2d2d88b93b295fdfb438b5c770fc1349\nTag: interface::text-mode, mail::filters, mail::imap, mail::pop, mail::smtp,\n mail::user-agent, network::client, protocol::imap, protocol::pop3,\n protocol::smtp, protocol::ssl, role::program, suite::gnu,\n uitoolkit::ncurses, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/m/mailutils/mailutils_3.15-4_amd64.deb\nSize: 566956\nMD5sum: 4109d4d9843b57df5b583d1576d219ce\nSHA256: 1f50dec7ba2855ed8a7745696025f5982fd2b36a9d4d357209dc1f7e89e0f195"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libapache2-mod-authnz-external@3.3.2-2",
+  "homepage": "http://code.google.com/p/mod-auth-external",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b7d848ec78f02212ffcacc0e645dac3feff6b514141bfdd82f440b0f1e355353",
+  "raw_entry": "Package: libapache2-mod-authnz-external\nVersion: 3.3.2-2\nInstalled-Size: 65\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), apache2-api-20120211, apache2-bin (>= 2.4.16)\nRecommends: pwauth\nDescription: authenticate Apache against external authentication services\nHomepage: http://code.google.com/p/mod-auth-external\nDescription-md5: 73abfe298d07637afe5c9d4fa5d55b9c\nTag: implemented-in::c, role::shared-lib, security::authentication,\n suite::apache\nSection: httpd\nPriority: optional\nFilename: pool/main/liba/libapache2-mod-authnz-external/libapache2-mod-authnz-external_3.3.2-2_amd64.deb\nSize: 24936\nMD5sum: 0d09674548b76cb2b012559e412b627f\nSHA256: b7d848ec78f02212ffcacc0e645dac3feff6b514141bfdd82f440b0f1e355353"
+}

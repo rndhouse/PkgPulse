@@ -1,0 +1,8 @@
+{
+  "package_id": "spacenavd@1.1-1",
+  "homepage": "http://spacenav.sourceforge.net",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f8bb93e6ab9c5e774805939751971db42459db72c075c2b5c31a24c26e75f10f",
+  "raw_entry": "Package: spacenavd\nVersion: 1.1-1\nInstalled-Size: 120\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: lsb-base, libc6 (>= 2.34), libx11-6, libxi6 (>= 2:1.2.99.4), libxtst6\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: freecad\nDescription: daemon for using 3D input devices from 3Dconnexion\nHomepage: http://spacenav.sourceforge.net\nDescription-md5: 071859ba27700625576b45eda4f8e49b\nTag: hardware::input, interface::daemon, role::program\nSection: utils\nPriority: optional\nFilename: pool/main/s/spacenavd/spacenavd_1.1-1_amd64.deb\nSize: 42028\nMD5sum: 8cb99d7e2a0192bed4a7dee2e46eb82d\nSHA256: f8bb93e6ab9c5e774805939751971db42459db72c075c2b5c31a24c26e75f10f"
+}

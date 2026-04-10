@@ -1,0 +1,41 @@
+{
+  "analyzed_input_dir": "pipeline/steps/05-known-institutions",
+  "output_dir": "pipeline/steps/06-github-repositories",
+  "repo_limit": 10,
+  "commit_window_start": "2026-01-10T09:24:47Z",
+  "pull_request_window_start": "2025-10-12T09:24:47Z",
+  "release_window_start": "2025-04-10T09:24:47Z",
+  "open_pull_request_sample_size": 20,
+  "open_issue_sample_size": 20,
+  "issue_comment_sample_size": 20,
+  "total_candidate_package_records": 19896,
+  "total_candidate_repositories": 12686,
+  "selected_package_records": 15,
+  "selected_repositories": 10,
+  "inspected_repositories": 10,
+  "skipped_repositories": 0,
+  "repos_with_explicit_maintainers": 0,
+  "repos_with_recent_merge_actors": 4,
+  "repos_with_recent_release_authors": 4,
+  "repos_with_recent_commit_authors": 2,
+  "repos_with_security_policy": 0,
+  "repos_with_open_pull_requests": 7,
+  "repos_with_open_issues": 8,
+  "repos_with_non_author_issue_responses": 5,
+  "repos_with_maintainer_issue_responses": 3,
+  "repos_with_single_active_maintainer_risk": 3,
+  "maintenance_status_counts": [
+    {
+      "status": "active",
+      "repo_count": 4
+    },
+    {
+      "status": "dormant",
+      "repo_count": 4
+    },
+    {
+      "status": "archived",
+      "repo_count": 2
+    }
+  ]
+}

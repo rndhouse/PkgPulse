@@ -1,0 +1,8 @@
+{
+  "package_id": "ceilometer-agent-notification@1:19.0.0-3",
+  "homepage": "http://wiki.openstack.org/Ceilometer",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dde07bba4e673749c4b456ff90a112e82ba257f573a9d4fdea3a27fc5d7363aa",
+  "raw_entry": "Package: ceilometer-agent-notification\nSource: ceilometer\nVersion: 1:19.0.0-3\nInstalled-Size: 32\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: ceilometer-common (= 1:19.0.0-3), lsb-base, python3:any\nDescription: OpenStack efficient metering counters system - notification agent\nHomepage: http://wiki.openstack.org/Ceilometer\nDescription-md5: bf446f2ab10e82fe097195b3ed29b03f\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: web\nPriority: optional\nFilename: pool/main/c/ceilometer/ceilometer-agent-notification_19.0.0-3_all.deb\nSize: 7308\nMD5sum: 4fe1f1748f439669442542208322c712\nSHA256: dde07bba4e673749c4b456ff90a112e82ba257f573a9d4fdea3a27fc5d7363aa"
+}

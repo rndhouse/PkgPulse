@@ -1,0 +1,8 @@
+{
+  "package_id": "inetutils-talkd@2:2.4-2+deb12u1",
+  "homepage": "https://www.gnu.org/software/inetutils/",
+  "maintainer": "Guillem Jover <guillem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "aaae3329120b8a993689e407940fa35bceb62307ce6364f1e247cd5ca75cee9a",
+  "raw_entry": "Package: inetutils-talkd\nSource: inetutils\nVersion: 2:2.4-2+deb12u1\nInstalled-Size: 134\nMaintainer: Guillem Jover <guillem@debian.org>\nArchitecture: amd64\nProvides: talkd\nDepends: libc6 (>= 2.34), inetutils-inetd | inet-superserver, inetutils-syslogd | system-log-daemon, netbase\nConflicts: talkd\nDescription: remote user communication server\nHomepage: https://www.gnu.org/software/inetutils/\nDescription-md5: 0f715fd8340f3856de4f0f2f28a3ddad\nTag: implemented-in::c, interface::daemon, network::server, role::program,\n suite::gnu, use::chatting\nSection: net\nPriority: optional\nFilename: pool/main/i/inetutils/inetutils-talkd_2.4-2+deb12u1_amd64.deb\nSize: 72124\nMD5sum: fe5dc2a8fbaf09167bd354dc3988be16\nSHA256: aaae3329120b8a993689e407940fa35bceb62307ce6364f1e247cd5ca75cee9a"
+}

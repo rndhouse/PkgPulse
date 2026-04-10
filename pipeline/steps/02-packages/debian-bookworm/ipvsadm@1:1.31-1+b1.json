@@ -1,0 +1,8 @@
+{
+  "package_id": "ipvsadm@1:1.31-1+b1",
+  "homepage": "https://git.kernel.org/pub/scm/utils/kernel/ipvsadm/ipvsadm.git",
+  "maintainer": "Alexander Wirt <formorer@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ef73992cd6f7a9d7ea5569631184d67fbd1ef89e158da604b77e90b028e25864",
+  "raw_entry": "Package: ipvsadm\nSource: ipvsadm (1:1.31-1)\nVersion: 1:1.31-1+b1\nInstalled-Size: 128\nMaintainer: Alexander Wirt <formorer@debian.org>\nArchitecture: amd64\nReplaces: lvs\nDepends: lsb-base (>= 3.0-6), libc6 (>= 2.14), libnl-3-200 (>= 3.2.7), libnl-genl-3-200 (>= 3.2.7), libpopt0 (>= 1.14)\nSuggests: heartbeat, keepalived, ldirectord\nConflicts: lvs\nDescription: Linux Virtual Server support programs\nHomepage: https://git.kernel.org/pub/scm/utils/kernel/ipvsadm/ipvsadm.git\nDescription-md5: d34c5d442e928349e361a339b0e29561\nTag: admin::cluster, hardware::emulation, interface::commandline,\n network::hiavailability, role::program, scope::utility\nSection: net\nPriority: optional\nFilename: pool/main/i/ipvsadm/ipvsadm_1.31-1+b1_amd64.deb\nSize: 41584\nMD5sum: 3c1b0eada119e8878926c413e7f2b98f\nSHA256: ef73992cd6f7a9d7ea5569631184d67fbd1ef89e158da604b77e90b028e25864"
+}

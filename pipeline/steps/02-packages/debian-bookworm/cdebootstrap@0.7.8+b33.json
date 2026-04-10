@@ -1,0 +1,8 @@
+{
+  "package_id": "cdebootstrap@0.7.8+b33",
+  "homepage": null,
+  "maintainer": "Bastian Blank <waldi@debian.org>",
+  "original_maintainer": null,
+  "sha256": "07dca1735604b022cb741e6618014828ccd1480b5b33877f887964e3adafce22",
+  "raw_entry": "Package: cdebootstrap\nSource: cdebootstrap (0.7.8)\nVersion: 0.7.8+b33\nInstalled-Size: 111\nMaintainer: Bastian Blank <waldi@debian.org>\nArchitecture: amd64\nDepends: libbz2-1.0, libc6 (>= 2.34), libcurl3-gnutls (>= 7.16.2), libdebian-installer-extra4 (>= 0.124), libdebian-installer4 (>= 0.124), liblzma5 (>= 5.1.1alpha+20120614), zlib1g (>= 1:1.1.4), gpgv, debian-archive-keyring\nSuggests: qemu-user-static\nDescription: Bootstrap a Debian system\nDescription-md5: 485427068050df8db0fa5d43537509b8\nTag: admin::TODO, admin::install, devel::debian, implemented-in::c,\n interface::commandline, role::program, scope::utility, suite::debian\nSection: admin\nPriority: optional\nFilename: pool/main/c/cdebootstrap/cdebootstrap_0.7.8+b33_amd64.deb\nSize: 30724\nMD5sum: 7560bfc5908841955d27bb304bfb48c5\nSHA256: 07dca1735604b022cb741e6618014828ccd1480b5b33877f887964e3adafce22"
+}

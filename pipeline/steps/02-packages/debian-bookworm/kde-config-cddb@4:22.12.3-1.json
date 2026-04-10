@@ -1,0 +1,8 @@
+{
+  "package_id": "kde-config-cddb@4:22.12.3-1",
+  "homepage": "https://invent.kde.org/multimedia/libkcddb",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b3812af241804daae4b5d9594055e4f5ef81b716fb69cf756d1a25b93f42459f",
+  "raw_entry": "Package: kde-config-cddb\nSource: libkcddb\nVersion: 4:22.12.3-1\nInstalled-Size: 999\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: kio, libc6 (>= 2.14), libkf5cddb5 (= 4:22.12.3-1), libkf5configcore5 (>= 5.90.0~), libkf5configgui5 (>= 5.90.0~), libkf5configwidgets5 (>= 4.96.0), libkf5coreaddons5 (>= 4.99.0), libkf5i18n5 (>= 5.90.0~), libkf5kiowidgets5 (>= 5.90.0~), libkf5widgetsaddons5 (>= 5.90.0~), libqt5core5a (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~), libqt5widgets5 (>= 5.15.2~), libstdc++6 (>= 5)\nDescription: CDDB retrieval configuration\nMulti-Arch: same\nHomepage: https://invent.kde.org/multimedia/libkcddb\nDescription-md5: 57d2710bd3d8b5f8ee4800c30aa6a38e\nTag: implemented-in::c++, interface::graphical, interface::x11, role::plugin,\n role::program, suite::kde, uitoolkit::qt, use::configuring,\n x11::application\nSection: kde\nPriority: optional\nFilename: pool/main/libk/libkcddb/kde-config-cddb_22.12.3-1_amd64.deb\nSize: 393100\nMD5sum: bd53e6002bc7c392d101f907e83f5689\nSHA256: b3812af241804daae4b5d9594055e4f5ef81b716fb69cf756d1a25b93f42459f"
+}

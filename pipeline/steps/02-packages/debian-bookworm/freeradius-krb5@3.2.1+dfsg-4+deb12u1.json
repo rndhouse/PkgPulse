@@ -1,0 +1,8 @@
+{
+  "package_id": "freeradius-krb5@3.2.1+dfsg-4+deb12u1",
+  "homepage": "http://www.freeradius.org/",
+  "maintainer": "Debian FreeRADIUS Packaging Team <pkg-freeradius-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8130c4f05c1d027ef6ca0a7fc762f370c993a2ad009d0bfdad96437aa32c5af1",
+  "raw_entry": "Package: freeradius-krb5\nSource: freeradius\nVersion: 3.2.1+dfsg-4+deb12u1\nInstalled-Size: 46\nMaintainer: Debian FreeRADIUS Packaging Team <pkg-freeradius-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: freeradius (= 3.2.1+dfsg-4+deb12u1), libc6 (>= 2.4), libcom-err2 (>= 1.43.9), libkrb5-3 (>= 1.13~alpha1+dfsg)\nDescription: kerberos module for FreeRADIUS server\nHomepage: http://www.freeradius.org/\nDescription-md5: 3a5c3602207569628c542943459c0429\nTag: implemented-in::c, protocol::kerberos, protocol::radius, role::plugin,\n security::authentication, works-with::db\nSection: net\nPriority: optional\nFilename: pool/main/f/freeradius/freeradius-krb5_3.2.1+dfsg-4+deb12u1_amd64.deb\nSize: 13756\nMD5sum: ef00bb1e5fcb859346c766e64a3fbf82\nSHA256: 8130c4f05c1d027ef6ca0a7fc762f370c993a2ad009d0bfdad96437aa32c5af1"
+}

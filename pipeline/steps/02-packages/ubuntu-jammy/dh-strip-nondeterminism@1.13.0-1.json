@@ -1,0 +1,8 @@
+{
+  "package_id": "dh-strip-nondeterminism@1.13.0-1",
+  "homepage": "https://reproducible-builds.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Reproducible builds folks <reproducible-builds@lists.alioth.debian.org>",
+  "sha256": "ff976e293dce036c5c41544aef4414ce24b0fa5e3a3b0f29c20d0cf867ca872f",
+  "raw_entry": "Package: dh-strip-nondeterminism\nArchitecture: all\nVersion: 1.13.0-1\nMulti-Arch: foreign\nPriority: optional\nSection: perl\nSource: strip-nondeterminism\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Reproducible builds folks <reproducible-builds@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 28\nDepends: libdebhelper-perl, libfile-stripnondeterminism-perl (= 1.13.0-1), perl:any\nFilename: pool/main/s/strip-nondeterminism/dh-strip-nondeterminism_1.13.0-1_all.deb\nSize: 5344\nMD5sum: f04752b131895352b48022f7dd91e756\nSHA1: 6ca161d582c70a3912f65dd19d35b34081ce9d44\nSHA256: ff976e293dce036c5c41544aef4414ce24b0fa5e3a3b0f29c20d0cf867ca872f\nSHA512: 660257c6f423d1932df75321338237581b516a8931cf33eb69e1e7dadeddca1531270cca8d77cc8f4df6c162ede3c0d7208379285b6f588b0aba1ad3db068b30\nHomepage: https://reproducible-builds.org/\nDescription: file non-deterministic information stripper — Debhelper add-on\nDescription-md5: 8d263bf649295a9e610e1397553155b8"
+}

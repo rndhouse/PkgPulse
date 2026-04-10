@@ -1,0 +1,8 @@
+{
+  "package_id": "liblld-13-dev@1:13.0.1-11+b2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "177ad5bb245bfd736e3901628ce5b0655dfa5fc2a20d0a53a8b5d01bb1c34109",
+  "raw_entry": "Package: liblld-13-dev\nSource: llvm-toolchain-13 (1:13.0.1-11)\nVersion: 1:13.0.1-11+b2\nInstalled-Size: 205\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: lld-13 (= 1:13.0.1-11+b2), liblld-13 (= 1:13.0.1-11+b2)\nDescription: LLVM-based linker, header files\nHomepage: https://www.llvm.org/\nDescription-md5: d5f91d89aa80d28cd4d98b74563f075b\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-13/liblld-13-dev_13.0.1-11+b2_amd64.deb\nSize: 59828\nMD5sum: e39831e86cb4b73ce36166e35cf46e1b\nSHA256: 177ad5bb245bfd736e3901628ce5b0655dfa5fc2a20d0a53a8b5d01bb1c34109"
+}

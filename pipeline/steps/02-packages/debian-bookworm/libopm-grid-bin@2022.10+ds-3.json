@@ -1,0 +1,8 @@
+{
+  "package_id": "libopm-grid-bin@2022.10+ds-3",
+  "homepage": "http://opm-project.org",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c7877eef689b863d3b5ee989e5cb9d3bb8aff6c487c2ae046899ce3651e3042e",
+  "raw_entry": "Package: libopm-grid-bin\nSource: opm-grid\nVersion: 2022.10+ds-3\nInstalled-Size: 332\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libopm-grid1-bin\nDepends: libc6 (>= 2.34), libdune-common-2.9.0, libdune-geometry-2.9.0, libgcc-s1 (>= 3.0), libopenmpi3 (>= 4.1.4), libopm-common-2022.10+ds, libopm-grid-2022.10+ds, libstdc++6 (>= 11)\nDescription: corner point grid utility programs\nMulti-Arch: foreign\nHomepage: http://opm-project.org\nDescription-md5: daf5cfbf8d555d141fbbbe8e0be74f29\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/opm-grid/libopm-grid-bin_2022.10+ds-3_amd64.deb\nSize: 100116\nMD5sum: 5b84afec21d5743a68bef58e4416efd3\nSHA256: c7877eef689b863d3b5ee989e5cb9d3bb8aff6c487c2ae046899ce3651e3042e"
+}

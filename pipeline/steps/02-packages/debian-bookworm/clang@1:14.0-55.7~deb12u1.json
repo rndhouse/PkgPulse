@@ -1,0 +1,8 @@
+{
+  "package_id": "clang@1:14.0-55.7~deb12u1",
+  "homepage": null,
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7b7924e692b00ae8160c4159c4476929c75ee4a8ed69823e8ba905679f0a5d77",
+  "raw_entry": "Package: clang\nSource: llvm-defaults (0.55.7~deb12u1)\nVersion: 1:14.0-55.7~deb12u1\nInstalled-Size: 20\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: clang (<< 3.2-1~exp2), clang-3.2, clang-3.3, clang-3.4 (<< 1:3.4.2-7~exp1), clang-3.5 (<< 1:3.5~+rc1-3~exp1)\nDepends: clang-14 (>= 14~)\nBreaks: clang-3.2, clang-3.3, clang-3.4 (<< 1:3.4.2-7~exp1), clang-3.5 (<< 1:3.5~+rc1-3~exp1)\nDescription: C, C++ and Objective-C compiler (LLVM based), clang binary\nDescription-md5: 2916bca3b5e11836b745c64f4b346b34\nTag: devel::compiler, devel::lang:c, devel::lang:c++, devel::lang:objc,\n devel::library, implemented-in::c, implemented-in::c++,\n interface::commandline, role::devel-lib, role::program,\n scope::application, works-with::software:source\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-defaults/clang_14.0-55.7~deb12u1_amd64.deb\nSize: 5144\nMD5sum: 82e5f791ddf47cb647ffb5768bfdebde\nSHA256: 7b7924e692b00ae8160c4159c4476929c75ee4a8ed69823e8ba905679f0a5d77"
+}

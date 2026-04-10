@@ -1,0 +1,59 @@
+{
+  "requested_owner": "hspec",
+  "package_count": 15,
+  "canonical_repo_count": 5,
+  "sample_repo_slugs": [
+    "hspec/HUnit",
+    "hspec/hspec-expectations",
+    "hspec/hspec-wai",
+    "hspec/nanospec",
+    "hspec/silently"
+  ],
+  "sample_package_ids": [
+    "libghc-hspec-expectations-dev@0.8.2-5+b3",
+    "libghc-hspec-expectations-doc@0.8.2-5",
+    "libghc-hspec-expectations-prof@0.8.2-5+b3",
+    "libghc-hspec-wai-dev@0.11.1-1+b4",
+    "libghc-hspec-wai-doc@0.11.1-1",
+    "libghc-hspec-wai-prof@0.11.1-1+b4",
+    "libghc-hunit-dev@1.6.2.0-1+b3",
+    "libghc-hunit-doc@1.6.2.0-1",
+    "libghc-hunit-prof@1.6.2.0-1+b3",
+    "libghc-nanospec-dev@0.2.2-4+b1",
+    "libghc-nanospec-doc@0.2.2-4",
+    "libghc-nanospec-prof@0.2.2-4+b1",
+    "libghc-silently-dev@1.2.5.3-1",
+    "libghc-silently-doc@1.2.5.3-1",
+    "libghc-silently-prof@1.2.5.3-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "Hspec",
+      "responsive_steward_kind": "project_org",
+      "suggested_responsive_steward_slug": "hspec",
+      "suggested_primary_github_owner": "hspec",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Official Haskell testing project org with a stable upstream home."
+    }
+  }
+}

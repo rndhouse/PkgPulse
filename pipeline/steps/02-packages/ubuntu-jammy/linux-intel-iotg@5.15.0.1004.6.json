@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-intel-iotg@5.15.0.1004.6",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "726ae05de978ce06f9772df21199d4893fa040e11d950491f378007a5dcdfcaf",
+  "raw_entry": "Package: linux-intel-iotg\nArchitecture: amd64\nVersion: 5.15.0.1004.6\nPriority: optional\nSection: kernel\nSource: linux-meta-intel-iotg\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 19\nProvides: kernel-testing--linux-intel-iotg--full--intel-iotg, kernel-testing--linux-intel-iotg--full--preferred\nDepends: linux-image-intel-iotg (= 5.15.0.1004.6), linux-headers-intel-iotg (= 5.15.0.1004.6)\nFilename: pool/main/l/linux-meta-intel-iotg/linux-intel-iotg_5.15.0.1004.6_amd64.deb\nSize: 1708\nMD5sum: 8b962094dfd906140a1037340f602c2f\nSHA1: fc515f596fc108651c8f1d08575b0a894f7272a5\nSHA256: 726ae05de978ce06f9772df21199d4893fa040e11d950491f378007a5dcdfcaf\nSHA512: 840fd77ba413ff6a35903bb6546e242b2591ae97a07e17347feb5d8e9487f13aaaab40b5f71edf3b2b52bfd23e98b59b3142b946dbb448eb1213984ce03fbf35\nDescription: Complete Intel-Iotg Linux kernel and headers\nDescription-md5: e0fa86f5ccf3c74d046bb8ec57243a43"
+}

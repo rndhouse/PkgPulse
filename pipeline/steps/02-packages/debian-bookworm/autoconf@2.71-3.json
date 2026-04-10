@@ -1,0 +1,8 @@
+{
+  "package_id": "autoconf@2.71-3",
+  "homepage": "https://www.gnu.org/software/autoconf/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7d798ed8c21fc7387127de1dfdb4640003d8ba033ae5a1ff29559610cbd0c323",
+  "raw_entry": "Package: autoconf\nVersion: 2.71-3\nInstalled-Size: 2025\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: perl (>> 5.005), m4 (>= 1.4.13), debianutils (>= 1.8)\nRecommends: automake | automaken\nSuggests: autoconf-archive, gnu-standards, autoconf-doc, libtool, gettext\nBreaks: gettext (<< 0.10.39), pkg-config (<< 0.25-1.1)\nDescription: automatic configure script builder\nMulti-Arch: foreign\nHomepage: https://www.gnu.org/software/autoconf/\nDescription-md5: 4336cf24a71f6337447f744a61a67166\nTag: devel::buildtools, devel::code-generator, devel::lang:c, devel::library,\n implemented-in::c, interface::commandline, role::devel-lib,\n role::program, scope::utility, suite::gnu\nSection: devel\nPriority: optional\nFilename: pool/main/a/autoconf/autoconf_2.71-3_all.deb\nSize: 332120\nMD5sum: 7617816428fa33b4d57fa0cc9bf11700\nSHA256: 7d798ed8c21fc7387127de1dfdb4640003d8ba033ae5a1ff29559610cbd0c323"
+}

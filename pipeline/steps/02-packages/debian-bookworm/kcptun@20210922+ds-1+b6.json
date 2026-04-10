@@ -1,0 +1,8 @@
+{
+  "package_id": "kcptun@20210922+ds-1+b6",
+  "homepage": "https://github.com/xtaci/kcptun",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7ac80adae6090bffd7916cdf16b8436ca4db5f08da3856427577ac239d708dae",
+  "raw_entry": "Package: kcptun\nSource: kcptun (20210922+ds-1)\nVersion: 20210922+ds-1+b6\nInstalled-Size: 17056\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34)\nDescription: Simple UDP Tunnel Based On KCP\nHomepage: https://github.com/xtaci/kcptun\nBuilt-Using: go-md2man-v2 (= 2.0.2+ds1-1), golang-1.19 (= 1.19.8-2), golang-blackfriday-v2 (= 2.1.0-1), golang-github-coreos-go-iptables (= 0.6.0-1), golang-github-golang-snappy (= 0.0.2-3), golang-github-klauspost-cpuid (= 2.2.3-1), golang-github-klauspost-reedsolomon (= 1.9.13-1), golang-github-pkg-errors (= 0.9.1-2), golang-github-templexxx-cpu (= 0.0.9-3), golang-github-templexxx-xorsimd (= 0.4.1-2), golang-github-tjfoc-gmsm (= 1.3.0+ds-4), golang-github-urfave-cli (= 1.22.9-2), golang-github-xtaci-kcp (= 5.6.1-2), golang-github-xtaci-smux (= 1.5.16+ds-1), golang-github-xtaci-tcpraw (= 1.2.25-2), golang-go.crypto (= 1:0.4.0-1), golang-golang-x-net (= 1:0.7.0+dfsg-1), golang-golang-x-sys (= 0.3.0-1), gopacket (= 1.1.19-3)\nDescription-md5: 8f2252f4687508313fd11f75a5079874\nSection: net\nPriority: optional\nFilename: pool/main/k/kcptun/kcptun_20210922+ds-1+b6_amd64.deb\nSize: 4782744\nMD5sum: 60856460c0b7ab4e517c15b0341bcce8\nSHA256: 7ac80adae6090bffd7916cdf16b8436ca4db5f08da3856427577ac239d708dae"
+}

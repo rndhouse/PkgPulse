@@ -1,0 +1,8 @@
+{
+  "package_id": "pulseaudio-module-raop@16.1+dfsg1-2+b1",
+  "homepage": "https://www.pulseaudio.org",
+  "maintainer": "Pulseaudio maintenance team <pkg-pulseaudio-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "df71a18184570d788058e098b9aed6a4f78f472cb2a04475c15461574d15d8fb",
+  "raw_entry": "Package: pulseaudio-module-raop\nSource: pulseaudio (16.1+dfsg1-2)\nVersion: 16.1+dfsg1-2+b1\nInstalled-Size: 158\nMaintainer: Pulseaudio maintenance team <pkg-pulseaudio-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.4), libpulse0 (= 16.1+dfsg1-2+b1), libssl3 (>= 3.0.0), pulseaudio (= 16.1+dfsg1-2+b1), pulseaudio-module-zeroconf\nDescription: RAOP module for PulseAudio sound server\nHomepage: https://www.pulseaudio.org\nDescription-md5: f443b32abfa3073d1874fa9b76cf88b1\nTag: role::plugin, role::shared-lib, works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/p/pulseaudio/pulseaudio-module-raop_16.1+dfsg1-2+b1_amd64.deb\nSize: 51484\nMD5sum: d1a2f364ca46d29a9763924b6cb94788\nSHA256: df71a18184570d788058e098b9aed6a4f78f472cb2a04475c15461574d15d8fb"
+}

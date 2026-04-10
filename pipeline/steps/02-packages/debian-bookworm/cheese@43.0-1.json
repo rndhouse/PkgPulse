@@ -1,0 +1,8 @@
+{
+  "package_id": "cheese@43.0-1",
+  "homepage": "https://wiki.gnome.org/Apps/Cheese",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a16ed60b6b7c709a3a0456e007b368ec26a971d737e37cf0dd84ed4be42ab4b2",
+  "raw_entry": "Package: cheese\nVersion: 43.0-1\nInstalled-Size: 473\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcanberra-gtk3-0 (>= 0.25), libcheese-gtk25 (= 43.0-1), libcheese8 (= 43.0-1), libclutter-1.0-0 (>= 1.16), libclutter-gtk-1.0-0 (>= 0.91.8), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0 (>= 2.39.90), libgnome-desktop-3-20 (>= 3.17.92), libgstreamer1.0-0 (>= 1.0.0), libgtk-3-0 (>= 3.21.5), cheese-common (>= 43.0-1), gnome-video-effects\nRecommends: gvfs, yelp\nSuggests: gnome-video-effects-frei0r\nDescription: tool to take pictures and videos from your webcam\nHomepage: https://wiki.gnome.org/Apps/Cheese\nDescription-md5: d43e2962bb9e2e6472e35b9746fa32d9\nTag: hardware::camera, implemented-in::vala, interface::graphical,\n interface::x11, role::program, suite::gnome, uitoolkit::gtk, use::TODO,\n use::filtering, use::viewing, works-with-format::TODO,\n works-with-format::jpg, works-with::image, works-with::image:raster,\n works-with::video, x11::application\nSection: gnome\nPriority: optional\nFilename: pool/main/c/cheese/cheese_43.0-1_amd64.deb\nSize: 146380\nMD5sum: b222a365506b1a907486bad97bcd3a65\nSHA256: a16ed60b6b7c709a3a0456e007b368ec26a971d737e37cf0dd84ed4be42ab4b2"
+}

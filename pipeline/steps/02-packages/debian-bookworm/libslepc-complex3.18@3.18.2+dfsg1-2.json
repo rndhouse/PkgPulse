@@ -1,0 +1,8 @@
+{
+  "package_id": "libslepc-complex3.18@3.18.2+dfsg1-2",
+  "homepage": "http://slepc.upv.es/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6c549d9cb71b3800388f661b764a51889125aff45e219dc681bba97f8623a58d",
+  "raw_entry": "Package: libslepc-complex3.18\nSource: slepc\nVersion: 3.18.2+dfsg1-2\nInstalled-Size: 3810\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libblas3 | libblas.so.3, libc6 (>= 2.29), libgcc-s1 (>= 4.0), liblapack3 | liblapack.so.3, libopenmpi3 (>= 4.1.4), libparpack2 (>= 2.1), libpetsc-complex3.18 (>= 3.18.5+dfsg1), libscalapack-openmpi2.2 (>= 2.2.1)\nConflicts: libslepc-complex-3.6 (<= 3.6.1.dfsg1-2), libslepc2.3.2\nDescription: Scalable Library for Eigenvalue Problem Computations\nHomepage: http://slepc.upv.es/\nDescription-md5: e1ad3e2e50d075423cece28f9e3ea54f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/slepc/libslepc-complex3.18_3.18.2+dfsg1-2_amd64.deb\nSize: 1248116\nMD5sum: c8031aa9e728ffaf8e6ecb3775a269cc\nSHA256: 6c549d9cb71b3800388f661b764a51889125aff45e219dc681bba97f8623a58d"
+}

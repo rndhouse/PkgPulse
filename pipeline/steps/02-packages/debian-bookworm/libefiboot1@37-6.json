@@ -1,0 +1,8 @@
+{
+  "package_id": "libefiboot1@37-6",
+  "homepage": "https://github.com/rhinstaller/efivar",
+  "maintainer": "Debian UEFI Maintainers <debian-efi@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ca79e849a65dae2ec2eaefd9e7c1dff717464a7cf029e1d109cbea7d43ef9a48",
+  "raw_entry": "Package: libefiboot1\nSource: efivar\nVersion: 37-6\nInstalled-Size: 117\nMaintainer: Debian UEFI Maintainers <debian-efi@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libefivar1 (>= 37)\nBreaks: efibootmgr (<< 0.12-2)\nDescription: Library to manage UEFI variables\nMulti-Arch: same\nHomepage: https://github.com/rhinstaller/efivar\nDescription-md5: 78e1bcf3d7a068ea4e485f249e011542\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/efivar/libefiboot1_37-6_amd64.deb\nSize: 44104\nMD5sum: 952fd89f8c787c90aacca69a19491e9a\nSHA256: ca79e849a65dae2ec2eaefd9e7c1dff717464a7cf029e1d109cbea7d43ef9a48"
+}

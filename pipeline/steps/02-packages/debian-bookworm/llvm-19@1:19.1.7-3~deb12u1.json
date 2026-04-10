@@ -1,0 +1,8 @@
+{
+  "package_id": "llvm-19@1:19.1.7-3~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f91492c5b361ff12f540b9f6145cf638b5e0fb3f145fceabd6c4b9540eab4bf9",
+  "raw_entry": "Package: llvm-19\nSource: llvm-toolchain-19\nVersion: 1:19.1.7-3~deb12u1\nInstalled-Size: 73134\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: llvm-19-runtime (= 1:19.1.7-3~deb12u1), llvm-19-linker-tools (= 1:19.1.7-3~deb12u1), libc6 (>= 2.36), libcurl4 (>= 7.16.2), libgcc-s1 (>= 3.3), libllvm19, libpfm4, libstdc++6 (>= 12), libz3-4 (>= 4.8.12), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.2.0)\nRecommends: llvm-19-dev\nSuggests: llvm-19-doc\nDescription: Modular compiler and toolchain technologies\nHomepage: https://www.llvm.org/\nDescription-md5: 07d463911771b9679a5f0131f40992d4\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-19/llvm-19_19.1.7-3~deb12u1_amd64.deb\nSize: 16349672\nMD5sum: 308a3a6137acd63a326254298f23b477\nSHA256: f91492c5b361ff12f540b9f6145cf638b5e0fb3f145fceabd6c4b9540eab4bf9"
+}

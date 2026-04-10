@@ -1,0 +1,8 @@
+{
+  "package_id": "libpetsc-complex3.18-dev@3.18.5+dfsg1-1",
+  "homepage": "http://www.mcs.anl.gov/petsc",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "837b3d6fc55d81cf676ee337a047d980d637b2e3c24d5127796fcd16a39f168c",
+  "raw_entry": "Package: libpetsc-complex3.18-dev\nSource: petsc\nVersion: 3.18.5+dfsg1-1\nInstalled-Size: 8131\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libpetsc-complex3.18 (= 3.18.5+dfsg1-1), libpetsc3.18-dev-common (= 3.18.5+dfsg1-1), libopenmpi-dev (>= 4.1.4), libopenmpi-dev (<< 4.2), libmumps-dev, libtrilinos-zoltan-dev, gfortran, valgrind-mpi, gfortran-12 | gfortran-mod-15, python3\nRecommends: libpetsc3.18-dev-examples, ksh | mksh | pdksh | zsh\nSuggests: petsc-dev, libpetsc-complex3.18-dbg (= 3.18.5+dfsg1-1), petsc3.18-doc, libluminate-dev\nConflicts: libpetsc-complex-3.6.2-dev (<= 3.6.2.dfsg1-3), libpetsc-complex-3.6.3-dev (<< 3.6.3.dfsg2-2), libpetsc3.6.2-dev (<= 3.6.2.dfsg1-3), libpetsc3.6.3-dev (<< 3.6.3.dfsg2-2)\nDescription: Static libraries, shared links, header files for PETSc\nMulti-Arch: same\nHomepage: http://www.mcs.anl.gov/petsc\nDescription-md5: b870901afe44b1f75c605fdfd28e0015\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/petsc/libpetsc-complex3.18-dev_3.18.5+dfsg1-1_amd64.deb\nSize: 6489000\nMD5sum: 600ad27a2497424b032e131d6e7d0ac2\nSHA256: 837b3d6fc55d81cf676ee337a047d980d637b2e3c24d5127796fcd16a39f168c"
+}

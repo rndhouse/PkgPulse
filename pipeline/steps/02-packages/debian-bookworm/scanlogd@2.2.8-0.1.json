@@ -1,0 +1,8 @@
+{
+  "package_id": "scanlogd@2.2.8-0.1",
+  "homepage": "http://www.openwall.com/scanlogd/",
+  "maintainer": "Michael Vogt <mvo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "97721339cc664e9ab49a0a176b954c0aa3a9fb0f3893cf93293ff81585929e71",
+  "raw_entry": "Package: scanlogd\nVersion: 2.2.8-0.1\nInstalled-Size: 38\nMaintainer: Michael Vogt <mvo@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), adduser, lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: Portscan Detecting Tool\nHomepage: http://www.openwall.com/scanlogd/\nDescription-md5: 2615df41d98c7389521595c6bdd6c589\nTag: admin::monitoring, implemented-in::c, interface::daemon,\n network::server, role::program, security::ids, use::monitor,\n works-with::logfile, works-with::network-traffic\nSection: net\nPriority: optional\nFilename: pool/main/s/scanlogd/scanlogd_2.2.8-0.1_amd64.deb\nSize: 12776\nMD5sum: 871b450a1735cc4d0c053a198c384a83\nSHA256: 97721339cc664e9ab49a0a176b954c0aa3a9fb0f3893cf93293ff81585929e71"
+}

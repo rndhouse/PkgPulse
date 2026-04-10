@@ -1,0 +1,8 @@
+{
+  "package_id": "cdw@0.8.1-2+b1",
+  "homepage": "http://cdw.sourceforge.net/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "08eb74274ed5537c921af0ddf96d372453a1551ea97339fdbd99b995c0e9e515",
+  "raw_entry": "Package: cdw\nSource: cdw (0.8.1-2)\nVersion: 0.8.1-2+b1\nInstalled-Size: 404\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: cdw-common, gcdw\nDepends: libburn4 (>= 1.5.4), libc6 (>= 2.34), libcdio19 (>= 2.1.0), libiso9660-11 (>= 2.0.0), libncursesw6 (>= 6), libtinfo6 (>= 6), genisoimage, wodim\nConflicts: cdw-common, gcdw\nDescription: Tool for burning CD's - console version\nHomepage: http://cdw.sourceforge.net/\nDescription-md5: 77dacb1e6c00dada63762b78b9a605d5\nTag: hardware::storage, hardware::storage:cd, implemented-in::c,\n interface::text-mode, role::program, uitoolkit::ncurses, use::storing,\n works-with-format::iso9660, works-with::audio, works-with::file\nSection: otherosfs\nPriority: optional\nFilename: pool/main/c/cdw/cdw_0.8.1-2+b1_amd64.deb\nSize: 159636\nMD5sum: 721120d577fba941747abed8b9f4c9b2\nSHA256: 08eb74274ed5537c921af0ddf96d372453a1551ea97339fdbd99b995c0e9e515"
+}

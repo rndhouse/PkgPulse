@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-taskflow@5.0.0-3",
+  "homepage": "https://github.com/openstack/taskflow",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8e8831e74844f04f1a63f8804124e4dcfc0b7b62f79e89eb00c5e921e968d4e5",
+  "raw_entry": "Package: python3-taskflow\nSource: python-taskflow\nVersion: 5.0.0-3\nInstalled-Size: 1507\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: alembic, python3-alembic, python3-automaton, python3-cachetools, python3-eventlet, python3-fasteners (>= 0.17.3), python3-futurist, python3-jsonschema, python3-kazoo, python3-kombu, python3-networkx, python3-oslo.serialization, python3-oslo.utils, python3-pbr, python3-psycopg2, python3-pydot, python3-pymysql, python3-sqlalchemy (>= 1.4), python3-stevedore, python3-tenacity, python3:any\nDescription: Taskflow structured state management library - Python 3.x\nHomepage: https://github.com/openstack/taskflow\nDescription-md5: 13a43f6511a95c4cb54f4f42c09d319a\nTag: admin::virtualization, implemented-in::python, role::shared-lib,\n suite::openstack, system::cloud, system::virtual\nSection: python\nPriority: optional\nFilename: pool/main/p/python-taskflow/python3-taskflow_5.0.0-3_all.deb\nSize: 212688\nMD5sum: 43b891a110a7c751212642769aa6e7bb\nSHA256: 8e8831e74844f04f1a63f8804124e4dcfc0b7b62f79e89eb00c5e921e968d4e5"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gstreamer1.0-alsa@1.22.0-3+deb12u5",
+  "homepage": "https://gstreamer.freedesktop.org",
+  "maintainer": "Maintainers of GStreamer packages <gst-plugins-base1.0@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "372109a1875613e086dc21cde70550366eb5a78f62e834cda6d57415300103dc",
+  "raw_entry": "Package: gstreamer1.0-alsa\nSource: gst-plugins-base1.0\nVersion: 1.22.0-3+deb12u5\nInstalled-Size: 207\nMaintainer: Maintainers of GStreamer packages <gst-plugins-base1.0@packages.debian.org>\nArchitecture: amd64\nProvides: gstreamer1.0-audiosink, gstreamer1.0-audiosource\nDepends: libasound2 (>= 1.0.27), libc6 (>= 2.4), libglib2.0-0 (>= 2.67.3), libgstreamer-plugins-base1.0-0 (>= 1.22.0), libgstreamer1.0-0 (>= 1.22.0)\nSuggests: alsa-utils (>= 0.9.0)\nDescription: GStreamer plugin for ALSA\nMulti-Arch: same\nHomepage: https://gstreamer.freedesktop.org\nDescription-md5: 339f038172c486f3cef220df0c0e5ac4\nGstreamer-Elements: alsamidisrc, alsasink, alsasrc\nGstreamer-Version: 1.22\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gst-plugins-base1.0/gstreamer1.0-alsa_1.22.0-3+deb12u5_amd64.deb\nSize: 97740\nMD5sum: d660fa899265c4241165dc13cb29f17b\nSHA256: 372109a1875613e086dc21cde70550366eb5a78f62e834cda6d57415300103dc"
+}

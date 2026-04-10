@@ -1,0 +1,8 @@
+{
+  "package_id": "wmaker@0.95.9-3+b2",
+  "homepage": "https://www.windowmaker.org/",
+  "maintainer": "Debian Window Maker Team <team+wmaker@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cf266a0c7d80e18bf0bde84fb1bb9ea06f67381d159e664a537db6dd652405bd",
+  "raw_entry": "Package: wmaker\nSource: wmaker (0.95.9-3)\nVersion: 0.95.9-3+b2\nInstalled-Size: 1387\nMaintainer: Debian Window Maker Team <team+wmaker@tracker.debian.org>\nArchitecture: amd64\nReplaces: wmaker-common (<< 0.95.8-2~)\nProvides: x-window-manager\nDepends: wmaker-common (= 0.95.9-3), libc6 (>= 2.34), libexif12 (>= 0.6.21-1~), libfontconfig1 (>= 2.12.6), libwings3 (>= 0.95.9), libwraster6 (>= 0.95.8), libwutil5 (>= 0.95.6), libx11-6, libxext6, libxinerama1 (>= 2:1.1.4), libxpm4\nSuggests: desktop-base, wmaker-data, wmaker-utils, x-terminal-emulator, x11-apps, xterm\nBreaks: wmaker-common (<< 0.95.8-2~)\nDescription: NeXTSTEP-like window manager for X\nMulti-Arch: foreign\nHomepage: https://www.windowmaker.org/\nDescription-md5: 781f2c4a40ddc49782034e8c4df71f98\nTag: interface::graphical, interface::x11, network::server, role::program,\n scope::utility, suite::gnustep, uitoolkit::xlib, x11::applet,\n x11::application, x11::window-manager\nSection: x11\nPriority: optional\nFilename: pool/main/w/wmaker/wmaker_0.95.9-3+b2_amd64.deb\nSize: 494560\nMD5sum: 1ea5cae6ee17d346f9b1dc5b7fbb4b22\nSHA256: cf266a0c7d80e18bf0bde84fb1bb9ea06f67381d159e664a537db6dd652405bd"
+}

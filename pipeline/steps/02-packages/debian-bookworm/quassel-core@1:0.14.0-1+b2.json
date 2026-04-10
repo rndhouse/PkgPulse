@@ -1,0 +1,8 @@
+{
+  "package_id": "quassel-core@1:0.14.0-1+b2",
+  "homepage": "https://www.quassel-irc.org/",
+  "maintainer": "Debian KDE Extras Team <pkg-kde-extras@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d192f2cecbeb545fd0c672bc331f329ebec2550c1dab0ff38d94d7018d733359",
+  "raw_entry": "Package: quassel-core\nSource: quassel (1:0.14.0-1)\nVersion: 1:0.14.0-1+b2\nInstalled-Size: 2712\nMaintainer: Debian KDE Extras Team <pkg-kde-extras@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libldap-2.5-0 (>= 2.5.4), libqca-qt5-2 (>= 2.0.2), libqt5core5a (>= 5.15.1), libqt5network5 (>= 5.14.1), libqt5sql5 (>= 5.3.0), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4), adduser, libqt5sql5-sqlite, lsb-base (>= 3.2-14), openssl\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: ca-certificates\nSuggests: libqt5sql5-psql\nDescription: distributed IRC client - core component\nHomepage: https://www.quassel-irc.org/\nDescription-md5: dc445da5529f886d5b9c5e6220e2cdd2\nTag: implemented-in::c++, interface::graphical, interface::x11,\n role::program, uitoolkit::qt, x11::application\nSection: net\nPriority: optional\nFilename: pool/main/q/quassel/quassel-core_0.14.0-1+b2_amd64.deb\nSize: 795712\nMD5sum: b596dc22d703e8d26e07bee4b58bc895\nSHA256: d192f2cecbeb545fd0c672bc331f329ebec2550c1dab0ff38d94d7018d733359"
+}

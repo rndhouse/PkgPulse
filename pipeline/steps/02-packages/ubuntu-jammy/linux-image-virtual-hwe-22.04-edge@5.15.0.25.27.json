@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-virtual-hwe-22.04-edge@5.15.0.25.27",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "ee3f0701d9dcae702d2207cb931c97c5541fbc0bb54dacbdfef0bf6129f89cce",
+  "raw_entry": "Package: linux-image-virtual-hwe-22.04-edge\nArchitecture: amd64\nVersion: 5.15.0.25.27\nPriority: optional\nSection: kernel\nSource: linux-meta\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 19\nProvides: virtualbox-guest-modules (= 5.15.0-25), wireguard-modules (= 1.0.0), zfs-modules (= 2.1.2-1ubuntu3)\nDepends: linux-image-5.15.0-25-generic\nFilename: pool/main/l/linux-meta/linux-image-virtual-hwe-22.04-edge_5.15.0.25.27_amd64.deb\nSize: 2552\nMD5sum: d61a07337b8d7ed3c5877d11d719fbbd\nSHA1: ba6667f7201128abb9f50916ca20023c2ae50242\nSHA256: ee3f0701d9dcae702d2207cb931c97c5541fbc0bb54dacbdfef0bf6129f89cce\nSHA512: 0e5f3683d82d91d9d5a3672f256466b7c75d11e8a5359b46af8456f60127b9d7f6bf0b42adbd414b80aeff8c0d253b2d5ba67297dffa829fb062b8b11a22a2cf\nDescription: Virtual Linux kernel image\nDescription-md5: 730c41972b2fe1e17a49895d30344c78"
+}

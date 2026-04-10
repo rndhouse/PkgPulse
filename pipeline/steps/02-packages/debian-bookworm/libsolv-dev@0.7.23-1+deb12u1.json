@@ -1,0 +1,8 @@
+{
+  "package_id": "libsolv-dev@0.7.23-1+deb12u1",
+  "homepage": "https://github.com/openSUSE/libsolv",
+  "maintainer": "Mike Gabriel <sunweaver@debian.org>",
+  "original_maintainer": null,
+  "sha256": "690f68029ac7f489ee1ab0fe13b29e260eef429c57206866100b228ab12a895e",
+  "raw_entry": "Package: libsolv-dev\nSource: libsolv\nVersion: 0.7.23-1+deb12u1\nInstalled-Size: 177\nMaintainer: Mike Gabriel <sunweaver@debian.org>\nArchitecture: amd64\nReplaces: libsolv0-dev (<< 0.7)\nProvides: libsolv-dev\nDepends: libsolv1 (= 0.7.23-1+deb12u1), libsolvext-dev (= 0.7.23-1+deb12u1)\nBreaks: libsolv0-dev (<< 0.7)\nDescription: dependency solver using a satisfiability algorithm (development files)\nMulti-Arch: same\nHomepage: https://github.com/openSUSE/libsolv\nDescription-md5: 9d9ed44c61a41629b8e8186a82d57c68\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libs/libsolv/libsolv-dev_0.7.23-1+deb12u1_amd64.deb\nSize: 41148\nMD5sum: e80a5c0843ea6ca452c14b8ae1d2c3d1\nSHA256: 690f68029ac7f489ee1ab0fe13b29e260eef429c57206866100b228ab12a895e"
+}

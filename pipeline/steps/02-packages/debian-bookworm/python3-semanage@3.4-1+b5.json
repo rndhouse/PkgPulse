@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-semanage@3.4-1+b5",
+  "homepage": "https://selinuxproject.org",
+  "maintainer": "Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "97e3cbfde1df3fcac5505dd75d09bea42fa6de3f81e3cfa32093289c4d5d98a9",
+  "raw_entry": "Package: python3-semanage\nSource: libsemanage (3.4-1)\nVersion: 3.4-1+b5\nInstalled-Size: 359\nMaintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: python3 (<< 3.12), python3 (>= 3.11~), python3:any, libc6 (>= 2.14), libsemanage2 (>= 3.4)\nDescription: Python3 bindings for SELinux policy management\nHomepage: https://selinuxproject.org\nDescription-md5: 08b879a3156f0dcb939f35f158adf1b5\nSection: python\nPriority: optional\nFilename: pool/main/libs/libsemanage/python3-semanage_3.4-1+b5_amd64.deb\nSize: 53448\nMD5sum: 39e8e82a2e3c3a1ff61bb1814790be96\nSHA256: 97e3cbfde1df3fcac5505dd75d09bea42fa6de3f81e3cfa32093289c4d5d98a9"
+}

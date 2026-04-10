@@ -1,0 +1,8 @@
+{
+  "package_id": "fence-virtd@4.12.1-1",
+  "homepage": "https://github.com/ClusterLabs/fence-agents",
+  "maintainer": "Debian HA Maintainers <debian-ha-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "033ee0be0c27ae8cf42c4a2693351a4a0f7a9117f4a53cbcdb96cd90a50d72a5",
+  "raw_entry": "Package: fence-virtd\nSource: fence-agents\nVersion: 4.12.1-1\nInstalled-Size: 374\nMaintainer: Debian HA Maintainers <debian-ha-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcpg4 (>= 1.0.0), libnss3 (>= 2:3.13.4-2~), libuuid1 (>= 2.16), libvirt0 (>= 0.10.0~rc2), libxml2 (>= 2.7.4)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: Pluggable fencing framework for virtual machines - daemon\nHomepage: https://github.com/ClusterLabs/fence-agents\nDescription-md5: b62ee2bfc8ff9dcfadc50eef7baabd8c\nSection: admin\nPriority: optional\nFilename: pool/main/f/fence-agents/fence-virtd_4.12.1-1_amd64.deb\nSize: 80464\nMD5sum: 9dd9699e9c5671a9e1656c810ddb079e\nSHA256: 033ee0be0c27ae8cf42c4a2693351a4a0f7a9117f4a53cbcdb96cd90a50d72a5"
+}

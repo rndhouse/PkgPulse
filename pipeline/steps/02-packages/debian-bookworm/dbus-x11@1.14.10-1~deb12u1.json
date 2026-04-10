@@ -1,0 +1,8 @@
+{
+  "package_id": "dbus-x11@1.14.10-1~deb12u1",
+  "homepage": "https://dbus.freedesktop.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "42335faa76412a5ba1f173ba26a99863428e4915751114862edc70e4a09f9b0b",
+  "raw_entry": "Package: dbus-x11\nSource: dbus\nVersion: 1.14.10-1~deb12u1\nInstalled-Size: 142\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: dbus-session-bus\nDepends: dbus-bin (= 1.14.10-1~deb12u1), dbus-daemon (= 1.14.10-1~deb12u1), dbus-session-bus-common (>= 1.14.10-1~deb12u1), libc6 (>= 2.34), libdbus-1-3 (= 1.14.10-1~deb12u1), libx11-6\nDescription: simple interprocess messaging system (X11 deps)\nMulti-Arch: foreign\nHomepage: https://dbus.freedesktop.org/\nDescription-md5: 45c23195ec583590a9da6a179b645dca\nTag: devel::rpc, implemented-in::c, interface::daemon, protocol::TODO,\n role::program, scope::utility\nSection: x11\nPriority: optional\nFilename: pool/main/d/dbus/dbus-x11_1.14.10-1~deb12u1_amd64.deb\nSize: 91004\nMD5sum: 8e387a8092a8966483fe32c4217ee41f\nSHA256: 42335faa76412a5ba1f173ba26a99863428e4915751114862edc70e4a09f9b0b"
+}

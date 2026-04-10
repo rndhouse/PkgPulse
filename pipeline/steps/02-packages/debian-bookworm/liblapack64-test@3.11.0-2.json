@@ -1,0 +1,8 @@
+{
+  "package_id": "liblapack64-test@3.11.0-2",
+  "homepage": "https://www.netlib.org/lapack/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e151f0bd76d73097fa06688cccd36e69e078ddfa16f4af60f3c9db9753e1abcc",
+  "raw_entry": "Package: liblapack64-test\nSource: lapack\nVersion: 3.11.0-2\nInstalled-Size: 9251\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libblas64-3 | libblas64.so.3, libc6 (>= 2.34), libgfortran5 (>= 10), liblapack64-3 | liblapack64.so.3, libtmglib64-3 (>= 3.11.0)\nRecommends: python3\nDescription: Library of linear algebra routines 3 - testing programs (64bit-index)\nMulti-Arch: same\nHomepage: https://www.netlib.org/lapack/\nDescription-md5: 3064bd491d0f1163860a033188f6cb04\nSection: devel\nPriority: optional\nFilename: pool/main/l/lapack/liblapack64-test_3.11.0-2_amd64.deb\nSize: 1744384\nMD5sum: 9e8d56aacb42e36d98413942381a6731\nSHA256: e151f0bd76d73097fa06688cccd36e69e078ddfa16f4af60f3c9db9753e1abcc"
+}

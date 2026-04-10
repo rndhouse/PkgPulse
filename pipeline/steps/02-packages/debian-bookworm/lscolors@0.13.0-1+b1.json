@@ -1,0 +1,8 @@
+{
+  "package_id": "lscolors@0.13.0-1+b1",
+  "homepage": "https://github.com/sharkdp/lscolors",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "5f32f202e36a4ec983e411f276727db292ebdedf5b64c9002794e6f1b5415a8d",
+  "raw_entry": "Package: lscolors\nSource: rust-lscolors (0.13.0-1)\nVersion: 0.13.0-1+b1\nInstalled-Size: 382\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)\nDescription: Colorize paths using the LS_COLORS environment variable\nMulti-Arch: allowed\nHomepage: https://github.com/sharkdp/lscolors\nBuilt-Using: rustc (= 1.63.0+dfsg1-2)\nDescription-md5: 9bed57bbf1285504ba5ffddf1f54d3fa\nX-Cargo-Built-Using: rust-ansi-term (= 0.12.1-1), rust-nu-ansi-term (= 0.46.0-1), rust-overload (= 0.1.1-1), rustc (= 1.63.0+dfsg1-2)\nSection: utils\nPriority: optional\nFilename: pool/main/r/rust-lscolors/lscolors_0.13.0-1+b1_amd64.deb\nSize: 140856\nMD5sum: d569ab860e3ed9df4efeb12df6be4006\nSHA256: 5f32f202e36a4ec983e411f276727db292ebdedf5b64c9002794e6f1b5415a8d"
+}

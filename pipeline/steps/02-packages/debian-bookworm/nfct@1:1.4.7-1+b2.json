@@ -1,0 +1,8 @@
+{
+  "package_id": "nfct@1:1.4.7-1+b2",
+  "homepage": "https://conntrack-tools.netfilter.org/",
+  "maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "24db804bfadd8f5514ee0ea18d45a2229ea16fb8d95195ac59fb8141950c1af6",
+  "raw_entry": "Package: nfct\nSource: conntrack-tools (1:1.4.7-1)\nVersion: 1:1.4.7-1+b2\nInstalled-Size: 49\nMaintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: conntrackd (>= 1:1.4.7-1+b2), libc6 (>= 2.34), libmnl0 (>= 1.0.3-4~), libnetfilter-cthelper0 (>= 1.0.0), libnetfilter-cttimeout1 (>= 1.0.0)\nSuggests: nftables\nDescription: Tool to interact with the connection tracking system\nHomepage: https://conntrack-tools.netfilter.org/\nDescription-md5: 1a82e80c5464b0cf0df883739c8034fd\nSection: net\nPriority: optional\nFilename: pool/main/c/conntrack-tools/nfct_1.4.7-1+b2_amd64.deb\nSize: 12084\nMD5sum: 269509cda47ed904f501a1c49f5e9834\nSHA256: 24db804bfadd8f5514ee0ea18d45a2229ea16fb8d95195ac59fb8141950c1af6"
+}

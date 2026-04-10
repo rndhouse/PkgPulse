@@ -1,0 +1,8 @@
+{
+  "package_id": "open-infrastructure-system-boot@20190301-lts1-3",
+  "homepage": "https://open-infrastructure.net/software/system-tools",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "9bcaa7d7547d38396a62224d9709980355aeaee8f2ea8a6b645a42bb897a2603",
+  "raw_entry": "Package: open-infrastructure-system-boot\nSource: open-infrastructure-system-tools\nVersion: 20190301-lts1-3\nInstalled-Size: 175\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: all\nReplaces: live-boot, live-boot-doc, live-boot-initramfs-tools\nProvides: system-boot\nDepends: busybox | busybox-initramfs, initramfs-tools, udev\nRecommends: rsync, uuid-runtime\nSuggests: cryptsetup, curlftpfs, httpfs2, wget\nConflicts: live-boot, live-boot-doc, live-boot-initramfs-tools\nDescription: Boot Debian-based system images\nHomepage: https://open-infrastructure.net/software/system-tools\nDescription-md5: aa4fd71f06ecf5fe8ab1b28bf94c1d3b\nSection: admin\nPriority: optional\nFilename: pool/main/o/open-infrastructure-system-tools/open-infrastructure-system-boot_20190301-lts1-3_all.deb\nSize: 67504\nMD5sum: 47365716f2c86bc19aff1de619ce6bc3\nSHA256: 9bcaa7d7547d38396a62224d9709980355aeaee8f2ea8a6b645a42bb897a2603"
+}

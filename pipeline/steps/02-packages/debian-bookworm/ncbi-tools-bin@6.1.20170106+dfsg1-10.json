@@ -1,0 +1,8 @@
+{
+  "package_id": "ncbi-tools-bin@6.1.20170106+dfsg1-10",
+  "homepage": "https://www.ncbi.nlm.nih.gov/IEB/ToolBox/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4db1d560988c2e4e28a72dcb225e218a5f94eff3e68a8ef89710ca6972a37ab1",
+  "raw_entry": "Package: ncbi-tools-bin\nSource: ncbi-tools6\nVersion: 6.1.20170106+dfsg1-10\nInstalled-Size: 3772\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libncbi6 (<< 6.1.20170106+dfsg1.1), libncbi6 (>= 6.1.20170106+dfsg1), libc6 (>= 2.34)\nSuggests: libvibrant6b, ncbi-blast+, ncbi-cn3d, ncbi-tools-x11\nDescription: NCBI libraries for biology applications (text-based utilities)\nMulti-Arch: foreign\nHomepage: https://www.ncbi.nlm.nih.gov/IEB/ToolBox/\nDescription-md5: 6919ed1d6f34363a4bd110f69899ff95\nTag: biology::peptidic, field::biology, field::biology:bioinformatics,\n implemented-in::c, interface::commandline, network::client,\n protocol::http, role::program, science::calculation, scope::utility,\n use::analysing, use::calculating, use::converting, use::searching,\n works-with-format::plaintext, works-with-format::xml,\n works-with::biological-sequence\nSection: science\nPriority: optional\nFilename: pool/main/n/ncbi-tools6/ncbi-tools-bin_6.1.20170106+dfsg1-10_amd64.deb\nSize: 1941376\nMD5sum: 4849de0c60e432e98ae4dde57bdfa7be\nSHA256: 4db1d560988c2e4e28a72dcb225e218a5f94eff3e68a8ef89710ca6972a37ab1"
+}

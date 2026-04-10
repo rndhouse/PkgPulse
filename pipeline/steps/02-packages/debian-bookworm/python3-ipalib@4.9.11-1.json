@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-ipalib@4.9.11-1",
+  "homepage": "http://www.freeipa.org",
+  "maintainer": "Debian FreeIPA Team <pkg-freeipa-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "c19dc9be9fd5ba77ef68669cbd8f49756f05e877c09de18e49451715d589c870",
+  "raw_entry": "Package: python3-ipalib\nSource: freeipa\nVersion: 4.9.11-1\nInstalled-Size: 1340\nMaintainer: Debian FreeIPA Team <pkg-freeipa-devel@alioth-lists.debian.net>\nArchitecture: all\nDepends: freeipa-common (= 4.9.11-1), gpg, gpg-agent, keyutils, librpm9, python3-cffi, python3-cryptography (>= 1.6), python3-dbus, python3-dnspython (>= 1.11.1), python3-gssapi, python3-ldap, python3-libipa-hbac, python3-lxml, python3-netaddr, python3-netifaces (>= 0.10.4), python3-pyasn1, python3-qrcode (>= 5.0.0), python3-requests, python3-setuptools, python3-six, python3-usb (>= 1.0.0~b2), python3-yubico, systemd, python3-pyasn1-modules, python3:any\nDescription: FreeIPA centralized identity framework -- shared Python3 modules\nHomepage: http://www.freeipa.org\nDescription-md5: dbed34609e442f49b98a970df0c04e38\nSection: python\nPriority: optional\nFilename: pool/main/f/freeipa/python3-ipalib_4.9.11-1_all.deb\nSize: 251420\nMD5sum: 6b2bd3670b5b18953f532050c8506d09\nSHA256: c19dc9be9fd5ba77ef68669cbd8f49756f05e877c09de18e49451715d589c870"
+}

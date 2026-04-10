@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-bnx2x23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/nics/bnx2x.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f12171c1976daebd5543481ce7af5cedf57a95a5ac1d53486c3d60774838b272",
+  "raw_entry": "Package: librte-net-bnx2x23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 404\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.34), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-bus-vdev23 (>= 22.11~rc2), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11), librte-pci23 (>= 22.11~rc2), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08), zlib1g (>= 1:1.1.4)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-bnx2x runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/nics/bnx2x.html\nDescription-md5: dae1cc2c87172533e5061e0f6ccc13b6\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-bnx2x23_22.11.11-0+deb12u1_amd64.deb\nSize: 164424\nMD5sum: 53b081f58bdf899554d0eafb852c5505\nSHA256: f12171c1976daebd5543481ce7af5cedf57a95a5ac1d53486c3d60774838b272"
+}

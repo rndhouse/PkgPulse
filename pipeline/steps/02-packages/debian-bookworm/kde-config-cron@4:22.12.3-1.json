@@ -1,0 +1,8 @@
+{
+  "package_id": "kde-config-cron@4:22.12.3-1",
+  "homepage": "https://kde.org/applications/utilities/org.kde.kcron",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "531435bdbf2464d5eb188f8e1cfa10db2a081342b56fc496a78842b2ddc3db19",
+  "raw_entry": "Package: kde-config-cron\nSource: kcron\nVersion: 4:22.12.3-1\nInstalled-Size: 2348\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: cron | cron-daemon | anacron, kio, libc6 (>= 2.34), libkf5authcore5 (>= 5.85.0~), libkf5configwidgets5 (>= 5.85.0~), libkf5coreaddons5 (>= 5.85.0~), libkf5i18n5 (>= 5.85.0~), libkf5kiowidgets5 (>= 5.85.0~), libkf5widgetsaddons5 (>= 5.69.0), libqt5core5a (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~), libqt5printsupport5 (>= 5.15.2~), libqt5widgets5 (>= 5.15.2~), libstdc++6 (>= 5)\nSuggests: khelpcenter\nDescription: program scheduler frontend\nHomepage: https://kde.org/applications/utilities/org.kde.kcron\nDescription-md5: d78d91dad0aad822ffaf90bde4327d02\nTag: admin::automation, implemented-in::c++, interface::graphical,\n interface::x11, role::plugin, role::program, suite::kde, uitoolkit::qt,\n x11::application\nSection: admin\nPriority: optional\nFilename: pool/main/k/kcron/kde-config-cron_22.12.3-1_amd64.deb\nSize: 1004440\nMD5sum: 63a2244a212f27746e987e7be785faa4\nSHA256: 531435bdbf2464d5eb188f8e1cfa10db2a081342b56fc496a78842b2ddc3db19"
+}

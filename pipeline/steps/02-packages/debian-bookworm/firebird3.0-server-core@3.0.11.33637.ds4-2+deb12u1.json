@@ -1,0 +1,8 @@
+{
+  "package_id": "firebird3.0-server-core@3.0.11.33637.ds4-2+deb12u1",
+  "homepage": "https://firebirdsql.org/",
+  "maintainer": "Damyan Ivanov <dmn@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5f76079477843350971dc7f1372a51d6964c58e7fbe2b93b6188225a7dda4a6e",
+  "raw_entry": "Package: firebird3.0-server-core\nSource: firebird3.0\nVersion: 3.0.11.33637.ds4-2+deb12u1\nInstalled-Size: 10470\nMaintainer: Damyan Ivanov <dmn@debian.org>\nArchitecture: amd64\nReplaces: firebird3.0-server (<< 3.0.0.32483.ds4-6~)\nDepends: libc6 (>= 2.34), libfbclient2 (>= 3.0.0~svn20110219r52404.ds3), libgcc-s1 (>= 3.0), libib-util (>= 2.5.0.23247~Beta1.ds2), libstdc++6 (>= 4.1.1), libicu72, firebird3.0-common (= 3.0.11.33637.ds4-2+deb12u1), firebird3.0-common-doc (= 3.0.11.33637.ds4-2+deb12u1)\nRecommends: firebird3.0-utils\nSuggests: firebird3.0-server\nEnhances: libfbclient2\nBreaks: firebird3.0-server (<< 3.0.0.32483.ds4-6~)\nDescription: Firebird engine core\nMulti-Arch: same\nHomepage: https://firebirdsql.org/\nDescription-md5: f540578275d4feacf219d86a12101dd7\nTag: uitoolkit::ncurses\nSection: database\nPriority: optional\nFilename: pool/main/f/firebird3.0/firebird3.0-server-core_3.0.11.33637.ds4-2+deb12u1_amd64.deb\nSize: 2749004\nMD5sum: 38d59dd7ee3cc6a6f73620b60452560b\nSHA256: 5f76079477843350971dc7f1372a51d6964c58e7fbe2b93b6188225a7dda4a6e"
+}

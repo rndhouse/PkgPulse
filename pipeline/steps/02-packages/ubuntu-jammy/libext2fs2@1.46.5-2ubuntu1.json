@@ -1,0 +1,8 @@
+{
+  "package_id": "libext2fs2@1.46.5-2ubuntu1",
+  "homepage": "http://e2fsprogs.sourceforge.net",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Theodore Y. Ts'o <tytso@mit.edu>",
+  "sha256": "80fa3b6d20bd2ca7be78fd72443cbba22426b7c27c30eda282a398ff33d1c573",
+  "raw_entry": "Package: libext2fs2\nArchitecture: amd64\nVersion: 1.46.5-2ubuntu1\nMulti-Arch: same\nPriority: required\nSection: libs\nSource: e2fsprogs\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Theodore Y. Ts'o <tytso@mit.edu>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 574\nProvides: e2fslibs (= 1.46.5-2ubuntu1)\nDepends: libc6 (>= 2.34)\nBreaks: e2fslibs (<< 1.43.9-1~)\nReplaces: e2fslibs (<< 1.43.9-1~)\nFilename: pool/main/e/e2fsprogs/libext2fs2_1.46.5-2ubuntu1_amd64.deb\nSize: 208986\nMD5sum: c700c354ba08126a7d5e8e98ee63d77a\nSHA1: 3f6eb052f49cd01b2d59f41f60203e949f2c10df\nSHA256: 80fa3b6d20bd2ca7be78fd72443cbba22426b7c27c30eda282a398ff33d1c573\nSHA512: 48e5b9dad13aed828095b3bfc5b918eb963daace21361049b274a9f6b005fed38ce3d773c9636daeff908759700c50cae03fbff252392a87925a8d28a206dd7e\nHomepage: http://e2fsprogs.sourceforge.net\nDescription: ext2/ext3/ext4 file system libraries\nTask: minimal, server-minimal\nDescription-md5: ba4f61a3e0b238831f03143cbdce696e"
+}

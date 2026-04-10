@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-grep-regex-dev@0.1.10-1",
+  "homepage": "https://github.com/BurntSushi/ripgrep/tree/master/crates/regex",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "d0bb37d36d87b1dc22df495f812d52240741c0383397b306c38b7a801f0ef49b",
+  "raw_entry": "Package: librust-grep-regex-dev\nSource: rust-grep-regex\nVersion: 0.1.10-1\nInstalled-Size: 139\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-grep-regex+default-dev (= 0.1.10-1), librust-grep-regex-0+default-dev (= 0.1.10-1), librust-grep-regex-0-dev (= 0.1.10-1), librust-grep-regex-0.1+default-dev (= 0.1.10-1), librust-grep-regex-0.1-dev (= 0.1.10-1), librust-grep-regex-0.1.10+default-dev (= 0.1.10-1), librust-grep-regex-0.1.10-dev (= 0.1.10-1)\nDepends: librust-aho-corasick-0.7+default-dev (>= 0.7.3-~~), librust-bstr-0.2+default-dev (>= 0.2.10-~~), librust-grep-matcher-0.1+default-dev (>= 0.1.5-~~), librust-log-0.4+default-dev (>= 0.4.5-~~), librust-regex-1+default-dev (>= 1.1-~~), librust-regex-syntax-0.6+default-dev (>= 0.6.5-~~), librust-thread-local-1+default-dev (>= 1.1.2-~~)\nDescription: Use Rust's regex library with the 'grep' crate - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/BurntSushi/ripgrep/tree/master/crates/regex\nDescription-md5: ad160a2d956a6262b65e450dec2b2a01\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-grep-regex/librust-grep-regex-dev_0.1.10-1_amd64.deb\nSize: 28116\nMD5sum: be67bc54882b7ea2711d16c512ba53f8\nSHA256: d0bb37d36d87b1dc22df495f812d52240741c0383397b306c38b7a801f0ef49b"
+}

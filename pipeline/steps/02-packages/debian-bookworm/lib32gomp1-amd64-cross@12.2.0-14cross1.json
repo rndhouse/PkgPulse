@@ -1,0 +1,8 @@
+{
+  "package_id": "lib32gomp1-amd64-cross@12.2.0-14cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ca042937651f8a6656bace2a302b44f8f2ad7afcca0da15db70b7ba0df04955c",
+  "raw_entry": "Package: lib32gomp1-amd64-cross\nSource: gcc-12-cross (15)\nVersion: 12.2.0-14cross1\nInstalled-Size: 309\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nDepends: gcc-12-cross-base (>= 12.2.0-14), libc6-i386-amd64-cross (>= 2.36)\nConflicts: libc6-i386 (<< 2.9-22)\nDescription: GCC OpenMP (GOMP) support library (32bit)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: e631a6bc5701a04082ff06d4907faecf\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross/lib32gomp1-amd64-cross_12.2.0-14cross1_all.deb\nSize: 118508\nMD5sum: e371a52d298b29fe0384a4d00353c750\nSHA256: ca042937651f8a6656bace2a302b44f8f2ad7afcca0da15db70b7ba0df04955c"
+}

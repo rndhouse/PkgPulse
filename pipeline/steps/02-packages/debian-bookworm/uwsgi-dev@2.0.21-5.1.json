@@ -1,0 +1,8 @@
+{
+  "package_id": "uwsgi-dev@2.0.21-5.1",
+  "homepage": "http://projects.unbit.it/uwsgi/",
+  "maintainer": "uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1cea6adfd84383cc34936a0fbc0decfadbd6f16fb28e1cb3dd469b94f37c56c6",
+  "raw_entry": "Package: uwsgi-dev\nSource: uwsgi\nVersion: 2.0.21-5.1\nInstalled-Size: 42\nMaintainer: uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: dh-sequence-uwsgi\nDepends: uwsgi-src (= 2.0.21-5.1), libpcre3-dev, libssl-dev, uuid-dev, zlib1g-dev, libcap-dev, binutils, gcc, python3, python3-distutils, uwsgi-core, libc6-dev | libc-dev\nRecommends: git, cppcheck\nEnhances: debhelper\nDescription: fast, self-healing application container server (headers)\nMulti-Arch: foreign\nHomepage: http://projects.unbit.it/uwsgi/\nDescription-md5: becd94640d027cc49f6f3ca8def26e6b\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: extra\nFilename: pool/main/u/uwsgi/uwsgi-dev_2.0.21-5.1_amd64.deb\nSize: 23004\nMD5sum: 51f64fa1f68f89771fe0a544c303b6e1\nSHA256: 1cea6adfd84383cc34936a0fbc0decfadbd6f16fb28e1cb3dd469b94f37c56c6"
+}

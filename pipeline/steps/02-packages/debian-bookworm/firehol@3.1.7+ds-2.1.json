@@ -1,0 +1,8 @@
+{
+  "package_id": "firehol@3.1.7+ds-2.1",
+  "homepage": "https://firehol.org",
+  "maintainer": "Jerome Benoit <calculus@rezozer.net>",
+  "original_maintainer": null,
+  "sha256": "8f76800d0edee97a1453a2617ad029e961321ecbde16fe924a7c17c9751dc11c",
+  "raw_entry": "Package: firehol\nVersion: 3.1.7+ds-2.1\nInstalled-Size: 419\nMaintainer: Jerome Benoit <calculus@rezozer.net>\nArchitecture: all\nReplaces: firehol-doc (<< 3.1.5+ds1-1)\nDepends: firehol-common (= 3.1.7+ds-2.1), lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: fireqos (= 3.1.7+ds-2.1)\nSuggests: firehol-tools (= 3.1.7+ds-2.1), firehol-doc (= 3.1.7+ds-2.1), ulogd2\nBreaks: firehol-doc (<< 3.1.5+ds1-1)\nDescription: easy to use but powerful iptables stateful firewall (program)\nHomepage: https://firehol.org\nDescription-md5: 316b7dc7b61e1b227b09b04b76414805\nTag: implemented-in::shell, interface::daemon, network::firewall,\n network::server, role::program, security::firewall, use::configuring\nSection: net\nPriority: optional\nFilename: pool/main/f/firehol/firehol_3.1.7+ds-2.1_all.deb\nSize: 84852\nMD5sum: 590753a081336b67faccd209cbb5d6b3\nSHA256: 8f76800d0edee97a1453a2617ad029e961321ecbde16fe924a7c17c9751dc11c"
+}

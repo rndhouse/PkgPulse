@@ -1,0 +1,8 @@
+{
+  "package_id": "sqlgrey@1:1.8.0-4",
+  "homepage": "http://sqlgrey.sourceforge.net/",
+  "maintainer": "Antonin Kral <A.Kral@sh.cvut.cz>",
+  "original_maintainer": null,
+  "sha256": "22fb7ba64f8431e040ad03dc21fd2ff31b0fd5aa7f62c2a92377f5b23d35a433",
+  "raw_entry": "Package: sqlgrey\nVersion: 1:1.8.0-4\nInstalled-Size: 190\nMaintainer: Antonin Kral <A.Kral@sh.cvut.cz>\nArchitecture: all\nDepends: perl:any, adduser, perl, libnet-server-perl, libdate-calc-perl, libdbd-pg-perl | libdbd-mysql-perl | libdbd-sqlite3-perl, lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: postfix, libdbd-pg-perl\nDescription: Postfix Greylisting Policy Server\nHomepage: http://sqlgrey.sourceforge.net/\nDescription-md5: 0af64c474ae764d696b9ed13836af1bd\nSection: mail\nPriority: optional\nFilename: pool/main/s/sqlgrey/sqlgrey_1.8.0-4_all.deb\nSize: 52788\nMD5sum: 9c90691c572cf6243476199bf6535b8e\nSHA256: 22fb7ba64f8431e040ad03dc21fd2ff31b0fd5aa7f62c2a92377f5b23d35a433"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "soundconverter@4.0.3-2",
+  "homepage": "https://soundconverter.org/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0a622551399362568734741729f5be0927d8a44520a929d1f774769be767205e",
+  "raw_entry": "Package: soundconverter\nVersion: 4.0.3-2\nInstalled-Size: 919\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: all\nDepends: dconf-gsettings-backend | gsettings-backend, python3:any, python3-gi, gir1.2-glib-2.0, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gir1.2-gtk-3.0, gstreamer1.0-plugins-good, gstreamer1.0-plugins-base\nRecommends: gir1.2-notify-0.7, gstreamer1.0-libav, gstreamer1.0-plugins-ugly\nDescription: GNOME application to convert audio files into other formats\nHomepage: https://soundconverter.org/\nDescription-md5: df64ec8695eb6d4a89ca29f2bff306ee\nTag: implemented-in::python, interface::graphical, interface::x11,\n role::program, scope::utility, suite::gnome, uitoolkit::gtk,\n use::converting, works-with::audio, x11::application\nSection: gnome\nPriority: optional\nFilename: pool/main/s/soundconverter/soundconverter_4.0.3-2_all.deb\nSize: 197736\nMD5sum: 804731daabb654a560acf45a37e6de5e\nSHA256: 0a622551399362568734741729f5be0927d8a44520a929d1f774769be767205e"
+}

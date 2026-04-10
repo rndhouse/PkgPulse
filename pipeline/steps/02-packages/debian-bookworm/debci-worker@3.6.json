@@ -1,0 +1,8 @@
+{
+  "package_id": "debci-worker@3.6",
+  "homepage": "http://ci.debian.net/",
+  "maintainer": "Debian CI team <team+ci@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4cae2f0bb6a16ea75fcb61dc47176b79c60ab5096f12d022fd025fd8ab284698",
+  "raw_entry": "Package: debci-worker\nSource: debci\nVersion: 3.6\nInstalled-Size: 30\nMaintainer: Debian CI team <team+ci@tracker.debian.org>\nArchitecture: all\nDepends: debci (= 3.6), autodep8 (>= 0.2~), autopkgtest (>= 5.5~)\nRecommends: lxc | schroot\nDescription: continuous integration system for Debian (worker daemon)\nHomepage: http://ci.debian.net/\nDescription-md5: 6ea2307dc1e2980b7e8904c22f5f015d\nSection: devel\nPriority: optional\nFilename: pool/main/d/debci/debci-worker_3.6_all.deb\nSize: 13148\nMD5sum: fb5905423bf38b8927e5e3dec5debb25\nSHA256: 4cae2f0bb6a16ea75fcb61dc47176b79c60ab5096f12d022fd025fd8ab284698"
+}

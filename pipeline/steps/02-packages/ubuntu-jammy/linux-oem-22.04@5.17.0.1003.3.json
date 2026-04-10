@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-oem-22.04@5.17.0.1003.3",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "4b4cc6b937b0e5e51eb28ab8e9df75f3f027bc1293c78695d23a3e68a624eb7b",
+  "raw_entry": "Package: linux-oem-22.04\nArchitecture: amd64\nVersion: 5.17.0.1003.3\nPriority: optional\nSection: kernel\nSource: linux-meta-oem-5.17\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 9\nProvides: kernel-testing--linux-oem-5.17--full--oem, kernel-testing--linux-oem-5.17--full--preferred\nDepends: linux-image-oem-22.04 (= 5.17.0.1003.3), linux-headers-oem-22.04 (= 5.17.0.1003.3)\nFilename: pool/main/l/linux-meta-oem-5.17/linux-oem-22.04_5.17.0.1003.3_amd64.deb\nSize: 1702\nMD5sum: ed060242868ccf592496ebc4c833e4be\nSHA1: 5eaae8f846633dccaaddecd3a7a1121a38dbd722\nSHA256: 4b4cc6b937b0e5e51eb28ab8e9df75f3f027bc1293c78695d23a3e68a624eb7b\nSHA512: 4cb297c8b5be68a190144ea3cc856ba42fef4505b435aec7db38e82acc5704b0b47763a5970fa75df09e184bf0fe084e023e6badba1e46fe3ad7938b3dc93971\nDescription: Complete OEM Linux kernel and headers\nDescription-md5: f5ceccf3e6ffde2bc0f9e5adc29d6f9e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "rollup@3.15.0-1+deb12u1",
+  "homepage": "https://rollupjs.org",
+  "maintainer": "Debian Javascript Maintainers <pkg-javascript-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c67827645edae93c072d00d8a3542a704218db6fa075894fbcd3645c59ea5626",
+  "raw_entry": "Package: rollup\nSource: node-rollup\nVersion: 3.15.0-1+deb12u1\nInstalled-Size: 2827\nMaintainer: Debian Javascript Maintainers <pkg-javascript-devel@lists.alioth.debian.org>\nArchitecture: all\nProvides: node-rollup (= 3.15.0)\nDepends: nodejs:any\nSuggests: node-chokidar\nBreaks: node-rollup-plugin-babel (<< 3.0.3-5~), node-rollup-plugin-buble (<< 0.19.4-3~), node-rollup-plugin-commonjs (<< 10.0.1+really.9.2.0-12~), node-rollup-plugin-json (<< 4.0.0-4~), node-rollup-plugin-node-resolve (<< 3.4.0-3~), node-rollup-plugin-replace (<< 2.2.0-6~), node-rollup-plugin-string (<< 3.0.0-4), node-rollup-plugin-typescript (<< 1.0.0-2~)\nDescription: ES6 module bundler for JavaScript\nMulti-Arch: foreign\nHomepage: https://rollupjs.org\nDescription-md5: 40015816cb27da260e65085629df4edd\nSection: javascript\nPriority: optional\nFilename: pool/main/n/node-rollup/rollup_3.15.0-1+deb12u1_all.deb\nSize: 489436\nMD5sum: 244f322e5829862cf8ad84a22099e026\nSHA256: c67827645edae93c072d00d8a3542a704218db6fa075894fbcd3645c59ea5626"
+}

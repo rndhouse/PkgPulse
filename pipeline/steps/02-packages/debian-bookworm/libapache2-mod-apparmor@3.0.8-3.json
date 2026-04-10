@@ -1,0 +1,8 @@
+{
+  "package_id": "libapache2-mod-apparmor@3.0.8-3",
+  "homepage": "https://apparmor.net/",
+  "maintainer": "Debian AppArmor Team <pkg-apparmor-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ad7e530137396d9fbd531208a6c361ee5899dc62378c5671d8c0130e66db25b3",
+  "raw_entry": "Package: libapache2-mod-apparmor\nSource: apparmor\nVersion: 3.0.8-3\nInstalled-Size: 70\nMaintainer: Debian AppArmor Team <pkg-apparmor-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: apache2-api-20120211, apache2-bin (>= 2.4.16), libapparmor1 (>= 2.7.0~beta1+bzr1772), libc6 (>= 2.4)\nDescription: changehat AppArmor library as an Apache module\nHomepage: https://apparmor.net/\nDescription-md5: 675226c578343873100f70dfcbc986ad\nTag: role::shared-lib\nSection: httpd\nPriority: optional\nFilename: pool/main/a/apparmor/libapache2-mod-apparmor_3.0.8-3_amd64.deb\nSize: 24220\nMD5sum: 798d0dc100693071925d2cae37ccf3f7\nSHA256: ad7e530137396d9fbd531208a6c361ee5899dc62378c5671d8c0130e66db25b3"
+}

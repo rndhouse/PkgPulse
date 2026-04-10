@@ -1,0 +1,70 @@
+{
+  "requested_owner": "phadej",
+  "package_count": 33,
+  "canonical_repo_count": 11,
+  "sample_repo_slugs": [
+    "phadej/aeson-compat",
+    "phadej/aeson-extra",
+    "phadej/boring",
+    "phadej/edit-distance",
+    "phadej/github",
+    "phadej/regex-applicative-text",
+    "phadej/singleton-bool",
+    "phadej/some",
+    "phadej/time-parsers",
+    "phadej/topograph",
+    "phadej/vec"
+  ],
+  "sample_package_ids": [
+    "libghc-aeson-compat-dev@0.3.10-1+b4",
+    "libghc-aeson-compat-doc@0.3.10-1",
+    "libghc-aeson-compat-prof@0.3.10-1+b4",
+    "libghc-aeson-extra-dev@0.5.1.1-1+b4",
+    "libghc-aeson-extra-doc@0.5.1.1-1",
+    "libghc-aeson-extra-prof@0.5.1.1-1+b4",
+    "libghc-boring-dev@0.2-2+b1",
+    "libghc-boring-doc@0.2-2",
+    "libghc-boring-prof@0.2-2+b1",
+    "libghc-dec-dev@0.0.5-1",
+    "libghc-dec-doc@0.0.5-1",
+    "libghc-dec-prof@0.0.5-1",
+    "libghc-edit-distance-dev@0.2.2.1-12+b3",
+    "libghc-edit-distance-doc@0.2.2.1-12",
+    "libghc-edit-distance-prof@0.2.2.1-12+b3",
+    "libghc-github-dev@0.27-1+b4",
+    "libghc-github-doc@0.27-1",
+    "libghc-github-prof@0.27-1+b4",
+    "libghc-regex-applicative-text-dev@0.1.0.1-9",
+    "libghc-regex-applicative-text-doc@0.1.0.1-9"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stderr.txt",
+  "batch_elapsed_ms": 283289,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unlikely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "no_registry_change",
+      "responsive_steward_name": "Oleg Grenrus",
+      "responsive_steward_kind": "other",
+      "suggested_responsive_steward_slug": "phadej",
+      "suggested_primary_github_owner": "phadej",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Personal maintainer namespace with no separate institutional steward."
+    }
+  }
+}

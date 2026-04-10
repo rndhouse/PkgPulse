@@ -1,0 +1,8 @@
+{
+  "package_id": "akonadi-backend-sqlite@4:22.12.3-1",
+  "homepage": "https://invent.kde.org/pim/akonadi",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1dcaee67b22b11678653681b05bb3af7e3bc2ad7b7fa224d9dc8e225f6a1e14f",
+  "raw_entry": "Package: akonadi-backend-sqlite\nSource: akonadi\nVersion: 4:22.12.3-1\nInstalled-Size: 113\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: libqt5sql5-sqlite, libc6 (>= 2.14), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.2~), libqt5sql5 (>= 5.15.2~), libsqlite3-0 (>= 3.6.12), libstdc++6 (>= 5), qtbase-abi-5-15-8\nRecommends: akonadi-server\nDescription: SQLite storage backend for Akonadi\nMulti-Arch: same\nHomepage: https://invent.kde.org/pim/akonadi\nDescription-md5: 904b79b56e98a3db270456d32ff78921\nTag: implemented-in::c++, interface::graphical, interface::x11,\n role::metapackage, role::program, suite::kde, uitoolkit::qt,\n works-with::pim, x11::application\nSection: misc\nPriority: optional\nFilename: pool/main/a/akonadi/akonadi-backend-sqlite_22.12.3-1_amd64.deb\nSize: 33972\nMD5sum: ee0d258c5035effdd64849ccbf5a160f\nSHA256: 1dcaee67b22b11678653681b05bb3af7e3bc2ad7b7fa224d9dc8e225f6a1e14f"
+}

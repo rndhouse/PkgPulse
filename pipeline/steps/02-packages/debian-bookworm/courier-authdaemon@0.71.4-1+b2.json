@@ -1,0 +1,8 @@
+{
+  "package_id": "courier-authdaemon@0.71.4-1+b2",
+  "homepage": "https://www.courier-mta.org/",
+  "maintainer": "Markus Wanner <markus@bluegap.ch>",
+  "original_maintainer": null,
+  "sha256": "5a0e12e5913354486016dfebd25ef7c930b8231d850af052bd79f7d9a45b1f4b",
+  "raw_entry": "Package: courier-authdaemon\nSource: courier-authlib (0.71.4-1)\nVersion: 0.71.4-1+b2\nInstalled-Size: 123\nMaintainer: Markus Wanner <markus@bluegap.ch>\nArchitecture: amd64\nReplaces: courier-authlib (<< 0.71.1-2~)\nDepends: courier-authlib (>= 0.71.4-1+b2), lsb-base (>= 3.0-10), sysvinit-utils (>= 2.88dsf-50) | init-d-script, libc6 (>= 2.34)\nBreaks: courier-authlib (<< 0.71.1-2~)\nDescription: Courier authentication daemon\nHomepage: https://www.courier-mta.org/\nDescription-md5: 48c71af6b56ddad7d969cb6a2ff8a060\nTag: interface::daemon, network::server, role::program,\n security::authentication, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/c/courier-authlib/courier-authdaemon_0.71.4-1+b2_amd64.deb\nSize: 36108\nMD5sum: ccec8dc6909c83fc5118b17005e0829c\nSHA256: 5a0e12e5913354486016dfebd25ef7c930b8231d850af052bd79f7d9a45b1f4b"
+}

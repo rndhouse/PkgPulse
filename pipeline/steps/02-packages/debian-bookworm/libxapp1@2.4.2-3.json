@@ -1,0 +1,8 @@
+{
+  "package_id": "libxapp1@2.4.2-3",
+  "homepage": "http://cinnamon.linuxmint.com/",
+  "maintainer": "Debian Cinnamon Team <debian-cinnamon@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "636c7d18118dad746957cd95bc127b9c6d6c847e7274d654200fe3221046f5a0",
+  "raw_entry": "Package: libxapp1\nSource: xapp\nVersion: 2.4.2-3\nInstalled-Size: 268\nMaintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>\nArchitecture: amd64\nReplaces: xapps-common (<< 2.0.6-2~)\nDepends: xapps-common (>= 2.4.2-3), libc6 (>= 2.4), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.23.0), libglib2.0-0 (>= 2.51.5), libgnomekbd8 (>= 3.6.0), libgtk-3-0 (>= 3.21.5), libpango-1.0-0 (>= 1.14.0), libx11-6\nRecommends: libxapp-gtk3-module (= 2.4.2-3), xapp-sn-watcher (= 2.4.2-3)\nBreaks: nemo (<< 5.2), xapps-common (<< 2.0.6-2~)\nDescription: XApp library\nMulti-Arch: same\nHomepage: http://cinnamon.linuxmint.com/\nDescription-md5: 825d4543b4fcd99c7608960d2030c05e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/x/xapp/libxapp1_2.4.2-3_amd64.deb\nSize: 75108\nMD5sum: bb0a832fb3410e091bd2eeee75fd434c\nSHA256: 636c7d18118dad746957cd95bc127b9c6d6c847e7274d654200fe3221046f5a0"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-pbcommand@2.1.1+git20220616.3f2e6c2-2",
+  "homepage": "https://pbcommand.readthedocs.org/en/latest/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fdf4ed942d8363af9d685649be0ce017ac9c1938b047c0c9a5bf9b67c437b82c",
+  "raw_entry": "Package: python3-pbcommand\nSource: python-pbcommand\nVersion: 2.1.1+git20220616.3f2e6c2-2\nInstalled-Size: 433\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nDepends: python3-iso8601, python3-requests, python3-tz, python3:any, python3-avro, python3-numpy\nRecommends: python3-pbcore\nBreaks: python-pbcommand (<< 1.1.1+git20191122.ec024c3)\nDescription: common command-line interface for Pacific Biosciences analysis modules\nHomepage: https://pbcommand.readthedocs.org/en/latest/\nDescription-md5: 2cdbbc78e4dceab85d5cbc18516055f1\nSection: python\nPriority: optional\nFilename: pool/main/p/python-pbcommand/python3-pbcommand_2.1.1+git20220616.3f2e6c2-2_all.deb\nSize: 90740\nMD5sum: 12d334aff6d6f9671b0b09b968b0ae40\nSHA256: fdf4ed942d8363af9d685649be0ce017ac9c1938b047c0c9a5bf9b67c437b82c"
+}

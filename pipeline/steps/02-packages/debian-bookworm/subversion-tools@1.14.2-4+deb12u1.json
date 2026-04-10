@@ -1,0 +1,8 @@
+{
+  "package_id": "subversion-tools@1.14.2-4+deb12u1",
+  "homepage": "http://subversion.apache.org/",
+  "maintainer": "James McCoy <jamessan@debian.org>",
+  "original_maintainer": null,
+  "sha256": "11444198c6b001397f4dc9d0b9aa15c20daed9b84ac0af5db6ef4dc7785f79d4",
+  "raw_entry": "Package: subversion-tools\nSource: subversion\nVersion: 1.14.2-4+deb12u1\nInstalled-Size: 1050\nMaintainer: James McCoy <jamessan@debian.org>\nArchitecture: amd64\nDepends: subversion, libapr1 (>= 1.5.0), libc6 (>= 2.34), libsvn1 (>= 1.12)\nRecommends: default-mta | mail-transport-agent, libconfig-inifiles-perl, libsvn-perl, liburi-perl, rsync, svn2cl\nSuggests: ruby-svn\nDescription: Assorted tools related to Apache Subversion\nHomepage: http://subversion.apache.org/\nDescription-md5: 606aa217055d68550e4946170331a468\nTag: devel::rcs, implemented-in::perl, interface::commandline,\n protocol::http, protocol::webdav, role::program, scope::utility,\n use::storing, use::synchronizing\nSection: vcs\nPriority: optional\nFilename: pool/main/s/subversion/subversion-tools_1.14.2-4+deb12u1_amd64.deb\nSize: 323636\nMD5sum: 8123c7823f5e915e5f38bfdd835ffd77\nSHA256: 11444198c6b001397f4dc9d0b9aa15c20daed9b84ac0af5db6ef4dc7785f79d4"
+}

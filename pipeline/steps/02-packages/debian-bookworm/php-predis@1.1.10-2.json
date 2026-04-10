@@ -1,0 +1,8 @@
+{
+  "package_id": "php-predis@1.1.10-2",
+  "homepage": "https://github.com/predis/predis",
+  "maintainer": "Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "22c765bbab5bdc33e5f5dfcdc3749eeb77b139a59f7f3ce3519fbc444d49989d",
+  "raw_entry": "Package: php-predis\nSource: php-nrk-predis\nVersion: 1.1.10-2\nInstalled-Size: 782\nMaintainer: Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libphp-predis, php-nrk-predis (<< 1.1)\nProvides: php-nrk-predis (= 1.1.10-2)\nDepends: php-common\nSuggests: php-phpiredis, php-curl\nBreaks: libphp-predis, php-nrk-predis (<< 1.1)\nDescription: Flexible and feature-complete Redis client for PHP and HHVM\nMulti-Arch: foreign\nHomepage: https://github.com/predis/predis\nDescription-md5: 24fbae50c71b89fbac3fcd3a26ac8913\nSection: php\nPriority: optional\nFilename: pool/main/p/php-nrk-predis/php-predis_1.1.10-2_all.deb\nSize: 106264\nMD5sum: 30b411fa1eda9b551d1ca233093f9d70\nSHA256: 22c765bbab5bdc33e5f5dfcdc3749eeb77b139a59f7f3ce3519fbc444d49989d"
+}

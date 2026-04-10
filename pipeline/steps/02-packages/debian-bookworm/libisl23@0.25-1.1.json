@@ -1,0 +1,8 @@
+{
+  "package_id": "libisl23@0.25-1.1",
+  "homepage": "http://isl.gforge.inria.fr/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ebff0b2f8b220c74224197523019366e97ee4770d464bebc48e4865114e4da0e",
+  "raw_entry": "Package: libisl23\nSource: isl\nVersion: 0.25-1.1\nInstalled-Size: 2302\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nReplaces: libisl-dbg (<< 0.19)\nDepends: libc6 (>= 2.14), libgmp10 (>= 2:6.2.1+dfsg1)\nBreaks: libisl-dbg (<< 0.19)\nDescription: manipulating sets and relations of integer points bounded by linear constraints\nMulti-Arch: same\nHomepage: http://isl.gforge.inria.fr/\nDescription-md5: b718cf54a9174f62d55d1d78f6212d22\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/i/isl/libisl23_0.25-1.1_amd64.deb\nSize: 683060\nMD5sum: 7a31f974904d5120dddcfc0830cd80d2\nSHA256: ebff0b2f8b220c74224197523019366e97ee4770d464bebc48e4865114e4da0e"
+}

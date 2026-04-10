@@ -1,0 +1,8 @@
+{
+  "package_id": "libgraphblas-dev@7.4.0+dfsg-1",
+  "homepage": "https://faculty.cse.tamu.edu/davis/GraphBLAS.html",
+  "maintainer": "Debian Science Team <debian-science-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "6d44520cfc19613d5c70def053887449ea3d955e029201e67788f2a68e8fe1a2",
+  "raw_entry": "Package: libgraphblas-dev\nSource: suitesparse-graphblas\nVersion: 7.4.0+dfsg-1\nInstalled-Size: 615\nMaintainer: Debian Science Team <debian-science-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: libsuitesparse-dev (<< 1:5.10.1+dfsg-3)\nDepends: libgraphblas7 (= 7.4.0+dfsg-1)\nBreaks: libsuitesparse-dev (<< 1:5.10.1+dfsg-3)\nDescription: graph algorithms in the language of linear algebra - development files\nMulti-Arch: same\nHomepage: https://faculty.cse.tamu.edu/davis/GraphBLAS.html\nDescription-md5: f9b41ccfeacbe62f61fc8f4097e9e044\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/suitesparse-graphblas/libgraphblas-dev_7.4.0+dfsg-1_amd64.deb\nSize: 60964\nMD5sum: 30dbf872d48f0d437420fd9b9fcd9759\nSHA256: 6d44520cfc19613d5c70def053887449ea3d955e029201e67788f2a68e8fe1a2"
+}

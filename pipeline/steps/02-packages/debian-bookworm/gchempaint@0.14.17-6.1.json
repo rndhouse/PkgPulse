@@ -1,0 +1,8 @@
+{
+  "package_id": "gchempaint@0.14.17-6.1",
+  "homepage": "http://www.nongnu.org/gchemutils/",
+  "maintainer": "Debichem Team <debichem-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "05b38e8553e0bf20aa96c9712b965a1bcec589e913529baa6d5db4b56c9ded92",
+  "raw_entry": "Package: gchempaint\nSource: gnome-chemistry-utils\nVersion: 0.14.17-6.1\nInstalled-Size: 2837\nMaintainer: Debichem Team <debichem-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libgcu0v5 (= 0.14.17-6.1), dconf-gsettings-backend | gsettings-backend, libc6 (>= 2.14), libcairo2 (>= 1.6.0), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.36.0), libgoffice-0.10-10 (>= 0.10.12), libgtk-3-0 (>= 3.1.6), libpango-1.0-0 (>= 1.14.0), libstdc++6 (>= 5.2), libxml2 (>= 2.7.4)\nSuggests: chemical-mime-data, gcu-bin\nBreaks: gcu-bin (<< 0.14)\nDescription: 2D chemical structures editor for the GNOME2 desktop\nHomepage: http://www.nongnu.org/gchemutils/\nDescription-md5: 93366c1abde3e6faf5074d4ac2087817\nTag: field::chemistry, interface::graphical, interface::x11, role::program,\n suite::gnome, uitoolkit::gtk, use::editing, use::learning,\n works-with-format::TODO, x11::application\nSection: science\nPriority: optional\nFilename: pool/main/g/gnome-chemistry-utils/gchempaint_0.14.17-6.1_amd64.deb\nSize: 1600296\nMD5sum: e4675bddec59904a6b674f972733056d\nSHA256: 05b38e8553e0bf20aa96c9712b965a1bcec589e913529baa6d5db4b56c9ded92"
+}

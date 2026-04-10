@@ -1,0 +1,8 @@
+{
+  "package_id": "libkaccounts2@4:22.12.3-1",
+  "homepage": "https://projects.kde.org/projects/kde/kdenetwork/kaccounts-integration",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "18a43c6c20d72be95006aaf6d88649815c02d04dacdf434e80f93783aa718c64",
+  "raw_entry": "Package: libkaccounts2\nSource: kaccounts-integration\nVersion: 4:22.12.3-1\nInstalled-Size: 176\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: libaccounts-qt5-1 (>= 1.16), libc6 (>= 2.14), libkf5coreaddons5 (>= 5.97.0~), libkf5i18n5 (>= 5.97.0~), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.15.0~) | libqt5gui5-gles (>= 5.15.0~), libsignon-qt5-1 (>= 8.57+20150423), libstdc++6 (>= 5)\nRecommends: kaccounts-providers\nBreaks: kaccounts-providers (<< 4:17.08), kde-config-telepathy-accounts (<< 17.08), kde-telepathy-auth-handler (<< 17.08), kde-telepathy-kaccounts (<< 17.08)\nDescription: System to administer web accounts - shared library\nMulti-Arch: same\nHomepage: https://projects.kde.org/projects/kde/kdenetwork/kaccounts-integration\nDescription-md5: 2b13251d340d1962dccddc315cc81a95\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/kaccounts-integration/libkaccounts2_22.12.3-1_amd64.deb\nSize: 47116\nMD5sum: 7221355dd672df32ec6b3ac96830a9ec\nSHA256: 18a43c6c20d72be95006aaf6d88649815c02d04dacdf434e80f93783aa718c64"
+}

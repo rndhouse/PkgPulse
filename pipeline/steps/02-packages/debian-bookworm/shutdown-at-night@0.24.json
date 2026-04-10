@@ -1,0 +1,8 @@
+{
+  "package_id": "shutdown-at-night@0.24",
+  "homepage": null,
+  "maintainer": "Debian Edu Packaging Team <debian-edu-pkg-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d344f02f5b6558fc74eb556fd6d4d7f214f63468ce4bc7acfe49e5e12cf05c81",
+  "raw_entry": "Package: shutdown-at-night\nVersion: 0.24\nInstalled-Size: 35\nMaintainer: Debian Edu Packaging Team <debian-edu-pkg-team@lists.alioth.debian.org>\nArchitecture: all\nDepends: cron | cron-daemon, ethtool, fping, ng-utils, wakeonlan, x11-utils, perl:any\nRecommends: nvram-wakeup\nSuggests: sitesummary\nDescription: System to shut down clients at night, and wake them in the morning\nDescription-md5: 56d637309b39caca8e8f93fdaf54da0a\nTag: admin::power-management, hardware::power, implemented-in::shell,\n role::program\nSection: misc\nPriority: optional\nFilename: pool/main/s/shutdown-at-night/shutdown-at-night_0.24_all.deb\nSize: 11068\nMD5sum: c0f0a0ff520a60a70cf49a2bb8fbff98\nSHA256: d344f02f5b6558fc74eb556fd6d4d7f214f63468ce4bc7acfe49e5e12cf05c81"
+}

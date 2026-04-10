@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-sahara-dashboard@17.0.0-1",
+  "homepage": "https://opendev.org/openstack/sahara-dashboard",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a09c8a4d2e29374a5e3d3452b3156e9dced070e41a1959be699b55800267b8cf",
+  "raw_entry": "Package: python3-sahara-dashboard\nSource: sahara-dashboard\nVersion: 17.0.0-1\nInstalled-Size: 922\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: openstack-dashboard (>= 3:20.0.0+git2020.09.21.27036cc0eb), python3-designateclient, python3-django, python3-keystoneauth1, python3-keystoneclient, python3-manilaclient, python3-neutronclient, python3-novaclient, python3-oslo.log, python3-oslo.serialization, python3-pbr, python3-saharaclient, python3-tz, python3-django-horizon, python3:any\nBreaks: python3-django-horizon (<< 3:19.2.0-2~)\nDescription: OpenStack data processing cluster as a service - dashboard plugin\nHomepage: https://opendev.org/openstack/sahara-dashboard\nDescription-md5: 23a4f35413084f84cfdbecc517fbb9ab\nSection: python\nPriority: optional\nFilename: pool/main/s/sahara-dashboard/python3-sahara-dashboard_17.0.0-1_all.deb\nSize: 100980\nMD5sum: 7b98e12442740aeb9b3fc373468fe56b\nSHA256: a09c8a4d2e29374a5e3d3452b3156e9dced070e41a1959be699b55800267b8cf"
+}

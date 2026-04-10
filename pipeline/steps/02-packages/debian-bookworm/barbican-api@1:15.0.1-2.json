@@ -1,0 +1,8 @@
+{
+  "package_id": "barbican-api@1:15.0.1-2",
+  "homepage": "https://github.com/openstack/barbican",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "874a71ffc02229278b6d7bc873415f07686d78e788a919dba9b6401b34299317",
+  "raw_entry": "Package: barbican-api\nSource: barbican\nVersion: 1:15.0.1-2\nInstalled-Size: 151\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, barbican-common (= 1:15.0.1-2), python3-openstackclient, q-text-as-data, debconf (>= 0.5) | debconf-2.0, lsb-base\nDescription: OpenStack Key Management Service - API Server\nHomepage: https://github.com/openstack/barbican\nDescription-md5: 45ee5de8cade7fd161a6c84705a5ef87\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/b/barbican/barbican-api_15.0.1-2_all.deb\nSize: 23936\nMD5sum: 8f11413889c16bf5e754382b3bd1997d\nSHA256: 874a71ffc02229278b6d7bc873415f07686d78e788a919dba9b6401b34299317"
+}

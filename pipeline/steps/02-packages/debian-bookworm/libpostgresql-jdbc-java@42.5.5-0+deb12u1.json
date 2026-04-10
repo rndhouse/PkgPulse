@@ -1,0 +1,8 @@
+{
+  "package_id": "libpostgresql-jdbc-java@42.5.5-0+deb12u1",
+  "homepage": "https://jdbc.postgresql.org/",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2092c08d8ff68fc59434fc32fa75714f38b74bfe4fd78f457765c73d47963832",
+  "raw_entry": "Package: libpostgresql-jdbc-java\nSource: libpgjava\nVersion: 42.5.5-0+deb12u1\nInstalled-Size: 1041\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libpg-java (<= 9.1-901-1), libpgjava\nProvides: libpg-java, libpgjava\nConflicts: libpg-java (<= 9.1-901-1), libpgjava (<= 7.4.7-3)\nDescription: Java database (JDBC) driver for PostgreSQL\nMulti-Arch: foreign\nHomepage: https://jdbc.postgresql.org/\nBuilt-Using: libscram-java (= 2.1-1)\nDescription-md5: bb1e9935490d1fa107fc086ecb80a0d4\nSection: java\nPriority: optional\nFilename: pool/main/libp/libpgjava/libpostgresql-jdbc-java_42.5.5-0+deb12u1_all.deb\nSize: 958408\nMD5sum: de2c059e956ded45cb7a5b1b518e7e3b\nSHA256: 2092c08d8ff68fc59434fc32fa75714f38b74bfe4fd78f457765c73d47963832"
+}

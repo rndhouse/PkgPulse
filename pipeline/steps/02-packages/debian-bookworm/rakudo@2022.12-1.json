@@ -1,0 +1,8 @@
+{
+  "package_id": "rakudo@2022.12-1",
+  "homepage": "https://rakudo.org/",
+  "maintainer": "Debian Rakudo Maintainers <pkg-rakudo-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5656ead20810a617b84b4ab92c952ed7162f0ed3e37f6414349425fff82c28ed",
+  "raw_entry": "Package: rakudo\nVersion: 2022.12-1\nInstalled-Size: 43356\nMaintainer: Debian Rakudo Maintainers <pkg-rakudo-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: raku-api-2022.12+af50a328\nDepends: moarvm (>= 2022.12), moarvm (<< 2023.01), nqp (>= 2022.12+dfsg-1), nqp (<< 2023.01), libc6 (>= 2.34), libgraph-perl, libipc-system-simple-perl, libpath-tiny-perl\nSuggests: valgrind\nDescription: Perl 6 implementation on top of Moar virtual machine\nHomepage: https://rakudo.org/\nDescription-md5: eab14223886cc39425a796041b2bf14c\nSection: interpreters\nPriority: optional\nFilename: pool/main/r/rakudo/rakudo_2022.12-1_amd64.deb\nSize: 4978904\nMD5sum: 301aa9063528f2e527afdf35a65cb2b2\nSHA256: 5656ead20810a617b84b4ab92c952ed7162f0ed3e37f6414349425fff82c28ed"
+}

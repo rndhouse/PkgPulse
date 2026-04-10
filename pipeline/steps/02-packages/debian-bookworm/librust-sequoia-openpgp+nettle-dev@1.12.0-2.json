@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-sequoia-openpgp+nettle-dev@1.12.0-2",
+  "homepage": "https://sequoia-pgp.org/",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "81bfa6b4ab90223e0f0a223c80fb68b3b75f61207bd734d744c9128bd697a588",
+  "raw_entry": "Package: librust-sequoia-openpgp+nettle-dev\nSource: rust-sequoia-openpgp\nVersion: 1.12.0-2\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-sequoia-openpgp+crypto-nettle-dev (= 1.12.0-2), librust-sequoia-openpgp-1+crypto-nettle-dev (= 1.12.0-2), librust-sequoia-openpgp-1+nettle-dev (= 1.12.0-2), librust-sequoia-openpgp-1.12+crypto-nettle-dev (= 1.12.0-2), librust-sequoia-openpgp-1.12+nettle-dev (= 1.12.0-2), librust-sequoia-openpgp-1.12.0+crypto-nettle-dev (= 1.12.0-2), librust-sequoia-openpgp-1.12.0+nettle-dev (= 1.12.0-2)\nDepends: librust-sequoia-openpgp-dev (= 1.12.0-2), librust-nettle-7+default-dev (>= 7.0.2-~~)\nDescription: OpenPGP data types and associated machinery - feature \"nettle\" and 1 more\nMulti-Arch: same\nHomepage: https://sequoia-pgp.org/\nDescription-md5: 39cc4e9a8f16776b3f6525c386b729d0\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-sequoia-openpgp/librust-sequoia-openpgp+nettle-dev_1.12.0-2_amd64.deb\nSize: 1284\nMD5sum: 2758fd4bd26e6e5730beb9d553543c3c\nSHA256: 81bfa6b4ab90223e0f0a223c80fb68b3b75f61207bd734d744c9128bd697a588"
+}

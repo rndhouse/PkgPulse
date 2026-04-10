@@ -1,0 +1,8 @@
+{
+  "package_id": "libsuperlu-dev@5.3.0+dfsg1-2+b1",
+  "homepage": "https://github.com/xiaoyeli/superlu",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c390e756f4802493323d6ca60f7939cd61d7f224c1520ee4e186265c5e4a7bc2",
+  "raw_entry": "Package: libsuperlu-dev\nSource: superlu (5.3.0+dfsg1-2)\nVersion: 5.3.0+dfsg1-2+b1\nInstalled-Size: 132\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libsuperlu5 (= 5.3.0+dfsg1-2+b1), libopenblas-dev | libatlas-base-dev | libblas-dev | libblas.so\nSuggests: libsuperlu-doc\nConflicts: libsuperlu3-dev, libsuperlu4-dev\nDescription: Direct solution of large, sparse systems of linear equations\nMulti-Arch: same\nHomepage: https://github.com/xiaoyeli/superlu\nDescription-md5: 1083826ee45c824cea8be43dae8a2dcc\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/superlu/libsuperlu-dev_5.3.0+dfsg1-2+b1_amd64.deb\nSize: 22444\nMD5sum: 85bf2f865db28e7a36971ab3e5ddd0b8\nSHA256: c390e756f4802493323d6ca60f7939cd61d7f224c1520ee4e186265c5e4a7bc2"
+}

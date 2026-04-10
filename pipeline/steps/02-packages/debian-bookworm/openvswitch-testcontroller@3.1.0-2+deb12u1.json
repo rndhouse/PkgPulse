@@ -1,0 +1,8 @@
+{
+  "package_id": "openvswitch-testcontroller@3.1.0-2+deb12u1",
+  "homepage": "http://openvswitch.org/",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4a9eac14a1d93f94c0de51ef52ddc590b07589ef39df648e3424f6e4d8a69373",
+  "raw_entry": "Package: openvswitch-testcontroller\nSource: openvswitch\nVersion: 3.1.0-2+deb12u1\nInstalled-Size: 2461\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: amd64\nReplaces: openvswitch-common (<< 2.17~)\nDepends: openvswitch-common (= 3.1.0-2+deb12u1), openvswitch-pki (= 3.1.0-2+deb12u1), libbpf1 (>= 1:0.7.0), libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), libnuma1 (>= 2.0.11), libssl3 (>= 3.0.0), libunbound8 (>= 1.8.0), libxdp1 (>= 1.2.9~)\nPre-Depends: init-system-helpers (>= 1.54~)\nBreaks: openvswitch-common (<< 2.17~)\nDescription: Simple controller for testing OpenFlow setups\nHomepage: http://openvswitch.org/\nDescription-md5: 55827d9f036c6bc8e9b4979e18054a4e\nSection: net\nPriority: optional\nFilename: pool/main/o/openvswitch/openvswitch-testcontroller_3.1.0-2+deb12u1_amd64.deb\nSize: 788944\nMD5sum: 4e58e728b23ddcbd405dab98700cd90c\nSHA256: 4a9eac14a1d93f94c0de51ef52ddc590b07589ef39df648e3424f6e4d8a69373"
+}

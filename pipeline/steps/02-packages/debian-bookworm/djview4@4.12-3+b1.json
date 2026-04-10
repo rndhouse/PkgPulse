@@ -1,0 +1,8 @@
+{
+  "package_id": "djview4@4.12-3+b1",
+  "homepage": "http://djvu.sourceforge.net/",
+  "maintainer": "Barak A. Pearlmutter <bap@debian.org>",
+  "original_maintainer": null,
+  "sha256": "eecd15c3bbdad22cb01fd4642e37c2c10a235084764bab1e2f025513d6aec095",
+  "raw_entry": "Package: djview4\nSource: djview4 (4.12-3)\nVersion: 4.12-3+b1\nInstalled-Size: 2414\nMaintainer: Barak A. Pearlmutter <bap@debian.org>\nArchitecture: amd64\nProvides: djvu-viewer\nDepends: libc6 (>= 2.34), libdjvulibre21 (>= 3.5.28), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5network5 (>= 5.14.1), libqt5opengl5 (>= 5.0.2), libqt5printsupport5 (>= 5.0.2), libqt5widgets5 (>= 5.14.1), libstdc++6 (>= 5), libtiff6 (>= 4.0.3), sensible-utils\nRecommends: djvulibre-desktop\nSuggests: djvulibre-bin\nConflicts: djview (<= 3.5.20-5)\nDescription: Viewer for the DjVu image format\nHomepage: http://djvu.sourceforge.net/\nDescription-md5: 1b4ea606ecfb1da8696f9a4d4e6bda48\nTag: implemented-in::c++, interface::graphical, interface::x11,\n role::program, uitoolkit::qt, use::viewing, works-with-format::djvu,\n x11::application\nSection: graphics\nPriority: optional\nFilename: pool/main/d/djview4/djview4_4.12-3+b1_amd64.deb\nSize: 551668\nMD5sum: 5f31ff73b13a3fc7bd9e99b221069d0c\nSHA256: eecd15c3bbdad22cb01fd4642e37c2c10a235084764bab1e2f025513d6aec095"
+}

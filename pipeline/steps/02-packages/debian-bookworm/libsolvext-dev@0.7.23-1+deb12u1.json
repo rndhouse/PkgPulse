@@ -1,0 +1,8 @@
+{
+  "package_id": "libsolvext-dev@0.7.23-1+deb12u1",
+  "homepage": "https://github.com/openSUSE/libsolv",
+  "maintainer": "Mike Gabriel <sunweaver@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e252f43c61f19e5b4f08f39ca587686ef015dff5ed8ebe8d9064a70c9dd12fea",
+  "raw_entry": "Package: libsolvext-dev\nSource: libsolv\nVersion: 0.7.23-1+deb12u1\nInstalled-Size: 73\nMaintainer: Mike Gabriel <sunweaver@debian.org>\nArchitecture: amd64\nReplaces: libsolvext0-dev (<< 0.7)\nProvides: libsolvext-dev\nDepends: libsolvext1 (= 0.7.23-1+deb12u1)\nBreaks: libsolvext0-dev (<< 0.7)\nDescription: dependency solver using a satisfiability algorithm (ext development files)\nMulti-Arch: same\nHomepage: https://github.com/openSUSE/libsolv\nDescription-md5: 2f9d425c8287c1674bc3eb11f83c768e\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libs/libsolv/libsolvext-dev_0.7.23-1+deb12u1_amd64.deb\nSize: 18104\nMD5sum: e32dfbda2ae7b2802670fc03ecdc3e92\nSHA256: e252f43c61f19e5b4f08f39ca587686ef015dff5ed8ebe8d9064a70c9dd12fea"
+}

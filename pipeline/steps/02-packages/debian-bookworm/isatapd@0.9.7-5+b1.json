@@ -1,0 +1,8 @@
+{
+  "package_id": "isatapd@0.9.7-5+b1",
+  "homepage": "http://saschahlusiak.de/linux/isatap.htm",
+  "maintainer": "Bernhard Schmidt <berni@debian.org>",
+  "original_maintainer": null,
+  "sha256": "866e0e7371cc63fd8106b24fec7db1fbf1eed004a2ead703b0313acdf51338ea",
+  "raw_entry": "Package: isatapd\nSource: isatapd (0.9.7-5)\nVersion: 0.9.7-5+b1\nInstalled-Size: 84\nMaintainer: Bernhard Schmidt <berni@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), lsb-base (>= 3.0-6)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: creates and maintains an ISATAP client tunnel (RFC 5214)\nHomepage: http://saschahlusiak.de/linux/isatap.htm\nDescription-md5: a15e66e4c8e1744347876ee1da186ec1\nTag: implemented-in::c, role::program\nSection: net\nPriority: optional\nFilename: pool/main/i/isatapd/isatapd_0.9.7-5+b1_amd64.deb\nSize: 19800\nMD5sum: 6ea5d31dc53f5ad59cbe2334c82d7e12\nSHA256: 866e0e7371cc63fd8106b24fec7db1fbf1eed004a2ead703b0313acdf51338ea"
+}

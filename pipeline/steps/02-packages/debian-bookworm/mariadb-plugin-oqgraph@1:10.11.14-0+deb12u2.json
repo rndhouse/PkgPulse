@@ -1,0 +1,8 @@
+{
+  "package_id": "mariadb-plugin-oqgraph@1:10.11.14-0+deb12u2",
+  "homepage": "https://mariadb.org/",
+  "maintainer": "Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1af7aec2a110fd88272bfc00a8d4cb17138a35029dab3d203880ff11938095e8",
+  "raw_entry": "Package: mariadb-plugin-oqgraph\nSource: mariadb\nVersion: 1:10.11.14-0+deb12u2\nInstalled-Size: 244\nMaintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: mariadb-oqgraph-engine-10.0, mariadb-oqgraph-engine-10.1, mariadb-server-10.0, mariadb-server-10.1\nDepends: libjudydebian1, mariadb-server (= 1:10.11.14-0+deb12u2), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)\nConflicts: mariadb-oqgraph-engine-10.0, mariadb-oqgraph-engine-10.1\nBreaks: mariadb-oqgraph-engine-10.0, mariadb-oqgraph-engine-10.1, mariadb-server-10.0, mariadb-server-10.1\nDescription: OQGraph storage engine for MariaDB\nHomepage: https://mariadb.org/\nDescription-md5: 1fb0e876d57cfdc1cff69872c8dc754b\nTag: implemented-in::c++, role::plugin, works-with::db\nSection: database\nPriority: optional\nFilename: pool/main/m/mariadb/mariadb-plugin-oqgraph_10.11.14-0+deb12u2_amd64.deb\nSize: 78772\nMD5sum: c719dcb8fd07f72cc920afc8ae2b8406\nSHA256: 1af7aec2a110fd88272bfc00a8d4cb17138a35029dab3d203880ff11938095e8"
+}

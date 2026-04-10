@@ -1,0 +1,8 @@
+{
+  "package_id": "libvdpau1@1.5-2",
+  "homepage": "https://www.freedesktop.org/wiki/Software/VDPAU/",
+  "maintainer": "Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "517039c1bfbfc453c4b952a068a1b02b77bf46bbf7af882ad877a581bf2c0e21",
+  "raw_entry": "Package: libvdpau1\nSource: libvdpau\nVersion: 1.5-2\nInstalled-Size: 106\nMaintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libx11-6 (>= 2:1.4.99.1), libxext6\nRecommends: vdpau-driver-all | vdpau-driver\nDescription: Video Decode and Presentation API for Unix (libraries)\nMulti-Arch: same\nHomepage: https://www.freedesktop.org/wiki/Software/VDPAU/\nDescription-md5: 4db054f80a1c742472d24fb11ef7f221\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libv/libvdpau/libvdpau1_1.5-2_amd64.deb\nSize: 26144\nMD5sum: d52012faad5df8be2275d64aec8095cf\nSHA256: 517039c1bfbfc453c4b952a068a1b02b77bf46bbf7af882ad877a581bf2c0e21"
+}

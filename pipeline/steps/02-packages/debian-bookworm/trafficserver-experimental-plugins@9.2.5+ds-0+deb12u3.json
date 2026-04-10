@@ -1,0 +1,8 @@
+{
+  "package_id": "trafficserver-experimental-plugins@9.2.5+ds-0+deb12u3",
+  "homepage": "https://trafficserver.apache.org/",
+  "maintainer": "Jean Baptiste Favre <debian@jbfavre.org>",
+  "original_maintainer": null,
+  "sha256": "ef6acd737154d5b95a928c23154a0d038605597042e40f8fd50d747a31dade62",
+  "raw_entry": "Package: trafficserver-experimental-plugins\nSource: trafficserver\nVersion: 9.2.5+ds-0+deb12u3\nInstalled-Size: 2084\nMaintainer: Jean Baptiste Favre <debian@jbfavre.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcjose0 (>= 0.4.1), libgcc-s1 (>= 3.0), libhiredis0.14 (>= 0.14.0), libjansson4 (>= 2.14), libkyotocabinet16v5 (>= 1.2.79), libmariadb3 (>= 3.0.0), libmaxminddb0 (>= 1.0.2), libstdc++6 (>= 12)\nPre-Depends: trafficserver (= 9.2.5+ds-0+deb12u3)\nBreaks: trafficserver (<< 9.0.0~)\nDescription: experimental plugins for Apache Traffic Server\nHomepage: https://trafficserver.apache.org/\nDescription-md5: 9de8b7069e336aa768afef4ffbb126c7\nSection: web\nPriority: optional\nFilename: pool/main/t/trafficserver/trafficserver-experimental-plugins_9.2.5+ds-0+deb12u3_amd64.deb\nSize: 518900\nMD5sum: e1b33a46e23274ed53f8d36f81f3c6dc\nSHA256: ef6acd737154d5b95a928c23154a0d038605597042e40f8fd50d747a31dade62"
+}

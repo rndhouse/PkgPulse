@@ -1,0 +1,8 @@
+{
+  "package_id": "libomp-14-dev@1:14.0.6-12",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "be2ef363d3c97a4af2e2730d27753cee5f750566992e2fab6dfbb90181a7e428",
+  "raw_entry": "Package: libomp-14-dev\nSource: llvm-toolchain-14\nVersion: 1:14.0.6-12\nInstalled-Size: 6403\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libomp-x.y-dev, llvm-14 (<< 1:14~++20211011113307+f7ca54289c14)\nProvides: libomp-x.y-dev\nDepends: libomp5-14 (= 1:14.0.6-12), libc6 (>= 2.34), libelf1 (>= 0.144), libffi8 (>= 3.4), libgcc-s1 (>= 3.0), libllvm14, libstdc++6 (>= 11)\nSuggests: libomp-14-doc\nConflicts: libomp-x.y-dev\nBreaks: libiomp-dev (<< 3.7-1), libomp-dev (<< 44), llvm-14 (<< 1:14~++20211011113307+f7ca54289c14)\nDescription: LLVM OpenMP runtime - dev package\nHomepage: https://www.llvm.org/\nDescription-md5: 6f692a0e089a2d4587b533b4f246db62\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-14/libomp-14-dev_14.0.6-12_amd64.deb\nSize: 349912\nMD5sum: fb9537fbdf1ae9e0b9e0b0bec0250a48\nSHA256: be2ef363d3c97a4af2e2730d27753cee5f750566992e2fab6dfbb90181a7e428"
+}

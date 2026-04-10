@@ -1,0 +1,8 @@
+{
+  "package_id": "msmtp@1.8.23-1",
+  "homepage": "https://marlam.de/msmtp/",
+  "maintainer": "Emmanuel Bouthenot <kolter@debian.org>",
+  "original_maintainer": null,
+  "sha256": "30acdf76d4f8290a5b6d9b3ac29cb2272579a3217b2156b5a10deed48389ad68",
+  "raw_entry": "Package: msmtp\nVersion: 1.8.23-1\nInstalled-Size: 616\nMaintainer: Emmanuel Bouthenot <kolter@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgnutls30 (>= 3.7.5), libgsasl18 (>= 1.1), libsecret-1-0 (>= 0.7), debconf (>= 0.5) | debconf-2.0, adduser, ucf\nRecommends: ca-certificates\nSuggests: msmtp-mta\nConflicts: msmtp-gnome\nDescription: light SMTP client with support for server profiles\nHomepage: https://marlam.de/msmtp/\nDescription-md5: cb672817175b0fe547d71313e35a93e0\nTag: mail::smtp, network::client, protocol::smtp, role::program,\n security::authentication, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/m/msmtp/msmtp_1.8.23-1_amd64.deb\nSize: 200720\nMD5sum: d578d97c0bf087c1c905b2fe3b758924\nSHA256: 30acdf76d4f8290a5b6d9b3ac29cb2272579a3217b2156b5a10deed48389ad68"
+}

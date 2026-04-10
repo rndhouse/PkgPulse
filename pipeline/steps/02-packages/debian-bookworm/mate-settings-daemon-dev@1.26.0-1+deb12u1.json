@@ -1,0 +1,8 @@
+{
+  "package_id": "mate-settings-daemon-dev@1.26.0-1+deb12u1",
+  "homepage": "http://www.mate-desktop.org/",
+  "maintainer": "Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "22b219e3ba0305483c3a27acbf8ced57b2b2b59c4fce32d26253215e2ae32739",
+  "raw_entry": "Package: mate-settings-daemon-dev\nSource: mate-settings-daemon\nVersion: 1.26.0-1+deb12u1\nInstalled-Size: 41\nMaintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>\nArchitecture: amd64\nReplaces: mate-settings-daemon-gstreamer (<< 1.9.0), mate-settings-daemon-pulse (<< 1.9.0)\nDepends: mate-settings-daemon (= 1.26.0-1+deb12u1), libdbus-glib-1-dev, libglib2.0-dev, libdbus-1-dev\nBreaks: mate-settings-daemon-gstreamer (<< 1.9.0), mate-settings-daemon-pulse (<< 1.9.0)\nDescription: daemon handling the MATE session settings (development files)\nHomepage: http://www.mate-desktop.org/\nDescription-md5: 2cb4f36b3b10bdd9d0f15b15bf114d16\nSection: devel\nPriority: optional\nFilename: pool/main/m/mate-settings-daemon/mate-settings-daemon-dev_1.26.0-1+deb12u1_amd64.deb\nSize: 8456\nMD5sum: c22bf100c50048fd936b6df54178e087\nSHA256: 22b219e3ba0305483c3a27acbf8ced57b2b2b59c4fce32d26253215e2ae32739"
+}

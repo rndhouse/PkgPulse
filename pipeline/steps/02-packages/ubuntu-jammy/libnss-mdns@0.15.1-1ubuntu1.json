@@ -1,0 +1,8 @@
+{
+  "package_id": "libnss-mdns@0.15.1-1ubuntu1",
+  "homepage": "https://github.com/lathiat/nss-mdns",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "sha256": "195783497a20b6db1461faec50f59a7e7e320916566109928401fff6743f38e6",
+  "raw_entry": "Package: libnss-mdns\nArchitecture: amd64\nVersion: 0.15.1-1ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: admin\nSource: nss-mdns\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 148\nDepends: base-files (>= 3.1.10), libc6 (>= 2.34)\nRecommends: avahi-daemon (>= 0.6.16-1)\nSuggests: avahi-autoipd | zeroconf\nFilename: pool/main/n/nss-mdns/libnss-mdns_0.15.1-1ubuntu1_amd64.deb\nSize: 27010\nMD5sum: adcda138555a1b389505837a230cb5ec\nSHA1: 83e8e6dd4213926f0059eaae6b79ec1d374c8a39\nSHA256: 195783497a20b6db1461faec50f59a7e7e320916566109928401fff6743f38e6\nSHA512: 1718617717ea1c9897b58706c8e3a4555082a4eb239ffd86ee775eb8e32b888c9ee5315ee522aecf425921dbaec1c3c64e03d7f121f4e4529a3bd79fb6313943\nHomepage: https://github.com/lathiat/nss-mdns\nDescription: NSS module for Multicast DNS name resolution\nTask: print-server, ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-desktop-raspi, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 444ce9bf0bb23eb51ed79b00c0d6d796"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "slrn@1.0.3+dfsg-6+b1",
+  "homepage": "https://slrn.info",
+  "maintainer": "Moritz Muehlenhoff <jmm@debian.org>",
+  "original_maintainer": null,
+  "sha256": "beaa2d2c211f0ad8f1f29eb5c0199a022fe4c4dbacb8090e8826df9bcc50a95e",
+  "raw_entry": "Package: slrn\nSource: slrn (1.0.3+dfsg-6)\nVersion: 1.0.3+dfsg-6+b1\nInstalled-Size: 1884\nMaintainer: Moritz Muehlenhoff <jmm@debian.org>\nArchitecture: amd64\nProvides: news-reader\nDepends: libc6 (>= 2.33), libcanlock3 (>= 2b), libslang2 (>= 2.2.4), libssl3 (>= 3.0.0), libuu0 (>= 0.5.20)\nPre-Depends: debconf (>= 0.5) | debconf-2.0\nSuggests: slrnpull\nDescription: threaded text-mode news reader\nHomepage: https://slrn.info\nDescription-md5: f22a837ee31d5283b6f6e4c1cb3fd21e\nTag: implemented-in::c, interface::text-mode, network::client,\n protocol::nntp, role::program, uitoolkit::TODO\nSection: news\nPriority: optional\nFilename: pool/main/s/slrn/slrn_1.0.3+dfsg-6+b1_amd64.deb\nSize: 568656\nMD5sum: 1fa7afdf24dc1fb9f556302abfbc1b81\nSHA256: beaa2d2c211f0ad8f1f29eb5c0199a022fe4c4dbacb8090e8826df9bcc50a95e"
+}

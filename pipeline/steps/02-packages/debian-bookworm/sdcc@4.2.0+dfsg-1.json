@@ -1,0 +1,8 @@
+{
+  "package_id": "sdcc@4.2.0+dfsg-1",
+  "homepage": "http://sdcc.sourceforge.net",
+  "maintainer": "Debian Electronics Packaging Team <pkg-electronics-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "2fd13302557c85872d6f8517dee62f4468d53df3b75ad999e30cb158093bef17",
+  "raw_entry": "Package: sdcc\nVersion: 4.2.0+dfsg-1\nInstalled-Size: 9016\nMaintainer: Debian Electronics Packaging Team <pkg-electronics-devel@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: sdcc-ucsim (<< 3.5.0)\nDepends: sdcc-libraries (= 4.2.0+dfsg-1), libc6 (>= 2.34), libgcc-s1 (>= 3.4), libstdc++6 (>= 11), zlib1g (>= 1:1.2.0)\nRecommends: sdcc-doc\nSuggests: python, sdcc-ucsim\nBreaks: sdcc-ucsim (<< 3.5.0)\nDescription: Small Device C Compiler\nHomepage: http://sdcc.sourceforge.net\nDescription-md5: e36909237d933ff69d28ff29bca0681c\nTag: devel::compiler, devel::lang:c, devel::library, devel::machinecode,\n hardware::embedded, implemented-in::c, interface::commandline,\n role::devel-lib, role::program, scope::utility,\n works-with::software:source\nSection: electronics\nPriority: optional\nFilename: pool/main/s/sdcc/sdcc_4.2.0+dfsg-1_amd64.deb\nSize: 2282544\nMD5sum: fee62d583a22a5f979e01c442240b999\nSHA256: 2fd13302557c85872d6f8517dee62f4468d53df3b75ad999e30cb158093bef17"
+}

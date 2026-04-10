@@ -1,0 +1,8 @@
+{
+  "package_id": "libgtkada-bin@23.0.0-4",
+  "homepage": "https://github.com/AdaCore/gtkada",
+  "maintainer": "Ludovic Brenta <lbrenta@debian.org>",
+  "original_maintainer": null,
+  "sha256": "604c2d9fd219bcc72d3ef95f7ff2e0d634035803a71b953bc62d07800985e1ec",
+  "raw_entry": "Package: libgtkada-bin\nSource: libgtkada\nVersion: 23.0.0-4\nInstalled-Size: 106\nMaintainer: Ludovic Brenta <lbrenta@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgnat-12 (>= 12.2.0), libgtkada22 (>= 23.0.0)\nSuggests: gnat, libgtkada-doc\nDescription: Ada binding for the GTK+ GUI (development utilities)\nHomepage: https://github.com/AdaCore/gtkada\nDescription-md5: 028c030d2a26667494462e8b85f75600\nTag: devel::lang:ada, implemented-in::ada, interface::commandline,\n interface::graphical, interface::x11, role::program, scope::utility,\n uitoolkit::gtk, x11::application\nSection: devel\nPriority: optional\nFilename: pool/main/libg/libgtkada/libgtkada-bin_23.0.0-4_amd64.deb\nSize: 25976\nMD5sum: c1380483642d3fe1531cbe55990e2e1b\nSHA256: 604c2d9fd219bcc72d3ef95f7ff2e0d634035803a71b953bc62d07800985e1ec"
+}

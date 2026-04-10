@@ -1,0 +1,8 @@
+{
+  "package_id": "eyes17@5.3.0+repack-3",
+  "homepage": "https://expeyes.in/",
+  "maintainer": "Georges Khaznadar <georgesk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2b213b3ea7a218a6b7ebc9ec3d086d4f5a2339286122e3918304ee1683ae4e1a",
+  "raw_entry": "Package: eyes17\nSource: expeyes\nVersion: 5.3.0+repack-3\nInstalled-Size: 27151\nMaintainer: Georges Khaznadar <georgesk@debian.org>\nArchitecture: all\nDepends: python3, python3:any, python3-pyqt6, python3-numpy, python3-scipy, python3-pyqt6.qtwebchannel, python3-pyqt6.qtwebengine, libqt6webenginecore6-bin, python3-pyqt6.qtsvg, python3-serial\nRecommends: fonts-lohit-mlym, python3-pyqtgraph, libreoffice\nSuggests: eyes17-manuals-en | eyes17-manuals\nConflicts: eyes17 (<< 4.5.8+dfsg-2), python-expeyes (<< 4.5.8+dfsg-2), python3-expeyes (<< 4.5.8+dfsg-2)\nDescription: hardware & software framework for developing science experiments\nHomepage: https://expeyes.in/\nDescription-md5: 5693f672e4dc0b53b38d827ba1a2a31e\nTag: hardware::usb, implemented-in::python, interface::graphical,\n interface::x11, role::program, uitoolkit::qt, use::learning,\n x11::application\nSection: science\nPriority: optional\nFilename: pool/main/e/expeyes/eyes17_5.3.0+repack-3_all.deb\nSize: 4265704\nMD5sum: 6e5442278f2a282892a19b035aa5540a\nSHA256: 2b213b3ea7a218a6b7ebc9ec3d086d4f5a2339286122e3918304ee1683ae4e1a"
+}

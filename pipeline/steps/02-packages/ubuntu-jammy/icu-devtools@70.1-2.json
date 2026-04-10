@@ -1,0 +1,8 @@
+{
+  "package_id": "icu-devtools@70.1-2",
+  "homepage": "https://icu.unicode.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "sha256": "a8e7cd16ec3c16f60e09da169b2d4d664e5ddda49021a95e6e7a39402b9724ff",
+  "raw_entry": "Package: icu-devtools\nArchitecture: amd64\nVersion: 70.1-2\nMulti-Arch: foreign\nPriority: optional\nSection: libdevel\nSource: icu\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 678\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libicu70 (>= 70.1-1~), libstdc++6 (>= 5.2)\nBreaks: icu-tools (<< 70.1~rc-1~), libicu-dev (<< 70.1-2)\nReplaces: icu-tools (<< 70.1~rc-1~), libicu-dev (<< 70.1-2)\nFilename: pool/main/i/icu/icu-devtools_70.1-2_amd64.deb\nSize: 197350\nMD5sum: f8f67612a817e531a68c57d2a8e78d84\nSHA1: 28a83ba3dbcf426879e1b9c2e0baa2b253b57ce2\nSHA256: a8e7cd16ec3c16f60e09da169b2d4d664e5ddda49021a95e6e7a39402b9724ff\nSHA512: 3f13e0b7b6ff00ffd045be82a04675d08fe68196677d0def4f272b829d25489934f415f13c38bbeb09d343aee4617799c85e0fa0df86a57c373e860f236cf531\nHomepage: https://icu.unicode.org/\nDescription: Development utilities for International Components for Unicode\nDescription-md5: 4f58797462ac478415b579bf552abff4"
+}

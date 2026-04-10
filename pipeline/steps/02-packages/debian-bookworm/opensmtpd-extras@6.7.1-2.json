@@ -1,0 +1,8 @@
+{
+  "package_id": "opensmtpd-extras@6.7.1-2",
+  "homepage": "https://opensmtpd.org/",
+  "maintainer": "Ryan Kavanagh <rak@debian.org>",
+  "original_maintainer": null,
+  "sha256": "83dcb0bf0877dd7a2c06491828ed334f14c4da0159132791e8e743a80b2654cf",
+  "raw_entry": "Package: opensmtpd-extras\nVersion: 6.7.1-2\nInstalled-Size: 381\nMaintainer: Ryan Kavanagh <rak@debian.org>\nArchitecture: amd64\nReplaces: opensmtpd (<< 5.7.3p1)\nDepends: libc6 (>= 2.14), libhiredis0.14 (>= 0.14.0), libmariadb3 (>= 3.0.0), libpq5, libsqlite3-0 (>= 3.5.9), opensmtpd (>= 6.6.1p1)\nEnhances: opensmtpd\nBreaks: opensmtpd (<< 5.7.3p1)\nDescription: addons for the OpenSMTPD SMTP server\nHomepage: https://opensmtpd.org/\nDescription-md5: 530a8eae9cfabd19d898e3f388bdcb98\nSection: mail\nPriority: optional\nFilename: pool/main/o/opensmtpd-extras/opensmtpd-extras_6.7.1-2_amd64.deb\nSize: 62256\nMD5sum: 3d056f340398063e0c9f9a33d5eb3a3b\nSHA256: 83dcb0bf0877dd7a2c06491828ed334f14c4da0159132791e8e743a80b2654cf"
+}

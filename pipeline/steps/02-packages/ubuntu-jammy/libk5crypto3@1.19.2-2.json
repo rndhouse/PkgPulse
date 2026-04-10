@@ -1,0 +1,8 @@
+{
+  "package_id": "libk5crypto3@1.19.2-2",
+  "homepage": "http://web.mit.edu/kerberos/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Sam Hartman <hartmans@debian.org>",
+  "sha256": "8419e78a643e9414c8c90605829fb492157eac87b87c0edc1cd900f285487385",
+  "raw_entry": "Package: libk5crypto3\nArchitecture: amd64\nVersion: 1.19.2-2\nMulti-Arch: same\nPriority: required\nSection: libs\nSource: krb5\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Sam Hartman <hartmans@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 292\nDepends: libc6 (>= 2.33), libkrb5support0 (>= 1.16)\nSuggests: krb5-doc, krb5-user\nBreaks: libgssapi-krb5-2 (<= 1.18~), libkrb5-3 (<= 1.18~)\nFilename: pool/main/k/krb5/libk5crypto3_1.19.2-2_amd64.deb\nSize: 86372\nMD5sum: 0e225c40abbb55ba5634a02f2523655d\nSHA1: 4a09aef15500f878f6b30da02cb8d0169a3b7157\nSHA256: 8419e78a643e9414c8c90605829fb492157eac87b87c0edc1cd900f285487385\nSHA512: 9e99d3f971664a9eb4522b390737e7243e6951e68c529947a06112b5d2cc128d430c8af23128eff54c6d0a2deeb17d0f46273bf84f993c745ea570e8241ddf97\nHomepage: http://web.mit.edu/kerberos/\nDescription: MIT Kerberos runtime libraries - Crypto Library\nTask: minimal, server-minimal\nDescription-md5: 4b107bcb8481fee0b8b11744a386a6b0"
+}

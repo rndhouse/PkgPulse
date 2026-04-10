@@ -1,0 +1,8 @@
+{
+  "package_id": "tcptraceroute@1.5beta7+debian-4.1+b1",
+  "homepage": "https://github.com/mct/tcptraceroute",
+  "maintainer": "Martin Zobel-Helas <zobel@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c67c305a43356df2beaeab3ff67964346dec1dd3cbcc3495ac4e940496f9b247",
+  "raw_entry": "Package: tcptraceroute\nSource: tcptraceroute (1.5beta7+debian-4.1)\nVersion: 1.5beta7+debian-4.1+b1\nInstalled-Size: 77\nMaintainer: Martin Zobel-Helas <zobel@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.15), libnet1 (>= 1.1.2.1), libpcap0.8 (>= 0.9.8)\nDescription: traceroute implementation using TCP packets\nHomepage: https://github.com/mct/tcptraceroute\nDescription-md5: 52688cf3dab46988f23b14303f40fc5a\nTag: implemented-in::c, interface::commandline, protocol::ip, protocol::tcp,\n role::program, scope::utility, use::checking,\n works-with::network-traffic\nSection: net\nPriority: optional\nFilename: pool/main/t/tcptraceroute/tcptraceroute_1.5beta7+debian-4.1+b1_amd64.deb\nSize: 31320\nMD5sum: d9d0c313c99d78392133eb75ed4c6601\nSHA256: c67c305a43356df2beaeab3ff67964346dec1dd3cbcc3495ac4e940496f9b247"
+}

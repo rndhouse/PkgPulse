@@ -1,0 +1,8 @@
+{
+  "package_id": "timidity-daemon@2.14.0-8.1",
+  "homepage": "http://timidity.sourceforge.net/",
+  "maintainer": "Bastien Roucariès <rouca@debian.org>",
+  "original_maintainer": null,
+  "sha256": "47cb6dc0d01c19b184e6860de08455321ade5a726e03649aa60bba32bf967534",
+  "raw_entry": "Package: timidity-daemon\nSource: timidity\nVersion: 2.14.0-8.1\nInstalled-Size: 61\nMaintainer: Bastien Roucariès <rouca@debian.org>\nArchitecture: all\nReplaces: timidity (<< 2.14.0-1~)\nDepends: adduser, lsb-base, timidity (>= 2.14.0-8.1)\nBreaks: timidity (<< 2.14.0-1~)\nDescription: runs TiMidity++ as a system-wide MIDI sequencer\nHomepage: http://timidity.sourceforge.net/\nDescription-md5: 04bb9a894073f85a6a50e9815afe518c\nTag: role::program, sound::midi\nSection: sound\nPriority: optional\nFilename: pool/main/t/timidity/timidity-daemon_2.14.0-8.1_all.deb\nSize: 19964\nMD5sum: 299a833b2081ea0715688e3bb9557efe\nSHA256: 47cb6dc0d01c19b184e6860de08455321ade5a726e03649aa60bba32bf967534"
+}

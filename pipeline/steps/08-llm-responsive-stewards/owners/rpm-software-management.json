@@ -1,0 +1,70 @@
+{
+  "requested_owner": "rpm-software-management",
+  "package_count": 37,
+  "canonical_repo_count": 10,
+  "sample_repo_slugs": [
+    "rpm-software-management/createrepo_c",
+    "rpm-software-management/deltarpm",
+    "rpm-software-management/dnf",
+    "rpm-software-management/dnf-plugins-core",
+    "rpm-software-management/drpm",
+    "rpm-software-management/libcomps",
+    "rpm-software-management/libdnf",
+    "rpm-software-management/librepo",
+    "rpm-software-management/popt",
+    "rpm-software-management/rpmlint"
+  ],
+  "sample_package_ids": [
+    "createrepo-c@0.17.3-2",
+    "deltarpm@3.6.3+dfsg-2+b3",
+    "dnf-data@4.14.0-3+deb12u1",
+    "dnf-doc@4.14.0-3+deb12u1",
+    "dnf-plugins-core@4.3.1-3",
+    "dnf@4.14.0-3+deb12u1",
+    "libcomps-dev@0.1.19-2",
+    "libcomps-doc@0.1.19-2",
+    "libcomps0@0.1.19-2",
+    "libcreaterepo-c-dev@0.17.3-2",
+    "libcreaterepo-c0@0.17.3-2",
+    "libdnf-dev@0.69.0-2",
+    "libdnf-doc@0.69.0-2",
+    "libdnf1@0.69.0-2",
+    "libdnf2-common@0.69.0-2",
+    "libdnf2@0.69.0-2",
+    "libdrpm-dev@0.5.1-1",
+    "libdrpm0@0.5.1-1",
+    "libpopt-dev@1.18-3build1",
+    "libpopt-dev@1.19+dfsg-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stderr.txt",
+  "batch_elapsed_ms": 283289,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "RPM Software Management",
+      "responsive_steward_kind": "project_org",
+      "suggested_responsive_steward_slug": "rpm-software-management",
+      "suggested_primary_github_owner": "rpm-software-management",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Official upstream project namespace for RPM tooling with a durable maintenance path."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "zabbix-server-mysql@1:6.0.14+dfsg-1+b1",
+  "homepage": "http://zabbix.com",
+  "maintainer": "Dmitry Smirnov <onlyjob@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a0db9bda0beced853287d52cd1bdd1a0d85399038293a58bbc3c441ca02113d9",
+  "raw_entry": "Package: zabbix-server-mysql\nSource: zabbix (1:6.0.14+dfsg-1)\nVersion: 1:6.0.14+dfsg-1+b1\nInstalled-Size: 9700\nMaintainer: Dmitry Smirnov <onlyjob@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcurl3-gnutls (>= 7.28.0), libevent-2.1-7 (>= 2.1.8-stable), libgnutls30 (>= 3.7.5), libldap-2.5-0 (>= 2.5.4), libmariadb3 (>= 3.0.0), libodbc2 (>= 2.3.1), libopenipmi0 (>= 2.0.33), libpcre2-8-0 (>= 10.22), libsnmp40 (>= 5.9.3+dfsg), libssh2-1 (>= 1.0), libxml2 (>= 2.7.4), zlib1g (>= 1:1.2.0), ucf, fping, adduser, lsb-base\nRecommends: default-mysql-server | virtual-mysql-server, snmpd, nmap, traceroute\nSuggests: zabbix-frontend-php, logrotate, sudo, snmp-mibs-downloader\nConflicts: zabbix-proxy-mysql, zabbix-proxy-pgsql, zabbix-proxy-sqlite3, zabbix-server-pgsql\nDescription: network monitoring solution - server (using MySQL)\nHomepage: http://zabbix.com\nDescription-md5: 47873543449b5d6688721f179370dff6\nTag: admin::logging, admin::monitoring, implemented-in::c, interface::daemon,\n network::server, network::service, protocol::db:mysql, role::program,\n use::monitor, works-with::db\nSection: net\nPriority: optional\nFilename: pool/main/z/zabbix/zabbix-server-mysql_6.0.14+dfsg-1+b1_amd64.deb\nSize: 5410224\nMD5sum: dc8a257167035b50fa776d528851bb59\nSHA256: a0db9bda0beced853287d52cd1bdd1a0d85399038293a58bbc3c441ca02113d9"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "pinetab-tweaks@3",
+  "homepage": "https://salsa.debian.org/DebianOnMobile-team/mobile-tweaks",
+  "maintainer": "DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "ef37f764bbec27ae455a631f718f6a0a2c641576bf6a3dc32a16392493df2abc",
+  "raw_entry": "Package: pinetab-tweaks\nSource: mobile-tweaks\nVersion: 3\nInstalled-Size: 38\nMaintainer: DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>\nArchitecture: all\nReplaces: mobile-tweaks\nProvides: mobile-tweaks\nDepends: dconf-gsettings-backend | gsettings-backend, mobile-tweaks-common (>= 3), gnome-backgrounds\nSuggests: phosh-full\nConflicts: mobile-tweaks\nDescription: Default configuration settings for the PineTab\nHomepage: https://salsa.debian.org/DebianOnMobile-team/mobile-tweaks\nDescription-md5: 022664bfe74da4a6b8ce4f228259abe3\nSection: metapackages\nPriority: optional\nFilename: pool/main/m/mobile-tweaks/pinetab-tweaks_3_all.deb\nSize: 10488\nMD5sum: 45b82d2f86abf1c07501265a8d11423f\nSHA256: ef37f764bbec27ae455a631f718f6a0a2c641576bf6a3dc32a16392493df2abc"
+}

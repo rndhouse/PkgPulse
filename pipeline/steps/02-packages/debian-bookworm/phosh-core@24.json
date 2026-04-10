@@ -1,0 +1,8 @@
+{
+  "package_id": "phosh-core@24",
+  "homepage": null,
+  "maintainer": "DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "30e8a7cf9c18b438d8003f502b0e8bc37c5f2a90c09b99a79c3484610c3cfa87",
+  "raw_entry": "Package: phosh-core\nSource: meta-phosh\nVersion: 24\nInstalled-Size: 14\nMaintainer: DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: dconf-gsettings-backend, evolution-data-server, feedbackd (>= 0.0.2), fonts-cantarell, glib-networking, gnome-backgrounds, gnome-control-center (>= 1:43), gnome-keyring, gnome-online-accounts, gnome-settings-daemon (>= 43), gnome-session-bin, gnome-session-common, gsettings-desktop-schemas, gstreamer1.0-packagekit, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gvfs-backends, gvfs-fuse, libglib2.0-bin, libpam-gnome-keyring, network-manager, phosh (>= 0.24.0), phosh-mobile-tweaks, pipewire-pulse | pulseaudio, libspa-0.2-bluetooth | libspa-0.2-bluetooth, sound-theme-freedesktop, squeekboard (>= 1.20.0) | phosh-osk-stub (>= 0.24.0)\nRecommends: epiphany-browser, gnome-bluetooth-sendto, gnome-contacts (>= 43), gnome-console (>= 43), libproxy1-plugin-networkmanager, phosh-mobile-settings (>= 0.24.0), phosh-tour\nSuggests: systemd-coredump\nDescription: GNOME/Phosh mobile Environment -- essential components\nDescription-md5: a4049088e49b5eafc2202e42bf3648cc\nSection: metapackages\nPriority: optional\nFilename: pool/main/m/meta-phosh/phosh-core_24_amd64.deb\nSize: 5320\nMD5sum: cda3910c5ae6434656467a886a87341b\nSHA256: 30e8a7cf9c18b438d8003f502b0e8bc37c5f2a90c09b99a79c3484610c3cfa87"
+}

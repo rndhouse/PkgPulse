@@ -1,0 +1,8 @@
+{
+  "package_id": "suck@4.3.4-1+b3",
+  "homepage": "https://github.com/lazarus-pkgs/suck",
+  "maintainer": "Christian Marillat <marillat@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5f6da078eb88ecace5df8a312e4c203126df58ba1f03c316f7faea45bcaceb17",
+  "raw_entry": "Package: suck\nSource: suck (4.3.4-1)\nVersion: 4.3.4-1+b3\nInstalled-Size: 447\nMaintainer: Christian Marillat <marillat@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libssl3 (>= 3.0.0), debconf (>= 0.5) | debconf-2.0\nRecommends: perl\nSuggests: news-transport-system, news-reader\nDescription: small newsfeed from an NNTP server with standard NNTP commands\nHomepage: https://github.com/lazarus-pkgs/suck\nDescription-md5: 356f5eecc5e2630f27633127c19a9ea7\nTag: interface::daemon, network::server, protocol::nntp, protocol::ssl,\n role::program, use::downloading\nSection: news\nPriority: optional\nFilename: pool/main/s/suck/suck_4.3.4-1+b3_amd64.deb\nSize: 156284\nMD5sum: 4297b243f0c9c5361ec55d658cf20e6e\nSHA256: 5f6da078eb88ecace5df8a312e4c203126df58ba1f03c316f7faea45bcaceb17"
+}

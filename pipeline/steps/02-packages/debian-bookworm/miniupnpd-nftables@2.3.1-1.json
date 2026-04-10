@@ -1,0 +1,8 @@
+{
+  "package_id": "miniupnpd-nftables@2.3.1-1",
+  "homepage": "http://miniupnp.free.fr/",
+  "maintainer": "Thomas Goirand <zigo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "28aa328acc96f6eac2a4e538aef69f22e9284afa38dc51cbef6e9d3581f8f335",
+  "raw_entry": "Package: miniupnpd-nftables\nSource: miniupnpd\nVersion: 2.3.1-1\nInstalled-Size: 246\nMaintainer: Thomas Goirand <zigo@debian.org>\nArchitecture: amd64\nReplaces: miniupnpd (<< 2.2.0)\nDepends: libc6 (>= 2.34), libmnl0 (>= 1.0.3-4~), libnftnl11 (>= 1.1.2)\nConflicts: miniupnpd-iptables\nBreaks: miniupnpd (<< 2.2.0)\nDescription: UPnP and NAT-PMP daemon for gateway routers - nftables backend\nHomepage: http://miniupnp.free.fr/\nDescription-md5: f5f166ba1a8a7c1ec3b0f5f2722d5212\nSection: net\nPriority: optional\nFilename: pool/main/m/miniupnpd/miniupnpd-nftables_2.3.1-1_amd64.deb\nSize: 101276\nMD5sum: ef9db5cb2815418c0cd0f51be70c2045\nSHA256: 28aa328acc96f6eac2a4e538aef69f22e9284afa38dc51cbef6e9d3581f8f335"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "kea-dhcp6-server@2.2.0-6",
+  "homepage": "http://kea.isc.org/",
+  "maintainer": "Kea <isc-kea@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bb798b5a9e36b52602bd51630fae8d4fe6a5211b026e548a9cf1e859a21853c1",
+  "raw_entry": "Package: kea-dhcp6-server\nSource: isc-kea\nVersion: 2.2.0-6\nInstalled-Size: 1394\nMaintainer: Kea <isc-kea@packages.debian.org>\nArchitecture: amd64\nDepends: kea-common (= 2.2.0-6), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 12)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: kea-doc\nDescription: IPv6 DHCP server\nHomepage: http://kea.isc.org/\nDescription-md5: a581bb6ef7e3b309db7a79f180a5ff3a\nSection: net\nPriority: optional\nFilename: pool/main/i/isc-kea/kea-dhcp6-server_2.2.0-6_amd64.deb\nSize: 542068\nMD5sum: 575dfaad30eb008b4f7819fe1ad676fe\nSHA256: bb798b5a9e36b52602bd51630fae8d4fe6a5211b026e548a9cf1e859a21853c1"
+}

@@ -1,0 +1,73 @@
+{
+  "requested_owner": "socketry",
+  "package_count": 17,
+  "canonical_repo_count": 17,
+  "sample_repo_slugs": [
+    "socketry/async",
+    "socketry/async-http",
+    "socketry/async-io",
+    "socketry/async-pool",
+    "socketry/async-process",
+    "socketry/async-rspec",
+    "socketry/console",
+    "socketry/fiber-local",
+    "socketry/http-hpack",
+    "socketry/localhost",
+    "socketry/nio4r",
+    "socketry/protocol-http",
+    "socketry/protocol-http1",
+    "socketry/protocol-http2",
+    "socketry/rspec-files",
+    "socketry/rspec-memory",
+    "socketry/traces"
+  ],
+  "sample_package_ids": [
+    "ruby-async-http@0.59.5-1",
+    "ruby-async-io@1.34.1-1",
+    "ruby-async-pool@0.3.12-1",
+    "ruby-async-process@1.3.1-2",
+    "ruby-async-rspec@1.16.1-3",
+    "ruby-async@1.30.3-1",
+    "ruby-console@1.15.3-1",
+    "ruby-fiber-local@1.0.0-2",
+    "ruby-localhost@1.1.9-2",
+    "ruby-nio4r@2.5.8-3",
+    "ruby-protocol-hpack@1.4.2-2",
+    "ruby-protocol-http1@0.14.6-1",
+    "ruby-protocol-http2@0.14.2-1",
+    "ruby-protocol-http@0.23.12-1",
+    "ruby-rspec-files@1.1.3-1",
+    "ruby-rspec-memory@1.0.3-1",
+    "ruby-traces@0.8.0-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "Socketry",
+      "responsive_steward_kind": "project_org",
+      "suggested_responsive_steward_slug": "socketry",
+      "suggested_primary_github_owner": "socketry",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Stable upstream Ruby tooling org with active stewardship."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "primus@0~20150328-15",
+  "homepage": "https://github.com/amonakov/primus",
+  "maintainer": "Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9d391ef49e91145c974c926c84d2ebaeadfdd07ff4308e0d10ad820ef4ba07c3",
+  "raw_entry": "Package: primus\nVersion: 0~20150328-15\nInstalled-Size: 31\nMaintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: bumblebee (>= 3.2.1-21~), primus-libs (= 0~20150328-15), xserver-xorg-core | xserver-xorg-video-intel\nSuggests: primus-nvidia\nDescription: client-side GPU offloading for NVIDIA Optimus\nHomepage: https://github.com/amonakov/primus\nDescription-md5: 86cd26e1866a08575cea3e262f2dbb68\nSection: utils\nPriority: optional\nFilename: pool/main/p/primus/primus_0~20150328-15_amd64.deb\nSize: 11224\nMD5sum: 7975958e5ae402c6631cd54c1a92e72e\nSHA256: 9d391ef49e91145c974c926c84d2ebaeadfdd07ff4308e0d10ad820ef4ba07c3"
+}

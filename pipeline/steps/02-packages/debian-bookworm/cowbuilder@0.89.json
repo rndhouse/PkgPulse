@@ -1,0 +1,8 @@
+{
+  "package_id": "cowbuilder@0.89",
+  "homepage": null,
+  "maintainer": "Debian pbuilder maintenance team <team+pbuilder@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a6e09737a1f8741bb03d1d93d92ae7d8ffb0e1e331c8f594ea361fb52540387c",
+  "raw_entry": "Package: cowbuilder\nSource: cowdancer\nVersion: 0.89\nInstalled-Size: 83\nMaintainer: Debian pbuilder maintenance team <team+pbuilder@tracker.debian.org>\nArchitecture: amd64\nReplaces: cowdancer (<= 0.49)\nDepends: cowdancer, pbuilder, libc6 (>= 2.14)\nDescription: pbuilder running on cowdancer\nDescription-md5: 3f6a79a018c77ab19e6b7986aaa41b78\nTag: admin::package-management, devel::buildtools, devel::debian,\n devel::packaging, implemented-in::c, interface::commandline,\n role::program, scope::utility, suite::debian, uitoolkit::ncurses,\n works-with::software:package, works-with::software:source\nSection: utils\nPriority: optional\nFilename: pool/main/c/cowdancer/cowbuilder_0.89_amd64.deb\nSize: 32152\nMD5sum: 33375bee54bef8416b4950b390b8a231\nSHA256: a6e09737a1f8741bb03d1d93d92ae7d8ffb0e1e331c8f594ea361fb52540387c"
+}

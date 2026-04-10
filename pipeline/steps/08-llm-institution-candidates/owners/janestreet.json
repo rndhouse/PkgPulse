@@ -1,0 +1,76 @@
+{
+  "requested_owner": "janestreet",
+  "package_count": 37,
+  "canonical_repo_count": 19,
+  "sample_repo_slugs": [
+    "janestreet/base",
+    "janestreet/bin_prot",
+    "janestreet/fieldslib",
+    "janestreet/ocaml-compiler-libs",
+    "janestreet/ocaml-parsexp",
+    "janestreet/ppx_bin_prot",
+    "janestreet/ppx_compare",
+    "janestreet/ppx_custom_printf",
+    "janestreet/ppx_fields_conv",
+    "janestreet/ppx_here",
+    "janestreet/ppx_optcomp",
+    "janestreet/ppx_sexp_conv",
+    "janestreet/ppx_variants_conv",
+    "janestreet/result",
+    "janestreet/sexplib",
+    "janestreet/sexplib0",
+    "janestreet/stdio",
+    "janestreet/typerep",
+    "janestreet/variantslib"
+  ],
+  "sample_package_ids": [
+    "libbase-ocaml-dev@0.15.1-1",
+    "libbase-ocaml@0.15.1-1",
+    "libbin-prot-ocaml-dev@1:0.15.0-1+b1",
+    "libbin-prot-ocaml@1:0.15.0-1+b1",
+    "libfieldslib-ocaml-dev@1:0.15.0-1",
+    "libfieldslib-ocaml@1:0.15.0-1",
+    "libocaml-compiler-libs-ocaml-dev@0.12.4-1+b2",
+    "libparsexp-ocaml-dev@0.15.0-1",
+    "libparsexp-ocaml@0.15.0-1",
+    "libppx-bin-prot-ocaml-dev@0.15.0-1+b1",
+    "libppx-bin-prot-ocaml@0.15.0-1+b1",
+    "libppx-compare-ocaml-dev@0.15.0-1+b1",
+    "libppx-compare-ocaml@0.15.0-1+b1",
+    "libppx-custom-printf-ocaml-dev@0.15.0-1+b1",
+    "libppx-custom-printf-ocaml@0.15.0-1+b1",
+    "libppx-fields-conv-ocaml-dev@0.15.0-1+b1",
+    "libppx-fields-conv-ocaml@0.15.0-1+b1",
+    "libppx-here-ocaml-dev@0.15.0-1+b1",
+    "libppx-here-ocaml@0.15.0-1+b1",
+    "libppx-optcomp-ocaml-dev@1:0.15.0-1+b3"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-prompt.txt",
+  "registry_path": "pipeline/institutions.json",
+  "result_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-result.json",
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "likely_institutional_owner": true,
+      "confidence": "high",
+      "recommended_registry_action": "add_new_institution",
+      "institution_name": "Jane Street",
+      "institution_kind": "corporation",
+      "suggested_institution_slug": "jane-street",
+      "suggested_primary_github_owner": "janestreet",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [
+        "janestreet.com"
+      ],
+      "existing_registry_institution_slug": "",
+      "rationale": "`janestreet` clearly maps to Jane Street, a well-known company with durable corporate identity and broad external reachability."
+    }
+  }
+}

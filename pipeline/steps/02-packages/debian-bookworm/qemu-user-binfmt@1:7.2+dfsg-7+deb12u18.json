@@ -1,0 +1,8 @@
+{
+  "package_id": "qemu-user-binfmt@1:7.2+dfsg-7+deb12u18",
+  "homepage": "http://www.qemu.org/",
+  "maintainer": "Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "341addd3630e29788aa868f77fd83a05981424fc6a0dee4a2f5f98f8c527e4ef",
+  "raw_entry": "Package: qemu-user-binfmt\nSource: qemu\nVersion: 1:7.2+dfsg-7+deb12u18\nInstalled-Size: 101\nMaintainer: Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: qemu-user (= 1:7.2+dfsg-7+deb12u18), systemd | binfmt-support\nConflicts: qemu-user-static\nBreaks: binfmt-support (<< 2.1.7~)\nDescription: QEMU user mode binfmt registration for qemu-user\nMulti-Arch: foreign\nHomepage: http://www.qemu.org/\nDescription-md5: b9d172841422ce933839d1a34cce7b20\nSection: otherosfs\nPriority: optional\nFilename: pool/main/q/qemu/qemu-user-binfmt_7.2+dfsg-7+deb12u18_amd64.deb\nSize: 5352\nMD5sum: ce96d2dddfdb13f657f1e86f9624f569\nSHA256: 341addd3630e29788aa868f77fd83a05981424fc6a0dee4a2f5f98f8c527e4ef"
+}

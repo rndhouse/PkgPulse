@@ -1,0 +1,8 @@
+{
+  "package_id": "monitoring-plugins-standard@2.3.3-5+deb12u2",
+  "homepage": "https://www.monitoring-plugins.org",
+  "maintainer": "Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c813bff4bd622319cbf65d7824fa77d31be068dbb815df27ef7e4fc984ad5218",
+  "raw_entry": "Package: monitoring-plugins-standard\nSource: monitoring-plugins\nVersion: 2.3.3-5+deb12u2\nInstalled-Size: 1028\nMaintainer: Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: nagios-plugins-standard\nDepends: monitoring-plugins-basic, ucf, libc6 (>= 2.34)\nRecommends: bind9-host | host, dnsutils, libnet-snmp-perl, rpcbind, smbclient, snmp, sudo, libcurl4 (>= 7.16.2), libdbi1 (>= 0.8.4), libldap-2.5-0 (>= 2.5.4), libmariadb3 (>= 3.0.0), libpq5, libradcli4 (>= 1.2.11), libssl3 (>= 3.0.0), liburiparser1 (>= 0.6.0)\nSuggests: fping, icinga2, postfix | sendmail-bin | exim4-daemon-heavy | exim4-daemon-light, qstat\nDescription: Plugins for nagios compatible monitoring systems (standard)\nHomepage: https://www.monitoring-plugins.org\nDescription-md5: 4b9521fc857dec46e8aa902c6f4c791d\nTag: admin::monitoring, devel::lang:perl, devel::library, implemented-in::c,\n implemented-in::perl, interface::commandline, role::devel-lib,\n role::plugin, role::program, use::monitor\nSection: net\nPriority: optional\nFilename: pool/main/m/monitoring-plugins/monitoring-plugins-standard_2.3.3-5+deb12u2_amd64.deb\nSize: 171028\nMD5sum: edd463bef94ca76a67dc065760c26428\nSHA256: c813bff4bd622319cbf65d7824fa77d31be068dbb815df27ef7e4fc984ad5218"
+}

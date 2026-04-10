@@ -1,0 +1,8 @@
+{
+  "package_id": "crossgrader@0.0.3+nmu3",
+  "homepage": "https://salsa.debian.org/crossgrading-team/debian-crossgrading",
+  "maintainer": "Kevin Wu <kevin@kevinniuwu.com>",
+  "original_maintainer": null,
+  "sha256": "a70375e4999596c530902187dbe7a1f5906b117329a91fd783b7ae2a03be86e4",
+  "raw_entry": "Package: crossgrader\nSource: debian-crossgrader\nVersion: 0.0.3+nmu3\nInstalled-Size: 90\nMaintainer: Kevin Wu <kevin@kevinniuwu.com>\nArchitecture: all\nDepends: python3-appdirs, python3-apt (>= 1.0.0), python3:any, python3-pkg-resources, dpkg-dev, arch-test, initramfs-tools\nSuggests: qemu-user-static\nDescription: Debian crossgrading tool\nHomepage: https://salsa.debian.org/crossgrading-team/debian-crossgrading\nDescription-md5: 1c25862077eb1adad7c626a1f1a73492\nSection: python\nPriority: optional\nFilename: pool/main/d/debian-crossgrader/crossgrader_0.0.3+nmu3_all.deb\nSize: 18648\nMD5sum: 6605edaec52484c34cf58083feef4bb4\nSHA256: a70375e4999596c530902187dbe7a1f5906b117329a91fd783b7ae2a03be86e4"
+}

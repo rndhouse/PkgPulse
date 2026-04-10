@@ -1,0 +1,8 @@
+{
+  "package_id": "libcrossguid0@0.0+git200150803-6",
+  "homepage": "https://github.com/graeme-hill/crossguid",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e184a94c16fa5f1a67f43109377a686c339de1cf69aea8cfe04d4d04c700e597",
+  "raw_entry": "Package: libcrossguid0\nSource: crossguid\nVersion: 0.0+git200150803-6\nInstalled-Size: 31\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: libcrossguid0v4\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 4.4), libuuid1 (>= 2.16)\nBreaks: libcrossguid0v4\nDescription: C++ UUID library\nMulti-Arch: same\nHomepage: https://github.com/graeme-hill/crossguid\nDescription-md5: 57bb8e629f1cf362c16ad5fc74a86a25\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/crossguid/libcrossguid0_0.0+git200150803-6_amd64.deb\nSize: 7144\nMD5sum: 46cd086dd72f1c6ee97e0e6a725775a0\nSHA256: e184a94c16fa5f1a67f43109377a686c339de1cf69aea8cfe04d4d04c700e597"
+}

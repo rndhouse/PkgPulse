@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-gi@3.42.0-3build1",
+  "homepage": "https://wiki.gnome.org/Projects/PyGObject",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "sha256": "055b9f96c536c8e1b460a331f17b3709b95f7679a2f4dd4dcf3d9a8adea0c87a",
+  "raw_entry": "Package: python3-gi\nArchitecture: amd64\nVersion: 3.42.0-3build1\nMulti-Arch: allowed\nPriority: important\nSection: python\nSource: pygobject\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 746\nDepends: gir1.2-glib-2.0 (>= 1.48.0), python3 (<< 3.11), python3 (>= 3.10~), python3:any, libc6 (>= 2.14), libffi8 (>= 3.4), libgirepository-1.0-1 (>= 1.62.0-4~), libgirepository-1.0-1-with-libffi8 (>= 1.62.0-4~), libglib2.0-0 (>= 2.56.0)\nFilename: pool/main/p/pygobject/python3-gi_3.42.0-3build1_amd64.deb\nSize: 228626\nMD5sum: 16cc6870a8103731f392ff09839b7057\nSHA1: 07a402532f02600e96a70870a53a26c4dde9ad84\nSHA256: 055b9f96c536c8e1b460a331f17b3709b95f7679a2f4dd4dcf3d9a8adea0c87a\nSHA512: ed076315e0148cf19d140fad584a937e87afc49fbc4390f5abb50c62df811a68dcbc0ecebe2b2fef26913ddbe9e0bdef418ddea011286336eabfaa5acd07c4b8\nHomepage: https://wiki.gnome.org/Projects/PyGObject\nDescription: Python 3 bindings for gobject-introspection libraries\nTask: minimal, server-minimal\nDescription-md5: f0850471c776a975236399e3050363aa"
+}

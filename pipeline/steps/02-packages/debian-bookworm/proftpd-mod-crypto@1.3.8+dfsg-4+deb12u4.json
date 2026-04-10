@@ -1,0 +1,8 @@
+{
+  "package_id": "proftpd-mod-crypto@1.3.8+dfsg-4+deb12u4",
+  "homepage": "http://www.proftpd.org/",
+  "maintainer": "ProFTPD Maintainance Team <pkg-proftpd-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "55ce792c1d3d7243736972bb7765528da8ca17e4b30b25c4f2318386fdd12924",
+  "raw_entry": "Package: proftpd-mod-crypto\nSource: proftpd-dfsg\nVersion: 1.3.8+dfsg-4+deb12u4\nInstalled-Size: 1450\nMaintainer: ProFTPD Maintainance Team <pkg-proftpd-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: proftpd-basic (<= 1.3.7a+dfsg-3~), proftpd-core (<= 1.3.7a+dfsg-3~)\nDepends: proftpd-core (= 1.3.8+dfsg-4+deb12u4), libc6 (>= 2.34), libpam0g (>= 0.99.7.1), libsodium23 (>= 1.0.10), libssl3 (>= 3.0.0), zlib1g (>= 1:1.1.4)\nEnhances: proftpd-core\nBreaks: proftpd-basic (<= 1.3.7a+dfsg-3~), proftpd-core (<= 1.3.7a+dfsg-3~)\nDescription: Versatile, virtual-hosting FTP daemon - TLS/SSL/SFTP modules\nHomepage: http://www.proftpd.org/\nDescription-md5: 041b57a12a4e3424c76a21aed775d37a\nSection: net\nPriority: optional\nFilename: pool/main/p/proftpd-dfsg/proftpd-mod-crypto_1.3.8+dfsg-4+deb12u4_amd64.deb\nSize: 766952\nMD5sum: 56c31bf8f07240022fd11fa1a1ef6ee9\nSHA256: 55ce792c1d3d7243736972bb7765528da8ca17e4b30b25c4f2318386fdd12924"
+}

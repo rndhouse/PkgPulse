@@ -1,0 +1,8 @@
+{
+  "package_id": "libsasl2-modules-gssapi-heimdal@2.1.28+dfsg-10",
+  "homepage": "https://www.cyrusimap.org/sasl/",
+  "maintainer": "Debian Cyrus Team <team+cyrus@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "be82999ee5fb533d0afd5b9bda6e360cf800a582b76f00a1e2a8705389dc8b01",
+  "raw_entry": "Package: libsasl2-modules-gssapi-heimdal\nSource: cyrus-sasl2\nVersion: 2.1.28+dfsg-10\nInstalled-Size: 127\nMaintainer: Debian Cyrus Team <team+cyrus@tracker.debian.org>\nArchitecture: amd64\nDepends: libsasl2-modules (= 2.1.28+dfsg-10), libc6 (>= 2.14), libgssapi3-heimdal (>= 1.5~pre2+git20110720)\nConflicts: libsasl2-modules-gssapi-mit\nDescription: Pluggable Authentication Modules for SASL (GSSAPI)\nMulti-Arch: same\nHomepage: https://www.cyrusimap.org/sasl/\nDescription-md5: 0897adbbfbdac08aea71f426460e48d0\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/cyrus-sasl2/libsasl2-modules-gssapi-heimdal_2.1.28+dfsg-10_amd64.deb\nSize: 32804\nMD5sum: 1df1a6be5949d5b6a6b49189705fc010\nSHA256: be82999ee5fb533d0afd5b9bda6e360cf800a582b76f00a1e2a8705389dc8b01"
+}

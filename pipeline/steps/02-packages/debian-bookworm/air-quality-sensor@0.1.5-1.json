@@ -1,0 +1,8 @@
+{
+  "package_id": "air-quality-sensor@0.1.5-1",
+  "homepage": "https://salsa.debian.org/tinker-team/air-quality-sensor-debian/",
+  "maintainer": "Benedikt Wildenhain <esperanto@benedikt-wildenhain.de>",
+  "original_maintainer": null,
+  "sha256": "9fa85bca31e43886628aa02c09151b85d3e4bea9fa93144e3fa23cafb3eed2c4",
+  "raw_entry": "Package: air-quality-sensor\nVersion: 0.1.5-1\nInstalled-Size: 39\nMaintainer: Benedikt Wildenhain <esperanto@benedikt-wildenhain.de>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libusb-1.0-0 (>= 2:1.0.12), adduser\nDescription: user space driver for AppliedSensor's Indoor Air Monitor\nHomepage: https://salsa.debian.org/tinker-team/air-quality-sensor-debian/\nDescription-md5: 1cddabeb7471e827f436239ab36425d3\nTag: hardware::input, implemented-in::c, role::program, use::driver\nSection: utils\nPriority: optional\nFilename: pool/main/a/air-quality-sensor/air-quality-sensor_0.1.5-1_amd64.deb\nSize: 9248\nMD5sum: 871dceeff9f19f33995c0543fac497dc\nSHA256: 9fa85bca31e43886628aa02c09151b85d3e4bea9fa93144e3fa23cafb3eed2c4"
+}

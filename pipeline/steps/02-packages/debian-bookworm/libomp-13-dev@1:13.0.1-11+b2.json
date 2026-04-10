@@ -1,0 +1,8 @@
+{
+  "package_id": "libomp-13-dev@1:13.0.1-11+b2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3a8506f801c2f686a6d343c52b86b30d3bd3aadfd6b54faa5d7f243ceacfab28",
+  "raw_entry": "Package: libomp-13-dev\nSource: llvm-toolchain-13 (1:13.0.1-11)\nVersion: 1:13.0.1-11+b2\nInstalled-Size: 2206\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libomp-x.y-dev, llvm-13 (<< 1:13.0.0-4)\nProvides: libomp-x.y-dev\nDepends: libomp5-13 (= 1:13.0.1-11+b2), libc6 (>= 2.36), libelf1 (>= 0.144), libffi8 (>= 3.4), libgcc-s1 (>= 3.3), libllvm13, libstdc++6 (>= 11), libtinfo6 (>= 6), libz3-4 (>= 4.8.12), zlib1g (>= 1:1.1.4)\nSuggests: libomp-13-doc\nConflicts: libomp-x.y-dev\nBreaks: libiomp-dev (<< 3.7-1), libomp-dev (<< 44), llvm-13 (<< 1:13.0.0-4)\nDescription: LLVM OpenMP runtime - dev package\nHomepage: https://www.llvm.org/\nDescription-md5: 6f692a0e089a2d4587b533b4f246db62\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-13/libomp-13-dev_13.0.1-11+b2_amd64.deb\nSize: 521972\nMD5sum: 3163599e46f9cc3db79dfa7ef3681f0e\nSHA256: 3a8506f801c2f686a6d343c52b86b30d3bd3aadfd6b54faa5d7f243ceacfab28"
+}

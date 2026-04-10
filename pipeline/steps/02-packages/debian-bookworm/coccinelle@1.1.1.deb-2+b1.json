@@ -1,0 +1,8 @@
+{
+  "package_id": "coccinelle@1.1.1.deb-2+b1",
+  "homepage": "http://coccinelle.lip6.fr",
+  "maintainer": "Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c9297591c8afc199656e4afe75e90630636c5093f39fad337b1f593a66479085",
+  "raw_entry": "Package: coccinelle\nSource: coccinelle (1.1.1.deb-2)\nVersion: 1.1.1.deb-2+b1\nInstalled-Size: 35859\nMaintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>\nArchitecture: amd64\nDepends: libparmap-ocaml, ocaml-findlib, libstdcompat-ocaml-cpzz8, ocaml-base-4.13.1, python3:any, libc6 (>= 2.35), libpcre3\nPre-Depends: dpkg (>= 1.17.14)\nSuggests: coccinelle-doc, vim-addon-manager\nDescription: semantic patching tool for C\nHomepage: http://coccinelle.lip6.fr\nDescription-md5: 64e192b3251cf8bef4b5ea3eda0c0879\nTag: devel::lang:c, devel::library, implemented-in::c, role::devel-lib,\n role::program, uitoolkit::ncurses\nSection: devel\nPriority: optional\nFilename: pool/main/c/coccinelle/coccinelle_1.1.1.deb-2+b1_amd64.deb\nSize: 6855532\nMD5sum: 3d0d2b708ac89a3f6fe0b5d63e3b12fb\nSHA256: c9297591c8afc199656e4afe75e90630636c5093f39fad337b1f593a66479085"
+}

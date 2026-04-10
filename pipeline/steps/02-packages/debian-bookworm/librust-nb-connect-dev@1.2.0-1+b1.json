@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-nb-connect-dev@1.2.0-1+b1",
+  "homepage": "https://github.com/smol-rs/nb-connect",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "e3ab8face32feff8fa0c40049b69dde62a4fb9e9d4a1922797408be43cd77fac",
+  "raw_entry": "Package: librust-nb-connect-dev\nSource: rust-nb-connect (1.2.0-1)\nVersion: 1.2.0-1+b1\nInstalled-Size: 46\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-nb-connect+default-dev (= 1.2.0-1+b1), librust-nb-connect-1+default-dev (= 1.2.0-1+b1), librust-nb-connect-1-dev (= 1.2.0-1+b1), librust-nb-connect-1.2+default-dev (= 1.2.0-1+b1), librust-nb-connect-1.2-dev (= 1.2.0-1+b1), librust-nb-connect-1.2.0+default-dev (= 1.2.0-1+b1), librust-nb-connect-1.2.0-dev (= 1.2.0-1+b1)\nDepends: librust-libc-0.2+default-dev (>= 0.2.77-~~), librust-socket2-0.4+all-dev, librust-socket2-0.4+default-dev\nDescription: Non-blocking TCP or Unix connect - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/smol-rs/nb-connect\nDescription-md5: 6751373c6b73cf0796f3f48c94cd07c9\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-nb-connect/librust-nb-connect-dev_1.2.0-1+b1_amd64.deb\nSize: 10344\nMD5sum: 6c9240cd3ba61e38052f6b982502739d\nSHA256: e3ab8face32feff8fa0c40049b69dde62a4fb9e9d4a1922797408be43cd77fac"
+}

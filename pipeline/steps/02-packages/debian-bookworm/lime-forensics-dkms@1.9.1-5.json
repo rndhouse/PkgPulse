@@ -1,0 +1,8 @@
+{
+  "package_id": "lime-forensics-dkms@1.9.1-5",
+  "homepage": "https://github.com/504ensicsLabs/LiME",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3a073a14a82548ca593f861216d180747cff73cf2aebbd47057edfa609dbed29",
+  "raw_entry": "Package: lime-forensics-dkms\nSource: lime-forensics\nVersion: 1.9.1-5\nInstalled-Size: 53\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: all\nProvides: lime-forensics\nDepends: dkms (>= 2.1.0.0)\nRecommends: linux-headers-amd64 | linux-headers-686-pae | linux-headers-686 | linux-headers-arm64 | linux-headers-armmp | linux-headers-loongson-3 | linux-headers-marvell | linux-headers-octeon | linux-headers-powerpc64le | linux-headers-s390x | linux-headers\nDescription: kernel module to memory dump (DKMS)\nHomepage: https://github.com/504ensicsLabs/LiME\nDescription-md5: cb370b8d5216a7ee6a5025cd0a804f1f\nSection: kernel\nPriority: optional\nFilename: pool/main/l/lime-forensics/lime-forensics-dkms_1.9.1-5_all.deb\nSize: 15068\nMD5sum: 0bc1ebf3f8e65a393e5e54d753b23002\nSHA256: 3a073a14a82548ca593f861216d180747cff73cf2aebbd47057edfa609dbed29"
+}

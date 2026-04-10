@@ -1,0 +1,8 @@
+{
+  "package_id": "libvirtodbc0@7.2.5.1+dfsg1-0.3",
+  "homepage": "http://vos.openlinksw.com/owiki/wiki/VOS/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a3c7df1ee29cb3678f213c457e1401791c39110e49519c930d511521b5677583",
+  "raw_entry": "Package: libvirtodbc0\nSource: virtuoso-opensource\nVersion: 7.2.5.1+dfsg1-0.3\nInstalled-Size: 2144\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: odbcinst, virtuoso-opensource-7-common (= 7.2.5.1+dfsg1-0.3), debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34), libssl3 (>= 3.0.0)\nBreaks: libsoprano4 (<< 2.9.4+dfsg-1)\nDescription: high-performance database - ODBC libraries\nHomepage: http://vos.openlinksw.com/owiki/wiki/VOS/\nDescription-md5: c2d290dc0583240b820f00e5be7c1182\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/v/virtuoso-opensource/libvirtodbc0_7.2.5.1+dfsg1-0.3_amd64.deb\nSize: 348772\nMD5sum: ff2240c2a32708e4b448dee3d5cd1144\nSHA256: a3c7df1ee29cb3678f213c457e1401791c39110e49519c930d511521b5677583"
+}

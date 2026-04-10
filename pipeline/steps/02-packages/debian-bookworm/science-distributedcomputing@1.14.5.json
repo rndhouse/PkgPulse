@@ -1,0 +1,8 @@
+{
+  "package_id": "science-distributedcomputing@1.14.5",
+  "homepage": "https://wiki.debian.org/DebianScience/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ee9a214c81512603c07729bb260cf70cf3bb38943761295f0989ebe0e1753a7e",
+  "raw_entry": "Package: science-distributedcomputing\nSource: debian-science\nVersion: 1.14.5\nInstalled-Size: 31\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: science-config (= 1.14.5), science-tasks (= 1.14.5)\nRecommends: environment-modules, gridengine-client, gridengine-exec, gridengine-master, gridengine-qmon, ipython3, mpich, nordugrid-arc-client, openmpi-bin\nSuggests: coop-computing-tools, dmtcp, globus-core, hpcc, htcondor, mpich2python, octave-mpi, openmpipython, psom, python3-mpi4py, python3-scoop\nDescription: Debian Science Distributed Computing packages\nHomepage: https://wiki.debian.org/DebianScience/\nDescription-md5: 727df4bf2091a0832d0620bd7d5354e2\nTag: role::metapackage, suite::debian\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-science/science-distributedcomputing_1.14.5_all.deb\nSize: 10360\nMD5sum: 4fd33f49497d34d46935740312f72459\nSHA256: ee9a214c81512603c07729bb260cf70cf3bb38943761295f0989ebe0e1753a7e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "anthy@1:0.4-2",
+  "homepage": "https://wiki.debian.org/Teams/DebianAnthy",
+  "maintainer": "Debian Input Method Team <debian-input-method@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2436217486d848be1a52ea09a3b135d599cf99827d4180c70f483bcc81ded2d1",
+  "raw_entry": "Package: anthy\nVersion: 1:0.4-2\nInstalled-Size: 73\nMaintainer: Debian Input Method Team <debian-input-method@lists.debian.org>\nArchitecture: amd64\nDepends: anthy-common, libanthy1 (= 1:0.4-2), libanthyinput0, libc6 (>= 2.15)\nConflicts: anthy-common (<< 1:0.3-1)\nDescription: Japanese kana-kanji conversion - utilities\nHomepage: https://wiki.debian.org/Teams/DebianAnthy\nDescription-md5: 8a00e2c5c0777845b93c9209e9103f5d\nTag: accessibility::input, culture::japanese, implemented-in::c,\n interface::commandline, role::program, scope::utility,\n works-with::dictionary\nSection: utils\nPriority: optional\nFilename: pool/main/a/anthy/anthy_0.4-2_amd64.deb\nSize: 26056\nMD5sum: 4b926da697e18bcc863ac67d14609642\nSHA256: 2436217486d848be1a52ea09a3b135d599cf99827d4180c70f483bcc81ded2d1"
+}

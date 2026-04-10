@@ -1,0 +1,8 @@
+{
+  "package_id": "libsdformat-dev@12.3.0+ds-2",
+  "homepage": "http://sdformat.org",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4e69b8461ee08aca2582b3ea53ab205d4b893dba69cdb83e6e48776375dffea2",
+  "raw_entry": "Package: libsdformat-dev\nSource: sdformat\nVersion: 12.3.0+ds-2\nInstalled-Size: 529\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libsdformat4-dev, libsdformat6-dev (<< 9.2.0+dfsg-1~)\nDepends: libignition-math-dev (>= 6), libignition-utils-dev, libsdformat12-12 (= 12.3.0+ds-2)\nBreaks: libsdformat4-dev, libsdformat6-dev (<< 9.2.0+dfsg-1~)\nDescription: Simulation Description Format (SDF) parser - Development files\nHomepage: http://sdformat.org\nDescription-md5: 5d1113a60a9de5c2c1cf0d56226db43a\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/sdformat/libsdformat-dev_12.3.0+ds-2_amd64.deb\nSize: 80548\nMD5sum: 7a07f0e4db2e36e3e6b1eb6b24f89a3c\nSHA256: 4e69b8461ee08aca2582b3ea53ab205d4b893dba69cdb83e6e48776375dffea2"
+}

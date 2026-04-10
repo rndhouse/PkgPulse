@@ -1,0 +1,8 @@
+{
+  "package_id": "falcosecurity-scap-dkms@0.1.1dev+git20220316.e5c53d64-5.1",
+  "homepage": "https://github.com/falcosecurity/libs",
+  "maintainer": "Dima Kogan <dkogan@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d405afc4399f279afc2397bb709d899cc72b61a03eeb543ba73c780b9f34fac5",
+  "raw_entry": "Package: falcosecurity-scap-dkms\nSource: falcosecurity-libs\nVersion: 0.1.1dev+git20220316.e5c53d64-5.1\nInstalled-Size: 738\nMaintainer: Dima Kogan <dkogan@debian.org>\nArchitecture: all\nDepends: dkms (>= 2.1.0.0)\nRecommends: sysdig\nDescription: Kernel driver for Falco and Sysdig\nHomepage: https://github.com/falcosecurity/libs\nDescription-md5: 4391cbbc2e28aa65be6eb319d063e0eb\nSection: kernel\nPriority: optional\nFilename: pool/main/f/falcosecurity-libs/falcosecurity-scap-dkms_0.1.1dev+git20220316.e5c53d64-5.1_all.deb\nSize: 102160\nMD5sum: 03d2562e89ebeef374abc5d970da333e\nSHA256: d405afc4399f279afc2397bb709d899cc72b61a03eeb543ba73c780b9f34fac5"
+}

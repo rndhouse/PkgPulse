@@ -1,0 +1,8 @@
+{
+  "package_id": "gwyddion@2.62-1",
+  "homepage": "http://gwyddion.net/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "06a9e436524dc37ed9a898bc0d9d3d6bdfefbf2e714bfc6fa0749a23a4e2488e",
+  "raw_entry": "Package: gwyddion\nVersion: 2.62-1\nInstalled-Size: 4791\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: gwyddion-common (<< 2.55)\nDepends: libc6 (>= 2.35), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.30.0), libgomp1 (>= 4.9), libgtk2.0-0 (>= 2.24.0), libgtkglext1, libgwyddion2-0 (>= 2.62), libminizip1 (>= 1.1), libpng16-16 (>= 1.6.2-1), libx11-6, libxml2 (>= 2.7.4), libxmu6 (>= 2:1.1.3), zlib1g (>= 1:1.1.4), gwyddion-common (= 2.62-1)\nBreaks: gwyddion-common (<< 2.55)\nDescription: Scanning Probe Microscopy visualization and analysis tool\nHomepage: http://gwyddion.net/\nDescription-md5: 9b76d20e9f53c7546ac0d0807f0e18ce\nTag: field::medicine, field::physics, implemented-in::c,\n interface::graphical, interface::x11, role::program,\n science::visualisation, scope::application, uitoolkit::gtk,\n use::analysing, use::viewing, works-with::image,\n works-with::image:raster, x11::application\nSection: science\nPriority: optional\nFilename: pool/main/g/gwyddion/gwyddion_2.62-1_amd64.deb\nSize: 1624548\nMD5sum: faa5d9701482edbcd7800494954103d2\nSHA256: 06a9e436524dc37ed9a898bc0d9d3d6bdfefbf2e714bfc6fa0749a23a4e2488e"
+}

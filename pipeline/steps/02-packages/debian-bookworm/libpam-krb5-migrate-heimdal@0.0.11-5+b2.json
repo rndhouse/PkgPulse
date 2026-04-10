@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-krb5-migrate-heimdal@0.0.11-5+b2",
+  "homepage": "https://jelmer.uk/code/pam-krb5-migrate/",
+  "maintainer": "Dominik George <nik@naturalnet.de>",
+  "original_maintainer": null,
+  "sha256": "34cd66761304e5f26aea15e5c880dea69ce91295d99b400912ce0097115570f2",
+  "raw_entry": "Package: libpam-krb5-migrate-heimdal\nSource: pam-krb5-migrate (0.0.11-5)\nVersion: 0.0.11-5+b2\nInstalled-Size: 50\nMaintainer: Dominik George <nik@naturalnet.de>\nArchitecture: amd64\nDepends: libpam-runtime (>= 1.0.1-6), libc6 (>= 2.14), libcom-err2 (>= 1.43.9), libkadm5clnt7-heimdal (>= 1.6~rc2), libkrb5-26-heimdal (>= 1.4.0+git20110226), libpam0g (>= 0.99.7.1)\nDescription: PAM module for migrating to Heimdal Kerberos\nHomepage: https://jelmer.uk/code/pam-krb5-migrate/\nDescription-md5: 9256099dd92fae358f86ed6494d06571\nTag: admin::login, implemented-in::c, protocol::kerberos, role::plugin,\n role::program, use::converting\nSection: admin\nPriority: optional\nFilename: pool/main/p/pam-krb5-migrate/libpam-krb5-migrate-heimdal_0.0.11-5+b2_amd64.deb\nSize: 12152\nMD5sum: 144de76ffe17a47285eb215a38042f05\nSHA256: 34cd66761304e5f26aea15e5c880dea69ce91295d99b400912ce0097115570f2"
+}

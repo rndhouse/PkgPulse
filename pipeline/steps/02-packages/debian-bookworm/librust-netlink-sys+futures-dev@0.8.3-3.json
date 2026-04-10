@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-netlink-sys+futures-dev@0.8.3-3",
+  "homepage": "https://github.com/little-dude/netlink",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "fb5ec8747ead382b5a363c2fda8d994a67f12af939f09ff1b16b16eaefd1ff6f",
+  "raw_entry": "Package: librust-netlink-sys+futures-dev\nSource: rust-netlink-sys\nVersion: 0.8.3-3\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-netlink-sys-0+futures-dev (= 0.8.3-3), librust-netlink-sys-0.8+futures-dev (= 0.8.3-3), librust-netlink-sys-0.8.3+futures-dev (= 0.8.3-3)\nDepends: librust-netlink-sys-dev (= 0.8.3-3), librust-futures-0.3+default-dev (>= 0.3.1-~~)\nDescription: Netlink sockets, with optional integration with tokio - feature \"futures\"\nMulti-Arch: same\nHomepage: https://github.com/little-dude/netlink\nDescription-md5: 2f9a27aaa529b1f7563e265a9e9e05fe\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-netlink-sys/librust-netlink-sys+futures-dev_0.8.3-3_amd64.deb\nSize: 1228\nMD5sum: 4a67ef144b0237a69ca8e8800dc5acc5\nSHA256: fb5ec8747ead382b5a363c2fda8d994a67f12af939f09ff1b16b16eaefd1ff6f"
+}

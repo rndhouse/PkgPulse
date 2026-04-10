@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-ethdev22@21.11-1build1",
+  "homepage": "https://dpdk.org/doc/api/rte__ethdev_8h.html",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "sha256": "898f6e332fa5fa07d97291cb8ffe9799d7d4c27e6cff976c94df949452d009e7",
+  "raw_entry": "Package: librte-ethdev22\nArchitecture: amd64\nVersion: 21.11-1build1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: dpdk\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 246\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal22 (>= 21.11), librte-kvargs22 (>= 21.11), librte-mbuf22 (>= 21.11), librte-mempool22 (>= 18.05), librte-meter22 (>= 21.11), librte-net22 (>= 21.11), librte-ring22 (>= 21.11), librte-telemetry22 (>= 21.11)\nConflicts: libdpdk0\nFilename: pool/main/d/dpdk/librte-ethdev22_21.11-1build1_amd64.deb\nSize: 67410\nMD5sum: b529b054275e4d96575402e46ad572e3\nSHA1: 79f81fd07bbe55cc0982eb02d77360d419f2b811\nSHA256: 898f6e332fa5fa07d97291cb8ffe9799d7d4c27e6cff976c94df949452d009e7\nSHA512: f4ab14994d71fd75dfa9be23b3d77f72cd01d5d680c61bcf7d14ba46fd270a63ca6cc02eb30ff3a9c4ab2002c2ee1553d61a0827bf9108c6e721965646f0c71a\nHomepage: https://dpdk.org/doc/api/rte__ethdev_8h.html\nDescription: Data Plane Development Kit (libethdev runtime library)\nDescription-md5: 080e41f540a61af23fe57117baf08264"
+}

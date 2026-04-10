@@ -1,0 +1,8 @@
+{
+  "package_id": "libglu1-mesa@9.0.2-1",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "sha256": "13c5572cf73951cda094392f5a6cbde904b9e71106ebe261198fb7e8ceaff495",
+  "raw_entry": "Package: libglu1-mesa\nArchitecture: amd64\nVersion: 9.0.2-1\nMulti-Arch: same\nPriority: extra\nSection: libs\nSource: libglu\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 358\nProvides: libglu1\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libopengl0, libstdc++6 (>= 5)\nConflicts: libglu1, mesag3 (<< 5.0.0-1), xlibmesa3\nReplaces: libglu1\nFilename: pool/main/libg/libglu/libglu1-mesa_9.0.2-1_amd64.deb\nSize: 144982\nMD5sum: a2124a00e69c84f270f236cf4a189c78\nSHA1: 2e7bcd1dffab4920b60d2f1dfa922b6081cadc30\nSHA256: 13c5572cf73951cda094392f5a6cbde904b9e71106ebe261198fb7e8ceaff495\nSHA512: a196c993a8720168f847e5fa0d5a4d08b641066354571bf1132394a8ca258c72b2f6297c83ca9d5abd2200d2b6616acc131867d2769ccedd948c47b9c85ffdcf\nDescription: Mesa OpenGL utility library (GLU)\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-desktop-raspi, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 2479dddf6e2110db8dadaf1c564ba1d9"
+}

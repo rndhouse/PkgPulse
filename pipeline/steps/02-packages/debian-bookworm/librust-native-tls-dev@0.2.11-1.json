@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-native-tls-dev@0.2.11-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "a37266a86b30222767d9100c81869e680348f30fc9380992f609c965f6870eef",
+  "raw_entry": "Package: librust-native-tls-dev\nSource: rust-native-tls\nVersion: 0.2.11-1\nInstalled-Size: 229\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-native-tls+alpn-dev (= 0.2.11-1), librust-native-tls+default-dev (= 0.2.11-1), librust-native-tls-0+alpn-dev (= 0.2.11-1), librust-native-tls-0+default-dev (= 0.2.11-1), librust-native-tls-0-dev (= 0.2.11-1), librust-native-tls-0.2+alpn-dev (= 0.2.11-1), librust-native-tls-0.2+default-dev (= 0.2.11-1), librust-native-tls-0.2-dev (= 0.2.11-1), librust-native-tls-0.2.11+alpn-dev (= 0.2.11-1), librust-native-tls-0.2.11+default-dev (= 0.2.11-1), librust-native-tls-0.2.11-dev (= 0.2.11-1)\nDepends: librust-lazy-static-1+default-dev (>= 1.4.0-~~), librust-libc-0.2+default-dev, librust-log-0.4+default-dev (>= 0.4.5-~~), librust-openssl-0.10+default-dev (>= 0.10.29-~~), librust-openssl-probe-0.1+default-dev, librust-openssl-sys-0.9+default-dev (>= 0.9.55-~~), librust-schannel-0.1+default-dev (>= 0.1.17-~~), librust-tempfile-3+default-dev (>= 3.1.0-~~)\nDescription: Wrapper over a platform's native TLS implementation - Rust source code\nMulti-Arch: same\nDescription-md5: 115594bfe707a2e4c0f365600fd6b67a\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-native-tls/librust-native-tls-dev_0.2.11-1_amd64.deb\nSize: 42408\nMD5sum: c2d4ef839d18d914906a7fdf76506d9c\nSHA256: a37266a86b30222767d9100c81869e680348f30fc9380992f609c965f6870eef"
+}

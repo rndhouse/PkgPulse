@@ -1,0 +1,8 @@
+{
+  "package_id": "libgoogle-perftools-dev@2.10-1",
+  "homepage": "https://github.com/gperftools/gperftools",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "60dfea4f19e48ca36cd4feb24a58f78906fa2900c839b86b8489cceec5dab79a",
+  "raw_entry": "Package: libgoogle-perftools-dev\nSource: google-perftools\nVersion: 2.10-1\nInstalled-Size: 3574\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nDepends: libgoogle-perftools4 (= 2.10-1), libtcmalloc-minimal4 (= 2.10-1), libunwind-dev\nDescription: libraries for CPU and heap analysis, plus an efficient thread-caching malloc\nMulti-Arch: same\nHomepage: https://github.com/gperftools/gperftools\nDescription-md5: dbfe1cce18ce426a0a1a69ed420f918e\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/google-perftools/libgoogle-perftools-dev_2.10-1_amd64.deb\nSize: 459564\nMD5sum: 36d5b49d57512ae377b1134660be52d7\nSHA256: 60dfea4f19e48ca36cd4feb24a58f78906fa2900c839b86b8489cceec5dab79a"
+}

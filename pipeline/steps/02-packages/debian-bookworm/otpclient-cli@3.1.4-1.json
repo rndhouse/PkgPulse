@@ -1,0 +1,8 @@
+{
+  "package_id": "otpclient-cli@3.1.4-1",
+  "homepage": "https://github.com/paolostivanin/OTPClient",
+  "maintainer": "Francisco Vilmar Cardoso Ruviaro <vilmar@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f18ba3bf331cff455065d0081a861096da0df7566e1851be4afca97ff92013f2",
+  "raw_entry": "Package: otpclient-cli\nSource: otpclient\nVersion: 3.1.4-1\nInstalled-Size: 121\nMaintainer: Francisco Vilmar Cardoso Ruviaro <vilmar@debian.org>\nArchitecture: amd64\nDepends: libbaseencode1 (>= 1.0.9), libc6 (>= 2.34), libcotp12 (>= 1.2.2), libgcrypt20 (>= 1.10.0), libglib2.0-0 (>= 2.67.3+git20210214), libgtk-3-0 (>= 3.19.12), libjansson4 (>= 2.14), libprotobuf-c1 (>= 1.0.1), libsecret-1-0 (>= 0.7), libuuid1 (>= 2.16)\nRecommends: otpclient (= 3.1.4-1)\nDescription: command-line for OTPClient\nHomepage: https://github.com/paolostivanin/OTPClient\nDescription-md5: 180a41d39dc7ecf379db2ec636aa879d\nTag: uitoolkit::gtk\nSection: utils\nPriority: optional\nFilename: pool/main/o/otpclient/otpclient-cli_3.1.4-1_amd64.deb\nSize: 37572\nMD5sum: f1243971f5abd9b1ba60540d0abfacf1\nSHA256: f18ba3bf331cff455065d0081a861096da0df7566e1851be4afca97ff92013f2"
+}

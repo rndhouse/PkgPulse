@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-hypothesis@6.67.1-1",
+  "homepage": "https://github.com/HypothesisWorks/hypothesis",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c9993e083b6f67741dcc41913641c0594fefe721a291a201d6c2dc24ed9e4cdb",
+  "raw_entry": "Package: python3-hypothesis\nSource: python-hypothesis\nVersion: 6.67.1-1\nInstalled-Size: 1292\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nDepends: python3-dateutil, python3-attr, python3-exceptiongroup | python3 (>> 3.11), python3-sortedcontainers, python3:any\nRecommends: python3-click\nSuggests: python-hypothesis-doc\nBreaks: python3-h2 (<< 4.1.0~)\nDescription: advanced Quickcheck style testing library for Python 3\nHomepage: https://github.com/HypothesisWorks/hypothesis\nDescription-md5: 466954f1c5c38e1a2d5163868bd81bf8\nSection: python\nPriority: optional\nFilename: pool/main/p/python-hypothesis/python3-hypothesis_6.67.1-1_all.deb\nSize: 270368\nMD5sum: 71a189478fc741ac8d8d14244cdea53c\nSHA256: c9993e083b6f67741dcc41913641c0594fefe721a291a201d6c2dc24ed9e4cdb"
+}

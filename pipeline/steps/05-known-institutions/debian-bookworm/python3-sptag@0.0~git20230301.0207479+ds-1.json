@@ -1,0 +1,29 @@
+{
+  "package_id": "python3-sptag@0.0~git20230301.0207479+ds-1",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/microsoft/SPTAG",
+  "normalized_github_url": "https://github.com/microsoft/SPTAG",
+  "canonical_repo_url": "https://github.com/microsoft/SPTAG",
+  "canonical_repo_slug": "microsoft/SPTAG",
+  "requested_owner": "microsoft",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_institution_registry"
+  ],
+  "known_institution": {
+    "institution_slug": "microsoft",
+    "display_name": "Microsoft",
+    "kind": "corporation",
+    "primary_github_owner": "microsoft",
+    "matched_github_owner": "microsoft",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "dot.net",
+      "microsoft.com"
+    ],
+    "assumptions_applied": [
+      "known_institution_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

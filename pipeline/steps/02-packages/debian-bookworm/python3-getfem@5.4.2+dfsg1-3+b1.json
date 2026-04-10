@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-getfem@5.4.2+dfsg1-3+b1",
+  "homepage": "http://getfem.org/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "acfa38620f889b56f377e6c824e16777d220362871076c790a9c6a6f1813780d",
+  "raw_entry": "Package: python3-getfem\nSource: getfem (5.4.2+dfsg1-3)\nVersion: 5.4.2+dfsg1-3+b1\nInstalled-Size: 4998\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: python3-getfem++ (<< 5.4.1~)\nDepends: libgetfem5 (= 5.4.2+dfsg1-3+b1), python3 (<< 3.12), python3-numpy (>= 1:1.22.0), python3-scipy, python3-numpy-abi9, python3 (>= 3.11~), python3:any, libblas3 | libblas.so.3, libc6 (>= 2.32), libgcc-s1 (>= 3.0), liblapack3 | liblapack.so.3, libmumps-seq-5.5 (>= 5.5.1), libstdc++6 (>= 11)\nBreaks: python3-getfem++ (<< 5.4.1~)\nDescription: Python interface to the GETFEM generic finite element library\nHomepage: http://getfem.org/\nDescription-md5: bb0fbc7c8b7f8895b85705bd1e7b1528\nSection: python\nPriority: optional\nFilename: pool/main/g/getfem/python3-getfem_5.4.2+dfsg1-3+b1_amd64.deb\nSize: 1267344\nMD5sum: 81b1e014f61704116ccb2ffe8bca7bed\nSHA256: acfa38620f889b56f377e6c824e16777d220362871076c790a9c6a6f1813780d"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "uwsgi-plugin-jvm-openjdk-17@2.0.21-5.1",
+  "homepage": "http://projects.unbit.it/uwsgi/",
+  "maintainer": "uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f07bdbde05a067f701bb6a503fc6146a63e2c481ecc006612602fcb8939d4243",
+  "raw_entry": "Package: uwsgi-plugin-jvm-openjdk-17\nSource: uwsgi\nVersion: 2.0.21-5.1\nInstalled-Size: 100\nMaintainer: uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: uwsgi-plugin-jvm-openjdk-11 (<< 2.0.21-1)\nDepends: openjdk-17-jre-headless, uwsgi-core (= 2.0.21-5.1), libc6 (>= 2.34)\nBreaks: uwsgi-plugin-jvm-openjdk-11 (<< 2.0.21-1)\nDescription: Java plugin for uWSGI (OpenJDK 17)\nHomepage: http://projects.unbit.it/uwsgi/\nDescription-md5: 3d774f60fef14b44d50292f0d7adf5dd\nSection: httpd\nPriority: optional\nFilename: pool/main/u/uwsgi/uwsgi-plugin-jvm-openjdk-17_2.0.21-5.1_amd64.deb\nSize: 47240\nMD5sum: d87511e845580795143d3bbaf0799435\nSHA256: f07bdbde05a067f701bb6a503fc6146a63e2c481ecc006612602fcb8939d4243"
+}

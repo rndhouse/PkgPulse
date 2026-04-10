@@ -1,0 +1,8 @@
+{
+  "package_id": "system-config-printer-common@1.5.18-1",
+  "homepage": "https://github.com/OpenPrinting/system-config-printer",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bff12d957bd0c356cb47e23aa06ea2a7c4c48a493a76d8917a23cda75ca07a84",
+  "raw_entry": "Package: system-config-printer-common\nSource: system-config-printer\nVersion: 1.5.18-1\nInstalled-Size: 4963\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: system-config-printer (<< 1.5.7-2~)\nDepends: gir1.2-gdkpixbuf-2.0, gir1.2-glib-2.0, gir1.2-gtk-3.0, gir1.2-notify-0.7, gir1.2-pango-1.0, python3-cairo, python3-cups (>= 1.9.60), python3-cupshelpers (= 1.5.18-1), python3-dbus, python3-gi, python3:any\nRecommends: cups-pk-helper, gir1.2-secret-1, python3-smbc, system-config-printer-udev\nSuggests: gnome-software (>= 3.16.5-2)\nBreaks: system-config-printer (<< 1.5.7-2~)\nDescription: backend and the translation files for system-config-printer\nHomepage: https://github.com/OpenPrinting/system-config-printer\nDescription-md5: f14c19347a1ad86a98ac36f6876c92a5\nSection: gnome\nPriority: optional\nFilename: pool/main/s/system-config-printer/system-config-printer-common_1.5.18-1_all.deb\nSize: 801584\nMD5sum: dcc7786b5ad369bf7e03e2e8c41965a3\nSHA256: bff12d957bd0c356cb47e23aa06ea2a7c4c48a493a76d8917a23cda75ca07a84"
+}

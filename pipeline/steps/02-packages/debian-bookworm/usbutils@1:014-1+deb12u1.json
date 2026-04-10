@@ -1,0 +1,8 @@
+{
+  "package_id": "usbutils@1:014-1+deb12u1",
+  "homepage": "https://github.com/gregkh/usbutils",
+  "maintainer": "Aurelien Jarno <aurel32@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1b60c6922fe5f121ac22b7ae164552746896604614d5822ff5b3c76260feebf9",
+  "raw_entry": "Package: usbutils\nVersion: 1:014-1+deb12u1\nInstalled-Size: 320\nMaintainer: Aurelien Jarno <aurel32@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libudev1 (>= 196), libusb-1.0-0 (>= 2:1.0.22)\nBreaks: hwdata (<< 0.334-1~), isenkram (<< 0.45~), kinfocenter (<< 4:5.14.5-2~), libosinfo-1.0-0 (<< 1.8.0-1~), usbip (<< 2.0+5.10.4-1~)\nDescription: Linux USB utilities\nMulti-Arch: foreign\nHomepage: https://github.com/gregkh/usbutils\nDescription-md5: 928f8c65aee445506dc03a844a66adac\nTag: hardware::usb, implemented-in::c, interface::commandline, role::program,\n scope::utility, use::monitor, use::viewing\nSection: utils\nPriority: optional\nFilename: pool/main/u/usbutils/usbutils_014-1+deb12u1_amd64.deb\nSize: 73488\nMD5sum: 59da4e3bb2be6bf5a89e9360571ef755\nSHA256: 1b60c6922fe5f121ac22b7ae164552746896604614d5822ff5b3c76260feebf9"
+}

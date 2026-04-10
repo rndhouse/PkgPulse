@@ -1,0 +1,8 @@
+{
+  "package_id": "libwayland-egl1@1.20.0-1",
+  "homepage": "https://wayland.freedesktop.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "sha256": "dd193ed94f24928d7a80d7d7f9e758bda2b5c791d21a7d6e0e7bf3e3e5d23f76",
+  "raw_entry": "Package: libwayland-egl1\nArchitecture: amd64\nVersion: 1.20.0-1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: wayland\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 38\nProvides: libwayland-egl1-mesa\nDepends: libc6 (>= 2.2.5)\nBreaks: libwayland-egl1-mesa (<< 18.0.5-0)\nReplaces: libwayland-egl1-mesa (<< 18.0.5-0)\nFilename: pool/main/w/wayland/libwayland-egl1_1.20.0-1_amd64.deb\nSize: 5590\nMD5sum: 131577d2cddfe93c56fd2affa4ff8838\nSHA1: c47a3c727073959691e9c173b7bfb246ecbc4b42\nSHA256: dd193ed94f24928d7a80d7d7f9e758bda2b5c791d21a7d6e0e7bf3e3e5d23f76\nSHA512: f41c846673163afe518982526dfb1e97c545f2450cf20d45d775fd3ccb0dcb86cfdc4521361c049d6b4a364e69147c9f7ebf9e1efbe7519b3f49461d85318e86\nHomepage: https://wayland.freedesktop.org/\nDescription: wayland compositor infrastructure - EGL library\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-desktop-raspi, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 92edd0b217c5e64e02643b5160d26b04"
+}

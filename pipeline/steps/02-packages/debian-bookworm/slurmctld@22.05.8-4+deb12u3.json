@@ -1,0 +1,8 @@
+{
+  "package_id": "slurmctld@22.05.8-4+deb12u3",
+  "homepage": "http://slurm.schedmd.com",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "52322632ea071bcbdbed2f3dd16462760c9444198bc91bba507e6bf97ae8c2b2",
+  "raw_entry": "Package: slurmctld\nSource: slurm-wlm\nVersion: 22.05.8-4+deb12u3\nInstalled-Size: 1322\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), slurm-client (= 22.05.8-4+deb12u3), slurm-wlm-basic-plugins (= 22.05.8-4+deb12u3), ucf, munge\nDescription: Slurm central management daemon\nHomepage: http://slurm.schedmd.com\nDescription-md5: e04abc7871bdeee2cc83ef6ed8923c45\nSection: admin\nPriority: optional\nFilename: pool/main/s/slurm-wlm/slurmctld_22.05.8-4+deb12u3_amd64.deb\nSize: 495516\nMD5sum: 9ec29c338d2dd6b2df7a203340273a89\nSHA256: 52322632ea071bcbdbed2f3dd16462760c9444198bc91bba507e6bf97ae8c2b2"
+}

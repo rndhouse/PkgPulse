@@ -1,0 +1,8 @@
+{
+  "package_id": "libsimgrid3.32@3.32-2+b2",
+  "homepage": "https://simgrid.org/",
+  "maintainer": "Martin Quinson <mquinson@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c2aaaf2a5bd7a3cd5332ec1239b290e801a744181988160c23ef1cb3c628eae4",
+  "raw_entry": "Package: libsimgrid3.32\nSource: simgrid (3.32-2)\nVersion: 3.32-2+b2\nInstalled-Size: 5701\nMaintainer: Martin Quinson <mquinson@debian.org>\nArchitecture: amd64\nReplaces: simgrid (<< 3.11)\nDepends: libboost-context1.74.0 (>= 1.74.0), libboost-stacktrace1.74.0 (>= 1.74.0), libc6 (>= 2.34), libgcc-s1 (>= 4.2), libgfortran5 (>= 8), libns3.37 (>= 3.37), libstdc++6 (>= 12)\nRecommends: lua5.1\nBreaks: simgrid (<< 3.11)\nDescription: Toolkit for scalable simulation of distributed applications\nMulti-Arch: same\nHomepage: https://simgrid.org/\nDescription-md5: f56d5c55629c5218ec3098e55a423076\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/simgrid/libsimgrid3.32_3.32-2+b2_amd64.deb\nSize: 1794984\nMD5sum: 2cf53f824dbb6d2bf0812115d598a146\nSHA256: c2aaaf2a5bd7a3cd5332ec1239b290e801a744181988160c23ef1cb3c628eae4"
+}

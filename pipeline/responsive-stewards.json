@@ -1,0 +1,149 @@
+{
+  "registry_version": 1,
+  "assumptions": [
+    {
+      "id": "known_responsive_steward_owner_not_redirected_to_unknown_owner",
+      "statement": "The offline known-responsive-steward fast path assumes a package homepage that names a known responsive-steward GitHub owner is not redirected to an unknown owner that lacks comparable reachability.",
+      "scope": "offline_known_responsive_steward_fast_path",
+      "risk": "A stale package homepage can enter the fast path if a repository moved from a known responsive steward to an unknown owner."
+    }
+  ],
+  "responsive_stewards": [
+    {
+      "responsive_steward_slug": "adacore",
+      "display_name": "AdaCore",
+      "kind": "corporation",
+      "primary_github_owner": "adacore",
+      "github_owner_aliases": [],
+      "domains": ["adacore.com"]
+    },
+    {
+      "responsive_steward_slug": "apache-software-foundation",
+      "display_name": "Apache Software Foundation",
+      "kind": "foundation",
+      "primary_github_owner": "apache",
+      "github_owner_aliases": [],
+      "domains": ["apache.org"]
+    },
+    {
+      "responsive_steward_slug": "canonical",
+      "display_name": "Canonical",
+      "kind": "corporation",
+      "primary_github_owner": "canonical",
+      "github_owner_aliases": [],
+      "domains": ["canonical.com", "ubuntu.com"]
+    },
+    {
+      "responsive_steward_slug": "cloudflare",
+      "display_name": "Cloudflare",
+      "kind": "corporation",
+      "primary_github_owner": "cloudflare",
+      "github_owner_aliases": [],
+      "domains": ["cloudflare.com"]
+    },
+    {
+      "responsive_steward_slug": "docker",
+      "display_name": "Docker",
+      "kind": "corporation",
+      "primary_github_owner": "docker",
+      "github_owner_aliases": [],
+      "domains": ["docker.com"]
+    },
+    {
+      "responsive_steward_slug": "gitlab",
+      "display_name": "GitLab",
+      "kind": "corporation",
+      "primary_github_owner": "gitlabhq",
+      "github_owner_aliases": [],
+      "domains": ["gitlab.com"]
+    },
+    {
+      "responsive_steward_slug": "google",
+      "display_name": "Google",
+      "kind": "corporation",
+      "primary_github_owner": "google",
+      "github_owner_aliases": [],
+      "domains": ["google.com"]
+    },
+    {
+      "responsive_steward_slug": "grafana-labs",
+      "display_name": "Grafana Labs",
+      "kind": "corporation",
+      "primary_github_owner": "grafana",
+      "github_owner_aliases": [],
+      "domains": ["grafana.com"]
+    },
+    {
+      "responsive_steward_slug": "hashicorp",
+      "display_name": "HashiCorp",
+      "kind": "corporation",
+      "primary_github_owner": "hashicorp",
+      "github_owner_aliases": [],
+      "domains": ["hashicorp.com"]
+    },
+    {
+      "responsive_steward_slug": "intel",
+      "display_name": "Intel",
+      "kind": "corporation",
+      "primary_github_owner": "intel",
+      "github_owner_aliases": ["01org"],
+      "domains": ["intel.com"]
+    },
+    {
+      "responsive_steward_slug": "kubernetes",
+      "display_name": "Kubernetes",
+      "kind": "foundation",
+      "primary_github_owner": "kubernetes",
+      "github_owner_aliases": [],
+      "domains": ["kubernetes.io", "cncf.io"]
+    },
+    {
+      "responsive_steward_slug": "microsoft",
+      "display_name": "Microsoft",
+      "kind": "corporation",
+      "primary_github_owner": "microsoft",
+      "github_owner_aliases": ["dotnet"],
+      "domains": ["microsoft.com", "dot.net"]
+    },
+    {
+      "responsive_steward_slug": "mozilla",
+      "display_name": "Mozilla",
+      "kind": "foundation",
+      "primary_github_owner": "mozilla",
+      "github_owner_aliases": [],
+      "domains": ["mozilla.org"]
+    },
+    {
+      "responsive_steward_slug": "openinfra-foundation",
+      "display_name": "OpenInfra Foundation",
+      "kind": "foundation",
+      "primary_github_owner": "openstack",
+      "github_owner_aliases": [],
+      "domains": ["openinfra.org", "openstack.org"]
+    },
+    {
+      "responsive_steward_slug": "puppet",
+      "display_name": "Puppet",
+      "kind": "corporation",
+      "primary_github_owner": "puppetlabs",
+      "github_owner_aliases": [],
+      "domains": ["puppet.com", "puppetlabs.com"]
+    },
+    {
+      "responsive_steward_slug": "red-hat",
+      "display_name": "Red Hat",
+      "kind": "corporation",
+      "primary_github_owner": "redhat",
+      "github_owner_aliases": [],
+      "domains": ["redhat.com"]
+    },
+    {
+      "responsive_steward_slug": "rust-project",
+      "display_name": "Rust Project",
+      "kind": "foundation",
+      "primary_github_owner": "rust-lang",
+      "github_owner_aliases": [],
+      "domains": ["rust-lang.org", "rustfoundation.org"]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "iptotal@0.3.3-17",
+  "homepage": "http://sourceforge.net/projects/iptotal",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ac7a742465aca4a5e9ab5edfe9112bea95ecc4a2d70b31b745722e56aed09abd",
+  "raw_entry": "Package: iptotal\nVersion: 0.3.3-17\nInstalled-Size: 162\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: rrdtool, tcpdump, libc6 (>= 2.15), libpcap0.8 (>= 0.9.8), lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: apache2 (>= 2.4.6-4~) | httpd\nDescription: monitor for IP traffic, not requiring SNMP\nHomepage: http://sourceforge.net/projects/iptotal\nDescription-md5: 559d7b01763169c2e72b50e0c0c80a7c\nTag: admin::monitoring, devel::lang:perl, devel::library, implemented-in::c,\n implemented-in::perl, implemented-in::shell, interface::daemon,\n interface::web, protocol::ip, role::devel-lib, role::program,\n scope::utility, use::monitor, web::application,\n works-with::network-traffic\nSection: admin\nPriority: optional\nFilename: pool/main/i/iptotal/iptotal_0.3.3-17_amd64.deb\nSize: 58640\nMD5sum: df7098e4c188fdc53b1b77417a94a206\nSHA256: ac7a742465aca4a5e9ab5edfe9112bea95ecc4a2d70b31b745722e56aed09abd"
+}

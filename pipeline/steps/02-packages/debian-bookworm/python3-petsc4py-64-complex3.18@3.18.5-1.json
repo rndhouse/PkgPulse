@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-petsc4py-64-complex3.18@3.18.5-1",
+  "homepage": "https://pypi.python.org/packages/source/p/petsc4py/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3a8a2d12e9b4c75253e3939c5183bc303b933f9d15d766dac3fa95de93707923",
+  "raw_entry": "Package: python3-petsc4py-64-complex3.18\nSource: petsc4py\nVersion: 3.18.5-1\nInstalled-Size: 4053\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: swig, python3 (<< 3.12), python3 (>= 3.11~), python3-numpy (>= 1:1.22.0), python3-numpy-abi9, python3:any, libc6 (>= 2.14), libopenmpi3 (>= 4.1.4), libpetsc64-complex3.18 (>= 3.18.5+dfsg1)\nRecommends: python3-petsc4py (>= 3.12.0-5~), python-petsc4py-doc\nConflicts: python3-petsc4py (<< 3.10), python3-petsc4py-complex (<< 3.12.0-7~)\nDescription: Python 3 bindings for 64-bit PETSc 3.18 libraries (complex numbers)\nHomepage: https://pypi.python.org/packages/source/p/petsc4py/\nDescription-md5: d4298f42d5186439a04ca26c8b0029e8\nSection: python\nPriority: optional\nFilename: pool/main/p/petsc4py/python3-petsc4py-64-complex3.18_3.18.5-1_amd64.deb\nSize: 958464\nMD5sum: dfe8af996faa115465a62dbad87048d7\nSHA256: 3a8a2d12e9b4c75253e3939c5183bc303b933f9d15d766dac3fa95de93707923"
+}

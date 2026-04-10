@@ -1,0 +1,8 @@
+{
+  "package_id": "apache2@2.4.66-1~deb12u1",
+  "homepage": "https://httpd.apache.org/",
+  "maintainer": "Debian Apache Maintainers <debian-apache@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e0a77355500ac1171a48bf963c5bdc07e0127e56754eea2ede65037fec306f8f",
+  "raw_entry": "Package: apache2\nVersion: 2.4.66-1~deb12u1\nInstalled-Size: 580\nMaintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>\nArchitecture: amd64\nProvides: httpd, httpd-cgi\nDepends: apache2-bin (= 2.4.66-1~deb12u1), apache2-data (= 2.4.66-1~deb12u1), apache2-utils (= 2.4.66-1~deb12u1), lsb-base, media-types, perl:any, procps\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: ssl-cert\nSuggests: apache2-doc, apache2-suexec-pristine | apache2-suexec-custom, www-browser\nDescription: Apache HTTP Server\nHomepage: https://httpd.apache.org/\nDescription-md5: d02426bc360345e5acd45367716dc35c\nTag: role::metapackage, suite::apache\nSection: httpd\nPriority: optional\nFilename: pool/main/a/apache2/apache2_2.4.66-1~deb12u1_amd64.deb\nSize: 229464\nMD5sum: 367737dd027c61914365047b7cd97ac9\nSHA256: e0a77355500ac1171a48bf963c5bdc07e0127e56754eea2ede65037fec306f8f"
+}

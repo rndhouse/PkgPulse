@@ -1,0 +1,8 @@
+{
+  "package_id": "darkplaces-server@0~20180908~beta1-5",
+  "homepage": "https://icculus.org/twilight/darkplaces/",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b956adddf5ade24d5ba2d86ba63b8903e4cacd51e3654ae404a213df3427f55e",
+  "raw_entry": "Package: darkplaces-server\nSource: darkplaces\nVersion: 0~20180908~beta1-5\nInstalled-Size: 4000\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: quake-engine-server\nDepends: libc6 (>= 2.34), libcurl3-gnutls (>= 7.16.2), libfreetype6 (>= 2.2.1), libjpeg62-turbo (>= 1.3.1), libode8 (>= 2:0.16.2), libpng16-16 (>= 1.6.2-1), zlib1g (>= 1:1.1.4)\nDescription: Standalone server for Quake-based games\nHomepage: https://icculus.org/twilight/darkplaces/\nDescription-md5: 5b754e266d206f235475cf2666a0bfe6\nTag: game::fps, implemented-in::c, interface::commandline, interface::daemon,\n network::server, role::program, use::gameplaying\nSection: games\nPriority: optional\nFilename: pool/main/d/darkplaces/darkplaces-server_0~20180908~beta1-5_amd64.deb\nSize: 1838056\nMD5sum: 6bd26aabd436cca7c2fcb1925330843c\nSHA256: b956adddf5ade24d5ba2d86ba63b8903e4cacd51e3654ae404a213df3427f55e"
+}

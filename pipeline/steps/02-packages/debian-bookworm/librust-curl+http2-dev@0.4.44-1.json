@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-curl+http2-dev@0.4.44-1",
+  "homepage": "https://github.com/alexcrichton/curl-rust",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "fb16f24195757f90ddac9495579fb9445684849bed148bf284700b137c6aa69a",
+  "raw_entry": "Package: librust-curl+http2-dev\nSource: rust-curl\nVersion: 0.4.44-1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-curl-0+http2-dev (= 0.4.44-1), librust-curl-0.4+http2-dev (= 0.4.44-1), librust-curl-0.4.44+http2-dev (= 0.4.44-1)\nDepends: librust-curl-dev (= 0.4.44-1), librust-curl-sys-0.4+http2-dev (>= 0.4.56-~~)\nDescription: Rust bindings to libcurl for making HTTP requests - feature \"http2\"\nMulti-Arch: same\nHomepage: https://github.com/alexcrichton/curl-rust\nDescription-md5: e38fbc8cddafea0695b50e674f55790d\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-curl/librust-curl+http2-dev_0.4.44-1_amd64.deb\nSize: 1216\nMD5sum: e4dcdba8e2682c39563c56fa8394cd8c\nSHA256: fb16f24195757f90ddac9495579fb9445684849bed148bf284700b137c6aa69a"
+}

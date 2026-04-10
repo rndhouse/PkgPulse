@@ -1,0 +1,8 @@
+{
+  "package_id": "php8.1-sqlite3@8.1.2-1ubuntu2",
+  "homepage": "http://www.php.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian PHP Maintainers <team+pkg-php@tracker.debian.org>",
+  "sha256": "363f226f1f35e5ad54304b8e772e0808dfc6aa702a384c95591edfbc6a7b8f52",
+  "raw_entry": "Package: php8.1-sqlite3\nArchitecture: amd64\nVersion: 8.1.2-1ubuntu2\nPriority: optional\nSection: php\nSource: php8.1\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 136\nProvides: php-pdo-sqlite, php-sqlite3, php8.1-pdo-sqlite\nDepends: php-common (>= 1:81~), ucf, php8.1-common (= 8.1.2-1ubuntu2), libc6 (>= 2.14), libsqlite3-0 (>= 3.14.0)\nFilename: pool/main/p/php8.1/php8.1-sqlite3_8.1.2-1ubuntu2_amd64.deb\nSize: 32340\nMD5sum: aec1b07ba68b4676826ce15488e54789\nSHA1: 411bf406f33064ac4d8ebe51911e917b3ec2c7cc\nSHA256: 363f226f1f35e5ad54304b8e772e0808dfc6aa702a384c95591edfbc6a7b8f52\nSHA512: 95c7b4aa08ab69061a80068c7f8280ee3f686773c7de9edd10623d530c9583daa18f3e5cc7814baab373c751a380021da8c772a02c591efd96d7640dcff79360\nHomepage: http://www.php.net/\nDescription: SQLite3 module for PHP\nDescription-md5: 0f31b34a4e9ca17b4007ed38c7c98f2c"
+}

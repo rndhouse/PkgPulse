@@ -1,0 +1,8 @@
+{
+  "package_id": "dns2tcp@0.5.2-3",
+  "homepage": "http://www.hsc.fr/ressources/outils/dns2tcp/",
+  "maintainer": "Marcio de Souza Oliveira <marciosouza@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2a84d84a710b88eba0996843f15b39669907d2c847c496e9f3f1d31b78d7e134",
+  "raw_entry": "Package: dns2tcp\nVersion: 0.5.2-3\nInstalled-Size: 152\nMaintainer: Marcio de Souza Oliveira <marciosouza@debian.org>\nArchitecture: amd64\nDepends: init-system-helpers (>= 1.58), lsb-base, libc6 (>= 2.15)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: TCP-over-DNS tunnel server and client\nHomepage: http://www.hsc.fr/ressources/outils/dns2tcp/\nDescription-md5: 1c1ef229fc897351617ccb00cb81653e\nTag: network::vpn, protocol::dns, protocol::tcp, role::program,\n works-with::network-traffic\nSection: net\nPriority: optional\nFilename: pool/main/d/dns2tcp/dns2tcp_0.5.2-3_amd64.deb\nSize: 45952\nMD5sum: 23b0e7d279c1858ed885ad393e578ddd\nSHA256: 2a84d84a710b88eba0996843f15b39669907d2c847c496e9f3f1d31b78d7e134"
+}

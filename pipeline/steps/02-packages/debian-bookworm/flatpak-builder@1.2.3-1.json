@@ -1,0 +1,8 @@
+{
+  "package_id": "flatpak-builder@1.2.3-1",
+  "homepage": "https://flatpak.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "54fe4c269e95be7fa0ed46e57d1ff28a00234cb6dd5f6145d69634e283a4ae35",
+  "raw_entry": "Package: flatpak-builder\nVersion: 1.2.3-1\nInstalled-Size: 480\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: flatpak (<< 0.9.8-1~)\nDepends: debugedit (>= 1:5.0), gir1.2-flatpak-1.0 (>= 1.12.4), flatpak (>= 1.12.4), ostree (>= 2017.14), libc6 (>= 2.34), libcurl3-gnutls (>= 7.16.2), libelf1 (>= 0.131), libglib2.0-0 (>= 2.44), libjson-glib-1.0-0 (>= 1.5.2), libostree-1-1 (>= 2018.6), libsoup2.4-1 (>= 2.41.90), libxml2 (>= 2.7.4), libyaml-0-2\nRecommends: binutils, elfutils, git, patch, unzip, xz-utils, zstd\nSuggests: brz, p7zip-full, subversion\nDescription: Flatpak application building helper\nHomepage: https://flatpak.org/\nDescription-md5: 89c6b69c9118935a588236acc7ce68f9\nSection: devel\nPriority: optional\nFilename: pool/main/f/flatpak-builder/flatpak-builder_1.2.3-1_amd64.deb\nSize: 162584\nMD5sum: f1fa7ed72a0809fb51879c38a9cf0cc9\nSHA256: 54fe4c269e95be7fa0ed46e57d1ff28a00234cb6dd5f6145d69634e283a4ae35"
+}

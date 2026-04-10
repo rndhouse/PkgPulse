@@ -1,0 +1,8 @@
+{
+  "package_id": "libattr1-dev@1:2.5.1-4",
+  "homepage": "https://savannah.nongnu.org/projects/attr/",
+  "maintainer": "Guillem Jover <guillem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ffc3e0e0edb84dd05c6a594b27a36448af6ecad2c50ebf7fc3527e4542a8c474",
+  "raw_entry": "Package: libattr1-dev\nSource: attr\nVersion: 1:2.5.1-4\nInstalled-Size: 86\nMaintainer: Guillem Jover <guillem@debian.org>\nArchitecture: amd64\nReplaces: attr-dev\nProvides: attr-dev\nDepends: libc6-dev | libc-dev, libattr1 (= 1:2.5.1-4)\nConflicts: attr-dev\nDescription: extended attributes handling - static libraries and headers\nMulti-Arch: same\nHomepage: https://savannah.nongnu.org/projects/attr/\nDescription-md5: 7c7f964cc3736a6ba16701a8e6210adf\nTag: admin::user-management, devel::lang:c, devel::library,\n implemented-in::c, role::devel-lib, role::program\nSection: libdevel\nPriority: optional\nFilename: pool/main/a/attr/libattr1-dev_2.5.1-4_amd64.deb\nSize: 35516\nMD5sum: 5ff109930d2c9713fda519b4db0fa52b\nSHA256: ffc3e0e0edb84dd05c6a594b27a36448af6ecad2c50ebf7fc3527e4542a8c474"
+}

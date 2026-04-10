@@ -1,0 +1,77 @@
+{
+  "requested_owner": "stackforge",
+  "package_count": 20,
+  "canonical_repo_count": 15,
+  "sample_repo_slugs": [
+    "stackforge/XStatic-JQuery.Bootstrap.Wizard",
+    "stackforge/heat-dashboard",
+    "stackforge/os-client-config",
+    "stackforge/python-openstacksdk",
+    "stackforge/senlin-dashboard",
+    "stackforge/xstatic-bootstrap-datepicker",
+    "stackforge/xstatic-bootstrap-scss",
+    "stackforge/xstatic-bootswatch",
+    "stackforge/xstatic-d3",
+    "stackforge/xstatic-font-awesome",
+    "stackforge/xstatic-jasmine",
+    "stackforge/xstatic-jquery.tablesorter",
+    "stackforge/xstatic-magic-search",
+    "stackforge/xstatic-mdi",
+    "stackforge/xstatic-rickshaw"
+  ],
+  "sample_package_ids": [
+    "heat-dashboard-common@7.0.0-0ubuntu3",
+    "python-openstacksdk-doc@0.61.0-0ubuntu1",
+    "python-os-client-config-doc@2.1.0-0ubuntu3",
+    "python-os-client-config-doc@2.1.0-1",
+    "python3-heat-dashboard@7.0.0-0ubuntu3",
+    "python3-openstacksdk@0.61.0-0ubuntu1",
+    "python3-os-client-config@2.1.0-0ubuntu3",
+    "python3-os-client-config@2.1.0-1",
+    "python3-senlin-dashboard@6.0.0-1",
+    "python3-xstatic-bootstrap-datepicker@0.0.0.1-6.1",
+    "python3-xstatic-bootstrap-scss@3.4.1.0-2",
+    "python3-xstatic-bootswatch@3.3.7.0-4",
+    "python3-xstatic-d3@3.5.17.0-4",
+    "python3-xstatic-font-awesome@4.7.0.0-5",
+    "python3-xstatic-jasmine@2.4.1.1-4",
+    "python3-xstatic-jquery.bootstrap.wizard@1.0.0.1-3",
+    "python3-xstatic-jquery.tablesorter@2.14.5.1-5",
+    "python3-xstatic-magic-search@0.2.5.1-3",
+    "python3-xstatic-mdi@1.6.50.2-2",
+    "python3-xstatic-rickshaw@1.5.0.2-4"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0002",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stderr.txt",
+  "batch_elapsed_ms": 211855,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "medium",
+      "recommended_registry_action": "add_alias_to_existing_responsive_steward",
+      "responsive_steward_name": "OpenInfra Foundation",
+      "responsive_steward_kind": "foundation",
+      "suggested_responsive_steward_slug": "openinfra-foundation",
+      "suggested_primary_github_owner": "openstack",
+      "suggested_github_owner_aliases": [
+        "stackforge"
+      ],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": ""
+    }
+  }
+}

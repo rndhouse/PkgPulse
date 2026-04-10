@@ -1,0 +1,8 @@
+{
+  "package_id": "libgcc-s1-s390x-cross@12-20220222-1ubuntu1cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "5f83e7b5182efdfbe013df5c0e1e4863d6340bb83ff4bcb1ef40867591131f87",
+  "raw_entry": "Package: libgcc-s1-s390x-cross\nArchitecture: all\nVersion: 12-20220222-1ubuntu1cross1\nBuilt-Using: gcc-12 (= 12-20220222-1ubuntu1)\nPriority: optional\nSection: devel\nSource: gcc-12-cross (5ubuntu2)\nOrigin: Ubuntu\nMaintainer: Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 83\nProvides: libgcc-s1-s390x-dcv1, libgcc1-s390x-cross (= 1:12-20220222-1ubuntu1)\nDepends: gcc-12-cross-base (>= 12-20220222-1ubuntu1), libc6-s390x-cross (>= 2.35)\nBreaks: libgcc1-s390x-cross (<< 1:10)\nReplaces: libgcc1-s390x-cross (<< 1:10)\nFilename: pool/main/g/gcc-12-cross/libgcc-s1-s390x-cross_12-20220222-1ubuntu1cross1_all.deb\nSize: 28598\nMD5sum: d7bb2f54e418891fd5598e5e767c5589\nSHA1: 84349fa5d472b6b1a73310fb1757299b75489dfa\nSHA256: 5f83e7b5182efdfbe013df5c0e1e4863d6340bb83ff4bcb1ef40867591131f87\nSHA512: e3a2850914fc1b1328dd51a8e2bbacf088bf0a51b9bc3a7d6961b6e084f47a7e24d5bd541368d1f5987c6128b85b9f3af015b82edc93a397b3e3505b50d45568\nHomepage: http://gcc.gnu.org/\nDescription: GCC support library (s390x)\nDescription-md5: 7d651d554ddf8fc473fd6d6feda218a1"
+}

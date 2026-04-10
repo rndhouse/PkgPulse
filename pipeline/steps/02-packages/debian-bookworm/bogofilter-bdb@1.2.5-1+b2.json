@@ -1,0 +1,8 @@
+{
+  "package_id": "bogofilter-bdb@1.2.5-1+b2",
+  "homepage": "http://bogofilter.sourceforge.net/",
+  "maintainer": "Adrian Bunk <bunk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d4f64a2a909ea73faf238b567d900a5953206a9a9dc42d7092f8013621afaeed",
+  "raw_entry": "Package: bogofilter-bdb\nSource: bogofilter (1.2.5-1)\nVersion: 1.2.5-1+b2\nInstalled-Size: 709\nMaintainer: Adrian Bunk <bunk@debian.org>\nArchitecture: amd64\nReplaces: bogofilter (<< 0.94.14-1)\nProvides: bogofilter-db\nDepends: bogofilter-common (= 1.2.5-1+b2), libc6 (>= 2.34), libdb5.3, libgsl27 (>= 2.7.1)\nSuggests: db5.3-util\nDescription: fast Bayesian spam filter (Berkeley DB)\nHomepage: http://bogofilter.sourceforge.net/\nDescription-md5: e83a0090bafdc792b6c35c6bc88649e4\nTag: implemented-in::c, interface::commandline, mail::filters, role::program,\n scope::utility, use::filtering, works-with::db, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/b/bogofilter/bogofilter-bdb_1.2.5-1+b2_amd64.deb\nSize: 139616\nMD5sum: 5d9ef4319f2ed1a7543ab4b675635968\nSHA256: d4f64a2a909ea73faf238b567d900a5953206a9a9dc42d7092f8013621afaeed"
+}

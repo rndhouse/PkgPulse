@@ -1,0 +1,8 @@
+{
+  "package_id": "unixodbc-dev@2.3.11-2+deb12u1",
+  "homepage": "http://www.unixodbc.org/",
+  "maintainer": "Hugh McMaster <hugh.mcmaster@outlook.com>",
+  "original_maintainer": null,
+  "sha256": "f6b2da16df33e0e6bdf9ae0aaae3fc4f713844e3b461de494f03eeb3cb7d042a",
+  "raw_entry": "Package: unixodbc-dev\nSource: unixodbc\nVersion: 2.3.11-2+deb12u1\nInstalled-Size: 1737\nMaintainer: Hugh McMaster <hugh.mcmaster@outlook.com>\nArchitecture: amd64\nDepends: libodbc2 (= 2.3.11-2+deb12u1), libodbccr2 (= 2.3.11-2+deb12u1), libodbcinst2 (= 2.3.11-2+deb12u1)\nConflicts: libiodbc2-dev\nBreaks: libdbd-odbc-perl (<< 1.61-2)\nDescription: ODBC libraries for Unix (development files)\nMulti-Arch: same\nHomepage: http://www.unixodbc.org/\nDescription-md5: 9fca88da476a249bf550a5bf9432c78e\nTag: devel::lang:c, devel::library, implemented-in::c, role::devel-lib,\n works-with::db\nSection: devel\nPriority: optional\nFilename: pool/main/u/unixodbc/unixodbc-dev_2.3.11-2+deb12u1_amd64.deb\nSize: 230928\nMD5sum: 923dc0d796059a1ea76d4a4b72c37f90\nSHA256: f6b2da16df33e0e6bdf9ae0aaae3fc4f713844e3b461de494f03eeb3cb7d042a"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "fuse3@3.14.0-4",
+  "homepage": "https://github.com/libfuse/libfuse/wiki",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "63b97d9b9acf9e8346ba59e87aa36a47205f05050808f8e9087dca603fd07ab8",
+  "raw_entry": "Package: fuse3\nVersion: 3.14.0-4\nInstalled-Size: 100\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: fuse\nProvides: fuse (= 3.14.0-4)\nDepends: libc6 (>= 2.34), libfuse3-3 (= 3.14.0-4), adduser, mount (>= 2.19.1), sed (>= 4)\nBreaks: fuse\nDescription: Filesystem in Userspace (3.x version)\nHomepage: https://github.com/libfuse/libfuse/wiki\nDescription-md5: 1dc2bd9cb9743525c3eff838f436b6a8\nSection: utils\nPriority: optional\nFilename: pool/main/f/fuse3/fuse3_3.14.0-4_amd64.deb\nSize: 35912\nMD5sum: 7de6c80e2f7290fb41c079c09b8cc018\nSHA256: 63b97d9b9acf9e8346ba59e87aa36a47205f05050808f8e9087dca603fd07ab8"
+}

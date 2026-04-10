@@ -1,0 +1,8 @@
+{
+  "package_id": "openvswitch-switch@3.1.0-2+deb12u1",
+  "homepage": "http://openvswitch.org/",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b955d4a95700bbe723e4d82b5cf72d0fe096d599dc5c46c202bb6b12d2f2e83f",
+  "raw_entry": "Package: openvswitch-switch\nSource: openvswitch\nVersion: 3.1.0-2+deb12u1\nInstalled-Size: 8194\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: amd64\nReplaces: openvswitch-common (<< 2.17~)\nDepends: kmod | module-init-tools, netbase, openvswitch-common (= 3.1.0-2+deb12u1), procps, python3-netifaces, python3-openvswitch (>= 3.1.0-2+deb12u1), uuid-runtime, python3:any, libbpf1 (>= 1:0.7.0), libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), libnuma1 (>= 2.0.11), libssl3 (>= 3.0.0), libunbound8 (>= 1.8.0), libxdp1 (>= 1.2.9~)\nPre-Depends: init-system-helpers (>= 1.54~)\nBreaks: openvswitch-common (<< 2.17~)\nDescription: Open vSwitch switch implementations\nHomepage: http://openvswitch.org/\nDescription-md5: ff569939b14d8f902d88039019fdf3ae\nSection: net\nPriority: optional\nFilename: pool/main/o/openvswitch/openvswitch-switch_3.1.0-2+deb12u1_amd64.deb\nSize: 1693380\nMD5sum: 35f1bd259334381c2ade6ff6978e167b\nSHA256: b955d4a95700bbe723e4d82b5cf72d0fe096d599dc5c46c202bb6b12d2f2e83f"
+}

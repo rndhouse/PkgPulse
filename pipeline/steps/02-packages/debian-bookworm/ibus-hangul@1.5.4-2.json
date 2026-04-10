@@ -1,0 +1,8 @@
+{
+  "package_id": "ibus-hangul@1.5.4-2",
+  "homepage": "https://github.com/libhangul/ibus-hangul",
+  "maintainer": "Debian Input Method Team <debian-input-method@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "02cd737b4679a52f50a00b73a653ed421a17d2076a537d28122297e122686074",
+  "raw_entry": "Package: ibus-hangul\nVersion: 1.5.4-2\nInstalled-Size: 285\nMaintainer: Debian Input Method Team <debian-input-method@lists.debian.org>\nArchitecture: amd64\nDepends: dconf-gsettings-backend | gsettings-backend, python3:any, libc6 (>= 2.34), libglib2.0-0 (>= 2.57.2), libgtk-3-0 (>= 3.0.0), libhangul1 (>= 0.1.0+git20191003-2), libibus-1.0-5 (>= 1.5.20~), ibus (>= 1.5.20~), gir1.2-gtk-3.0, gir1.2-ibus-1.0, python3-gi (>= 3.0)\nDescription: Hangul engine for IBus\nHomepage: https://github.com/libhangul/ibus-hangul\nDescription-md5: 27773568696d2739f50262d3471be20b\nTag: accessibility::input, culture::korean, implemented-in::c,\n implemented-in::python, iso15924::hang, iso15924::kore, role::plugin\nSection: utils\nPriority: optional\nFilename: pool/main/i/ibus-hangul/ibus-hangul_1.5.4-2_amd64.deb\nSize: 52048\nMD5sum: 5b6563b3608131096882df6933157223\nSHA256: 02cd737b4679a52f50a00b73a653ed421a17d2076a537d28122297e122686074"
+}

@@ -1,0 +1,58 @@
+{
+  "requested_owner": "norfairking",
+  "package_count": 18,
+  "canonical_repo_count": 1,
+  "sample_repo_slugs": [
+    "NorfairKing/validity"
+  ],
+  "sample_package_ids": [
+    "libghc-genvalidity-containers-dev@1.0.0.0-1+b1",
+    "libghc-genvalidity-containers-doc@1.0.0.0-1",
+    "libghc-genvalidity-containers-prof@1.0.0.0-1+b1",
+    "libghc-genvalidity-dev@1.0.0.1-1+b1",
+    "libghc-genvalidity-doc@1.0.0.1-1",
+    "libghc-genvalidity-hspec-dev@1.0.0.2-1",
+    "libghc-genvalidity-hspec-doc@1.0.0.2-1",
+    "libghc-genvalidity-hspec-prof@1.0.0.2-1",
+    "libghc-genvalidity-prof@1.0.0.1-1+b1",
+    "libghc-genvalidity-property-dev@1.0.0.0-2+b1",
+    "libghc-genvalidity-property-doc@1.0.0.0-2",
+    "libghc-genvalidity-property-prof@1.0.0.0-2+b1",
+    "libghc-validity-containers-dev@0.5.0.4-2+b1",
+    "libghc-validity-containers-doc@0.5.0.4-2",
+    "libghc-validity-containers-prof@0.5.0.4-2+b1",
+    "libghc-validity-dev@0.12.0.1-1+b2",
+    "libghc-validity-doc@0.12.0.1-1",
+    "libghc-validity-prof@0.12.0.1-1+b2"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unlikely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "no_registry_change",
+      "responsive_steward_name": "norfairking",
+      "responsive_steward_kind": "other",
+      "suggested_responsive_steward_slug": "norfairking",
+      "suggested_primary_github_owner": "norfairking",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Personal handle and no sign of a durable institutional steward."
+    }
+  }
+}

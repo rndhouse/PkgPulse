@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-pwdfile@1.0-1+b2",
+  "homepage": "https://github.com/tiwe-de/libpam-pwdfile",
+  "maintainer": "Timo Weingärtner <timo@tiwe.de>",
+  "original_maintainer": null,
+  "sha256": "aedb486fcc424078654d22f264907a7e21be0657315cf63402afd38a0c45179a",
+  "raw_entry": "Package: libpam-pwdfile\nSource: libpam-pwdfile (1.0-1)\nVersion: 1.0-1+b2\nInstalled-Size: 42\nMaintainer: Timo Weingärtner <timo@tiwe.de>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libcrypt1 (>= 1:4.1.0), libpam0g (>= 1.1.0)\nDescription: PAM module allowing authentication via an /etc/passwd-like file\nMulti-Arch: same\nHomepage: https://github.com/tiwe-de/libpam-pwdfile\nDescription-md5: c94cebb47d115f6cc0afcd7203155a04\nTag: admin::login, implemented-in::c, role::plugin, role::program,\n security::authentication, use::login, works-with::file\nSection: admin\nPriority: optional\nFilename: pool/main/libp/libpam-pwdfile/libpam-pwdfile_1.0-1+b2_amd64.deb\nSize: 16272\nMD5sum: e94283fe934825fae70e5b5594d24caf\nSHA256: aedb486fcc424078654d22f264907a7e21be0657315cf63402afd38a0c45179a"
+}

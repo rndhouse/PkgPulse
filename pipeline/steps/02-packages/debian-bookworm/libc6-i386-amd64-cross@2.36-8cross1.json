@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-i386-amd64-cross@2.36-8cross1",
+  "homepage": null,
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3867267e300e29a93dd07463380ccd6a459c80ae9653039a316a53b1fb8fdb99",
+  "raw_entry": "Package: libc6-i386-amd64-cross\nSource: cross-toolchain-base (66)\nVersion: 2.36-8cross1\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: all\nReplaces: libc6-dev-i386-amd64-cross\nProvides: libc6-i386-amd64-dcv1\nDepends: libc6-amd64-cross (= 2.36-8cross1)\nDescription: GNU C Library: 32-bit shared libraries for AMD64 (for cross-compiling)\nMulti-Arch: foreign\nBuilt-Using: binutils (= 2.40-2), linux (= 6.1.4-1), gcc-12 (= 12.2.0-14), glibc (= 2.36-8)\nDescription-md5: 5c31c1b9d190705f988b3d90b31e65f7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/cross-toolchain-base/libc6-i386-amd64-cross_2.36-8cross1_all.deb\nSize: 1340132\nMD5sum: d625dc592cb26d3f2d419d9da25fcd56\nSHA256: 3867267e300e29a93dd07463380ccd6a459c80ae9653039a316a53b1fb8fdb99"
+}

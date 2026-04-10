@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-multilib-mipsisa32r6-linux-gnu@4:12.2.0-4",
+  "homepage": null,
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a4a1fc6b6f8e719acbbb2dde50974f3124266aacccb3172cb6b027d0d5917f27",
+  "raw_entry": "Package: gcc-multilib-mipsisa32r6-linux-gnu\nSource: gcc-defaults-mipsen (1.203)\nVersion: 4:12.2.0-4\nInstalled-Size: 6\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: cpp-mipsisa32r6-linux-gnu (= 4:12.2.0-4), gcc-mipsisa32r6-linux-gnu (= 4:12.2.0-4), gcc-12-multilib-mipsisa32r6-linux-gnu (>= 12.2.0-1~)\nRecommends: libc6-dev-mipsr6-cross | libc-dev-mipsr6-cross\nSuggests: make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb-mipsisa32r6-linux-gnu, gcc-doc\nDescription: GNU C compiler for the mipsr6 architecture\nDescription-md5: 3c6715034714e250586ffcff8e12f811\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-defaults-mipsen/gcc-multilib-mipsisa32r6-linux-gnu_12.2.0-4_amd64.deb\nSize: 1084\nMD5sum: 6f5f6263f70bd45a174d1cb07ead6ecc\nSHA256: a4a1fc6b6f8e719acbbb2dde50974f3124266aacccb3172cb6b027d0d5917f27"
+}

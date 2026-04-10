@@ -1,0 +1,8 @@
+{
+  "package_id": "nginx-light@1.22.1-9+deb12u3",
+  "homepage": "https://nginx.org",
+  "maintainer": "Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "af0b2b544f5873faf455ba9ed8faf075e946af8e7b155b07f61472805f5e9e21",
+  "raw_entry": "Package: nginx-light\nSource: nginx\nVersion: 1.22.1-9+deb12u3\nInstalled-Size: 91\nMaintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>\nArchitecture: all\nDepends: libnginx-mod-http-echo (>= 1:0.63-4~), nginx (>= 1.22.1-9+deb12u3), nginx (<< 1.22.1-9+deb12u3.1~)\nDescription: nginx web/proxy server (basic version)\nHomepage: https://nginx.org\nDescription-md5: 3988a4d9cebce50812e3e3cb815d6200\nTag: implemented-in::c, interface::daemon, network::server, protocol::http,\n role::program, web::server\nSection: httpd\nPriority: optional\nFilename: pool/main/n/nginx/nginx-light_1.22.1-9+deb12u3_all.deb\nSize: 79680\nMD5sum: ad26b2198a473b12fd84785c138a5301\nSHA256: af0b2b544f5873faf455ba9ed8faf075e946af8e7b155b07f61472805f5e9e21"
+}

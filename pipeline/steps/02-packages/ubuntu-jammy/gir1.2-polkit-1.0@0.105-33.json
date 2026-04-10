@@ -1,0 +1,8 @@
+{
+  "package_id": "gir1.2-polkit-1.0@0.105-33",
+  "homepage": "https://www.freedesktop.org/wiki/Software/polkit/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "sha256": "6be560430508970ba412bd1aaea2376072ccd4930db20c2c678b605811c892e1",
+  "raw_entry": "Package: gir1.2-polkit-1.0\nArchitecture: amd64\nVersion: 0.105-33\nPriority: optional\nSection: introspection\nSource: policykit-1\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 48\nProvides: gir1.2-polkitagent-1.0 (= 0.105-33)\nDepends: gir1.2-glib-2.0 (>= 0.9.12), libpolkit-agent-1-0 (= 0.105-33), libpolkit-gobject-1-0 (= 0.105-33)\nFilename: pool/main/p/policykit-1/gir1.2-polkit-1.0_0.105-33_amd64.deb\nSize: 7758\nMD5sum: 05e1d5b4ecb215e7343a194726f47a34\nSHA1: 00fa816a2907e065f7739fc8a4c202405e27a8ea\nSHA256: 6be560430508970ba412bd1aaea2376072ccd4930db20c2c678b605811c892e1\nSHA512: fdcd6ff8acb1b469ab8c4c5dc2c537e41e37868644527d95ae7eb0fe7eda934ae98d9899fbb6182c4abaa9a90ceb711c5e2e5a3bca4c75b68ccf777584eccf89\nHomepage: https://www.freedesktop.org/wiki/Software/polkit/\nDescription: GObject introspection data for PolicyKit\nTask: ubuntu-desktop-minimal, ubuntu-desktop, xubuntu-desktop, lubuntu-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 4f1754998d1990ea4af7a70d3a9b9278"
+}

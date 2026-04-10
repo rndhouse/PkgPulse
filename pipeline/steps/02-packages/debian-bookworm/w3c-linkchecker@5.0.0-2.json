@@ -1,0 +1,8 @@
+{
+  "package_id": "w3c-linkchecker@5.0.0-2",
+  "homepage": "https://validator.w3.org/checklink",
+  "maintainer": "Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d2e7f597debb84cbe020e9e33eed8fdaeb9fb8f288311cc27e237ba307c7c5b3",
+  "raw_entry": "Package: w3c-linkchecker\nVersion: 5.0.0-2\nInstalled-Size: 211\nMaintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: debconf (>= 0.5) | debconf-2.0, perl:any, libcgi-pm-perl, libconfig-general-perl, libcss-dom-perl, libencode-locale-perl, libencode-perl, libhtml-parser-perl, libhttp-cookies-perl, libhttp-message-perl, liblocale-codes-perl, libnet-http-perl, libnet-ip-perl, libsocket-perl, libterm-readkey-perl, liburi-perl, libwww-perl, ucf\nRecommends: apache2 | httpd-cgi, w3c-markup-validator\nDescription: tool to verify the links in a web page are still valid\nHomepage: https://validator.w3.org/checklink\nDescription-md5: bb73669db9ac8240db3ca273dc91ba6d\nTag: implemented-in::perl, interface::commandline, interface::web,\n protocol::http, role::program, use::checking, web::cgi\nSection: perl\nPriority: optional\nFilename: pool/main/w/w3c-linkchecker/w3c-linkchecker_5.0.0-2_all.deb\nSize: 61540\nMD5sum: 5aff0223c5fe026a8edd8bfc401ab85f\nSHA256: d2e7f597debb84cbe020e9e33eed8fdaeb9fb8f288311cc27e237ba307c7c5b3"
+}

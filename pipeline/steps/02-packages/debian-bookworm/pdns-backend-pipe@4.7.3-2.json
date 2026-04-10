@@ -1,0 +1,8 @@
+{
+  "package_id": "pdns-backend-pipe@4.7.3-2",
+  "homepage": "https://www.powerdns.com/",
+  "maintainer": "pdns packagers <pdns@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "decac04c3ccf506b9e375bd4f6332614b82cab8bada2f5c8a6c538ca97b63297",
+  "raw_entry": "Package: pdns-backend-pipe\nSource: pdns\nVersion: 4.7.3-2\nInstalled-Size: 158\nMaintainer: pdns packagers <pdns@packages.debian.org>\nArchitecture: amd64\nProvides: pdns-backend\nDepends: pdns-server (= 4.7.3-2), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)\nDescription: pipe/coprocess backend for PowerDNS\nHomepage: https://www.powerdns.com/\nDescription-md5: 96ac7ab1bf36aade3437bee6809e2d08\nTag: network::server, network::service, protocol::dns, role::program,\n role::shared-lib\nSection: net\nPriority: optional\nFilename: pool/main/p/pdns/pdns-backend-pipe_4.7.3-2_amd64.deb\nSize: 48772\nMD5sum: 64d063e04688bf7cfa8d17aeede2bf65\nSHA256: decac04c3ccf506b9e375bd4f6332614b82cab8bada2f5c8a6c538ca97b63297"
+}

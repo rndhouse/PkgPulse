@@ -1,0 +1,8 @@
+{
+  "package_id": "doomsday-server@2.3.1+ds1-1+b2",
+  "homepage": "https://www.dengine.net",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a407bf6e50fbc2624b19c787c45d49e570393b7d98a3a43e737fc5f2a0f12726",
+  "raw_entry": "Package: doomsday-server\nSource: doomsday (2.3.1+ds1-1)\nVersion: 2.3.1+ds1-1+b2\nInstalled-Size: 2254\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: doomsday (<= 1.14.5-2)\nDepends: doomsday-common (>= 2.3.1+ds1-1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libncurses6 (>= 6), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.2.0) | libqt5gui5-gles (>= 5.2.0), libqt5network5 (>= 5.0.2), libqt5widgets5 (>= 5.2.0~alpha1), libstdc++6 (>= 5.2), libtinfo6 (>= 6), doomsday-data (>= 2.3.1+ds1-1), doomsday-data (<< 2.3.1+ds1-1.1~), doomsday-common (<< 2.3.1+ds1-1.1~)\nBreaks: doomsday (<= 1.14.5-2)\nDescription: enhanced version of the legendary DOOM game - server\nHomepage: https://www.dengine.net\nDescription-md5: 2265d4f5d3c80e23592c6f3f87693ff9\nTag: uitoolkit::ncurses, uitoolkit::qt\nSection: games\nPriority: optional\nFilename: pool/main/d/doomsday/doomsday-server_2.3.1+ds1-1+b2_amd64.deb\nSize: 871024\nMD5sum: 1e994ace59766ecb8c192ba06390c27e\nSHA256: a407bf6e50fbc2624b19c787c45d49e570393b7d98a3a43e737fc5f2a0f12726"
+}

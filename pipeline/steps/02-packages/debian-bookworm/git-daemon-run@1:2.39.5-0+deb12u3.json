@@ -1,0 +1,8 @@
+{
+  "package_id": "git-daemon-run@1:2.39.5-0+deb12u3",
+  "homepage": "https://git-scm.com/",
+  "maintainer": "Jonathan Nieder <jrnieder@gmail.com>",
+  "original_maintainer": null,
+  "sha256": "c57fe9d5068966f625b486c5ca0ac5bae65cc468f49e905ec807c653850a5d07",
+  "raw_entry": "Package: git-daemon-run\nSource: git\nVersion: 1:2.39.5-0+deb12u3\nInstalled-Size: 989\nMaintainer: Jonathan Nieder <jrnieder@gmail.com>\nArchitecture: all\nDepends: git (>> 1:2.39.5), git (<< 1:2.39.5-.), runit, adduser\nConflicts: git-daemon-sysvinit\nDescription: fast, scalable, distributed revision control system (git-daemon service)\nMulti-Arch: foreign\nHomepage: https://git-scm.com/\nDescription-md5: f22f55ff44557b91f4d1ad32ba7df1be\nTag: devel::rcs, implemented-in::shell, interface::daemon, network::server,\n network::service, protocol::tcp, role::TODO, role::program, use::TODO,\n use::configuring, use::proxying, works-with::vcs\nSection: vcs\nPriority: optional\nFilename: pool/main/g/git/git-daemon-run_2.39.5-0+deb12u3_all.deb\nSize: 982792\nMD5sum: 0c8fe4e74c9930af3994bd2425f324a8\nSHA256: c57fe9d5068966f625b486c5ca0ac5bae65cc468f49e905ec807c653850a5d07"
+}

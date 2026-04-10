@@ -1,0 +1,8 @@
+{
+  "package_id": "orthanc-python@4.0+ds-1+b7",
+  "homepage": "https://book.orthanc-server.com/plugins/python.html",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9b3e666388b5bbd907786c223cfe90b5a8ac7796ffb03774fcc0a6a87ff134c2",
+  "raw_entry": "Package: orthanc-python\nSource: orthanc-python (4.0+ds-1)\nVersion: 4.0+ds-1+b7\nInstalled-Size: 488\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libboost-filesystem1.74.0 (>= 1.74.0+ds1), libboost-regex1.74.0-icu72, libboost-thread1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libjsoncpp25 (>= 1.9.5), libpython3.11 (>= 3.11.0), libstdc++6 (>= 11), orthanc (>= 1.10.0+dfsg-1)\nSuggests: python3\nDescription: Develop plugins for Orthanc using the Python programming language\nHomepage: https://book.orthanc-server.com/plugins/python.html\nBuilt-Using: orthanc (= 1.10.1+dfsg-2+deb12u1)\nDescription-md5: 72a7370117e94ea80a6e77f5fffc2c36\nSection: science\nPriority: optional\nFilename: pool/main/o/orthanc-python/orthanc-python_4.0+ds-1+b7_amd64.deb\nSize: 137124\nMD5sum: 24d4e474da5a4c4c52ac27a3ca5bbace\nSHA256: 9b3e666388b5bbd907786c223cfe90b5a8ac7796ffb03774fcc0a6a87ff134c2"
+}

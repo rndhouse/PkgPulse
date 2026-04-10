@@ -1,0 +1,8 @@
+{
+  "package_id": "wget@1.21.3-1+deb12u1",
+  "homepage": "https://www.gnu.org/software/wget/",
+  "maintainer": "Noël Köthe <noel@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b389052d1d8a8cacec4f0380d9ee54e8082bfbebe374299be95b5286c9380f80",
+  "raw_entry": "Package: wget\nVersion: 1.21.3-1+deb12u1\nInstalled-Size: 3521\nMaintainer: Noël Köthe <noel@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgnutls30 (>= 3.7.5), libidn2-0 (>= 0.6), libnettle8, libpcre2-8-0 (>= 10.22), libpsl5 (>= 0.16.0), libuuid1 (>= 2.16), zlib1g (>= 1:1.1.4)\nRecommends: ca-certificates\nConflicts: wget-ssl\nDescription: retrieves files from the web\nMulti-Arch: foreign\nHomepage: https://www.gnu.org/software/wget/\nDescription-md5: 63a4a740bcd9e8e94bf661e4f1806e02\nTag: implemented-in::c, interface::commandline, network::client,\n protocol::ftp, protocol::http, protocol::ssl, role::program,\n suite::gnu, use::downloading, works-with::file\nSection: web\nPriority: standard\nFilename: pool/main/w/wget/wget_1.21.3-1+deb12u1_amd64.deb\nSize: 937340\nMD5sum: c19b235ff048e9b8d8987bf8f89d3715\nSHA256: b389052d1d8a8cacec4f0380d9ee54e8082bfbebe374299be95b5286c9380f80"
+}

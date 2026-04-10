@@ -1,0 +1,8 @@
+{
+  "package_id": "tor-geoipdb@0.4.7.16-1",
+  "homepage": "https://www.torproject.org/",
+  "maintainer": "Peter Palfrader <weasel@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e692ca24160fb7f8513ed32206a894f8fb3d05ca3520ef1a236722a4dcf0a3c4",
+  "raw_entry": "Package: tor-geoipdb\nSource: tor\nVersion: 0.4.7.16-1\nInstalled-Size: 11181\nMaintainer: Peter Palfrader <weasel@debian.org>\nArchitecture: all\nReplaces: tor (<< 0.2.4.8)\nDepends: tor (>= 0.4.7.16-1)\nBreaks: tor (<< 0.2.4.8)\nDescription: GeoIP database for Tor\nHomepage: https://www.torproject.org/\nDescription-md5: d0b50c9cd91157b8c85856fd55e26d14\nTag: role::app-data, security::privacy\nSection: net\nPriority: optional\nFilename: pool/main/t/tor/tor-geoipdb_0.4.7.16-1_all.deb\nSize: 1547716\nMD5sum: 36194ea65d53e7454d1e9ae8a8710577\nSHA256: e692ca24160fb7f8513ed32206a894f8fb3d05ca3520ef1a236722a4dcf0a3c4"
+}

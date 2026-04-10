@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-gavo@2.7+dfsg-2",
+  "homepage": "http://vo.ari.uni-heidelberg.de/docs/DaCHS",
+  "maintainer": "Debian Astronomy Team <debian-astro-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "117405e1c6069128e7c9c7d7007eaed170a6ef4e191ce6442937f84957da0596",
+  "raw_entry": "Package: python3-gavo\nSource: gavodachs\nVersion: 2.7+dfsg-2\nInstalled-Size: 5087\nMaintainer: Debian Astronomy Team <debian-astro-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: libjs-jquery, libjs-jquery-flot, python3-cryptography, python3-docutils, python3-gavo-stc (= 2.7+dfsg-2), python3-gavo-utils (= 2.7+dfsg-2), python3-gavo-votable (= 2.7+dfsg-2), python3-lxml, python3-matplotlib, python3-pkg-resources, python3-psycopg2, python3-pymoc, python3-rjsmin, python3-testresources, python3-twisted, python3:any\nRecommends: libcfitsio-dev, libpq-dev, postgresql-client, python3-healpy, python3-requests\nConflicts: python-gavodachs\nDescription: Virtual Observatory data center publishing suite\nHomepage: http://vo.ari.uni-heidelberg.de/docs/DaCHS\nDescription-md5: 1c634877326cf502048f42bdccfac82d\nSection: python\nPriority: optional\nFilename: pool/main/g/gavodachs/python3-gavo_2.7+dfsg-2_all.deb\nSize: 1142228\nMD5sum: c1775fe48fed6560eb1428ddf513ffad\nSHA256: 117405e1c6069128e7c9c7d7007eaed170a6ef4e191ce6442937f84957da0596"
+}

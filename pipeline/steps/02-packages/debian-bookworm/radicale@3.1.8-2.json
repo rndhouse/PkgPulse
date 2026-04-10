@@ -1,0 +1,8 @@
+{
+  "package_id": "radicale@3.1.8-2",
+  "homepage": "https://radicale.org/",
+  "maintainer": "Jonas Smedegaard <dr@jones.dk>",
+  "original_maintainer": null,
+  "sha256": "8118ead85b1f17510f8ba68fb6cd0e7b77510675e73bb908b339f306504b702f",
+  "raw_entry": "Package: radicale\nVersion: 3.1.8-2\nInstalled-Size: 154\nMaintainer: Jonas Smedegaard <dr@jones.dk>\nArchitecture: all\nDepends: adduser, lsb-base, python3-radicale (= 3.1.8-2), python3:any\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: ssl-cert\nSuggests: apache2, apache2-utils, libapache2-mod-proxy-uwsgi, python3-bcrypt, python3-passlib, uwsgi, uwsgi-plugin-python3\nDescription: simple calendar and addressbook server - daemon\nHomepage: https://radicale.org/\nDescription-md5: e06a9fee6f2fca76f9660c260728428b\nTag: implemented-in::python, interface::daemon, network::server,\n role::program\nSection: web\nPriority: optional\nFilename: pool/main/r/radicale/radicale_3.1.8-2_all.deb\nSize: 58808\nMD5sum: 33cb7d742c5ea705eddeea3039877367\nSHA256: 8118ead85b1f17510f8ba68fb6cd0e7b77510675e73bb908b339f306504b702f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "qtmir@0.8.0~git20230223.bd21224-3",
+  "homepage": "https://gitlab.com/ubports/development/core/qtmir",
+  "maintainer": "Debian UBports Team <team+ubports@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ccc2c0e11873e2f754fe3c3b298f1b5521997de60dc98bfb3115c0fb21a5a637",
+  "raw_entry": "Package: qtmir\nVersion: 0.8.0~git20230223.bd21224-3\nInstalled-Size: 494\nMaintainer: Debian UBports Team <team+ubports@tracker.debian.org>\nArchitecture: amd64\nReplaces: qtmir-android (<< 0.7.0~), qtmir-desktop (<< 0.7.0~)\nDepends: libc6 (>= 2.32), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.6), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.12.0), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.14.1), libqt5gui5 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqtmirserver2 (>= 0.6.1), libstdc++6 (>= 11), qtbase-abi-5-15-8\nBreaks: qtmir-android (<< 0.7.0~), qtmir-desktop (<< 0.7.0~)\nDescription: Qt platform abstraction (QPA) plugin for a Mir server\nMulti-Arch: same\nHomepage: https://gitlab.com/ubports/development/core/qtmir\nDescription-md5: 3bc5056b8d08a50de01d8af8fda17dff\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/q/qtmir/qtmir_0.8.0~git20230223.bd21224-3_amd64.deb\nSize: 196440\nMD5sum: a5228fc2245e85b79fb4ee7be377f578\nSHA256: ccc2c0e11873e2f754fe3c3b298f1b5521997de60dc98bfb3115c0fb21a5a637"
+}

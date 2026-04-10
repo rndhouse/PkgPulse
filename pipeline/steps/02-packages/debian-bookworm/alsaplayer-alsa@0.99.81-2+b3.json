@@ -1,0 +1,8 @@
+{
+  "package_id": "alsaplayer-alsa@0.99.81-2+b3",
+  "homepage": "http://alsaplayer.sourceforge.net/",
+  "maintainer": "Paul Brossier <piem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "250a7b0605f1fd63e4e08b7ce2679dbcdbdb744aa65354dcab93ce1571a8fd77",
+  "raw_entry": "Package: alsaplayer-alsa\nSource: alsaplayer (0.99.81-2)\nVersion: 0.99.81-2+b3\nInstalled-Size: 48\nMaintainer: Paul Brossier <piem@debian.org>\nArchitecture: amd64\nReplaces: alsaplayer-esd\nProvides: alsaplayer-output\nDepends: libasound2 (>= 1.0.16), libc6 (>= 2.4)\nRecommends: alsaplayer-common\nConflicts: alsaplayer-esd\nDescription: alsaplayer output module for ALSA\nHomepage: http://alsaplayer.sourceforge.net/\nDescription-md5: 7420886e4fa2c05ace07f9a4b877146b\nTag: admin::hardware, interface::graphical, interface::x11, role::plugin,\n role::program, sound::player, use::playing, works-with-format::mp3,\n works-with-format::oggvorbis, works-with-format::wav,\n works-with::audio, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/a/alsaplayer/alsaplayer-alsa_0.99.81-2+b3_amd64.deb\nSize: 25176\nMD5sum: fcf3050d3aa22bf3ab423fbaf9bad5b7\nSHA256: 250a7b0605f1fd63e4e08b7ce2679dbcdbdb744aa65354dcab93ce1571a8fd77"
+}

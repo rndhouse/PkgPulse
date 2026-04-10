@@ -1,0 +1,8 @@
+{
+  "package_id": "libwayland-bin@1.21.0-1",
+  "homepage": "https://wayland.freedesktop.org/",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c07fcba0849b8ca4ed744bbb820fa08a82213f8a46261024005a4d5bbc47afc1",
+  "raw_entry": "Package: libwayland-bin\nSource: wayland\nVersion: 1.21.0-1\nInstalled-Size: 65\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nReplaces: libwayland-dev (<< 1.11.0-1)\nDepends: libc6 (>= 2.14), libexpat1 (>= 2.0.1), libxml2 (>= 2.7.4)\nConflicts: libwayland-dev (<< 1.11.0-1)\nDescription: wayland compositor infrastructure - binary utilities\nMulti-Arch: foreign\nHomepage: https://wayland.freedesktop.org/\nDescription-md5: 180d1bbdf852cf1cb78c8a31a5bcd684\nTag: devel::lang:c, devel::library, implemented-in::c, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/w/wayland/libwayland-bin_1.21.0-1_amd64.deb\nSize: 23644\nMD5sum: 00b4ff6bed423a25a46ac3455436e57a\nSHA256: c07fcba0849b8ca4ed744bbb820fa08a82213f8a46261024005a4d5bbc47afc1"
+}

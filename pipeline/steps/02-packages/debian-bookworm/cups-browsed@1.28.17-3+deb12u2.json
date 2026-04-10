@@ -1,0 +1,8 @@
+{
+  "package_id": "cups-browsed@1.28.17-3+deb12u2",
+  "homepage": "http://www.openprinting.org/",
+  "maintainer": "Debian Printing Team <debian-printing@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "99f844b06df83e228984bce2c181340c7dfe1a8fbd13a63d67d26ed1dfc4ae57",
+  "raw_entry": "Package: cups-browsed\nSource: cups-filters\nVersion: 1.28.17-3+deb12u2\nInstalled-Size: 377\nMaintainer: Debian Printing Team <debian-printing@lists.debian.org>\nArchitecture: amd64\nReplaces: cups-filters (<< 1.4.0~)\nDepends: cups-daemon, lsb-base, libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libavahi-glib1 (>= 0.6.16), libc6 (>= 2.34), libcups2 (>= 2.2.2), libcupsfilters1 (>= 1.27.0), libglib2.0-0 (>= 2.37.3), libldap-2.5-0 (>= 2.5.4)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: avahi-daemon\nEnhances: cups\nBreaks: cups-filters (<< 1.4.0~)\nDescription: OpenPrinting CUPS Filters - cups-browsed\nHomepage: http://www.openprinting.org/\nDescription-md5: 6841b0cfd74741276406b0948b8f9867\nTag: implemented-in::c, role::app-data, role::program, use::printing\nSection: net\nPriority: optional\nFilename: pool/main/c/cups-filters/cups-browsed_1.28.17-3+deb12u2_amd64.deb\nSize: 139992\nMD5sum: 1c4542e38c847717e49c7d1cc044aa45\nSHA256: 99f844b06df83e228984bce2c181340c7dfe1a8fbd13a63d67d26ed1dfc4ae57"
+}

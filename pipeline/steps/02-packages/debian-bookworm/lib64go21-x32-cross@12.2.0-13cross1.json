@@ -1,0 +1,8 @@
+{
+  "package_id": "lib64go21-x32-cross@12.2.0-13cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d390e776516d88ac4583b814987ad734b3c2bea750720f2b7a52554220680879",
+  "raw_entry": "Package: lib64go21-x32-cross\nSource: gcc-12-cross-ports (12)\nVersion: 12.2.0-13cross1\nInstalled-Size: 57460\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nDepends: gcc-12-cross-base-ports (= 12.2.0-13cross1), lib64gcc-s1-x32-cross (>= 4.2), libc6 (>= 2.34)\nDescription: Runtime library for GNU Go applications (64bit)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-13)\nDescription-md5: 07fa56d3e232224f82aa278bc1a968bd\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-ports/lib64go21-x32-cross_12.2.0-13cross1_all.deb\nSize: 13033252\nMD5sum: a76133c60cfe3a7187a3e1766c1108e5\nSHA256: d390e776516d88ac4583b814987ad734b3c2bea750720f2b7a52554220680879"
+}

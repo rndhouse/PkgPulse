@@ -1,0 +1,8 @@
+{
+  "package_id": "byobu@5.133-1",
+  "homepage": "http://byobu.org",
+  "maintainer": "Dustin Kirkland <kirkland@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "a10450f0099f47f22df0c29102f67ffdfdc972608dcc27a3b31b3045b9ae619c",
+  "raw_entry": "Package: byobu\nArchitecture: all\nVersion: 5.133-1\nPriority: optional\nSection: misc\nOrigin: Ubuntu\nMaintainer: Dustin Kirkland <kirkland@ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 624\nProvides: byobu-extras, screen-profiles, screen-profiles-extras\nDepends: debconf (>= 0.5) | debconf-2.0, python3:any, gettext-base, iproute2, python3, python3-newt, tmux (>= 1.5), gawk\nRecommends: less, pastebinit, sensible-utils, run-one\nSuggests: apport, ccze, gnome-terminal | xterm, gnupg, lsb-release, po-debconf, screen, speedometer, ttf-ubuntu-font-family (>= 0.80-0ubuntu1~medium), update-notifier-common, vim, wireless-tools\nBreaks: bikeshed (<< 1.64), byobu-extras (<< 2.17), screen-profiles (<< 2.0), screen-profiles-extras (<< 2.0)\nReplaces: bikeshed (<< 1.64), byobu-extras (<< 2.17), screen-profiles (<< 2.0), screen-profiles-extras (<< 2.0)\nEnhances: screen\nFilename: pool/main/b/byobu/byobu_5.133-1_all.deb\nSize: 104164\nMD5sum: 9b260e86c8a9c5f1d8a8aa8f29a663a0\nSHA1: fec33ab26704717be2e224f5c6d8423b46b55846\nSHA256: a10450f0099f47f22df0c29102f67ffdfdc972608dcc27a3b31b3045b9ae619c\nSHA512: 2b8fbeb80c6a1ef2e11dac67412af57cceec7f40abfdda84a91128a150cfe9b5845b8b07857ba8041f0f17d12667a2f1362a529833338b312fa57c809863c0fd\nHomepage: http://byobu.org\nDescription: text window manager, shell multiplexer, integrated DevOps environment\nTask: cloud-image, ubuntu-wsl, server, ubuntu-server-raspi\nDescription-md5: 0d3627a1db464b5d00445f2b25b3e914"
+}

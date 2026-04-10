@@ -1,0 +1,8 @@
+{
+  "package_id": "libclang-cpp13@1:13.0.1-11+b2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bc783e9eab93b81a7cab71612e60cd23c9e0c9b9cea92b6fd0e93f00cda55206",
+  "raw_entry": "Package: libclang-cpp13\nSource: llvm-toolchain-13 (1:13.0.1-11)\nVersion: 1:13.0.1-11+b2\nInstalled-Size: 56533\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.32), libgcc-s1 (>= 3.0), libllvm13 (= 1:13.0.1-11+b2), libstdc++6 (>= 12)\nDescription: C++ interface to the Clang library\nHomepage: https://www.llvm.org/\nDescription-md5: 8acc7c5b41666c14f1ef5e79310225e6\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-13/libclang-cpp13_13.0.1-11+b2_amd64.deb\nSize: 10690920\nMD5sum: da6c00f337a5275cbd52085d856a708f\nSHA256: bc783e9eab93b81a7cab71612e60cd23c9e0c9b9cea92b6fd0e93f00cda55206"
+}

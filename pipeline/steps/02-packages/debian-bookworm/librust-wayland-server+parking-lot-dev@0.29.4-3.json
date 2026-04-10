@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-wayland-server+parking-lot-dev@0.29.4-3",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "6f66c9462d1e99ea1e253dae7752f00cd19b0a2b9c34d2c66dae1f373329e07c",
+  "raw_entry": "Package: librust-wayland-server+parking-lot-dev\nSource: rust-wayland-server\nVersion: 0.29.4-3\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-wayland-server-0+parking-lot-dev (= 0.29.4-3), librust-wayland-server-0.29+parking-lot-dev (= 0.29.4-3), librust-wayland-server-0.29.4+parking-lot-dev (= 0.29.4-3)\nDepends: librust-wayland-server-dev (= 0.29.4-3), librust-parking-lot-0.12+default-dev\nDescription: Bindings to the standard C implementation of the wayland protocol, server side - feature \"parking_lot\"\nMulti-Arch: same\nDescription-md5: 7e04c5e87c58790a3a78cf9f49f16d1d\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-wayland-server/librust-wayland-server+parking-lot-dev_0.29.4-3_amd64.deb\nSize: 1228\nMD5sum: d41d1d74d0511143b9f9f79246c8b2bd\nSHA256: 6f66c9462d1e99ea1e253dae7752f00cd19b0a2b9c34d2c66dae1f373329e07c"
+}

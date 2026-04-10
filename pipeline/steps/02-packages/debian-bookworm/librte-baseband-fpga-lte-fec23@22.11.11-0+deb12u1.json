@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-baseband-fpga-lte-fec23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/bbdevs/fpga_lte_fec.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1757f1eaa847d7407df0ecd63ac5179d5d74237cd764a9a4fdcf136b8b35d88b",
+  "raw_entry": "Package: librte-baseband-fpga-lte-fec23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 60\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bbdev23 (>= 22.11), librte-bus-pci23 (>= 22.11), librte-bus-vdev23 (>= 22.11~rc2), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 18.05), librte-pci23 (>= 22.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-baseband-fpga-lte-fec runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/bbdevs/fpga_lte_fec.html\nDescription-md5: 35512db6bfb553d0acbf0416359c1f56\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-baseband-fpga-lte-fec23_22.11.11-0+deb12u1_amd64.deb\nSize: 22264\nMD5sum: 2130111533d356e66fc336cbac926e68\nSHA256: 1757f1eaa847d7407df0ecd63ac5179d5d74237cd764a9a4fdcf136b8b35d88b"
+}

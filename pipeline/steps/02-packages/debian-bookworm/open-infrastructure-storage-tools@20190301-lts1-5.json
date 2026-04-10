@@ -1,0 +1,8 @@
+{
+  "package_id": "open-infrastructure-storage-tools@20190301-lts1-5",
+  "homepage": "https://open-infrastructure.net/software/storage-tools",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "284dd8f8c9a41a26087d8f2386ea1e289eceed72d8779c4f7d2f1afe77c27ba0",
+  "raw_entry": "Package: open-infrastructure-storage-tools\nVersion: 20190301-lts1-5\nInstalled-Size: 129\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: all\nReplaces: open-infrastructure-ceph-tools (<< 20190301-lts1-4)\nProvides: storage-tools\nDepends: debconf (>= 0.5) | debconf-2.0\nRecommends: ceph-common | ceph-fs-common, apache2 | httpd, fonts-font-awesome, libjs-bootstrap, libjs-jquery, logrotate, jq\nSuggests: ceph-fuse, irker\nEnhances: ceph\nBreaks: open-infrastructure-ceph-tools (<< 20190301-lts1-4)\nDescription: Additional utilities to manage Ceph\nHomepage: https://open-infrastructure.net/software/storage-tools\nDescription-md5: ffe4b90640933cabbe3668f7a7715266\nSection: admin\nPriority: optional\nFilename: pool/main/o/open-infrastructure-storage-tools/open-infrastructure-storage-tools_20190301-lts1-5_all.deb\nSize: 24600\nMD5sum: 20f3e326bf9bca9459bb59daebbfd6ea\nSHA256: 284dd8f8c9a41a26087d8f2386ea1e289eceed72d8779c4f7d2f1afe77c27ba0"
+}

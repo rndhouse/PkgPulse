@@ -1,0 +1,8 @@
+{
+  "package_id": "kid3-core@3.9.3-1",
+  "homepage": "https://kid3.kde.org/",
+  "maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2ce4e0e1d11c1b3711b5de54ce1f775f527b80c8bb5ac2a7c4b01629a45d9f77",
+  "raw_entry": "Package: kid3-core\nSource: kid3\nVersion: 3.9.3-1\nInstalled-Size: 8191\nMaintainer: Patrick Matthäi <pmatthaei@debian.org>\nArchitecture: amd64\nReplaces: kid3 (<< 3.8.5-2), kid3-cli (<< 3.8.5-2), kid3-qt (<< 3.8.5-2)\nDepends: libavcodec59 (>= 7:5.0), libavformat59 (>= 7:5.0), libavutil57 (>= 7:5.0), libc6 (>= 2.33), libchromaprint1 (>= 1.3.2), libflac++10 (>= 1.3.1), libflac12 (>= 1.3.0), libgcc-s1 (>= 3.0), libid3-3.8.3v5, libogg0 (>= 1.0rc3), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.0.2), libqt5gui5 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5multimedia5 (>= 5.14.1), libqt5network5 (>= 5.15.1), libqt5qml5 (>= 5.5.0), libqt5quick5 (>= 5.0.2) | libqt5quick5-gles (>= 5.0.2), libqt5widgets5 (>= 5.15.1), libqt5xml5 (>= 5.0.2), libstdc++6 (>= 5), libswresample4 (>= 7:5.0), libtag1v5 (>= 1.13), libvorbis0a (>= 1.1.2), libvorbisfile3 (>= 1.1.2)\nBreaks: kid3 (<< 3.8.5-2), kid3-cli (<< 3.8.5-2), kid3-qt (<< 3.8.5-2)\nDescription: Audio tag editor core libraries and data\nHomepage: https://kid3.kde.org/\nDescription-md5: 1cbe7b2f0895941c73ea62d129f1fe9d\nTag: uitoolkit::qt\nSection: kde\nPriority: optional\nFilename: pool/main/k/kid3/kid3-core_3.9.3-1_amd64.deb\nSize: 1847124\nMD5sum: 5e1604dc2fe086b0abd6ade2f6169d67\nSHA256: 2ce4e0e1d11c1b3711b5de54ce1f775f527b80c8bb5ac2a7c4b01629a45d9f77"
+}

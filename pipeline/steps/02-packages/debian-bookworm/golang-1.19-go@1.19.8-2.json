@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-1.19-go@1.19.8-2",
+  "homepage": "https://go.dev/",
+  "maintainer": "Debian Go Compiler Team <team+go-compiler@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "545123039b6c79e75cf2d86528781a825424cf33ce9d3f4513d772d7144cd531",
+  "raw_entry": "Package: golang-1.19-go\nSource: golang-1.19\nVersion: 1.19.8-2\nInstalled-Size: 334790\nMaintainer: Debian Go Compiler Team <team+go-compiler@tracker.debian.org>\nArchitecture: amd64\nDepends: golang-1.19-src (>= 1.19.8-2), libc6 (>= 2.34)\nRecommends: g++, gcc, libc6-dev, pkg-config\nSuggests: bzr | brz, ca-certificates, git, mercurial, subversion\nBreaks: dh-golang (<< 1.43~)\nDescription: Go programming language compiler, linker, compiled stdlib\nHomepage: https://go.dev/\nDescription-md5: ec32358a7bcc5081d697946905b2f725\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-1.19/golang-1.19-go_1.19.8-2_amd64.deb\nSize: 62705552\nMD5sum: adbe78eea1338302674fc36c42ee5bbc\nSHA256: 545123039b6c79e75cf2d86528781a825424cf33ce9d3f4513d772d7144cd531"
+}

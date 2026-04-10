@@ -1,0 +1,8 @@
+{
+  "package_id": "libapache2-mod-uwsgi@2.0.21-5.1",
+  "homepage": "http://projects.unbit.it/uwsgi/",
+  "maintainer": "uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6da4ca4cf3a41f9e44773ac795a1c807bca043bbadfd1e79066bf78adcfa7fec",
+  "raw_entry": "Package: libapache2-mod-uwsgi\nSource: uwsgi\nVersion: 2.0.21-5.1\nInstalled-Size: 64\nMaintainer: uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libapache2-mod-ruwsgi\nDepends: apache2-api-20120211, apache2-bin (>= 2.4.16), libapr1 (>= 1.2.7), libaprutil1 (>= 1.2.7+dfsg), libc6 (>= 2.14)\nRecommends: uwsgi-core\nSuggests: uwsgi\nConflicts: libapache2-mod-ruwsgi\nDescription: uwsgi module for Apache2 (mod_uwsgi)\nHomepage: http://projects.unbit.it/uwsgi/\nDescription-md5: ec18f930ae31a8967e8961b9c288b877\nTag: role::shared-lib\nSection: httpd\nPriority: optional\nFilename: pool/main/u/uwsgi/libapache2-mod-uwsgi_2.0.21-5.1_amd64.deb\nSize: 26600\nMD5sum: f0da501271ed66536d4b01ce1eb6638d\nSHA256: 6da4ca4cf3a41f9e44773ac795a1c807bca043bbadfd1e79066bf78adcfa7fec"
+}

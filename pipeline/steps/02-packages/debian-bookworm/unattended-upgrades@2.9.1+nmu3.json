@@ -1,0 +1,8 @@
+{
+  "package_id": "unattended-upgrades@2.9.1+nmu3",
+  "homepage": null,
+  "maintainer": "Michael Vogt <mvo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "33c06547ae713f46d5a02b9ca05c75a2807809941cd5beff9e31f71eb4385cd1",
+  "raw_entry": "Package: unattended-upgrades\nVersion: 2.9.1+nmu3\nInstalled-Size: 301\nMaintainer: Michael Vogt <mvo@debian.org>\nArchitecture: all\nDepends: debconf (>= 0.5) | debconf-2.0, debconf, python3, python3-apt (>= 1.9.6~), python3-dbus, python3-distro-info, ucf, lsb-release, lsb-base, xz-utils\nRecommends: systemd-sysv | cron | cron-daemon | anacron\nSuggests: bsd-mailx, default-mta | mail-transport-agent, needrestart, powermgmt-base, python3-gi\nDescription: automatic installation of security upgrades\nDescription-md5: 13ffb6fcb282e3e2203472fa9b1a59f7\nTag: admin::package-management, implemented-in::python, role::program,\n suite::debian, works-with::software:package\nSection: admin\nPriority: optional\nFilename: pool/main/u/unattended-upgrades/unattended-upgrades_2.9.1+nmu3_all.deb\nSize: 63252\nMD5sum: 566c4a87ea56d11f0381884d4fbd2974\nSHA256: 33c06547ae713f46d5a02b9ca05c75a2807809941cd5beff9e31f71eb4385cd1"
+}

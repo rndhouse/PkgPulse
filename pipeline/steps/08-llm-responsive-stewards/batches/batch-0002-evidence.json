@@ -1,0 +1,501 @@
+{
+  "batch_id": "batch-0002",
+  "owner_count": 50,
+  "owners": [
+    {
+      "requested_owner": "codehaus-plexus",
+      "package_count": 27,
+      "canonical_repo_count": 18,
+      "sample_repo_slugs": [
+        "codehaus-plexus/modello",
+        "codehaus-plexus/plexus-archiver",
+        "codehaus-plexus/plexus-cipher"
+      ]
+    },
+    {
+      "requested_owner": "khronosgroup",
+      "package_count": 27,
+      "canonical_repo_count": 10,
+      "sample_repo_slugs": [
+        "KhronosGroup/OpenCL-CLHPP",
+        "KhronosGroup/OpenXR-SDK-Source",
+        "KhronosGroup/SPIRV-Cross"
+      ]
+    },
+    {
+      "requested_owner": "haskellari",
+      "package_count": 27,
+      "canonical_repo_count": 8,
+      "sample_repo_slugs": [
+        "haskellari/binary-instances",
+        "haskellari/cabal-doctest",
+        "haskellari/integer-logarithms"
+      ]
+    },
+    {
+      "requested_owner": "sol",
+      "package_count": 27,
+      "canonical_repo_count": 8,
+      "sample_repo_slugs": [
+        "sol/aeson-qq",
+        "sol/call-stack",
+        "sol/doctest-haskell"
+      ]
+    },
+    {
+      "requested_owner": "keplerproject",
+      "package_count": 26,
+      "canonical_repo_count": 11,
+      "sample_repo_slugs": [
+        "keplerproject/cgilua",
+        "keplerproject/copas",
+        "keplerproject/coxpcall"
+      ]
+    },
+    {
+      "requested_owner": "pytest-dev",
+      "package_count": 25,
+      "canonical_repo_count": 19,
+      "sample_repo_slugs": [
+        "pytest-dev/apipkg",
+        "pytest-dev/execnet",
+        "pytest-dev/py"
+      ]
+    },
+    {
+      "requested_owner": "ecmwf",
+      "package_count": 25,
+      "canonical_repo_count": 11,
+      "sample_repo_slugs": [
+        "ecmwf/atlas",
+        "ecmwf/eckit",
+        "ecmwf/ecmwflibs"
+      ]
+    },
+    {
+      "requested_owner": "flatpak",
+      "package_count": 25,
+      "canonical_repo_count": 4,
+      "sample_repo_slugs": [
+        "flatpak/flatpak-xdg-utils",
+        "flatpak/libportal",
+        "flatpak/xdg-dbus-proxy"
+      ]
+    },
+    {
+      "requested_owner": "ibus",
+      "package_count": 25,
+      "canonical_repo_count": 3,
+      "sample_repo_slugs": [
+        "ibus/ibus",
+        "ibus/ibus-m17n",
+        "ibus/ibus-pinyin"
+      ]
+    },
+    {
+      "requested_owner": "juju",
+      "package_count": 24,
+      "canonical_repo_count": 24,
+      "sample_repo_slugs": [
+        "juju/aclstore",
+        "juju/ansiterm",
+        "juju/clock"
+      ]
+    },
+    {
+      "requested_owner": "ruby",
+      "package_count": 24,
+      "canonical_repo_count": 20,
+      "sample_repo_slugs": [
+        "ruby/cmath",
+        "ruby/csv",
+        "ruby/curses"
+      ]
+    },
+    {
+      "requested_owner": "containers",
+      "package_count": 24,
+      "canonical_repo_count": 16,
+      "sample_repo_slugs": [
+        "containers/bubblewrap",
+        "containers/buildah",
+        "containers/common"
+      ]
+    },
+    {
+      "requested_owner": "ocaml",
+      "package_count": 24,
+      "canonical_repo_count": 12,
+      "sample_repo_slugs": [
+        "ocaml/Zarith",
+        "ocaml/caml-mode",
+        "ocaml/camlp-streams"
+      ]
+    },
+    {
+      "requested_owner": "hvr",
+      "package_count": 24,
+      "canonical_repo_count": 8,
+      "sample_repo_slugs": [
+        "hvr/cryptohash-md5",
+        "hvr/cryptohash-sha1",
+        "hvr/cryptohash-sha256"
+      ]
+    },
+    {
+      "requested_owner": "sebastianbergmann",
+      "package_count": 23,
+      "canonical_repo_count": 23,
+      "sample_repo_slugs": [
+        "sebastianbergmann/cli-parser",
+        "sebastianbergmann/code-unit",
+        "sebastianbergmann/code-unit-reverse-lookup"
+      ]
+    },
+    {
+      "requested_owner": "crypto-browserify",
+      "package_count": 23,
+      "canonical_repo_count": 22,
+      "sample_repo_slugs": [
+        "crypto-browserify/EVP_BytesToKey",
+        "crypto-browserify/browserify-aes",
+        "crypto-browserify/browserify-cipher"
+      ]
+    },
+    {
+      "requested_owner": "jazzband",
+      "package_count": 23,
+      "canonical_repo_count": 14,
+      "sample_repo_slugs": [
+        "jazzband/django-analytical",
+        "jazzband/django-axes",
+        "jazzband/django-constance"
+      ]
+    },
+    {
+      "requested_owner": "pytroll",
+      "package_count": 22,
+      "canonical_repo_count": 14,
+      "sample_repo_slugs": [
+        "pytroll/aggdraw",
+        "pytroll/donfig",
+        "pytroll/pycoast"
+      ]
+    },
+    {
+      "requested_owner": "ocaml-community",
+      "package_count": 22,
+      "canonical_repo_count": 10,
+      "sample_repo_slugs": [
+        "ocaml-community/biniou",
+        "ocaml-community/calendar",
+        "ocaml-community/cppo"
+      ]
+    },
+    {
+      "requested_owner": "glguy",
+      "package_count": 22,
+      "canonical_repo_count": 6,
+      "sample_repo_slugs": [
+        "glguy/config-schema",
+        "glguy/config-value",
+        "glguy/irc-core"
+      ]
+    },
+    {
+      "requested_owner": "languagemachines",
+      "package_count": 22,
+      "canonical_repo_count": 5,
+      "sample_repo_slugs": [
+        "LanguageMachines/ticcutils",
+        "languagemachines/frog",
+        "languagemachines/mbt"
+      ]
+    },
+    {
+      "requested_owner": "mike-fabian",
+      "package_count": 22,
+      "canonical_repo_count": 2,
+      "sample_repo_slugs": [
+        "mike-fabian/ibus-table-chinese",
+        "mike-fabian/ibus-typing-booster"
+      ]
+    },
+    {
+      "requested_owner": "taku910",
+      "package_count": 22,
+      "canonical_repo_count": 2,
+      "sample_repo_slugs": [
+        "taku910/mecab",
+        "taku910/zinnia"
+      ]
+    },
+    {
+      "requested_owner": "aio-libs",
+      "package_count": 21,
+      "canonical_repo_count": 16,
+      "sample_repo_slugs": [
+        "aio-libs/aioftp",
+        "aio-libs/aiohttp-cors",
+        "aio-libs/aiohttp-security"
+      ]
+    },
+    {
+      "requested_owner": "dkogan",
+      "package_count": 21,
+      "canonical_repo_count": 9,
+      "sample_repo_slugs": [
+        "dkogan/GL_image_display",
+        "dkogan/feedgnuplot",
+        "dkogan/gnuplotlib"
+      ]
+    },
+    {
+      "requested_owner": "celery",
+      "package_count": 21,
+      "canonical_repo_count": 8,
+      "sample_repo_slugs": [
+        "celery/billiard",
+        "celery/case",
+        "celery/django-celery-beat"
+      ]
+    },
+    {
+      "requested_owner": "basvandijk",
+      "package_count": 21,
+      "canonical_repo_count": 7,
+      "sample_repo_slugs": [
+        "basvandijk/case-insensitive",
+        "basvandijk/concurrent-extra",
+        "basvandijk/lifted-base"
+      ]
+    },
+    {
+      "requested_owner": "nikita-volkov",
+      "package_count": 21,
+      "canonical_repo_count": 7,
+      "sample_repo_slugs": [
+        "nikita-volkov/base-prelude",
+        "nikita-volkov/contravariant-extras",
+        "nikita-volkov/deque"
+      ]
+    },
+    {
+      "requested_owner": "casacore",
+      "package_count": 21,
+      "canonical_repo_count": 4,
+      "sample_repo_slugs": [
+        "casacore/casacore",
+        "casacore/lines-table",
+        "casacore/observatories-table"
+      ]
+    },
+    {
+      "requested_owner": "hughsie",
+      "package_count": 21,
+      "canonical_repo_count": 3,
+      "sample_repo_slugs": [
+        "hughsie/appstream-glib",
+        "hughsie/libjcat",
+        "hughsie/libxmlb"
+      ]
+    },
+    {
+      "requested_owner": "uweschmidt",
+      "package_count": 21,
+      "canonical_repo_count": 1,
+      "sample_repo_slugs": [
+        "UweSchmidt/hxt"
+      ]
+    },
+    {
+      "requested_owner": "rails",
+      "package_count": 20,
+      "canonical_repo_count": 20,
+      "sample_repo_slugs": [
+        "rails/actionpack-action_caching",
+        "rails/actionpack-page_caching",
+        "rails/activemodel-serializers-xml"
+      ]
+    },
+    {
+      "requested_owner": "zopefoundation",
+      "package_count": 20,
+      "canonical_repo_count": 16,
+      "sample_repo_slugs": [
+        "zopefoundation/BTrees",
+        "zopefoundation/roman",
+        "zopefoundation/zc.customdoctests"
+      ]
+    },
+    {
+      "requested_owner": "stackforge",
+      "package_count": 20,
+      "canonical_repo_count": 15,
+      "sample_repo_slugs": [
+        "stackforge/XStatic-JQuery.Bootstrap.Wizard",
+        "stackforge/heat-dashboard",
+        "stackforge/os-client-config"
+      ]
+    },
+    {
+      "requested_owner": "jaraco",
+      "package_count": 20,
+      "canonical_repo_count": 12,
+      "sample_repo_slugs": [
+        "jaraco/jaraco.classes",
+        "jaraco/jaraco.collections",
+        "jaraco/jaraco.context"
+      ]
+    },
+    {
+      "requested_owner": "facebook",
+      "package_count": 20,
+      "canonical_repo_count": 10,
+      "sample_repo_slugs": [
+        "facebook/ent",
+        "facebook/esprima",
+        "facebook/fbjs"
+      ]
+    },
+    {
+      "requested_owner": "nfs-ganesha",
+      "package_count": 20,
+      "canonical_repo_count": 2,
+      "sample_repo_slugs": [
+        "nfs-ganesha/nfs-ganesha",
+        "nfs-ganesha/ntirpc"
+      ]
+    },
+    {
+      "requested_owner": "colcon",
+      "package_count": 19,
+      "canonical_repo_count": 19,
+      "sample_repo_slugs": [
+        "colcon/colcon-argcomplete",
+        "colcon/colcon-bash",
+        "colcon/colcon-cd"
+      ]
+    },
+    {
+      "requested_owner": "mitchellh",
+      "package_count": 19,
+      "canonical_repo_count": 19,
+      "sample_repo_slugs": [
+        "mitchellh/cli",
+        "mitchellh/colorstring",
+        "mitchellh/copystructure"
+      ]
+    },
+    {
+      "requested_owner": "astropy",
+      "package_count": 19,
+      "canonical_repo_count": 17,
+      "sample_repo_slugs": [
+        "astropy/asdf-astropy",
+        "astropy/astroplan",
+        "astropy/astropy-sphinx-theme"
+      ]
+    },
+    {
+      "requested_owner": "galoisinc",
+      "package_count": 19,
+      "canonical_repo_count": 6,
+      "sample_repo_slugs": [
+        "GaloisInc/bv-sized",
+        "GaloisInc/cereal",
+        "GaloisInc/lumberjack"
+      ]
+    },
+    {
+      "requested_owner": "ros2",
+      "package_count": 19,
+      "canonical_repo_count": 6,
+      "sample_repo_slugs": [
+        "ros2/ament_cmake_ros",
+        "ros2/performance_test_fixture",
+        "ros2/rcpputils"
+      ]
+    },
+    {
+      "requested_owner": "garrigue",
+      "package_count": 19,
+      "canonical_repo_count": 3,
+      "sample_repo_slugs": [
+        "garrigue/lablgl",
+        "garrigue/lablgtk",
+        "garrigue/labltk"
+      ]
+    },
+    {
+      "requested_owner": "jekyll",
+      "package_count": 18,
+      "canonical_repo_count": 18,
+      "sample_repo_slugs": [
+        "jekyll/classifier-reborn",
+        "jekyll/github-metadata",
+        "jekyll/jekyll"
+      ]
+    },
+    {
+      "requested_owner": "alecthomas",
+      "package_count": 18,
+      "canonical_repo_count": 14,
+      "sample_repo_slugs": [
+        "alecthomas/assert",
+        "alecthomas/binary",
+        "alecthomas/chroma"
+      ]
+    },
+    {
+      "requested_owner": "brentp",
+      "package_count": 18,
+      "canonical_repo_count": 14,
+      "sample_repo_slugs": [
+        "brentp/bix",
+        "brentp/cigar",
+        "brentp/cyvcf2"
+      ]
+    },
+    {
+      "requested_owner": "pycqa",
+      "package_count": 18,
+      "canonical_repo_count": 13,
+      "sample_repo_slugs": [
+        "PyCQA/astroid",
+        "PyCQA/autoflake",
+        "PyCQA/bandit"
+      ]
+    },
+    {
+      "requested_owner": "golang",
+      "package_count": 18,
+      "canonical_repo_count": 11,
+      "sample_repo_slugs": [
+        "golang/arch",
+        "golang/freetype",
+        "golang/glog"
+      ]
+    },
+    {
+      "requested_owner": "mono",
+      "package_count": 18,
+      "canonical_repo_count": 7,
+      "sample_repo_slugs": [
+        "mono/dbus-sharp",
+        "mono/dbus-sharp-glib",
+        "mono/debugger-libs"
+      ]
+    },
+    {
+      "requested_owner": "commercialhaskell",
+      "package_count": 18,
+      "canonical_repo_count": 5,
+      "sample_repo_slugs": [
+        "commercialhaskell/hi-file-parser",
+        "commercialhaskell/http-download",
+        "commercialhaskell/pantry"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "makedumpfile@1:1.7.2-1",
+  "homepage": "https://github.com/makedumpfile/makedumpfile",
+  "maintainer": "Debian Kdump <team+kdump@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "994b4eb95cd3ad1f4079aab404fc78c437ef43d73be0e511a7f62be235f2f8e3",
+  "raw_entry": "Package: makedumpfile\nVersion: 1:1.7.2-1\nInstalled-Size: 446\nMaintainer: Debian Kdump <team+kdump@tracker.debian.org>\nArchitecture: amd64\nReplaces: kdump-tools (<< 1.3.4-1~)\nDepends: perl:any, libc6 (>= 2.34), libdw1 (>= 0.143), libelf1 (>= 0.142), liblzo2-2 (>= 2.02), zlib1g (>= 1:1.2.0)\nRecommends: crash, kexec-tools\nDescription: VMcore extraction tool\nHomepage: https://github.com/makedumpfile/makedumpfile\nDescription-md5: 9efd4ca21c7d30a2f285e5d82375fce1\nTag: implemented-in::c, role::program, scope::utility\nSection: devel\nPriority: optional\nFilename: pool/main/m/makedumpfile/makedumpfile_1.7.2-1_amd64.deb\nSize: 171756\nMD5sum: 24e977be89e50dceb63e1bad93772d50\nSHA256: 994b4eb95cd3ad1f4079aab404fc78c437ef43d73be0e511a7f62be235f2f8e3"
+}

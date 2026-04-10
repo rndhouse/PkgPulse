@@ -1,0 +1,8 @@
+{
+  "package_id": "libxmltooling-dev@3.2.3-1+deb12u1",
+  "homepage": "https://wiki.shibboleth.net/confluence/display/OpenSAML/XMLTooling-C",
+  "maintainer": "Debian Shib Team <pkg-shibboleth-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "9522350e68ae8becd90d21c1a976e816d998ebbc3b2c9aa56bfe388b084fe0dc",
+  "raw_entry": "Package: libxmltooling-dev\nSource: xmltooling\nVersion: 3.2.3-1+deb12u1\nInstalled-Size: 614\nMaintainer: Debian Shib Team <pkg-shibboleth-devel@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: libboost-dev, libcurl4-openssl-dev, liblog4shib-dev, libssl-dev, libxerces-c-dev, libxml-security-c-dev, libxmltooling10 (= 3.2.3-1+deb12u1)\nSuggests: libxmltooling-doc (= 3.2.3-1+deb12u1)\nDescription: C++ XML parsing library with encryption support (development)\nMulti-Arch: same\nHomepage: https://wiki.shibboleth.net/confluence/display/OpenSAML/XMLTooling-C\nDescription-md5: 1ab33be9dcce918333e0d986f405ba67\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/x/xmltooling/libxmltooling-dev_3.2.3-1+deb12u1_amd64.deb\nSize: 72536\nMD5sum: b39c2d650c149b84b3672e659d1f34d1\nSHA256: 9522350e68ae8becd90d21c1a976e816d998ebbc3b2c9aa56bfe388b084fe0dc"
+}

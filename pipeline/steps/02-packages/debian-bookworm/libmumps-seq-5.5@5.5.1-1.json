@@ -1,0 +1,8 @@
+{
+  "package_id": "libmumps-seq-5.5@5.5.1-1",
+  "homepage": "http://mumps-solver.org/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7daefdf880124d2d2696751a4fc60eb7bd15b4f01d613250a562741b360a778e",
+  "raw_entry": "Package: libmumps-seq-5.5\nSource: mumps\nVersion: 5.5.1-1\nInstalled-Size: 9923\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgfortran5 (>= 10), liblapack3 | liblapack.so.3, libscotch-7.0 (>= 7.0.1)\nDescription: Direct linear systems solver - non-parallel shared libraries\nMulti-Arch: same\nHomepage: http://mumps-solver.org/\nDescription-md5: ef933a7e4603a00b8ed008dbb379204e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/mumps/libmumps-seq-5.5_5.5.1-1_amd64.deb\nSize: 1860464\nMD5sum: 0ccd9b4003ec473e15e24a7e560e57f0\nSHA256: 7daefdf880124d2d2696751a4fc60eb7bd15b4f01d613250a562741b360a778e"
+}

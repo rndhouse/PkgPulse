@@ -1,0 +1,8 @@
+{
+  "package_id": "myproxy-server@6.2.14-2+b2",
+  "homepage": "http://grid.ncsa.illinois.edu/myproxy/",
+  "maintainer": "Mattias Ellert <mattias.ellert@physics.uu.se>",
+  "original_maintainer": null,
+  "sha256": "70d977bee5367a89f341f2f27e269aac1aefd6b0c51dedae3aa1f6459285f718",
+  "raw_entry": "Package: myproxy-server\nSource: myproxy (6.2.14-2)\nVersion: 6.2.14-2+b2\nInstalled-Size: 140\nMaintainer: Mattias Ellert <mattias.ellert@physics.uu.se>\nArchitecture: amd64\nDepends: libmyproxy6 (= 6.2.14-2+b2), libbsd0 (>= 0.2.0), libc6 (>= 2.34), adduser, lsb-base (>= 3.0-6)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: Credential Management Service Server\nMulti-Arch: foreign\nHomepage: http://grid.ncsa.illinois.edu/myproxy/\nDescription-md5: da41e674f852e4c491088184aa3135c4\nTag: network::server, role::program, security::authentication\nSection: net\nPriority: optional\nFilename: pool/main/m/myproxy/myproxy-server_6.2.14-2+b2_amd64.deb\nSize: 41248\nMD5sum: ff6aae54a0cd5ca9e796e46661e6cbff\nSHA256: 70d977bee5367a89f341f2f27e269aac1aefd6b0c51dedae3aa1f6459285f718"
+}

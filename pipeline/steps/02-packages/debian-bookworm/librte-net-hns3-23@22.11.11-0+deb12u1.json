@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-hns3-23@22.11.11-0+deb12u1",
+  "homepage": "http://doc.dpdk.org/guides/nics/hns3.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d656b603546a0bcf63f67fdf7f44b5fe78b069fe9a74129905553fb183569312",
+  "raw_entry": "Package: librte-net-hns3-23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 376\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.17), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-bus-vdev23 (>= 22.11~rc2), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-hash23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 22.11), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11), librte-pci23 (>= 22.11~rc2), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-hns3 runtime library)\nMulti-Arch: same\nHomepage: http://doc.dpdk.org/guides/nics/hns3.html\nDescription-md5: ee9ba5871cf451800f06c4445dd5e503\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-hns3-23_22.11.11-0+deb12u1_amd64.deb\nSize: 141224\nMD5sum: a950a6149baa3c0e91d1ef1636a2384c\nSHA256: d656b603546a0bcf63f67fdf7f44b5fe78b069fe9a74129905553fb183569312"
+}

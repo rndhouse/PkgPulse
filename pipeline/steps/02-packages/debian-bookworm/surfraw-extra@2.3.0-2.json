@@ -1,0 +1,8 @@
+{
+  "package_id": "surfraw-extra@2.3.0-2",
+  "homepage": "http://gitlab.com/Surfraw/surfraw",
+  "maintainer": "Debian surfraw maintainers <surfraw-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9ba3656bdb9babbfcadaafac6c9c3aed97770e90abd3d8ba9cccea693756ffe6",
+  "raw_entry": "Package: surfraw-extra\nSource: surfraw\nVersion: 2.3.0-2\nInstalled-Size: 46\nMaintainer: Debian surfraw maintainers <surfraw-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: surfraw, lynx | www-browser, libwww-opensearch-perl, libwww-perl, libhtml-parser-perl\nRecommends: links | elinks | elinks-lite | w3m | w3m-ssl\nSuggests: screen\nBreaks: surfraw (<< 2.1.7)\nDescription: extra surfraw search tools with heavy dependencies\nHomepage: http://gitlab.com/Surfraw/surfraw\nDescription-md5: aa2aecec38347a313c471a64d21cea5d\nTag: implemented-in::perl, role::program\nSection: web\nPriority: optional\nFilename: pool/main/s/surfraw/surfraw-extra_2.3.0-2_all.deb\nSize: 25060\nMD5sum: 50eb43dcd150727d572b51414f88c658\nSHA256: 9ba3656bdb9babbfcadaafac6c9c3aed97770e90abd3d8ba9cccea693756ffe6"
+}

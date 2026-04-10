@@ -1,0 +1,8 @@
+{
+  "package_id": "enigma@1.20-dfsg.1-2.2",
+  "homepage": "http://enigma.nongnu.org/",
+  "maintainer": "Erich Schubert <erich@debian.org>",
+  "original_maintainer": null,
+  "sha256": "6245b3431b3103c1e7a860bdcabf4364c459651f3861e14b9412b1d4807e0bb3",
+  "raw_entry": "Package: enigma\nVersion: 1.20-dfsg.1-2.2\nInstalled-Size: 2976\nMaintainer: Erich Schubert <erich@debian.org>\nArchitecture: amd64\nReplaces: enigma-data (<< 1.10~~pre-alpha+r2210-1.1)\nDepends: libc6 (>= 2.15), libcurl3-gnutls (>= 7.16.2), libgcc-s1 (>= 3.0), libpng16-16 (>= 1.6.2-1), libsdl-image1.2 (>= 1.2.10), libsdl-mixer1.2, libsdl-ttf2.0-0, libsdl1.2debian (>= 1.2.11), libstdc++6 (>= 5.2), libxerces-c3.2, libzipios++0v5, enigma-data (= 1.20-dfsg.1-2.2)\nRecommends: enigma-doc\nBreaks: enigma-data (<< 1.10~~pre-alpha+r2210-1.1)\nDescription: Game where you control a marble with the mouse\nHomepage: http://enigma.nongnu.org/\nDescription-md5: 366b4c0e1f58c25a2dd540823d04753a\nTag: game::TODO, game::puzzle, implemented-in::c++, interface::graphical,\n interface::x11, role::program, scope::application, uitoolkit::sdl,\n use::gameplaying, x11::application\nSection: games\nPriority: optional\nFilename: pool/main/e/enigma/enigma_1.20-dfsg.1-2.2_amd64.deb\nSize: 931528\nMD5sum: 63133dd6ba1036db6266637c143b40c5\nSHA256: 6245b3431b3103c1e7a860bdcabf4364c459651f3861e14b9412b1d4807e0bb3"
+}

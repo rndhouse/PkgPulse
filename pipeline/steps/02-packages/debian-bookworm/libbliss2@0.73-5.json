@@ -1,0 +1,8 @@
+{
+  "package_id": "libbliss2@0.73-5",
+  "homepage": "http://www.tcs.hut.fi/Software/bliss/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "268882949ce92b395247ef5b7a83c68f56ff06ca7882d7b193566716ec136a81",
+  "raw_entry": "Package: libbliss2\nSource: bliss\nVersion: 0.73-5\nInstalled-Size: 164\nMaintainer: Debian Science Maintainers <debian-science-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: libbliss\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libgmp10, libstdc++6 (>= 5)\nRecommends: bliss (= 0.73-5)\nConflicts: libbliss\nDescription: library to compute graph automorphisms and labelings\nMulti-Arch: same\nHomepage: http://www.tcs.hut.fi/Software/bliss/\nDescription-md5: 9e7704bbbcbc4cba2f43a547082219ea\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/b/bliss/libbliss2_0.73-5_amd64.deb\nSize: 55108\nMD5sum: 669623650df1830e026fda56953ff78e\nSHA256: 268882949ce92b395247ef5b7a83c68f56ff06ca7882d7b193566716ec136a81"
+}

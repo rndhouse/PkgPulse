@@ -1,0 +1,8 @@
+{
+  "package_id": "libatopology-dev@1.2.8-1+b1",
+  "homepage": "https://www.alsa-project.org/",
+  "maintainer": "Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "89f0e72e1c2cfe3e8fb2041caa93bb34afd245b98631a6085f19eab8d375c17d",
+  "raw_entry": "Package: libatopology-dev\nSource: alsa-lib (1.2.8-1)\nVersion: 1.2.8-1+b1\nInstalled-Size: 55\nMaintainer: Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libasound2-dev (<< 1.2.1.1)\nProvides: libatopology-dev\nDepends: libatopology2 (= 1.2.8-1+b1), libasound2-dev\nBreaks: libasound2-dev (<< 1.2.1.1)\nDescription: shared library for handling ALSA topology -- development files\nMulti-Arch: same\nHomepage: https://www.alsa-project.org/\nDescription-md5: 8b563948f0e5c358d56ca81fe9b46396\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/a/alsa-lib/libatopology-dev_1.2.8-1+b1_amd64.deb\nSize: 13844\nMD5sum: cac519dbd41471007b9fb6fc4882e7c8\nSHA256: 89f0e72e1c2cfe3e8fb2041caa93bb34afd245b98631a6085f19eab8d375c17d"
+}

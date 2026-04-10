@@ -1,0 +1,8 @@
+{
+  "package_id": "conntrackd@1:1.4.7-1+b2",
+  "homepage": "https://conntrack-tools.netfilter.org/",
+  "maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9461a266e8b7f8551ef0038fde185c0a20be81710acb749f79a0abdfc59b9a4d",
+  "raw_entry": "Package: conntrackd\nSource: conntrack-tools (1:1.4.7-1)\nVersion: 1:1.4.7-1+b2\nInstalled-Size: 481\nMaintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libmnl0 (>= 1.0.3-4~), libnetfilter-conntrack3 (>= 1.0.8), libnetfilter-cthelper0 (>= 1.0.0), libnetfilter-queue1 (>= 1.0.2), libnfnetlink0 (>= 1.0.2), libsystemd0 (>= 227)\nSuggests: nftables\nDescription: Connection tracking daemon\nHomepage: https://conntrack-tools.netfilter.org/\nDescription-md5: d4f93a8dd1ff0a1404310c418bca129e\nTag: implemented-in::c, interface::daemon, role::program\nSection: net\nPriority: optional\nFilename: pool/main/c/conntrack-tools/conntrackd_1.4.7-1+b2_amd64.deb\nSize: 115336\nMD5sum: 61a4e9da7409ce300229583f06756805\nSHA256: 9461a266e8b7f8551ef0038fde185c0a20be81710acb749f79a0abdfc59b9a4d"
+}

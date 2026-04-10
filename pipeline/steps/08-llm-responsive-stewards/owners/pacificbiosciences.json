@@ -1,0 +1,65 @@
+{
+  "requested_owner": "pacificbiosciences",
+  "package_count": 17,
+  "canonical_repo_count": 7,
+  "sample_repo_slugs": [
+    "PacificBiosciences/ConsensusCore",
+    "PacificBiosciences/blasr",
+    "PacificBiosciences/blasr_libcpp",
+    "PacificBiosciences/kineticsTools",
+    "PacificBiosciences/pbcopper",
+    "PacificBiosciences/pbcore",
+    "PacificBiosciences/pbdagcon"
+  ],
+  "sample_package_ids": [
+    "blasr@5.3.5+dfsg-6",
+    "kineticstools-data@0.6.1+git20220223.1326a4d+dfsg-2",
+    "kineticstools@0.6.1+git20220223.1326a4d+dfsg-2",
+    "libblasr-dev@5.3.5+dfsg-4+b2",
+    "libblasr5.3.5@5.3.5+dfsg-4+b2",
+    "libconsensuscore-dev@1.1.1+dfsg-4+b1",
+    "libpbcopper-dev@2.0.0+dfsg-2",
+    "libpbcopper2.0.0@2.0.0+dfsg-2",
+    "libpbdata-dev@5.3.5+dfsg-4+b2",
+    "libpbihdf-dev@5.3.5+dfsg-4+b2",
+    "libpbseq-dev@5.3.5+dfsg-4+b2",
+    "libpbseq@5.3.5+dfsg-4+b2",
+    "pbdagcon@0.3+git20180411.c14c422+dfsg-8",
+    "python-pbcore-doc@2.1.2+dfsg-5",
+    "python3-kineticstools@0.6.1+git20220223.1326a4d+dfsg-2+b1",
+    "python3-pbconsensuscore@1.1.1+dfsg-4+b1",
+    "python3-pbcore@2.1.2+dfsg-5"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "Pacific Biosciences",
+      "responsive_steward_kind": "corporation",
+      "suggested_responsive_steward_slug": "pacificbiosciences",
+      "suggested_primary_github_owner": "pacificbiosciences",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [
+        "pacbio.com"
+      ],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Public company with a clear upstream GitHub home."
+    }
+  }
+}

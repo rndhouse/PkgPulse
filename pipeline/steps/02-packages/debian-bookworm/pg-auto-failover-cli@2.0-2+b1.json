@@ -1,0 +1,8 @@
+{
+  "package_id": "pg-auto-failover-cli@2.0-2+b1",
+  "homepage": "https://github.com/citusdata/pg_auto_failover",
+  "maintainer": "Dimitri Fontaine <dim@tapoueh.org>",
+  "original_maintainer": null,
+  "sha256": "077bddf6e6bc6f8230d913d93aea2385138946a55cb33b22abda999536826f94",
+  "raw_entry": "Package: pg-auto-failover-cli\nSource: pg-auto-failover (2.0-2)\nVersion: 2.0-2+b1\nInstalled-Size: 1003\nMaintainer: Dimitri Fontaine <dim@tapoueh.org>\nArchitecture: amd64\nDepends: openssl, libc6 (>= 2.34), libncurses6 (>= 6), libpq5 (>= 9.1~), libtinfo6 (>= 6)\nRecommends: postgresql-10-auto-failover | postgresql-11-auto-failover | postgresql-12-auto-failover | postgresql-13-auto-failover | postgresql-14-auto-failover | postgresql-15-auto-failover\nDescription: Command line interface and service to manage pg auto failover Clusters\nHomepage: https://github.com/citusdata/pg_auto_failover\nDescription-md5: 051c2ce207fd38c10b658d5735db5730\nTag: uitoolkit::ncurses\nSection: database\nPriority: optional\nFilename: pool/main/p/pg-auto-failover/pg-auto-failover-cli_2.0-2+b1_amd64.deb\nSize: 437192\nMD5sum: 2b2219fb8570df17b55367a6f3930312\nSHA256: 077bddf6e6bc6f8230d913d93aea2385138946a55cb33b22abda999536826f94"
+}

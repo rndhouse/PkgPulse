@@ -1,0 +1,8 @@
+{
+  "package_id": "fontforge@1:20230101~dfsg-1.1~deb12u1",
+  "homepage": "https://fontforge.github.io/en-US/",
+  "maintainer": "Debian Fonts Task Force <debian-fonts@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "35a76345a4f1970dfb596a3fc877c06f1623f7f6972696da5e8e45b5b651d6cd",
+  "raw_entry": "Package: fontforge\nVersion: 1:20230101~dfsg-1.1~deb12u1\nInstalled-Size: 3980\nMaintainer: Debian Fonts Task Force <debian-fonts@lists.debian.org>\nArchitecture: amd64\nProvides: fontforge-nox\nDepends: fontforge-common (= 1:20230101~dfsg-1.1~deb12u1), libfontforge4 (= 1:20230101~dfsg-1.1~deb12u1), libc6 (>= 2.34), libcairo2 (>= 1.14.0), libglib2.0-0 (>= 2.31.8), libgtk-3-0 (>= 3.21.4), libpango-1.0-0 (>= 1.18.0), libpangocairo-1.0-0 (>= 1.14.0), libpython3.11 (>= 3.11.0)\nSuggests: fontforge-doc, fontforge-extras, potrace, python3-fontforge\nConflicts: fontforge-nox\nDescription: font editor\nMulti-Arch: foreign\nHomepage: https://fontforge.github.io/en-US/\nDescription-md5: 4ebffb1f6ab9a1d49bd81ce04ad8a0a7\nTag: implemented-in::c, interface::graphical, interface::x11, role::program,\n scope::application, uitoolkit::gtk, uitoolkit::xlib, use::editing,\n works-with::font, x11::application\nSection: fonts\nPriority: optional\nFilename: pool/main/f/fontforge/fontforge_20230101~dfsg-1.1~deb12u1_amd64.deb\nSize: 1360368\nMD5sum: a8bfdee20a098f6f011f6909dafd3ba8\nSHA256: 35a76345a4f1970dfb596a3fc877c06f1623f7f6972696da5e8e45b5b651d6cd"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-jobstats23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/api/rte__jobstats_8h_source.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8681baee335594b8befce3b8beab9d6885e2b0d10f068887e59c136bbeb3587c",
+  "raw_entry": "Package: librte-jobstats23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 40\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.2.5), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 17.08), librte-kvargs23 (>= 18.08), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-jobstats runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/api/rte__jobstats_8h_source.html\nDescription-md5: e6ee4244db07a08725983b0cb8bb3caa\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-jobstats23_22.11.11-0+deb12u1_amd64.deb\nSize: 14396\nMD5sum: b3a45ecc7901eca75ea412d78905cb70\nSHA256: 8681baee335594b8befce3b8beab9d6885e2b0d10f068887e59c136bbeb3587c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "vlc-plugin-fluidsynth@3.0.22-0+deb12u1",
+  "homepage": "https://www.videolan.org/vlc/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5d1d920e57ad91f1d7ef090e86f3dd98b2ec953647f1f36319f0243fb1a2f02c",
+  "raw_entry": "Package: vlc-plugin-fluidsynth\nSource: vlc\nVersion: 3.0.22-0+deb12u1\nInstalled-Size: 166\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nDepends: fluid-soundfont-gm | timgm6mb-soundfont, libc6 (>= 2.27), libfluidsynth3 (>= 2.0.5), libvlccore9 (>= 3.0.22), vlc-plugin-abi-3-0-0f\nEnhances: vlc\nDescription: FluidSynth plugin for VLC\nMulti-Arch: same\nHomepage: https://www.videolan.org/vlc/\nDescription-md5: 987977beb56246deecee22dce0cacc10\nTag: implemented-in::c, role::plugin, role::program, sound::midi,\n use::playing, works-with::audio\nSection: video\nPriority: optional\nFilename: pool/main/v/vlc/vlc-plugin-fluidsynth_3.0.22-0+deb12u1_amd64.deb\nSize: 94896\nMD5sum: 29496cd6708e0fd109198751a6331a4f\nSHA256: 5d1d920e57ad91f1d7ef090e86f3dd98b2ec953647f1f36319f0243fb1a2f02c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "google-guest-agent@20220104.00-0ubuntu2",
+  "homepage": "https://github.com/GoogleCloudPlatform/guest-agent",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "e6905741ae5c448dac7d6d5d4e5ea7b0f597d5d4b92453aa2dbb84ba6d32614e",
+  "raw_entry": "Package: google-guest-agent\nArchitecture: amd64\nVersion: 20220104.00-0ubuntu2\nBuilt-Using: golang-1.17 (= 1.17.3-1ubuntu1)\nPriority: optional\nSection: devel\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 19510\nDepends: libc6 (>= 2.34)\nBreaks: gce-compute-image-packages (<< 20191115), python3-google-compute-engine\nReplaces: gce-compute-image-packages (<< 20191115)\nFilename: pool/main/g/google-guest-agent/google-guest-agent_20220104.00-0ubuntu2_amd64.deb\nSize: 6141746\nMD5sum: 7f56da6052b9f1630384b2fb4898adfd\nSHA1: eb4183058ced592138459f30c53b935043c51157\nSHA256: e6905741ae5c448dac7d6d5d4e5ea7b0f597d5d4b92453aa2dbb84ba6d32614e\nSHA512: a3e38e67d00838a780b10be75506b501a647f53230a9101a0516d8ddb7fc86843f8ab12a5906dc752a154a9fde6c0c59890b74ace88277f6ffe5b2edfd96d086\nHomepage: https://github.com/GoogleCloudPlatform/guest-agent\nDescription: Google Compute Engine Guest Agent\nDescription-md5: 631281603d95decc0c24b058cbfb142f"
+}

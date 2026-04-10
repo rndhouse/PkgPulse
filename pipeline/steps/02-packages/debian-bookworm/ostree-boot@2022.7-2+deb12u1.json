@@ -1,0 +1,8 @@
+{
+  "package_id": "ostree-boot@2022.7-2+deb12u1",
+  "homepage": "https://github.com/ostreedev/ostree/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8e9ce7b90dcb7988782af22d431bdf2ea3e447a21fcad634c3c024483b020880",
+  "raw_entry": "Package: ostree-boot\nSource: ostree\nVersion: 2022.7-2+deb12u1\nInstalled-Size: 115\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: ostree (<< 2022.7-2+deb12u1), ostree-grub2 (<< 2022.7-2+deb12u1)\nProvides: ostree-grub2 (= 2022.7-2+deb12u1)\nDepends: ostree (= 2022.7-2+deb12u1), libc6 (>= 2.34), libglib2.0-0 (>= 2.66.0), libostree-1-1 (>= 2016.4), libsystemd0\nRecommends: dracut, grub-efi-amd64 | grub-pc | extlinux | syslinux | u-boot\nBreaks: ostree (<< 2022.7-2+deb12u1), ostree-grub2 (<< 2022.7-2+deb12u1)\nDescription: libostree boot loader and initramfs integration\nHomepage: https://github.com/ostreedev/ostree/\nDescription-md5: b74187f4782dcc008e77d474b62637c6\nSection: admin\nPriority: optional\nFilename: pool/main/o/ostree/ostree-boot_2022.7-2+deb12u1_amd64.deb\nSize: 21464\nMD5sum: 7b6a30d8a00fb1a4b1ef47d9451f3387\nSHA256: 8e9ce7b90dcb7988782af22d431bdf2ea3e447a21fcad634c3c024483b020880"
+}

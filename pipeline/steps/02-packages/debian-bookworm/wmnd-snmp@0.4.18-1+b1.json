@@ -1,0 +1,8 @@
+{
+  "package_id": "wmnd-snmp@0.4.18-1+b1",
+  "homepage": "https://www.thregr.org/~wavexx/software/wmnd/",
+  "maintainer": "Robert Luberda <robert@debian.org>",
+  "original_maintainer": null,
+  "sha256": "96a22c5fa47e5a9b4a52b7eac0c086496f21b455f97768a439bb896bfa925949",
+  "raw_entry": "Package: wmnd-snmp\nSource: wmnd (0.4.18-1)\nVersion: 0.4.18-1+b1\nInstalled-Size: 119\nMaintainer: Robert Luberda <robert@debian.org>\nArchitecture: amd64\nReplaces: wmnd\nDepends: libc6 (>= 2.14), libsnmp40 (>= 5.9+dfsg), libx11-6, libxext6, libxpm4\nSuggests: snmp-mibs-downloader, trend\nConflicts: wmnd\nDescription: Dockapp monitoring network interfaces with SNMP support\nHomepage: https://www.thregr.org/~wavexx/software/wmnd/\nDescription-md5: 83fddd7a13584f8de56c83a436d90103\nTag: implemented-in::c, interface::graphical, interface::x11,\n network::scanner, protocol::snmp, role::program, scope::utility,\n suite::gnustep, uitoolkit::xlib, use::monitor,\n works-with::network-traffic, x11::applet\nSection: net\nPriority: optional\nFilename: pool/main/w/wmnd/wmnd-snmp_0.4.18-1+b1_amd64.deb\nSize: 45064\nMD5sum: edd115bab3f09635d1b186a8485a1c7b\nSHA256: 96a22c5fa47e5a9b4a52b7eac0c086496f21b455f97768a439bb896bfa925949"
+}

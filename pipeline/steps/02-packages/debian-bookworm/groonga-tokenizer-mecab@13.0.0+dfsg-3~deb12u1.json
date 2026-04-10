@@ -1,0 +1,8 @@
+{
+  "package_id": "groonga-tokenizer-mecab@13.0.0+dfsg-3~deb12u1",
+  "homepage": "https://groonga.org/",
+  "maintainer": "Kentaro Hayashi <kenhys@xdump.org>",
+  "original_maintainer": null,
+  "sha256": "4bd5aa0dc7361fa4e9c13844ddf16b3cab4e80af146f3e5dca3daea372d15d69",
+  "raw_entry": "Package: groonga-tokenizer-mecab\nSource: groonga\nVersion: 13.0.0+dfsg-3~deb12u1\nInstalled-Size: 59\nMaintainer: Kentaro Hayashi <kenhys@xdump.org>\nArchitecture: amd64\nReplaces: libgroonga-tokenizer-mecab (<< 1.2.0-1)\nDepends: libc6 (>= 2.4), libgroonga0 (= 13.0.0+dfsg-3~deb12u1), libmecab2 (>= 0.996), mecab-naist-jdic | mecab-jumandic-utf8\nBreaks: libgroonga-tokenizer-mecab (<< 1.2.0-1)\nDescription: MeCab tokenizer for Groonga\nHomepage: https://groonga.org/\nDescription-md5: 9b62d73f5ac680f18303fed9e4f9f58b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/groonga/groonga-tokenizer-mecab_13.0.0+dfsg-3~deb12u1_amd64.deb\nSize: 16984\nMD5sum: 9ac34a7af2d186698b1b3179c4317fc5\nSHA256: 4bd5aa0dc7361fa4e9c13844ddf16b3cab4e80af146f3e5dca3daea372d15d69"
+}

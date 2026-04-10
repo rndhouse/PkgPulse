@@ -1,0 +1,8 @@
+{
+  "package_id": "libcephfs2@17.1.0-0ubuntu3",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "sha256": "0984055d3b559cd50a71a1bf799a895c802204de4905cf28a3198f45f7875f3e",
+  "raw_entry": "Package: libcephfs2\nArchitecture: amd64\nVersion: 17.1.0-0ubuntu3\nPriority: optional\nSection: libs\nSource: ceph\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2172\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), librados2 (>= 12.1.4), libstdc++6 (>= 12)\nConflicts: libceph, libceph1, libcephfs\nReplaces: libceph, libceph1, libcephfs\nFilename: pool/main/c/ceph/libcephfs2_17.1.0-0ubuntu3_amd64.deb\nSize: 740630\nMD5sum: 261363cfa9b6e59e698343715196a650\nSHA1: 3637ce080f4916bbe5fe08f3fc2711c145c38853\nSHA256: 0984055d3b559cd50a71a1bf799a895c802204de4905cf28a3198f45f7875f3e\nSHA512: 0921794dc862709a00da7b5fbeaf5cb67fd93513c5bf42e2b04b7ebb87d14d88cc9ff2f792a08fba60cb7705a8e42f9335b5b032fff2943e967a099ddfc83496\nHomepage: http://ceph.com/\nDescription: Ceph distributed file system client library\nTask: samba-server, ubuntukylin-desktop\nDescription-md5: 02d5e7983127037e5b5e5e07dea2a6e4"
+}

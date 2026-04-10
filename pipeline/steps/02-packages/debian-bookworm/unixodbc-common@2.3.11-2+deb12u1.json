@@ -1,0 +1,8 @@
+{
+  "package_id": "unixodbc-common@2.3.11-2+deb12u1",
+  "homepage": "http://www.unixodbc.org/",
+  "maintainer": "Hugh McMaster <hugh.mcmaster@outlook.com>",
+  "original_maintainer": null,
+  "sha256": "3e212d254f50c0310406255dc71e038682b0a02b66aed06df323273be53d9123",
+  "raw_entry": "Package: unixodbc-common\nSource: unixodbc\nVersion: 2.3.11-2+deb12u1\nInstalled-Size: 25\nMaintainer: Hugh McMaster <hugh.mcmaster@outlook.com>\nArchitecture: all\nReplaces: odbcinst (<< 2.3.9-1~), odbcinst1debian1, odbcinst1debian2 (<< 2.3.9-1~)\nBreaks: odbcinst (<< 2.3.9-1~), odbcinst1debian1, odbcinst1debian2 (<< 2.3.9-1~)\nDescription: Common ODBC configuration files\nMulti-Arch: foreign\nHomepage: http://www.unixodbc.org/\nDescription-md5: fe24e45bd485d7711e922e68c65ab740\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/u/unixodbc/unixodbc-common_2.3.11-2+deb12u1_all.deb\nSize: 8172\nMD5sum: 392e97bece7b86857dd750502201491d\nSHA256: 3e212d254f50c0310406255dc71e038682b0a02b66aed06df323273be53d9123"
+}

@@ -1,0 +1,65 @@
+{
+  "requested_owner": "linux-rdma",
+  "package_count": 40,
+  "canonical_repo_count": 5,
+  "sample_repo_slugs": [
+    "linux-rdma/ibsim",
+    "linux-rdma/opensm",
+    "linux-rdma/perftest",
+    "linux-rdma/qperf",
+    "linux-rdma/rdma-core"
+  ],
+  "sample_package_ids": [
+    "ibacm@44.0-2",
+    "ibsim-utils@0.10-2",
+    "ibverbs-providers@39.0-1",
+    "ibverbs-providers@44.0-2",
+    "ibverbs-utils@44.0-2",
+    "infiniband-diags@44.0-2",
+    "libibmad-dev@39.0-1",
+    "libibmad-dev@44.0-2",
+    "libibmad5@39.0-1",
+    "libibmad5@44.0-2",
+    "libibnetdisc-dev@39.0-1",
+    "libibnetdisc-dev@44.0-2",
+    "libibnetdisc5@39.0-1",
+    "libibnetdisc5@44.0-2",
+    "libibumad-dev@39.0-1",
+    "libibumad-dev@44.0-2",
+    "libibumad3@39.0-1",
+    "libibumad3@44.0-2",
+    "libibverbs-dev@39.0-1",
+    "libibverbs-dev@44.0-2"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stderr.txt",
+  "batch_elapsed_ms": 283289,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unclear",
+      "confidence": "medium",
+      "recommended_registry_action": "no_registry_change",
+      "responsive_steward_name": "Linux RDMA",
+      "responsive_steward_kind": "project_org",
+      "suggested_responsive_steward_slug": "linux-rdma",
+      "suggested_primary_github_owner": "linux-rdma",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Collaborative technical project namespace, but the evidence does not show a distinct institutional steward."
+    }
+  }
+}

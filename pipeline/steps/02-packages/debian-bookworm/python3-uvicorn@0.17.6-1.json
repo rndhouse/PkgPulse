@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-uvicorn@0.17.6-1",
+  "homepage": "https://github.com/encode/uvicorn/",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e75cc6d39c5e4498cde2d435e2b1e8905ee241fe84420be355a7f4266db5318c",
+  "raw_entry": "Package: python3-uvicorn\nSource: python-uvicorn\nVersion: 0.17.6-1\nInstalled-Size: 212\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nDepends: python3-wsproto, python3-asgiref, python3-click, python3-h11, python3-typing-extensions | python3 (>> 3.8), python3:any\nSuggests: python-uvicorn-doc\nEnhances: python3-gunicorn\nDescription: ASGI server implementation, using uvloop and httptools (Python3 version)\nHomepage: https://github.com/encode/uvicorn/\nDescription-md5: 92603f5142cadb20bc69720f9404f16e\nSection: python\nPriority: optional\nFilename: pool/main/p/python-uvicorn/python3-uvicorn_0.17.6-1_all.deb\nSize: 39712\nMD5sum: 1cf7b6413ba2990fdf030cba235f45b4\nSHA256: e75cc6d39c5e4498cde2d435e2b1e8905ee241fe84420be355a7f4266db5318c"
+}

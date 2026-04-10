@@ -1,0 +1,8 @@
+{
+  "package_id": "libxcompshad3@2:3.5.99.26-5+deb12u1",
+  "homepage": "https://github.com/ArcticaProject/nx-libs/",
+  "maintainer": "Debian Remote Maintainers <debian-remote@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d906696edb469486bed25ef21c976caae53027fd863ef0e42b7f7a5b1dcec78d",
+  "raw_entry": "Package: libxcompshad3\nSource: nx-libs\nVersion: 2:3.5.99.26-5+deb12u1\nInstalled-Size: 375\nMaintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>\nArchitecture: amd64\nReplaces: nxcompshad\nDepends: libnx-x11-6 (= 2:3.5.99.26-5+deb12u1), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5), libx11-6, libxdamage1 (>= 1:1.1), libxext6, libxrandr2, libxtst6\nBreaks: nxcompshad (<= 3.5.1)\nDescription: NX shadowing library\nMulti-Arch: same\nHomepage: https://github.com/ArcticaProject/nx-libs/\nDescription-md5: 8c553b25dba2dbcfab51648e90c6f00d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/n/nx-libs/libxcompshad3_3.5.99.26-5+deb12u1_amd64.deb\nSize: 205300\nMD5sum: 4c8697dec317c16cd24c48971d759ad5\nSHA256: d906696edb469486bed25ef21c976caae53027fd863ef0e42b7f7a5b1dcec78d"
+}

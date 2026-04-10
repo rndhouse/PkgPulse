@@ -1,0 +1,8 @@
+{
+  "package_id": "libmotif-common@2.3.8-3",
+  "homepage": "https://motif.ics.com/",
+  "maintainer": "Graham Inggs <ginggs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ea89e7bd1549c1a7a26ea3c8f64154008be6685bd8bf8506bcf231ab88ef01c2",
+  "raw_entry": "Package: libmotif-common\nSource: motif\nVersion: 2.3.8-3\nInstalled-Size: 127\nMaintainer: Graham Inggs <ginggs@debian.org>\nArchitecture: all\nReplaces: libmotif3 (<< 2.3.3-2), libmotif4 (<< 2.3.4)\nPre-Depends: x11-common (>= 1:7.0.0)\nBreaks: libmotif3 (<< 2.3.3-2), libmotif4 (<< 2.3.4)\nDescription: Motif - common files\nMulti-Arch: foreign\nHomepage: https://motif.ics.com/\nDescription-md5: d91fa974c4776914380a3919f93ff4c1\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/motif/libmotif-common_2.3.8-3_all.deb\nSize: 40544\nMD5sum: 0ecac01862f2ff0898826fd6a6014f1d\nSHA256: ea89e7bd1549c1a7a26ea3c8f64154008be6685bd8bf8506bcf231ab88ef01c2"
+}

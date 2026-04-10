@@ -1,0 +1,8 @@
+{
+  "package_id": "ceph-mds@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c3f6d32146b124f9726e2e66c1c0ab4574f1a7f438af09aac38b254de272f79e",
+  "raw_entry": "Package: ceph-mds\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 7489\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: ceph, ceph-base (= 16.2.15+ds-0+deb12u1), libc6 (>= 2.34), libfmt9 (>= 9.1.0+ds1), libgcc-s1 (>= 3.0), liblua5.3-0, librados2 (>= 16.2.15+ds), libstdc++6 (>= 12)\nRecommends: ceph-common, ceph-fuse, libcephfs2\nDescription: metadata server for the ceph distributed file system\nHomepage: http://ceph.com/\nDescription-md5: d37d51a4735a093f21799c80f707168f\nSection: admin\nPriority: optional\nFilename: pool/main/c/ceph/ceph-mds_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 2280068\nMD5sum: bb5587b7ce9a3152707f7411473637c4\nSHA256: c3f6d32146b124f9726e2e66c1c0ab4574f1a7f438af09aac38b254de272f79e"
+}

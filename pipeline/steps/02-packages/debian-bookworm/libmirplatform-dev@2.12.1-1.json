@@ -1,0 +1,8 @@
+{
+  "package_id": "libmirplatform-dev@2.12.1-1",
+  "homepage": "https://mir-server.io/",
+  "maintainer": "Debian Mir Team <team+mir@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "de319152774ad71d86e42186774ffda09040da1f0e2868921043e7cd103a5e5f",
+  "raw_entry": "Package: libmirplatform-dev\nSource: mir\nVersion: 2.12.1-1\nInstalled-Size: 276\nMaintainer: Debian Mir Team <team+mir@tracker.debian.org>\nArchitecture: amd64\nReplaces: libmirplatform (<< 0.6)\nDepends: libmirplatform24 (= 2.12.1-1), libmircommon-dev (= 2.12.1-1), libboost-program-options-dev\nBreaks: libmirplatform (<< 0.6)\nDescription: Mir Display Server - platform library - development headers\nMulti-Arch: same\nHomepage: https://mir-server.io/\nDescription-md5: 655d1f596b349ea259ab7c18e083e374\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/m/mir/libmirplatform-dev_2.12.1-1_amd64.deb\nSize: 42692\nMD5sum: f8b2bd882507592133909eb7efcfeb2d\nSHA256: de319152774ad71d86e42186774ffda09040da1f0e2868921043e7cd103a5e5f"
+}

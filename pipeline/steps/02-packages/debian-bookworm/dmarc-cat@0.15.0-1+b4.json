@@ -1,0 +1,8 @@
+{
+  "package_id": "dmarc-cat@0.15.0-1+b4",
+  "homepage": "https://github.com/keltia/dmarc-cat",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d30c8c146ad5be8417ddbf102dfaff871c2620646fd215f8a9c7581bf5fea93b",
+  "raw_entry": "Package: dmarc-cat\nSource: dmarc-cat (0.15.0-1)\nVersion: 0.15.0-1+b4\nInstalled-Size: 4675\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgpgme11 (>= 1.4.1)\nDescription: decode DMARC reports\nHomepage: https://github.com/keltia/dmarc-cat\nBuilt-Using: golang-1.19 (= 1.19.8-2), golang-github-cespare-xxhash (= 2.1.1-2), golang-github-intel-tfortools (= 0.2.0-1.1), golang-github-keltia-archive (= 0.8.0-2), golang-github-klauspost-compress (= 1.15.12+ds1-3), golang-github-pkg-errors (= 0.9.1-2), golang-github-proglottis-gpgme (= 0.1.1-2)\nDescription-md5: d9c96d25e1be67f1569e56b3a3736613\nSection: devel\nPriority: optional\nFilename: pool/main/d/dmarc-cat/dmarc-cat_0.15.0-1+b4_amd64.deb\nSize: 1575500\nMD5sum: 68e06d47fd21e6001d7409928458b6cb\nSHA256: d30c8c146ad5be8417ddbf102dfaff871c2620646fd215f8a9c7581bf5fea93b"
+}

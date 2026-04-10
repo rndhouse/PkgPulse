@@ -1,0 +1,8 @@
+{
+  "package_id": "shadowsocks-libev@3.3.5+ds-10",
+  "homepage": "https://www.shadowsocks.org",
+  "maintainer": "Debian Bridges Team <team+bridges@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f1c90af0b7ebba8e1617f73e20edd97b46d7a85093fa516962fa04d9fa2ee798",
+  "raw_entry": "Package: shadowsocks-libev\nVersion: 3.3.5+ds-10\nInstalled-Size: 761\nMaintainer: Debian Bridges Team <team+bridges@tracker.debian.org>\nArchitecture: amd64\nDepends: libcap2-bin, lsb-base, libbloom1 (>= 1.6), libc-ares2 (>= 1.11.0~rc1), libc6 (>= 2.34), libcork16 (>= 0.15.0), libcorkipset1 (>= 1.1.1), libev4 (>= 1:4.04), libjsonparser1.1 (>= 1.1.0), libmbedcrypto7 (>= 2.28.0), libpcre3, libsodium23 (>= 1.0.12)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: haveged, kcptun, simple-obfs\nDescription: lightweight and secure socks5 proxy\nHomepage: https://www.shadowsocks.org\nDescription-md5: e8784518bf0b02b51920bab00c38344d\nSection: net\nPriority: optional\nFilename: pool/main/s/shadowsocks-libev/shadowsocks-libev_3.3.5+ds-10_amd64.deb\nSize: 176560\nMD5sum: fb4875d434153965c44550de34418ca9\nSHA256: f1c90af0b7ebba8e1617f73e20edd97b46d7a85093fa516962fa04d9fa2ee798"
+}

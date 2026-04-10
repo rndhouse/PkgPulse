@@ -1,0 +1,8 @@
+{
+  "package_id": "libuno-cppu3@4:7.4.7-1+deb12u10",
+  "homepage": "http://www.libreoffice.org",
+  "maintainer": "Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ef0560af2689d3cfad48327127cb6275042f0ab8a5cc91abe25629d0f75d72ca",
+  "raw_entry": "Package: libuno-cppu3\nSource: libreoffice\nVersion: 4:7.4.7-1+deb12u10\nInstalled-Size: 243\nMaintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>\nArchitecture: amd64\nReplaces: uno-libs3, ure (<< 5.0.0~rc2-1)\nDepends: libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 12), libuno-sal3 (>= 6.4.0~beta), libuno-salhelpergcc3-3 (>= 1.4.0)\nBreaks: libreoffice-core (<< 1:4.3.0~), uno-libs3\nDescription: LibreOffice UNO runtime environment -- CPPU public library\nHomepage: http://www.libreoffice.org\nDescription-md5: 0775b20a656f30e0dc0529445a3b2e06\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libr/libreoffice/libuno-cppu3_7.4.7-1+deb12u10_amd64.deb\nSize: 101920\nMD5sum: e832ac04811182b3ae3f8c36d5e5a985\nSHA256: ef0560af2689d3cfad48327127cb6275042f0ab8a5cc91abe25629d0f75d72ca"
+}

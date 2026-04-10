@@ -1,0 +1,8 @@
+{
+  "package_id": "valgrind@1:3.18.1-1ubuntu2",
+  "homepage": "http://www.valgrind.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Alessandro Ghedini <ghedo@debian.org>",
+  "sha256": "8376c1524d187246eb09b15531c83d83567bdbc609880622a05bc8126558a221",
+  "raw_entry": "Package: valgrind\nArchitecture: amd64\nVersion: 1:3.18.1-1ubuntu2\nPriority: optional\nSection: devel\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Alessandro Ghedini <ghedo@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 77484\nDepends: libc6 (>= 2.34), libc6-i386 (>= 2.34), libc6-dbg\nRecommends: gdb\nSuggests: valgrind-dbg, valgrind-mpi, kcachegrind, alleyoop, valkyrie (>> 1.3.0)\nBreaks: valgrind-dev\nReplaces: valgrind-dev\nFilename: pool/main/v/valgrind/valgrind_3.18.1-1ubuntu2_amd64.deb\nSize: 14094056\nMD5sum: 252683f1efc0a9148e0260581be2c76f\nSHA1: 86994769bd1c69b3e3b1e1e34d05717e9db1864e\nSHA256: 8376c1524d187246eb09b15531c83d83567bdbc609880622a05bc8126558a221\nSHA512: d6eb841649e6508b486e9b31e16677c70b62d297f75e61b7cb135f52c1bb051d48899750d89c50a922145c826f5b7442ab2011756a749f9ce4ac7b5efca3fe38\nHomepage: http://www.valgrind.org/\nDescription: instrumentation framework for building dynamic analysis tools\nDescription-md5: 0cb016d4f438ed8069cda723e3bb7786"
+}

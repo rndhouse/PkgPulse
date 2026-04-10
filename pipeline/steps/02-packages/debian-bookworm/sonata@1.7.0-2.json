@@ -1,0 +1,8 @@
+{
+  "package_id": "sonata@1.7.0-2",
+  "homepage": "https://www.nongnu.org/sonata/",
+  "maintainer": "mpd maintainers <pkg-mpd-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "988b42226b6e371b4460eeadd50a0133e550b41f9044b3a54a83618e981ecb10",
+  "raw_entry": "Package: sonata\nVersion: 1.7.0-2\nInstalled-Size: 1578\nMaintainer: mpd maintainers <pkg-mpd-maintainers@lists.alioth.debian.org>\nArchitecture: all\nProvides: mpd-client\nDepends: gir1.2-gdkpixbuf-2.0, gir1.2-glib-2.0, gir1.2-gtk-3.0, gir1.2-pango-1.0, python3-dbus, python3-gi, python3-mpd (>= 2.0), python3:any\nRecommends: python3-tagpy (>= 2013.1)\nDescription: GTK+ client for the Music Player Daemon (MPD)\nHomepage: https://www.nongnu.org/sonata/\nDescription-md5: d8eddc7f98946112ed3baba65d04362d\nTag: implemented-in::python, interface::graphical, interface::x11,\n network::client, role::program, scope::application, sound::player,\n uitoolkit::gtk, use::playing, works-with::audio, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/s/sonata/sonata_1.7.0-2_all.deb\nSize: 295596\nMD5sum: 10e116716a09c0c3f66e61016eac98c6\nSHA256: 988b42226b6e371b4460eeadd50a0133e550b41f9044b3a54a83618e981ecb10"
+}

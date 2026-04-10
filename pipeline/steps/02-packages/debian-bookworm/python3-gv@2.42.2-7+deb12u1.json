@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-gv@2.42.2-7+deb12u1",
+  "homepage": "https://www.graphviz.org/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "27cc2aeb71136140e22fe6e726c3a760af7b165b5a3acf4ce84733df93bbc417",
+  "raw_entry": "Package: python3-gv\nSource: graphviz\nVersion: 2.42.2-7+deb12u1\nInstalled-Size: 263\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: libgv-python (<< 2.40.1-0~)\nDepends: libc6 (>= 2.14), libcgraph6, libgcc-s1 (>= 3.0), libgvc6, libstdc++6 (>= 4.1.1), python3 (<< 3.12), python3 (>= 3.11~), python3:any\nBreaks: libgv-python (<< 2.40.1-0~)\nDescription: Python3 bindings for graphviz\nHomepage: https://www.graphviz.org/\nDescription-md5: 3b4cf31a508df299de2062cf7bfdf1ba\nSection: python\nPriority: optional\nFilename: pool/main/g/graphviz/python3-gv_2.42.2-7+deb12u1_amd64.deb\nSize: 55420\nMD5sum: 01e83faadbea51677abd30291c1f49ca\nSHA256: 27cc2aeb71136140e22fe6e726c3a760af7b165b5a3acf4ce84733df93bbc417"
+}

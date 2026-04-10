@@ -1,0 +1,8 @@
+{
+  "package_id": "corekeeper@1.7",
+  "homepage": null,
+  "maintainer": "Paul Wise <pabs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "17c2bc3b29892b8dc7098f4fd5ea5a950e17983c49ca25391a947defdefa71ae",
+  "raw_entry": "Package: corekeeper\nVersion: 1.7\nInstalled-Size: 34\nMaintainer: Paul Wise <pabs@debian.org>\nArchitecture: amd64\nReplaces: core-dump-handler\nProvides: core-dump-handler\nDepends: procps\nConflicts: core-dump-handler\nDescription: enable core files and report crashes to the sysadmin\nDescription-md5: 287acd254e78c838d144e6715f2ca91f\nTag: admin::TODO, admin::logging, admin::monitoring, implemented-in::shell,\n interface::daemon, role::plugin, role::program, scope::utility,\n use::monitor, works-with::mail\nSection: admin\nPriority: optional\nFilename: pool/main/c/corekeeper/corekeeper_1.7_amd64.deb\nSize: 6476\nMD5sum: 03062d5d09f9b1e432612902572f90ec\nSHA256: 17c2bc3b29892b8dc7098f4fd5ea5a950e17983c49ca25391a947defdefa71ae"
+}

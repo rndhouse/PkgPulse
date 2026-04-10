@@ -1,0 +1,8 @@
+{
+  "package_id": "ocl-icd-opencl-dev@2.3.1-1",
+  "homepage": "https://github.com/OCL-dev/ocl-icd",
+  "maintainer": "Debian OpenCL Maintainers <pkg-opencl-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7b99ff593eed41f42882e663fe6b841fb81a24434e01d9eec762225cb0722638",
+  "raw_entry": "Package: ocl-icd-opencl-dev\nSource: ocl-icd\nVersion: 2.3.1-1\nInstalled-Size: 23\nMaintainer: Debian OpenCL Maintainers <pkg-opencl-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: amd-libopencl1 (<< 1:13.4-4~), opencl-dev\nProvides: opencl-dev\nDepends: opencl-c-headers | opencl-headers, opencl-clhpp-headers | opencl-headers, ocl-icd-libopencl1 (= 2.3.1-1)\nRecommends: libgl-dev\nConflicts: opencl-dev\nBreaks: amd-libopencl1 (<< 1:13.4-4~)\nDescription: OpenCL development files\nMulti-Arch: same\nHomepage: https://github.com/OCL-dev/ocl-icd\nDescription-md5: 8af8228760b2fe7855ca83f0ba976060\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/o/ocl-icd/ocl-icd-opencl-dev_2.3.1-1_amd64.deb\nSize: 11620\nMD5sum: 035d3f279383daa3ca5eb8946dcc5b93\nSHA256: 7b99ff593eed41f42882e663fe6b841fb81a24434e01d9eec762225cb0722638"
+}

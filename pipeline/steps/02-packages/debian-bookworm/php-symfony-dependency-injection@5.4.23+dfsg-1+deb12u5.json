@@ -1,0 +1,8 @@
+{
+  "package_id": "php-symfony-dependency-injection@5.4.23+dfsg-1+deb12u5",
+  "homepage": "https://symfony.com/doc/5.4/components/dependency_injection.html",
+  "maintainer": "Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "76059644605c27b45e67178b1c3f0d6b242e5a06d26e5f7bc1d61bd338e9bc4c",
+  "raw_entry": "Package: php-symfony-dependency-injection\nSource: symfony\nVersion: 5.4.23+dfsg-1+deb12u5\nInstalled-Size: 900\nMaintainer: Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>\nArchitecture: all\nProvides: php-psr-container-implementation (= 1.0), php-symfony-service-implementation\nDepends: php-common, php-psr-container (>= 1.1.1), php-psr-container (<< 2~~), php-symfony-deprecation-contracts, php-symfony-service-contracts\nSuggests: php-symfony-yaml, php-symfony-config, php-symfony-finder, php-symfony-expression-language, php-symfony-proxy-manager-bridge\nBreaks: php-psr, php-symfony-config (<< 5.3~~), php-symfony-finder (<< 4.4~~), php-symfony-proxy-manager-bridge (<< 4.4~~), php-symfony-yaml (<< 4.4.26~~)\nDescription: standardize and centralize construction of objects\nHomepage: https://symfony.com/doc/5.4/components/dependency_injection.html\nDescription-md5: cb1e6f96bcc2eeb1aee8acd31b23e2fb\nSection: php\nPriority: optional\nFilename: pool/main/s/symfony/php-symfony-dependency-injection_5.4.23+dfsg-1+deb12u5_all.deb\nSize: 123748\nMD5sum: 6e313d667542fbc4dda1aeaf6c1f3f04\nSHA256: 76059644605c27b45e67178b1c3f0d6b242e5a06d26e5f7bc1d61bd338e9bc4c"
+}

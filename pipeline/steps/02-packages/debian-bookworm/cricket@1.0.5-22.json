@@ -1,0 +1,8 @@
+{
+  "package_id": "cricket@1.0.5-22",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "85757494c1d27f1d5e5745395b90d9d172adf4e4ccb0b548b2e7eb7d3730ec1b",
+  "raw_entry": "Package: cricket\nVersion: 1.0.5-22\nInstalled-Size: 1143\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.2.5), perl:any, libtimedate-perl, libsnmp-session-perl, librrds-perl (>= 1.0.10), libdigest-md5-perl, cron\nRecommends: logrotate, apache2 | httpd\nSuggests: libwww-perl, libtime-hires-perl, libsnmp-perl\nDescription: Program for collection and display of time-series data\nDescription-md5: 03e1e8a573de472a25aeaf1447321186\nTag: implemented-in::perl, interface::web, network::server, role::program,\n use::monitor, use::viewing, web::cgi, works-with::db\nSection: net\nPriority: optional\nFilename: pool/main/c/cricket/cricket_1.0.5-22_amd64.deb\nSize: 375352\nMD5sum: abc23f2cd6e651e22762db5c51f49133\nSHA256: 85757494c1d27f1d5e5745395b90d9d172adf4e4ccb0b548b2e7eb7d3730ec1b"
+}

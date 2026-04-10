@@ -1,0 +1,8 @@
+{
+  "package_id": "nut-cgi@2.8.0-7",
+  "homepage": "https://networkupstools.org/",
+  "maintainer": "Laurent Bigonville <bigon@debian.org>",
+  "original_maintainer": null,
+  "sha256": "232c2b7f4cb6f38c25d01ce1acd1885dd35d1c0d6dd5a4ebe842c9b652413732",
+  "raw_entry": "Package: nut-cgi\nSource: nut\nVersion: 2.8.0-7\nInstalled-Size: 513\nMaintainer: Laurent Bigonville <bigon@debian.org>\nArchitecture: amd64\nDepends: adduser, libc6 (>= 2.34), libgd3 (>= 2.1.0~alpha~), libupsclient6 (>= 2.8.0)\nRecommends: apache2 | httpd-cgi\nSuggests: nut\nDescription: network UPS tools - web interface\nHomepage: https://networkupstools.org/\nDescription-md5: 16fe1723aea6d72223068ec8c97046eb\nTag: admin::monitoring, hardware::power, hardware::power:ups, interface::web,\n role::plugin, role::program, scope::utility, web::cgi\nSection: admin\nPriority: optional\nFilename: pool/main/n/nut/nut-cgi_2.8.0-7_amd64.deb\nSize: 375088\nMD5sum: 2e032d49530602dc0b4bf78e7818a62d\nSHA256: 232c2b7f4cb6f38c25d01ce1acd1885dd35d1c0d6dd5a4ebe842c9b652413732"
+}

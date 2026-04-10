@@ -1,0 +1,8 @@
+{
+  "package_id": "liblapacke-dev@3.10.0-2ubuntu1",
+  "homepage": "https://www.netlib.org/lapack/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "sha256": "728598f981ceabf0a867d46c5508d830bd235f0581d53b048e246be6409a8b70",
+  "raw_entry": "Package: liblapacke-dev\nArchitecture: amd64\nVersion: 3.10.0-2ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: lapack\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 8402\nDepends: liblapacke (= 3.10.0-2ubuntu1), libblas-dev | libblas.so, liblapack-dev | liblapack.so, libtmglib-dev\nSuggests: liblapack-doc\nBreaks: liblapacke (<< 3.8.0-3)\nReplaces: liblapacke (<< 3.8.0-3)\nFilename: pool/main/l/lapack/liblapacke-dev_3.10.0-2ubuntu1_amd64.deb\nSize: 357552\nMD5sum: 264e325ed34ee3c1a6d903047eabe878\nSHA1: 444c1de6c94be1e6f3f3c5a903e6961389002a6b\nSHA256: 728598f981ceabf0a867d46c5508d830bd235f0581d53b048e246be6409a8b70\nSHA512: a708b2ade1c3af27106f4e988310f7154d6761b0d0e695c96beaacfa3bdff217fc597f220ec317d804cb8f9c23505731377c5a1f4482d187f7702ad133d3b010\nHomepage: https://www.netlib.org/lapack/\nDescription: Library of linear algebra routines 3 () - Headers\nDescription-md5: e97de7249347d36cf58b5c7db290067a"
+}

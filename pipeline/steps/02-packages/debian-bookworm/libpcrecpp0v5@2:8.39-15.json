@@ -1,0 +1,8 @@
+{
+  "package_id": "libpcrecpp0v5@2:8.39-15",
+  "homepage": null,
+  "maintainer": "Matthew Vernon <matthew@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ee96bb35fb076ded4ceeb24720d46beb553b3b34b35250a5e694832e8701e175",
+  "raw_entry": "Package: libpcrecpp0v5\nSource: pcre3\nVersion: 2:8.39-15\nInstalled-Size: 184\nMaintainer: Matthew Vernon <matthew@debian.org>\nArchitecture: amd64\nReplaces: libpcre3 (<< 6.4-1.1), libpcrecpp0\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libpcre3, libstdc++6 (>= 5.2)\nConflicts: libpcre3 (<< 6.4-1.1), libpcrecpp0\nDescription: Old Perl 5 Compatible Regular Expression Library - C++ runtime files\nMulti-Arch: same\nDescription-md5: a75b9df61cfc780d752c70f10b2a1fb0\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/pcre3/libpcrecpp0v5_8.39-15_amd64.deb\nSize: 142988\nMD5sum: 6b9de3a205e0b879e8f44d158ee44c6f\nSHA256: ee96bb35fb076ded4ceeb24720d46beb553b3b34b35250a5e694832e8701e175"
+}

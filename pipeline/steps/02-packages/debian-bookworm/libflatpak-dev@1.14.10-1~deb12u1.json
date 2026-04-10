@@ -1,0 +1,8 @@
+{
+  "package_id": "libflatpak-dev@1.14.10-1~deb12u1",
+  "homepage": "https://flatpak.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f8acea10ef284c318ba5cb5502d39b58071be0e9372daebb05dd8f6416943421",
+  "raw_entry": "Package: libflatpak-dev\nSource: flatpak\nVersion: 1.14.10-1~deb12u1\nInstalled-Size: 623\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: gir1.2-glib-2.0, gir1.2-flatpak-1.0 (= 1.14.10-1~deb12u1), libflatpak0 (= 1.14.10-1~deb12u1), libglib2.0-dev, libostree-dev (>= 2020.8), libxml2-dev (>= 2.4), pkg-config, python3:any\nRecommends: flatpak\nSuggests: gdb, ostree, python3-gi, systemd-coredump\nDescription: Application deployment framework for desktop apps (development)\nMulti-Arch: same\nHomepage: https://flatpak.org/\nDescription-md5: 4fcaa1347e5652b1c831098f39239f04\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/f/flatpak/libflatpak-dev_1.14.10-1~deb12u1_amd64.deb\nSize: 68620\nMD5sum: 6cddee875a3e6b2df06fad3c7ce96f5c\nSHA256: f8acea10ef284c318ba5cb5502d39b58071be0e9372daebb05dd8f6416943421"
+}

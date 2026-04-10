@@ -1,0 +1,8 @@
+{
+  "package_id": "pktstat@1.8.5-8",
+  "homepage": "https://github.com/dleonard0/pktstat",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "61beebe8947dd2de3f6a316d6ec280404804261e6cdb907508bca8ade9bad3f6",
+  "raw_entry": "Package: pktstat\nVersion: 1.8.5-8\nInstalled-Size: 88\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libncurses6 (>= 6), libpcap0.8 (>= 0.9.8), libtinfo6 (>= 6)\nDescription: top-like utility for network connections usage\nHomepage: https://github.com/dleonard0/pktstat\nDescription-md5: b265fdd1e85454f53c88c406901a6183\nTag: admin::monitoring, implemented-in::c, interface::text-mode,\n network::scanner, protocol::ftp, protocol::http, role::program,\n scope::utility, uitoolkit::ncurses, use::monitor,\n works-with::network-traffic\nSection: net\nPriority: optional\nFilename: pool/main/p/pktstat/pktstat_1.8.5-8_amd64.deb\nSize: 35096\nMD5sum: 45bd26fe869e1ee4ff7e5b6d122f006b\nSHA256: 61beebe8947dd2de3f6a316d6ec280404804261e6cdb907508bca8ade9bad3f6"
+}

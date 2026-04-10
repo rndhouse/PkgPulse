@@ -1,0 +1,8 @@
+{
+  "package_id": "libdaxctl-dev@72.1-1",
+  "homepage": "https://github.com/pmem/ndctl",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Adam Borowski <kilobyte@angband.pl>",
+  "sha256": "f4dfc538d9283e4757120940f31cc8541df015de167b3ac62aed0c890c467f67",
+  "raw_entry": "Package: libdaxctl-dev\nArchitecture: amd64\nVersion: 72.1-1\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: ndctl\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Adam Borowski <kilobyte@angband.pl>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 35\nDepends: libdaxctl1 (= 72.1-1)\nBreaks: libndctl-dev (<< 63-1.3~)\nReplaces: libndctl-dev (<< 63-1.3~)\nFilename: pool/main/n/ndctl/libdaxctl-dev_72.1-1_amd64.deb\nSize: 4296\nMD5sum: 250c8e5de469377939090e62dbc9de2b\nSHA1: 20a5cfc44f9d8e8aef1756798e56051f7783d815\nSHA256: f4dfc538d9283e4757120940f31cc8541df015de167b3ac62aed0c890c467f67\nSHA512: a3a301f8b09a6897eb4b7808f37ec4f65172fe7f79cb7b6feae1d20b5f7703381782e9463f0604e9a58bbf05c6e572038ee2ccd62d80f4730d213fec1656aa0f\nHomepage: https://github.com/pmem/ndctl\nDescription: Development files for libdaxctl\nDescription-md5: 9ab313052268f772a3532f3f94a4009d"
+}

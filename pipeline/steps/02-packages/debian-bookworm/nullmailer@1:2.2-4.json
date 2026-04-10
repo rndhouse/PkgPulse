@@ -1,0 +1,8 @@
+{
+  "package_id": "nullmailer@1:2.2-4",
+  "homepage": "http://untroubled.org/nullmailer/",
+  "maintainer": "David Bremner <bremner@debian.org>",
+  "original_maintainer": null,
+  "sha256": "44f835486e29de263a5c20b718822eeb37a12d5aa78cf4c44514cf1e6f62ec6e",
+  "raw_entry": "Package: nullmailer\nVersion: 1:2.2-4\nInstalled-Size: 474\nMaintainer: David Bremner <bremner@debian.org>\nArchitecture: amd64\nReplaces: mail-transport-agent\nProvides: mail-transport-agent\nDepends: debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34), libgnutls30 (>= 3.7.5), libstdc++6 (>= 5)\nConflicts: mail-transport-agent\nDescription: simple relay-only mail transport agent\nHomepage: http://untroubled.org/nullmailer/\nDescription-md5: cf5bb13c21a01ffa34dc0048e9689c33\nTag: interface::daemon, mail::transport-agent, network::server,\n protocol::smtp, role::program, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/n/nullmailer/nullmailer_2.2-4_amd64.deb\nSize: 100436\nMD5sum: 4292e87626ea6a459f1430d56f84e635\nSHA256: 44f835486e29de263a5c20b718822eeb37a12d5aa78cf4c44514cf1e6f62ec6e"
+}

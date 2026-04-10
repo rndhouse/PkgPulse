@@ -1,0 +1,8 @@
+{
+  "package_id": "gdc-11-multilib-mips64-linux-gnuabi64@11.3.0-8cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d2ee1d41a542e58e7da65b0d83bbb0f3ae745e7954d695d8b500df144c819dcb",
+  "raw_entry": "Package: gdc-11-multilib-mips64-linux-gnuabi64\nSource: gcc-11-cross-mipsen (5+c3)\nVersion: 11.3.0-8cross1\nInstalled-Size: 6\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-11-mips64-linux-gnuabi64-base (>= 11), gdc-11-mips64-linux-gnuabi64 (= 11.3.0-8cross1), gcc-11-multilib-mips64-linux-gnuabi64 (= 11.3.0-8cross1), lib32gphobos-11-dev-mips64-cross (>= 11.3.0-8cross1), libn32gphobos-11-dev-mips64-cross (>= 11.3.0-8cross1)\nDescription: GNU D compiler (version 2, multilib support) (cross compiler for mips64 architecture)\nMulti-Arch: foreign\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-11 (= 11.3.0-8)\nDescription-md5: 2b15c36aaca8595bb3c0f3bbaa910a59\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-11-cross-mipsen/gdc-11-multilib-mips64-linux-gnuabi64_11.3.0-8cross1_amd64.deb\nSize: 1180\nMD5sum: e8496809ac4ef3fdabaaa2197a603827\nSHA256: d2ee1d41a542e58e7da65b0d83bbb0f3ae745e7954d695d8b500df144c819dcb"
+}

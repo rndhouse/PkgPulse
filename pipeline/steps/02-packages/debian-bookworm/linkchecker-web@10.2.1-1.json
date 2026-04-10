@@ -1,0 +1,8 @@
+{
+  "package_id": "linkchecker-web@10.2.1-1",
+  "homepage": "https://linkcheck.github.io/linkchecker/",
+  "maintainer": "Antoine Beaupré <anarcat@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a3a084724c10f7e023e806fe25e330f144dc5153d2e13249c8696a92cd9a1a2a",
+  "raw_entry": "Package: linkchecker-web\nSource: linkchecker\nVersion: 10.2.1-1\nInstalled-Size: 75\nMaintainer: Antoine Beaupré <anarcat@debian.org>\nArchitecture: all\nDepends: linkchecker, python3\nRecommends: apache2 | httpd, libapache2-mod-wsgi | httpd-wsgi\nDescription: check websites and HTML documents for broken links (web client)\nHomepage: https://linkcheck.github.io/linkchecker/\nDescription-md5: 25e25942cd44ec0467a1f3008b95c0aa\nSection: web\nPriority: optional\nFilename: pool/main/l/linkchecker/linkchecker-web_10.2.1-1_all.deb\nSize: 44136\nMD5sum: 7299bf99df49ecf1cd6cb005fed1bbd9\nSHA256: a3a084724c10f7e023e806fe25e330f144dc5153d2e13249c8696a92cd9a1a2a"
+}

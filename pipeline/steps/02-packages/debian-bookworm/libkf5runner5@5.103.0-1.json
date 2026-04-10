@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5runner5@5.103.0-1",
+  "homepage": "https://invent.kde.org/frameworks/krunner",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "69935ebe15d9bf0dfe2c322e58f93d9a0f2d598de4b61958722da9ed7f01c767",
+  "raw_entry": "Package: libkf5runner5\nSource: krunner\nVersion: 5.103.0-1\nInstalled-Size: 323\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: kio, libc6 (>= 2.29), libkf5activities5 (>= 5.103.0~), libkf5configcore5 (>= 5.103.0~), libkf5coreaddons5 (>= 5.103.0~), libkf5i18n5 (>= 5.103.0~), libkf5kiocore5 (>= 5.103.0~), libkf5plasma5 (>= 5.103.0~), libkf5service-bin, libkf5service5 (>= 5.103.0~), libkf5threadweaver5 (>= 5.103.0~), libqt5core5a (>= 5.15.2~), libqt5dbus5 (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~), libqt5widgets5 (>= 5.15.2~), libstdc++6 (>= 5)\nRecommends: qml-module-org-kde-runnermodel (= 5.103.0-1)\nDescription: Used to write plugins loaded at runtime called \"Runners\".\nMulti-Arch: same\nHomepage: https://invent.kde.org/frameworks/krunner\nDescription-md5: b17102c9303e509e472a635118a4fe2a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/krunner/libkf5runner5_5.103.0-1_amd64.deb\nSize: 92684\nMD5sum: 0cae599c357ff164b421a42a09f383dd\nSHA256: 69935ebe15d9bf0dfe2c322e58f93d9a0f2d598de4b61958722da9ed7f01c767"
+}

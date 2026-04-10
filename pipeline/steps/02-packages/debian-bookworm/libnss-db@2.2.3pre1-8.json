@@ -1,0 +1,8 @@
+{
+  "package_id": "libnss-db@2.2.3pre1-8",
+  "homepage": "http://www.gnu.org/software/libc/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "357a921445d533d82f87b9bd47dda9d48af9510e5b0b1491c74c4d9a5facc7a2",
+  "raw_entry": "Package: libnss-db\nVersion: 2.2.3pre1-8\nInstalled-Size: 108\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>> 2.36), libc6 (<< 2.37), libdb5.3, libselinux1 (>= 3.1~)\nDescription: NSS module for using Berkeley Databases as a naming service\nHomepage: http://www.gnu.org/software/libc/\nDescription-md5: 86085c093ffb06245b4f694a84b2427a\nTag: devel::library, role::plugin, role::program, use::configuring\nSection: admin\nPriority: optional\nFilename: pool/main/libn/libnss-db/libnss-db_2.2.3pre1-8_amd64.deb\nSize: 23168\nMD5sum: 09e1e50a0f95e75313123207f1cd0cef\nSHA256: 357a921445d533d82f87b9bd47dda9d48af9510e5b0b1491c74c4d9a5facc7a2"
+}

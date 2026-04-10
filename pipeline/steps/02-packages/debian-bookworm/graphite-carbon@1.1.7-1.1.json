@@ -1,0 +1,8 @@
+{
+  "package_id": "graphite-carbon@1.1.7-1.1",
+  "homepage": "https://github.com/graphite-project/carbon",
+  "maintainer": "Debian Graphite Group <team+debian-graphite-team@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ae77c055767fcf363db7f1be41ae62a62738aac906d6699f8e91027a00db3622",
+  "raw_entry": "Package: graphite-carbon\nVersion: 1.1.7-1.1\nInstalled-Size: 365\nMaintainer: Debian Graphite Group <team+debian-graphite-team@tracker.debian.org>\nArchitecture: all\nDepends: adduser, lsb-base, python3-twisted, python3-cachetools, python3-urllib3, python3-whisper (>= 1.1.4), debconf (>= 0.5) | debconf-2.0, python3:any\nSuggests: graphite-web\nDescription: backend data caching and persistence daemon for Graphite\nHomepage: https://github.com/graphite-project/carbon\nDescription-md5: 81181f1ab7b63c53be5b1e2e74416690\nSection: utils\nPriority: optional\nFilename: pool/main/g/graphite-carbon/graphite-carbon_1.1.7-1.1_all.deb\nSize: 78400\nMD5sum: e75e0d786189475a94fe4bc31214b4b1\nSHA256: ae77c055767fcf363db7f1be41ae62a62738aac906d6699f8e91027a00db3622"
+}

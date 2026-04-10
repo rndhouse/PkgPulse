@@ -1,0 +1,8 @@
+{
+  "package_id": "libncbi6-dev@6.1.20170106+dfsg1-10",
+  "homepage": "https://www.ncbi.nlm.nih.gov/IEB/ToolBox/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7d9d8873cccd21e28ce37e122a99aff4f02145a6b1a36462cbefe2996da5e9c4",
+  "raw_entry": "Package: libncbi6-dev\nSource: ncbi-tools6\nVersion: 6.1.20170106+dfsg1-10\nInstalled-Size: 26368\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: ncbi-tools-dev\nDepends: libncbi6 (= 6.1.20170106+dfsg1-10)\nRecommends: ncbi-tools-bin\nDescription: NCBI libraries for biology applications (development files)\nMulti-Arch: same\nHomepage: https://www.ncbi.nlm.nih.gov/IEB/ToolBox/\nDescription-md5: 397e7576b7b653c951a05767d413c623\nTag: biology::peptidic, devel::lang:c, devel::library, field::biology,\n field::biology:bioinformatics, implemented-in::c,\n interface::commandline, role::devel-lib, role::program,\n science::calculation, use::analysing, use::calculating,\n use::converting, use::searching, works-with-format::plaintext,\n works-with-format::xml, works-with::biological-sequence\nSection: libdevel\nPriority: optional\nFilename: pool/main/n/ncbi-tools6/libncbi6-dev_6.1.20170106+dfsg1-10_amd64.deb\nSize: 5521140\nMD5sum: 08f0231e0a36b8064def29e07827886d\nSHA256: 7d9d8873cccd21e28ce37e122a99aff4f02145a6b1a36462cbefe2996da5e9c4"
+}

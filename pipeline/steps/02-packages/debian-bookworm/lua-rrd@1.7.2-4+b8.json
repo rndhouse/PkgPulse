@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-rrd@1.7.2-4+b8",
+  "homepage": "https://oss.oetiker.ch/rrdtool/",
+  "maintainer": "Debian RRDtool Team <team+rrdtool@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4b68de41b4ec96afb4dc3a44d61939bdcc31392aad27011d4e31e182070dc1d0",
+  "raw_entry": "Package: lua-rrd\nSource: rrdtool (1.7.2-4)\nVersion: 1.7.2-4+b8\nInstalled-Size: 187\nMaintainer: Debian RRDtool Team <team+rrdtool@tracker.debian.org>\nArchitecture: amd64\nReplaces: liblua5.1-rrd0 (<< 1.5.4-3~)\nProvides: liblua5.1-rrd0, lua5.1-rrd, lua5.2-rrd, lua5.3-rrd\nDepends: libc6 (>= 2.4), librrd8 (>= 1.4~rc2)\nBreaks: liblua5.1-rrd0 (<< 1.5.4-3~)\nDescription: time-series data storage and display system (Lua interfaces)\nMulti-Arch: same\nHomepage: https://oss.oetiker.ch/rrdtool/\nDescription-md5: 34e7abe990b5ce5b0bd02deeb2d4b843\nTag: devel::lang:lua, devel::library, implemented-in::c, role::devel-lib,\n role::program, use::measuring, use::storing, use::viewing,\n works-with::db\nSection: interpreters\nPriority: optional\nFilename: pool/main/r/rrdtool/lua-rrd_1.7.2-4+b8_amd64.deb\nSize: 102272\nMD5sum: d5d8523ce1e195432b3dcc0ad1db9959\nSHA256: 4b68de41b4ec96afb4dc3a44d61939bdcc31392aad27011d4e31e182070dc1d0"
+}

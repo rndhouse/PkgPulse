@@ -1,0 +1,8 @@
+{
+  "package_id": "libtiff-dev@4.5.0-6+deb12u3",
+  "homepage": "https://libtiff.gitlab.io/libtiff/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8b17c6a14b4aa4e6b70b68f6053c00858ac51aa9bbef5a401f154ec2855dcb5b",
+  "raw_entry": "Package: libtiff-dev\nSource: tiff\nVersion: 4.5.0-6+deb12u3\nInstalled-Size: 1277\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: libtiff4-dev (<< 4.0.3-6~), libtiff5-alt-dev (<< 4.0.3-6~), libtiff5-dev (<< 4.0.10-1~)\nDepends: libc6-dev | libc-dev, libjbig-dev, libjpeg-dev, liblzma-dev, libzstd-dev, libwebp-dev, libtiff6 (= 4.5.0-6+deb12u3), libtiffxx6 (= 4.5.0-6+deb12u3), zlib1g-dev, libdeflate-dev, liblerc-dev\nBreaks: libtiff4-dev (<< 4.0.3-6~), libtiff5-alt-dev (<< 4.0.3-6~), libtiff5-dev (<< 4.0.10-1~)\nDescription: Tag Image File Format library (TIFF), development files\nMulti-Arch: same\nHomepage: https://libtiff.gitlab.io/libtiff/\nDescription-md5: 9da8bcdaa4c04ca6ee4ae233236c1927\nTag: role::shared-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/t/tiff/libtiff-dev_4.5.0-6+deb12u3_amd64.deb\nSize: 456240\nMD5sum: 4611ba2c8b08a300cef8b2c1752916ef\nSHA256: 8b17c6a14b4aa4e6b70b68f6053c00858ac51aa9bbef5a401f154ec2855dcb5b"
+}

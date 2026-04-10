@@ -1,0 +1,8 @@
+{
+  "package_id": "libcurl4@7.88.1-10+deb12u14",
+  "homepage": "https://curl.se/",
+  "maintainer": "Alessandro Ghedini <ghedo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7a203bc59523e510aa776f1b5b1798c8f65ea58be1c1f5e35f99b5e3c988f0df",
+  "raw_entry": "Package: libcurl4\nSource: curl\nVersion: 7.88.1-10+deb12u14\nInstalled-Size: 840\nMaintainer: Alessandro Ghedini <ghedo@debian.org>\nArchitecture: amd64\nReplaces: libcurl3\nDepends: libbrotli1 (>= 0.6.0), libc6 (>= 2.34), libgssapi-krb5-2 (>= 1.17), libidn2-0 (>= 0.6), libldap-2.5-0 (>= 2.5.4), libnghttp2-14 (>= 1.50.0), libpsl5 (>= 0.16.0), librtmp1 (>= 2.3), libssh2-1 (>= 1.7.0), libssl3 (>= 3.0.0), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nRecommends: ca-certificates\nConflicts: libcurl3\nDescription: easy-to-use client-side URL transfer library (OpenSSL flavour)\nMulti-Arch: same\nHomepage: https://curl.se/\nDescription-md5: f1c7f18aba2d8ab7a7e32acea1dc61e7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/curl/libcurl4_7.88.1-10+deb12u14_amd64.deb\nSize: 391508\nMD5sum: 72a0750a6cbd7bf11a832966a933fe13\nSHA256: 7a203bc59523e510aa776f1b5b1798c8f65ea58be1c1f5e35f99b5e3c988f0df"
+}

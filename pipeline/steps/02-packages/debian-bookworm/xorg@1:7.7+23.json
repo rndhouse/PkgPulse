@@ -1,0 +1,8 @@
+{
+  "package_id": "xorg@1:7.7+23",
+  "homepage": "https://www.x.org/",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e09ce79f3789677df857b922f65dfc92202bed27bfa471f686be6a07580dc5e5",
+  "raw_entry": "Package: xorg\nVersion: 1:7.7+23\nInstalled-Size: 52\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nProvides: x-window-system, x-window-system-core\nDepends: xserver-xorg (>= 1:7.7+23), libgl1, libgl1-mesa-dri, libglu1-mesa, xfonts-base (>= 1:1.0.0-1), xfonts-100dpi (>= 1:1.0.0-1), xfonts-75dpi (>= 1:1.0.0-1), xfonts-scalable (>= 1:1.0.0-1), x11-apps, x11-session-utils, x11-utils, x11-xkb-utils, x11-xserver-utils, xauth, xinit, xfonts-utils, xkb-data, xorg-docs-core, xterm | x-terminal-emulator\nSuggests: xorg-docs, x11-xfs-utils\nDescription: X.Org X Window System\nHomepage: https://www.x.org/\nDescription-md5: f5abde5fb283cb96048a3d3a5fe06e17\nTag: hardware::input, hardware::video, interface::graphical, interface::x11,\n network::server, role::dummy, role::metapackage, role::program,\n use::driver, x11::application, x11::xserver\nSection: x11\nPriority: optional\nFilename: pool/main/x/xorg/xorg_7.7+23_amd64.deb\nSize: 39148\nMD5sum: ab64efe134cde3ec295178211381592d\nSHA256: e09ce79f3789677df857b922f65dfc92202bed27bfa471f686be6a07580dc5e5"
+}

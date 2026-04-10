@@ -1,0 +1,8 @@
+{
+  "package_id": "libasound2@1.2.8-1+b1",
+  "homepage": "https://www.alsa-project.org/",
+  "maintainer": "Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "44c77b076a7b11ae99712439022d822245b1994c435da564ebd320bb676faf4c",
+  "raw_entry": "Package: libasound2\nSource: alsa-lib (1.2.8-1)\nVersion: 1.2.8-1+b1\nInstalled-Size: 1161\nMaintainer: Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libasound2-data (>= 1.2.8-1), libc6 (>= 2.34)\nSuggests: libasound2-plugins (>= 1.0.24)\nBreaks: alsa-utils (<< 1.2.1)\nDescription: shared library for ALSA applications\nMulti-Arch: same\nHomepage: https://www.alsa-project.org/\nDescription-md5: f80c24ce80b76f9116fc6c7d1a8aa34b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/a/alsa-lib/libasound2_1.2.8-1+b1_amd64.deb\nSize: 361788\nMD5sum: 23043904d4f228b6f4d72ef1cdea49a3\nSHA256: 44c77b076a7b11ae99712439022d822245b1994c435da564ebd320bb676faf4c"
+}

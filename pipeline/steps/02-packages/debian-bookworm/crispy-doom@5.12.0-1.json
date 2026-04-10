@@ -1,0 +1,8 @@
+{
+  "package_id": "crispy-doom@5.12.0-1",
+  "homepage": "https://github.com/fabiangreffrath/crispy-doom",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2b63c312427d0b582c0b9313c24660f56728937b9a1dda2ce886690749c9f151",
+  "raw_entry": "Package: crispy-doom\nVersion: 5.12.0-1\nInstalled-Size: 3590\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: doom-engine\nDepends: libc6 (>= 2.34), libpng16-16 (>= 1.6.2-1), libsamplerate0 (>= 0.1.7), libsdl2-2.0-0 (>= 2.0.12), libsdl2-mixer-2.0-0 (>= 2.6.0), libsdl2-net-2.0-0 (>= 2.0.1), zlib1g (>= 1:1.1.4)\nRecommends: freedoom | game-data-packager\nBreaks: freedoom (<< 0.12.1)\nDescription: Limit-raising medium-resolution Doom engine based on Chocolate Doom\nHomepage: https://github.com/fabiangreffrath/crispy-doom\nDescription-md5: 6e58929a38409e88e85fdce095f19fd8\nTag: uitoolkit::sdl\nSection: games\nPriority: optional\nFilename: pool/main/c/crispy-doom/crispy-doom_5.12.0-1_amd64.deb\nSize: 871532\nMD5sum: 2feb6e66c38150bde1f0a887e3b18aef\nSHA256: 2b63c312427d0b582c0b9313c24660f56728937b9a1dda2ce886690749c9f151"
+}

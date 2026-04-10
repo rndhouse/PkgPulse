@@ -1,0 +1,8 @@
+{
+  "package_id": "gfortran-mips-linux-gnu@4:12.2.0-4",
+  "homepage": null,
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b7b643a32891632fa5e0b8b22a871031266e2b575f4189360a9efc0e69fb82f8",
+  "raw_entry": "Package: gfortran-mips-linux-gnu\nSource: gcc-defaults-mipsen (1.203)\nVersion: 4:12.2.0-4\nInstalled-Size: 11\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: cpp-mips-linux-gnu (= 4:12.2.0-4), gcc-mips-linux-gnu (= 4:12.2.0-4), gfortran-12-mips-linux-gnu (>= 12.2.0-1~)\nSuggests: gfortran-doc\nDescription: GNU Fortran 95 compiler for the mips architecture\nMulti-Arch: foreign\nDescription-md5: 76f9f1ca2941c610751639bfb397fe3c\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-defaults-mipsen/gfortran-mips-linux-gnu_12.2.0-4_amd64.deb\nSize: 1232\nMD5sum: 71f2ddaecfebb762dd31ccf360449710\nSHA256: b7b643a32891632fa5e0b8b22a871031266e2b575f4189360a9efc0e69fb82f8"
+}

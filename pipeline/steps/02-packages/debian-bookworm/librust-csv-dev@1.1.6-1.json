@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-csv-dev@1.1.6-1",
+  "homepage": "https://github.com/BurntSushi/rust-csv",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "65240da8c7a7bc551ccfe039f2f9c9b8924e229e50fddbb4402f5db7eca01d8b",
+  "raw_entry": "Package: librust-csv-dev\nSource: rust-csv\nVersion: 1.1.6-1\nInstalled-Size: 6026\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-csv+default-dev (= 1.1.6-1), librust-csv-1+default-dev (= 1.1.6-1), librust-csv-1-dev (= 1.1.6-1), librust-csv-1.1+default-dev (= 1.1.6-1), librust-csv-1.1-dev (= 1.1.6-1), librust-csv-1.1.6+default-dev (= 1.1.6-1), librust-csv-1.1.6-dev (= 1.1.6-1)\nDepends: librust-bstr-0.2+default-dev (>= 0.2.1-~~), librust-bstr-0.2+serde1-dev (>= 0.2.1-~~), librust-csv-core-0.1+default-dev (>= 0.1.6-~~), librust-itoa-1+default-dev, librust-ryu-1+default-dev, librust-serde-1+default-dev (>= 1.0.55-~~)\nDescription: Fast CSV parsing with support for serde - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/BurntSushi/rust-csv\nDescription-md5: a90edfa300f821225f4cb418bf66bc45\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-csv/librust-csv-dev_1.1.6-1_amd64.deb\nSize: 684516\nMD5sum: 929b81948e7fd721e782d876bed3aaa4\nSHA256: 65240da8c7a7bc551ccfe039f2f9c9b8924e229e50fddbb4402f5db7eca01d8b"
+}

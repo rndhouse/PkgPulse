@@ -1,0 +1,8 @@
+{
+  "package_id": "opendnssec-enforcer-sqlite3@1:2.1.12-2",
+  "homepage": "https://www.opendnssec.org/",
+  "maintainer": "Mathieu Mirmont <mat@parad0x.org>",
+  "original_maintainer": null,
+  "sha256": "cfbe391e27fce671a777e8e49e3cad111aa559c51fda2d0c1ea46c49ad7ce563",
+  "raw_entry": "Package: opendnssec-enforcer-sqlite3\nSource: opendnssec\nVersion: 1:2.1.12-2\nInstalled-Size: 902\nMaintainer: Mathieu Mirmont <mat@parad0x.org>\nArchitecture: amd64\nReplaces: opendnssec-enforcer-backend\nProvides: opendnssec-enforcer-backend\nDepends: libdbd-sqlite3-perl, opendnssec-common (= 1:2.1.12-2), sqlite3, libc6 (>= 2.36), libldns3 (>= 1.7.1), libreadline8 (>= 6.0), libsqlite3-0 (>= 3.6.0), libxml2 (>= 2.7.4)\nRecommends: opendnssec (= 1:2.1.12-2), softhsm2\nConflicts: opendnssec-enforcer-backend\nDescription: tool to prepare DNSSEC keys (sqlite3 backend)\nHomepage: https://www.opendnssec.org/\nDescription-md5: bb5604863c8cb8d2017e5b112b4a4fc8\nSection: admin\nPriority: optional\nFilename: pool/main/o/opendnssec/opendnssec-enforcer-sqlite3_2.1.12-2_amd64.deb\nSize: 231128\nMD5sum: 11eac6b72f8f784070723b7485983f74\nSHA256: cfbe391e27fce671a777e8e49e3cad111aa559c51fda2d0c1ea46c49ad7ce563"
+}

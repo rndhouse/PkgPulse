@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-oracle@5.15.0.1002.2",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "0ea41bfc6aa22ef734a446931f39e54d514eabf0eb6d3bf2512e7bff8616ef23",
+  "raw_entry": "Package: linux-oracle\nArchitecture: amd64\nVersion: 5.15.0.1002.2\nPriority: optional\nSection: kernel\nSource: linux-meta-oracle\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 12\nProvides: kernel-testing--linux-oracle--full--oracle, kernel-testing--linux-oracle--full--preferred\nDepends: linux-image-oracle (= 5.15.0.1002.2), linux-headers-oracle (= 5.15.0.1002.2)\nFilename: pool/main/l/linux-meta-oracle/linux-oracle_5.15.0.1002.2_amd64.deb\nSize: 1702\nMD5sum: d03bbc268568ec5b20301985a2bca78c\nSHA1: dd05b0942c6167991844da45daff15f26b18b8ff\nSHA256: 0ea41bfc6aa22ef734a446931f39e54d514eabf0eb6d3bf2512e7bff8616ef23\nSHA512: 3520b52126d2df2a3885efccf5fbcb334c6fac6b3d3d22f46182140e0b7d4aaf1638427663d3d49cff93101d216ec0f93a5f6da1cd37bcc14085979c4901b344\nDescription: Complete Linux kernel for Oracle systems.\nDescription-md5: 5a0227696f358f2137dc0ea2ed70da05"
+}

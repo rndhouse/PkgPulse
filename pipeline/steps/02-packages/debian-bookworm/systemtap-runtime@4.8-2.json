@@ -1,0 +1,8 @@
+{
+  "package_id": "systemtap-runtime@4.8-2",
+  "homepage": "http://sourceware.org/systemtap/",
+  "maintainer": "Emanuele Rocca <ema@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f735061e365ce49c612627983b415e96b2114cebff83c3a34bcf12d7d7bc9d89",
+  "raw_entry": "Package: systemtap-runtime\nSource: systemtap\nVersion: 4.8-2\nInstalled-Size: 560\nMaintainer: Emanuele Rocca <ema@debian.org>\nArchitecture: amd64\nReplaces: systemtap (<< 0.0.20081220-1)\nDepends: libc6 (>= 2.34), libelf1 (>= 0.142), libgcc-s1 (>= 3.0), libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.13.4-2~), libstdc++6 (>= 5.2), adduser\nSuggests: systemtap\nBreaks: systemtap (<< 0.0.20081220-1)\nDescription: instrumentation system for Linux (runtime component)\nHomepage: http://sourceware.org/systemtap/\nDescription-md5: 3b8442240972060b39c7cabf63a3eb04\nSection: devel\nPriority: optional\nFilename: pool/main/s/systemtap/systemtap-runtime_4.8-2_amd64.deb\nSize: 142800\nMD5sum: 7fda7387e049984bb5192f00965c7c4a\nSHA256: f735061e365ce49c612627983b415e96b2114cebff83c3a34bcf12d7d7bc9d89"
+}

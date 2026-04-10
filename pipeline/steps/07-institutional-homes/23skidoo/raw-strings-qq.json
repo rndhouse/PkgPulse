@@ -1,0 +1,35 @@
+{
+  "requested_repo_slug": "23skidoo/raw-strings-qq",
+  "requested_repo_url": "https://github.com/23skidoo/raw-strings-qq",
+  "resolved_repo_slug": "23Skidoo/raw-strings-qq",
+  "resolved_repo_url": "https://github.com/23Skidoo/raw-strings-qq",
+  "maintenance_status": "dormant",
+  "package_count": 3,
+  "package_refs": [
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "libghc-raw-strings-qq-dev@1.1-4+b2"
+    },
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "libghc-raw-strings-qq-doc@1.1-4"
+    },
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "libghc-raw-strings-qq-prof@1.1-4+b2"
+    }
+  ],
+  "institution_inference": {
+    "institution_slug": "23skidoo",
+    "owner_source": "resolved_repo_owner",
+    "requested_owner": "23skidoo",
+    "resolved_owner": "23skidoo",
+    "owner_redirected": false,
+    "owner_aliases": [],
+    "homepage_domains": [],
+    "security_contact_domains": [],
+    "evidence_sources": [
+      "resolved_repo_owner"
+    ]
+  }
+}

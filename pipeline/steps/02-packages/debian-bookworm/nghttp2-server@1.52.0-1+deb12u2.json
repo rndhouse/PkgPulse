@@ -1,0 +1,8 @@
+{
+  "package_id": "nghttp2-server@1.52.0-1+deb12u2",
+  "homepage": "https://nghttp2.org/",
+  "maintainer": "Tomasz Buchert <tomasz@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f237cb16e809fdc4404a970da83368738e4a28f6122a3d4e0a07a712fe889dcc",
+  "raw_entry": "Package: nghttp2-server\nSource: nghttp2\nVersion: 1.52.0-1+deb12u2\nInstalled-Size: 267\nMaintainer: Tomasz Buchert <tomasz@debian.org>\nArchitecture: amd64\nReplaces: nghttp2 (<< 1.3.4-2~)\nDepends: libnghttp2-14 (= 1.52.0-1+deb12u2), libc6 (>= 2.34), libev4 (>= 1:4.04), libgcc-s1 (>= 3.0), libjemalloc2 (>= 5.0.0), libssl3 (>= 3.0.0), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)\nBreaks: nghttp2 (<< 1.3.4-2~)\nDescription: server implementing HTTP/2 protocol\nMulti-Arch: foreign\nHomepage: https://nghttp2.org/\nDescription-md5: 1d388440c4e8648708dbc32d3eda635d\nSection: httpd\nPriority: optional\nFilename: pool/main/n/nghttp2/nghttp2-server_1.52.0-1+deb12u2_amd64.deb\nSize: 98252\nMD5sum: d2c56b69df436ec73bd93405d5c4a6b0\nSHA256: f237cb16e809fdc4404a970da83368738e4a28f6122a3d4e0a07a712fe889dcc"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "systemtap-server@4.8-2",
+  "homepage": "http://sourceware.org/systemtap/",
+  "maintainer": "Emanuele Rocca <ema@debian.org>",
+  "original_maintainer": null,
+  "sha256": "88e240c521e6378a1660d01691713172fb71b83923644aef8ed9f6ff30db71e7",
+  "raw_entry": "Package: systemtap-server\nSource: systemtap\nVersion: 4.8-2\nInstalled-Size: 718\nMaintainer: Emanuele Rocca <ema@debian.org>\nArchitecture: amd64\nReplaces: systemtap-client (<< 0.0.20090523~)\nDepends: libnss3-tools, avahi-utils, unzip, zip, systemtap (= 4.8-2), systemtap-client (= 4.8-2), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.13.4-2~), libstdc++6 (>= 5.2), net-tools\nBreaks: systemtap-client (<< 0.0.20090523~)\nDescription: instrumentation system for Linux (compile server)\nHomepage: http://sourceware.org/systemtap/\nDescription-md5: b06185466bc2c394362abf8236e40c53\nSection: devel\nPriority: optional\nFilename: pool/main/s/systemtap/systemtap-server_4.8-2_amd64.deb\nSize: 156676\nMD5sum: 3de77559f7820087bd12adf3c4528558\nSHA256: 88e240c521e6378a1660d01691713172fb71b83923644aef8ed9f6ff30db71e7"
+}

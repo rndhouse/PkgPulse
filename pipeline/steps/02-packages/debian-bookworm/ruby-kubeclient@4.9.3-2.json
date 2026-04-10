@@ -1,0 +1,8 @@
+{
+  "package_id": "ruby-kubeclient@4.9.3-2",
+  "homepage": "https://github.com/abonas/kubeclient",
+  "maintainer": "Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1dfe0adc75dfabf4e66e7e90ae48165a02aafca84d81ca2d4fcf19adfcee539f",
+  "raw_entry": "Package: ruby-kubeclient\nVersion: 4.9.3-2\nInstalled-Size: 90\nMaintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: ruby-jsonpath (>= 1.0), ruby-rest-client (>= 2.0), ruby-recursive-open-struct (>= 1.1.1), ruby-http (>= 3.0), ruby-http (<< 5.0)\nBreaks: gitlab (<< 11.6~)\nDescription: client for Kubernetes REST API\nHomepage: https://github.com/abonas/kubeclient\nDescription-md5: ecd2fc477384ca912e0b5819120187b4\nSection: ruby\nPriority: optional\nFilename: pool/main/r/ruby-kubeclient/ruby-kubeclient_4.9.3-2_all.deb\nSize: 32568\nMD5sum: 1bce6e0857ca6f364849d8ba2d58a687\nSHA256: 1dfe0adc75dfabf4e66e7e90ae48165a02aafca84d81ca2d4fcf19adfcee539f"
+}

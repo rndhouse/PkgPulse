@@ -1,0 +1,8 @@
+{
+  "package_id": "libgyoto8-dev@1.4.4-8+b2",
+  "homepage": "http://gyoto.obspm.fr",
+  "maintainer": "Debian Astronomy Maintainers <debian-astro-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0cb00d3edd74de75ac115d6249551aace71a6ba554f5e8c9979a7709f7d227fd",
+  "raw_entry": "Package: libgyoto8-dev\nSource: gyoto (1.4.4-8)\nVersion: 1.4.4-8+b2\nInstalled-Size: 10104\nMaintainer: Debian Astronomy Maintainers <debian-astro-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libgyoto2-dev, libgyoto4-dev, libgyoto6-dev, libgyoto7-dev\nDepends: libgyoto8 (= 1.4.4-8+b2), libc-dev, libxerces-c-dev, libcfitsio-dev, libudunits2-dev, libboost-dev (>= 1.53.1), libboost-mpi-dev, mpi-default-dev, pkg-config\nBreaks: libgyoto2-dev, libgyoto4-dev, libgyoto6-dev, libgyoto7-dev\nDescription: development files for libgyoto\nMulti-Arch: same\nHomepage: http://gyoto.obspm.fr\nDescription-md5: 149d1d42130d976ca3af1656592d0610\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gyoto/libgyoto8-dev_1.4.4-8+b2_amd64.deb\nSize: 1299528\nMD5sum: c79953248fea4e2e9091f4330b69f66d\nSHA256: 0cb00d3edd74de75ac115d6249551aace71a6ba554f5e8c9979a7709f7d227fd"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-applets-data@3.46.0-1",
+  "homepage": "https://wiki.gnome.org/Projects/GnomeApplets",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "50c636298fbd19ab0ec10ee3d1d2afdea5d9bb0a4622584310b8187197618cd4",
+  "raw_entry": "Package: gnome-applets-data\nSource: gnome-applets\nVersion: 3.46.0-1\nInstalled-Size: 18189\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: netspeed (<< 3.16)\nDepends: dconf-gsettings-backend | gsettings-backend\nBreaks: netspeed (<< 3.16)\nDescription: Various applets for the GNOME panel - data files\nHomepage: https://wiki.gnome.org/Projects/GnomeApplets\nDescription-md5: ee365d5f47182bbf8d8d6a9844b020e2\nTag: interface::graphical, interface::x11, role::app-data, role::program,\n scope::utility, suite::gnome, uitoolkit::gtk, x11::applet\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gnome-applets/gnome-applets-data_3.46.0-1_all.deb\nSize: 7080416\nMD5sum: b4427742dad02d303e593a74fbd371b7\nSHA256: 50c636298fbd19ab0ec10ee3d1d2afdea5d9bb0a4622584310b8187197618cd4"
+}

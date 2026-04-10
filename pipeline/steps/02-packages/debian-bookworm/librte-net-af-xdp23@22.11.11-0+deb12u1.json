@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-af-xdp23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/nics/af_xdp.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b12758250f1e4511d2855a36ca3127b428c2c6661a61f0c9ab7c4a0ff93e5c49",
+  "raw_entry": "Package: librte-net-af-xdp23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 80\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbpf1 (>= 1:0.7.0), libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 20.11), librte-bus-vdev23 (>= 22.11), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-pci23 (>= 22.11~rc2), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08), libxdp1 (>= 1.2.0)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-af-xdp runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/nics/af_xdp.html\nDescription-md5: 1f308773035690d2a316beecdf557c69\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-af-xdp23_22.11.11-0+deb12u1_amd64.deb\nSize: 27408\nMD5sum: 7f844ddb85f137889fe292b6249fba9b\nSHA256: b12758250f1e4511d2855a36ca3127b428c2c6661a61f0c9ab7c4a0ff93e5c49"
+}

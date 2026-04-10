@@ -1,0 +1,8 @@
+{
+  "package_id": "libsctp-dev@1.0.19+dfsg-1build1",
+  "homepage": "http://lksctp.sf.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Michael Biebl <biebl@debian.org>",
+  "sha256": "06560fd1e82d59e43f20ebf9bb5c1329ec05cdc6d0bb8555d6841e013d620553",
+  "raw_entry": "Package: libsctp-dev\nArchitecture: amd64\nVersion: 1.0.19+dfsg-1build1\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: lksctp-tools\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Michael Biebl <biebl@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 215\nDepends: libsctp1 (= 1.0.19+dfsg-1build1), libc6-dev | libc-dev\nFilename: pool/main/l/lksctp-tools/libsctp-dev_1.0.19+dfsg-1build1_amd64.deb\nSize: 51078\nMD5sum: 57c3e6d68b7dadea18560fd7be321921\nSHA1: 701a47356ec7892a465ba3b1228e3a7ea7990960\nSHA256: 06560fd1e82d59e43f20ebf9bb5c1329ec05cdc6d0bb8555d6841e013d620553\nSHA512: ececb6204d80e11e46d7e7bc37440710e58de3415004399ba3648ee569201b05f415315117e5daa320df389083f281e8301a5334563f868dd556c15d0615bb7c\nHomepage: http://lksctp.sf.net/\nDescription: user-space access to Linux kernel SCTP - development files\nDescription-md5: e82bf1b06bfb6c5bd99a203fc73cc2c2"
+}

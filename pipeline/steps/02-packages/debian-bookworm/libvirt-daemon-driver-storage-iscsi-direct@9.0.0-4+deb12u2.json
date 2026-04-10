@@ -1,0 +1,8 @@
+{
+  "package_id": "libvirt-daemon-driver-storage-iscsi-direct@9.0.0-4+deb12u2",
+  "homepage": "https://libvirt.org/",
+  "maintainer": "Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a1b0e509a6356d568c97e4ee2bf5f8290e0eaba6f5f1f0c7caacbbb1710b6edc",
+  "raw_entry": "Package: libvirt-daemon-driver-storage-iscsi-direct\nSource: libvirt\nVersion: 9.0.0-4+deb12u2\nInstalled-Size: 129\nMaintainer: Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libvirt-daemon (= 9.0.0-4+deb12u2), libvirt0 (= 9.0.0-4+deb12u2), libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libglib2.0-0 (>= 2.24.0), libiscsi7 (>= 1.18.0)\nRecommends: qemu-block-extra\nDescription: Virtualization daemon iSCSI (libiscsi) storage driver\nHomepage: https://libvirt.org/\nDescription-md5: 10acda7b12929a3c0a850b914a00cfb0\nSection: admin\nPriority: optional\nFilename: pool/main/libv/libvirt/libvirt-daemon-driver-storage-iscsi-direct_9.0.0-4+deb12u2_amd64.deb\nSize: 94816\nMD5sum: 1e3c36d1711a56df31e5bc89af040243\nSHA256: a1b0e509a6356d568c97e4ee2bf5f8290e0eaba6f5f1f0c7caacbbb1710b6edc"
+}

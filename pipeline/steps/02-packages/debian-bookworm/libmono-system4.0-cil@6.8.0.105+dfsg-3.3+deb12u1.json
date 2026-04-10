@@ -1,0 +1,8 @@
+{
+  "package_id": "libmono-system4.0-cil@6.8.0.105+dfsg-3.3+deb12u1",
+  "homepage": "http://www.mono-project.com/",
+  "maintainer": "Debian Mono Group <pkg-mono-group@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "73710cff9cfd72487d331374fa63cfdd578336a0366a41efe42a5d5167edc60c",
+  "raw_entry": "Package: libmono-system4.0-cil\nSource: mono\nVersion: 6.8.0.105+dfsg-3.3+deb12u1\nInstalled-Size: 2771\nMaintainer: Debian Mono Group <pkg-mono-group@lists.alioth.debian.org>\nArchitecture: all\nDepends: libc6 (>= 2.36) | libc6.1 (>= 2.36) | libc0.1 (>= 2.36), libmono-corlib4.5-dll (>= 5.18.0.240), libmono-security4.0-cil (>= 4.6.1.3), libmono-system-configuration4.0-cil (>= 4.0.0~alpha1), libmono-system-core4.0-cil (>= 5.18.0.240), libmono-system-numerics4.0-cil (>= 5.16.0.220), libmono-system-xml4.0-cil (>= 4.6.1.3)\nRecommends: ca-certificates-mono (= 6.8.0.105+dfsg-3.3+deb12u1)\nSuggests: libasound2 (>> 1.0.18), libgamin0\nDescription: Mono System libraries (for CLI 4.0)\nHomepage: http://www.mono-project.com/\nDescription-md5: 7da73ba1f9a0504ce08abe86bdea9596\nTag: devel::ecma-cli, devel::library, role::devel-lib\nSection: cli-mono\nPriority: optional\nFilename: pool/main/m/mono/libmono-system4.0-cil_6.8.0.105+dfsg-3.3+deb12u1_all.deb\nSize: 804324\nMD5sum: 0ffcccc900c5a84d3f7c7bea1590f341\nSHA256: 73710cff9cfd72487d331374fa63cfdd578336a0366a41efe42a5d5167edc60c"
+}

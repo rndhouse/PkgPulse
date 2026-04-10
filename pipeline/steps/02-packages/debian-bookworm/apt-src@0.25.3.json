@@ -1,0 +1,8 @@
+{
+  "package_id": "apt-src@0.25.3",
+  "homepage": null,
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "75e2bd3fc8a43d79f5df2d2d8951cda7e020c74414400ba063e012a6f7b1e59b",
+  "raw_entry": "Package: apt-src\nVersion: 0.25.3\nInstalled-Size: 75\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: all\nDepends: libapt-pkg-perl (>= 0.1.6), dpkg-dev, apt, perl:any\nRecommends: sudo, fakeroot, build-essential\nDescription: manage Debian source packages\nDescription-md5: c1c2aad38a3b3f83fa8835588c7f14b5\nTag: admin::package-management, devel::debian, devel::packaging,\n hardware::storage, hardware::storage:cd, interface::commandline,\n protocol::ftp, protocol::http, protocol::ipv6, role::program,\n scope::utility, suite::debian, use::downloading,\n works-with::software:source\nSection: admin\nPriority: optional\nFilename: pool/main/a/apt-src/apt-src_0.25.3_all.deb\nSize: 32696\nMD5sum: 0981a4c6098f3cc1ef5da20b091eba2e\nSHA256: 75e2bd3fc8a43d79f5df2d2d8951cda7e020c74414400ba063e012a6f7b1e59b"
+}

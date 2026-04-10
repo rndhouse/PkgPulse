@@ -1,0 +1,8 @@
+{
+  "package_id": "check-postgres@2.25.0-5",
+  "homepage": "https://bucardo.org/check_postgres/",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "44a907b8d6989c3b4934c905f460edb4c064be88d01a0f8617cefd743f275bd8",
+  "raw_entry": "Package: check-postgres\nVersion: 2.25.0-5\nInstalled-Size: 758\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: all\nDepends: postgresql-client, perl:any\nEnhances: postgresql\nDescription: script for monitoring PostgreSQL databases\nMulti-Arch: foreign\nHomepage: https://bucardo.org/check_postgres/\nDescription-md5: 70e0f8840b281fd43a4e56d4d6a1cfed\nTag: admin::monitoring, implemented-in::perl, interface::commandline,\n protocol::db:psql, role::plugin, role::program, scope::utility,\n suite::postgresql, use::monitor, works-with::db\nSection: database\nPriority: optional\nFilename: pool/main/c/check-postgres/check-postgres_2.25.0-5_all.deb\nSize: 151796\nMD5sum: 9fbaaf0978678f75509d27b349ec8066\nSHA256: 44a907b8d6989c3b4934c905f460edb4c064be88d01a0f8617cefd743f275bd8"
+}

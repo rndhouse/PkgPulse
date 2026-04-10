@@ -1,0 +1,8 @@
+{
+  "package_id": "liblablgtk3-ocaml@3.1.3-1",
+  "homepage": "https://github.com/garrigue/lablgtk",
+  "maintainer": "Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2c84982db2a1b586760ebbbc77fd15cd9b0a476bcbae3fb43535eb79675aa631",
+  "raw_entry": "Package: liblablgtk3-ocaml\nSource: lablgtk3\nVersion: 3.1.3-1\nInstalled-Size: 15164\nMaintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>\nArchitecture: amd64\nReplaces: liblablgtk3-ocaml-dev (<< 3.0~beta8-1)\nProvides: liblablgtk3-ocaml-0um05\nDepends: libcairo2-ocaml-gl0g4, ocaml-base-4.13.1, libc6 (>= 2.14), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.35.9), libgtk-3-0 (>= 3.11.5), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.22.0)\nBreaks: liblablgtk3-ocaml-dev (<< 3.0~beta8-1)\nDescription: OCaml bindings to Gtk+ version 3 (runtime)\nHomepage: https://github.com/garrigue/lablgtk\nDescription-md5: 5a79af53a9cbe4532d105ee328f16f4a\nTag: uitoolkit::gtk\nSection: ocaml\nPriority: optional\nFilename: pool/main/l/lablgtk3/liblablgtk3-ocaml_3.1.3-1_amd64.deb\nSize: 2942328\nMD5sum: 84b235f6491a52190b5a4c3523990b78\nSHA256: 2c84982db2a1b586760ebbbc77fd15cd9b0a476bcbae3fb43535eb79675aa631"
+}

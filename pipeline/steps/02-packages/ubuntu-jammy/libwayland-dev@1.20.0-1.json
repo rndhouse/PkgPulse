@@ -1,0 +1,8 @@
+{
+  "package_id": "libwayland-dev@1.20.0-1",
+  "homepage": "https://wayland.freedesktop.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "sha256": "43bd3587601d8ab0cd05325905244d847394246d8446fce6dc15c1b45c3ae3b8",
+  "raw_entry": "Package: libwayland-dev\nArchitecture: amd64\nVersion: 1.20.0-1\nMulti-Arch: same\nPriority: extra\nSection: libdevel\nSource: wayland\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 574\nDepends: libwayland-client0 (= 1.20.0-1), libwayland-server0 (= 1.20.0-1), libwayland-cursor0 (= 1.20.0-1), libwayland-egl1 (= 1.20.0-1), libwayland-bin (= 1.20.0-1), libffi-dev\nSuggests: libwayland-doc\nBreaks: libegl1-mesa-dev (<< 18.0.5-0)\nReplaces: libegl1-mesa-dev (<< 18.0.5-0)\nFilename: pool/main/w/wayland/libwayland-dev_1.20.0-1_amd64.deb\nSize: 69516\nMD5sum: dc0b43f602e11339bb6bd0d06695468d\nSHA1: c623de5c2a80d8da16c6ed1ec77681655980b0eb\nSHA256: 43bd3587601d8ab0cd05325905244d847394246d8446fce6dc15c1b45c3ae3b8\nSHA512: 0bc1410c5b26ed9572ff9abced245c720a5495782dcab56b58d429342568a3adb001d155f9c8857d62b5cdf12110570d2d8bb84de64e17164ef7032aec73e917\nHomepage: https://wayland.freedesktop.org/\nDescription: wayland compositor infrastructure - development files\nDescription-md5: b6a54f87f98181416660d9c2f8532325"
+}

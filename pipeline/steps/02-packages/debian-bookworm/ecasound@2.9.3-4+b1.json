@@ -1,0 +1,8 @@
+{
+  "package_id": "ecasound@2.9.3-4+b1",
+  "homepage": "https://www.eca.cx/ecasound/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f20ee2f3548e32c7d34a01b178dafd745b331ff3bc07cc4de07854bc76412f57",
+  "raw_entry": "Package: ecasound\nSource: ecasound (2.9.3-4)\nVersion: 2.9.3-4+b1\nInstalled-Size: 2248\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nDepends: libasound2 (>= 1.0.29), libaudiofile1 (>= 0.3.6), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, liblilv-0-0 (>= 0.14.2~dfsg0-4), liblo7 (>= 0.26~repack), libreadline8 (>= 6.0), libsamplerate0 (>= 0.1.7), libsndfile1 (>= 1.0.20), libstdc++6 (>= 11), libtinfo6 (>= 6)\nRecommends: faad, lame, mikmod, mpg123, timidity, vorbis-tools\nSuggests: ecatools, nama, swh-plugins | ladspa-plugin\nDescription: multitrack-capable audio recorder and effect processor\nHomepage: https://www.eca.cx/ecasound/\nDescription-md5: 435aa13e3b987172c45850cd92118f87\nTag: implemented-in::c++, interface::commandline, interface::text-mode,\n role::program, scope::application, sound::midi, sound::mixer,\n sound::player, sound::recorder, uitoolkit::ncurses, use::converting,\n use::editing, use::playing, works-with-format::TODO,\n works-with-format::mp3, works-with-format::oggvorbis,\n works-with-format::wav, works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/e/ecasound/ecasound_2.9.3-4+b1_amd64.deb\nSize: 721676\nMD5sum: 2afeb039578863b82b79af5d08746b1a\nSHA256: f20ee2f3548e32c7d34a01b178dafd745b331ff3bc07cc4de07854bc76412f57"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "argus-server@2:3.0.8.2-2.2",
+  "homepage": "https://openargus.org",
+  "maintainer": "Michael Stone <mstone@debian.org>",
+  "original_maintainer": null,
+  "sha256": "40ba5839e5c2bbc3107e6655dec10d9518abc52c7db5cd85195ffe76b8c4511e",
+  "raw_entry": "Package: argus-server\nSource: argus\nVersion: 2:3.0.8.2-2.2\nInstalled-Size: 515\nMaintainer: Michael Stone <mstone@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libpcap0.8 (>= 1.0.0), libtirpc3 (>= 1.0.2), libwrap0 (>= 7.6-4~), zlib1g (>= 1:1.1.4), logrotate, net-tools\nRecommends: argus-client\nDescription: IP network transaction auditing tool\nHomepage: https://openargus.org\nDescription-md5: 353c40cd6e96a9a56a8791f8562b21be\nTag: admin::accounting, interface::daemon, network::scanner, role::program,\n use::monitor, works-with::logfile\nSection: net\nPriority: optional\nFilename: pool/main/a/argus/argus-server_3.0.8.2-2.2_amd64.deb\nSize: 193172\nMD5sum: af6656d0694326a44a71d5e41eaef6f4\nSHA256: 40ba5839e5c2bbc3107e6655dec10d9518abc52c7db5cd85195ffe76b8c4511e"
+}

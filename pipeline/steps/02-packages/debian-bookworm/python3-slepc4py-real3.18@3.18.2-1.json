@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-slepc4py-real3.18@3.18.2-1",
+  "homepage": "https://pypi.python.org/packages/source/s/slepc4py",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5c59ee18dff84c826c9d3b28bd1368bf16f20f720fad34f86cc73f1247f2717d",
+  "raw_entry": "Package: python3-slepc4py-real3.18\nSource: slepc4py\nVersion: 3.18.2-1\nInstalled-Size: 1426\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: python3-petsc4py-real3.18, python3 (<< 3.12), python3 (>= 3.11~), python3-numpy (>= 1:1.22.0), python3-numpy-abi9, python3:any, libc6 (>= 2.14), libopenmpi3 (>= 4.1.4), libpetsc-real3.18 (>= 3.18.3+dfsg1), libslepc-real3.18 (>= 3.18.2+dfsg1)\nRecommends: python3-slepc4py (>= 3.12.0-5~)\nSuggests: python-slepc4py-doc\nConflicts: python3-slepc4py-real (<< 3.12.0-6~)\nDescription: Python 3 bindings for SLEPc 3.18 libraries (real numbers)\nHomepage: https://pypi.python.org/packages/source/s/slepc4py\nDescription-md5: eb502798f28a8f5f3bfcd3145bcaf779\nSection: python\nPriority: optional\nFilename: pool/main/s/slepc4py/python3-slepc4py-real3.18_3.18.2-1_amd64.deb\nSize: 275960\nMD5sum: 6548cb9cbc93a4a2eed4e411e0a0776d\nSHA256: 5c59ee18dff84c826c9d3b28bd1368bf16f20f720fad34f86cc73f1247f2717d"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "openssh-sftp-server@1:9.2p1-2+deb12u7",
+  "homepage": "https://www.openssh.com/",
+  "maintainer": "Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "90ca058943735c7ad442577ee54f84ad20355a2fdae36c437769d600623557c8",
+  "raw_entry": "Package: openssh-sftp-server\nSource: openssh\nVersion: 1:9.2p1-2+deb12u7\nInstalled-Size: 217\nMaintainer: Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>\nArchitecture: amd64\nReplaces: openssh-server (<< 1:6.5p1-5)\nDepends: openssh-client (= 1:9.2p1-2+deb12u7), libc6 (>= 2.34)\nRecommends: openssh-server | ssh-server\nEnhances: openssh-server, ssh-server\nBreaks: openssh-server (<< 1:6.5p1-5)\nDescription: secure shell (SSH) sftp server module, for SFTP access from remote machines\nMulti-Arch: foreign\nHomepage: https://www.openssh.com/\nDescription-md5: b9a6d4f71758c154615deaec42e8415d\nSection: net\nPriority: optional\nFilename: pool/main/o/openssh/openssh-sftp-server_9.2p1-2+deb12u7_amd64.deb\nSize: 65880\nMD5sum: 07f0d06e3bc193e330333e5882cc7678\nSHA256: 90ca058943735c7ad442577ee54f84ad20355a2fdae36c437769d600623557c8"
+}

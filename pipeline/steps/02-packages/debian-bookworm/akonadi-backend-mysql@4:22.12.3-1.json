@@ -1,0 +1,8 @@
+{
+  "package_id": "akonadi-backend-mysql@4:22.12.3-1",
+  "homepage": "https://invent.kde.org/pim/akonadi",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "44536cb04faa627e0635ac5cbe79fb172dd2a57bbccc4eb5aebdabdc39e59b1a",
+  "raw_entry": "Package: akonadi-backend-mysql\nSource: akonadi\nVersion: 4:22.12.3-1\nInstalled-Size: 47\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: all\nReplaces: akonadi-server (<< 1.3.60~)\nDepends: default-mysql-client-core | virtual-mysql-client-core, default-mysql-server-core | virtual-mysql-server-core, libqt5sql5-mysql\nRecommends: akonadi-server\nBreaks: akonadi-server (<< 1.3.60~)\nDescription: MySQL storage backend for Akonadi\nHomepage: https://invent.kde.org/pim/akonadi\nDescription-md5: 44bbff2187bd34b353f73253edf50334\nTag: implemented-in::c++, interface::graphical, interface::x11,\n role::metapackage, role::program, suite::kde, uitoolkit::qt,\n works-with::pim, x11::application\nSection: misc\nPriority: optional\nFilename: pool/main/a/akonadi/akonadi-backend-mysql_22.12.3-1_all.deb\nSize: 14044\nMD5sum: d8296d1568a8bae9f4679522c011ff4f\nSHA256: 44536cb04faa627e0635ac5cbe79fb172dd2a57bbccc4eb5aebdabdc39e59b1a"
+}

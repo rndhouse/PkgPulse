@@ -1,0 +1,8 @@
+{
+  "package_id": "bpfmon@2.51-1",
+  "homepage": "https://github.com/bbonev/bpfmon",
+  "maintainer": "Boian Bonev <bbonev@ipacct.com>",
+  "original_maintainer": null,
+  "sha256": "76f60ec1e97e28359e9092741149b89458ac479099d1619e34dec4a2bdd9e48a",
+  "raw_entry": "Package: bpfmon\nVersion: 2.51-1\nInstalled-Size: 52\nMaintainer: Boian Bonev <bbonev@ipacct.com>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libpcap0.8 (>= 0.9.8), libyascreen0 (>= 1.79)\nDescription: traffic monitor for BPF expression/iptables rule\nHomepage: https://github.com/bbonev/bpfmon\nDescription-md5: 925ba6de1bd1ee935db2dc2a0ec33e2c\nTag: admin::monitoring, implemented-in::c, interface::text-mode,\n role::program, scope::utility, use::checking, use::measuring,\n use::monitor, works-with::network-traffic\nSection: admin\nPriority: optional\nFilename: pool/main/b/bpfmon/bpfmon_2.51-1_amd64.deb\nSize: 16228\nMD5sum: 91dc3dd3655c37687fee6727b6428702\nSHA256: 76f60ec1e97e28359e9092741149b89458ac479099d1619e34dec4a2bdd9e48a"
+}

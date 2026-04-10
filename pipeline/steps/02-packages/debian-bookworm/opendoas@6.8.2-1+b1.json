@@ -1,0 +1,8 @@
+{
+  "package_id": "opendoas@6.8.2-1+b1",
+  "homepage": "https://github.com/Duncaen/OpenDoas",
+  "maintainer": "Scupake <scupake@riseup.net>",
+  "original_maintainer": null,
+  "sha256": "6b189dc7a0b4dcbe6cc4a6e56c9e45959238219a0e587b46ac2a4ba934619704",
+  "raw_entry": "Package: opendoas\nSource: opendoas (6.8.2-1)\nVersion: 6.8.2-1+b1\nInstalled-Size: 75\nMaintainer: Scupake <scupake@riseup.net>\nArchitecture: amd64\nReplaces: doas (<< 6.8.2)\nProvides: doas\nDepends: libc6 (>= 2.33), libpam0g (>= 0.99.7.1)\nBreaks: doas (<< 6.8.2)\nDescription: minimal replacement for sudo, with persist support\nMulti-Arch: foreign\nHomepage: https://github.com/Duncaen/OpenDoas\nDescription-md5: 80261f09e93cfefdc1823a759cc1a848\nSection: admin\nPriority: optional\nFilename: pool/main/o/opendoas/opendoas_6.8.2-1+b1_amd64.deb\nSize: 23664\nMD5sum: 9057c2e9bc0b3bc60baba8ee35540d4c\nSHA256: 6b189dc7a0b4dcbe6cc4a6e56c9e45959238219a0e587b46ac2a4ba934619704"
+}

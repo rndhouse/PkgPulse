@@ -1,0 +1,8 @@
+{
+  "package_id": "tucnak@4.36-2",
+  "homepage": "http://tucnak.nagano.cz",
+  "maintainer": "Debian Hamradio Maintainers <debian-hams@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0364c73d71375dccf5525ab5fec7f931ec40c8e1019213f612647a1ec316a712",
+  "raw_entry": "Package: tucnak\nVersion: 4.36-2\nInstalled-Size: 4234\nMaintainer: Debian Hamradio Maintainers <debian-hams@lists.debian.org>\nArchitecture: amd64\nDepends: passwd, udev, libasound2 (>= 1.0.16), libc6 (>= 2.34), libfftw3-double3 (>= 3.3.5), libftdi1-2 (>= 1.2), libglib2.0-0 (>= 2.31.8), libhamlib4, libportaudio2 (>= 19+svn20101113), librtlsdr0 (>= 0.6.0), libsdl2-2.0-0 (>= 2.0.12), libsndfile1 (>= 1.0.20), libzia (>= 4.36)\nSuggests: audacity, ax25-apps, ntp, ntpdate, telnet | telnet-client, xterm\nConflicts: tucnak2\nDescription: VHF/UHF/SHF Hamradio contest logging program\nHomepage: http://tucnak.nagano.cz\nDescription-md5: 646fbba649d8eec2fe39050465c8251f\nTag: uitoolkit::gtk, uitoolkit::sdl\nSection: hamradio\nPriority: optional\nFilename: pool/main/t/tucnak/tucnak_4.36-2_amd64.deb\nSize: 1350800\nMD5sum: de597402d1d477409915ad6d371143fd\nSHA256: 0364c73d71375dccf5525ab5fec7f931ec40c8e1019213f612647a1ec316a712"
+}

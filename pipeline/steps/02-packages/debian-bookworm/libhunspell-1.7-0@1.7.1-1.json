@@ -1,0 +1,8 @@
+{
+  "package_id": "libhunspell-1.7-0@1.7.1-1",
+  "homepage": "https://hunspell.github.io/",
+  "maintainer": "Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3c858f6fb27a1c73920115dfb05e06d88093c3ee889d33800fd93d111228094b",
+  "raw_entry": "Package: libhunspell-1.7-0\nSource: hunspell\nVersion: 1.7.1-1\nInstalled-Size: 550\nMaintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)\nRecommends: hunspell-en-us | hunspell-dictionary | myspell-dictionary\nConflicts: openoffice.org-core (= 2.2.0~rc2-1)\nDescription: spell checker and morphological analyzer (shared library)\nMulti-Arch: same\nHomepage: https://hunspell.github.io/\nDescription-md5: cd5cd2fd85fe0d5a33a798cf7034cf92\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/h/hunspell/libhunspell-1.7-0_1.7.1-1_amd64.deb\nSize: 192908\nMD5sum: 80923222be8c61a6dda8576ce8475088\nSHA256: 3c858f6fb27a1c73920115dfb05e06d88093c3ee889d33800fd93d111228094b"
+}

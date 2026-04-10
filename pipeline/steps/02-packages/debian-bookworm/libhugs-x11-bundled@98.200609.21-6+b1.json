@@ -1,0 +1,8 @@
+{
+  "package_id": "libhugs-x11-bundled@98.200609.21-6+b1",
+  "homepage": "https://www.haskell.org/hugs/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "39417b1d33360db322c6bc6ab09dc3b44095097d82c439fdac4379dd1ea1beb7",
+  "raw_entry": "Package: libhugs-x11-bundled\nSource: hugs98 (98.200609.21-6)\nVersion: 98.200609.21-6+b1\nInstalled-Size: 402\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nProvides: libhugs-x11\nDepends: libc6 (>= 2.2.5), libx11-6, hugs (= 98.200609.21-6+b1), libhugs-base\nConflicts: libhugs-x11\nDescription: Binding to the X11 graphics library\nHomepage: https://www.haskell.org/hugs/\nDescription-md5: 5c3a66888d28a98d3803d0be0ab960db\nTag: devel::lang:haskell, devel::library, implemented-in::haskell,\n role::devel-lib, x11::library\nSection: haskell\nPriority: optional\nFilename: pool/main/h/hugs98/libhugs-x11-bundled_98.200609.21-6+b1_amd64.deb\nSize: 55448\nMD5sum: 046fd9293e0f091faa4ef447c31f4a3d\nSHA256: 39417b1d33360db322c6bc6ab09dc3b44095097d82c439fdac4379dd1ea1beb7"
+}

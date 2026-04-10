@@ -1,0 +1,8 @@
+{
+  "package_id": "namazu2-index-tools@2.0.21-23",
+  "homepage": "http://www.namazu.org/",
+  "maintainer": "NOKUBI Takatsugu <knok@daionet.gr.jp>",
+  "original_maintainer": null,
+  "sha256": "fd60d2c3c750e5b1dda731f2a1620faa4327d967baafbd922d3b90e499fef8d7",
+  "raw_entry": "Package: namazu2-index-tools\nSource: namazu2\nVersion: 2.0.21-23\nInstalled-Size: 566\nMaintainer: NOKUBI Takatsugu <knok@daionet.gr.jp>\nArchitecture: all\nReplaces: namazu (<< 2.0)\nDepends: perl:any, libfile-mmagic-perl, namazu2-common (= 2.0.21-23)\nSuggests: namazu2, libnkf-perl, libtext-kakasi-perl | kakasi | chasen, bzip2, groff, mhonarc, libmp3-info-perl, wv, unzip, xpdf-utils, rpm\nConflicts: namazu (<< 2.0), namazu2 (<< 2.0.12)\nDescription: full text search engine - index handling tools\nHomepage: http://www.namazu.org/\nDescription-md5: 9ef46063327dd1a5c5b1f23fa1f56dde\nTag: implemented-in::perl, interface::web, role::program, scope::utility,\n use::searching, web::cgi\nSection: text\nPriority: optional\nFilename: pool/main/n/namazu2/namazu2-index-tools_2.0.21-23_all.deb\nSize: 91136\nMD5sum: c17afad368891ab8edc6c5078d4ab80b\nSHA256: fd60d2c3c750e5b1dda731f2a1620faa4327d967baafbd922d3b90e499fef8d7"
+}

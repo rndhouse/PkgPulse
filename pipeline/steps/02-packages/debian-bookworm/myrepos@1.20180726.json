@@ -1,0 +1,8 @@
+{
+  "package_id": "myrepos@1.20180726",
+  "homepage": "https://myrepos.branchable.com/",
+  "maintainer": "Richard Hartmann <richih@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9c69da7e0cb7c833fc1cd5af621ed9738bbc4a650934fc88d10373d2d936b17a",
+  "raw_entry": "Package: myrepos\nVersion: 1.20180726\nInstalled-Size: 154\nMaintainer: Richard Hartmann <richih@debian.org>\nArchitecture: all\nReplaces: mr\nProvides: mr\nDepends: perl\nRecommends: libfile-homedir-perl, libhtml-parser-perl, libio-pty-easy-perl, libwww-perl\nSuggests: ack (>= 2.15.01) | ack-grep, bzr, curl, cvs, darcs, dgit, fossil, git-annex, git-big-picture, git-core | git (>= 1:1.7), git-svn, gitk | tig, kdesdk-scripts, liburi-perl, mercurial, perl-doc, stow, subversion, subversion-tools, unison, vcsh, xdg-utils\nDescription: tool to manage all your version control repos\nMulti-Arch: foreign\nHomepage: https://myrepos.branchable.com/\nDescription-md5: 17d0edfe4920d396b9fcb614eb9d9ea0\nTag: devel::rcs, implemented-in::perl, implemented-in::shell,\n interface::commandline, role::program, scope::utility, use::comparing,\n use::downloading, use::searching, works-with::vcs\nSection: vcs\nPriority: optional\nFilename: pool/main/m/myrepos/myrepos_1.20180726_all.deb\nSize: 55404\nMD5sum: 2d6c023081aa279e322496a2f805bcfb\nSHA256: 9c69da7e0cb7c833fc1cd5af621ed9738bbc4a650934fc88d10373d2d936b17a"
+}

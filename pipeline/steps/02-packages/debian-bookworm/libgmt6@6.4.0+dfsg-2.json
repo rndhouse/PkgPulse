@@ -1,0 +1,8 @@
+{
+  "package_id": "libgmt6@6.4.0+dfsg-2",
+  "homepage": "http://gmt.soest.hawaii.edu/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ecf4d38cb5d379da59928bc3e0c93cb7a755a2d2264f39bcbca9903799fefe7c",
+  "raw_entry": "Package: libgmt6\nSource: gmt\nVersion: 6.4.0+dfsg-2\nInstalled-Size: 5296\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libblas3 | libblas.so.3, libc6 (>= 2.35), libcurl3-gnutls (>= 7.16.2), libfftw3-single3 (>= 3.3.10), libgdal32 (>= 3.0.0), libgeos-c1v5 (>= 3.4.2), liblapack3 | liblapack.so.3, libnetcdf19 (>= 4.0.1), libpcre2-8-0 (>= 10.22), zlib1g (>= 1:1.1.4)\nSuggests: gmt\nDescription: Generic Mapping Tools Library\nMulti-Arch: same\nHomepage: http://gmt.soest.hawaii.edu/\nDescription-md5: 46ce4ae4113ab8e140ed6370cac94112\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gmt/libgmt6_6.4.0+dfsg-2_amd64.deb\nSize: 1939736\nMD5sum: 0b89c166f7eb4355b05914d297b5cd62\nSHA256: ecf4d38cb5d379da59928bc3e0c93cb7a755a2d2264f39bcbca9903799fefe7c"
+}

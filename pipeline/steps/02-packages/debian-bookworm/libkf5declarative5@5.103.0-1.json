@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5declarative5@5.103.0-1",
+  "homepage": "https://invent.kde.org/frameworks/kdeclarative",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "93ad964880893e231d3acab7d90a3e2026b7afa2c050b63b3ba27709f1e9e47e",
+  "raw_entry": "Package: libkf5declarative5\nSource: kdeclarative\nVersion: 5.103.0-1\nInstalled-Size: 110\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: libkf5declarative-data (= 5.103.0-1), kio, kpackagetool5, libc6 (>= 2.32), libkf5configcore5 (>= 5.103.0~), libkf5i18n5 (>= 5.103.0~), libkf5iconthemes5 (>= 5.103.0~), libkf5kiowidgets5 (>= 5.103.0~), libkf5package5 (>= 5.103.0~), libqt5core5a (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~), libqt5qml5 (>= 5.15.2~), libqt5quick5 (>= 5.15.2~) | libqt5quick5-gles (>= 5.15.2~), libstdc++6 (>= 5)\nRecommends: kpackagelauncherqml\nBreaks: libkf5plasma5 (<< 5.42), libkf5plasmaquick5 (<< 5.54), plasma-framework (<< 5.54)\nDescription: provides integration of QML and KDE frameworks\nMulti-Arch: same\nHomepage: https://invent.kde.org/frameworks/kdeclarative\nDescription-md5: 7d7cd9f180d72fc56b2851eeab6d4a9c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/kdeclarative/libkf5declarative5_5.103.0-1_amd64.deb\nSize: 29208\nMD5sum: f5a06ef2e58c29541b7a0c7faee80562\nSHA256: 93ad964880893e231d3acab7d90a3e2026b7afa2c050b63b3ba27709f1e9e47e"
+}

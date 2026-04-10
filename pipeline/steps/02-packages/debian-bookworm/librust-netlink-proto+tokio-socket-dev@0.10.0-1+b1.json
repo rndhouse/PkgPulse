@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-netlink-proto+tokio-socket-dev@0.10.0-1+b1",
+  "homepage": "https://github.com/little-dude/netlink",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "febbb76b086ccbbdf97a0cd8c4af1aa5c04c4f18527386f15acd21a693d67392",
+  "raw_entry": "Package: librust-netlink-proto+tokio-socket-dev\nSource: rust-netlink-proto (0.10.0-1)\nVersion: 0.10.0-1+b1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-netlink-proto+default-dev (= 0.10.0-1+b1), librust-netlink-proto-0+default-dev (= 0.10.0-1+b1), librust-netlink-proto-0+tokio-socket-dev (= 0.10.0-1+b1), librust-netlink-proto-0.10+default-dev (= 0.10.0-1+b1), librust-netlink-proto-0.10+tokio-socket-dev (= 0.10.0-1+b1), librust-netlink-proto-0.10.0+default-dev (= 0.10.0-1+b1), librust-netlink-proto-0.10.0+tokio-socket-dev (= 0.10.0-1+b1)\nDepends: librust-netlink-proto-dev (= 0.10.0-1+b1), librust-netlink-sys-0.8+tokio-socket-dev (>= 0.8.3-~~)\nDescription: Async netlink protocol - feature \"tokio_socket\" and 1 more\nMulti-Arch: same\nHomepage: https://github.com/little-dude/netlink\nDescription-md5: a82ca017d9601a4a1f3476f3df170273\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-netlink-proto/librust-netlink-proto+tokio-socket-dev_0.10.0-1+b1_amd64.deb\nSize: 1292\nMD5sum: b87eb3158d2d7bac9fec2d568baa6a9e\nSHA256: febbb76b086ccbbdf97a0cd8c4af1aa5c04c4f18527386f15acd21a693d67392"
+}

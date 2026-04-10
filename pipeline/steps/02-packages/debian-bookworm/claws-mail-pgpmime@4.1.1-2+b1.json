@@ -1,0 +1,8 @@
+{
+  "package_id": "claws-mail-pgpmime@4.1.1-2+b1",
+  "homepage": "https://www.claws-mail.org",
+  "maintainer": "Ricardo Mones <mones@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9ed1142cb1d7eb3c34583c6a12fc21533212db2afc5ed4800f742c0a486dc8ea",
+  "raw_entry": "Package: claws-mail-pgpmime\nSource: claws-mail (4.1.1-2)\nVersion: 4.1.1-2+b1\nInstalled-Size: 425\nMaintainer: Ricardo Mones <mones@debian.org>\nArchitecture: amd64\nProvides: claws-mail-pgpcore\nDepends: libc6 (>= 2.14), libglib2.0-0 (>= 2.35.8), libgpgme11 (>= 1.2.0), libgtk-3-0 (>= 3.16.2), claws-mail (= 4.1.1-2+b1)\nRecommends: pinentry-gtk2 | pinentry-x11\nSuggests: gnupg-agent\nDescription: PGP/MIME plugin for Claws Mail\nMulti-Arch: same\nHomepage: https://www.claws-mail.org\nDescription-md5: 5429c2a80781d2ea107fbbfad8cab2ed\nTag: implemented-in::c, interface::graphical, interface::x11, role::plugin,\n role::program, scope::utility, security::authentication,\n security::cryptography, uitoolkit::gtk, use::checking,\n works-with::mail, x11::application\nSection: mail\nPriority: optional\nFilename: pool/main/c/claws-mail/claws-mail-pgpmime_4.1.1-2+b1_amd64.deb\nSize: 318976\nMD5sum: b3da38567e7fa4ffa052977c4de9bf69\nSHA256: 9ed1142cb1d7eb3c34583c6a12fc21533212db2afc5ed4800f742c0a486dc8ea"
+}

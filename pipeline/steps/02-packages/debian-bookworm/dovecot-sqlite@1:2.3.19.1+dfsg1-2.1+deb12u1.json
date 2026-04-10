@@ -1,0 +1,8 @@
+{
+  "package_id": "dovecot-sqlite@1:2.3.19.1+dfsg1-2.1+deb12u1",
+  "homepage": "https://dovecot.org/",
+  "maintainer": "Dovecot Maintainers <dovecot@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "018cbf0dcecb8a812bef798dcf4a07596559d584babf11fc3770cec85f461bb9",
+  "raw_entry": "Package: dovecot-sqlite\nSource: dovecot\nVersion: 1:2.3.19.1+dfsg1-2.1+deb12u1\nInstalled-Size: 1369\nMaintainer: Dovecot Maintainers <dovecot@packages.debian.org>\nArchitecture: amd64\nDepends: dovecot-core (= 1:2.3.19.1+dfsg1-2.1+deb12u1), libc6 (>= 2.14), libsqlite3-0 (>= 3.5.9)\nDescription: secure POP3/IMAP server - SQLite support\nHomepage: https://dovecot.org/\nDescription-md5: 84d239fb9502af48d31d27798fb5a82b\nTag: role::plugin, role::shared-lib\nSection: mail\nPriority: optional\nFilename: pool/main/d/dovecot/dovecot-sqlite_2.3.19.1+dfsg1-2.1+deb12u1_amd64.deb\nSize: 1362472\nMD5sum: 11af3e6effce4b0ed623004f95ea8598\nSHA256: 018cbf0dcecb8a812bef798dcf4a07596559d584babf11fc3770cec85f461bb9"
+}

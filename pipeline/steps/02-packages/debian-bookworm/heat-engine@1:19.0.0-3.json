@@ -1,0 +1,8 @@
+{
+  "package_id": "heat-engine@1:19.0.0-3",
+  "homepage": "http://wiki.openstack.org/Heat",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "abe6b2a357de95c9d43702be3fd6fdc68ca7afb8c0468dc68f78ae6d3455b393",
+  "raw_entry": "Package: heat-engine\nSource: heat\nVersion: 1:19.0.0-3\nInstalled-Size: 32\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, heat-common (= 1:19.0.0-3), python3:any\nDescription: OpenStack orchestration service - engine\nHomepage: http://wiki.openstack.org/Heat\nDescription-md5: 53042942302aa61b9edbcfcd47dd563f\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: web\nPriority: optional\nFilename: pool/main/h/heat/heat-engine_19.0.0-3_all.deb\nSize: 7624\nMD5sum: 24aa46f07cb09863dd3b44186bf9707f\nSHA256: abe6b2a357de95c9d43702be3fd6fdc68ca7afb8c0468dc68f78ae6d3455b393"
+}

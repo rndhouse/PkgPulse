@@ -1,0 +1,8 @@
+{
+  "package_id": "libspdlog1.10@1:1.10.0+ds-0.4",
+  "homepage": "https://github.com/gabime/spdlog",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b723ebad9456a5186f594db67e9ea0f995f74f514d75e3decfa4c73dd1c98fcd",
+  "raw_entry": "Package: libspdlog1.10\nSource: spdlog\nVersion: 1:1.10.0+ds-0.4\nInstalled-Size: 539\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libspdlog1 (<< 1:1.10.0+ds-0.3)\nProvides: libspdlog1.10-fmt9\nDepends: libc6 (>= 2.34), libfmt9 (>= 9.0.0+ds1), libgcc-s1 (>= 3.0), libstdc++6 (>= 12)\nBreaks: bear (<< 3.0.5-1), libear (<< 3.0.5-1), libpurify2.0 (<< 2.0.0-5+b2), libspdlog1 (<< 1:1.10.0+ds-0.3), nheko (<< 0.7.2-3+b1), purify (<< 2.0.0-5+b2)\nDescription: Very fast C++ logging library\nMulti-Arch: same\nHomepage: https://github.com/gabime/spdlog\nDescription-md5: b2d503aa303f67bc884a02e53e082428\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/spdlog/libspdlog1.10_1.10.0+ds-0.4_amd64.deb\nSize: 129640\nMD5sum: e6ddf22ecf13e8991bab39560526583c\nSHA256: b723ebad9456a5186f594db67e9ea0f995f74f514d75e3decfa4c73dd1c98fcd"
+}

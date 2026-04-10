@@ -1,0 +1,8 @@
+{
+  "package_id": "supysonic@0.7.2+ds-2",
+  "homepage": "https://github.com/spl0k/supysonic",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f40d5218c9d927f9458fb5fdb9bcfa9446eeef05a87d062dd4b7c7feaf54d110",
+  "raw_entry": "Package: supysonic\nVersion: 0.7.2+ds-2\nInstalled-Size: 928\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nDepends: python3-click, python3-flask (>= 0.11), python3-mediafile, python3-pil, python3-pony (>= 0.7.16+ds-2), python3-requests, python3-watchdog, python3-zipstream-ng, python3:any, libjs-sphinxdoc (>= 5.2), python3-lxml, libjs-bootstrap, fonts-glyphicons-halflings, libjs-jquery\nRecommends: flac, lame, libapache2-mod-wsgi-py3 | httpd-wsgi\nSuggests: python3-pymysql | python3-psycopg2\nDescription: Python implementation of the Subsonic server API\nHomepage: https://github.com/spl0k/supysonic\nDescription-md5: 0a86558ac4edbcb3414bb018e26a4b8a\nSection: sound\nPriority: optional\nFilename: pool/main/s/supysonic/supysonic_0.7.2+ds-2_all.deb\nSize: 136888\nMD5sum: 4bd617c2f4ac950f3dafb6d79f9eca60\nSHA256: f40d5218c9d927f9458fb5fdb9bcfa9446eeef05a87d062dd4b7c7feaf54d110"
+}

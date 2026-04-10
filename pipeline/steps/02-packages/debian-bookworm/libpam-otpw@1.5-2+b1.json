@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-otpw@1.5-2+b1",
+  "homepage": "https://www.cl.cam.ac.uk/~mgk25/otpw.html",
+  "maintainer": "Thorsten Alteholz <debian@alteholz.de>",
+  "original_maintainer": null,
+  "sha256": "8f9e465235ffac292897c0d575c52eafdb7a438105c76e2ed3978153959fe61e",
+  "raw_entry": "Package: libpam-otpw\nSource: otpw (1.5-2)\nVersion: 1.5-2+b1\nInstalled-Size: 87\nMaintainer: Thorsten Alteholz <debian@alteholz.de>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libpam0g (>= 0.99.7.1)\nRecommends: otpw-bin\nDescription: Use OTPW for PAM authentication\nHomepage: https://www.cl.cam.ac.uk/~mgk25/otpw.html\nDescription-md5: a43d1a9a348a59e88243400409ecdfdc\nTag: admin::login, implemented-in::c, role::plugin, role::program,\n role::shared-lib, security::authentication, security::cryptography,\n use::login\nSection: admin\nPriority: optional\nFilename: pool/main/o/otpw/libpam-otpw_1.5-2+b1_amd64.deb\nSize: 29896\nMD5sum: 35480e585092eeef8964b27834db9f9f\nSHA256: 8f9e465235ffac292897c0d575c52eafdb7a438105c76e2ed3978153959fe61e"
+}

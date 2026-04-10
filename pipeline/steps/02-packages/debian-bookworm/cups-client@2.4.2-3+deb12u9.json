@@ -1,0 +1,8 @@
+{
+  "package_id": "cups-client@2.4.2-3+deb12u9",
+  "homepage": "https://github.com/OpenPrinting/cups/",
+  "maintainer": "Debian Printing Team <debian-printing@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a925ca3a9cd39f1a34ce74173b38a7e12cf363c5f614e311075bbef8c5035ef9",
+  "raw_entry": "Package: cups-client\nSource: cups\nVersion: 2.4.2-3+deb12u9\nInstalled-Size: 426\nMaintainer: Debian Printing Team <debian-printing@lists.debian.org>\nArchitecture: amd64\nDepends: adduser, cups-common (>= 2.4.2-3+deb12u9), libcups2 (= 2.4.2-3+deb12u9), libc6 (>= 2.34)\nSuggests: cups, cups-bsd, smbclient\nConflicts: lprng\nDescription: Common UNIX Printing System(tm) - client programs (SysV)\nMulti-Arch: foreign\nHomepage: https://github.com/OpenPrinting/cups/\nDescription-md5: 49064ce8151bc5cfbb65936322a4e2ce\nTag: hardware::printer, implemented-in::c, role::program, use::printing\nSection: net\nPriority: optional\nFilename: pool/main/c/cups/cups-client_2.4.2-3+deb12u9_amd64.deb\nSize: 161032\nMD5sum: 9f10528c16ba079c2fad2ffabe37069a\nSHA256: a925ca3a9cd39f1a34ce74173b38a7e12cf363c5f614e311075bbef8c5035ef9"
+}

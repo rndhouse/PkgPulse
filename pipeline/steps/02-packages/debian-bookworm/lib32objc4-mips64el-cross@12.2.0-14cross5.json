@@ -1,0 +1,8 @@
+{
+  "package_id": "lib32objc4-mips64el-cross@12.2.0-14cross5",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d92f95183f4efe5c7dcebb4a37060f78dfd32f7b08faa141109a317001a579ea",
+  "raw_entry": "Package: lib32objc4-mips64el-cross\nSource: gcc-12-cross-mipsen (3+c3)\nVersion: 12.2.0-14cross5\nInstalled-Size: 157\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nDepends: gcc-12-cross-base-mipsen (= 12.2.0-14cross5), lib32gcc-s1-mips64el-cross (>= 3.0), libc6-mips32-mips64el-cross (>= 2.36)\nConflicts: libc6-i386 (<< 2.9-22)\nDescription: Runtime library for GNU Objective-C applications (32bit)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: cdc9d0be22d98fa7275d3376afaddcc0\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-mipsen/lib32objc4-mips64el-cross_12.2.0-14cross5_all.deb\nSize: 32140\nMD5sum: e7f56e6e50622080528eb169f460f3ed\nSHA256: d92f95183f4efe5c7dcebb4a37060f78dfd32f7b08faa141109a317001a579ea"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "friendly-recovery@0.2.42",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4c6208da9faace22ef0eacde3a83d9e1871d54a11862534f1a80420672be0f71",
+  "raw_entry": "Package: friendly-recovery\nVersion: 0.2.42\nInstalled-Size: 45\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: systemd-sysv, whiptail\nRecommends: gettext-base\nBreaks: grub2 (<< 1.99-12ubuntu4), initramfs-tools (<< 0.99ubuntu4), upstart (<< 1.3-0ubuntu9)\nDescription: Make recovery boot mode more user-friendly\nDescription-md5: d83c0a0b3cec2405552ea4666c85e4c6\nSection: admin\nPriority: optional\nFilename: pool/main/f/friendly-recovery/friendly-recovery_0.2.42_all.deb\nSize: 13176\nMD5sum: dd99242f68de0ded886c5e1aa8020708\nSHA256: 4c6208da9faace22ef0eacde3a83d9e1871d54a11862534f1a80420672be0f71"
+}

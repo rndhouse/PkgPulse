@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-core-foundation-dev@0.9.1-2",
+  "homepage": "https://github.com/servo/core-foundation-rs",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "35f350e4d99592ee7c81216688ac78522b2c59e421ebaf0bbdbe2da7c25a5265",
+  "raw_entry": "Package: librust-core-foundation-dev\nSource: rust-core-foundation\nVersion: 0.9.1-2\nInstalled-Size: 151\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-core-foundation+default-dev (= 0.9.1-2), librust-core-foundation-0+default-dev (= 0.9.1-2), librust-core-foundation-0-dev (= 0.9.1-2), librust-core-foundation-0.9+default-dev (= 0.9.1-2), librust-core-foundation-0.9-dev (= 0.9.1-2), librust-core-foundation-0.9.1+default-dev (= 0.9.1-2), librust-core-foundation-0.9.1-dev (= 0.9.1-2)\nDepends: librust-core-foundation-sys-0.8+default-dev, librust-libc-0.2+default-dev\nSuggests: librust-core-foundation+chrono-dev (= 0.9.1-2), librust-core-foundation+mac-os-10-7-support-dev (= 0.9.1-2), librust-core-foundation+mac-os-10-8-features-dev (= 0.9.1-2), librust-core-foundation+uuid-dev (= 0.9.1-2)\nDescription: Bindings to Core Foundation for macOS - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/servo/core-foundation-rs\nDescription-md5: cb6c6c64148109307337d321b864a465\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-core-foundation/librust-core-foundation-dev_0.9.1-2_amd64.deb\nSize: 25608\nMD5sum: 0ca77f4c0890cbe3ca056b5adbdbf80d\nSHA256: 35f350e4d99592ee7c81216688ac78522b2c59e421ebaf0bbdbe2da7c25a5265"
+}

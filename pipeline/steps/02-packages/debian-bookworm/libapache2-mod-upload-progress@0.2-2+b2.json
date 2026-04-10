@@ -1,0 +1,8 @@
+{
+  "package_id": "libapache2-mod-upload-progress@0.2-2+b2",
+  "homepage": "http://github.com/drogus/apache-upload-progress-module/",
+  "maintainer": "Jérémy Bobbio <lunar@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d187cceb96b5aa53352447491dd7452cf0874328fd6a446dca0243cde1dbcfbc",
+  "raw_entry": "Package: libapache2-mod-upload-progress\nSource: apache-upload-progress-module (0.2-2)\nVersion: 0.2-2+b2\nInstalled-Size: 56\nMaintainer: Jérémy Bobbio <lunar@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), apache2-api-20120211, apache2-bin (>= 2.4.16)\nDescription: upload progress support for the Apache web server\nHomepage: http://github.com/drogus/apache-upload-progress-module/\nDescription-md5: 70ad85d8a37e0173133c9b94cf6291ac\nTag: role::program, role::shared-lib, suite::apache, use::monitor,\n works-with::network-traffic\nSection: httpd\nPriority: optional\nFilename: pool/main/a/apache-upload-progress-module/libapache2-mod-upload-progress_0.2-2+b2_amd64.deb\nSize: 13648\nMD5sum: bcf7d8a73a6997babd49ea4a95c4f376\nSHA256: d187cceb96b5aa53352447491dd7452cf0874328fd6a446dca0243cde1dbcfbc"
+}

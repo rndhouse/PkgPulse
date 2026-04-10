@@ -1,0 +1,8 @@
+{
+  "package_id": "makedumpfile@1:1.7.0-1build1",
+  "homepage": "https://github.com/makedumpfile/makedumpfile",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Kdump <team+kdump@tracker.debian.org>",
+  "sha256": "d44466e538a0204cb9ad62d0017f4eb4464e4551f998c668c0ec089810cb1aa8",
+  "raw_entry": "Package: makedumpfile\nArchitecture: amd64\nVersion: 1:1.7.0-1build1\nPriority: optional\nSection: devel\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Kdump <team+kdump@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 462\nDepends: perl:any, libc6 (>= 2.34), libdw1 (>= 0.143), libelf1 (>= 0.142), liblzo2-2 (>= 2.02), libzstd1 (>= 1.4.0), zlib1g (>= 1:1.2.0)\nRecommends: crash, kexec-tools\nReplaces: kdump-tools (<< 1.3.4-1~)\nFilename: pool/main/m/makedumpfile/makedumpfile_1.7.0-1build1_amd64.deb\nSize: 179582\nMD5sum: bd095cdbaaa6aa6f68537f4b233fbd94\nSHA1: 52e621fc44c89d9600e662267c306c7019ddf6fa\nSHA256: d44466e538a0204cb9ad62d0017f4eb4464e4551f998c668c0ec089810cb1aa8\nSHA512: 7ebbb39fa2f05f0c165c37d95d83c43e501b93656050a8013633acf87fe49eb7ae48afea26c5e1623dce60a793608fe8c8f059b0eb6cb21a2d064c47fa7bbfbc\nHomepage: https://github.com/makedumpfile/makedumpfile\nDescription: VMcore extraction tool\nDescription-md5: 9efd4ca21c7d30a2f285e5d82375fce1"
+}

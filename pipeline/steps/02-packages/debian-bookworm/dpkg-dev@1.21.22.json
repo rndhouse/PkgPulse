@@ -1,0 +1,8 @@
+{
+  "package_id": "dpkg-dev@1.21.22",
+  "homepage": "https://wiki.debian.org/Teams/Dpkg",
+  "maintainer": "Dpkg Developers <debian-dpkg@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9e46ced911ab34dee945fbcb2720b19eef39b0ac814583b9b7bb3a36f6179524",
+  "raw_entry": "Package: dpkg-dev\nSource: dpkg\nVersion: 1.21.22\nInstalled-Size: 1728\nMaintainer: Dpkg Developers <debian-dpkg@lists.debian.org>\nArchitecture: all\nDepends: perl:any, libdpkg-perl (= 1.21.22), tar (>= 1.28-1), bzip2, xz-utils (>= 5.4.0), patch (>= 2.7), make, binutils\nRecommends: build-essential, gcc | c-compiler, fakeroot, gnupg | sq | sqop | pgpainless-cli, gpgv | sq | sqop | pgpainless-cli, libalgorithm-merge-perl\nSuggests: debian-keyring\nBreaks: debhelper (<< 10.10.1~), libsop-java-java (<< 4.0.7~), pgpainless-cli (<< 1.3.13~), sq (<< 0.25.0~), sqop (<< 0.27.2~)\nDescription: Debian package development tools\nMulti-Arch: foreign\nHomepage: https://wiki.debian.org/Teams/Dpkg\nDescription-md5: 2eaf4b4a1cef9584869950f3a52106fc\nBuild-Essential: yes\nTag: admin::package-management, devel::debian, devel::packaging,\n implemented-in::perl, interface::commandline, role::program,\n scope::utility, suite::debian, works-with::archive,\n works-with::software:package, works-with::software:source\nSection: utils\nPriority: optional\nFilename: pool/main/d/dpkg/dpkg-dev_1.21.22_all.deb\nSize: 1353340\nMD5sum: 661e795e86d1f1b0cc4cef2efe8b9cfb\nSHA256: 9e46ced911ab34dee945fbcb2720b19eef39b0ac814583b9b7bb3a36f6179524"
+}

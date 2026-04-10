@@ -1,0 +1,8 @@
+{
+  "package_id": "libavkys9@9.0.0-6",
+  "homepage": "https://webcamoid.github.io/",
+  "maintainer": "Barak A. Pearlmutter <bap@debian.org>",
+  "original_maintainer": null,
+  "sha256": "dffd38cb76416544acbf1ebb1ae9309b3c53ee9899fa41bd06ba92babf8f9f72",
+  "raw_entry": "Package: libavkys9\nSource: webcamoid\nVersion: 9.0.0-6\nInstalled-Size: 2297\nMaintainer: Barak A. Pearlmutter <bap@debian.org>\nArchitecture: amd64\nReplaces: libavkys7 (<< 7.2.1+dfsg1-5~)\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.6.0~beta) | libqt5gui5-gles (>= 5.6.0~beta), libqt5qml5 (>= 5.14.1), libqt5quick5 (>= 5.10.0) | libqt5quick5-gles (>= 5.10.0), libstdc++6 (>= 5.2)\nBreaks: libavkys7 (<< 7.2.1+dfsg1-5~)\nDescription: full featured webcam capture application - library\nMulti-Arch: same\nHomepage: https://webcamoid.github.io/\nDescription-md5: 046e6566388c104b2e267424d7475104\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/w/webcamoid/libavkys9_9.0.0-6_amd64.deb\nSize: 574808\nMD5sum: 7dc8a52881bdfd9542581038889c80b3\nSHA256: dffd38cb76416544acbf1ebb1ae9309b3c53ee9899fa41bd06ba92babf8f9f72"
+}

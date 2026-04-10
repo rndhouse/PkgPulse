@@ -1,0 +1,58 @@
+{
+  "requested_owner": "libpinyin",
+  "package_count": 16,
+  "canonical_repo_count": 2,
+  "sample_repo_slugs": [
+    "libpinyin/ibus-libpinyin",
+    "libpinyin/libpinyin"
+  ],
+  "sample_package_ids": [
+    "ibus-libpinyin@1.12.1-2ubuntu2",
+    "ibus-libpinyin@1.15.1-1",
+    "libpinyin-common-dev@2.6.1-1build1",
+    "libpinyin-common-dev@2.8.1-1",
+    "libpinyin-data@2.6.1-1build1",
+    "libpinyin-data@2.8.1-1",
+    "libpinyin-utils@2.6.1-1build1",
+    "libpinyin-utils@2.8.1-1",
+    "libpinyin13-dev@2.6.1-1build1",
+    "libpinyin13@2.6.1-1build1",
+    "libpinyin15-dev@2.8.1-1",
+    "libpinyin15@2.8.1-1",
+    "libzhuyin-dev@2.6.1-1build1",
+    "libzhuyin-dev@2.8.1-1",
+    "libzhuyin13@2.6.1-1build1",
+    "libzhuyin15@2.8.1-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "libpinyin",
+      "responsive_steward_kind": "project_org",
+      "suggested_responsive_steward_slug": "libpinyin",
+      "suggested_primary_github_owner": "libpinyin",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Official project namespace for a long-lived input method stack."
+    }
+  }
+}

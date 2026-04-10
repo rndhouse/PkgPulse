@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-12-mipsel-linux-gnu@12.2.0-14cross5",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "93f138d26854ad62d0f791ccef860df31d89e9f3f5049c30797a43ea5c4128f7",
+  "raw_entry": "Package: gcc-12-mipsel-linux-gnu\nSource: gcc-12-cross-mipsen (3+c3)\nVersion: 12.2.0-14cross5\nInstalled-Size: 48439\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nReplaces: cpp-12-mipsel-linux-gnu (<< 7.1.1-8)\nProvides: c-compiler-mipsel-linux-gnu\nDepends: cpp-12-mipsel-linux-gnu (= 12.2.0-14cross5), gcc-12-mipsel-linux-gnu-base (= 12.2.0-14cross5), libcc1-0 (>= 12), binutils-mipsel-linux-gnu (>= 2.39.90.20230104), libgcc-12-dev-mipsel-cross (>= 12.2.0-14cross5), libc6 (>= 2.36), libgcc-s1 (>= 3.0), libgmp10 (>= 2:6.2.1+dfsg1), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libstdc++6 (>= 5), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nRecommends: libc6-dev-mipsel-cross (>= 2.23-1~)\nSuggests: gcc-12-multilib-mipsel-linux-gnu, gcc-12-doc (>= 12), gcc-12-locales (>= 12)\nConflicts: gcc-multilib\nDescription: GNU C compiler (cross compiler for mipsel architecture)\nMulti-Arch: foreign\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: 1ed845ccbb41e0438f6d587cf734705e\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-mipsen/gcc-12-mipsel-linux-gnu_12.2.0-14cross5_amd64.deb\nSize: 15942208\nMD5sum: dc1fe8180193625f35d9badb7a5ab40f\nSHA256: 93f138d26854ad62d0f791ccef860df31d89e9f3f5049c30797a43ea5c4128f7"
+}

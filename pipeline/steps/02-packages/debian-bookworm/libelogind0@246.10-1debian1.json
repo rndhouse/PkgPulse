@@ -1,0 +1,8 @@
+{
+  "package_id": "libelogind0@246.10-1debian1",
+  "homepage": "https://github.com/elogind/elogind",
+  "maintainer": "Debian Ecosystem Init Diversity Team <debian-init-diversity@chiark.greenend.org.uk>",
+  "original_maintainer": null,
+  "sha256": "f1853367a30f1c7fbe7caa2cb94aec6967f98c136b1661e4b5155d63e8c4294c",
+  "raw_entry": "Package: libelogind0\nSource: elogind\nVersion: 246.10-1debian1\nInstalled-Size: 676\nMaintainer: Debian Ecosystem Init Diversity Team <debian-init-diversity@chiark.greenend.org.uk>\nArchitecture: amd64\nReplaces: libsystemd0\nProvides: libsystemd0 (= 246.10)\nDepends: libc6 (>= 2.34), libcap2 (>= 1:2.10)\nConflicts: libsystemd0, systemd\nDescription: user, seat and session management library\nMulti-Arch: same\nHomepage: https://github.com/elogind/elogind\nDescription-md5: 96e54bd7d7de1ebe1ba222440f38ca4f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/elogind/libelogind0_246.10-1debian1_amd64.deb\nSize: 246420\nMD5sum: 56a0d8bd8ad684f5a09e67cea0149733\nSHA256: f1853367a30f1c7fbe7caa2cb94aec6967f98c136b1661e4b5155d63e8c4294c"
+}

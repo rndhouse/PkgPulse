@@ -1,0 +1,8 @@
+{
+  "package_id": "meep-mpi-default@1.25.0-2",
+  "homepage": "https://meep.readthedocs.io",
+  "maintainer": "Thorsten Alteholz <debian@alteholz.de>",
+  "original_maintainer": null,
+  "sha256": "6aa7a4808792a965891356242baf7251b49776146d23ca85150566d2e5f66b95",
+  "raw_entry": "Package: meep-mpi-default\nVersion: 1.25.0-2\nInstalled-Size: 1039\nMaintainer: Thorsten Alteholz <debian@alteholz.de>\nArchitecture: amd64\nDepends: guile-3.0-libs, libc6 (>= 2.34), libctl7 (>= 4.5.0-8), libgcc-s1 (>= 3.0), libmeep-mpi-default30 (>= 1.25.0), libstdc++6 (>= 11), mpi-default-bin\nRecommends: libopenblas0 | libatlas3-base | libmkl-rt | libblas.so.3\nConflicts: meep, meep-mpich2, meep-openmpi\nDescription: software package for FDTD simulation, parallel (OpenMPI) version\nHomepage: https://meep.readthedocs.io\nDescription-md5: ed9af9806c7c51b8737861a73f9913dc\nSection: science\nPriority: optional\nFilename: pool/main/m/meep-mpi-default/meep-mpi-default_1.25.0-2_amd64.deb\nSize: 297608\nMD5sum: 82509aa6ec1b08200f7902306069e2e6\nSHA256: 6aa7a4808792a965891356242baf7251b49776146d23ca85150566d2e5f66b95"
+}

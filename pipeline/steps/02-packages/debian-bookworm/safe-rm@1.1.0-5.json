@@ -1,0 +1,8 @@
+{
+  "package_id": "safe-rm@1.1.0-5",
+  "homepage": "https://launchpad.net/safe-rm",
+  "maintainer": "Francois Marier <francois@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b2e4753e573ea9943af54bea3c19417752767ee9e4a7f894c2f6935fa514cdf0",
+  "raw_entry": "Package: safe-rm\nVersion: 1.1.0-5\nInstalled-Size: 492\nMaintainer: Francois Marier <francois@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)\nDescription: wrapper around the rm command to prevent accidental deletions\nHomepage: https://launchpad.net/safe-rm\nBuilt-Using: rustc (= 1.63.0+dfsg1-2)\nDescription-md5: 2ed3333d960d55d4ffab4df6ab1a0e19\nTag: implemented-in::perl, interface::commandline, role::program,\n scope::utility, use::checking\nSection: utils\nPriority: optional\nFilename: pool/main/s/safe-rm/safe-rm_1.1.0-5_amd64.deb\nSize: 172336\nMD5sum: 728840897cef316abee7928649a4f927\nSHA256: b2e4753e573ea9943af54bea3c19417752767ee9e4a7f894c2f6935fa514cdf0"
+}

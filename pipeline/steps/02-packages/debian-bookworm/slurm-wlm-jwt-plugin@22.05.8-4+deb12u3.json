@@ -1,0 +1,8 @@
+{
+  "package_id": "slurm-wlm-jwt-plugin@22.05.8-4+deb12u3",
+  "homepage": "http://slurm.schedmd.com",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1def585eb0afee88b84583c130059eaa99bde86a128bbab0a3a487149dc7afe7",
+  "raw_entry": "Package: slurm-wlm-jwt-plugin\nSource: slurm-wlm\nVersion: 22.05.8-4+deb12u3\nInstalled-Size: 88\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nReplaces: slurm-wlm-basic-plugins (<< 22.05.7-1)\nDepends: libc6 (>= 2.4), libjwt0 (>= 1.10.1), slurm-wlm-basic-plugins (= 22.05.8-4+deb12u3)\nBreaks: slurm-wlm-basic-plugins (<< 22.05.7-1)\nDescription: Slurm JWT authentication plugins\nHomepage: http://slurm.schedmd.com\nDescription-md5: 6ff906b649b8b5d759b20956c55222ee\nSection: admin\nPriority: optional\nFilename: pool/main/s/slurm-wlm/slurm-wlm-jwt-plugin_22.05.8-4+deb12u3_amd64.deb\nSize: 22360\nMD5sum: 0d0c4e70f1f4913f190f3271926407ef\nSHA256: 1def585eb0afee88b84583c130059eaa99bde86a128bbab0a3a487149dc7afe7"
+}

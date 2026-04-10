@@ -1,0 +1,8 @@
+{
+  "package_id": "libllvm-19-ocaml-dev@1:19.1.7-3~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "97160c28c65ed4ddaab5c46acd49941364932fe73a40845409ca894e896fff3a",
+  "raw_entry": "Package: libllvm-19-ocaml-dev\nSource: llvm-toolchain-19\nVersion: 1:19.1.7-3~deb12u1\nInstalled-Size: 4024\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libllvm-x.y-ocaml-dev\nProvides: libllvm-19-ocaml-dev-jojl8, libllvm-x.y-ocaml-dev\nDepends: libbigarray-compat-ocaml-dev-5tnk4, libctypes-ocaml-dev-lxwb2, libintegers-ocaml-dev-ane88, ocaml-4.13.1, llvm-19-dev (= 1:19.1.7-3~deb12u1)\nSuggests: llvm-19-doc\nConflicts: libllvm-x.y-ocaml-dev\nDescription: Modular compiler and toolchain technologies, OCaml bindings\nHomepage: https://www.llvm.org/\nDescription-md5: 7727e410aa3baa784cb47a4afb95f4e8\nSection: ocaml\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-19/libllvm-19-ocaml-dev_19.1.7-3~deb12u1_amd64.deb\nSize: 475704\nMD5sum: b8159819d7f7e14bcf6bde7a0c71b452\nSHA256: 97160c28c65ed4ddaab5c46acd49941364932fe73a40845409ca894e896fff3a"
+}

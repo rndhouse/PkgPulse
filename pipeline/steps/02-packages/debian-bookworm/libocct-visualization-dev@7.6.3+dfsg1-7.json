@@ -1,0 +1,8 @@
+{
+  "package_id": "libocct-visualization-dev@7.6.3+dfsg1-7",
+  "homepage": "https://www.opencascade.com/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2ff41b6ff97ae16b4b57552083924671244cf23810e522abf22716b9ebb345d0",
+  "raw_entry": "Package: libocct-visualization-dev\nSource: opencascade\nVersion: 7.6.3+dfsg1-7\nInstalled-Size: 4636\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: liboce-visualization-dev\nDepends: libfreeimage-dev, libfreetype-dev, libgl-dev, libglu1-mesa-dev | libglu-dev, libocct-foundation-dev (<< 7.6.3+dfsg1-7+1~), libocct-foundation-dev (>= 7.6.3+dfsg1-7), libocct-modeling-algorithms-dev (<< 7.6.3+dfsg1-7+1~), libocct-modeling-algorithms-dev (>= 7.6.3+dfsg1-7), libocct-modeling-data-dev (<< 7.6.3+dfsg1-7+1~), libocct-modeling-data-dev (>= 7.6.3+dfsg1-7), libocct-ocaf-dev (<< 7.6.3+dfsg1-7+1~), libocct-ocaf-dev (>= 7.6.3+dfsg1-7), libocct-visualization-7.6 (<< 7.6.3+dfsg1-7+1~), libocct-visualization-7.6 (>= 7.6.3+dfsg1-7), libx11-dev, libxext-dev, libxmu-dev\nConflicts: liboce-visualization-dev\nDescription: Open CASCADE Technology graphical data visualization module - dev files\nMulti-Arch: same\nHomepage: https://www.opencascade.com/\nDescription-md5: 3dbdb7cb864e3ef32e12fe3eca1da8d1\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/o/opencascade/libocct-visualization-dev_7.6.3+dfsg1-7_amd64.deb\nSize: 528856\nMD5sum: 76205cea38138affa6fb65f0d58e6b43\nSHA256: 2ff41b6ff97ae16b4b57552083924671244cf23810e522abf22716b9ebb345d0"
+}

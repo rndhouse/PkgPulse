@@ -1,0 +1,65 @@
+{
+  "requested_owner": "vmware",
+  "package_count": 16,
+  "canonical_repo_count": 7,
+  "sample_repo_slugs": [
+    "vmware/govmomi",
+    "vmware/open-vm-tools",
+    "vmware/photon-controller-go-sdk",
+    "vmware/pyvmomi",
+    "vmware/rbvmomi",
+    "vmware/vmw-guestinfo",
+    "vmware/vmw-ovflib"
+  ],
+  "sample_package_ids": [
+    "golang-github-vmware-govmomi-dev@0.24.2-3",
+    "golang-github-vmware-photon-controller-go-sdk-dev@0.0~PROMOTED-339-1.1",
+    "golang-github-vmware-vmw-guestinfo-dev@0.0~git20220317.510905f-1",
+    "golang-github-vmware-vmw-ovflib-dev@0.0~git20200204.53a0e9f-2",
+    "open-vm-tools-containerinfo@2:12.2.0-1+deb12u4",
+    "open-vm-tools-desktop@2:11.3.5-1ubuntu4",
+    "open-vm-tools-desktop@2:12.2.0-1+deb12u4",
+    "open-vm-tools-dev@2:11.3.5-1ubuntu4",
+    "open-vm-tools-dev@2:12.2.0-1+deb12u4",
+    "open-vm-tools-salt-minion@2:12.2.0-1+deb12u4",
+    "open-vm-tools-sdmp@2:12.2.0-1+deb12u4",
+    "open-vm-tools@2:11.3.5-1ubuntu4",
+    "open-vm-tools@2:12.2.0-1+deb12u4",
+    "python-pyvmomi-doc@6.7.1-4",
+    "python3-pyvmomi@6.7.1-4",
+    "ruby-rbvmomi@1.8.2-1.1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "VMware",
+      "responsive_steward_kind": "corporation",
+      "suggested_responsive_steward_slug": "vmware",
+      "suggested_primary_github_owner": "vmware",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [
+        "vmware.com"
+      ],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Large corporation with clear upstream support capacity."
+    }
+  }
+}

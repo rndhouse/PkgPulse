@@ -1,0 +1,8 @@
+{
+  "package_id": "libpython3.10-dbg@3.10.4-3",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Matthias Klose <doko@debian.org>",
+  "sha256": "919503d30a3269b77bda4114ecd56694ed7599a74609d6cb3b750089a3b4a85f",
+  "raw_entry": "Package: libpython3.10-dbg\nArchitecture: amd64\nVersion: 3.10.4-3\nMulti-Arch: same\nPriority: optional\nSection: debug\nSource: python3.10\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Matthias Klose <doko@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 99139\nDepends: libpython3.10-stdlib (= 3.10.4-3), libbz2-1.0, libc6 (>= 2.35), libcrypt1 (>= 1:4.1.0), libdb5.3, libexpat1 (>= 2.1~beta3), libffi8 (>= 3.4), liblzma5 (>= 5.1.1alpha+20120614), libmpdec3, libncursesw6 (>= 6.1), libnsl2 (>= 1.0), libreadline8 (>= 7.0~beta), libsqlite3-0 (>= 3.14.0), libssl3 (>= 3.0.0~~alpha1), libtinfo6 (>= 6), libtirpc3 (>= 1.0.2), libuuid1 (>= 2.20.1), zlib1g (>= 1:1.2.0)\nBreaks: python3-gdbm-dbg (<< 3.9.9-1~)\nReplaces: python3-gdbm-dbg (<< 3.9.9-1~)\nFilename: pool/main/p/python3.10/libpython3.10-dbg_3.10.4-3_amd64.deb\nSize: 36172170\nMD5sum: 96242263d9592716272c8f9fd0c7ebd3\nSHA1: c5471a5987b4124ee0c1f14f848125888d692d93\nSHA256: 919503d30a3269b77bda4114ecd56694ed7599a74609d6cb3b750089a3b4a85f\nSHA512: fbde7d1ed0a86b06bbdff4a7e98b934a183eb3733f56417124bd4484860be028aa1a1580895dfa0042ba87ed72b66ed4750bee6c26a08e161006b34e40622f80\nDescription: Debug Build of the Python Interpreter (version 3.10)\nDescription-md5: 784447ae4409868b326abcf750633bff"
+}

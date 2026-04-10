@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-passwdqc@2.0.2-1+b1",
+  "homepage": "https://www.openwall.com/passwdqc/",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2e064749d7dd5e0aeb2835cd3acb760752cc27d138a6439e232a1d30b9d58d12",
+  "raw_entry": "Package: libpam-passwdqc\nSource: passwdqc (2.0.2-1)\nVersion: 2.0.2-1+b1\nInstalled-Size: 60\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libcrypt1 (>= 1:4.1.0), libpam0g (>= 0.99.7.1), libpasswdqc1 (>= 2.0.0), libpam-runtime (>= 1.0.1-6)\nRecommends: passwdqc\nDescription: PAM module for password strength policy enforcement\nMulti-Arch: same\nHomepage: https://www.openwall.com/passwdqc/\nDescription-md5: c0baba01633c370fa3e5fb16367dfe19\nTag: devel::library, role::shared-lib, security::authentication\nSection: admin\nPriority: optional\nFilename: pool/main/p/passwdqc/libpam-passwdqc_2.0.2-1+b1_amd64.deb\nSize: 19388\nMD5sum: 8a7fa9e781a3d13c116f5a344a8073c9\nSHA256: 2e064749d7dd5e0aeb2835cd3acb760752cc27d138a6439e232a1d30b9d58d12"
+}

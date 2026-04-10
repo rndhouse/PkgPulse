@@ -1,0 +1,8 @@
+{
+  "package_id": "python-dev-is-python3@3.9.2-2",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Matthias Klose  <doko@debian.org>",
+  "sha256": "1fa3ce294850e5705540651f624cc17c731bd1e91fa34eb300f13e6d52b58e0a",
+  "raw_entry": "Package: python-dev-is-python3\nArchitecture: all\nVersion: 3.9.2-2\nMulti-Arch: allowed\nPriority: optional\nSection: python\nSource: what-is-python (10)\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Matthias Klose  <doko@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 15\nDepends: python-is-python3 (= 3.9.2-2), python3-dev\nBreaks: python-dev, python-dev-is-python2, python-dev-is-python2-but-deprecated\nReplaces: python-dev, python-dev-is-python2, python-dev-is-python2-but-deprecated\nFilename: pool/main/w/what-is-python/python-dev-is-python3_3.9.2-2_all.deb\nSize: 1234\nMD5sum: d94a18895ffcd30e70a07e298a8ac3d4\nSHA1: 613aa227b3bedc540568621eddf5be84c8337e69\nSHA256: 1fa3ce294850e5705540651f624cc17c731bd1e91fa34eb300f13e6d52b58e0a\nSHA512: eec283e7b44943e3e5ebe829638c9784a18a81cf8f5639b7ccd083cc2e1d233cba6d3959b3dc3bbfb1fe61e89cc2d3b053cc00acd840d97fc9d254db83c2d562\nDescription: symlinks /usr/bin/python-config to python3-config\nCnf-Ignore-Commands: python-config\nDescription-md5: 947714bff9934f3996d5c4b1f2bbd453"
+}

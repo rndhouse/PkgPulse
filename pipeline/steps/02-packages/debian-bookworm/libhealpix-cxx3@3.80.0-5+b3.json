@@ -1,0 +1,8 @@
+{
+  "package_id": "libhealpix-cxx3@3.80.0-5+b3",
+  "homepage": "http://healpix.sourceforge.net",
+  "maintainer": "Debian Astro Team <debian-astro-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3427e11f008f0fb0ac286e2a261a751b62b1dc72f7254c6c7227866ab15de93c",
+  "raw_entry": "Package: libhealpix-cxx3\nSource: healpix-cxx (3.80.0-5)\nVersion: 3.80.0-5+b3\nInstalled-Size: 714\nMaintainer: Debian Astro Team <debian-astro-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libhealpix-cxx2 (>= 3.80)\nDepends: libc6 (>= 2.29), libcfitsio10 (>= 4.2.0~), libgcc-s1 (>= 4.0), libgomp1 (>= 6), libsharp0 (>= 1.0.0), libstdc++6 (>= 11)\nBreaks: libhealpix-cxx2 (>= 3.80)\nDescription: representation of spherical data - C++ shared library\nMulti-Arch: same\nHomepage: http://healpix.sourceforge.net\nDescription-md5: 45621d51f1b2c148696a87f871a75b1d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/h/healpix-cxx/libhealpix-cxx3_3.80.0-5+b3_amd64.deb\nSize: 217880\nMD5sum: c2d14cf274f64aa849229004ef4ae4fb\nSHA256: 3427e11f008f0fb0ac286e2a261a751b62b1dc72f7254c6c7227866ab15de93c"
+}

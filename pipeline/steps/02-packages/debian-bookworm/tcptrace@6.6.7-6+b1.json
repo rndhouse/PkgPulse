@@ -1,0 +1,8 @@
+{
+  "package_id": "tcptrace@6.6.7-6+b1",
+  "homepage": "http://www.tcptrace.org/",
+  "maintainer": "Noah Meyerhans <noahm@debian.org>",
+  "original_maintainer": null,
+  "sha256": "38882680eb5196de6f5c73619bf67c1880fbbfe02ece3f11a1b829b59fd6c5b0",
+  "raw_entry": "Package: tcptrace\nSource: tcptrace (6.6.7-6)\nVersion: 6.6.7-6+b1\nInstalled-Size: 401\nMaintainer: Noah Meyerhans <noahm@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libpcap0.8 (>= 0.9.8)\nRecommends: tcpdump, xplot-xplot.org\nDescription: Tool for analyzing tcpdump output\nHomepage: http://www.tcptrace.org/\nDescription-md5: cce6f4c204e7bc23e3efd719c52b1eba\nTag: admin::monitoring, interface::commandline, role::program,\n scope::utility, use::monitor, use::viewing\nSection: net\nPriority: optional\nFilename: pool/main/t/tcptrace/tcptrace_6.6.7-6+b1_amd64.deb\nSize: 161744\nMD5sum: 38d330d3407c80b5047a427573bd803f\nSHA256: 38882680eb5196de6f5c73619bf67c1880fbbfe02ece3f11a1b829b59fd6c5b0"
+}

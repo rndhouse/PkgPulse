@@ -1,0 +1,8 @@
+{
+  "package_id": "ubuntu-minimal@1.481",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "9bf674d438acf0f1493e2e3b0ba0653b59dc5487bfa6c1d1d669823e4ba1edec",
+  "raw_entry": "Package: ubuntu-minimal\nArchitecture: amd64\nVersion: 1.481\nPriority: important\nSection: metapackages\nSource: ubuntu-meta\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 53\nDepends: adduser, apt, apt-utils, console-setup, debconf, debconf-i18n, e2fsprogs, eject, init, iproute2, iputils-ping, isc-dhcp-client, kbd, kmod, less, locales, lsb-release, mawk, mount, netbase, netcat-openbsd, netplan.io, passwd, procps, python3, sensible-utils, sudo, tzdata, ubuntu-advantage-tools, ubuntu-keyring, udev, vim-tiny, whiptail\nRecommends: rsyslog, usrmerge\nFilename: pool/main/u/ubuntu-meta/ubuntu-minimal_1.481_amd64.deb\nSize: 2866\nMD5sum: 92ff914dcffe0024f2a920d5cdc899a2\nSHA1: a9f72b8e37d160fda8da8939d8e7602410139112\nSHA256: 9bf674d438acf0f1493e2e3b0ba0653b59dc5487bfa6c1d1d669823e4ba1edec\nSHA512: 07212564e7be45434178c3948105030e77b4d407b4e5d7f2cb713a701e6d5cb464e87fedf537fb4a889b041b6655697109ff7cb8f30904af5c3049db95bdcbee\nDescription: Minimal core of Ubuntu\nTask: minimal\nDescription-md5: 790932f14543314e43c3705a3451df24"
+}

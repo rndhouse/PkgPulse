@@ -1,0 +1,8 @@
+{
+  "package_id": "quantlib-python@1.29-1+b1",
+  "homepage": "https://www.quantlib.org",
+  "maintainer": "Dirk Eddelbuettel <edd@debian.org>",
+  "original_maintainer": null,
+  "sha256": "54764c4f8ffc2747855a0ed2fbf110af8e95be75384ecc77c290a955574b7274",
+  "raw_entry": "Package: quantlib-python\nSource: quantlib-swig (1.29-1)\nVersion: 1.29-1+b1\nInstalled-Size: 39282\nMaintainer: Dirk Eddelbuettel <edd@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.32), libgcc-s1 (>= 4.3), libgomp1 (>= 4.9), libquantlib0v5 (>= 1.29), libstdc++6 (>= 11), python3 (<< 3.12), python3 (>= 3.11~), python3:any\nDescription: Python3 bindings for the Quantlib Quantitative Finance library\nHomepage: https://www.quantlib.org\nDescription-md5: d10dd1a0333c794753deb29c4b3b796a\nTag: admin::virtualization, devel::doc, devel::lang:python, devel::library,\n field::finance, implemented-in::python, role::app-data,\n role::documentation, role::plugin, role::shared-lib, suite::TODO,\n suite::openstack, system::cloud, system::virtual\nSection: python\nPriority: optional\nFilename: pool/main/q/quantlib-swig/quantlib-python_1.29-1+b1_amd64.deb\nSize: 5046092\nMD5sum: 0852446c61241e6ed46a95101d596739\nSHA256: 54764c4f8ffc2747855a0ed2fbf110af8e95be75384ecc77c290a955574b7274"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "vmpk@0.8.8-1",
+  "homepage": "https://vmpk.sourceforge.io/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f8ecaa0791137465207f13077e0606ad6e3e7eff25babbc832834e17bc926755",
+  "raw_entry": "Package: vmpk\nVersion: 0.8.8-1\nInstalled-Size: 1462\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libdrumstick-rt2 (>= 2.7.2), libdrumstick-widgets2 (>= 2.7.2), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.0.2), libqt5gui5 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5widgets5 (>= 5.2.0~alpha1), libstdc++6 (>= 4.1.1), libdrumstick-rt-backends (>= 2.5)\nRecommends: qjackctl, qsynth\nDescription: Virtual MIDI Piano Keyboard\nHomepage: https://vmpk.sourceforge.io/\nDescription-md5: 598c1ef3c5d1e40960482ab6f235272f\nTag: hardware::emulation, implemented-in::c++, interface::graphical,\n interface::x11, role::program, sound::midi, uitoolkit::qt,\n x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/v/vmpk/vmpk_0.8.8-1_amd64.deb\nSize: 413772\nMD5sum: ade122b56bce33364ec6f9d38beae574\nSHA256: f8ecaa0791137465207f13077e0606ad6e3e7eff25babbc832834e17bc926755"
+}

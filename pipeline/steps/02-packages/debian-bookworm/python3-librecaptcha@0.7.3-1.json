@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-librecaptcha@0.7.3-1",
+  "homepage": "https://github.com/taylordotfish/librecaptcha/",
+  "maintainer": "Paul Wise <pabs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "585100d9d78f859d87b3d2fc6ce6d7c8794fab52084b7330fec90ecad58fe6c5",
+  "raw_entry": "Package: python3-librecaptcha\nSource: librecaptcha\nVersion: 0.7.3-1\nInstalled-Size: 112\nMaintainer: Paul Wise <pabs@debian.org>\nArchitecture: all\nDepends: gir1.2-gdkpixbuf-2.0, gir1.2-glib-2.0, gir1.2-gtk-3.0, imagemagick, python3-gi (>= 3.30.0~), python3-pil (>= 4.1.1~), python3-requests (>= 2.18.1~), python3-slimit (>= 0.8.1~), python3:any\nRecommends: fonts-freefont-otf | fonts-liberation | fonts-liberation2 | fonts-dejavu-core\nDescription: program and library for solving reCAPTCHA challenges\nHomepage: https://github.com/taylordotfish/librecaptcha/\nDescription-md5: e75f24b0c1e63d99932ae1c95c5c12c7\nTag: implemented-in::python, interface::commandline, interface::graphical,\n interface::x11, network::client, privacy::network-traffic,\n role::program, role::shared-lib, scope::utility, system::TODO,\n system::laptop, system::mobile, uitoolkit::gtk, use::checking,\n x11::application\nSection: web\nPriority: optional\nFilename: pool/main/libr/librecaptcha/python3-librecaptcha_0.7.3-1_all.deb\nSize: 22640\nMD5sum: 20b3b869dcbe365b22056e4b1a71d1cb\nSHA256: 585100d9d78f859d87b3d2fc6ce6d7c8794fab52084b7330fec90ecad58fe6c5"
+}

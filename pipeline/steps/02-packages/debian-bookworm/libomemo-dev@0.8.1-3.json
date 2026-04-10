@@ -1,0 +1,8 @@
+{
+  "package_id": "libomemo-dev@0.8.1-3",
+  "homepage": "https://github.com/gkdr/libomemo",
+  "maintainer": "DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "e0867c236f9956f062565ee20719d9c367b53f3d8c38a2230eb8998ff7f27519",
+  "raw_entry": "Package: libomemo-dev\nSource: libomemo\nVersion: 0.8.1-3\nInstalled-Size: 48\nMaintainer: DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: libomemo0 (<= 0.8.1-2)\nDepends: libglib2.0-dev, libomemo0 (= 0.8.1-3)\nBreaks: libomemo0 (<= 0.8.1-2)\nDescription: Library implementing OMEMO (XEP-0384) (development headers)\nMulti-Arch: same\nHomepage: https://github.com/gkdr/libomemo\nDescription-md5: 759cc9c418f6bec773824eb63cb69b25\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libo/libomemo/libomemo-dev_0.8.1-3_amd64.deb\nSize: 10312\nMD5sum: c091d8ef93fdc87f0ea2753ec5626e6e\nSHA256: e0867c236f9956f062565ee20719d9c367b53f3d8c38a2230eb8998ff7f27519"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "borgbackup@1.2.4-1",
+  "homepage": "https://borgbackup.github.io/borgbackup/",
+  "maintainer": "Debian Borg Collective <team+borg@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4bd4d7962a6cbc12c48e1c35495686da1c45f683782bb4e36f7873bcedc06032",
+  "raw_entry": "Package: borgbackup\nVersion: 1.2.4-1\nInstalled-Size: 3080\nMaintainer: Debian Borg Collective <team+borg@tracker.debian.org>\nArchitecture: amd64\nDepends: python3-pkg-resources, python3 (<< 3.12), python3 (>= 3.11~), python3-msgpack, python3-packaging, python3:any, libacl1 (>= 2.2.23), libc6 (>= 2.34), liblz4-1 (>= 0.0~r130), libssl3 (>= 3.0.0), libxxhash0 (>= 0.6.5), libzstd1 (>= 1.5.2)\nRecommends: python3-llfuse (<< 2.0), python3-pyfuse3, fuse\nSuggests: borgbackup-doc\nDescription: deduplicating and compressing backup program\nHomepage: https://borgbackup.github.io/borgbackup/\nDescription-md5: 8a56876615c13f6f25a373ef5d5c2017\nSection: admin\nPriority: optional\nFilename: pool/main/b/borgbackup/borgbackup_1.2.4-1_amd64.deb\nSize: 815568\nMD5sum: 05b4dc1ef897c341bee8caec3e70f8b5\nSHA256: 4bd4d7962a6cbc12c48e1c35495686da1c45f683782bb4e36f7873bcedc06032"
+}

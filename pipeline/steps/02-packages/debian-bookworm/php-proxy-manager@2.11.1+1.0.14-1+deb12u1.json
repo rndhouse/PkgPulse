@@ -1,0 +1,8 @@
+{
+  "package_id": "php-proxy-manager@2.11.1+1.0.14-1+deb12u1",
+  "homepage": "https://github.com/FriendsOfPHP/proxy-manager-lts",
+  "maintainer": "Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e8dec9ee5ef94ad3392443b941dd5247af965f7328c9b5e5370da5a155e8c118",
+  "raw_entry": "Package: php-proxy-manager\nVersion: 2.11.1+1.0.14-1+deb12u1\nInstalled-Size: 409\nMaintainer: Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>\nArchitecture: all\nReplaces: php-ocramius-proxy-manager (>= 2.1), php-ocramius-proxy-manager (<< 3~~)\nProvides: php-friendsofphp-proxy-manager-lts (= 1.0.13)\nDepends: php-common, php-laminas-code, php-symfony-filesystem\nBreaks: php-laminas-stdlib (<< 3.2.1~~), php-ocramius-proxy-manager (>= 2.1), php-ocramius-proxy-manager (<< 3~~), php-symfony-proxy-manager-bridge (<< 4.4.19), php-zendframework-zend-stdlib (<< 3.2.1~~)\nDescription: library providing utilities to operate with Object Proxies\nHomepage: https://github.com/FriendsOfPHP/proxy-manager-lts\nDescription-md5: 3ded5074384997c0a178f0da0734c93a\nSection: php\nPriority: optional\nFilename: pool/main/p/php-proxy-manager/php-proxy-manager_2.11.1+1.0.14-1+deb12u1_all.deb\nSize: 40608\nMD5sum: 659d4536320d7f566c9c733111680ac7\nSHA256: e8dec9ee5ef94ad3392443b941dd5247af965f7328c9b5e5370da5a155e8c118"
+}

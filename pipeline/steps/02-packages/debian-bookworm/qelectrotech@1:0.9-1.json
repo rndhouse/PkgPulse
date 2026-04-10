@@ -1,0 +1,8 @@
+{
+  "package_id": "qelectrotech@1:0.9-1",
+  "homepage": "https://qelectrotech.org",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "046daab779991559208f835a0e3bbbcdd90fc5325f625fb326171e19cd0ea475",
+  "raw_entry": "Package: qelectrotech\nVersion: 1:0.9-1\nInstalled-Size: 13791\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf5coreaddons5 (>= 4.97.0), libkf5widgetsaddons5 (>= 4.96.0), libqt5concurrent5 (>= 5.6.0~rc), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5network5 (>= 5.0.2), libqt5printsupport5 (>= 5.2.0), libqt5sql5 (>= 5.0.2), libqt5svg5 (>= 5.6.0~beta), libqt5widgets5 (>= 5.15.1), libqt5xml5 (>= 5.0.2), libsqlite3-0 (>= 3.6.11), libstdc++6 (>= 5.2)\nRecommends: qelectrotech-data (= 1:0.9-1), qelectrotech-examples (= 1:0.9-1), qttranslations5-l10n\nDescription: Electric schematic editor\nHomepage: https://qelectrotech.org\nDescription-md5: 24bd754f3d7146ac176990fc5c580851\nTag: field::electronics, implemented-in::c++, interface::graphical,\n interface::x11, role::program, scope::application, uitoolkit::qt,\n use::TODO, x11::application\nSection: electronics\nPriority: optional\nFilename: pool/main/q/qelectrotech/qelectrotech_0.9-1_amd64.deb\nSize: 3462340\nMD5sum: 4f5aa15854dd9f13854ad18ade1a9e43\nSHA256: 046daab779991559208f835a0e3bbbcdd90fc5325f625fb326171e19cd0ea475"
+}

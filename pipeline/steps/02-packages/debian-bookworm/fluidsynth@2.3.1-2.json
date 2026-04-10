@@ -1,0 +1,8 @@
+{
+  "package_id": "fluidsynth@2.3.1-2",
+  "homepage": "https://github.com/Fluidsynth/fluidsynth",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3a5caae4bfe002c58947960f9f47d3b6dff07f63e9647cdfeb3d3df30bf9d85f",
+  "raw_entry": "Package: fluidsynth\nVersion: 2.3.1-2\nInstalled-Size: 107\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nReplaces: iiwusynth\nProvides: iiwusynth\nDepends: init-system-helpers (>= 1.52), libc6 (>= 2.34), libfluidsynth3 (>= 2.2.0), libglib2.0-0 (>= 2.12.0), libsdl2-2.0-0 (>= 2.0.12), libsystemd0\nRecommends: qsynth\nConflicts: iiwusynth\nDescription: Real-time MIDI software synthesizer\nHomepage: https://github.com/Fluidsynth/fluidsynth\nDescription-md5: 7ccb40b5de8c2ddfe43c7da6ffeeea91\nTag: field::arts, interface::commandline, interface::graphical,\n interface::x11, role::program, scope::utility, sound::midi,\n uitoolkit::sdl, use::learning, use::playing, works-with::audio,\n x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/f/fluidsynth/fluidsynth_2.3.1-2_amd64.deb\nSize: 51580\nMD5sum: d0d69a9b2f8d55517bcedf4cad04f078\nSHA256: 3a5caae4bfe002c58947960f9f47d3b6dff07f63e9647cdfeb3d3df30bf9d85f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "sasm@3.12.2+ds-2",
+  "homepage": "https://github.com/Dman95/SASM",
+  "maintainer": "Gürkan Myczko <tar@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2572069c644ba88bbc3e72164522dd43dcb54ffa29468ca5365817ace4f476bf",
+  "raw_entry": "Package: sasm\nVersion: 3.12.2+ds-2\nInstalled-Size: 1587\nMaintainer: Gürkan Myczko <tar@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.2.0) | libqt5gui5-gles (>= 5.2.0), libqt5network5 (>= 5.0.2), libqt5widgets5 (>= 5.11.0~rc1), libstdc++6 (>= 5), nasm | fasm | binutils, gcc\nSuggests: intel2gas\nDescription: simple IDE for NASM, GAS and FASM assembly languages\nHomepage: https://github.com/Dman95/SASM\nDescription-md5: a82f04fbad106c1cff1a40613afe3f59\nTag: devel::debugger, implemented-in::c++, interface::graphical,\n interface::x11, role::program, uitoolkit::qt, x11::application\nSection: devel\nPriority: optional\nFilename: pool/main/s/sasm/sasm_3.12.2+ds-2_amd64.deb\nSize: 673688\nMD5sum: 51dafcbacf7dee9dad4746e30521055b\nSHA256: 2572069c644ba88bbc3e72164522dd43dcb54ffa29468ca5365817ace4f476bf"
+}

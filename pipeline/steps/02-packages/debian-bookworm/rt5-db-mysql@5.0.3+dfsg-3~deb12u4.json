@@ -1,0 +1,8 @@
+{
+  "package_id": "rt5-db-mysql@5.0.3+dfsg-3~deb12u4",
+  "homepage": "https://bestpractical.com/rt/",
+  "maintainer": "Debian Request Tracker Group <pkg-request-tracker-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1cdc33a65e267588b031a188dd7f4bca57d8396b8ba4f3bb89926be5dda51ce2",
+  "raw_entry": "Package: rt5-db-mysql\nSource: request-tracker5\nVersion: 5.0.3+dfsg-3~deb12u4\nInstalled-Size: 67\nMaintainer: Debian Request Tracker Group <pkg-request-tracker-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: debconf (>= 0.5) | debconf-2.0, dbconfig-mysql | dbconfig-no-thanks, default-mysql-client | virtual-mysql-client, libdbd-mysql-perl\nSuggests: default-mysql-server | virtual-mysql-server\nDescription: MySQL database backend for request-tracker5\nHomepage: https://bestpractical.com/rt/\nDescription-md5: 9f03358a474f091bb6f231b5b132aee5\nSection: misc\nPriority: optional\nFilename: pool/main/r/request-tracker5/rt5-db-mysql_5.0.3+dfsg-3~deb12u4_all.deb\nSize: 20360\nMD5sum: 1a3e1ac7e411ef541c0a34773056b645\nSHA256: 1cdc33a65e267588b031a188dd7f4bca57d8396b8ba4f3bb89926be5dda51ce2"
+}

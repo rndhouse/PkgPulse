@@ -1,0 +1,8 @@
+{
+  "package_id": "compiz-core@2:0.8.18-5",
+  "homepage": "https://gitlab.com/compiz/compiz-core",
+  "maintainer": "Hypra Team <bugs@hypra.fr>",
+  "original_maintainer": null,
+  "sha256": "962c86c2692a3d7c560a3ba3aac87618d6aa4d0e5d906162b6190dc532b78cdb",
+  "raw_entry": "Package: compiz-core\nSource: compiz\nVersion: 2:0.8.18-5\nInstalled-Size: 3227\nMaintainer: Hypra Team <bugs@hypra.fr>\nArchitecture: amd64\nProvides: compiz-core-abiversion-20180927\nDepends: libc6 (>= 2.34), libgl1, libice6 (>= 1:1.0.0), libsm6, libstartup-notification0 (>= 0.7), libx11-6, libxcomposite1 (>= 1:0.4.5), libxcursor1 (>> 1.1.2), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxi6 (>= 2:1.2.99.4), libxinerama1 (>= 2:1.1.4), libxml2 (>= 2.7.4), libxrandr2 (>= 4.3), mesa-utils\nRecommends: compiz-plugins (= 2:0.8.18-5), compiz-plugins-main\nSuggests: nvidia-driver\nBreaks: libcompizconfig0 (<< 2:0.8.16-3~)\nDescription: OpenGL window and compositing manager\nMulti-Arch: foreign\nHomepage: https://gitlab.com/compiz/compiz-core\nDescription-md5: 96330190075d58bc036c352e8a3a72fa\nTag: hardware::opengl, implemented-in::c, interface::graphical,\n interface::x11, role::program, x11::application, x11::window-manager\nSection: x11\nPriority: optional\nFilename: pool/main/c/compiz/compiz-core_0.8.18-5_amd64.deb\nSize: 771404\nMD5sum: e1d2d69ceffdf0de6aa8cc692866854e\nSHA256: 962c86c2692a3d7c560a3ba3aac87618d6aa4d0e5d906162b6190dc532b78cdb"
+}

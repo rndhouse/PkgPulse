@@ -1,0 +1,8 @@
+{
+  "package_id": "needrestart@3.6-4+deb12u3",
+  "homepage": "https://github.com/liske/needrestart",
+  "maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3cdeccf188630cd8fecfd71c3a8866bc7f9f439866b6fa04c8ccaeff23b82f05",
+  "raw_entry": "Package: needrestart\nVersion: 3.6-4+deb12u3\nInstalled-Size: 295\nMaintainer: Patrick Matthäi <pmatthaei@debian.org>\nArchitecture: all\nDepends: perl:any, dpkg (>= 1.16.0), gettext-base, libintl-perl, libproc-processtable-perl, libsort-naturally-perl, libterm-readkey-perl, libmodule-find-perl, binutils, xz-utils\nRecommends: libpam-systemd | sysvinit-core, systemd | libimvirt-perl\nSuggests: needrestart-session | libnotify-bin, iucode-tool\nEnhances: intel-microcode\nDescription: check which daemons need to be restarted after library upgrades\nHomepage: https://github.com/liske/needrestart\nDescription-md5: a26ee5dd9ec37fe484bee4f1ce585d87\nSection: admin\nPriority: optional\nFilename: pool/main/n/needrestart/needrestart_3.6-4+deb12u3_all.deb\nSize: 60496\nMD5sum: 37703a489bee4bbab796047ff008af6b\nSHA256: 3cdeccf188630cd8fecfd71c3a8866bc7f9f439866b6fa04c8ccaeff23b82f05"
+}

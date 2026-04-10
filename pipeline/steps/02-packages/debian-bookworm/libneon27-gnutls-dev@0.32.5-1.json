@@ -1,0 +1,8 @@
+{
+  "package_id": "libneon27-gnutls-dev@0.32.5-1",
+  "homepage": "https://notroj.github.io/neon/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "dea42a9165a3caad8bf9d1b092e9cd7b8b3ffbd07e2a3e1db0b0c48e16707a36",
+  "raw_entry": "Package: libneon27-gnutls-dev\nSource: neon27\nVersion: 0.32.5-1\nInstalled-Size: 658\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: libneon-dev, libneon25-dev, libneon27-dev\nProvides: libneon-dev\nDepends: libneon27-gnutls (= 0.32.5-1), libgnutls28-dev, libxml2-dev, libkrb5-dev, pkgconf\nConflicts: libneon-dev, libneon24-doc (<= 0.24.5-1), libneon25-dev (<< 0.28.2-5), libneon27-dev\nDescription: Header and static library files for libneon27 (GnuTLS enabled)\nHomepage: https://notroj.github.io/neon/\nDescription-md5: fa474ab65adbb46a27fc8c84102e2b8c\nTag: devel::library, protocol::http, protocol::ssl, role::devel-lib,\n role::program, security::authentication, security::cryptography,\n suite::gnu\nSection: libdevel\nPriority: optional\nFilename: pool/main/n/neon27/libneon27-gnutls-dev_0.32.5-1_amd64.deb\nSize: 175148\nMD5sum: a86c3fc73b05c0c6a5457bc24b338b6f\nSHA256: dea42a9165a3caad8bf9d1b092e9cd7b8b3ffbd07e2a3e1db0b0c48e16707a36"
+}

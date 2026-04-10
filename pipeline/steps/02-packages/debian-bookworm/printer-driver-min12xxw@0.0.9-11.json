@@ -1,0 +1,8 @@
+{
+  "package_id": "printer-driver-min12xxw@0.0.9-11",
+  "homepage": "http://www.hinterbergen.de/mala/min12xxw/",
+  "maintainer": "Debian Printing Team <debian-printing@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "697d105fb7b6589bb7c69004476ba562b8686f738d340bc4294be5cfc9b2fcea",
+  "raw_entry": "Package: printer-driver-min12xxw\nSource: min12xxw\nVersion: 0.0.9-11\nInstalled-Size: 95\nMaintainer: Debian Printing Team <debian-printing@lists.debian.org>\nArchitecture: amd64\nReplaces: min12xxw (<< 0.0.9-6~)\nDepends: libc6 (>= 2.14)\nRecommends: cups, ghostscript, foomatic-db-compressed-ppds | foomatic-db\nBreaks: min12xxw (<< 0.0.9-6~)\nDescription: printer driver for KonicaMinolta PagePro 1[234]xxW\nHomepage: http://www.hinterbergen.de/mala/min12xxw/\nDescription-md5: 5ec688dce306d6ec828b6ad200918b13\nTag: hardware::printer, use::driver\nSection: text\nPriority: optional\nFilename: pool/main/m/min12xxw/printer-driver-min12xxw_0.0.9-11_amd64.deb\nSize: 47960\nMD5sum: dfd6f568a18c36b819f0958aa0ef9cdc\nSHA256: 697d105fb7b6589bb7c69004476ba562b8686f738d340bc4294be5cfc9b2fcea"
+}

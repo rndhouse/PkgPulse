@@ -1,0 +1,8 @@
+{
+  "package_id": "x2vnc@1.7.2-6+b1",
+  "homepage": "http://fredrik.hubbe.net/x2vnc.html",
+  "maintainer": "Magnus Holmgren <holmgren@debian.org>",
+  "original_maintainer": null,
+  "sha256": "13da87a724e639e354d6202d2ab65752d6965f9b0236180cf7a48788f85903ac",
+  "raw_entry": "Package: x2vnc\nSource: x2vnc (1.7.2-6)\nVersion: 1.7.2-6+b1\nInstalled-Size: 87\nMaintainer: Magnus Holmgren <holmgren@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.15), libice6 (>= 1:1.0.0), libsm6, libx11-6, libxext6, libxinerama1, libxss1\nSuggests: vnc4server, xvnc4viewer, tightvncserver, xtightvncviewer\nDescription: Link a VNC and an X display together, simulating a multiheaded display\nHomepage: http://fredrik.hubbe.net/x2vnc.html\nDescription-md5: 18d0504a7dbfc1cf93743b234a7886a4\nTag: hardware::input, hardware::video, implemented-in::c,\n interface::graphical, interface::x11, network::server, role::program,\n uitoolkit::xlib, use::login, x11::application\nSection: x11\nPriority: optional\nFilename: pool/main/x/x2vnc/x2vnc_1.7.2-6+b1_amd64.deb\nSize: 33640\nMD5sum: 5020990089f505b63c2f3555e4f22ca1\nSHA256: 13da87a724e639e354d6202d2ab65752d6965f9b0236180cf7a48788f85903ac"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "greylistd@0.9.0.2+nmu1",
+  "homepage": null,
+  "maintainer": "Thorsten Alteholz <debian@alteholz.de>",
+  "original_maintainer": null,
+  "sha256": "66a14fd54e25b5d3117915d40ee8d93d54dcb08ad33f17bd325a90fd6b35cf74",
+  "raw_entry": "Package: greylistd\nVersion: 0.9.0.2+nmu1\nInstalled-Size: 164\nMaintainer: Thorsten Alteholz <debian@alteholz.de>\nArchitecture: all\nDepends: python3:any, debconf (>= 0.5) | debconf-2.0, adduser, lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: exim4\nDescription: Greylisting daemon for use with Exim 4\nDescription-md5: 56c43d08488e8d5d2e49ec502ed506c6\nTag: interface::daemon, mail::filters, mail::smtp, protocol::smtp,\n role::program, scope::utility, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/g/greylistd/greylistd_0.9.0.2+nmu1_all.deb\nSize: 46608\nMD5sum: 93be96cba369de90362d67047486a9e5\nSHA256: 66a14fd54e25b5d3117915d40ee8d93d54dcb08ad33f17bd325a90fd6b35cf74"
+}

@@ -1,0 +1,29 @@
+{
+  "package_id": "kube-openapi@0.0~git20211014.b3fe75c-2+b7",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/kubernetes/kube-openapi",
+  "normalized_github_url": "https://github.com/kubernetes/kube-openapi",
+  "canonical_repo_url": "https://github.com/kubernetes/kube-openapi",
+  "canonical_repo_slug": "kubernetes/kube-openapi",
+  "requested_owner": "kubernetes",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_institution_registry"
+  ],
+  "known_institution": {
+    "institution_slug": "kubernetes",
+    "display_name": "Kubernetes",
+    "kind": "foundation",
+    "primary_github_owner": "kubernetes",
+    "matched_github_owner": "kubernetes",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "cncf.io",
+      "kubernetes.io"
+    ],
+    "assumptions_applied": [
+      "known_institution_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

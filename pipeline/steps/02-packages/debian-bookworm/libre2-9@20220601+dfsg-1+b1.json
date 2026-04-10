@@ -1,0 +1,8 @@
+{
+  "package_id": "libre2-9@20220601+dfsg-1+b1",
+  "homepage": "https://github.com/google/re2",
+  "maintainer": "Stefano Rivera <stefanor@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5c88f0b8b91cedcdc9ec1124dbeb0ed8a1b1e159babb462054b61f9bc8bf48e9",
+  "raw_entry": "Package: libre2-9\nSource: re2 (20220601+dfsg-1)\nVersion: 20220601+dfsg-1+b1\nInstalled-Size: 505\nMaintainer: Stefano Rivera <stefanor@debian.org>\nArchitecture: amd64\nReplaces: libre2-dev (<< 20131024+dfsg-1~)\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)\nBreaks: libre2-dev (<< 20131024+dfsg-1~)\nDescription: efficient, principled regular expression library\nMulti-Arch: same\nHomepage: https://github.com/google/re2\nBuilt-Using: unicode-data (= 15.0.0-1)\nDescription-md5: fa4436c464caac5a165cb52db8665092\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/r/re2/libre2-9_20220601+dfsg-1+b1_amd64.deb\nSize: 179300\nMD5sum: ee9f85b4d432064cf1156321dc9b02c8\nSHA256: 5c88f0b8b91cedcdc9ec1124dbeb0ed8a1b1e159babb462054b61f9bc8bf48e9"
+}

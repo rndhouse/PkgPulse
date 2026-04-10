@@ -1,0 +1,8 @@
+{
+  "package_id": "ruby@1:3.1",
+  "homepage": "https://www.ruby-lang.org/",
+  "maintainer": "Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4617d5eb715441bdc92e710d127f28654bbf05e888fbb492a14538d4189f3eef",
+  "raw_entry": "Package: ruby\nSource: ruby-defaults\nVersion: 1:3.1\nInstalled-Size: 29\nMaintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: irb, rdoc, rubygems\nProvides: irb, rdoc, rubygems\nDepends: ruby3.1, libruby (= 1:3.1), ruby-rubygems\nSuggests: ri, ruby-dev\nConflicts: ruby-activesupport-2.3, ruby-activesupport-3.2\nBreaks: ruby-bootsnap (<< 1.4.6-1), ruby-switch (<= 0.1.0)\nDescription: Interpreter of object-oriented scripting language Ruby (default version)\nMulti-Arch: allowed\nHomepage: https://www.ruby-lang.org/\nDescription-md5: 4a8f64f82049fcedc6a9e45cb74e85f4\nTag: devel::interpreter, devel::lang:ruby, devel::runtime,\n implemented-in::ruby, interface::commandline, role::dummy,\n role::metapackage, role::program, works-with::software:source\nSection: ruby\nPriority: optional\nFilename: pool/main/r/ruby-defaults/ruby_3.1_amd64.deb\nSize: 5868\nMD5sum: 743a298d9e01d1de07357a1aff40176e\nSHA256: 4617d5eb715441bdc92e710d127f28654bbf05e888fbb492a14538d4189f3eef"
+}

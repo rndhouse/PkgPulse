@@ -1,0 +1,8 @@
+{
+  "package_id": "libbz2-dev@1.0.8-5+b1",
+  "homepage": "https://sourceware.org/bzip2/",
+  "maintainer": "Anibal Monsalve Salazar <anibal@debian.org>",
+  "original_maintainer": null,
+  "sha256": "df7204e188f7514ceae9c6f57c6c8b25ce8a642746fe284c6e89122ef26b7e57",
+  "raw_entry": "Package: libbz2-dev\nSource: bzip2 (1.0.8-5)\nVersion: 1.0.8-5+b1\nInstalled-Size: 95\nMaintainer: Anibal Monsalve Salazar <anibal@debian.org>\nArchitecture: amd64\nReplaces: bzip2 (<< 0.9.5d-3)\nDepends: libbz2-1.0 (= 1.0.8-5+b1), libc6-dev | libc-dev\nRecommends: bzip2-doc\nDescription: high-quality block-sorting file compressor library - development\nMulti-Arch: same\nHomepage: https://sourceware.org/bzip2/\nDescription-md5: 29019be384cd4282e28fdd9912de5585\nTag: devel::library, role::devel-lib, role::program, use::compressing\nSection: libdevel\nPriority: optional\nFilename: pool/main/b/bzip2/libbz2-dev_1.0.8-5+b1_amd64.deb\nSize: 30868\nMD5sum: 6932802b78ff96e87901b5a82254b4e7\nSHA256: df7204e188f7514ceae9c6f57c6c8b25ce8a642746fe284c6e89122ef26b7e57"
+}

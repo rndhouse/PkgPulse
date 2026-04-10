@@ -1,0 +1,8 @@
+{
+  "package_id": "chemical-structures@2.2.dfsg.0-20",
+  "homepage": null,
+  "maintainer": "Georges Khaznadar <georgesk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "774e5b3a55d0af20da6d7ae79cbdef3ca0e713e380b1a6b3a58069c607d9032c",
+  "raw_entry": "Package: chemical-structures\nVersion: 2.2.dfsg.0-20\nInstalled-Size: 29226\nMaintainer: Georges Khaznadar <georgesk@debian.org>\nArchitecture: all\nReplaces: chemical-structures (<< 2.2.dfsg.0-17)\nDepends: debconf (>= 0.5) | debconf-2.0, debconf, python3, openbabel, sensible-utils, chemical-structures-data\nRecommends: chemical-mime-data, apache2 | httpd, iceweasel | iceape\nSuggests: jmol\nBreaks: chemical-structures (<< 2.2.dfsg.0-17)\nDescription: web service providing molecular structures in open formats\nDescription-md5: eefa9c26aa8319b31ea335881e93da88\nTag: field::biology, field::biology:bioinformatics, field::chemistry,\n implemented-in::php, implemented-in::shell, interface::commandline,\n interface::web, role::data, role::program, use::comparing,\n use::converting, use::learning\nSection: science\nPriority: optional\nFilename: pool/main/c/chemical-structures/chemical-structures_2.2.dfsg.0-20_all.deb\nSize: 386652\nMD5sum: a1f99ceb6fb01fc207e9b18818d3ecef\nSHA256: 774e5b3a55d0af20da6d7ae79cbdef3ca0e713e380b1a6b3a58069c607d9032c"
+}

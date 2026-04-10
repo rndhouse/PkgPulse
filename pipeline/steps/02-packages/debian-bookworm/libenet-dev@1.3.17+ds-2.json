@@ -1,0 +1,8 @@
+{
+  "package_id": "libenet-dev@1.3.17+ds-2",
+  "homepage": "http://enet.bespin.org/",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2bcc3a7444b81d8b6d11c378ea7296dcbaa961c029c88060fd81c12ba6c73c86",
+  "raw_entry": "Package: libenet-dev\nSource: enet\nVersion: 1.3.17+ds-2\nInstalled-Size: 62\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libenet1-dev (<< 1.2)\nDepends: libenet7 (= 1.3.17+ds-2)\nRecommends: libenet-doc\nDescription: thin network communication layer on top of UDP - headers\nMulti-Arch: same\nHomepage: http://enet.bespin.org/\nDescription-md5: d58eb807f5e56adb8a00725b091853af\nTag: devel::lang:c, devel::library, implemented-in::c, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/e/enet/libenet-dev_1.3.17+ds-2_amd64.deb\nSize: 15040\nMD5sum: 9c844c770ed3e9be7c6347619a36ec82\nSHA256: 2bcc3a7444b81d8b6d11c378ea7296dcbaa961c029c88060fd81c12ba6c73c86"
+}

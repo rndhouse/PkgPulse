@@ -1,0 +1,8 @@
+{
+  "package_id": "libhwasan0-arm64-cross@12.2.0-14cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "eda088253ed14ded10d8311131d97f500e257d4cb7bf36334367d781ba3eb939",
+  "raw_entry": "Package: libhwasan0-arm64-cross\nSource: gcc-12-cross (15)\nVersion: 12.2.0-14cross1\nInstalled-Size: 3113\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nDepends: gcc-12-cross-base (>= 12.2.0-14), libc6-arm64-cross (>= 2.36), libgcc-s1-arm64-cross (>= 3.3)\nDescription: AddressSanitizer -- a fast memory error detector\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: 3e86044294569fc681ceeaf4424622e4\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross/libhwasan0-arm64-cross_12.2.0-14cross1_all.deb\nSize: 997540\nMD5sum: 1f07cedb33643dc6991122ef64b2638e\nSHA256: eda088253ed14ded10d8311131d97f500e257d4cb7bf36334367d781ba3eb939"
+}

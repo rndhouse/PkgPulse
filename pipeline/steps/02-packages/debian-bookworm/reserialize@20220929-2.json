@@ -1,0 +1,8 @@
+{
+  "package_id": "reserialize@20220929-2",
+  "homepage": "https://github.com/grawity/code/blob/master/bin/reserialize",
+  "maintainer": "Andrej Shadura <andrewsh@debian.org>",
+  "original_maintainer": null,
+  "sha256": "0dd4589525ed7f29230c786d6f89f4661f67214d05d59cc02f5f5567bb2a7861",
+  "raw_entry": "Package: reserialize\nVersion: 20220929-2\nInstalled-Size: 27\nMaintainer: Andrej Shadura <andrewsh@debian.org>\nArchitecture: all\nProvides: bson2json, bson2toml, bson2yaml, json2bson, json2toml, json2yaml, toml2bson, toml2json, toml2yaml, yaml2bson, yaml2json, yaml2toml\nDepends: python3-yaml, python3:any\nRecommends: python3-bson, python3-toml\nDescription: convert between YAML, JSON, TOML and BSON\nHomepage: https://github.com/grawity/code/blob/master/bin/reserialize\nDescription-md5: 3545bd2b16cac45817d6ea05007523af\nSection: utils\nPriority: optional\nFilename: pool/main/r/reserialize/reserialize_20220929-2_all.deb\nSize: 3656\nMD5sum: 12fd14aaa74fdab48ba4415bc2892275\nSHA256: 0dd4589525ed7f29230c786d6f89f4661f67214d05d59cc02f5f5567bb2a7861"
+}

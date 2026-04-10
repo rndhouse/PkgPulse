@@ -1,0 +1,8 @@
+{
+  "package_id": "libicu-dev@72.1-3+deb12u1",
+  "homepage": "https://icu.unicode.org/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "08bd4e3f4bd4fc725cf25e739edf0e7df5ac1826bdac9a7d990eea8f93b2d7a0",
+  "raw_entry": "Package: libicu-dev\nSource: icu\nVersion: 72.1-3+deb12u1\nInstalled-Size: 47784\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: icu-devtools (<< 72.1~rc-1~)\nDepends: libicu72 (= 72.1-3+deb12u1), icu-devtools (>= 72.1-3+deb12u1), libc6-dev | libc-dev\nSuggests: icu-doc\nBreaks: icu-devtools (<< 72.1~rc-1~)\nDescription: Development files for International Components for Unicode\nMulti-Arch: same\nHomepage: https://icu.unicode.org/\nDescription-md5: 6ba8fb49531a26733d27c3f9dbfe8ad6\nTag: devel::lang:c, devel::lang:c++, devel::library, implemented-in::c,\n role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/i/icu/libicu-dev_72.1-3+deb12u1_amd64.deb\nSize: 10347768\nMD5sum: 0e9b5a348374d34405eb0dc8ec0ad40f\nSHA256: 08bd4e3f4bd4fc725cf25e739edf0e7df5ac1826bdac9a7d990eea8f93b2d7a0"
+}

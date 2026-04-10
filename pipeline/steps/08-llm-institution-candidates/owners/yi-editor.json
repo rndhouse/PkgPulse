@@ -1,0 +1,58 @@
+{
+  "requested_owner": "yi-editor",
+  "package_count": 34,
+  "canonical_repo_count": 3,
+  "sample_repo_slugs": [
+    "yi-editor/oo-prototypes",
+    "yi-editor/word-trie",
+    "yi-editor/yi"
+  ],
+  "sample_package_ids": [
+    "libghc-oo-prototypes-dev@0.1.0.0-9+b2",
+    "libghc-oo-prototypes-doc@0.1.0.0-9",
+    "libghc-oo-prototypes-prof@0.1.0.0-9+b2",
+    "libghc-word-trie-dev@0.3.0-10+b1",
+    "libghc-word-trie-doc@0.3.0-10",
+    "libghc-word-trie-prof@0.3.0-10+b1",
+    "libghc-yi-core-dev@0.19.2-2+b2",
+    "libghc-yi-core-doc@0.19.2-2",
+    "libghc-yi-core-prof@0.19.2-2+b2",
+    "libghc-yi-frontend-pango-dev@0.19.1-2+b1",
+    "libghc-yi-frontend-pango-doc@0.19.1-2",
+    "libghc-yi-frontend-pango-prof@0.19.1-2+b1",
+    "libghc-yi-frontend-vty-dev@0.19.0-2+b2",
+    "libghc-yi-frontend-vty-doc@0.19.0-2",
+    "libghc-yi-frontend-vty-prof@0.19.0-2+b2",
+    "libghc-yi-keymap-emacs-dev@0.19.0-2+b2",
+    "libghc-yi-keymap-emacs-doc@0.19.0-2",
+    "libghc-yi-keymap-emacs-prof@0.19.0-2+b2",
+    "libghc-yi-keymap-vim-dev@0.19.0-2+b2",
+    "libghc-yi-keymap-vim-doc@0.19.0-2"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-prompt.txt",
+  "registry_path": "pipeline/institutions.json",
+  "result_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-result.json",
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "likely_institutional_owner": false,
+      "confidence": "medium",
+      "recommended_registry_action": "no_registry_change",
+      "institution_name": "Yi Editor",
+      "institution_kind": "unknown",
+      "suggested_institution_slug": "",
+      "suggested_primary_github_owner": "yi-editor",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_institution_slug": "",
+      "rationale": "`yi-editor` is a project namespace for the Yi editor and related libraries, not a separate institution."
+    }
+  }
+}

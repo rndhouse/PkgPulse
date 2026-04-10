@@ -1,0 +1,8 @@
+{
+  "package_id": "libunwind-14-dev@1:14.0.6-12",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3cff492166222dc630ea7f1fb13db83b75a471ec7502edbe9a103e34011c5f05",
+  "raw_entry": "Package: libunwind-14-dev\nSource: llvm-toolchain-14\nVersion: 1:14.0.6-12\nInstalled-Size: 223\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libunwind-dev, libunwind-x.y-dev\nProvides: libunwind-dev, libunwind-x.y-dev\nDepends: libunwind-14 (= 1:14.0.6-12)\nConflicts: libunwind-dev, libunwind-x.y-dev\nDescription: production-quality unwinder\nMulti-Arch: same\nHomepage: https://www.llvm.org/\nDescription-md5: 70dd0c847cdef69a0ce9c2191d54b77e\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-14/libunwind-14-dev_14.0.6-12_amd64.deb\nSize: 60764\nMD5sum: f298a21744d39b377a02ae4355eb1bf2\nSHA256: 3cff492166222dc630ea7f1fb13db83b75a471ec7502edbe9a103e34011c5f05"
+}

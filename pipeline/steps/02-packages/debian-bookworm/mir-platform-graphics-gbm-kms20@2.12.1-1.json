@@ -1,0 +1,8 @@
+{
+  "package_id": "mir-platform-graphics-gbm-kms20@2.12.1-1",
+  "homepage": "https://mir-server.io/",
+  "maintainer": "Debian Mir Team <team+mir@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "019485558c19d984b38e1f78fef0e97b70e29cd23610c402f4a8f7cc99ce94e0",
+  "raw_entry": "Package: mir-platform-graphics-gbm-kms20\nSource: mir\nVersion: 2.12.1-1\nInstalled-Size: 441\nMaintainer: Debian Mir Team <team+mir@tracker.debian.org>\nArchitecture: amd64\nDepends: libboost-program-options1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.32), libdrm2 (>= 2.4.71), libegl1, libgbm1 (>= 10.2~0), libgcc-s1 (>= 3.3.1), libgles2, libmircommon9 (>= 2.12.1), libmircore2 (>= 2.8.0), libmirplatform24 (>= 2.12.1), libstdc++6 (>= 12)\nDescription: Mir Display Server - platform library for KMS Mesa\nMulti-Arch: same\nHomepage: https://mir-server.io/\nDescription-md5: d66e80bece6e0ba55c34a0d691029ac2\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/mir/mir-platform-graphics-gbm-kms20_2.12.1-1_amd64.deb\nSize: 129340\nMD5sum: 16c1a9026aae83369995814d95b56f7e\nSHA256: 019485558c19d984b38e1f78fef0e97b70e29cd23610c402f4a8f7cc99ce94e0"
+}

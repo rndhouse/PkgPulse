@@ -1,0 +1,8 @@
+{
+  "package_id": "geany-plugins-common@1.38+dfsg-2",
+  "homepage": "http://plugins.geany.org",
+  "maintainer": "Geany Packaging Team <pkg-geany-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b2075d208d82df65e253f994ecc99e3852a2b6fc04c39abe1d956b5601325abd",
+  "raw_entry": "Package: geany-plugins-common\nSource: geany-plugins\nVersion: 1.38+dfsg-2\nInstalled-Size: 1578\nMaintainer: Geany Packaging Team <pkg-geany-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: geany, libc6 (>= 2.4), libglib2.0-0 (>= 2.18), libpango-1.0-0 (>= 1.14.0), libvte-2.91-0\nBreaks: geany-plugin-addons (<< 0.19), geany-plugin-doc (<< 0.19), geany-plugin-gdb (<< 0.19), geany-plugin-latex (<< 0.19), geany-plugin-lipsum (<< 0.19), geany-plugin-lua (<< 0.19), geany-plugin-prj (<< 0.19), geany-plugin-sendmail (<< 0.19), geany-plugin-shiftcolumn (<< 0.19), geany-plugin-spellcheck (<< 0.19), geany-plugin-vc (<< 0.19)\nDescription: set of plugins for Geany (translations)\nHomepage: http://plugins.geany.org\nDescription-md5: 20deb6c15435fd40b4d0314ace9266b6\nTag: role::plugin\nSection: devel\nPriority: optional\nFilename: pool/main/g/geany-plugins/geany-plugins-common_1.38+dfsg-2_amd64.deb\nSize: 294288\nMD5sum: d3dcf4e8b63eb99315b23ace1933dc78\nSHA256: b2075d208d82df65e253f994ecc99e3852a2b6fc04c39abe1d956b5601325abd"
+}

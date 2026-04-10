@@ -1,0 +1,8 @@
+{
+  "package_id": "libsdl1.2-compat-dev@1.2.60-1",
+  "homepage": "https://github.com/libsdl-org/sdl12-compat",
+  "maintainer": "Debian SDL package maintainers <pkg-sdl-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ebbc2d4a719eda02e23506fae92668f6ecbd3b0f62da898face07a3c7a73b47d",
+  "raw_entry": "Package: libsdl1.2-compat-dev\nSource: sdl12-compat\nVersion: 1.2.60-1\nInstalled-Size: 526\nMaintainer: Debian SDL package maintainers <pkg-sdl-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libsdl-dev, libsdl1.2-dev\nProvides: libsdl-dev, libsdl1.2-dev (= 1.2.15-1)\nDepends: libsdl1.2-compat-shim (= 1.2.60-1)\nConflicts: libsdl-dev, libsdl1.2-dev\nDescription: SDL 1.2 binary compatibility library - development files\nMulti-Arch: same\nHomepage: https://github.com/libsdl-org/sdl12-compat\nDescription-md5: 32d99c0f06162791e98c5e3769ab4bcd\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/sdl12-compat/libsdl1.2-compat-dev_1.2.60-1_amd64.deb\nSize: 62008\nMD5sum: bcb7a63ede99a54461dcd1b9b9709a82\nSHA256: ebbc2d4a719eda02e23506fae92668f6ecbd3b0f62da898face07a3c7a73b47d"
+}

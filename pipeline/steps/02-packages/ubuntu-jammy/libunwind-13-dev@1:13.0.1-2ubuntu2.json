@@ -1,0 +1,8 @@
+{
+  "package_id": "libunwind-13-dev@1:13.0.1-2ubuntu2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "sha256": "5a73fc9583bc5ed1fb05c4d76f43a60e495a6480c6ba534f1a6bf26fc98a9116",
+  "raw_entry": "Package: libunwind-13-dev\nArchitecture: amd64\nVersion: 1:13.0.1-2ubuntu2\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: llvm-toolchain-13\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 235\nProvides: libunwind-x.y-dev\nDepends: libunwind-13 (= 1:13.0.1-2ubuntu2)\nConflicts: libunwind-x.y-dev\nBreaks: libunwind-dev\nReplaces: libunwind-dev, libunwind-x.y-dev\nFilename: pool/main/l/llvm-toolchain-13/libunwind-13-dev_13.0.1-2ubuntu2_amd64.deb\nSize: 37386\nMD5sum: 7fd72ea106050823c7542a89886ba6b0\nSHA1: 40bfcf14e387c77bfcdee67c3108cb768af7467d\nSHA256: 5a73fc9583bc5ed1fb05c4d76f43a60e495a6480c6ba534f1a6bf26fc98a9116\nSHA512: 75d137248a6ba1ac7396f91702ac891b16552c6b025d758ca8d08c06a0f9c97cf1372c3b7bea9446ba89b1c09cf42302c8e8bd8e32ebfcbe7fd5a49fb002c283\nHomepage: https://www.llvm.org/\nDescription: production-quality unwinder\nDescription-md5: 70dd0c847cdef69a0ce9c2191d54b77e"
+}

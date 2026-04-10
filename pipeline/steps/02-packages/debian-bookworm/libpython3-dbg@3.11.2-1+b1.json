@@ -1,0 +1,8 @@
+{
+  "package_id": "libpython3-dbg@3.11.2-1+b1",
+  "homepage": "https://www.python.org/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "32beaf99c8acfb175d6a9b174097aed9fe67cce983d4fcdec786e2dd97bf54e0",
+  "raw_entry": "Package: libpython3-dbg\nSource: python3-defaults (3.11.2-1)\nVersion: 3.11.2-1+b1\nInstalled-Size: 41\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: python3-dbg (<< 3.8.0-1)\nDepends: libpython3.11-dbg (>= 3.11.2-1~)\nBreaks: python3-dbg (<< 3.8.0-1)\nDescription: debug build of the Python 3 Interpreter (version 3.11)\nMulti-Arch: same\nHomepage: https://www.python.org/\nDescription-md5: febce8d6ec6dbc1a7567e421cec580a5\nTag: role::debug-symbols\nSection: debug\nPriority: optional\nFilename: pool/main/p/python3-defaults/libpython3-dbg_3.11.2-1+b1_amd64.deb\nSize: 9552\nMD5sum: 24e65aea8ad8cc5b81698c45bbf57711\nSHA256: 32beaf99c8acfb175d6a9b174097aed9fe67cce983d4fcdec786e2dd97bf54e0"
+}

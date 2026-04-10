@@ -1,0 +1,8 @@
+{
+  "package_id": "libc-dev-bin@2.35-0ubuntu3",
+  "homepage": "https://www.gnu.org/software/libc/libc.html",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "sha256": "cddecdf2fd0c1632295cb44b5031ae5f0d992541c7dc0ff7b62a5eea61dc2a05",
+  "raw_entry": "Package: libc-dev-bin\nArchitecture: amd64\nVersion: 2.35-0ubuntu3\nMulti-Arch: foreign\nPriority: optional\nSection: libdevel\nSource: glibc\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 298\nDepends: libc6 (>> 2.35), libc6 (<< 2.36)\nRecommends: manpages, manpages-dev, libc-devtools (>> 2.35)\nFilename: pool/main/g/glibc/libc-dev-bin_2.35-0ubuntu3_amd64.deb\nSize: 20334\nMD5sum: 96b017626d9be3b8d05ebef8c71d978a\nSHA1: 09acec27919cfa0fd69f7180a21e9549b48fd582\nSHA256: cddecdf2fd0c1632295cb44b5031ae5f0d992541c7dc0ff7b62a5eea61dc2a05\nSHA512: 78064a3622015bc8564b64b34db6d5592a8186ecb4a25e96c32cdd09efea2ce7f5c36affc30c18760c3ce74d5e62cdbabfc926fab855e3614c76d5a3d1f5e2ee\nHomepage: https://www.gnu.org/software/libc/libc.html\nDescription: GNU C Library: Development binaries\nTask: ubuntustudio-video, ubuntustudio-publishing, ubuntu-mate-core, ubuntu-mate-desktop\nOriginal-Vcs-Browser: https://salsa.debian.org/glibc-team/glibc\nOriginal-Vcs-Git: https://salsa.debian.org/glibc-team/glibc.git\nDescription-md5: eb75d411df403df7feafbba2bf0cf5f7\nBuild-Essential: yes"
+}

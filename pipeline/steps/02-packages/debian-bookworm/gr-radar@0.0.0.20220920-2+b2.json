@@ -1,0 +1,8 @@
+{
+  "package_id": "gr-radar@0.0.0.20220920-2+b2",
+  "homepage": "https://grradar.wordpress.com",
+  "maintainer": "A. Maitland Bottoms <bottoms@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b2d2ae96d5cea1a4f3bdd958f5149707ba7423802a8d3ca2cd95064594f78b38",
+  "raw_entry": "Package: gr-radar\nSource: gr-radar (0.0.0.20220920-2)\nVersion: 0.0.0.20220920-2+b2\nInstalled-Size: 1341\nMaintainer: A. Maitland Bottoms <bottoms@debian.org>\nArchitecture: amd64\nReplaces: libgnuradio-radar3.7 (<< 0.0.0.20161018-2), libgnuradio-radar3.7.10, libgnuradio-radar3.7.8\nDepends: gnuradio-dev, libgnuradio-radar3.10.0 (= 0.0.0.20220920-2+b2), python3 (<< 3.12), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libgnuradio-runtime3.10.5 (>= 3.10.5.0), libstdc++6 (>= 11), python3 (>= 3.11~), python3-numpy (>= 1:1.22.0), python3-numpy-abi9, python3:any\nBreaks: libgnuradio-radar3.7 (<< 0.0.0.20161018-2), libgnuradio-radar3.7.10, libgnuradio-radar3.7.8\nDescription: GNU Radio Radar Toolbox\nHomepage: https://grradar.wordpress.com\nDescription-md5: 516497234069f69ccb45a35f7b96d2d1\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gr-radar/gr-radar_0.0.0.20220920-2+b2_amd64.deb\nSize: 185520\nMD5sum: aefc48bb2a0e280a47e585ddf2df99da\nSHA256: b2d2ae96d5cea1a4f3bdd958f5149707ba7423802a8d3ca2cd95064594f78b38"
+}

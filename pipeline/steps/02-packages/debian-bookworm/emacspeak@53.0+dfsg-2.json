@@ -1,0 +1,8 @@
+{
+  "package_id": "emacspeak@53.0+dfsg-2",
+  "homepage": "http://emacspeak.sf.net",
+  "maintainer": "Debian Accessibility Team <pkg-a11y-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "e51a56a997e1546c8459ff6b0338b97eaa8f105b7755ab2916456c2bd4bf4320",
+  "raw_entry": "Package: emacspeak\nVersion: 53.0+dfsg-2\nInstalled-Size: 30077\nMaintainer: Debian Accessibility Team <pkg-a11y-devel@alioth-lists.debian.net>\nArchitecture: all\nDepends: adduser, debconf, emacs (>= 1:26.1~), make, perl, tcl, tclx8.4, debconf (>= 0.5) | debconf-2.0, perl:any\nRecommends: emacspeak-espeak-server, sox\nSuggests: eflite, emacspeak-ss, espeak, psgml, w3m-el, xsltproc\nDescription: speech output interface to Emacs\nMulti-Arch: foreign\nHomepage: http://emacspeak.sf.net\nDescription-md5: 1e098459f1d5faed9ec8b4ef129266ea\nTag: accessibility::screen-reader, accessibility::speech,\n implemented-in::lisp, implemented-in::perl, implemented-in::tcl,\n interface::commandline, role::plugin, role::program, suite::emacs,\n use::editing, works-with::audio\nSection: editors\nPriority: optional\nFilename: pool/main/e/emacspeak/emacspeak_53.0+dfsg-2_all.deb\nSize: 14385876\nMD5sum: 8385dbf861050bef0de394579fe96edb\nSHA256: e51a56a997e1546c8459ff6b0338b97eaa8f105b7755ab2916456c2bd4bf4320"
+}

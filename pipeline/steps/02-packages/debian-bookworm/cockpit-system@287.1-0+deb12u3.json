@@ -1,0 +1,8 @@
+{
+  "package_id": "cockpit-system@287.1-0+deb12u3",
+  "homepage": "https://cockpit-project.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3df78ed5635c0c125353e2ac212666ac4947df74014a0e50581cca7b86a5b6d4",
+  "raw_entry": "Package: cockpit-system\nSource: cockpit\nVersion: 287.1-0+deb12u3\nInstalled-Size: 2761\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: cockpit-dashboard, cockpit-shell\nProvides: cockpit-shell, cockpit-systemd, cockpit-tuned, cockpit-users\nDepends: cockpit-bridge (>= 287.1-0+deb12u3), libpwquality-tools, openssl\nRecommends: sudo | pkexec | policykit-1\nConflicts: cockpit-shell\nBreaks: cockpit-dashboard\nDescription: Cockpit admin interface for a system\nMulti-Arch: foreign\nHomepage: https://cockpit-project.org/\nDescription-md5: 305239ce7fcb5c6043156a1e54c69f73\nSection: admin\nPriority: optional\nFilename: pool/main/c/cockpit/cockpit-system_287.1-0+deb12u3_all.deb\nSize: 2690576\nMD5sum: 2808c7efa60aab3dc34b84bb1aa755ba\nSHA256: 3df78ed5635c0c125353e2ac212666ac4947df74014a0e50581cca7b86a5b6d4"
+}

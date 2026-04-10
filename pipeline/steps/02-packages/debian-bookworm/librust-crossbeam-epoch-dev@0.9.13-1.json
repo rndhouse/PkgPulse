@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-crossbeam-epoch-dev@0.9.13-1",
+  "homepage": "https://github.com/crossbeam-rs/crossbeam/tree/master/crossbeam-epoch",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "99ae1e6a4a99bbce206f64fdd4d19751712227052371cad6e36e485c93c752e7",
+  "raw_entry": "Package: librust-crossbeam-epoch-dev\nSource: rust-crossbeam-epoch\nVersion: 0.9.13-1\nInstalled-Size: 239\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-crossbeam-epoch+alloc-dev (= 0.9.13-1), librust-crossbeam-epoch-0+alloc-dev (= 0.9.13-1), librust-crossbeam-epoch-0-dev (= 0.9.13-1), librust-crossbeam-epoch-0.9+alloc-dev (= 0.9.13-1), librust-crossbeam-epoch-0.9-dev (= 0.9.13-1), librust-crossbeam-epoch-0.9.13+alloc-dev (= 0.9.13-1), librust-crossbeam-epoch-0.9.13-dev (= 0.9.13-1)\nDepends: librust-autocfg-1+default-dev, librust-cfg-if-1+default-dev, librust-crossbeam-utils-0.8-dev (>= 0.8.5-~~), librust-memoffset-0.6+default-dev, librust-scopeguard-1-dev (>= 1.1-~~)\nRecommends: librust-crossbeam-epoch+std-dev (= 0.9.13-1)\nDescription: Epoch-based garbage collection - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/crossbeam-rs/crossbeam/tree/master/crossbeam-epoch\nDescription-md5: 0abd2ed90cf7ba661824a72485f8f954\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-crossbeam-epoch/librust-crossbeam-epoch-dev_0.9.13-1_amd64.deb\nSize: 45244\nMD5sum: b167a6c3c8cfcd902fae3d4435581808\nSHA256: 99ae1e6a4a99bbce206f64fdd4d19751712227052371cad6e36e485c93c752e7"
+}

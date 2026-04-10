@@ -1,0 +1,8 @@
+{
+  "package_id": "shibboleth-sp-utils@3.4.1+dfsg-2+deb12u1",
+  "homepage": "https://shibboleth.net/",
+  "maintainer": "Debian Shib Team <pkg-shibboleth-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "ba7a2906ddb1aa58e443da35fce131388cacfc94dccf3d5685278aca969b977b",
+  "raw_entry": "Package: shibboleth-sp-utils\nSource: shibboleth-sp\nVersion: 3.4.1+dfsg-2+deb12u1\nInstalled-Size: 320\nMaintainer: Debian Shib Team <pkg-shibboleth-devel@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: adduser, libshibsp-plugins (= 3.4.1+dfsg-2+deb12u1), libc6 (>= 2.34), libfcgi0ldbl (>= 2.4.2), libgcc-s1 (>= 3.0), liblog4shib2 (>= 2.0.1), libsaml12 (>= 3.2.1), libshibsp11 (>= 3.4.1+dfsg), libstdc++6 (>= 5.2), libsystemd0, libxerces-c3.2, libxmltooling10 (>= 3.2.3)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: openssl\nDescription: Federated web single sign-on system (daemon and utilities)\nMulti-Arch: foreign\nHomepage: https://shibboleth.net/\nDescription-md5: fda8565d0a52d696945a782569eb5e97\nSection: web\nPriority: optional\nFilename: pool/main/s/shibboleth-sp/shibboleth-sp-utils_3.4.1+dfsg-2+deb12u1_amd64.deb\nSize: 79540\nMD5sum: 68965998291c4b1977fbd38f3794beba\nSHA256: ba7a2906ddb1aa58e443da35fce131388cacfc94dccf3d5685278aca969b977b"
+}

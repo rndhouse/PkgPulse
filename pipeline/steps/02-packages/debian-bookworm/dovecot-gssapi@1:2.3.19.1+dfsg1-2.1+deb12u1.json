@@ -1,0 +1,8 @@
+{
+  "package_id": "dovecot-gssapi@1:2.3.19.1+dfsg1-2.1+deb12u1",
+  "homepage": "https://dovecot.org/",
+  "maintainer": "Dovecot Maintainers <dovecot@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5077dbdeae808ef849614bb2661d5b876ec9bccc7eef2fd3d85785a1444dceb4",
+  "raw_entry": "Package: dovecot-gssapi\nSource: dovecot\nVersion: 1:2.3.19.1+dfsg1-2.1+deb12u1\nInstalled-Size: 1365\nMaintainer: Dovecot Maintainers <dovecot@packages.debian.org>\nArchitecture: amd64\nDepends: dovecot-core (= 1:2.3.19.1+dfsg1-2.1+deb12u1), libc6 (>= 2.4), libgssapi-krb5-2 (>= 1.17), libkrb5-3 (>= 1.6.dfsg.2)\nDescription: secure POP3/IMAP server - GSSAPI support\nHomepage: https://dovecot.org/\nDescription-md5: 9f4b2fcb5aebf7d757c3b91ec594fd37\nTag: role::plugin, role::shared-lib, security::authentication\nSection: mail\nPriority: optional\nFilename: pool/main/d/dovecot/dovecot-gssapi_2.3.19.1+dfsg1-2.1+deb12u1_amd64.deb\nSize: 1362644\nMD5sum: dc70749e1a58d7cdae9b8cffad3cb9e9\nSHA256: 5077dbdeae808ef849614bb2661d5b876ec9bccc7eef2fd3d85785a1444dceb4"
+}

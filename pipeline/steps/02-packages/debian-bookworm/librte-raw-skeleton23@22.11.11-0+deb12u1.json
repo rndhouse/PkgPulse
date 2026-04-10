@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-raw-skeleton23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/prog_guide/rawdev.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "69921b04f5685f88e1817590c5b885449274480400c26bbf8304a4fc0267b393",
+  "raw_entry": "Package: librte-raw-skeleton23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 68\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-vdev23 (>= 22.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 18.05), librte-rawdev23 (>= 22.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-raw-skeleton runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/prog_guide/rawdev.html\nDescription-md5: fa12fed29610bdf7e335c3f0ac5cd0e7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-raw-skeleton23_22.11.11-0+deb12u1_amd64.deb\nSize: 20560\nMD5sum: 8cb1b871b3278cdb639c2b3d02901f2e\nSHA256: 69921b04f5685f88e1817590c5b885449274480400c26bbf8304a4fc0267b393"
+}

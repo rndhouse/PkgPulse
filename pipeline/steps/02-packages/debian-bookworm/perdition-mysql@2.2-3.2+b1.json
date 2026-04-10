@@ -1,0 +1,8 @@
+{
+  "package_id": "perdition-mysql@2.2-3.2+b1",
+  "homepage": "http://horms.net/projects/perdition/",
+  "maintainer": "Simon Horman <horms@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a646a7f40abafa532ee8a77c2422f3b6cbdb3e626d57e67dbd847535730b4977",
+  "raw_entry": "Package: perdition-mysql\nSource: perdition (2.2-3.2)\nVersion: 2.2-3.2+b1\nInstalled-Size: 59\nMaintainer: Simon Horman <horms@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libmariadb3 (>= 3.0.0), libvanessa-adt1 (>= 0.0.9), libvanessa-logger0 (>= 0.0.6), perdition (= 2.2-3.2+b1)\nDescription: Library to allow perdition to access MySQL based popmaps\nHomepage: http://horms.net/projects/perdition/\nDescription-md5: a0263c2ce764db6498dcfe0c03282f10\nTag: devel::lang:sql, mail::pop, protocol::pop3, protocol::ssl,\n role::program, role::shared-lib, use::proxying, works-with::db,\n works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/p/perdition/perdition-mysql_2.2-3.2+b1_amd64.deb\nSize: 16876\nMD5sum: 4c39cbd01578a773d52bb24dbaae141b\nSHA256: a646a7f40abafa532ee8a77c2422f3b6cbdb3e626d57e67dbd847535730b4977"
+}

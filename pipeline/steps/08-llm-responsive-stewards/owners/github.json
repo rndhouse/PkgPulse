@@ -1,0 +1,69 @@
+{
+  "requested_owner": "github",
+  "package_count": 16,
+  "canonical_repo_count": 12,
+  "sample_repo_slugs": [
+    "github/cmark",
+    "github/email_reply_parser",
+    "github/fetch",
+    "github/gfm",
+    "github/graphql-client",
+    "github/hub",
+    "github/linguist",
+    "github/markup",
+    "github/octocatalog-diff",
+    "github/pages-health-check",
+    "github/scientist",
+    "github/ssh_data"
+  ],
+  "sample_package_ids": [
+    "cmark-gfm@0.29.0.gfm.6-6",
+    "hub@2.14.2~ds1-1+b11",
+    "libcmark-gfm-dev@0.29.0.gfm.6-6",
+    "libcmark-gfm-extensions-dev@0.29.0.gfm.6-6",
+    "libcmark-gfm-extensions0.29.0.gfm.6@0.29.0.gfm.6-6",
+    "libcmark-gfm0.29.0.gfm.6@0.29.0.gfm.6-6",
+    "node-whatwg-fetch@3.6.2-7",
+    "octocatalog-diff@2.1.0-1",
+    "ruby-email-reply-parser@0.5.8-2",
+    "ruby-github-linguist@7.22.1-1+b2",
+    "ruby-github-markdown@0.6.9-5+b7",
+    "ruby-github-markup@1.7.0+dfsg-6",
+    "ruby-github-pages-health-check@1.16.1-3",
+    "ruby-graphql-client@0.16.0-2",
+    "ruby-scientist@1.6.3-1",
+    "ruby-ssh-data@1.3.0-2"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "GitHub",
+      "responsive_steward_kind": "corporation",
+      "suggested_responsive_steward_slug": "github",
+      "suggested_primary_github_owner": "github",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [
+        "github.com"
+      ],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Official company account with strong durability and reachability."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "llvm-spirv-15@15.0.0-2",
+  "homepage": "https://github.com/KhronosGroup/SPIRV-LLVM-Translator",
+  "maintainer": "Debian OpenCL team <pkg-opencl-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5956e2002429de1f034525ad01f862e46d173a8102e7ef7a30f35a7dad064008",
+  "raw_entry": "Package: llvm-spirv-15\nSource: spirv-llvm-translator-15\nVersion: 15.0.0-2\nInstalled-Size: 1577\nMaintainer: Debian OpenCL team <pkg-opencl-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libllvmspirvlib15 (= 15.0.0-2), libc6 (>= 2.34), libllvm15, libstdc++6 (>= 11)\nDescription: bi-directional translator for LLVM/SPIRV\nHomepage: https://github.com/KhronosGroup/SPIRV-LLVM-Translator\nDescription-md5: 542588f857655257da2b86b4d8cee687\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/spirv-llvm-translator-15/llvm-spirv-15_15.0.0-2_amd64.deb\nSize: 387352\nMD5sum: 483f256fe5942ab3d5b874c7c1d86340\nSHA256: 5956e2002429de1f034525ad01f862e46d173a8102e7ef7a30f35a7dad064008"
+}

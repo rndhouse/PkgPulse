@@ -1,0 +1,8 @@
+{
+  "package_id": "libjpeg62-turbo-dev@1:2.1.5-2",
+  "homepage": "https://www.libjpeg-turbo.org/",
+  "maintainer": "Ondřej Surý <ondrej@debian.org>",
+  "original_maintainer": null,
+  "sha256": "10485411f751c24472c43b28fe24ab6389fedb027d496bbc2c831496f750ab01",
+  "raw_entry": "Package: libjpeg62-turbo-dev\nSource: libjpeg-turbo\nVersion: 1:2.1.5-2\nInstalled-Size: 1096\nMaintainer: Ondřej Surý <ondrej@debian.org>\nArchitecture: amd64\nReplaces: libjpeg62-dev, libjpeg7-dev, libjpeg8-dev, libjpeg9-dev\nProvides: libjpeg-dev\nDepends: libc-dev, libjpeg62-turbo (= 1:2.1.5-2)\nConflicts: libjpeg62-dev, libjpeg7-dev, libjpeg8-dev, libjpeg9-dev\nDescription: Development files for the libjpeg-turbo JPEG library\nMulti-Arch: same\nHomepage: https://www.libjpeg-turbo.org/\nDescription-md5: 5d090a630808f56c955fbfbe50d5c165\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libj/libjpeg-turbo/libjpeg62-turbo-dev_2.1.5-2_amd64.deb\nSize: 289644\nMD5sum: 71e4dce683b57a1e5f08485514ce0238\nSHA256: 10485411f751c24472c43b28fe24ab6389fedb027d496bbc2c831496f750ab01"
+}

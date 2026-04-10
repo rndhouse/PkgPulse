@@ -1,0 +1,8 @@
+{
+  "package_id": "libgpuarray3@0.7.6-13+b1",
+  "homepage": "https://github.com/Theano/libgpuarray",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1bfa4e635c8ab9139c910beb2d90c9e2614a70ec9edf5afbb0f263331220219b",
+  "raw_entry": "Package: libgpuarray3\nSource: libgpuarray (0.7.6-13)\nVersion: 0.7.6-13+b1\nInstalled-Size: 324\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), ocl-icd-opencl-dev | nvidia-cuda-dev\nRecommends: libclblast-dev | libclblas-dev | nvidia-cuda-dev\nDescription: library to manipulate tensors on the GPU\nHomepage: https://github.com/Theano/libgpuarray\nDescription-md5: 9cb2700e7a6148a264bbb2aa8a2efe33\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libg/libgpuarray/libgpuarray3_0.7.6-13+b1_amd64.deb\nSize: 103232\nMD5sum: b43d1bd7b12b3383500e5ed5b939fac7\nSHA256: 1bfa4e635c8ab9139c910beb2d90c9e2614a70ec9edf5afbb0f263331220219b"
+}

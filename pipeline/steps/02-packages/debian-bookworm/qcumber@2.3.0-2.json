@@ -1,0 +1,8 @@
+{
+  "package_id": "qcumber@2.3.0-2",
+  "homepage": "https://gitlab.com/RKIBioinformaticsPipelines/QCumber",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "033afeb7358c5e35109c648bbc275842755dc14c328f84007af5a389c06501cb",
+  "raw_entry": "Package: qcumber\nVersion: 2.3.0-2\nInstalled-Size: 236\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nReplaces: qc-pipeline\nProvides: qc-pipeline\nDepends: python3:any, debconf (>= 0.5) | debconf-2.0, python3-jinja2, python3-matplotlib, python3-biopython, libjs-angularjs, libjs-bootstrap, libjs-d3, libjs-jquery, r-base-core, r-bioc-savr, r-cran-ggplot2, r-cran-quantreg, snakemake\nConflicts: qc-pipeline\nDescription: quality control of genomic sequences\nHomepage: https://gitlab.com/RKIBioinformaticsPipelines/QCumber\nDescription-md5: 380ba80499911de0a248a18cb1009872\nSection: science\nPriority: optional\nFilename: pool/main/q/qcumber/qcumber_2.3.0-2_all.deb\nSize: 50488\nMD5sum: e8e75d1efdd4265bdbe9e121b7109314\nSHA256: 033afeb7358c5e35109c648bbc275842755dc14c328f84007af5a389c06501cb"
+}

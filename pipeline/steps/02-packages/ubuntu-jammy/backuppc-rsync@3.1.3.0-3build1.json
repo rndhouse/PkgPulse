@@ -1,0 +1,8 @@
+{
+  "package_id": "backuppc-rsync@3.1.3.0-3build1",
+  "homepage": "https://github.com/backuppc/rsync-bpc",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian BackupPC Team <team+pkg-backuppc@tracker.debian.org>",
+  "sha256": "ac4b43d4791f35d0ddca9afd6ba4f6776059c554a9f67d89e075765b7b339871",
+  "raw_entry": "Package: backuppc-rsync\nArchitecture: amd64\nVersion: 3.1.3.0-3build1\nMulti-Arch: foreign\nPriority: optional\nSection: net\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian BackupPC Team <team+pkg-backuppc@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 543\nProvides: rsync-bpc\nDepends: libacl1 (>= 2.2.23), libc6 (>= 2.34), libpopt0 (>= 1.14), zlib1g (>= 1:1.1.4)\nConflicts: rsync-bpc\nReplaces: rsync-bpc\nEnhances: backuppc (>= 4)\nFilename: pool/main/b/backuppc-rsync/backuppc-rsync_3.1.3.0-3build1_amd64.deb\nSize: 256510\nMD5sum: 81145fbf129c916428166d644bd3d834\nSHA1: 2dfd28ed116b98aca0d0e2c7fd5c382184471246\nSHA256: ac4b43d4791f35d0ddca9afd6ba4f6776059c554a9f67d89e075765b7b339871\nSHA512: 6604597a09fb5442c11d421eed2e23d2e75e2ebcb8ee6b521bd7433910e1b6871679320f42b5dde8d0a8b313dbe9a6f8fc1244414139d9f1cf7a8e9a4eae0587\nHomepage: https://github.com/backuppc/rsync-bpc\nDescription: patched rsync for BackupPC version 4\nDescription-md5: fe2a5ada10b1f4a924327d9694186ade"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "uwsgi-plugin-tornado-python3@2.0.21-5.1",
+  "homepage": "http://projects.unbit.it/uwsgi/",
+  "maintainer": "uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e0513ad05ee5a65985a49418c4b52ef9d717349c812beb1d91d8f0f72bd46e47",
+  "raw_entry": "Package: uwsgi-plugin-tornado-python3\nSource: uwsgi\nVersion: 2.0.21-5.1\nInstalled-Size: 63\nMaintainer: uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: uwsgi-plugin-python3 (= 2.0.21-5.1), libc6 (>= 2.34)\nRecommends: python3-greenlet\nDescription: tornado plugin for uWSGI (Python 3)\nHomepage: http://projects.unbit.it/uwsgi/\nDescription-md5: 0eefdf8accf8cf531f82994c01604c02\nSection: httpd\nPriority: optional\nFilename: pool/main/u/uwsgi/uwsgi-plugin-tornado-python3_2.0.21-5.1_amd64.deb\nSize: 25412\nMD5sum: 64fc1d82879b0db15783fb08ec33aaff\nSHA256: e0513ad05ee5a65985a49418c4b52ef9d717349c812beb1d91d8f0f72bd46e47"
+}

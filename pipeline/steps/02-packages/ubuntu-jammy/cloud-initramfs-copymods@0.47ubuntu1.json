@@ -1,0 +1,8 @@
+{
+  "package_id": "cloud-initramfs-copymods@0.47ubuntu1",
+  "homepage": "http://launchpad.net/cloud-initramfs-tools",
+  "maintainer": "Scott Moser <smoser@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "07a927ebba88c221f390653ace1a845eb3672681530d724b6f07ecf44d60cffb",
+  "raw_entry": "Package: cloud-initramfs-copymods\nArchitecture: all\nVersion: 0.47ubuntu1\nPriority: extra\nSection: admin\nSource: cloud-initramfs-tools\nOrigin: Ubuntu\nMaintainer: Scott Moser <smoser@ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 25\nDepends: initramfs-tools\nFilename: pool/main/c/cloud-initramfs-tools/cloud-initramfs-copymods_0.47ubuntu1_all.deb\nSize: 4028\nMD5sum: 3fce9dcf3de54307fdb36c732660d62b\nSHA1: d59e8adf7a84861be04d92ae9599094b6e324e04\nSHA256: 07a927ebba88c221f390653ace1a845eb3672681530d724b6f07ecf44d60cffb\nSHA512: aef13579aea5f863ffdc487b90770a91bb293123a0e1dc8054b93e8645c98bc0933bac1e09c439d93e7e439e8fc9be1de4e81aa812d9fc51c3e49bb5d3ac0197\nHomepage: http://launchpad.net/cloud-initramfs-tools\nDescription: copy initramfs modules into root filesystem for later use\nTask: cloud-image, server, ubuntu-server-raspi\nDescription-md5: 9b99c06c4d826846f96198235e941192"
+}

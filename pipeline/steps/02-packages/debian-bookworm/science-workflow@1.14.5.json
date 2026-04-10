@@ -1,0 +1,8 @@
+{
+  "package_id": "science-workflow@1.14.5",
+  "homepage": "https://wiki.debian.org/DebianScience/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3e59a10c60d52a82aac59b6ab5c770ba77bc5919062009886bb48403d4511bee",
+  "raw_entry": "Package: science-workflow\nSource: debian-science\nVersion: 1.14.5\nInstalled-Size: 31\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: science-config (= 1.14.5), science-tasks (= 1.14.5)\nRecommends: capsule-nextflow, coop-computing-tools, cwltool, gearman, gearman-tools, make, python3-nipype, python3-wdlparse, snakemake, toil\nSuggests: cwlformat, libbenchmark-tools, pegasus-wms\nDescription: workflow management systems useful for scientific research\nHomepage: https://wiki.debian.org/DebianScience/\nDescription-md5: b13be4f0d085c5374834a12eb1cfd16b\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-science/science-workflow_1.14.5_all.deb\nSize: 10276\nMD5sum: 7c31ade5c681f3e243de6575397e7e38\nSHA256: 3e59a10c60d52a82aac59b6ab5c770ba77bc5919062009886bb48403d4511bee"
+}

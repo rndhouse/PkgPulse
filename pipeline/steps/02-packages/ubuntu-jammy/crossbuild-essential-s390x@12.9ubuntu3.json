@@ -1,0 +1,8 @@
+{
+  "package_id": "crossbuild-essential-s390x@12.9ubuntu3",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Matthias Klose <doko@debian.org>",
+  "sha256": "2fbc86b52a70f51406004f6c539ea4e457051b817b2643f41bfca1b451619524",
+  "raw_entry": "Package: crossbuild-essential-s390x\nArchitecture: all\nVersion: 12.9ubuntu3\nPriority: optional\nSection: devel\nSource: build-essential\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Matthias Klose <doko@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 16\nDepends: gcc-s390x-linux-gnu (>= 4:10.2) | gcc:s390x, g++-s390x-linux-gnu (>= 4:10.2) | g++:s390x, dpkg-cross\nFilename: pool/main/b/build-essential/crossbuild-essential-s390x_12.9ubuntu3_all.deb\nSize: 3710\nMD5sum: 5c96ab9f4b9573fe08e8ecf96debc074\nSHA1: 4fe6ab6a262829f7ea1e80f9f956f459fc9ff74a\nSHA256: 2fbc86b52a70f51406004f6c539ea4e457051b817b2643f41bfca1b451619524\nSHA512: ce0f1c8b3172a6778705b699dc6ed775f241c706ca90e80b350da3b313665239b61621b811270df6203cbd67b01b53d484a1ea18254917ab9aed054a786d722d\nDescription: Informational list of cross-build-essential packages\nDescription-md5: 9b2629bcd07961cfcb27934f1371078a"
+}

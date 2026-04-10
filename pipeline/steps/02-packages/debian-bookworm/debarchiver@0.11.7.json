@@ -1,0 +1,8 @@
+{
+  "package_id": "debarchiver@0.11.7",
+  "homepage": null,
+  "maintainer": "Ola Lundqvist <opal@debian.org>",
+  "original_maintainer": null,
+  "sha256": "060438b08b0a1cb66c448b7ecf4fd5cdb1c58fc7b8c42ff13e7f5e270d4ac07f",
+  "raw_entry": "Package: debarchiver\nVersion: 0.11.7\nInstalled-Size: 212\nMaintainer: Ola Lundqvist <opal@debian.org>\nArchitecture: all\nDepends: opalmod (>= 0.1.10), apt-utils | dpkg-dev, adduser\nRecommends: default-mta | mail-transport-agent | mailutils | bsd-mailx | mailx\nSuggests: devscripts, gnupg\nDescription: tool to handle Debian package archives\nDescription-md5: 4ec32a117196c6958a780ce67d609629\nTag: devel::packaging, implemented-in::perl, interface::commandline,\n role::program, scope::utility, suite::debian,\n works-with::software:package\nSection: devel\nPriority: optional\nFilename: pool/main/d/debarchiver/debarchiver_0.11.7_all.deb\nSize: 72036\nMD5sum: b69a96e6127badc274ce00a0c2acd73f\nSHA256: 060438b08b0a1cb66c448b7ecf4fd5cdb1c58fc7b8c42ff13e7f5e270d4ac07f"
+}

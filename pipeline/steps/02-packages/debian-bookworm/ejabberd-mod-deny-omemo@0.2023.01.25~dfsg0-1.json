@@ -1,0 +1,8 @@
+{
+  "package_id": "ejabberd-mod-deny-omemo@0.2023.01.25~dfsg0-1",
+  "homepage": "https://github.com/processone/ejabberd-contrib",
+  "maintainer": "Ejabberd Packaging Team <ejabberd@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "503ed9d7284da6657e222f483082b06d0e0c1c68d9eb9ae34e49dc17350d2d3d",
+  "raw_entry": "Package: ejabberd-mod-deny-omemo\nSource: ejabberd-contrib\nVersion: 0.2023.01.25~dfsg0-1\nInstalled-Size: 38\nMaintainer: Ejabberd Packaging Team <ejabberd@packages.debian.org>\nArchitecture: amd64\nDepends: erlang-base (>= 1:25.2.2+dfsg), erlang-abi (= 17.0), ejabberd (= 23.01-1)\nDescription: ejabberd module to prevent OMEMO sessions from being established\nMulti-Arch: allowed\nHomepage: https://github.com/processone/ejabberd-contrib\nDescription-md5: f25987f212f425f7fa61ebe33c91f8de\nSection: net\nPriority: optional\nFilename: pool/main/e/ejabberd-contrib/ejabberd-mod-deny-omemo_0.2023.01.25~dfsg0-1_amd64.deb\nSize: 11900\nMD5sum: ad1c74c4ebdf480a1deee3d4b6492441\nSHA256: 503ed9d7284da6657e222f483082b06d0e0c1c68d9eb9ae34e49dc17350d2d3d"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5guiaddons-bin@5.103.0-1",
+  "homepage": "https://invent.kde.org/frameworks/kguiaddons",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d7dbe677fbb8dd3df0140b3ad89a777f2010193b1c52f9dd66ad85784a4ffae6",
+  "raw_entry": "Package: libkf5guiaddons-bin\nSource: kguiaddons\nVersion: 5.103.0-1\nInstalled-Size: 50\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: libkf5guiaddons-data (<< 5.96.0-1)\nDepends: libc6 (>= 2.34), libqt5core5a (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~)\nBreaks: libkf5guiaddons-data (<< 5.96.0-1)\nDescription: additional addons for QtGui\nHomepage: https://invent.kde.org/frameworks/kguiaddons\nDescription-md5: bce4dfa1c10b4d033be8c8210a468e53\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/kguiaddons/libkf5guiaddons-bin_5.103.0-1_amd64.deb\nSize: 12128\nMD5sum: 693eec884dd3437c7e9bf3c5459593b5\nSHA256: d7dbe677fbb8dd3df0140b3ad89a777f2010193b1c52f9dd66ad85784a4ffae6"
+}

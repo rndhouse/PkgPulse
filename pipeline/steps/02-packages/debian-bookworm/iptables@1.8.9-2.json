@@ -1,0 +1,8 @@
+{
+  "package_id": "iptables@1.8.9-2",
+  "homepage": "https://www.netfilter.org/",
+  "maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2928d3ca6ca8a3dc3f423f6752822b1f3614a5ba609ff7806bcba4449ffe90e1",
+  "raw_entry": "Package: iptables\nVersion: 1.8.9-2\nInstalled-Size: 2408\nMaintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: iptables-nftables-compat (<< 1.6.2~)\nDepends: libip4tc2 (= 1.8.9-2), libip6tc2 (= 1.8.9-2), libxtables12 (= 1.8.9-2), netbase (>= 6.0), libc6 (>= 2.34), libmnl0 (>= 1.0.3-4~), libnetfilter-conntrack3 (>= 1.0.6), libnfnetlink0 (>= 1.0.2), libnftnl11 (>= 1.1.5)\nRecommends: nftables\nSuggests: firewalld, kmod\nBreaks: iptables-nftables-compat (<< 1.6.2~)\nDescription: administration tools for packet filtering and NAT\nMulti-Arch: foreign\nHomepage: https://www.netfilter.org/\nDescription-md5: dc4b91f4ed9a9f9fb4896c64ab1f7992\nTag: admin::configuring, implemented-in::c, interface::commandline,\n network::firewall, protocol::ethernet, protocol::ip, protocol::tcp,\n protocol::udp, role::program, role::shared-lib, scope::utility,\n security::firewall, use::monitor, works-with::network-traffic\nSection: net\nPriority: optional\nFilename: pool/main/i/iptables/iptables_1.8.9-2_amd64.deb\nSize: 360192\nMD5sum: 33613e9e4c6e917174b3b8a2ae2137cd\nSHA256: 2928d3ca6ca8a3dc3f423f6752822b1f3614a5ba609ff7806bcba4449ffe90e1"
+}

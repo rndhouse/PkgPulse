@@ -1,0 +1,8 @@
+{
+  "package_id": "motd-news-config@12ubuntu4",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Santiago Vila <sanvila@debian.org>",
+  "sha256": "e901b693ac0b90ca4d0308e85d8441b3b698156c3adc5e9dcf7d0b8bbcedd6ca",
+  "raw_entry": "Package: motd-news-config\nArchitecture: all\nVersion: 12ubuntu4\nPriority: optional\nSection: admin\nSource: base-files\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Santiago Vila <sanvila@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 47\nBreaks: base-files (<< 11ubuntu11)\nReplaces: base-files (<< 11ubuntu11)\nFilename: pool/main/b/base-files/motd-news-config_12ubuntu4_all.deb\nSize: 4658\nMD5sum: 5feef80f6e0355b3de74e9c4c2aa1912\nSHA1: 8850b4f77285a1311c867313ac77dec174895318\nSHA256: e901b693ac0b90ca4d0308e85d8441b3b698156c3adc5e9dcf7d0b8bbcedd6ca\nSHA512: 8ff2b2e7f6fc400f1a75de929a0e94b238287c1bcf552afba3bfe4e41f3a89bf630345c4a3c509402f2b0398b4f81c7d48bf1125553d171e07981ec7d0385d9d\nDescription: Configuration for motd-news shipped in base-files\nTask: cloud-image, ubuntu-wsl, server, ubuntu-server-raspi\nDescription-md5: 79385400485b9b0e772f483f2ead9f58"
+}

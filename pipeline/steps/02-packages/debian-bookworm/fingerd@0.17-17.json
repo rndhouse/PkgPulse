@@ -1,0 +1,8 @@
+{
+  "package_id": "fingerd@0.17-17",
+  "homepage": "http://ftp.linux.org.uk/pub/linux/Networking/netkit/",
+  "maintainer": "Josue Ortega <josue@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7b97987049127576d2a1ef6b9055a280050a502f9221bdcb0a3fde3cbefd81e5",
+  "raw_entry": "Package: fingerd\nSource: bsd-finger\nVersion: 0.17-17\nInstalled-Size: 41\nMaintainer: Josue Ortega <josue@debian.org>\nArchitecture: amd64\nReplaces: netstd\nDepends: update-inetd, netbase, libc6 (>= 2.4)\nSuggests: finger\nDescription: remote user information server\nHomepage: http://ftp.linux.org.uk/pub/linux/Networking/netkit/\nDescription-md5: 252aeb1f06e592ea0a2e97dcb289d598\nTag: interface::daemon, network::server, protocol::finger, role::program,\n use::searching, works-with::people\nSection: net\nPriority: optional\nFilename: pool/main/b/bsd-finger/fingerd_0.17-17_amd64.deb\nSize: 14104\nMD5sum: e5d2395a3b41d75bd1296d83cbb3e578\nSHA256: 7b97987049127576d2a1ef6b9055a280050a502f9221bdcb0a3fde3cbefd81e5"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "xscreensaver@6.06+dfsg1-3+deb12u1",
+  "homepage": "https://www.jwz.org/xscreensaver/",
+  "maintainer": "Tormod Volden <debian.tormod@gmail.com>",
+  "original_maintainer": null,
+  "sha256": "7f09fd540a92989da1ee34a5c924d999c21394e9956763e0b4b5134674eb4e04",
+  "raw_entry": "Package: xscreensaver\nVersion: 6.06+dfsg1-3+deb12u1\nInstalled-Size: 1732\nMaintainer: Tormod Volden <debian.tormod@gmail.com>\nArchitecture: amd64\nDepends: xscreensaver-data, init-system-helpers (>= 1.52), libatk1.0-0 (>= 1.12.4), libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libglib2.0-0 (>= 2.49.3), libgtk-3-0 (>= 3.16.2), libpam0g (>= 0.99.7.1), libsystemd0 (>= 243), libx11-6 (>= 2:1.2.99.901), libxext6, libxft2 (>> 2.1.1), libxi6 (>= 2:1.2.99.4), libxinerama1 (>= 2:1.1.4), libxml2 (>= 2.7.4), libxrandr2 (>= 2:1.2.99.2), libxt6, libxxf86vm1\nRecommends: libjpeg-turbo-progs, miscfiles | wordlist, perl, fonts-urw-base35 | xfonts-100dpi\nSuggests: fortune, gdm3 | kdm-gdmcompat, qcam | streamer, www-browser, xdaliclock, xfishtank, xscreensaver-data-extra, xscreensaver-gl, xscreensaver-gl-extra\nDescription: Screensaver daemon and frontend for X11\nHomepage: https://www.jwz.org/xscreensaver/\nDescription-md5: f28418049591dc7ea8833c590fe2406a\nTag: interface::graphical, interface::x11, role::program, scope::application,\n uitoolkit::gtk, x11::application, x11::screensaver\nSection: x11\nPriority: optional\nFilename: pool/main/x/xscreensaver/xscreensaver_6.06+dfsg1-3+deb12u1_amd64.deb\nSize: 440288\nMD5sum: 4e2ea231fa681003719e7bd9f84aa1d3\nSHA256: 7f09fd540a92989da1ee34a5c924d999c21394e9956763e0b4b5134674eb4e04"
+}

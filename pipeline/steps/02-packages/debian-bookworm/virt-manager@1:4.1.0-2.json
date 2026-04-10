@@ -1,0 +1,8 @@
+{
+  "package_id": "virt-manager@1:4.1.0-2",
+  "homepage": "https://virt-manager.org/",
+  "maintainer": "Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3896e848f3426d7a480fc49a8d91d617d9839eae8e754fb6928ce6a77f8f4158",
+  "raw_entry": "Package: virt-manager\nVersion: 1:4.1.0-2\nInstalled-Size: 2296\nMaintainer: Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: gir1.2-gtk-3.0 (>= 3.10), gir1.2-gtk-vnc-2.0, gir1.2-gtksource-4, gir1.2-libosinfo-1.0, gir1.2-libvirt-glib-1.0, gir1.2-vte-2.91, python3-gi (>= 3.31.3~), python3-gi-cairo, python3-libvirt (>= 0.7.1), virtinst (= 1:4.1.0-2), dconf-gsettings-backend | gsettings-backend, python3:any\nRecommends: gir1.2-ayatanaappindicator3-0.1 | gir1.2-appindicator3-0.1, gir1.2-spiceclientglib-2.0, gir1.2-spiceclientgtk-3.0, libvirt-daemon-system (>= 1.2.7)\nSuggests: gir1.2-secret-1, gnome-keyring, python3-guestfs, ssh-askpass, virt-viewer\nDescription: desktop application for managing virtual machines\nHomepage: https://virt-manager.org/\nDescription-md5: 50a97bc762eb5e42380071b9f6045b6c\nTag: admin::monitoring, admin::virtualization, implemented-in::python,\n interface::graphical, interface::x11, role::program, scope::utility,\n system::virtual, uitoolkit::gtk, x11::application\nSection: admin\nPriority: optional\nFilename: pool/main/v/virt-manager/virt-manager_4.1.0-2_all.deb\nSize: 281196\nMD5sum: 069831192ef25a54288a8297f37268ef\nSHA256: 3896e848f3426d7a480fc49a8d91d617d9839eae8e754fb6928ce6a77f8f4158"
+}

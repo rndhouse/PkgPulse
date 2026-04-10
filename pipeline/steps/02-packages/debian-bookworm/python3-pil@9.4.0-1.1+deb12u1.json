@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-pil@9.4.0-1.1+deb12u1",
+  "homepage": "http://python-pillow.github.io/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "85791cb9060c8f49c1709bd43e37700b252dc3b3d349c1aa48962f98fa0a0f6f",
+  "raw_entry": "Package: python3-pil\nSource: pillow\nVersion: 9.4.0-1.1+deb12u1\nInstalled-Size: 1715\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: python3-imaging (<< 1.1.7+2.0.0-1.1)\nProvides: python3-pillow\nDepends: python3 (<< 3.12), python3 (>= 3.11~), python3:any, mime-support | python3-pil.imagetk, libc6 (>= 2.14), libfreetype6 (>= 2.10.1), libimagequant0 (>= 2.11.10), libjpeg62-turbo (>= 1.3.1), liblcms2-2 (>= 2.7), libopenjp2-7 (>= 2.0.0), libraqm0 (>= 0.7.0), libtiff6 (>= 4.0.3), libwebp7 (>= 1.2.4), libwebpdemux2 (>= 1.2.4), libwebpmux3 (>= 1.2.4), libxcb1, zlib1g (>= 1:1.1.4)\nRecommends: python3-olefile\nSuggests: python-pil-doc\nConflicts: python3-imaging (<< 1.1.7+2.0.0-1.1)\nBreaks: python3-imaging (<< 1.1.7+2.0.0-1.1)\nDescription: Python Imaging Library (Python3)\nMulti-Arch: same\nHomepage: http://python-pillow.github.io/\nDescription-md5: 159039260b5a620ec3a8b13546dd140a\nSection: python\nPriority: optional\nFilename: pool/main/p/pillow/python3-pil_9.4.0-1.1+deb12u1_amd64.deb\nSize: 471944\nMD5sum: fad497f16ce7377fb78916a6d1c6e212\nSHA256: 85791cb9060c8f49c1709bd43e37700b252dc3b3d349c1aa48962f98fa0a0f6f"
+}

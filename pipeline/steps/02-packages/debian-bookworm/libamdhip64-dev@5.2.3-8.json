@@ -1,0 +1,8 @@
+{
+  "package_id": "libamdhip64-dev@5.2.3-8",
+  "homepage": "https://github.com/rocm-developer-tools/hipamd",
+  "maintainer": "Debian ROCm Team <debian-ai@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1f87b72e5aa86025c6cb96312c75ee7f549c42475f4bc51049ab7b67cc4e762e",
+  "raw_entry": "Package: libamdhip64-dev\nSource: rocm-hipamd\nVersion: 5.2.3-8\nInstalled-Size: 1669\nMaintainer: Debian ROCm Team <debian-ai@lists.debian.org>\nArchitecture: amd64\nDepends: libamdhip64-5 (= 5.2.3-8), libhiprtc-builtins5 (= 5.2.3-8), libamd-comgr-dev, libhsa-runtime-dev\nDescription: Header files for the AMD implementation of HIP\nHomepage: https://github.com/rocm-developer-tools/hipamd\nDescription-md5: da16d9a5a3f7e68c84cf6e6687ae2169\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/r/rocm-hipamd/libamdhip64-dev_5.2.3-8_amd64.deb\nSize: 170812\nMD5sum: 96baa893ea735b51248dcada1aa68af3\nSHA256: 1f87b72e5aa86025c6cb96312c75ee7f549c42475f4bc51049ab7b67cc4e762e"
+}

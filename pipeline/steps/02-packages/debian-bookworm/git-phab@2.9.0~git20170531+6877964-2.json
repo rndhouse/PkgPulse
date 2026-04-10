@@ -1,0 +1,8 @@
+{
+  "package_id": "git-phab@2.9.0~git20170531+6877964-2",
+  "homepage": "https://phabricator.freedesktop.org/diffusion/GITPHAB/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "849fb1249a7268f3851af92500a286499cb186d465aafe0cdbd0bfd01de772bb",
+  "raw_entry": "Package: git-phab\nVersion: 2.9.0~git20170531+6877964-2\nInstalled-Size: 109\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: python3-appdirs, python3-argcomplete, python3-git, python3-phabricator, python3:any\nSuggests: arcanist\nDescription: Git subcommand to integrate with Phabricator.\nHomepage: https://phabricator.freedesktop.org/diffusion/GITPHAB/\nDescription-md5: 9546eba025e53cf868454c6f44ee68a8\nTag: devel::rcs, implemented-in::python, interface::commandline,\n role::program, scope::utility\nSection: utils\nPriority: optional\nFilename: pool/main/g/git-phab/git-phab_2.9.0~git20170531+6877964-2_all.deb\nSize: 25216\nMD5sum: 2d4787f172f8e7d8c40660b39c90dd49\nSHA256: 849fb1249a7268f3851af92500a286499cb186d465aafe0cdbd0bfd01de772bb"
+}

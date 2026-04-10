@@ -1,0 +1,8 @@
+{
+  "package_id": "libc++-13-dev@1:13.0.1-11+b2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2224ae91f6e4aab2687bee3ba947d86c696fb22fd0f09684e79a52321bf3be94",
+  "raw_entry": "Package: libc++-13-dev\nSource: llvm-toolchain-13 (1:13.0.1-11)\nVersion: 1:13.0.1-11+b2\nInstalled-Size: 8011\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libc++-x.y-dev\nProvides: libc++-x.y-dev\nDepends: libc++1-13 (= 1:13.0.1-11+b2), libunwind-13-dev\nConflicts: libc++-x.y-dev\nBreaks: libc++-dev (<< 44)\nDescription: LLVM C++ Standard library (development files)\nMulti-Arch: same\nHomepage: https://www.llvm.org/\nDescription-md5: 8cd44d2ae4969ab1c95a30917ddc69e7\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-13/libc++-13-dev_13.0.1-11+b2_amd64.deb\nSize: 812316\nMD5sum: 56038ddbb5821505d99b4e748b509293\nSHA256: 2224ae91f6e4aab2687bee3ba947d86c696fb22fd0f09684e79a52321bf3be94"
+}

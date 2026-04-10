@@ -1,0 +1,8 @@
+{
+  "package_id": "liblirc-dev@0.10.1-7.2",
+  "homepage": "https://sf.net/p/lirc",
+  "maintainer": "Debian Lirc Team <team+debian-lirc@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "87ef50e0ae031b22828d939e2b9690de1156d782f7e83b3d059549a72467f18e",
+  "raw_entry": "Package: liblirc-dev\nSource: lirc\nVersion: 0.10.1-7.2\nInstalled-Size: 238\nMaintainer: Debian Lirc Team <team+debian-lirc@tracker.debian.org>\nArchitecture: amd64\nReplaces: liblircclient-dev (<< 0.9.1)\nProvides: liblircclient-dev\nDepends: liblirc0 (= 0.10.1-7.2), liblirc-client0 (= 0.10.1-7.2), lsb-base\nBreaks: liblircclient-dev (<< 0.9.1)\nDescription: Infra-red remote control support - development files\nHomepage: https://sf.net/p/lirc\nDescription-md5: efb83212c67ef9dadcb6629f2b90572f\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/lirc/liblirc-dev_0.10.1-7.2_amd64.deb\nSize: 68840\nMD5sum: 9b7e837106a5dd7a8d8fb253e5cf4c58\nSHA256: 87ef50e0ae031b22828d939e2b9690de1156d782f7e83b3d059549a72467f18e"
+}

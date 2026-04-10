@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-crypto-scheduler23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/cryptodevs/scheduler.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9e104b8972cf1bca723a52aadbde5b3fc509f5a9d92f772f19645323fbd78f73",
+  "raw_entry": "Package: librte-crypto-scheduler23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 112\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-vdev23 (>= 22.11), librte-cryptodev23 (>= 22.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-rcu23 (>= 19.11), librte-reorder23 (>= 20.11~rc3), librte-ring23 (>= 22.11), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-crypto-scheduler runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/cryptodevs/scheduler.html\nDescription-md5: c786b32ffbc6936b59575b0a7d895651\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-crypto-scheduler23_22.11.11-0+deb12u1_amd64.deb\nSize: 39464\nMD5sum: 96061e2d9d3bce678199d863253bdbc8\nSHA256: 9e104b8972cf1bca723a52aadbde5b3fc509f5a9d92f772f19645323fbd78f73"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "tryton-server-postgresql@6.0.29-2+deb12u4",
+  "homepage": "https://www.tryton.org/",
+  "maintainer": "Debian Tryton Maintainers <team+tryton-team@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9fcfe8606f7b7e294b2347f12ef80661d9340ea70ee94aec5939b3fc7a8b2fd5",
+  "raw_entry": "Package: tryton-server-postgresql\nSource: tryton-server\nVersion: 6.0.29-2+deb12u4\nInstalled-Size: 53\nMaintainer: Debian Tryton Maintainers <team+tryton-team@tracker.debian.org>\nArchitecture: all\nDepends: dbconfig-pgsql | dbconfig-no-thanks, python3-psycopg2, tryton-server, ucf, tryton-server-api-6.0, debconf (>= 0.5) | debconf-2.0\nSuggests: autopostgresqlbackup, postgresql\nDescription: Tryton application platform - PostgreSQL integration\nHomepage: https://www.tryton.org/\nDescription-md5: 60ecb032bdb59672dca42fad6be043d9\nSection: python\nPriority: optional\nFilename: pool/main/t/tryton-server/tryton-server-postgresql_6.0.29-2+deb12u4_all.deb\nSize: 23164\nMD5sum: bcff09008f5b2d046d529c815dad9bf4\nSHA256: 9fcfe8606f7b7e294b2347f12ef80661d9340ea70ee94aec5939b3fc7a8b2fd5"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-hash22@21.11-1build1",
+  "homepage": "https://dpdk.org/doc/api/rte__hash_8h.html",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "sha256": "b72fe3a1c4ea4996f3783b5b2cc339c34ec2ab44e638da7525c628f09e19ef85",
+  "raw_entry": "Package: librte-hash22\nArchitecture: amd64\nVersion: 21.11-1build1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: dpdk\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 109\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal22 (>= 21.11), librte-kvargs22 (>= 18.08), librte-mbuf22 (>= 19.08), librte-mempool22 (>= 18.05), librte-net22 (>= 21.11), librte-rcu22 (>= 21.11), librte-ring22 (>= 21.11), librte-telemetry22 (>= 21.08)\nConflicts: libdpdk0\nFilename: pool/main/d/dpdk/librte-hash22_21.11-1build1_amd64.deb\nSize: 35752\nMD5sum: 33e864bc6d2ca95d9dbcd1880695d666\nSHA1: 6a47c919b8638fd02d3cc8b1719ecc9192d05bbc\nSHA256: b72fe3a1c4ea4996f3783b5b2cc339c34ec2ab44e638da7525c628f09e19ef85\nSHA512: 0297c3a678ed409341062c31a9ebf2057515b48a2eb576242261774d30a1403c6f2c9e13021c8a21b99cec9429170f686e51976f2e9fedaf6e7c55b4426489ba\nHomepage: https://dpdk.org/doc/api/rte__hash_8h.html\nDescription: Data Plane Development Kit (librte-hash runtime library)\nDescription-md5: 608791e86f28b0e496499582f7bbd633"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "liblldb-15@1:15.0.6-4+b1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fa8ab7b1548e6847ebaa444edf21042544d34b144d8e89fba8bb55ac89925e8d",
+  "raw_entry": "Package: liblldb-15\nSource: llvm-toolchain-15 (1:15.0.6-4)\nVersion: 1:15.0.6-4+b1\nInstalled-Size: 15694\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libclang-cpp15 (>= 1:15.0.6), libedit2 (>= 3.1-20140620-0), libgcc-s1 (>= 3.0), libllvm15 (= 1:15.0.6-4+b1), libncurses6 (>= 6), libpython3.11 (>= 3.11.0), libstdc++6 (>= 12), libtinfo6 (>= 6), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)\nDescription: Next generation, high-performance debugger, library\nHomepage: https://www.llvm.org/\nDescription-md5: 88542bb8337de28344a74df10ce94f4e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-15/liblldb-15_15.0.6-4+b1_amd64.deb\nSize: 3804556\nMD5sum: 89072e0ad59d292b25386d206c9bb35f\nSHA256: fa8ab7b1548e6847ebaa444edf21042544d34b144d8e89fba8bb55ac89925e8d"
+}

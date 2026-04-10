@@ -1,0 +1,8 @@
+{
+  "package_id": "autofs-hesiod@5.1.8-2+deb12u2",
+  "homepage": "https://www.kernel.org/pub/linux/daemons/autofs/v5/",
+  "maintainer": "Mike Gabriel <sunweaver@debian.org>",
+  "original_maintainer": null,
+  "sha256": "39436568bbfe831854e3d5e96892d629e1ac63d5c26624a36cbf42478f638601",
+  "raw_entry": "Package: autofs-hesiod\nSource: autofs\nVersion: 5.1.8-2+deb12u2\nInstalled-Size: 73\nMaintainer: Mike Gabriel <sunweaver@debian.org>\nArchitecture: amd64\nReplaces: autofs5-hesiod (<< 5.0.6-1~)\nProvides: autofs5-hesiod\nDepends: libc6 (>= 2.17), libhesiod0, autofs (= 5.1.8-2+deb12u2)\nBreaks: autofs5-hesiod (<< 5.0.6-1~)\nDescription: Hesiod map support for autofs\nHomepage: https://www.kernel.org/pub/linux/daemons/autofs/v5/\nDescription-md5: caf58cc4e5f7f3998e052ab3860d2108\nTag: admin::filesystem, implemented-in::c, interface::daemon, protocol::dns,\n role::program, scope::utility\nSection: utils\nPriority: optional\nFilename: pool/main/a/autofs/autofs-hesiod_5.1.8-2+deb12u2_amd64.deb\nSize: 34736\nMD5sum: 3492b00a535169c48f32a3e0be3e139e\nSHA256: 39436568bbfe831854e3d5e96892d629e1ac63d5c26624a36cbf42478f638601"
+}

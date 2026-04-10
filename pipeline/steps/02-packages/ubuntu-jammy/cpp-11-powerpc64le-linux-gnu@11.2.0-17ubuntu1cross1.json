@@ -1,0 +1,8 @@
+{
+  "package_id": "cpp-11-powerpc64le-linux-gnu@11.2.0-17ubuntu1cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "1918c48dc0db15b2ecf7b56528f5a4ba1da179f84747ffa2ceca8c037458e5d9",
+  "raw_entry": "Package: cpp-11-powerpc64le-linux-gnu\nArchitecture: amd64\nVersion: 11.2.0-17ubuntu1cross1\nBuilt-Using: gcc-11 (= 11.2.0-17ubuntu1)\nMulti-Arch: foreign\nPriority: optional\nSection: devel\nSource: gcc-11-cross (11ubuntu1)\nOrigin: Ubuntu\nMaintainer: Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 25274\nDepends: gcc-11-powerpc64le-linux-gnu-base (= 11.2.0-17ubuntu1cross1), libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libzstd1 (>= 1.4.0), zlib1g (>= 1:1.1.4)\nSuggests: gcc-11-locales (>= 11)\nBreaks: libmagics++-dev (<< 2.28.0-4)\nFilename: pool/main/g/gcc-11-cross/cpp-11-powerpc64le-linux-gnu_11.2.0-17ubuntu1cross1_amd64.deb\nSize: 8744372\nMD5sum: b708bd72f7dab22a3bd0966ee7b5c234\nSHA1: 663508f81e8911b77e7746d1a09d8b3dc87c8a94\nSHA256: 1918c48dc0db15b2ecf7b56528f5a4ba1da179f84747ffa2ceca8c037458e5d9\nSHA512: 1c311c32f21ae106dc2a1a3077294c48edb6665a9a3beed022a1f3f4eef30234a0df7573832603389918aadb778ede3c74fdfc372f7c9c1ed68ee98e93c8103a\nHomepage: http://gcc.gnu.org/\nDescription: GNU C preprocessor\nDescription-md5: 3c8dfbf0de7afc39cf0815e138362016"
+}

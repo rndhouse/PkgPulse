@@ -1,0 +1,8 @@
+{
+  "package_id": "libmpdec3@2.5.1-2build2",
+  "homepage": "https://www.bytereef.org/mpdecimal/index.html",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Matthias Klose <doko@debian.org>",
+  "sha256": "941ca0b2e73d26522f75a801b1bf529afa5ceb2ac9b00cbf324b59f474cae813",
+  "raw_entry": "Package: libmpdec3\nArchitecture: amd64\nVersion: 2.5.1-2build2\nMulti-Arch: same\nPriority: important\nSection: libs\nSource: mpdecimal\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Matthias Klose <doko@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 250\nDepends: libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 5.2)\nBreaks: libpython3.8-stdlib (<< 2.8.5-2)\nFilename: pool/main/m/mpdecimal/libmpdec3_2.5.1-2build2_amd64.deb\nSize: 86788\nMD5sum: 4cb6e1cca1b3b4cfe6ae061fe8e3ed0f\nSHA1: f8b48610cf0a7f8392a6a9b11104f9cd4e6792e3\nSHA256: 941ca0b2e73d26522f75a801b1bf529afa5ceb2ac9b00cbf324b59f474cae813\nSHA512: aad6fe47b2e7e193e4ec8bbac507acb3de416b71fe64d1a3dd8ef47178fc6a832610e5705eb33a5cb01d2275a0089f282d262bd4b2405420d31e84e429df2cbf\nHomepage: https://www.bytereef.org/mpdecimal/index.html\nDescription: library for decimal floating point arithmetic (runtime library)\nTask: minimal, server-minimal\nDescription-md5: 2f19ce990bf7966f694538878f26b3ce"
+}

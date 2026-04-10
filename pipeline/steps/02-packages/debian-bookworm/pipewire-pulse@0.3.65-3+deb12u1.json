@@ -1,0 +1,8 @@
+{
+  "package_id": "pipewire-pulse@0.3.65-3+deb12u1",
+  "homepage": "https://pipewire.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "b2c8691064c82464b606cd20c13217863792ec1d15ffad05904836597c862f82",
+  "raw_entry": "Package: pipewire-pulse\nSource: pipewire\nVersion: 0.3.65-3+deb12u1\nInstalled-Size: 47\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: pipewire-bin (<< 0.3.27-2)\nDepends: pipewire (= 0.3.65-3+deb12u1), init-system-helpers (>= 1.52)\nRecommends: wireplumber | pipewire-media-session-pulseaudio\nSuggests: libspa-0.2-bluetooth, pulseaudio-utils\nBreaks: pipewire-bin (<< 0.3.27-2)\nDescription: PipeWire PulseAudio daemon\nMulti-Arch: foreign\nHomepage: https://pipewire.org/\nDescription-md5: 3b675d6a9e74429cf639c1569486cb7b\nSection: video\nPriority: optional\nFilename: pool/main/p/pipewire/pipewire-pulse_0.3.65-3+deb12u1_amd64.deb\nSize: 19324\nMD5sum: f6e840a2fd5312b405e15fcba208a40f\nSHA256: b2c8691064c82464b606cd20c13217863792ec1d15ffad05904836597c862f82"
+}

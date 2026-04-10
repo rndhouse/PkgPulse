@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-github-containerd-ttrpc-dev@1.1.1-1",
+  "homepage": "https://github.com/containerd/ttrpc",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1a866652256d0b5d908c395b395ffd273229688093eabfe6ebac7f3dd911a750",
+  "raw_entry": "Package: golang-github-containerd-ttrpc-dev\nSource: golang-gogottrpc\nVersion: 1.1.1-1\nInstalled-Size: 121\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: all\nReplaces: golang-github-stevvooe-ttrpc-dev (<< 0.0~git20190211.6914432-1~)\nProvides: golang-github-stevvooe-ttrpc-dev\nDepends: golang-github-gogo-protobuf-dev, golang-github-pkg-errors-dev, golang-github-sirupsen-logrus-dev, golang-golang-x-sys-dev, golang-google-genproto-dev, golang-google-grpc-dev\nBreaks: golang-github-stevvooe-ttrpc-dev (<< 0.0~git20190211.6914432-1~)\nDescription: GRPC for low-memory environments\nHomepage: https://github.com/containerd/ttrpc\nDescription-md5: 21323f9c4b8163ddbaa6c2f1db8826cc\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-gogottrpc/golang-github-containerd-ttrpc-dev_1.1.1-1_all.deb\nSize: 25316\nMD5sum: 3ff4a2a2a2fc2c4b994156679dd6772e\nSHA256: 1a866652256d0b5d908c395b395ffd273229688093eabfe6ebac7f3dd911a750"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "erlang-examples@1:25.2.3+dfsg-1+deb12u3",
+  "homepage": "http://www.erlang.org/",
+  "maintainer": "Debian Erlang Packagers <pkg-erlang-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "13b805026b9d974a5d9c968bdcf74ea0effdba169ed4da531e47d5b92b2c394e",
+  "raw_entry": "Package: erlang-examples\nSource: erlang\nVersion: 1:25.2.3+dfsg-1+deb12u3\nInstalled-Size: 2243\nMaintainer: Debian Erlang Packagers <pkg-erlang-devel@lists.alioth.debian.org>\nArchitecture: all\nReplaces: erlang (<< 1:25.2.3+dfsg-1+deb12u3), erlang-base:any (<< 1:25.2.3+dfsg-1+deb12u3), erlang-base-hipe:any, erlang-dev:any (<< 1:25.2.3+dfsg-1+deb12u3), erlang-mode (<< 1:12.b.1-dfsg-2), erlang-nox (<< 1:25.2.3+dfsg-1+deb12u3), erlang-src (<< 1:25.2.3+dfsg-1+deb12u3), erlang-x11 (<< 1:25.2.3+dfsg-1+deb12u3)\nDepends: erlang-base:any (>= 1:25.2.3+dfsg-1+deb12u3), erlang-base:any (<< 1:25.2.3+dfsg-1+deb12u3.0)\nRecommends: erlang-crypto:any, erlang-inets:any, erlang-megaco:any, erlang-public-key:any, erlang-snmp:any, erlang-ssh:any, erlang-ssl:any, erlang-syntax-tools:any\nSuggests: erlang-wx:any, erlang, erlang-manpages, erlang-doc\nDescription: Erlang/OTP application examples\nMulti-Arch: foreign\nHomepage: http://www.erlang.org/\nDescription-md5: 7fd4d1d18889e4d971a860ea2e41b36b\nTag: devel::TODO, devel::examples\nSection: interpreters\nPriority: optional\nFilename: pool/main/e/erlang/erlang-examples_25.2.3+dfsg-1+deb12u3_all.deb\nSize: 961824\nMD5sum: 916e4beea77afe84f9a827f1a53cc2cf\nSHA256: 13b805026b9d974a5d9c968bdcf74ea0effdba169ed4da531e47d5b92b2c394e"
+}

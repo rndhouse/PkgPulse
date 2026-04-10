@@ -1,0 +1,8 @@
+{
+  "package_id": "libgsl-dbg@2.7.1+dfsg-5+deb12u1",
+  "homepage": "https://www.gnu.org/software/gsl",
+  "maintainer": "Dirk Eddelbuettel <edd@debian.org>",
+  "original_maintainer": null,
+  "sha256": "0241d827f5f69cbc80fe730a62cb891368685a710251370ea0d01ddf73888ab6",
+  "raw_entry": "Package: libgsl-dbg\nSource: gsl\nVersion: 2.7.1+dfsg-5+deb12u1\nInstalled-Size: 3676\nMaintainer: Dirk Eddelbuettel <edd@debian.org>\nArchitecture: amd64\nReplaces: libgsl0-dbg (<= 1.16+dfsg-4)\nProvides: libgsl0-dbg\nDepends: libgsl27 (= 2.7.1+dfsg-5+deb12u1)\nConflicts: libgsl0-dbg\nDescription: GNU Scientific Library (GSL) -- debug symbols package\nMulti-Arch: same\nHomepage: https://www.gnu.org/software/gsl\nBuild-Ids: 2cd03944a00f5f1d1482ec86b26f03123f3c371b a6c5261a1af7a903879da759adfab7fb4398effc db9b3913686a5dfb6482ec118418417551068771 e3b7026014713aebe46cb2bfda83b7ba15826f36\nDescription-md5: e78425a1e971ceb839a9feec1918e3ed\nTag: role::debug-symbols\nSection: debug\nPriority: optional\nFilename: pool/main/g/gsl/libgsl-dbg_2.7.1+dfsg-5+deb12u1_amd64.deb\nSize: 3396728\nMD5sum: 0faab01060c3700e4950f4374a0544a8\nSHA256: 0241d827f5f69cbc80fe730a62cb891368685a710251370ea0d01ddf73888ab6"
+}

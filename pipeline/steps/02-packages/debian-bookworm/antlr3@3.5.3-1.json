@@ -1,0 +1,8 @@
+{
+  "package_id": "antlr3@3.5.3-1",
+  "homepage": "http://www.antlr3.org",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b954ef5986edfc2131986b2339323c672417509e871eaf366e379c0625e0a97c",
+  "raw_entry": "Package: antlr3\nVersion: 3.5.3-1\nInstalled-Size: 1214\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: default-jre-headless | java7-runtime-headless, libantlr3-runtime-java (= 3.5.3-1), libstringtemplate4-java\nRecommends: libstringtemplate-java\nBreaks: jython (<< 2.5.3-7~)\nDescription: language tool for constructing recognizers, compilers etc\nHomepage: http://www.antlr3.org\nDescription-md5: 21a2d2105df695e242797a7829b2c9b5\nTag: devel::code-generator, devel::lang:java, implemented-in::java,\n interface::commandline, role::program, scope::application,\n scope::utility\nSection: devel\nPriority: optional\nFilename: pool/main/a/antlr3/antlr3_3.5.3-1_all.deb\nSize: 1150808\nMD5sum: fcbd6fc34de22b52094f7f4f4fe7f13a\nSHA256: b954ef5986edfc2131986b2339323c672417509e871eaf366e379c0625e0a97c"
+}

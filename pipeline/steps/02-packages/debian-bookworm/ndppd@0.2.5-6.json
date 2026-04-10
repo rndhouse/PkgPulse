@@ -1,0 +1,8 @@
+{
+  "package_id": "ndppd@0.2.5-6",
+  "homepage": "https://github.com/DanielAdolfsson/ndppd/",
+  "maintainer": "Jean-Michel Vourgère <nirgal@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e774871ed1cf3762080df5eeb06e59acedb11fff0ec5244dab3df9cafdf6ba20",
+  "raw_entry": "Package: ndppd\nVersion: 0.2.5-6\nInstalled-Size: 192\nMaintainer: Jean-Michel Vourgère <nirgal@debian.org>\nArchitecture: amd64\nDepends: lsb-base (>= 3.0-6), libc6 (>= 2.14), libgcc1 (>= 1:3.0), libstdc++6 (>= 5.2)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: daemon that proxies IPv6 NDP messages\nMulti-Arch: foreign\nHomepage: https://github.com/DanielAdolfsson/ndppd/\nDescription-md5: 6bedeb029480a6606aa31792a172ca31\nTag: implemented-in::c++, interface::daemon, network::routing,\n network::server, network::service, protocol::ipv6, role::program,\n scope::utility, use::proxying, use::routing\nSection: net\nPriority: optional\nFilename: pool/main/n/ndppd/ndppd_0.2.5-6_amd64.deb\nSize: 65112\nMD5sum: 5fac682b435e555f5fe27a8d67a47740\nSHA256: e774871ed1cf3762080df5eeb06e59acedb11fff0ec5244dab3df9cafdf6ba20"
+}

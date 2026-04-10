@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-meta-event@22.11.11-0+deb12u1",
+  "homepage": "https://www.dpdk.org",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4f4c6f49d802e5c11c2f20768324ec2c7af88cd83796ffb98ac0d990238ffc39",
+  "raw_entry": "Package: librte-meta-event\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 21\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: librte-event-cnxk23 (= 22.11.11-0+deb12u1), librte-event-dlb2-23 (= 22.11.11-0+deb12u1), librte-event-dpaa2-23 (= 22.11.11-0+deb12u1), librte-event-dpaa23 (= 22.11.11-0+deb12u1), librte-event-dsw23 (= 22.11.11-0+deb12u1), librte-event-octeontx23 (= 22.11.11-0+deb12u1), librte-event-opdl23 (= 22.11.11-0+deb12u1), librte-event-skeleton23 (= 22.11.11-0+deb12u1), librte-event-sw23 (= 22.11.11-0+deb12u1)\nDescription: Data Plane Development Kit (event libraries)\nMulti-Arch: same\nHomepage: https://www.dpdk.org\nDescription-md5: aeda28723b9b2eb93d42ec8661e0dfd9\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-meta-event_22.11.11-0+deb12u1_amd64.deb\nSize: 11684\nMD5sum: 828a92ac64b1bfcd75e643a47969bbc7\nSHA256: 4f4c6f49d802e5c11c2f20768324ec2c7af88cd83796ffb98ac0d990238ffc39"
+}

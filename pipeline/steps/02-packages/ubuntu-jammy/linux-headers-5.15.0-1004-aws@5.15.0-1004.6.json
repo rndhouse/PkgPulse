@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-headers-5.15.0-1004-aws@5.15.0-1004.6",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "69fb2c70c61b391a1146ce4419b73984b74e5d21d6a40c44b472a9c6ed191c8b",
+  "raw_entry": "Package: linux-headers-5.15.0-1004-aws\nArchitecture: amd64\nVersion: 5.15.0-1004.6\nPriority: optional\nSection: devel\nSource: linux-aws\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 23275\nProvides: linux-headers, linux-headers-3.0\nDepends: linux-aws-headers-5.15.0-1004, libc6 (>= 2.34), libelf1 (>= 0.142), libssl3 (>= 3.0.0~~alpha1), zlib1g (>= 1:1.2.3.3)\nFilename: pool/main/l/linux-aws/linux-headers-5.15.0-1004-aws_5.15.0-1004.6_amd64.deb\nSize: 2737498\nMD5sum: e1556994211a6f354ff0655830676e55\nSHA1: 7df6c9bb403f05807225b86c96c82bde14d1a0d7\nSHA256: 69fb2c70c61b391a1146ce4419b73984b74e5d21d6a40c44b472a9c6ed191c8b\nSHA512: 8dcdce598ef2ac4e3659086faf19754967bb0b6fe4f76df4e9a9f8a8b060028927c718a9a21e4ff0536363c97666419e9d3c28e62f1f0f22ff7af3412683a78c\nDescription: Linux kernel headers for version 5.15.0 on 64 bit x86 SMP\nDescription-md5: 0b905169e10615e6a8faad14c6fcc9fd"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libmirwayland-bin@2.12.1-1",
+  "homepage": "https://mir-server.io/",
+  "maintainer": "Debian Mir Team <team+mir@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "12d5b0b89ce98c957a2d4f220c94d3178a2599cdc5504979b56b62fe1756552d",
+  "raw_entry": "Package: libmirwayland-bin\nSource: mir\nVersion: 2.12.1-1\nInstalled-Size: 325\nMaintainer: Debian Mir Team <team+mir@tracker.debian.org>\nArchitecture: amd64\nReplaces: libmirwayland-dev (<< 1.4.0+dev20)\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libglibmm-2.4-1v5 (>= 2.66.5), libstdc++6 (>= 11), libxml++2.6-2v5 (>= 2.40.0)\nBreaks: libmirwayland-dev (<< 1.4.0+dev20)\nDescription: Mir Display Server - generator for Wayland protocol extension wrappers\nMulti-Arch: foreign\nHomepage: https://mir-server.io/\nDescription-md5: 98eeb1a9d226d3caea083dacae82a31a\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/m/mir/libmirwayland-bin_2.12.1-1_amd64.deb\nSize: 96952\nMD5sum: cd8cc532c019775e4b7114ce26d98876\nSHA256: 12d5b0b89ce98c957a2d4f220c94d3178a2599cdc5504979b56b62fe1756552d"
+}

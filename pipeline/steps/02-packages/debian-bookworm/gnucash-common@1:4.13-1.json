@@ -1,0 +1,8 @@
+{
+  "package_id": "gnucash-common@1:4.13-1",
+  "homepage": "http://www.gnucash.org/",
+  "maintainer": "Dmitry Smirnov <onlyjob@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8477b415856eb671125ee63ac6a4ee1d23efeca3de6e55e5a14c6ebb32642b31",
+  "raw_entry": "Package: gnucash-common\nSource: gnucash\nVersion: 1:4.13-1\nInstalled-Size: 42503\nMaintainer: Dmitry Smirnov <onlyjob@debian.org>\nArchitecture: all\nReplaces: gnucash (<< 2.4.0-1~)\nDepends: dconf-gsettings-backend | gsettings-backend, libjs-jquery\nRecommends: gnucash (>= 1:4.13-1)\nBreaks: gnucash (<< 2.4.0-1~)\nDescription: common files for the financial-accounting software Gnucash\nMulti-Arch: foreign\nHomepage: http://www.gnucash.org/\nDescription-md5: 8951a93a2ca048368bbf6f1eea45ac8c\nTag: role::app-data\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gnucash/gnucash-common_4.13-1_all.deb\nSize: 5194912\nMD5sum: 75b02b6734dd7dce9d38077e29f450af\nSHA256: 8477b415856eb671125ee63ac6a4ee1d23efeca3de6e55e5a14c6ebb32642b31"
+}

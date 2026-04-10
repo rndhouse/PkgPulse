@@ -1,0 +1,8 @@
+{
+  "package_id": "avahi-daemon@0.8-10+deb12u1",
+  "homepage": "https://avahi.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "18c387987bd56898ad5359815f087e44c70011905cbfa686c9d06630222e9e3e",
+  "raw_entry": "Package: avahi-daemon\nSource: avahi\nVersion: 0.8-10+deb12u1\nInstalled-Size: 267\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libavahi-common3 (= 0.8-10+deb12u1), libavahi-core7 (= 0.8-10+deb12u1), libc6 (>= 2.34), libcap2 (>= 1:2.10), libdaemon0 (>= 0.14), libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.0.1), adduser, default-dbus-system-bus | dbus-system-bus\nRecommends: libnss-mdns\nSuggests: avahi-autoipd\nDescription: Avahi mDNS/DNS-SD daemon\nMulti-Arch: foreign\nHomepage: https://avahi.org/\nDescription-md5: 13d651a25febc553220e03e75c6f4c7b\nTag: implemented-in::c, interface::daemon, network::configuration,\n network::scanner, network::server, protocol::dns, protocol::zeroconf,\n role::program, scope::utility, use::scanning\nSection: net\nPriority: optional\nFilename: pool/main/a/avahi/avahi-daemon_0.8-10+deb12u1_amd64.deb\nSize: 83012\nMD5sum: 2a3f9780de58c8f131f1aa16385ad2a8\nSHA256: 18c387987bd56898ad5359815f087e44c70011905cbfa686c9d06630222e9e3e"
+}

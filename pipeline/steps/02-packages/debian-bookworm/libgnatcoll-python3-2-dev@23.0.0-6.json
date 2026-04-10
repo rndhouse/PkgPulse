@@ -1,0 +1,8 @@
+{
+  "package_id": "libgnatcoll-python3-2-dev@23.0.0-6",
+  "homepage": "https://github.com/AdaCore/gnatcoll-bindings",
+  "maintainer": "Nicolas Boulenguez <nicolas@debian.org>",
+  "original_maintainer": null,
+  "sha256": "223becef7bb61fd5d2ab5972b12b2ef7945b9bbc5540bdc7d2c6201b2542aa21",
+  "raw_entry": "Package: libgnatcoll-python3-2-dev\nSource: libgnatcoll-bindings\nVersion: 23.0.0-6\nInstalled-Size: 1307\nMaintainer: Nicolas Boulenguez <nicolas@debian.org>\nArchitecture: amd64\nReplaces: libgnatcoll-python3-1-dev\nDepends: gnat (<< 13), gnat (>= 12), libgnatcoll-python3-1 (= 23.0.0-6), libgnatcoll21-dev, libgnatprj10-dev, libxmlada-dom12-dev, libxmlada-input12-dev, libxmlada-sax12-dev, libxmlada-schema12-dev, libxmlada-unicode12-dev, libpython3.11-dev\nBreaks: libgnatcoll-python3-1-dev\nDescription: Ada binding to the Python3 language (development)\nHomepage: https://github.com/AdaCore/gnatcoll-bindings\nDescription-md5: 15fad4fde65773c0b409e1e9a4ef7387\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libg/libgnatcoll-bindings/libgnatcoll-python3-2-dev_23.0.0-6_amd64.deb\nSize: 196340\nMD5sum: 057a36d638a9696ac347ab358c4ba8b3\nSHA256: 223becef7bb61fd5d2ab5972b12b2ef7945b9bbc5540bdc7d2c6201b2542aa21"
+}

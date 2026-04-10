@@ -1,0 +1,8 @@
+{
+  "package_id": "fuse3@3.10.5-1build1",
+  "homepage": "https://github.com/libfuse/libfuse/wiki",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "sha256": "c2156e32a8115f57c0a26905de434a53f689cf3685e252b64e8d6bc4a3da8811",
+  "raw_entry": "Package: fuse3\nArchitecture: amd64\nVersion: 3.10.5-1build1\nPriority: standard\nSection: utils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 90\nProvides: fuse (= 3.10.5-1build1)\nDepends: libc6 (>= 2.34), libfuse3-3 (= 3.10.5-1build1), adduser, mount (>= 2.19.1), sed (>= 4), lsb-base (>= 3.2-14)\nBreaks: fuse\nReplaces: fuse\nFilename: pool/main/f/fuse3/fuse3_3.10.5-1build1_amd64.deb\nSize: 24744\nMD5sum: dbbf842fa1b8ce3d9f6a74b7373d7458\nSHA1: 3ecf6d078b8493bb2ee7d0472d592ab1bb53bed3\nSHA256: c2156e32a8115f57c0a26905de434a53f689cf3685e252b64e8d6bc4a3da8811\nSHA512: e4c3e49ccb3b450466c0c1fe0e266558492123e233a17ab01b7e76f8ebc50b8168f2a3c1e5a1ffbe5df659637d37c6d49a3e360d7148c358c05bda893fd577c5\nHomepage: https://github.com/libfuse/libfuse/wiki\nDescription: Filesystem in Userspace (3.x version)\nTask: standard, server-minimal\nDescription-md5: 1dc2bd9cb9743525c3eff838f436b6a8"
+}

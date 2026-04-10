@@ -1,0 +1,8 @@
+{
+  "package_id": "icedax@9:1.1.11-3.4",
+  "homepage": null,
+  "maintainer": "Joerg Jaspert <joerg@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e18e770e4273aae5bc087b1972392f898ca258960b76c9f3cabbab9f74a92f96",
+  "raw_entry": "Package: icedax\nSource: cdrkit\nVersion: 9:1.1.11-3.4\nInstalled-Size: 466\nMaintainer: Joerg Jaspert <joerg@debian.org>\nArchitecture: amd64\nReplaces: cdda2wav\nProvides: cdda2wav\nDepends: libc6 (>= 2.33)\nSuggests: vorbis-tools, cdrkit-doc\nConflicts: cdda2wav\nDescription: Creates WAV files from audio CDs\nDescription-md5: 5b3c8322b48ac5df8ae8e665c366700a\nTag: hardware::storage:cd, interface::commandline, role::program,\n scope::utility, use::converting, works-with-format::iso9660,\n works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/c/cdrkit/icedax_1.1.11-3.4_amd64.deb\nSize: 248384\nMD5sum: 4220723714603a877ce49b884f642a01\nSHA256: e18e770e4273aae5bc087b1972392f898ca258960b76c9f3cabbab9f74a92f96"
+}

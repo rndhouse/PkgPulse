@@ -1,0 +1,8 @@
+{
+  "package_id": "kodi@2:20.1+dfsg-1",
+  "homepage": "https://kodi.tv/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "43f62832304c2bdac554ff6224c6b64628e91f9526b58b97ae1dbea2ce3d0588",
+  "raw_entry": "Package: kodi\nVersion: 2:20.1+dfsg-1\nInstalled-Size: 116\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nReplaces: xbmc (<< 2:13.2+dfsg1-5~)\nProvides: kodi-api-audiodecoder (= 4.0.0), kodi-api-audioencoder (= 3.0.0), kodi-api-audioengine (= 1.1.1), kodi-api-filesystem (= 1.1.8), kodi-api-game (= 3.0.0), kodi-api-general (= 1.0.5), kodi-api-gui (= 5.15.0), kodi-api-imagedecoder (= 3.0.1), kodi-api-inputstream (= 3.2.0), kodi-api-main (= 2.0.2), kodi-api-network (= 1.0.4), kodi-api-peripheral (= 2.0.0), kodi-api-pvr (= 8.2.0), kodi-api-screensaver (= 2.2.0), kodi-api-vfs (= 3.0.1), kodi-api-videocodec (= 2.0.3), kodi-api-visualization (= 4.0.0)\nDepends: kodi-bin (>= 2:20.1+dfsg-1), kodi-bin (<< 2:20.1+dfsg-1.1~), kodi-data (>= 2:20.1+dfsg-1)\nRecommends: kodi-repository-kodi | kodi-repository, kodi-visualization-spectrum\nBreaks: xbmc (<< 2:13.2+dfsg1-5~)\nDescription: Open Source Home Theatre (executable binaries)\nHomepage: https://kodi.tv/\nDescription-md5: 8cbb7a58aa8f70442021b6474bb4487a\nSection: video\nPriority: optional\nFilename: pool/main/k/kodi/kodi_20.1+dfsg-1_amd64.deb\nSize: 29744\nMD5sum: b784cc1b5e5f0c8bcb62755ba519d8ef\nSHA256: 43f62832304c2bdac554ff6224c6b64628e91f9526b58b97ae1dbea2ce3d0588"
+}

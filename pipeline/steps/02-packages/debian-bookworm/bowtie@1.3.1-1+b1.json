@@ -1,0 +1,8 @@
+{
+  "package_id": "bowtie@1.3.1-1+b1",
+  "homepage": "http://bowtie-bio.sourceforge.net/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "60af4d7d588c2371da6435955924a1d53d9cf1968afea98490b0622a809ab53d",
+  "raw_entry": "Package: bowtie\nSource: bowtie (1.3.1-1)\nVersion: 1.3.1-1+b1\nInstalled-Size: 6789\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11), zlib1g (>= 1:1.2.6), python3\nSuggests: bowtie-examples\nDescription: Ultrafast memory-efficient short read aligner\nMulti-Arch: foreign\nHomepage: http://bowtie-bio.sourceforge.net/\nDescription-md5: 0321cd443ac01259f647358becd22626\nTag: field::biology, field::biology:bioinformatics, implemented-in::c++,\n interface::commandline, role::program, science::calculation,\n scope::utility, use::analysing, use::comparing,\n works-with::biological-sequence\nSection: science\nPriority: optional\nFilename: pool/main/b/bowtie/bowtie_1.3.1-1+b1_amd64.deb\nSize: 1626692\nMD5sum: 279a74f977afb345c6170a243784d94d\nSHA256: 60af4d7d588c2371da6435955924a1d53d9cf1968afea98490b0622a809ab53d"
+}

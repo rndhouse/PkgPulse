@@ -1,0 +1,8 @@
+{
+  "package_id": "lxde@11",
+  "homepage": "http://www.lxde.org/",
+  "maintainer": "Debian LXDE Maintainers <pkg-lxde-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6ce2e2aa21b6901e706ce9e65a9d39d68186dcc4808597a049a98c6b09b53294",
+  "raw_entry": "Package: lxde\nSource: lxde-metapackages\nVersion: 11\nInstalled-Size: 10\nMaintainer: Debian LXDE Maintainers <pkg-lxde-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: galculator | gnome-calculator, gpicview, mousepad | leafpad, lxappearance, lxappearance-obconf, lxde-core, lxde-icon-theme, lxhotkey-gtk, lxinput, lxrandr, lxsession-edit, lxterminal, xarchiver\nRecommends: connman-gtk | network-manager-gnome | wicd, deluge | transmission-gtk, evince | pdf-viewer, gnome-disk-utility, smplayer | vlc | mplayer-gui, gnome-colors, gnome-system-tools, gucharmap, firefox-esr | firefox | www-browser, lightdm | x-display-manager, lxmusic | audacious, lxpolkit, menu-xdg, parcellite | clipit | copyq, numlockx, usermode, xserver-xorg\nSuggests: gimp, libreoffice, lxlauncher, lxtask, package-update-indicator, pidgin, xfce4-power-manager\nDescription: metapackage for LXDE\nHomepage: http://www.lxde.org/\nDescription-md5: 8aedef70e6e5380e7397504f45387693\nTag: interface::graphical, interface::x11, role::metapackage, role::program,\n scope::suite, suite::TODO, uitoolkit::gtk\nSection: metapackages\nPriority: optional\nFilename: pool/main/l/lxde-metapackages/lxde_11_all.deb\nSize: 4740\nMD5sum: 9fbb2d6d37aa7e455fa7cdffc56ab2dd\nSHA256: 6ce2e2aa21b6901e706ce9e65a9d39d68186dcc4808597a049a98c6b09b53294"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "xserver-xorg-video-glide@1.2.2-1+b8",
+  "homepage": null,
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5d038ed0cf43d78bf6f732040178adee313d1070680fa2bdf09b0acf241fac06",
+  "raw_entry": "Package: xserver-xorg-video-glide\nSource: xserver-xorg-video-glide (1.2.2-1)\nVersion: 1.2.2-1+b8\nInstalled-Size: 55\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nProvides: xorg-driver-video\nDepends: libc6 (>= 2.2.5), libglide3, xorg-video-abi-25, xserver-xorg-core (>= 2:21.1.1)\nRecommends: device3dfx-source\nDescription: X.Org X server -- Glide display driver\nDescription-md5: 49972ac502e69ea4b2f34bbcf06b8e78\nTag: hardware::video, implemented-in::c, role::shared-lib, use::driver,\n x11::library\nSection: x11\nPriority: optional\nFilename: pool/main/x/xserver-xorg-video-glide/xserver-xorg-video-glide_1.2.2-1+b8_amd64.deb\nSize: 19860\nMD5sum: 1dc4ceae3bb73f03a69fa13e38952dff\nSHA256: 5d038ed0cf43d78bf6f732040178adee313d1070680fa2bdf09b0acf241fac06"
+}

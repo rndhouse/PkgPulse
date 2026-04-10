@@ -1,0 +1,8 @@
+{
+  "package_id": "libequihash0@1.0.6-2",
+  "homepage": "https://github.com/stef/equihash/",
+  "maintainer": "Joost van Baal-Ilić <joostvb@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b3b93f64b0680fd0f89d6624a53569241e60609ed43399a2b1e839cb88782535",
+  "raw_entry": "Package: libequihash0\nSource: libequihash\nVersion: 1.0.6-2\nInstalled-Size: 61\nMaintainer: Joost van Baal-Ilić <joostvb@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)\nPre-Depends: build-essential, libsodium23 (>= 1.0.18)\nDescription: memory-hard Proof-of-Work with fast verification - C library\nMulti-Arch: same\nHomepage: https://github.com/stef/equihash/\nDescription-md5: dcdef41b8b4a46f74c7613a973e1cc40\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libe/libequihash/libequihash0_1.0.6-2_amd64.deb\nSize: 20328\nMD5sum: a117836c6d943d9da8ae287ac8702414\nSHA256: b3b93f64b0680fd0f89d6624a53569241e60609ed43399a2b1e839cb88782535"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libpython3-dev@3.11.2-1+b1",
+  "homepage": "https://www.python.org/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ded769fd142b6a49f7f2eb9b27056a1340a96d99f7d96e5a0f449585d22c9602",
+  "raw_entry": "Package: libpython3-dev\nSource: python3-defaults (3.11.2-1)\nVersion: 3.11.2-1+b1\nInstalled-Size: 37\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: libpython3.8-dev (<< 3.8.0-2), python3-dev (<< 3.8.0-1)\nDepends: libpython3.11-dev (>= 3.11.2-1~)\nBreaks: libpython3.8-dev (<< 3.8.0-2), python3-dev (<< 3.8.0-1)\nDescription: header files and a static library for Python (default)\nMulti-Arch: same\nHomepage: https://www.python.org/\nDescription-md5: 04db601abc7d2215dadcb1e181ac6256\nSection: python\nPriority: optional\nFilename: pool/main/p/python3-defaults/libpython3-dev_3.11.2-1+b1_amd64.deb\nSize: 9572\nMD5sum: bfbf2a8e56b24651ca59d6c5a66a0c8e\nSHA256: ded769fd142b6a49f7f2eb9b27056a1340a96d99f7d96e5a0f449585d22c9602"
+}

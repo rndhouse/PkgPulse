@@ -1,0 +1,8 @@
+{
+  "package_id": "libpq-dev@14.2-1ubuntu1",
+  "homepage": "http://www.postgresql.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "sha256": "d8b8653388e676a3ae2fcf565c2b1a42a01a1104062317f641e8d24f0eaff9c3",
+  "raw_entry": "Package: libpq-dev\nArchitecture: amd64\nVersion: 14.2-1ubuntu1\nPriority: optional\nSection: libdevel\nSource: postgresql-14\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 562\nDepends: libpq5 (= 14.2-1ubuntu1), libssl-dev\nSuggests: postgresql-doc-14\nFilename: pool/main/p/postgresql-14/libpq-dev_14.2-1ubuntu1_amd64.deb\nSize: 146036\nMD5sum: dca13ff5ee520b71b89512f286426bbe\nSHA1: d4cc2de168a0fe66e1df3fc70db2e840c66be52e\nSHA256: d8b8653388e676a3ae2fcf565c2b1a42a01a1104062317f641e8d24f0eaff9c3\nSHA512: b2c6c84341da3db157e058eef9d2056eefcd5c76d8a02f188d73db997b9baa50974943ed535541932f448c53f3735a43fbadc50949d5851fb15fea4bef6095f0\nHomepage: http://www.postgresql.org/\nDescription: header files for libpq5 (PostgreSQL library)\nDescription-md5: 7f4362b106aae6b219ccc880faa1f04c"
+}

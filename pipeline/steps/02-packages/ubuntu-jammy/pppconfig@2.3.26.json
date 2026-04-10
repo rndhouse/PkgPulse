@@ -1,0 +1,8 @@
+{
+  "package_id": "pppconfig@2.3.26",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "sha256": "6d80606df865ac0103f9cfc1a0e7de115a2b05ad809b275868b3d5af5e2494c5",
+  "raw_entry": "Package: pppconfig\nArchitecture: all\nVersion: 2.3.26\nPriority: optional\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian QA Group <packages@qa.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 236\nDepends: ppp (>= 2.3.7), whiptail | dialog\nSuggests: resolvconf\nConflicts: nscd (<< 2.3.2.ds1-14)\nReplaces: manpages-fr (<< 2.39.1-5)\nFilename: pool/main/p/pppconfig/pppconfig_2.3.26_all.deb\nSize: 34888\nMD5sum: 21050586904e546bbcee8f40b29ed6f0\nSHA1: 7e0dd7a28e3a5fa0779955b4bc084f2939f73c4c\nSHA256: 6d80606df865ac0103f9cfc1a0e7de115a2b05ad809b275868b3d5af5e2494c5\nSHA512: 560373c42cf53d5d76c1ca05ee1a05213c0d64ccd9c01077ad39d35df236fa3324c8e17cabaddd9c5786a932d3ffee707b07aa106f2783363a4b6f28428376bb\nDescription: Text menu based utility for configuring ppp\nTask: ubuntukylin-desktop\nDescription-md5: 5102905d41dde2de48ce3721c1a3a0e6"
+}

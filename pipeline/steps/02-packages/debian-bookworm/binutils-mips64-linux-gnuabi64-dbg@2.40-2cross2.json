@@ -1,0 +1,8 @@
+{
+  "package_id": "binutils-mips64-linux-gnuabi64-dbg@2.40-2cross2",
+  "homepage": "https://www.gnu.org/software/binutils/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7232fa4b35bc3bf00d6d369ece94c29ac3ba581b163eb7e332e1382671e3980d",
+  "raw_entry": "Package: binutils-mips64-linux-gnuabi64-dbg\nSource: binutils-mipsen (10+c2)\nVersion: 2.40-2cross2\nInstalled-Size: 52332\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nDepends: binutils-mips64-linux-gnuabi64 (>= 2.40-2)\nDescription: GNU binary utilities, for mips64-linux-gnuabi64 target (debug symbols)\nMulti-Arch: foreign\nHomepage: https://www.gnu.org/software/binutils/\nDescription-md5: 09fc5162225012f61f035266c1379c27\nTag: role::debug-symbols\nSection: debug\nPriority: optional\nFilename: pool/main/b/binutils-mipsen/binutils-mips64-linux-gnuabi64-dbg_2.40-2cross2_amd64.deb\nSize: 50178804\nMD5sum: 13d8a53cc9aef13fff379a8e70684737\nSHA256: 7232fa4b35bc3bf00d6d369ece94c29ac3ba581b163eb7e332e1382671e3980d"
+}

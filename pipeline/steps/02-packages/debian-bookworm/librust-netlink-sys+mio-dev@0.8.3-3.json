@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-netlink-sys+mio-dev@0.8.3-3",
+  "homepage": "https://github.com/little-dude/netlink",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "ab1c2a55f77276ced5b7b063b7027a64b7a6d394486b681ee327dddab0822c18",
+  "raw_entry": "Package: librust-netlink-sys+mio-dev\nSource: rust-netlink-sys\nVersion: 0.8.3-3\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-netlink-sys+mio-socket-dev (= 0.8.3-3), librust-netlink-sys-0+mio-dev (= 0.8.3-3), librust-netlink-sys-0+mio-socket-dev (= 0.8.3-3), librust-netlink-sys-0.8+mio-dev (= 0.8.3-3), librust-netlink-sys-0.8+mio-socket-dev (= 0.8.3-3), librust-netlink-sys-0.8.3+mio-dev (= 0.8.3-3), librust-netlink-sys-0.8.3+mio-socket-dev (= 0.8.3-3)\nDepends: librust-netlink-sys-dev (= 0.8.3-3), librust-mio-0.8+default-dev, librust-mio-0.8+os-ext-dev, librust-mio-0.8+os-poll-dev\nDescription: Netlink sockets, with optional integration with tokio - feature \"mio\" and 1 more\nMulti-Arch: same\nHomepage: https://github.com/little-dude/netlink\nDescription-md5: bff782ec874d032567efcab627c42f36\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-netlink-sys/librust-netlink-sys+mio-dev_0.8.3-3_amd64.deb\nSize: 1284\nMD5sum: 9633e302cf1571cadfb46393abdfcd0f\nSHA256: ab1c2a55f77276ced5b7b063b7027a64b7a6d394486b681ee327dddab0822c18"
+}

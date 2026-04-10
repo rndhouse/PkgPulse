@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-smithay-clipboard-dev@0.6.6-2",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "950c2ff6ae26bbd29cd7bbb3dcde83a0849439fbf1fc1ff439e65085d514853b",
+  "raw_entry": "Package: librust-smithay-clipboard-dev\nSource: rust-smithay-clipboard\nVersion: 0.6.6-2\nInstalled-Size: 73\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-smithay-clipboard-0-dev (= 0.6.6-2), librust-smithay-clipboard-0.6-dev (= 0.6.6-2), librust-smithay-clipboard-0.6.6-dev (= 0.6.6-2)\nDepends: librust-smithay-client-toolkit-0.16-dev, librust-wayland-client-0.29+default-dev, librust-wayland-client-0.29+use-system-lib-dev\nRecommends: librust-smithay-clipboard+dlopen-dev (= 0.6.6-2)\nDescription: Provides access to the wayland clipboard for client applications - Rust source code\nMulti-Arch: same\nDescription-md5: 106c49c7bb91bc860c5b4f0197ceaa66\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-smithay-clipboard/librust-smithay-clipboard-dev_0.6.6-2_amd64.deb\nSize: 16480\nMD5sum: 698b704b037135314301787aed7593af\nSHA256: 950c2ff6ae26bbd29cd7bbb3dcde83a0849439fbf1fc1ff439e65085d514853b"
+}

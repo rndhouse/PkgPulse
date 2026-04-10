@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-regex+default-dev@1.7.1-1",
+  "homepage": "https://github.com/rust-lang/regex",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "3ed9d698bac6d820d86db980a6c67d8aa5a9a37d3cebbcbe291824a0be6b9b04",
+  "raw_entry": "Package: librust-regex+default-dev\nSource: rust-regex\nVersion: 1.7.1-1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-regex-1+default-dev (= 1.7.1-1), librust-regex-1.7+default-dev (= 1.7.1-1), librust-regex-1.7.1+default-dev (= 1.7.1-1)\nDepends: librust-regex-dev (= 1.7.1-1), librust-regex+std-dev (= 1.7.1-1), librust-regex+perf-dev (= 1.7.1-1), librust-regex+unicode-dev (= 1.7.1-1), librust-regex-syntax-0.6+default-dev (>= 0.6.27-~~)\nDescription: Regular expressions for Rust - feature \"default\"\nMulti-Arch: same\nHomepage: https://github.com/rust-lang/regex\nDescription-md5: 981a418a96508b57341f9be3c20f1d84\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-regex/librust-regex+default-dev_1.7.1-1_amd64.deb\nSize: 1288\nMD5sum: 270e5b2d74ca82c30b5427e0dd5f4e8e\nSHA256: 3ed9d698bac6d820d86db980a6c67d8aa5a9a37d3cebbcbe291824a0be6b9b04"
+}

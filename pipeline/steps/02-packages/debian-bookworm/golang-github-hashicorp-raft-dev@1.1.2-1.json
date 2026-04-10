@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-github-hashicorp-raft-dev@1.1.2-1",
+  "homepage": "https://github.com/hashicorp/raft",
+  "maintainer": "Debian Go Packaging Team <pkg-go-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f34877bf2e6d361137752e477ed94bb92556fd43a6ed29fa6135cc010f7d1954",
+  "raw_entry": "Package: golang-github-hashicorp-raft-dev\nSource: golang-github-hashicorp-raft\nVersion: 1.1.2-1\nInstalled-Size: 448\nMaintainer: Debian Go Packaging Team <pkg-go-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: golang-github-armon-go-metrics-dev, golang-github-hashicorp-go-hclog-dev (>= 0.9.2~), golang-github-hashicorp-go-msgpack-dev (>= 0.5.5~)\nDescription: implementation of the Raft consensus protocol\nHomepage: https://github.com/hashicorp/raft\nDescription-md5: 20feac8931069c0bd0968ff9b987b417\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-github-hashicorp-raft/golang-github-hashicorp-raft-dev_1.1.2-1_all.deb\nSize: 90896\nMD5sum: 9217d71a882e9745b40d8acfe32cc432\nSHA256: f34877bf2e6d361137752e477ed94bb92556fd43a6ed29fa6135cc010f7d1954"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-headers-5.15.0-1003-gcp@5.15.0-1003.6",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "248f0d53c60a88def11e81d12ad3722ee9f48539ae109d1a6195ef0bcec5bf40",
+  "raw_entry": "Package: linux-headers-5.15.0-1003-gcp\nArchitecture: amd64\nVersion: 5.15.0-1003.6\nPriority: optional\nSection: devel\nSource: linux-gcp\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 23778\nProvides: linux-headers, linux-headers-3.0\nDepends: linux-gcp-headers-5.15.0-1003, libc6 (>= 2.34), libelf1 (>= 0.142), libssl3 (>= 3.0.0~~alpha1), zlib1g (>= 1:1.2.3.3)\nFilename: pool/main/l/linux-gcp/linux-headers-5.15.0-1003-gcp_5.15.0-1003.6_amd64.deb\nSize: 2913398\nMD5sum: e2bf28d31a6da31ea238751ff3f5993a\nSHA1: eb2ecdbce44511ef7c6523f8b190fc30a2decb78\nSHA256: 248f0d53c60a88def11e81d12ad3722ee9f48539ae109d1a6195ef0bcec5bf40\nSHA512: 36f28c9b00746191ab6cf1e57bbe70fcc63c3bde7e8284616e483fa8a2587398d54f6417de8ca7a6f7419d7e0e77504f513cdf0adc1a95264c936d76975fadda\nDescription: Linux kernel headers for version 5.15.0 on 64 bit x86 SMP\nDescription-md5: 75ff0bae9e37a949cbe7dc1bce2f8b1a"
+}

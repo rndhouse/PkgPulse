@@ -1,0 +1,8 @@
+{
+  "package_id": "sawfish@1:1.11.90-1.2",
+  "homepage": "http://sawfish.tuxfamily.org/",
+  "maintainer": "Jose M Calhariz <jose@calhariz.com>",
+  "original_maintainer": null,
+  "sha256": "73b2b3c995800d4d22ba06cdc5dc7143cf17c2aee830d5abc1f21ed9b8fd9cc4",
+  "raw_entry": "Package: sawfish\nVersion: 1:1.11.90-1.2\nInstalled-Size: 1392\nMaintainer: Jose M Calhariz <jose@calhariz.com>\nArchitecture: amd64\nReplaces: sawfish-lisp-source (<= 0.38-6), sawfish2\nProvides: x-window-manager\nDepends: gnome-terminal | x-terminal-emulator, rep, rep-gtk (>= 0.90.7), sawfish-data (= 1:1.11.90-1.2), libc6 (>= 2.14), libgdk-pixbuf-2.0-0 (>= 2.22.0), libgdk-pixbuf-xlib-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.12.0), libgtk2.0-0 (>= 2.8.0), libice6 (>= 1:1.0.0), libpango-1.0-0 (>= 1.14.0), libpangoxft-1.0-0 (>= 1.14.0), librep16 (>= 0.92.5), libsm6, libx11-6, libxext6, libxft2 (>> 2.1.1), libxinerama1, libxrandr2, libxtst6\nSuggests: gnome-control-center, menu, yelp\nConflicts: sawfish-themer, sawfish2\nDescription: window manager for X11\nHomepage: http://sawfish.tuxfamily.org/\nDescription-md5: 32cd47050afab90d0dc3e5d0bc506fde\nTag: implemented-in::lisp, interface::graphical, interface::x11,\n role::program, scope::application, uitoolkit::gtk, x11::window-manager\nSection: x11\nPriority: optional\nFilename: pool/main/s/sawfish/sawfish_1.11.90-1.2_amd64.deb\nSize: 483412\nMD5sum: a733aebba3c75ff93166f7095cfaa7a0\nSHA256: 73b2b3c995800d4d22ba06cdc5dc7143cf17c2aee830d5abc1f21ed9b8fd9cc4"
+}

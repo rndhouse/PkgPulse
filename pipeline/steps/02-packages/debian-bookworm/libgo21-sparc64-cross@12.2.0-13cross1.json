@@ -1,0 +1,8 @@
+{
+  "package_id": "libgo21-sparc64-cross@12.2.0-13cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "216563ecd6ae23ae66fa2bf790a0a0e602e74846c9de2ccd939f47050679b691",
+  "raw_entry": "Package: libgo21-sparc64-cross\nSource: gcc-12-cross-ports (12)\nVersion: 12.2.0-13cross1\nInstalled-Size: 56396\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nDepends: gcc-12-cross-base-ports (= 12.2.0-13cross1), libc6-sparc64-cross (>= 2.36), libgcc-s1-sparc64-cross (>= 4.2)\nDescription: Runtime library for GNU Go applications\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-13)\nDescription-md5: 9dac71a6885be90d89c8d4e0ae4b9f2c\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-ports/libgo21-sparc64-cross_12.2.0-13cross1_all.deb\nSize: 11449564\nMD5sum: d86c055f3561ecbf1454f4647c20a635\nSHA256: 216563ecd6ae23ae66fa2bf790a0a0e602e74846c9de2ccd939f47050679b691"
+}

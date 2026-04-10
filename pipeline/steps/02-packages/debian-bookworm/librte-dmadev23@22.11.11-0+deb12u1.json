@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-dmadev23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/api/rte__dmadev_8h.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e28bbff60e82b465d59bab505e8c9f8f894f5beabdee4d1108dafc5237da33fb",
+  "raw_entry": "Package: librte-dmadev23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 56\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.22), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-telemetry23 (>= 22.11)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-dmadev runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/api/rte__dmadev_8h.html\nDescription-md5: e20a87e0e10c45843655c4abaaaefd67\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-dmadev23_22.11.11-0+deb12u1_amd64.deb\nSize: 20044\nMD5sum: 934b058d699f1239b105882eec4db3be\nSHA256: e28bbff60e82b465d59bab505e8c9f8f894f5beabdee4d1108dafc5237da33fb"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "x2gothinclient-usbmount@1.5.0.1-10",
+  "homepage": "https://code.x2go.org/releases/source/x2gothinclient",
+  "maintainer": "Debian Remote Maintainers <debian-remote@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ca1efb997e0d0ef6609be4d29913280bd3e46e180ca2c5b76dd3b697fdb41bfd",
+  "raw_entry": "Package: x2gothinclient-usbmount\nSource: x2gothinclient\nVersion: 1.5.0.1-10\nInstalled-Size: 49\nMaintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>\nArchitecture: all\nReplaces: x2gousbmount (<< 1.5.0.0)\nDepends: udev, cryptsetup, libfile-path-expand-perl\nBreaks: x2gousbmount (<< 1.5.0.0)\nDescription: clientside usb mass-storage device mounting\nHomepage: https://code.x2go.org/releases/source/x2gothinclient\nDescription-md5: dc28c9418afe3d1adfe2387498f5b308\nSection: admin\nPriority: optional\nFilename: pool/main/x/x2gothinclient/x2gothinclient-usbmount_1.5.0.1-10_all.deb\nSize: 20380\nMD5sum: 41d186ffcea94590be8f85f2ed7fe42c\nSHA256: ca1efb997e0d0ef6609be4d29913280bd3e46e180ca2c5b76dd3b697fdb41bfd"
+}

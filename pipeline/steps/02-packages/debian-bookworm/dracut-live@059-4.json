@@ -1,0 +1,8 @@
+{
+  "package_id": "dracut-live@059-4",
+  "homepage": "https://github.com/dracutdevs/dracut/wiki/",
+  "maintainer": "Thomas Lange <lange@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f9f1d06babe2ef2ccdf313fee118a6e059141daeb5efa0167b676fe5f42a34c7",
+  "raw_entry": "Package: dracut-live\nSource: dracut\nVersion: 059-4\nInstalled-Size: 72\nMaintainer: Thomas Lange <lange@debian.org>\nArchitecture: all\nReplaces: dracut-core (<< 050-1), dracut-network (<< 050-1)\nDepends: dracut-core, dmsetup\nRecommends: dracut-network\nBreaks: dracut-core (<< 050-1), dracut-network (<< 050-1)\nDescription: dracut is an event driven initramfs infrastructure (live image modules)\nHomepage: https://github.com/dracutdevs/dracut/wiki/\nDescription-md5: 82eda9955b37992c0f2f77558a84b7d8\nSection: utils\nPriority: optional\nFilename: pool/main/d/dracut/dracut-live_059-4_all.deb\nSize: 16096\nMD5sum: 37b7f6543457f17af7eabf6404c60303\nSHA256: f9f1d06babe2ef2ccdf313fee118a6e059141daeb5efa0167b676fe5f42a34c7"
+}

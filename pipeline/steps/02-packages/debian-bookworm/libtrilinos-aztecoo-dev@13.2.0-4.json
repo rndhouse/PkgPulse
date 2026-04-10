@@ -1,0 +1,8 @@
+{
+  "package_id": "libtrilinos-aztecoo-dev@13.2.0-4",
+  "homepage": "https://trilinos.github.io/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5eab62d3201e8bed37924382283c2cbb163c90bf5f56576ecbbdde537a7ba6bc",
+  "raw_entry": "Package: libtrilinos-aztecoo-dev\nSource: trilinos\nVersion: 13.2.0-4\nInstalled-Size: 303\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: liblapack-dev, libtrilinos-aztecoo-13.2 (= 13.2.0-4), trilinos-dev\nSuggests: trilinos-doc\nDescription: object-oriented interface to the Aztec solver - development files\nMulti-Arch: same\nHomepage: https://trilinos.github.io/\nDescription-md5: 24607c09d41bc5654fc7f044deac8dbb\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/t/trilinos/libtrilinos-aztecoo-dev_13.2.0-4_amd64.deb\nSize: 50640\nMD5sum: 5ef444a8519020d1c30d3c4796ebc5ce\nSHA256: 5eab62d3201e8bed37924382283c2cbb163c90bf5f56576ecbbdde537a7ba6bc"
+}

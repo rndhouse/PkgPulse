@@ -1,0 +1,8 @@
+{
+  "package_id": "libglu1-mesa-dev@9.0.2-1.1",
+  "homepage": null,
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c58945175e46cf0465e8fd72e573f5728e2f42ca1ab5a275b34718c9c6ebf65e",
+  "raw_entry": "Package: libglu1-mesa-dev\nSource: libglu\nVersion: 9.0.2-1.1\nInstalled-Size: 958\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nReplaces: libglu-dev\nProvides: libglu-dev, xlibmesa-glu-dev\nDepends: libglu1-mesa (= 9.0.2-1.1), libgl-dev, libopengl-dev\nConflicts: mesa-glide2-dev (<< 5.0.0-1), mesag-dev (<< 5.0.0-1), mesag3+ggi-dev (<< 5.0.0-1), xlibmesa-dev\nDescription: Mesa OpenGL utility library -- development files\nMulti-Arch: same\nDescription-md5: d97a0f3667fdda94fa2fd42dea41e5c0\nTag: devel::library, implemented-in::c, interface::3d, interface::graphical,\n interface::x11, role::devel-lib, role::program, uitoolkit::xlib,\n x11::application, x11::library\nSection: libdevel\nPriority: optional\nFilename: pool/main/libg/libglu/libglu1-mesa-dev_9.0.2-1.1_amd64.deb\nSize: 215992\nMD5sum: 29f436c14f4b160f05f98da32e03d0b2\nSHA256: c58945175e46cf0465e8fd72e573f5728e2f42ca1ab5a275b34718c9c6ebf65e"
+}

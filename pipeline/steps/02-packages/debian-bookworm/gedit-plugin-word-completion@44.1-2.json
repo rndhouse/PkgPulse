@@ -1,0 +1,8 @@
+{
+  "package_id": "gedit-plugin-word-completion@44.1-2",
+  "homepage": "https://wiki.gnome.org/Apps/Gedit#Plugins",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "034e35258f6a15b839482c502457ed9914455f5f4ac83a36812b3dc627f89085",
+  "raw_entry": "Package: gedit-plugin-word-completion\nSource: gedit-plugins\nVersion: 44.1-2\nInstalled-Size: 212\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: gedit-plugins (<< 3.22.0-2~)\nDepends: gedit (>= 44.2), libc6 (>= 2.4), libglib2.0-0 (>= 2.37.3), libgtk-3-0 (>= 3.9.0), libgtksourceview-4-0 (>= 2.91.4), libpeas-1.0-0 (>= 1.14.1), dconf-gsettings-backend | gsettings-backend, gedit (<< 45~), gedit-plugins-common (>= 44.1-2)\nEnhances: gedit\nBreaks: gedit-plugins (<< 3.22.0-2~)\nDescription: Word Completion plugin for gedit\nHomepage: https://wiki.gnome.org/Apps/Gedit#Plugins\nDescription-md5: c2bcd7fa51d6e259a020a55858b690bb\nTag: uitoolkit::gtk\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gedit-plugins/gedit-plugin-word-completion_44.1-2_amd64.deb\nSize: 24508\nMD5sum: 6d6fa3748b1df4c42beb4e1ca794180c\nSHA256: 034e35258f6a15b839482c502457ed9914455f5f4ac83a36812b3dc627f89085"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "liblldb-16@1:16.0.6-15~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b060ce59747581e6d783afab8f8b8c1ce274aba699651749d774200bd3fe6f0c",
+  "raw_entry": "Package: liblldb-16\nSource: llvm-toolchain-16\nVersion: 1:16.0.6-15~deb12u1\nInstalled-Size: 15906\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libclang-cpp16 (>= 1:16.0.6), libedit2 (>= 3.1-20140620-0), libgcc-s1 (>= 3.0), libllvm16 (= 1:16.0.6-15~deb12u1), libncurses6 (>= 6), libpython3.11 (>= 3.11.0), libstdc++6 (>= 12), libtinfo6 (>= 6), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)\nDescription: Next generation, high-performance debugger, library\nHomepage: https://www.llvm.org/\nDescription-md5: 88542bb8337de28344a74df10ce94f4e\nSection: libs\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-16/liblldb-16_16.0.6-15~deb12u1_amd64.deb\nSize: 3777416\nMD5sum: 67249ab0270c81f8c88a697cc73bc294\nSHA256: b060ce59747581e6d783afab8f8b8c1ce274aba699651749d774200bd3fe6f0c"
+}

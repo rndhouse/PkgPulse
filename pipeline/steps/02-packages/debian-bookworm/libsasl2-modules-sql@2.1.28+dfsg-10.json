@@ -1,0 +1,8 @@
+{
+  "package_id": "libsasl2-modules-sql@2.1.28+dfsg-10",
+  "homepage": "https://www.cyrusimap.org/sasl/",
+  "maintainer": "Debian Cyrus Team <team+cyrus@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d21c941d70ca37412e47c42bfe43103a75976a25762ed0603fa27bc139486132",
+  "raw_entry": "Package: libsasl2-modules-sql\nSource: cyrus-sasl2\nVersion: 2.1.28+dfsg-10\nInstalled-Size: 81\nMaintainer: Debian Cyrus Team <team+cyrus@tracker.debian.org>\nArchitecture: amd64\nDepends: libsasl2-modules (= 2.1.28+dfsg-10), libc6 (>= 2.14), libmariadb3 (>= 3.0.0), libpq5, libsqlite3-0 (>= 3.5.9)\nDescription: Cyrus SASL - pluggable authentication modules (SQL)\nMulti-Arch: same\nHomepage: https://www.cyrusimap.org/sasl/\nDescription-md5: 1d3931918dd7a4d68b405fdd4c3c75e0\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/cyrus-sasl2/libsasl2-modules-sql_2.1.28+dfsg-10_amd64.deb\nSize: 22020\nMD5sum: 8c05d3eb85281be67631509bee5406bd\nSHA256: d21c941d70ca37412e47c42bfe43103a75976a25762ed0603fa27bc139486132"
+}

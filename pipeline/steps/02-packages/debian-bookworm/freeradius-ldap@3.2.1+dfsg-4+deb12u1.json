@@ -1,0 +1,8 @@
+{
+  "package_id": "freeradius-ldap@3.2.1+dfsg-4+deb12u1",
+  "homepage": "http://www.freeradius.org/",
+  "maintainer": "Debian FreeRADIUS Packaging Team <pkg-freeradius-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8f835da6728443de3d91146f0a6880f0ebb343ce8a18df8cb26d79ec132f298c",
+  "raw_entry": "Package: freeradius-ldap\nSource: freeradius\nVersion: 3.2.1+dfsg-4+deb12u1\nInstalled-Size: 124\nMaintainer: Debian FreeRADIUS Packaging Team <pkg-freeradius-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: freeradius (= 3.2.1+dfsg-4+deb12u1), libc6 (>= 2.14), libldap-2.5-0 (>= 2.5.4)\nDescription: LDAP module for FreeRADIUS server\nHomepage: http://www.freeradius.org/\nDescription-md5: cc9ad4f60cb78e6b940d44e4c3b57d1d\nTag: implemented-in::c, protocol::ldap, protocol::radius, role::plugin,\n security::authentication, works-with::db\nSection: net\nPriority: optional\nFilename: pool/main/f/freeradius/freeradius-ldap_3.2.1+dfsg-4+deb12u1_amd64.deb\nSize: 39468\nMD5sum: 04dd616a4ce80bfc1b801283da6357d0\nSHA256: 8f835da6728443de3d91146f0a6880f0ebb343ce8a18df8cb26d79ec132f298c"
+}

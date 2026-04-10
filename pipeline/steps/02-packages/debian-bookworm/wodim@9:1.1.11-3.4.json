@@ -1,0 +1,8 @@
+{
+  "package_id": "wodim@9:1.1.11-3.4",
+  "homepage": null,
+  "maintainer": "Joerg Jaspert <joerg@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d60a836ed328372d896b8ed03ffd667bf5063c79001cfaf4a9f373bb31bff7e6",
+  "raw_entry": "Package: wodim\nSource: cdrkit\nVersion: 9:1.1.11-3.4\nInstalled-Size: 945\nMaintainer: Joerg Jaspert <joerg@debian.org>\nArchitecture: amd64\nReplaces: cdrecord, cdrtools-doc\nProvides: cdrecord\nDepends: libc6 (>= 2.33), libcap2 (>= 1:2.10)\nRecommends: genisoimage\nSuggests: cdrkit-doc\nConflicts: cdrecord, xcdroast (<< 0.98+0alpha15-11)\nDescription: command line CD/DVD writing tool\nDescription-md5: 430a6da0f7f8a42f965bb87ea62dcc74\nTag: hardware::storage, hardware::storage:cd, hardware::storage:dvd,\n implemented-in::c, interface::commandline, role::program,\n scope::application, scope::utility, sound::TODO, use::storing,\n works-with-format::iso9660, works-with::audio, works-with::video\nSection: otherosfs\nPriority: optional\nFilename: pool/main/c/cdrkit/wodim_1.1.11-3.4_amd64.deb\nSize: 359976\nMD5sum: a48fe65e3d8c6fcde62fb4734c370f69\nSHA256: d60a836ed328372d896b8ed03ffd667bf5063c79001cfaf4a9f373bb31bff7e6"
+}

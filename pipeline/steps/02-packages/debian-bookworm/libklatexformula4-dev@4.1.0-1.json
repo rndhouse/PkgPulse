@@ -1,0 +1,8 @@
+{
+  "package_id": "libklatexformula4-dev@4.1.0-1",
+  "homepage": "https://klatexformula.sourceforge.io/",
+  "maintainer": "Tobias Winchen <tobias@winchen.de>",
+  "original_maintainer": null,
+  "sha256": "632073809038f0dc57e34c2a1089de8e97456b51b1cf894e87f1bd74a64a31c2",
+  "raw_entry": "Package: libklatexformula4-dev\nSource: klatexformula\nVersion: 4.1.0-1\nInstalled-Size: 452\nMaintainer: Tobias Winchen <tobias@winchen.de>\nArchitecture: amd64\nReplaces: libklatexformula3-dev\nDepends: libklatexformula4 (= 4.1.0-1), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libstdc++6 (>= 5)\nSuggests: libklatexformula4-doc\nBreaks: libklatexformula3-dev\nDescription: Runtime libraries for klatexformula, development files\nMulti-Arch: same\nHomepage: https://klatexformula.sourceforge.io/\nDescription-md5: 1454b94ac37755b7416950259522bf6a\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/k/klatexformula/libklatexformula4-dev_4.1.0-1_amd64.deb\nSize: 87616\nMD5sum: 66ac006d1d26519c69df0d784e1c8141\nSHA256: 632073809038f0dc57e34c2a1089de8e97456b51b1cf894e87f1bd74a64a31c2"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-tk@3.10.4-0ubuntu1",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Matthias Klose <doko@debian.org>",
+  "sha256": "9fecdcbe340d1514f6ebd20f1e7adb13de3e2e25f183d65f9a45575bcbd8641f",
+  "raw_entry": "Package: python3-tk\nArchitecture: amd64\nVersion: 3.10.4-0ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: python\nSource: python3-stdlib-extensions\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Matthias Klose <doko@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 464\nProvides: python3.10-tk\nDepends: python3 (>= 3.10.1-0~), python3 (<< 3.11), blt (>= 2.4z-9), libc6 (>= 2.4), libtcl8.6 (>= 8.6.0), libtk8.6 (>= 8.6.0), tk8.6-blt2.5 (>= 2.5.3)\nSuggests: tix, python3-tk-dbg\nBreaks: libpython3.6-stdlib (<< 3.6.4~rc1-2), libpython3.7-stdlib (<< 3.7.0~a3-2)\nReplaces: libpython3.6-stdlib (<< 3.6.4~rc1-2), libpython3.7-stdlib (<< 3.7.0~a3-2)\nFilename: pool/main/p/python3-stdlib-extensions/python3-tk_3.10.4-0ubuntu1_amd64.deb\nSize: 102022\nMD5sum: 0d2e256c632186cc0b03568da6a89255\nSHA1: ef233e2316a4ed46f60c284997cf54cd74a62ff6\nSHA256: 9fecdcbe340d1514f6ebd20f1e7adb13de3e2e25f183d65f9a45575bcbd8641f\nSHA512: 650d167d0c532f9a860e72c3cfa9621ed780abb51208ab11d598074600319d38cbf9feeef7b268fde1fe84867ce132618753f86db3bc0e00414e489bf080a410\nDescription: Tkinter - Writing Tk applications with Python 3.x\nTask: ubuntustudio-photography, ubuntustudio-publishing\nDescription-md5: 23263ef24020072cb878ca2432c298ba"
+}

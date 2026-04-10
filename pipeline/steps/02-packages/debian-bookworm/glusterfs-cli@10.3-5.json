@@ -1,0 +1,8 @@
+{
+  "package_id": "glusterfs-cli@10.3-5",
+  "homepage": "https://www.gluster.org/",
+  "maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "original_maintainer": null,
+  "sha256": "cc05143a69a2e40485c619b7c512d6697fa63aafde7b675783b8513aa5eb6633",
+  "raw_entry": "Package: glusterfs-cli\nSource: glusterfs\nVersion: 10.3-5\nInstalled-Size: 3500\nMaintainer: Patrick Matthäi <pmatthaei@debian.org>\nArchitecture: amd64\nReplaces: glusterfs-server (<< 9.3-2)\nDepends: libc6 (>= 2.34), libgfrpc0 (>= 10.3), libgfxdr0 (>= 10.3), libglusterd0 (>= 10.3), libglusterfs0 (>= 10.3), libreadline8 (>= 6.0), libtirpc3 (>= 1.1.4), libxml2 (>= 2.7.4)\nBreaks: glusterfs-server (<< 9.3-2)\nDescription: clustered file-system (cli package)\nMulti-Arch: foreign\nHomepage: https://www.gluster.org/\nDescription-md5: 8c23ca848b6b1c494f2defbfa18e36cd\nSection: admin\nPriority: optional\nFilename: pool/main/g/glusterfs/glusterfs-cli_10.3-5_amd64.deb\nSize: 3254252\nMD5sum: 12afefa43ac0fda633ca17d94f41c940\nSHA256: cc05143a69a2e40485c619b7c512d6697fa63aafde7b675783b8513aa5eb6633"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "sysfsutils@2.1.1-4",
+  "homepage": "https://github.com/linux-ras/sysfsutils",
+  "maintainer": "Guillem Jover <guillem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b7c229b847cdbadb0d687e8852f5060240c65908e5c74448d89312328b7f6371",
+  "raw_entry": "Package: sysfsutils\nVersion: 2.1.1-4\nInstalled-Size: 63\nMaintainer: Guillem Jover <guillem@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libsysfs2 (>= 2.1.1), sysvinit-utils (>= 3.05-4~), pci.ids\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: sysfs query tool and boot-time setup\nMulti-Arch: foreign\nHomepage: https://github.com/linux-ras/sysfsutils\nDescription-md5: 07811d91c926da426d94db98052434b1\nTag: admin::configuring, admin::filesystem, interface::commandline,\n role::program, scope::utility\nSection: utils\nPriority: optional\nFilename: pool/main/s/sysfsutils/sysfsutils_2.1.1-4_amd64.deb\nSize: 21584\nMD5sum: fa3a1d523816260b206fa1a26fcc9347\nSHA256: b7c229b847cdbadb0d687e8852f5060240c65908e5c74448d89312328b7f6371"
+}

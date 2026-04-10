@@ -1,0 +1,8 @@
+{
+  "package_id": "php-symfony-event-dispatcher@5.4.23+dfsg-1+deb12u5",
+  "homepage": "https://symfony.com/doc/5.4/components/event_dispatcher.html",
+  "maintainer": "Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9422963e22cd2755bb688aa3d2cb8142cc3a0aefd720613304043ffaba84a0c9",
+  "raw_entry": "Package: php-symfony-event-dispatcher\nSource: symfony\nVersion: 5.4.23+dfsg-1+deb12u5\nInstalled-Size: 108\nMaintainer: Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>\nArchitecture: all\nProvides: php-psr-event-dispatcher-implementation (= 1.0), php-symfony-event-dispatcher-implementation (= 2.0)\nDepends: php-common, php-symfony-deprecation-contracts, php-symfony-event-dispatcher-contracts\nSuggests: php-symfony-dependency-injection, php-symfony-http-kernel\nBreaks: php-symfony-dependency-injection (<< 4.4~~)\nDescription: dispatch events and listen to them\nHomepage: https://symfony.com/doc/5.4/components/event_dispatcher.html\nDescription-md5: e19f6f76d41e99d4860e64448d349b37\nSection: php\nPriority: optional\nFilename: pool/main/s/symfony/php-symfony-event-dispatcher_5.4.23+dfsg-1+deb12u5_all.deb\nSize: 25240\nMD5sum: 9de19fac7c620b87e214990f9279a720\nSHA256: 9422963e22cd2755bb688aa3d2cb8142cc3a0aefd720613304043ffaba84a0c9"
+}

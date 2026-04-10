@@ -1,0 +1,8 @@
+{
+  "package_id": "dh-python@5.20230130+deb12u1",
+  "homepage": null,
+  "maintainer": "Piotr Ożarowski <piotr@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e7d0826c3ed5820dd699e33e59f6e65ef971bd8ae533af27ccebecea0a5d8f5e",
+  "raw_entry": "Package: dh-python\nVersion: 5.20230130+deb12u1\nInstalled-Size: 445\nMaintainer: Piotr Ożarowski <piotr@debian.org>\nArchitecture: all\nReplaces: python2 (<< 2.7.18-2)\nProvides: dh-sequence-python3\nDepends: python3:any, python3-distutils | python3 (<< 3.6.5~rc1-1)\nSuggests: libdpkg-perl, dpkg-dev, flit, python3-build, python3-tomli, python3-installer\nBreaks: python2 (<< 2.7.18-2), python3 (<< 3.3.2-4~)\nDescription: Debian helper tools for packaging Python libraries and applications\nMulti-Arch: foreign\nDescription-md5: cedc6d65bf2b3f4d8daff30004b84b8d\nTag: devel::debian, devel::packaging, implemented-in::python,\n interface::commandline, role::plugin, role::program, scope::utility,\n works-with::software:source\nSection: python\nPriority: optional\nFilename: pool/main/d/dh-python/dh-python_5.20230130+deb12u1_all.deb\nSize: 103744\nMD5sum: b5718e614b64095b0a8eee391ecea7ea\nSHA256: e7d0826c3ed5820dd699e33e59f6e65ef971bd8ae533af27ccebecea0a5d8f5e"
+}

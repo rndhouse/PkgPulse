@@ -1,0 +1,8 @@
+{
+  "package_id": "libapache2-mod-passenger@6.0.17+ds-1",
+  "homepage": "https://www.phusionpassenger.com/",
+  "maintainer": "Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2487804039ff07d04aff29709432e94e1109e622b5e771333532e8919153ab35",
+  "raw_entry": "Package: libapache2-mod-passenger\nSource: passenger\nVersion: 6.0.17+ds-1\nInstalled-Size: 1070\nMaintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: passenger (= 6.0.17+ds-1), apache2-api-20120211, apache2-bin (>= 2.4.16), libapr1 (>= 1.2.7), libaprutil1 (>= 1.2.7+dfsg), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)\nDescription: web application server - apache2 integration\nHomepage: https://www.phusionpassenger.com/\nDescription-md5: 41fdf485deea0b877e489823da479045\nTag: implemented-in::python, implemented-in::ruby, role::plugin,\n role::shared-lib, suite::apache\nSection: httpd\nPriority: optional\nFilename: pool/main/p/passenger/libapache2-mod-passenger_6.0.17+ds-1_amd64.deb\nSize: 393072\nMD5sum: 060fc67cd1523e5fef89e93e58c80a84\nSHA256: 2487804039ff07d04aff29709432e94e1109e622b5e771333532e8919153ab35"
+}

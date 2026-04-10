@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-k8s-system-validators-dev@1.4.0-1",
+  "homepage": "https://github.com/kubernetes/system-validators",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b7192720fcef13e041c6f072db5fc990249d6bcc886afe307ca8b520985f14eb",
+  "raw_entry": "Package: golang-k8s-system-validators-dev\nSource: golang-k8s-system-validators\nVersion: 1.4.0-1\nInstalled-Size: 101\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: all\nDepends: golang-github-blang-semver-dev, golang-github-pkg-errors-dev, golang-github-stretchr-testify-dev, golang-golang-x-sys-dev\nDescription: System-oriented validators for kubeadm preflight checks (library)\nHomepage: https://github.com/kubernetes/system-validators\nDescription-md5: ffa77294b60a2fe8e4485a06574089ee\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-k8s-system-validators/golang-k8s-system-validators-dev_1.4.0-1_all.deb\nSize: 17992\nMD5sum: a40a9b35f5ccdb93eb608fdb4cb511e3\nSHA256: b7192720fcef13e041c6f072db5fc990249d6bcc886afe307ca8b520985f14eb"
+}

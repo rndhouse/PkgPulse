@@ -1,0 +1,8 @@
+{
+  "package_id": "quilt@0.67+really0.66-1",
+  "homepage": "https://savannah.nongnu.org/projects/quilt",
+  "maintainer": "Martin Quinson <mquinson@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a540ed782849c6f175eabc8551a5c365bfda1b7a52d836b7f0c7ef05ecccc4eb",
+  "raw_entry": "Package: quilt\nVersion: 0.67+really0.66-1\nInstalled-Size: 774\nMaintainer: Martin Quinson <mquinson@debian.org>\nArchitecture: all\nDepends: bsdextrautils | bsdmainutils, bzip2, diffstat, ed, gettext, patch, sensible-utils, perl:any\nRecommends: less\nSuggests: default-mta | mail-transport-agent, graphviz, procmail\nEnhances: cdbs, debhelper\nBreaks: debhelper (<< 9.20160114~bpo)\nDescription: Tool to work with series of patches\nMulti-Arch: foreign\nHomepage: https://savannah.nongnu.org/projects/quilt\nDescription-md5: 8eeb0522bc56c3acd93b9e763f3dcd28\nTag: devel::buildtools, devel::rcs, implemented-in::shell,\n interface::commandline, role::program, scope::utility,\n works-with-format::diff, works-with::software:source\nSection: vcs\nPriority: optional\nFilename: pool/main/q/quilt/quilt_0.67+really0.66-1_all.deb\nSize: 303104\nMD5sum: 6d478d81b08063275d9dd9a835556a4e\nSHA256: a540ed782849c6f175eabc8551a5c365bfda1b7a52d836b7f0c7ef05ecccc4eb"
+}

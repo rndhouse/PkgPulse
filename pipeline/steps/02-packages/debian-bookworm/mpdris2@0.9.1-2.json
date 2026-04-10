@@ -1,0 +1,8 @@
+{
+  "package_id": "mpdris2@0.9.1-2",
+  "homepage": "https://github.com/eonpatapon/mpDris2",
+  "maintainer": "mpd maintainers <pkg-mpd-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0f1c4e48bafc14f0798f957fa8d59c02e4b7dfe5c003220e83891be13b0b5c32",
+  "raw_entry": "Package: mpdris2\nVersion: 0.9.1-2\nInstalled-Size: 95\nMaintainer: mpd maintainers <pkg-mpd-maintainers@lists.alioth.debian.org>\nArchitecture: all\nProvides: mpd-client\nDepends: default-dbus-session-bus | dbus-session-bus, python3, python3-dbus, python3-gi, python3-mpd, init-system-helpers (>= 1.52), python3:any\nRecommends: gir1.2-notify-0.7\nSuggests: mpd, python3-systemd\nDescription: media player interface (MPRIS2) bridge for MPD\nHomepage: https://github.com/eonpatapon/mpDris2\nDescription-md5: 2bd9a7698dcccf7cd820a1b3ec9169cc\nTag: implemented-in::python, interface::daemon, role::program, sound::player,\n use::playing, works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/m/mpdris2/mpdris2_0.9.1-2_all.deb\nSize: 18304\nMD5sum: a85a2ab09470f858805f6b26a8e3f46a\nSHA256: 0f1c4e48bafc14f0798f957fa8d59c02e4b7dfe5c003220e83891be13b0b5c32"
+}

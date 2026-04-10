@@ -1,0 +1,8 @@
+{
+  "package_id": "libid3-3.8.3-dev@3.8.3-18",
+  "homepage": "http://id3lib.sourceforge.net/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2015d72ec30c152be5ca9f7cc4aea873c46ed4ad69897a09ad2e44ca8dd83a9b",
+  "raw_entry": "Package: libid3-3.8.3-dev\nSource: id3lib3.8.3\nVersion: 3.8.3-18\nInstalled-Size: 808\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: libid3-dev\nProvides: libid3-dev\nDepends: libid3-3.8.3v5 (= 3.8.3-18), zlib1g-dev\nRecommends: libid3-tools\nSuggests: libid3-doc\nConflicts: libid3-dev\nDescription: ID3 Tag Library: Development Libraries and Header Files\nHomepage: http://id3lib.sourceforge.net/\nDescription-md5: 8c2e3b98d22d66f554a13b4225a96fa6\nTag: devel::library, role::devel-lib, role::program, use::organizing,\n works-with-format::mp3, works-with::audio\nSection: libdevel\nPriority: optional\nFilename: pool/main/i/id3lib3.8.3/libid3-3.8.3-dev_3.8.3-18_amd64.deb\nSize: 196904\nMD5sum: c874323103883a499aa00f4218480bf4\nSHA256: 2015d72ec30c152be5ca9f7cc4aea873c46ed4ad69897a09ad2e44ca8dd83a9b"
+}

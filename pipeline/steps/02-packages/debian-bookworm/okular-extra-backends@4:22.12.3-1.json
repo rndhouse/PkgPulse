@@ -1,0 +1,8 @@
+{
+  "package_id": "okular-extra-backends@4:22.12.3-1",
+  "homepage": "https://apps.kde.org/en/okular",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ab12799d4cb0eba17886069c91288d034a6db2a6b9dd19bdf9e931c74d7d762d",
+  "raw_entry": "Package: okular-extra-backends\nSource: okular\nVersion: 4:22.12.3-1\nInstalled-Size: 1238\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nProvides: djvu-viewer\nDepends: kio, libc6 (>= 2.14), libchm1 (>= 0.40), libdjvulibre21 (>= 3.5.28), libepub0 (>= 0.1.1), libkf5configcore5 (>= 5.68.0~), libkf5configwidgets5 (>= 5.68.0~), libkf5coreaddons5 (>= 5.68.0~), libkf5i18n5 (>= 5.68.0~), libkf5khtml5 (>= 5.68.0~), libkf5kiocore5 (>= 5.69.0), libkf5parts5 (>= 5.68.0~), libmarkdown2 (>= 2.0.6), libokular5core10 (= 4:22.12.3-1), libqt5core5a (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~), libqt5printsupport5 (>= 5.15.2~), libqt5widgets5 (>= 5.15.2~), libqt5xml5 (>= 5.15.2~), libstdc++6 (>= 5), libtiff6 (>= 4.0.3), libzip4 (>= 0.10)\nRecommends: okular\nDescription: additional document format support for Okular\nHomepage: https://apps.kde.org/en/okular\nDescription-md5: 0ad1c37046100e34320dbf043899e1cf\nTag: implemented-in::c++, role::plugin, suite::kde, uitoolkit::qt,\n works-with-format::chm, works-with-format::djvu,\n works-with-format::epub, works-with-format::tiff\nSection: kde\nPriority: optional\nFilename: pool/main/o/okular/okular-extra-backends_22.12.3-1_amd64.deb\nSize: 189180\nMD5sum: 6650117053e75c88d213c3d01b0ab747\nSHA256: ab12799d4cb0eba17886069c91288d034a6db2a6b9dd19bdf9e931c74d7d762d"
+}

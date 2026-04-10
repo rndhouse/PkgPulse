@@ -1,0 +1,8 @@
+{
+  "package_id": "libglib2.0-0@2.72.1-1",
+  "homepage": "https://wiki.gnome.org/Projects/GLib",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "sha256": "e15c608b6a6547898ea83051f30226e7ceacb806da9c75f7d890511fa6e5e762",
+  "raw_entry": "Package: libglib2.0-0\nArchitecture: amd64\nVersion: 2.72.1-1\nMulti-Arch: same\nPriority: important\nSection: libs\nSource: glib2.0\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 4076\nDepends: libc6 (>= 2.34), libffi8 (>= 3.4), libmount1 (>= 2.35.2-7~), libpcre3, libselinux1 (>= 3.1~), zlib1g (>= 1:1.2.2)\nRecommends: libglib2.0-data, shared-mime-info, xdg-user-dirs\nBreaks: gimp (<< 2.10.14-3~), glib-networking-tests (<< 2.70.0~), gnome-keyring (<< 40.0-3~), libgirepository-1.0-1 (<< 1.62.0-4~), libgladeui-2-6 (<< 3.22.2), libsoup2.4-tests (<< 2.72.0-3~)\nFilename: pool/main/g/glib2.0/libglib2.0-0_2.72.1-1_amd64.deb\nSize: 1459724\nMD5sum: 451f408361316f3c19eed52376146572\nSHA1: 64834e8f51fd6bed3cf332fa8ee42224fb322174\nSHA256: e15c608b6a6547898ea83051f30226e7ceacb806da9c75f7d890511fa6e5e762\nSHA512: f6bbc19c74ec12c3eec9ace115a0e8cf7bb95478d071140e01d7176378d5c02923ec59d2cf6afb91264482679b95bb0a418503775032d9c4f31181d6adf984b5\nHomepage: https://wiki.gnome.org/Projects/GLib\nDescription: GLib library of C routines\nTask: minimal, server-minimal\nDescription-md5: f44de6293be1aa02cd13d73f591580a9"
+}

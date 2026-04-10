@@ -1,0 +1,8 @@
+{
+  "package_id": "xserver-xorg-input-wacom@1.1.0-1",
+  "homepage": "https://linuxwacom.github.io/",
+  "maintainer": "Boyuan Yang <byang@debian.org>",
+  "original_maintainer": null,
+  "sha256": "191328a3161eeb61fa0847a86d2c21ec79dfb0287e8c8d8d59d9faea94b3876e",
+  "raw_entry": "Package: xserver-xorg-input-wacom\nSource: xf86-input-wacom\nVersion: 1.1.0-1\nInstalled-Size: 578\nMaintainer: Boyuan Yang <byang@debian.org>\nArchitecture: amd64\nReplaces: wacom-tools (<< 0.10.0)\nProvides: xorg-driver-input\nDepends: libc6 (>= 2.33), libudev1 (>= 183), libx11-6, libxi6 (>= 2:1.2.0), libxinerama1 (>= 2:1.1.4), libxrandr2 (>= 2:1.2.0), xorg-input-abi-24, xserver-xorg-core (>= 2:21.1.1)\nSuggests: xinput\nConflicts: wacom-tools (<< 0.10.0)\nDescription: X.Org X server -- Wacom input driver\nHomepage: https://linuxwacom.github.io/\nDescription-md5: 990a6fd67780d38db31b26b3018b5519\nTag: admin::hardware, hardware::input, implemented-in::c, role::shared-lib,\n use::driver, x11::library\nSection: x11\nPriority: optional\nFilename: pool/main/x/xf86-input-wacom/xserver-xorg-input-wacom_1.1.0-1_amd64.deb\nSize: 376804\nMD5sum: 2e06929b1c3b98204763a371c36a826d\nSHA256: 191328a3161eeb61fa0847a86d2c21ec79dfb0287e8c8d8d59d9faea94b3876e"
+}

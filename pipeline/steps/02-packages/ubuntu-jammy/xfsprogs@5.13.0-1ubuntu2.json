@@ -1,0 +1,8 @@
+{
+  "package_id": "xfsprogs@5.13.0-1ubuntu2",
+  "homepage": "https://xfs.wiki.kernel.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "XFS Development Team <linux-xfs@vger.kernel.org>",
+  "sha256": "af1cc161c07f545b53bd2eaa532980fd3f1b2feeaa00b749332b5d894154619f",
+  "raw_entry": "Package: xfsprogs\nArchitecture: amd64\nVersion: 5.13.0-1ubuntu2\nPriority: optional\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: XFS Development Team <linux-xfs@vger.kernel.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2784\nProvides: fsck-backend\nDepends: libblkid1 (>= 2.17.2), libc6 (>= 2.34), libdevmapper1.02.1 (>= 2:1.02.20), libedit2 (>= 2.11-20080614-0), libicu70 (>= 70.1-1~), libinih1 (>= 53), libuuid1 (>= 2.16), python3:any\nSuggests: xfsdump, acl, attr, quota\nBreaks: xfsdump (<< 3.0.0)\nReplaces: xfsdump (<< 3.0.0)\nFilename: pool/main/x/xfsprogs/xfsprogs_5.13.0-1ubuntu2_amd64.deb\nSize: 870492\nMD5sum: f02f4c744221baabdd438c9f565cc4a4\nSHA1: 594401cc33184ffd23d10913bfa2038569b4c861\nSHA256: af1cc161c07f545b53bd2eaa532980fd3f1b2feeaa00b749332b5d894154619f\nSHA512: ed83439868a116a92fb89120f2c2588e531cf4486b707e8982bcfaf8d70d9173102beeea505fb7233a308da0a89bcc5aee55e00156d4a925abb41e4ecbc186fd\nHomepage: https://xfs.wiki.kernel.org/\nDescription: Utilities for managing the XFS filesystem\nTask: server-minimal, cloud-image, ubuntu-live, server, ubuntu-server-raspi, kubuntu-live, xubuntu-live, lubuntu-live, ubuntustudio-dvd-live, ubuntukylin-live, ubuntu-mate-live, ubuntu-budgie-live\nDescription-md5: 11edfc24e752c0542cb7648c8934181f"
+}

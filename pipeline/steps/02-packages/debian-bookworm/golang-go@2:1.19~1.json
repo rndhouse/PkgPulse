@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-go@2:1.19~1",
+  "homepage": "https://golang.org",
+  "maintainer": "Debian Go Compiler Team <team+go-compiler@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2177ae060e8291db3ddcbe1aab03df3947b0294627414b1d0cd48901efade157",
+  "raw_entry": "Package: golang-go\nSource: golang-defaults\nVersion: 2:1.19~1\nInstalled-Size: 69\nMaintainer: Debian Go Compiler Team <team+go-compiler@tracker.debian.org>\nArchitecture: amd64\nReplaces: golang-go-darwin-386, golang-go-darwin-amd64, golang-go-freebsd-386, golang-go-freebsd-amd64, golang-go-freebsd-arm, golang-go-linux-386, golang-go-linux-amd64, golang-go-linux-arm, golang-go-netbsd-386, golang-go-netbsd-amd64, golang-go-windows-386, golang-go-windows-amd64\nDepends: golang-1.19-go, golang-src (>= 2:1.19~1)\nSuggests: git\nConflicts: gccgo-go\nBreaks: gccgo-5 (<< 5.3.1-12~), gccgo-6 (<< 6-20160319-1~), golang-go-darwin-386, golang-go-darwin-amd64, golang-go-freebsd-386, golang-go-freebsd-amd64, golang-go-freebsd-arm, golang-go-linux-386, golang-go-linux-amd64, golang-go-linux-arm, golang-go-netbsd-386, golang-go-netbsd-amd64, golang-go-windows-386, golang-go-windows-amd64\nDescription: Go programming language compiler, linker, compiled stdlib\nMulti-Arch: same\nHomepage: https://golang.org\nDescription-md5: 4b644c1329d03644c1e0137da5dcdaf3\nTag: devel::TODO, devel::buildtools, devel::compiler, role::program\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-defaults/golang-go_1.19~1_amd64.deb\nSize: 44956\nMD5sum: d57c73a091dc4a64341ae8c0987fd78f\nSHA256: 2177ae060e8291db3ddcbe1aab03df3947b0294627414b1d0cd48901efade157"
+}

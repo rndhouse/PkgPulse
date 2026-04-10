@@ -1,0 +1,8 @@
+{
+  "package_id": "libnginx-mod-http-brotli-static@1.0.0~rc-3",
+  "homepage": "https://github.com/google/ngx_brotli",
+  "maintainer": "Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "f7605165c42c39d919fbfa814c3814f704cf6342de210f7048ff29384cd44739",
+  "raw_entry": "Package: libnginx-mod-http-brotli-static\nSource: libnginx-mod-http-brotli\nVersion: 1.0.0~rc-3\nInstalled-Size: 34\nMaintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: nginx-abi-1.22.1-7, libc6 (>= 2.4)\nDescription: Brotli lossless compression support for Nginx - static\nMulti-Arch: foreign\nHomepage: https://github.com/google/ngx_brotli\nDescription-md5: bbe2653cb5ff287965d8af352d9343f4\nSection: httpd\nPriority: optional\nFilename: pool/main/libn/libnginx-mod-http-brotli/libnginx-mod-http-brotli-static_1.0.0~rc-3_amd64.deb\nSize: 6844\nMD5sum: 935e649646e89e46a6cb8ca521b844db\nSHA256: f7605165c42c39d919fbfa814c3814f704cf6342de210f7048ff29384cd44739"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "eog-plugin-disable-dark-theme@42.3-1",
+  "homepage": "https://wiki.gnome.org/Apps/EyeOfGnome/Plugins",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "10c6fe9b7834e799a7b301ca525c95733819ef7236469047c6d3f9fdeb1652d3",
+  "raw_entry": "Package: eog-plugin-disable-dark-theme\nSource: eog-plugins\nVersion: 42.3-1\nInstalled-Size: 38\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: eog-plugins (<< 3.16.6-2~)\nDepends: libc6 (>= 2.4), libglib2.0-0 (>= 2.38.0), libgtk-3-0 (>= 3.14.0), libpeas-1.0-0 (>= 1.0.0), eog (>= 3.20.3-1~), eog-plugins-common (>= 42.3-1)\nEnhances: eog\nBreaks: eog-plugins (<< 3.16.6-2~)\nDescription: Disable Dark Theme plugin for GNOME Image Viewer\nHomepage: https://wiki.gnome.org/Apps/EyeOfGnome/Plugins\nDescription-md5: 5395dfcb4b0f3c2d9e09b3cef104e324\nTag: uitoolkit::gtk\nSection: gnome\nPriority: optional\nFilename: pool/main/e/eog-plugins/eog-plugin-disable-dark-theme_42.3-1_amd64.deb\nSize: 8284\nMD5sum: 70e5de12c8784693af0bf636c624f683\nSHA256: 10c6fe9b7834e799a7b301ca525c95733819ef7236469047c6d3f9fdeb1652d3"
+}

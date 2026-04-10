@@ -1,0 +1,8 @@
+{
+  "package_id": "mysqmail-postfix-logger@0.4.9-10.3",
+  "homepage": "http://www.gplhost.com/software-mysqmail.html",
+  "maintainer": "Thomas Goirand <zigo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "251e7b580a8fdc931b226888f5a0eebd1bc9ba659339ffac7bbd23d60f8b9487",
+  "raw_entry": "Package: mysqmail-postfix-logger\nSource: mysqmail\nVersion: 0.4.9-10.3\nInstalled-Size: 45\nMaintainer: Thomas Goirand <zigo@debian.org>\nArchitecture: amd64\nDepends: lsb-base, postfix, mysqmail, libc6 (>= 2.14), libdotconf0 (>= 1.0.13), libmariadb3 (>= 3.0.0)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: real-time logging system in MySQL - Postfix traffic-logger\nHomepage: http://www.gplhost.com/software-mysqmail.html\nDescription-md5: d2bc38905bf38fc109437361bed37ad8\nSection: mail\nPriority: optional\nFilename: pool/main/m/mysqmail/mysqmail-postfix-logger_0.4.9-10.3_amd64.deb\nSize: 9228\nMD5sum: 49c7e2167b7a1fb52b8d4a184e033284\nSHA256: 251e7b580a8fdc931b226888f5a0eebd1bc9ba659339ffac7bbd23d60f8b9487"
+}

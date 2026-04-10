@@ -1,0 +1,8 @@
+{
+  "package_id": "crack@5.0a-13",
+  "homepage": "https://www.crypticide.com/alecm/software/crack/",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7b19a1a7b32213d4c4a18992aaf65b2890f6797c956b9c81511ff92aee8e69e8",
+  "raw_entry": "Package: crack\nVersion: 5.0a-13\nInstalled-Size: 152\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nDepends: crack-common, libc6 (>= 2.14), libcrypt1 (>= 1:4.1.0)\nConflicts: crack-md5\nDescription: Password guessing program (crypt() variant)\nHomepage: https://www.crypticide.com/alecm/software/crack/\nDescription-md5: 29788e610e458190a843f470c4c99c54\nTag: interface::commandline, role::program, scope::utility,\n security::authentication, use::checking, works-with::dictionary\nSection: admin\nPriority: optional\nFilename: pool/main/c/crack/crack_5.0a-13_amd64.deb\nSize: 30292\nMD5sum: 165619346e051bb642092ade7b0fee57\nSHA256: 7b19a1a7b32213d4c4a18992aaf65b2890f6797c956b9c81511ff92aee8e69e8"
+}

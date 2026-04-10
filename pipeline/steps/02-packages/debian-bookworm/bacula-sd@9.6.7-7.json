@@ -1,0 +1,8 @@
+{
+  "package_id": "bacula-sd@9.6.7-7",
+  "homepage": "https://www.bacula.org/",
+  "maintainer": "Debian Bacula Team <pkg-bacula-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d7a7934cd8b9cd7f730df021c71ebc0757302788314b6b0396d5a6a6965e40b8",
+  "raw_entry": "Package: bacula-sd\nSource: bacula\nVersion: 9.6.7-7\nInstalled-Size: 606\nMaintainer: Debian Bacula Team <pkg-bacula-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: bacula-common (<< 9.6.4-1), bacula-sd-mysql (<< 7.4.3+dfsg-3), bacula-sd-pgsql (<< 7.4.3+dfsg-3), bacula-sd-sqlite3 (<< 7.4.3+dfsg-3)\nDepends: bacula-common (= 9.6.7-7), sysvinit-utils (>= 3.05-1), mtx, ucf, libc6 (>= 2.34), liblzo2-2 (>= 2.02), libstdc++6 (>= 5), zlib1g (>= 1:1.1.4)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: bacula-bscan, mt-st\nSuggests: dds2tar, scsitools, sg3-utils\nBreaks: bacula-common (<< 9.6.4-1), bacula-sd-mysql (<< 7.4.3+dfsg-3), bacula-sd-pgsql (<< 7.4.3+dfsg-3), bacula-sd-sqlite3 (<< 7.4.3+dfsg-3)\nDescription: network backup service - storage daemon\nHomepage: https://www.bacula.org/\nDescription-md5: 62128350f6771f6c2952ce19f11cffea\nTag: admin::backup, hardware::storage, interface::daemon, network::client,\n network::service, role::program, use::storing\nSection: admin\nPriority: optional\nFilename: pool/main/b/bacula/bacula-sd_9.6.7-7_amd64.deb\nSize: 136828\nMD5sum: b43d7d50e82bc246532d2da804e77074\nSHA256: d7a7934cd8b9cd7f730df021c71ebc0757302788314b6b0396d5a6a6965e40b8"
+}

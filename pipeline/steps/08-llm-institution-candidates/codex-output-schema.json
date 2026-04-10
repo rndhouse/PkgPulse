@@ -1,0 +1,98 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "results": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "confidence": {
+            "enum": [
+              "low",
+              "medium",
+              "high"
+            ],
+            "type": "string"
+          },
+          "existing_registry_institution_slug": {
+            "type": "string"
+          },
+          "institution_kind": {
+            "enum": [
+              "corporation",
+              "foundation",
+              "government",
+              "academic",
+              "nonprofit",
+              "consortium",
+              "project_org",
+              "community_org",
+              "standards_body",
+              "other",
+              "unknown"
+            ],
+            "type": "string"
+          },
+          "institution_name": {
+            "type": "string"
+          },
+          "likely_institutional_owner": {
+            "type": "boolean"
+          },
+          "rationale": {
+            "type": "string"
+          },
+          "recommended_registry_action": {
+            "enum": [
+              "add_new_institution",
+              "add_alias_to_existing_institution",
+              "no_registry_change",
+              "unclear"
+            ],
+            "type": "string"
+          },
+          "requested_owner": {
+            "type": "string"
+          },
+          "suggested_domains": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "suggested_github_owner_aliases": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "suggested_institution_slug": {
+            "type": "string"
+          },
+          "suggested_primary_github_owner": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "requested_owner",
+          "likely_institutional_owner",
+          "confidence",
+          "recommended_registry_action",
+          "institution_name",
+          "institution_kind",
+          "suggested_institution_slug",
+          "suggested_primary_github_owner",
+          "suggested_github_owner_aliases",
+          "suggested_domains",
+          "existing_registry_institution_slug",
+          "rationale"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "results"
+  ],
+  "type": "object"
+}

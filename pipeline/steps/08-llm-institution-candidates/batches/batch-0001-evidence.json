@@ -1,0 +1,1790 @@
+{
+  "batch_id": "batch-0001",
+  "owner_count": 50,
+  "owners": [
+    {
+      "requested_owner": "fcitx",
+      "package_count": 173,
+      "canonical_repo_count": 43,
+      "sample_repo_slugs": [
+        "fcitx/fcitx",
+        "fcitx/fcitx-anthy",
+        "fcitx/fcitx-chewing",
+        "fcitx/fcitx-configtool",
+        "fcitx/fcitx-fbterm",
+        "fcitx/fcitx-googlepinyin",
+        "fcitx/fcitx-hangul",
+        "fcitx/fcitx-kkc"
+      ],
+      "sample_package_ids": [
+        "fcitx-anthy@0.2.4-1",
+        "fcitx-bin@1:4.2.9.9-1",
+        "fcitx-chewing@0.2.3-2",
+        "fcitx-config-common@0.4.10-3",
+        "fcitx-config-gtk@0.4.10-3",
+        "fcitx-data@1:4.2.9.9-1",
+        "fcitx-frontend-all@1:4.2.9.9-1",
+        "fcitx-frontend-fbterm@0.2.0-4"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/fcitx/fcitx",
+        "https://github.com/fcitx/fcitx-anthy",
+        "https://github.com/fcitx/fcitx-chewing",
+        "https://github.com/fcitx/fcitx-configtool",
+        "https://github.com/fcitx/fcitx-fbterm",
+        "https://github.com/fcitx/fcitx-googlepinyin",
+        "https://github.com/fcitx/fcitx-hangul",
+        "https://github.com/fcitx/fcitx-kkc"
+      ]
+    },
+    {
+      "requested_owner": "gridcf",
+      "package_count": 147,
+      "canonical_repo_count": 1,
+      "sample_repo_slugs": [
+        "gridcf/gct"
+      ],
+      "sample_package_ids": [
+        "globus-common-progs@18.13-2",
+        "globus-gass-cache-program@7.0-4",
+        "globus-gass-copy-progs@10.12-2",
+        "globus-gass-server-ez-progs@6.2-2",
+        "globus-gatekeeper@11.4-2+b2",
+        "globus-gfork-progs@5.0-4",
+        "globus-gram-audit@5.1-2",
+        "globus-gram-client-tools@12.2-2"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/gridcf/gct/"
+      ]
+    },
+    {
+      "requested_owner": "sindresorhus",
+      "package_count": 145,
+      "canonical_repo_count": 145,
+      "sample_repo_slugs": [
+        "sindresorhus/ansi-escapes",
+        "sindresorhus/ansi-regex",
+        "sindresorhus/ansi-styles",
+        "sindresorhus/arr-exclude",
+        "sindresorhus/array-differ",
+        "sindresorhus/array-find-index",
+        "sindresorhus/array-union",
+        "sindresorhus/array-uniq"
+      ],
+      "sample_package_ids": [
+        "node-ansi-escapes@5.0.0+really.4.3.1-1",
+        "node-ansi-regex@5.0.1-1",
+        "node-ansi-styles@6.2.1-2",
+        "node-arr-exclude@2.0.0-3",
+        "node-array-differ@3.0.0-4",
+        "node-array-find-index@1.0.2+~1.0.0-1",
+        "node-array-union@2.1.0-3",
+        "node-array-uniq@2.1.0-2"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/sindresorhus/ansi-escapes#readme",
+        "https://github.com/sindresorhus/ansi-regex",
+        "https://github.com/sindresorhus/ansi-styles",
+        "https://github.com/sindresorhus/arr-exclude",
+        "https://github.com/sindresorhus/array-differ#readme",
+        "https://github.com/sindresorhus/array-find-index",
+        "https://github.com/sindresorhus/array-union",
+        "https://github.com/sindresorhus/array-uniq"
+      ]
+    },
+    {
+      "requested_owner": "libyal",
+      "package_count": 117,
+      "canonical_repo_count": 31,
+      "sample_repo_slugs": [
+        "libyal/dtfabric",
+        "libyal/libbde",
+        "libyal/libbfio",
+        "libyal/libcreg",
+        "libyal/libesedb",
+        "libyal/libevt",
+        "libyal/libevtx",
+        "libyal/libewf-legacy"
+      ],
+      "sample_package_ids": [
+        "ewf-tools@20140813-1+b1",
+        "libbde-dev@20190102-2+b2",
+        "libbde-utils@20190102-2+b2",
+        "libbde1@20190102-2+b2",
+        "libbfio-dev@20170123-6",
+        "libbfio1@20170123-6",
+        "libcreg-dev@20200725-1+b4",
+        "libcreg-utils@20200725-1+b4"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/libyal/dtfabric",
+        "https://github.com/libyal/libbde",
+        "https://github.com/libyal/libbfio",
+        "https://github.com/libyal/libcreg",
+        "https://github.com/libyal/libesedb",
+        "https://github.com/libyal/libevt",
+        "https://github.com/libyal/libevtx",
+        "https://github.com/libyal/libewf-legacy"
+      ]
+    },
+    {
+      "requested_owner": "ekmett",
+      "package_count": 111,
+      "canonical_repo_count": 37,
+      "sample_repo_slugs": [
+        "ekmett/adjunctions",
+        "ekmett/bifunctors",
+        "ekmett/bytes",
+        "ekmett/categories",
+        "ekmett/charset",
+        "ekmett/comonad",
+        "ekmett/concurrent-supply",
+        "ekmett/constraints"
+      ],
+      "sample_package_ids": [
+        "libghc-adjunctions-dev@4.4.2-1+b2",
+        "libghc-adjunctions-doc@4.4.2-1",
+        "libghc-adjunctions-prof@4.4.2-1+b2",
+        "libghc-bifunctors-dev@5.5.13-1",
+        "libghc-bifunctors-doc@5.5.13-1",
+        "libghc-bifunctors-prof@5.5.13-1",
+        "libghc-bytes-dev@0.17.2-1+b3",
+        "libghc-bytes-doc@0.17.2-1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "http://github.com/ekmett/bifunctors/",
+        "http://github.com/ekmett/categories",
+        "http://github.com/ekmett/constraints/",
+        "http://github.com/ekmett/contravariant/",
+        "http://github.com/ekmett/keys/",
+        "http://github.com/ekmett/lens-action/",
+        "http://github.com/ekmett/reflection",
+        "http://github.com/ekmett/transformers-compat/"
+      ]
+    },
+    {
+      "requested_owner": "vincenthz",
+      "package_count": 94,
+      "canonical_repo_count": 23,
+      "sample_repo_slugs": [
+        "vincenthz/cryptonite",
+        "vincenthz/hs-asn1",
+        "vincenthz/hs-byteable",
+        "vincenthz/hs-bytedump",
+        "vincenthz/hs-certificate",
+        "vincenthz/hs-cipher-aes",
+        "vincenthz/hs-connection",
+        "vincenthz/hs-cprng-aes"
+      ],
+      "sample_package_ids": [
+        "libghc-asn1-encoding-dev@0.9.6-2+b2",
+        "libghc-asn1-encoding-doc@0.9.6-2",
+        "libghc-asn1-encoding-prof@0.9.6-2+b2",
+        "libghc-asn1-parse-dev@0.9.5-3+b2",
+        "libghc-asn1-parse-doc@0.9.5-3",
+        "libghc-asn1-parse-prof@0.9.5-3+b2",
+        "libghc-asn1-types-dev@0.3.4-2+b2",
+        "libghc-asn1-types-doc@0.3.4-2"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "http://github.com/vincenthz/hs-asn1",
+        "http://github.com/vincenthz/hs-bytedump",
+        "http://github.com/vincenthz/hs-certificate",
+        "http://github.com/vincenthz/hs-crypto-cipher",
+        "http://github.com/vincenthz/hs-crypto-random-api",
+        "http://github.com/vincenthz/hs-cryptohash-conduit",
+        "http://github.com/vincenthz/hs-socks",
+        "http://github.com/vincenthz/hs-tls"
+      ]
+    },
+    {
+      "requested_owner": "jonschlinkert",
+      "package_count": 81,
+      "canonical_repo_count": 81,
+      "sample_repo_slugs": [
+        "jonschlinkert/arr-diff",
+        "jonschlinkert/arr-flatten",
+        "jonschlinkert/arr-union",
+        "jonschlinkert/array-unique",
+        "jonschlinkert/bash-match",
+        "jonschlinkert/cache-base",
+        "jonschlinkert/class-utils",
+        "jonschlinkert/clone-deep"
+      ],
+      "sample_package_ids": [
+        "node-arr-diff@4.0.0+~4.0.0-2",
+        "node-arr-flatten@1.1.0-3",
+        "node-arr-union@3.1.0+~3.1.0-1",
+        "node-array-unique@0.3.2+~0.3.0-2",
+        "node-bash-match@1.0.2-3",
+        "node-cache-base@4.0.2-1",
+        "node-class-utils@0.3.6-6",
+        "node-clone-deep@4.0.1+~cs7.0.2-1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/jonschlinkert/arr-diff",
+        "https://github.com/jonschlinkert/arr-flatten",
+        "https://github.com/jonschlinkert/arr-union",
+        "https://github.com/jonschlinkert/array-unique",
+        "https://github.com/jonschlinkert/bash-match",
+        "https://github.com/jonschlinkert/cache-base",
+        "https://github.com/jonschlinkert/class-utils",
+        "https://github.com/jonschlinkert/clone-deep"
+      ]
+    },
+    {
+      "requested_owner": "sssd",
+      "package_count": 77,
+      "canonical_repo_count": 2,
+      "sample_repo_slugs": [
+        "SSSD/ding-libs",
+        "SSSD/sssd"
+      ],
+      "sample_package_ids": [
+        "libbasicobjects-dev@0.6.2-1",
+        "libbasicobjects0@0.6.2-1",
+        "libcollection-dev@0.6.2-1",
+        "libcollection4@0.6.2-1",
+        "libdhash-dev@0.6.2-1",
+        "libdhash1@0.6.2-1",
+        "libini-config-dev@0.6.2-1",
+        "libini-config5@0.6.2-1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm",
+        "ubuntu-jammy"
+      ],
+      "sample_homepages": [
+        "https://github.com/SSSD/ding-libs",
+        "https://github.com/SSSD/sssd"
+      ]
+    },
+    {
+      "requested_owner": "snoyberg",
+      "package_count": 75,
+      "canonical_repo_count": 14,
+      "sample_repo_slugs": [
+        "snoyberg/basic-prelude",
+        "snoyberg/conduit",
+        "snoyberg/cookie",
+        "snoyberg/file-embed",
+        "snoyberg/githash",
+        "snoyberg/http-client",
+        "snoyberg/markdown",
+        "snoyberg/mime-mail"
+      ],
+      "sample_package_ids": [
+        "libghc-basic-prelude-dev@0.7.0-5+b1",
+        "libghc-basic-prelude-doc@0.7.0-5",
+        "libghc-basic-prelude-prof@0.7.0-5+b1",
+        "libghc-cereal-conduit-dev@0.8.0-5+b5",
+        "libghc-cereal-conduit-doc@0.8.0-5",
+        "libghc-cereal-conduit-prof@0.8.0-5+b5",
+        "libghc-chunked-data-dev@0.3.1-5+b1",
+        "libghc-chunked-data-doc@0.3.1-5"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "http://github.com/snoyberg/conduit",
+        "http://github.com/snoyberg/cookie",
+        "http://github.com/snoyberg/mime-mail",
+        "http://github.com/snoyberg/zlib-bindings",
+        "https://github.com/snoyberg/basic-prelude",
+        "https://github.com/snoyberg/conduit",
+        "https://github.com/snoyberg/file-embed",
+        "https://github.com/snoyberg/githash#readme"
+      ]
+    },
+    {
+      "requested_owner": "ukui",
+      "package_count": 70,
+      "canonical_repo_count": 15,
+      "sample_repo_slugs": [
+        "ukui/biometric-authentication",
+        "ukui/kylin-display-switch",
+        "ukui/kylin-nm",
+        "ukui/kylin-video",
+        "ukui/peony-extensions",
+        "ukui/ukui-biometric-auth",
+        "ukui/ukui-biometric-manager",
+        "ukui/ukui-control-center"
+      ],
+      "sample_package_ids": [
+        "biometric-auth@0.9.71-1+b1",
+        "biometric-driver-community-multidevice@0.9.71-1+b1",
+        "biometric-utils@0.9.71-1+b1",
+        "kylin-display-switch@3.0.14-1+b1",
+        "kylin-nm@3.0.3-1",
+        "kylin-video@3.1.3-5",
+        "libbiometric-dev@0.9.71-1+b1",
+        "libbiometric0@0.9.71-1+b1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/ukui/biometric-authentication.git",
+        "https://github.com/ukui/kylin-display-switch",
+        "https://github.com/ukui/kylin-nm",
+        "https://github.com/ukui/kylin-video",
+        "https://github.com/ukui/peony-extensions",
+        "https://github.com/ukui/ukui-biometric-auth",
+        "https://github.com/ukui/ukui-biometric-manager",
+        "https://github.com/ukui/ukui-control-center"
+      ]
+    },
+    {
+      "requested_owner": "lxqt",
+      "package_count": 66,
+      "canonical_repo_count": 30,
+      "sample_repo_slugs": [
+        "lxqt/compton-conf",
+        "lxqt/libfm-qt",
+        "lxqt/liblxqt",
+        "lxqt/libqtxdg",
+        "lxqt/libsysstat",
+        "lxqt/lximage-qt",
+        "lxqt/lxqt-about",
+        "lxqt/lxqt-admin"
+      ],
+      "sample_package_ids": [
+        "compton-conf-l10n@0.16.0-2",
+        "compton-conf@0.16.0-2",
+        "libfm-qt-dev@1.2.1-1+b1",
+        "libfm-qt-l10n@1.2.1-1",
+        "libfm-qt12@1.2.1-1+b1",
+        "liblxqt-backlight-helper@1.2.0-8",
+        "liblxqt-globalkeys-ui1-dev@1.2.0-1",
+        "liblxqt-globalkeys-ui1@1.2.0-1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/lxqt/compton-conf",
+        "https://github.com/lxqt/libfm-qt",
+        "https://github.com/lxqt/liblxqt",
+        "https://github.com/lxqt/libqtxdg",
+        "https://github.com/lxqt/libsysstat",
+        "https://github.com/lxqt/lximage-qt",
+        "https://github.com/lxqt/lxqt-about",
+        "https://github.com/lxqt/lxqt-admin"
+      ]
+    },
+    {
+      "requested_owner": "storaged-project",
+      "package_count": 66,
+      "canonical_repo_count": 2,
+      "sample_repo_slugs": [
+        "storaged-project/libblockdev",
+        "storaged-project/libbytesize"
+      ],
+      "sample_package_ids": [
+        "gir1.2-blockdev-2.0@2.26-1",
+        "gir1.2-blockdev-2.0@2.28-2+deb12u1",
+        "libblockdev-btrfs-dev@2.28-2+deb12u1",
+        "libblockdev-btrfs2@2.28-2+deb12u1",
+        "libblockdev-crypto-dev@2.26-1",
+        "libblockdev-crypto-dev@2.28-2+deb12u1",
+        "libblockdev-crypto2@2.26-1",
+        "libblockdev-crypto2@2.28-2+deb12u1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm",
+        "ubuntu-jammy"
+      ],
+      "sample_homepages": [
+        "https://github.com/storaged-project/libblockdev",
+        "https://github.com/storaged-project/libbytesize"
+      ]
+    },
+    {
+      "requested_owner": "haskell-gi",
+      "package_count": 60,
+      "canonical_repo_count": 1,
+      "sample_repo_slugs": [
+        "haskell-gi/haskell-gi"
+      ],
+      "sample_package_ids": [
+        "libghc-gi-atk-dev@2.0.25-1",
+        "libghc-gi-atk-doc@2.0.25-1",
+        "libghc-gi-atk-prof@2.0.25-1",
+        "libghc-gi-cairo-dev@1.0.27-1",
+        "libghc-gi-cairo-doc@1.0.27-1",
+        "libghc-gi-cairo-prof@1.0.27-1",
+        "libghc-gi-dbusmenu-dev@0.4.11-1",
+        "libghc-gi-dbusmenu-doc@0.4.11-1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/haskell-gi/haskell-gi"
+      ]
+    },
+    {
+      "requested_owner": "burntsushi",
+      "package_count": 59,
+      "canonical_repo_count": 22,
+      "sample_repo_slugs": [
+        "BurntSushi/aho-corasick",
+        "BurntSushi/bstr",
+        "BurntSushi/byteorder",
+        "BurntSushi/fst",
+        "BurntSushi/locker",
+        "BurntSushi/memchr",
+        "BurntSushi/quickcheck",
+        "BurntSushi/regex-automata"
+      ],
+      "sample_package_ids": [
+        "golang-github-burntsushi-locker-dev@0.0~git20171006.a6e239e-3",
+        "golang-github-burntsushi-toml-dev@1.2.0-2",
+        "golang-github-burntsushi-xgb-dev@0.0~git20210121.deaf085-1",
+        "librust-aho-corasick-dev@0.7.19-1",
+        "librust-bstr+default-dev@0.2.17-1+b1",
+        "librust-bstr+lazy-static-dev@0.2.17-1+b1",
+        "librust-bstr+regex-automata-dev@0.2.17-1+b1",
+        "librust-bstr+serde-dev@0.2.17-1+b1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/BurntSushi/aho-corasick",
+        "https://github.com/BurntSushi/bstr",
+        "https://github.com/BurntSushi/byteorder",
+        "https://github.com/BurntSushi/fst",
+        "https://github.com/BurntSushi/locker",
+        "https://github.com/BurntSushi/memchr",
+        "https://github.com/BurntSushi/quickcheck",
+        "https://github.com/BurntSushi/regex-automata"
+      ]
+    },
+    {
+      "requested_owner": "ayatanaindicators",
+      "package_count": 54,
+      "canonical_repo_count": 17,
+      "sample_repo_slugs": [
+        "AyatanaIndicators/ayatana-ido",
+        "AyatanaIndicators/ayatana-indicator-application",
+        "AyatanaIndicators/ayatana-indicator-bluetooth",
+        "AyatanaIndicators/ayatana-indicator-datetime",
+        "AyatanaIndicators/ayatana-indicator-display",
+        "AyatanaIndicators/ayatana-indicator-keyboard",
+        "AyatanaIndicators/ayatana-indicator-messages",
+        "AyatanaIndicators/ayatana-indicator-notifications"
+      ],
+      "sample_package_ids": [
+        "ayatana-indicator-application@22.2.0-1+b1",
+        "ayatana-indicator-bluetooth@22.9.1-1",
+        "ayatana-indicator-common@0.9.8-1",
+        "ayatana-indicator-datetime@22.9.1-1+deb12u1",
+        "ayatana-indicator-display@22.9.4-1",
+        "ayatana-indicator-keyboard@22.9.1-2",
+        "ayatana-indicator-messages@22.9.0-1+b1",
+        "ayatana-indicator-notifications@22.9.0-1+b1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm",
+        "ubuntu-jammy"
+      ],
+      "sample_homepages": [
+        "https://github.com/AyatanaIndicators/ayatana-ido",
+        "https://github.com/AyatanaIndicators/ayatana-indicator-application",
+        "https://github.com/AyatanaIndicators/ayatana-indicator-bluetooth",
+        "https://github.com/AyatanaIndicators/ayatana-indicator-datetime",
+        "https://github.com/AyatanaIndicators/ayatana-indicator-display",
+        "https://github.com/AyatanaIndicators/ayatana-indicator-keyboard",
+        "https://github.com/AyatanaIndicators/ayatana-indicator-messages",
+        "https://github.com/AyatanaIndicators/ayatana-indicator-notifications"
+      ]
+    },
+    {
+      "requested_owner": "linuxdeepin",
+      "package_count": 51,
+      "canonical_repo_count": 32,
+      "sample_repo_slugs": [
+        "linuxdeepin/dde-account-faces",
+        "linuxdeepin/dde-calendar",
+        "linuxdeepin/dde-network-utils",
+        "linuxdeepin/dde-qt-dbus-factory",
+        "linuxdeepin/deepin-album",
+        "linuxdeepin/deepin-boot-maker",
+        "linuxdeepin/deepin-calculator",
+        "linuxdeepin/deepin-deb-installer"
+      ],
+      "sample_package_ids": [
+        "dde-account-faces@1.0.12.1-1",
+        "dde-calendar@5.9.1-3+b1",
+        "dde-qt5integration@5.5.23-1+b4",
+        "deepin-album@5.9.1+dfsg-1",
+        "deepin-boot-maker@5.7.8+dfsg-2",
+        "deepin-calculator@5.7.21-1",
+        "deepin-deb-installer@5.12.4-1",
+        "deepin-gettext-tools@1.0.10-1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/linuxdeepin/dde-account-faces",
+        "https://github.com/linuxdeepin/dde-calendar",
+        "https://github.com/linuxdeepin/dde-network-utils",
+        "https://github.com/linuxdeepin/dde-qt-dbus-factory",
+        "https://github.com/linuxdeepin/deepin-album",
+        "https://github.com/linuxdeepin/deepin-boot-maker",
+        "https://github.com/linuxdeepin/deepin-calculator",
+        "https://github.com/linuxdeepin/deepin-deb-installer"
+      ]
+    },
+    {
+      "requested_owner": "openprinting",
+      "package_count": 48,
+      "canonical_repo_count": 9,
+      "sample_repo_slugs": [
+        "OpenPrinting/cpdb-backend-cups",
+        "OpenPrinting/cpdb-backend-file",
+        "OpenPrinting/cpdb-libs",
+        "OpenPrinting/cups",
+        "OpenPrinting/goipp",
+        "OpenPrinting/ipp-usb",
+        "OpenPrinting/pycups",
+        "OpenPrinting/pyppd"
+      ],
+      "sample_package_ids": [
+        "cpdb-backend-cups@1.1.1-1+b1",
+        "cpdb-backend-file@1.0.1-1+b1",
+        "cups-bsd@2.4.1op1-1ubuntu4",
+        "cups-bsd@2.4.2-3+deb12u9",
+        "cups-client@2.4.1op1-1ubuntu4",
+        "cups-client@2.4.2-3+deb12u9",
+        "cups-common@2.4.1op1-1ubuntu4",
+        "cups-common@2.4.2-3+deb12u9"
+      ],
+      "sample_input_names": [
+        "debian-bookworm",
+        "ubuntu-jammy"
+      ],
+      "sample_homepages": [
+        "https://github.com/OpenPrinting/cpdb-backend-cups",
+        "https://github.com/OpenPrinting/cpdb-backend-file",
+        "https://github.com/OpenPrinting/cpdb-libs",
+        "https://github.com/OpenPrinting/cups/",
+        "https://github.com/OpenPrinting/goipp",
+        "https://github.com/OpenPrinting/ipp-usb",
+        "https://github.com/OpenPrinting/pycups",
+        "https://github.com/OpenPrinting/pyppd/"
+      ]
+    },
+    {
+      "requested_owner": "yesodweb",
+      "package_count": 48,
+      "canonical_repo_count": 6,
+      "sample_repo_slugs": [
+        "yesodweb/Shelly.hs",
+        "yesodweb/authenticate",
+        "yesodweb/clientsession",
+        "yesodweb/css-text",
+        "yesodweb/haskell-xss-sanitize",
+        "yesodweb/wai"
+      ],
+      "sample_package_ids": [
+        "libghc-authenticate-dev@1.3.5.1-1+b4",
+        "libghc-authenticate-doc@1.3.5.1-1",
+        "libghc-authenticate-oauth-dev@1.7-1+b3",
+        "libghc-authenticate-oauth-doc@1.7-1",
+        "libghc-authenticate-oauth-prof@1.7-1+b3",
+        "libghc-authenticate-prof@1.3.5.1-1+b4",
+        "libghc-auto-update-dev@0.1.6-2+b2",
+        "libghc-auto-update-doc@0.1.6-2"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "http://github.com/yesodweb/authenticate",
+        "http://github.com/yesodweb/wai",
+        "https://github.com/yesodweb/Shelly.hs",
+        "https://github.com/yesodweb/authenticate",
+        "https://github.com/yesodweb/clientsession/tree/master",
+        "https://github.com/yesodweb/css-text.git#readme",
+        "https://github.com/yesodweb/haskell-xss-sanitize",
+        "https://github.com/yesodweb/wai"
+      ]
+    },
+    {
+      "requested_owner": "haskell",
+      "package_count": 47,
+      "canonical_repo_count": 14,
+      "sample_repo_slugs": [
+        "haskell/HTTP",
+        "haskell/aeson",
+        "haskell/base16-bytestring",
+        "haskell/base64-bytestring",
+        "haskell/criterion",
+        "haskell/hackage-security",
+        "haskell/haskell-mode",
+        "haskell/network"
+      ],
+      "sample_package_ids": [
+        "elpa-haskell-mode@17.2-5",
+        "haskell-mode@17.2-5",
+        "libghc-aeson-dev@2.0.3.0-1+b5",
+        "libghc-aeson-doc@2.0.3.0-1",
+        "libghc-aeson-prof@2.0.3.0-1+b5",
+        "libghc-attoparsec-iso8601-dev@1.0.2.1-1+b2",
+        "libghc-attoparsec-iso8601-doc@1.0.2.1-1",
+        "libghc-attoparsec-iso8601-prof@1.0.2.1-1+b2"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/haskell/HTTP",
+        "https://github.com/haskell/aeson",
+        "https://github.com/haskell/base16-bytestring",
+        "https://github.com/haskell/base64-bytestring",
+        "https://github.com/haskell/criterion",
+        "https://github.com/haskell/hackage-security",
+        "https://github.com/haskell/haskell-mode",
+        "https://github.com/haskell/network"
+      ]
+    },
+    {
+      "requested_owner": "fpco",
+      "package_count": 46,
+      "canonical_repo_count": 13,
+      "sample_repo_slugs": [
+        "fpco/haskell-filesystem",
+        "fpco/haskell-ide",
+        "fpco/http-reverse-proxy",
+        "fpco/optparse-simple",
+        "fpco/pid1",
+        "fpco/safe-exceptions",
+        "fpco/say",
+        "fpco/store"
+      ],
+      "sample_package_ids": [
+        "libghc-http-reverse-proxy-dev@0.6.0.1-1+b4",
+        "libghc-http-reverse-proxy-doc@0.6.0.1-1",
+        "libghc-http-reverse-proxy-prof@0.6.0.1-1+b4",
+        "libghc-optparse-simple-dev@0.1.1.4-1+b3",
+        "libghc-optparse-simple-doc@0.1.1.4-1",
+        "libghc-optparse-simple-prof@0.1.1.4-1+b3",
+        "libghc-pid1-dev@0.1.3.0-1+b2",
+        "libghc-pid1-doc@0.1.3.0-1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/fpco/haskell-filesystem",
+        "https://github.com/fpco/haskell-ide",
+        "https://github.com/fpco/http-reverse-proxy",
+        "https://github.com/fpco/optparse-simple#readme",
+        "https://github.com/fpco/pid1#readme",
+        "https://github.com/fpco/safe-exceptions",
+        "https://github.com/fpco/say#readme",
+        "https://github.com/fpco/store#readme"
+      ]
+    },
+    {
+      "requested_owner": "clusterlabs",
+      "package_count": 45,
+      "canonical_repo_count": 9,
+      "sample_repo_slugs": [
+        "ClusterLabs/booth",
+        "ClusterLabs/cluster-glue",
+        "ClusterLabs/fence-agents",
+        "ClusterLabs/ha_cluster_exporter",
+        "ClusterLabs/pcs",
+        "ClusterLabs/resource-agents",
+        "ClusterLabs/sbd",
+        "clusterlabs/PAF"
+      ],
+      "sample_package_ids": [
+        "booth-pacemaker@1.0-283-g9d4029a-2+deb12u1",
+        "booth@1.0-283-g9d4029a-2+deb12u1",
+        "cluster-glue-dev@1.0.12-20ubuntu3",
+        "cluster-glue-dev@1.0.12-21+b2",
+        "cluster-glue@1.0.12-21+b2",
+        "doxygen2man@2.0.6-2",
+        "fence-agents-base@4.7.1-1ubuntu8",
+        "fence-agents-common@4.7.1-1ubuntu8"
+      ],
+      "sample_input_names": [
+        "debian-bookworm",
+        "ubuntu-jammy"
+      ],
+      "sample_homepages": [
+        "http://clusterlabs.github.io/PAF/",
+        "https://github.com/ClusterLabs/booth",
+        "https://github.com/ClusterLabs/cluster-glue",
+        "https://github.com/ClusterLabs/fence-agents",
+        "https://github.com/ClusterLabs/ha_cluster_exporter",
+        "https://github.com/ClusterLabs/pcs",
+        "https://github.com/ClusterLabs/resource-agents",
+        "https://github.com/ClusterLabs/sbd/"
+      ]
+    },
+    {
+      "requested_owner": "substack",
+      "package_count": 44,
+      "canonical_repo_count": 44,
+      "sample_repo_slugs": [
+        "substack/astw",
+        "substack/brfs",
+        "substack/browser-pack",
+        "substack/browser-unpack",
+        "substack/deps-sort",
+        "substack/difflet",
+        "substack/https-browserify",
+        "substack/jsonify"
+      ],
+      "sample_package_ids": [
+        "node-ap@0.2.0-2",
+        "node-archy@1.0.0-6",
+        "node-astw@2.2.0-8",
+        "node-brfs@2.0.2-3",
+        "node-browser-pack@6.1.0+ds+~6.1.1-3",
+        "node-browser-unpack@1.4.2-4",
+        "node-bufferlist@0.1.0-3",
+        "node-buffers@0.1.1-5"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/substack/astw",
+        "https://github.com/substack/brfs",
+        "https://github.com/substack/browser-pack",
+        "https://github.com/substack/browser-unpack",
+        "https://github.com/substack/deps-sort",
+        "https://github.com/substack/difflet",
+        "https://github.com/substack/https-browserify",
+        "https://github.com/substack/jsonify"
+      ]
+    },
+    {
+      "requested_owner": "processone",
+      "package_count": 43,
+      "canonical_repo_count": 22,
+      "sample_repo_slugs": [
+        "processone/cache_tab",
+        "processone/eimp",
+        "processone/ejabberd-contrib",
+        "processone/epam",
+        "processone/erlang-sqlite3",
+        "processone/esip",
+        "processone/ezlib",
+        "processone/fast_tls"
+      ],
+      "sample_package_ids": [
+        "ejabberd-contrib@0.2023.01.25~dfsg0-1",
+        "ejabberd-mod-cron@0.2023.01.25~dfsg0-1",
+        "ejabberd-mod-default-contacts@0.2023.01.25~dfsg0-1",
+        "ejabberd-mod-default-rooms@0.2023.01.25~dfsg0-1",
+        "ejabberd-mod-deny-omemo@0.2023.01.25~dfsg0-1",
+        "ejabberd-mod-filter@0.2023.01.25~dfsg0-1",
+        "ejabberd-mod-grafite@0.2023.01.25~dfsg0-1",
+        "ejabberd-mod-irc@0.2023.01.25~dfsg0-1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/processone/cache_tab",
+        "https://github.com/processone/eimp",
+        "https://github.com/processone/ejabberd-contrib",
+        "https://github.com/processone/epam",
+        "https://github.com/processone/erlang-sqlite3",
+        "https://github.com/processone/esip",
+        "https://github.com/processone/ezlib",
+        "https://github.com/processone/fast_tls"
+      ]
+    },
+    {
+      "requested_owner": "savonet",
+      "package_count": 43,
+      "canonical_repo_count": 22,
+      "sample_repo_slugs": [
+        "savonet/ocaml-alsa",
+        "savonet/ocaml-ao",
+        "savonet/ocaml-bjack",
+        "savonet/ocaml-dssi",
+        "savonet/ocaml-dtools",
+        "savonet/ocaml-ffmpeg",
+        "savonet/ocaml-flac",
+        "savonet/ocaml-frei0r"
+      ],
+      "sample_package_ids": [
+        "libalsa-ocaml-dev@0.3.0-1+b2",
+        "libalsa-ocaml@0.3.0-1+b2",
+        "libao-ocaml-dev@0.2.4-1",
+        "libao-ocaml@0.2.4-1",
+        "libbjack-ocaml-dev@0.1.6-1+b1",
+        "libbjack-ocaml@0.1.6-1+b1",
+        "libdssi-ocaml-dev@0.1.5-1",
+        "libdssi-ocaml@0.1.5-1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/savonet/ocaml-alsa",
+        "https://github.com/savonet/ocaml-ao",
+        "https://github.com/savonet/ocaml-bjack",
+        "https://github.com/savonet/ocaml-dssi",
+        "https://github.com/savonet/ocaml-dtools",
+        "https://github.com/savonet/ocaml-ffmpeg",
+        "https://github.com/savonet/ocaml-flac",
+        "https://github.com/savonet/ocaml-frei0r"
+      ]
+    },
+    {
+      "requested_owner": "jgm",
+      "package_count": 41,
+      "canonical_repo_count": 11,
+      "sample_repo_slugs": [
+        "jgm/cmark-hs",
+        "jgm/commonmark-hs",
+        "jgm/doclayout",
+        "jgm/doctemplates",
+        "jgm/emojis",
+        "jgm/pandocfilters",
+        "jgm/recaptcha",
+        "jgm/skylighting"
+      ],
+      "sample_package_ids": [
+        "libghc-cmark-dev@0.6+ds1-4+b2",
+        "libghc-cmark-doc@0.6+ds1-4",
+        "libghc-cmark-prof@0.6+ds1-4+b2",
+        "libghc-commonmark-dev@0.2.2-1+b2",
+        "libghc-commonmark-doc@0.2.2-1",
+        "libghc-commonmark-extensions-dev@0.2.3.3-1+b1",
+        "libghc-commonmark-extensions-doc@0.2.3.3-1",
+        "libghc-commonmark-extensions-prof@0.2.3.3-1+b1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "http://github.com/jgm/recaptcha/tree/master",
+        "https://github.com/jgm/cmark-hs",
+        "https://github.com/jgm/commonmark-hs",
+        "https://github.com/jgm/doclayout",
+        "https://github.com/jgm/doctemplates#readme",
+        "https://github.com/jgm/emojis#readme",
+        "https://github.com/jgm/pandocfilters",
+        "https://github.com/jgm/skylighting"
+      ]
+    },
+    {
+      "requested_owner": "linux-rdma",
+      "package_count": 40,
+      "canonical_repo_count": 5,
+      "sample_repo_slugs": [
+        "linux-rdma/ibsim",
+        "linux-rdma/opensm",
+        "linux-rdma/perftest",
+        "linux-rdma/qperf",
+        "linux-rdma/rdma-core"
+      ],
+      "sample_package_ids": [
+        "ibacm@44.0-2",
+        "ibsim-utils@0.10-2",
+        "ibverbs-providers@39.0-1",
+        "ibverbs-providers@44.0-2",
+        "ibverbs-utils@44.0-2",
+        "infiniband-diags@44.0-2",
+        "libibmad-dev@39.0-1",
+        "libibmad-dev@44.0-2"
+      ],
+      "sample_input_names": [
+        "debian-bookworm",
+        "ubuntu-jammy"
+      ],
+      "sample_homepages": [
+        "https://github.com/linux-rdma/ibsim/",
+        "https://github.com/linux-rdma/opensm",
+        "https://github.com/linux-rdma/perftest",
+        "https://github.com/linux-rdma/qperf",
+        "https://github.com/linux-rdma/rdma-core"
+      ]
+    },
+    {
+      "requested_owner": "ament",
+      "package_count": 40,
+      "canonical_repo_count": 4,
+      "sample_repo_slugs": [
+        "ament/ament_cmake",
+        "ament/ament_index",
+        "ament/ament_lint",
+        "ament/ament_package"
+      ],
+      "sample_package_ids": [
+        "ament-cmake-clang-format@0.13.2-4",
+        "ament-cmake-clang-tidy@0.13.2-4",
+        "ament-cmake-copyright@0.13.2-4",
+        "ament-cmake-core@1.5.2-2",
+        "ament-cmake-cppcheck@0.13.2-4",
+        "ament-cmake-cpplint@0.13.2-4",
+        "ament-cmake-flake8@0.13.2-4",
+        "ament-cmake-googletest@1.5.2-2"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/ament/ament_cmake",
+        "https://github.com/ament/ament_index",
+        "https://github.com/ament/ament_lint",
+        "https://github.com/ament/ament_package/wiki"
+      ]
+    },
+    {
+      "requested_owner": "isaacs",
+      "package_count": 39,
+      "canonical_repo_count": 37,
+      "sample_repo_slugs": [
+        "isaacs/abbrev-js",
+        "isaacs/block-stream",
+        "isaacs/chownr",
+        "isaacs/core-util-is",
+        "isaacs/fs.realpath",
+        "isaacs/fstream-ignore",
+        "isaacs/inflight",
+        "isaacs/inherits"
+      ],
+      "sample_package_ids": [
+        "libjs-inherits@2.0.4-6",
+        "libjs-sax@1.2.4+~1.2.4-2",
+        "node-abbrev@1.1.1+~1.1.2-1",
+        "node-block-stream@0.0.9-5",
+        "node-chownr@2.0.0-2",
+        "node-core-util-is@1.0.3-1",
+        "node-fs.realpath@1.0.0-3",
+        "node-fstream-ignore@1.0.5-4+deb12u1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/isaacs/abbrev-js",
+        "https://github.com/isaacs/block-stream",
+        "https://github.com/isaacs/chownr#readme",
+        "https://github.com/isaacs/core-util-is",
+        "https://github.com/isaacs/fs.realpath",
+        "https://github.com/isaacs/fstream-ignore",
+        "https://github.com/isaacs/inflight",
+        "https://github.com/isaacs/inherits"
+      ]
+    },
+    {
+      "requested_owner": "arcticaproject",
+      "package_count": 38,
+      "canonical_repo_count": 9,
+      "sample_repo_slugs": [
+        "ArcticaProject/arctica-greeter",
+        "ArcticaProject/libpam-freerdp2",
+        "ArcticaProject/libpam-x2go",
+        "ArcticaProject/librda",
+        "ArcticaProject/lightdm-remote-session-freerdp2",
+        "ArcticaProject/lightdm-remote-session-x2go",
+        "ArcticaProject/nx-libs",
+        "ArcticaProject/remote-logon-config-agent"
+      ],
+      "sample_package_ids": [
+        "arctica-greeter-guest-session@0.99.3.0-1+deb12u2",
+        "arctica-greeter-remote-logon@0.99.3.0-1+deb12u2",
+        "arctica-greeter-theme-debian-futureprototype@0.99.3.0-1+deb12u2",
+        "arctica-greeter-theme-debian-softwaves@0.99.3.0-1+deb12u2",
+        "arctica-greeter-theme-debian@0.99.3.0-1+deb12u2",
+        "arctica-greeter@0.99.3.0-1+deb12u2",
+        "gir1.2-rda-1.0@0.0.5-1.1",
+        "libnx-x11-6@2:3.5.99.26-5+deb12u1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/ArcticaProject/arctica-greeter/",
+        "https://github.com/ArcticaProject/libpam-freerdp2",
+        "https://github.com/ArcticaProject/libpam-x2go",
+        "https://github.com/ArcticaProject/librda",
+        "https://github.com/ArcticaProject/lightdm-remote-session-freerdp2",
+        "https://github.com/ArcticaProject/lightdm-remote-session-x2go",
+        "https://github.com/ArcticaProject/nx-libs/",
+        "https://github.com/ArcticaProject/remote-logon-config-agent"
+      ]
+    },
+    {
+      "requested_owner": "indilib",
+      "package_count": 38,
+      "canonical_repo_count": 1,
+      "sample_repo_slugs": [
+        "indilib/indi-3rdparty"
+      ],
+      "sample_package_ids": [
+        "indi-aagcloudwatcher-ng@1.7+20230106180155-1",
+        "indi-aok@2.0+20221222093242-1",
+        "indi-apogee@1.9+20221223184417-1",
+        "indi-armadillo-platypus@1.0+20221226082641-1",
+        "indi-astrolink4@0.1+20221223182627-1",
+        "indi-astromechfoc@0.2+20221223181816-1",
+        "indi-avalon@1.12+20221223132122-1",
+        "indi-beefocus@0.1+20221222010828-1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/indilib/indi-3rdparty",
+        "https://github.com/indilib/indi-3rdparty/tree/master/libapogee"
+      ]
+    },
+    {
+      "requested_owner": "janestreet",
+      "package_count": 37,
+      "canonical_repo_count": 19,
+      "sample_repo_slugs": [
+        "janestreet/base",
+        "janestreet/bin_prot",
+        "janestreet/fieldslib",
+        "janestreet/ocaml-compiler-libs",
+        "janestreet/ocaml-parsexp",
+        "janestreet/ppx_bin_prot",
+        "janestreet/ppx_compare",
+        "janestreet/ppx_custom_printf"
+      ],
+      "sample_package_ids": [
+        "libbase-ocaml-dev@0.15.1-1",
+        "libbase-ocaml@0.15.1-1",
+        "libbin-prot-ocaml-dev@1:0.15.0-1+b1",
+        "libbin-prot-ocaml@1:0.15.0-1+b1",
+        "libfieldslib-ocaml-dev@1:0.15.0-1",
+        "libfieldslib-ocaml@1:0.15.0-1",
+        "libocaml-compiler-libs-ocaml-dev@0.12.4-1+b2",
+        "libparsexp-ocaml-dev@0.15.0-1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/janestreet/base",
+        "https://github.com/janestreet/bin_prot",
+        "https://github.com/janestreet/fieldslib",
+        "https://github.com/janestreet/ocaml-compiler-libs",
+        "https://github.com/janestreet/ocaml-parsexp",
+        "https://github.com/janestreet/ppx_bin_prot",
+        "https://github.com/janestreet/ppx_compare",
+        "https://github.com/janestreet/ppx_custom_printf"
+      ]
+    },
+    {
+      "requested_owner": "rpm-software-management",
+      "package_count": 37,
+      "canonical_repo_count": 10,
+      "sample_repo_slugs": [
+        "rpm-software-management/createrepo_c",
+        "rpm-software-management/deltarpm",
+        "rpm-software-management/dnf",
+        "rpm-software-management/dnf-plugins-core",
+        "rpm-software-management/drpm",
+        "rpm-software-management/libcomps",
+        "rpm-software-management/libdnf",
+        "rpm-software-management/librepo"
+      ],
+      "sample_package_ids": [
+        "createrepo-c@0.17.3-2",
+        "deltarpm@3.6.3+dfsg-2+b3",
+        "dnf-data@4.14.0-3+deb12u1",
+        "dnf-doc@4.14.0-3+deb12u1",
+        "dnf-plugins-core@4.3.1-3",
+        "dnf@4.14.0-3+deb12u1",
+        "libcomps-dev@0.1.19-2",
+        "libcomps-doc@0.1.19-2"
+      ],
+      "sample_input_names": [
+        "debian-bookworm",
+        "ubuntu-jammy"
+      ],
+      "sample_homepages": [
+        "https://github.com/rpm-software-management/createrepo_c/",
+        "https://github.com/rpm-software-management/deltarpm",
+        "https://github.com/rpm-software-management/dnf",
+        "https://github.com/rpm-software-management/dnf-plugins-core",
+        "https://github.com/rpm-software-management/drpm",
+        "https://github.com/rpm-software-management/libcomps",
+        "https://github.com/rpm-software-management/libdnf",
+        "https://github.com/rpm-software-management/librepo"
+      ]
+    },
+    {
+      "requested_owner": "alexcrichton",
+      "package_count": 36,
+      "canonical_repo_count": 17,
+      "sample_repo_slugs": [
+        "alexcrichton/backtrace-rs",
+        "alexcrichton/bzip2-rs",
+        "alexcrichton/cc-rs",
+        "alexcrichton/cfg-if",
+        "alexcrichton/cmake-rs",
+        "alexcrichton/curl-rust",
+        "alexcrichton/filetime",
+        "alexcrichton/jobserver-rs"
+      ],
+      "sample_package_ids": [
+        "librust-backtrace-sys+compiler-builtins-dev@0.1.37-1+b1",
+        "librust-backtrace-sys+core-dev@0.1.37-1+b1",
+        "librust-backtrace-sys+rustc-dep-of-std-dev@0.1.37-1+b1",
+        "librust-backtrace-sys-dev@0.1.37-1+b1",
+        "librust-bzip2-dev@0.4.4-1",
+        "librust-bzip2-sys-dev@0.1.11-1",
+        "librust-cc+jobserver-dev@1.0.73-1",
+        "librust-cc-dev@1.0.73-1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/alexcrichton/backtrace-rs",
+        "https://github.com/alexcrichton/bzip2-rs",
+        "https://github.com/alexcrichton/cc-rs",
+        "https://github.com/alexcrichton/cfg-if",
+        "https://github.com/alexcrichton/cmake-rs",
+        "https://github.com/alexcrichton/curl-rust",
+        "https://github.com/alexcrichton/filetime",
+        "https://github.com/alexcrichton/jobserver-rs"
+      ]
+    },
+    {
+      "requested_owner": "corosync",
+      "package_count": 36,
+      "canonical_repo_count": 2,
+      "sample_repo_slugs": [
+        "corosync/corosync",
+        "corosync/corosync-qdevice"
+      ],
+      "sample_package_ids": [
+        "corosync-doc@3.1.6-1ubuntu1",
+        "corosync-doc@3.1.7-1+deb12u1",
+        "corosync-notifyd@3.1.7-1+deb12u1",
+        "corosync-qdevice@3.0.3-1",
+        "corosync-qnetd@3.0.3-1",
+        "corosync-vqsim@3.1.7-1+deb12u1",
+        "corosync@3.1.6-1ubuntu1",
+        "corosync@3.1.7-1+deb12u1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm",
+        "ubuntu-jammy"
+      ],
+      "sample_homepages": [
+        "https://corosync.github.io/corosync/",
+        "https://github.com/corosync/corosync-qdevice"
+      ]
+    },
+    {
+      "requested_owner": "mirage",
+      "package_count": 35,
+      "canonical_repo_count": 14,
+      "sample_repo_slugs": [
+        "mirage/alcotest",
+        "mirage/bigarray-compat",
+        "mirage/ca-certs",
+        "mirage/eqaf",
+        "mirage/mirage-crypto",
+        "mirage/mmap",
+        "mirage/ocaml-base64",
+        "mirage/ocaml-cohttp"
+      ],
+      "sample_package_ids": [
+        "libalcotest-ocaml-dev@1.6.0-1+b1",
+        "libbase64-ocaml-dev@3.5.0-1+b1",
+        "libbase64-ocaml@3.5.0-1+b1",
+        "libbigarray-compat-ocaml-dev@1.1.0-1",
+        "libbigarray-compat-ocaml@1.1.0-1",
+        "libca-certs-ocaml-dev@0.2.3-1+b2",
+        "libca-certs-ocaml@0.2.3-1+b2",
+        "libcohttp-lwt-jsoo-ocaml-dev@4.0.0-3+b5"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/mirage/alcotest",
+        "https://github.com/mirage/bigarray-compat",
+        "https://github.com/mirage/ca-certs",
+        "https://github.com/mirage/eqaf",
+        "https://github.com/mirage/mirage-crypto",
+        "https://github.com/mirage/mmap",
+        "https://github.com/mirage/ocaml-base64",
+        "https://github.com/mirage/ocaml-cohttp"
+      ]
+    },
+    {
+      "requested_owner": "ndmitchell",
+      "package_count": 34,
+      "canonical_repo_count": 10,
+      "sample_repo_slugs": [
+        "ndmitchell/cmdargs",
+        "ndmitchell/extra",
+        "ndmitchell/filepattern",
+        "ndmitchell/hlint",
+        "ndmitchell/js-dgtable",
+        "ndmitchell/js-flot",
+        "ndmitchell/js-jquery",
+        "ndmitchell/safe"
+      ],
+      "sample_package_ids": [
+        "haskell-js-dgtable-utils@0.5.2-3",
+        "hlint@3.3.6-1+b4",
+        "libghc-cmdargs-dev@0.10.21-1+b3",
+        "libghc-cmdargs-doc@0.10.21-1",
+        "libghc-cmdargs-prof@0.10.21-1+b3",
+        "libghc-extra-dev@1.7.12-1",
+        "libghc-extra-doc@1.7.12-1",
+        "libghc-extra-prof@1.7.12-1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/ndmitchell/cmdargs#readme",
+        "https://github.com/ndmitchell/extra#readme",
+        "https://github.com/ndmitchell/filepattern#readme",
+        "https://github.com/ndmitchell/hlint#readme",
+        "https://github.com/ndmitchell/js-dgtable#readme",
+        "https://github.com/ndmitchell/js-flot#readme",
+        "https://github.com/ndmitchell/js-jquery#readme",
+        "https://github.com/ndmitchell/safe#readme"
+      ]
+    },
+    {
+      "requested_owner": "uim",
+      "package_count": 34,
+      "canonical_repo_count": 3,
+      "sample_repo_slugs": [
+        "uim/sigscheme",
+        "uim/uim",
+        "uim/uim-chewing"
+      ],
+      "sample_package_ids": [
+        "libgcroots-dev@0.9.1-2",
+        "libgcroots0@0.9.1-2",
+        "libsscm-dev@0.9.1-2",
+        "libsscm3@0.9.1-2",
+        "libuim-custom2@1:1.8.8-9.2+b2",
+        "libuim-data@1:1.8.8-9.2",
+        "libuim-dev@1:1.8.8-9.2+b2",
+        "libuim-scm0@1:1.8.8-9.2+b2"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/uim/sigscheme",
+        "https://github.com/uim/uim-chewing/",
+        "https://github.com/uim/uim/wiki"
+      ]
+    },
+    {
+      "requested_owner": "yi-editor",
+      "package_count": 34,
+      "canonical_repo_count": 3,
+      "sample_repo_slugs": [
+        "yi-editor/oo-prototypes",
+        "yi-editor/word-trie",
+        "yi-editor/yi"
+      ],
+      "sample_package_ids": [
+        "libghc-oo-prototypes-dev@0.1.0.0-9+b2",
+        "libghc-oo-prototypes-doc@0.1.0.0-9",
+        "libghc-oo-prototypes-prof@0.1.0.0-9+b2",
+        "libghc-word-trie-dev@0.3.0-10+b1",
+        "libghc-word-trie-doc@0.3.0-10",
+        "libghc-word-trie-prof@0.3.0-10+b1",
+        "libghc-yi-core-dev@0.19.2-2+b2",
+        "libghc-yi-core-doc@0.19.2-2"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/yi-editor/oo-prototypes",
+        "https://github.com/yi-editor/word-trie",
+        "https://github.com/yi-editor/yi#readme"
+      ]
+    },
+    {
+      "requested_owner": "bos",
+      "package_count": 33,
+      "canonical_repo_count": 11,
+      "sample_repo_slugs": [
+        "bos/blaze-textual",
+        "bos/bloomfilter",
+        "bos/configurator",
+        "bos/filemanip",
+        "bos/math-functions",
+        "bos/mwc-random",
+        "bos/pcap",
+        "bos/pool"
+      ],
+      "sample_package_ids": [
+        "libghc-blaze-textual-dev@0.2.2.1-1+b1",
+        "libghc-blaze-textual-doc@0.2.2.1-1",
+        "libghc-blaze-textual-prof@0.2.2.1-1+b1",
+        "libghc-bloomfilter-dev@2.0.1.0-8+b1",
+        "libghc-bloomfilter-doc@2.0.1.0-8",
+        "libghc-bloomfilter-prof@2.0.1.0-8+b1",
+        "libghc-configurator-dev@0.3.0.0-10+b1",
+        "libghc-configurator-doc@0.3.0.0-10"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "http://github.com/bos/blaze-textual",
+        "http://github.com/bos/configurator",
+        "https://github.com/bos/bloomfilter",
+        "https://github.com/bos/filemanip",
+        "https://github.com/bos/math-functions",
+        "https://github.com/bos/mwc-random",
+        "https://github.com/bos/pcap",
+        "https://github.com/bos/pool"
+      ]
+    },
+    {
+      "requested_owner": "phadej",
+      "package_count": 33,
+      "canonical_repo_count": 11,
+      "sample_repo_slugs": [
+        "phadej/aeson-compat",
+        "phadej/aeson-extra",
+        "phadej/boring",
+        "phadej/edit-distance",
+        "phadej/github",
+        "phadej/regex-applicative-text",
+        "phadej/singleton-bool",
+        "phadej/some"
+      ],
+      "sample_package_ids": [
+        "libghc-aeson-compat-dev@0.3.10-1+b4",
+        "libghc-aeson-compat-doc@0.3.10-1",
+        "libghc-aeson-compat-prof@0.3.10-1+b4",
+        "libghc-aeson-extra-dev@0.5.1.1-1+b4",
+        "libghc-aeson-extra-doc@0.5.1.1-1",
+        "libghc-aeson-extra-prof@0.5.1.1-1+b4",
+        "libghc-boring-dev@0.2-2+b1",
+        "libghc-boring-doc@0.2-2"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/phadej/aeson-compat#readme",
+        "https://github.com/phadej/aeson-extra#readme",
+        "https://github.com/phadej/boring",
+        "https://github.com/phadej/edit-distance",
+        "https://github.com/phadej/github",
+        "https://github.com/phadej/regex-applicative-text#readme",
+        "https://github.com/phadej/singleton-bool#readme",
+        "https://github.com/phadej/some"
+      ]
+    },
+    {
+      "requested_owner": "javaee",
+      "package_count": 32,
+      "canonical_repo_count": 22,
+      "sample_repo_slugs": [
+        "javaee/activation",
+        "javaee/el-spec",
+        "javaee/gmbal",
+        "javaee/gmbal-commons",
+        "javaee/gmbal-pfl",
+        "javaee/javaee-jsp-api",
+        "javaee/javaee-spec",
+        "javaee/javaserverfaces-spec"
+      ],
+      "sample_package_ids": [
+        "jaxb@2.3.0.1-10.1",
+        "jaxws@2.3.0.2-2",
+        "libactivation-java@1.2.0-2",
+        "libcodemodel-java@2.6+jaxb2.3.0.1-10.1",
+        "libdtd-parser-java@1.2-1",
+        "libel-api-java@3.0.0-3",
+        "libgmbal-commons-java@3.2.1-b003-1.1",
+        "libgmbal-java@4.0.0-b002-1.1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/javaee/activation",
+        "https://github.com/javaee/el-spec/",
+        "https://github.com/javaee/javaee-jsp-api",
+        "https://github.com/javaee/javax.jws",
+        "https://github.com/javaee/javax.xml.rpc",
+        "https://github.com/javaee/jax-ws-spec",
+        "https://github.com/javaee/jaxb-dtd-parser",
+        "https://github.com/javaee/jaxb-spec"
+      ]
+    },
+    {
+      "requested_owner": "jupyter",
+      "package_count": 32,
+      "canonical_repo_count": 13,
+      "sample_repo_slugs": [
+        "jupyter/jupyter-packaging",
+        "jupyter/jupyter-sphinx-theme",
+        "jupyter/jupyter_client",
+        "jupyter/jupyter_console",
+        "jupyter/jupyter_core",
+        "jupyter/jupyter_kernel_test",
+        "jupyter/jupyter_server",
+        "jupyter/nbclient"
+      ],
+      "sample_package_ids": [
+        "jupyter-client@7.4.9-2",
+        "jupyter-console@6.4.4-2",
+        "jupyter-core@4.12.0-1",
+        "jupyter-nbconvert@6.5.3-3",
+        "jupyter-nbformat@5.5.0-1",
+        "jupyter-notebook@6.4.12-2.2",
+        "jupyter-server@1.23.3-1",
+        "jupyter-sphinx-theme-common@0.0.6+ds1-11"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/jupyter/jupyter-packaging",
+        "https://github.com/jupyter/jupyter-sphinx-theme",
+        "https://github.com/jupyter/jupyter_client",
+        "https://github.com/jupyter/jupyter_console",
+        "https://github.com/jupyter/jupyter_core",
+        "https://github.com/jupyter/jupyter_kernel_test",
+        "https://github.com/jupyter/jupyter_server",
+        "https://github.com/jupyter/nbclient"
+      ]
+    },
+    {
+      "requested_owner": "pothosware",
+      "package_count": 32,
+      "canonical_repo_count": 10,
+      "sample_repo_slugs": [
+        "pothosware/SoapyAirspy",
+        "pothosware/SoapyAudio",
+        "pothosware/SoapyBladeRF",
+        "pothosware/SoapyHackRF",
+        "pothosware/SoapyOsmo",
+        "pothosware/SoapyRTLSDR",
+        "pothosware/SoapyRedPitaya",
+        "pothosware/SoapyRemote"
+      ],
+      "sample_package_ids": [
+        "libsoapysdr-dev@0.8.1-3",
+        "libsoapysdr-doc@0.8.1-3",
+        "libsoapysdr0.8@0.8.1-3",
+        "python3-soapysdr@0.8.1-3",
+        "soapyosmo-common0.8@0.2.5-8",
+        "soapyremote-server@0.5.2-3+b2",
+        "soapysdr-module-airspy@0.2.0-3+b1",
+        "soapysdr-module-all@0.8.1-3"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/pothosware/SoapyAirspy/wiki",
+        "https://github.com/pothosware/SoapyAudio/wiki",
+        "https://github.com/pothosware/SoapyBladeRF/wiki",
+        "https://github.com/pothosware/SoapyHackRF/wiki",
+        "https://github.com/pothosware/SoapyOsmo/wiki",
+        "https://github.com/pothosware/SoapyRTLSDR/wiki",
+        "https://github.com/pothosware/SoapyRedPitaya/wiki",
+        "https://github.com/pothosware/SoapyRemote/wiki"
+      ]
+    },
+    {
+      "requested_owner": "tpm2-software",
+      "package_count": 32,
+      "canonical_repo_count": 5,
+      "sample_repo_slugs": [
+        "tpm2-software/tpm2-openssl",
+        "tpm2-software/tpm2-pkcs11",
+        "tpm2-software/tpm2-pytss",
+        "tpm2-software/tpm2-tools",
+        "tpm2-software/tpm2-tss"
+      ],
+      "sample_package_ids": [
+        "libtpm2-pkcs11-1-dev@1.9.0-0.1",
+        "libtpm2-pkcs11-1@1.9.0-0.1",
+        "libtpm2-pkcs11-tools@1.9.0-0.1",
+        "libtss2-dev@3.2.0-1ubuntu1",
+        "libtss2-dev@3.2.1-3",
+        "libtss2-doc@3.2.1-3",
+        "libtss2-esys-3.0.2-0@3.2.0-1ubuntu1",
+        "libtss2-esys-3.0.2-0@3.2.1-3"
+      ],
+      "sample_input_names": [
+        "debian-bookworm",
+        "ubuntu-jammy"
+      ],
+      "sample_homepages": [
+        "https://github.com/tpm2-software/tpm2-openssl",
+        "https://github.com/tpm2-software/tpm2-pkcs11",
+        "https://github.com/tpm2-software/tpm2-pytss",
+        "https://github.com/tpm2-software/tpm2-tools",
+        "https://github.com/tpm2-software/tpm2-tss"
+      ]
+    },
+    {
+      "requested_owner": "starlink",
+      "package_count": 32,
+      "canonical_repo_count": 1,
+      "sample_repo_slugs": [
+        "Starlink/starjava"
+      ],
+      "sample_package_ids": [
+        "starlink-array-java-doc@0.2+2022.03.23-1",
+        "starlink-array-java@0.2+2022.03.23-1",
+        "starlink-cdf-java-doc@1.0+2022.08.15+dfsg-1",
+        "starlink-cdf-java@1.0+2022.08.15+dfsg-1",
+        "starlink-connect-java-doc@0.1+2020.10.01-2",
+        "starlink-connect-java@0.1+2020.10.01-2",
+        "starlink-datanode-java-doc@1.0+2022.03.23-1",
+        "starlink-datanode-java@1.0+2022.03.23-1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/Starlink/starjava/tree/master/array",
+        "https://github.com/Starlink/starjava/tree/master/cdf",
+        "https://github.com/Starlink/starjava/tree/master/connect",
+        "https://github.com/Starlink/starjava/tree/master/datanode",
+        "https://github.com/Starlink/starjava/tree/master/dpac",
+        "https://github.com/Starlink/starjava/tree/master/ecsv",
+        "https://github.com/Starlink/starjava/tree/master/fits",
+        "https://github.com/Starlink/starjava/tree/master/pal"
+      ]
+    },
+    {
+      "requested_owner": "rime",
+      "package_count": 31,
+      "canonical_repo_count": 24,
+      "sample_repo_slugs": [
+        "rime/brise",
+        "rime/ibus-rime",
+        "rime/librime",
+        "rime/librime-charcode",
+        "rime/rime-array",
+        "rime/rime-bopomofo",
+        "rime/rime-cangjie",
+        "rime/rime-cantonese"
+      ],
+      "sample_package_ids": [
+        "ibus-rime@1.5.0-3",
+        "librime-bin@1.8.5+dfsg1-1",
+        "librime-data-jyutping@0.38.20210909-3",
+        "librime-data-scj6@0.38.20210909-3",
+        "librime-data-stenotype@0.38.20210909-3",
+        "librime-data@0.38.20210909-3",
+        "librime-dev@1.8.5+dfsg1-1",
+        "librime-plugin-charcode@1.8.5+dfsg1~git20230125-1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/rime/brise",
+        "https://github.com/rime/ibus-rime",
+        "https://github.com/rime/librime",
+        "https://github.com/rime/librime-charcode",
+        "https://github.com/rime/rime-array",
+        "https://github.com/rime/rime-bopomofo",
+        "https://github.com/rime/rime-cangjie",
+        "https://github.com/rime/rime-cantonese"
+      ]
+    },
+    {
+      "requested_owner": "latchset",
+      "package_count": 31,
+      "canonical_repo_count": 10,
+      "sample_repo_slugs": [
+        "latchset/clevis",
+        "latchset/custodia",
+        "latchset/jose",
+        "latchset/jwcrypto",
+        "latchset/kdcproxy",
+        "latchset/libverto",
+        "latchset/luksmeta",
+        "latchset/mod_auth_mellon"
+      ],
+      "sample_package_ids": [
+        "clevis-dracut@19-2",
+        "clevis-initramfs@19-2",
+        "clevis-luks@19-2",
+        "clevis-systemd@19-2",
+        "clevis-tpm2@19-2",
+        "clevis-udisks2@19-2",
+        "clevis@19-2",
+        "custodia@0.6.0-5"
+      ],
+      "sample_input_names": [
+        "debian-bookworm",
+        "ubuntu-jammy"
+      ],
+      "sample_homepages": [
+        "http://github.com/latchset/kdcproxy",
+        "https://github.com/latchset/clevis",
+        "https://github.com/latchset/custodia",
+        "https://github.com/latchset/jose",
+        "https://github.com/latchset/jwcrypto",
+        "https://github.com/latchset/libverto/",
+        "https://github.com/latchset/luksmeta",
+        "https://github.com/latchset/mod_auth_mellon/"
+      ]
+    },
+    {
+      "requested_owner": "opensuse",
+      "package_count": 30,
+      "canonical_repo_count": 11,
+      "sample_repo_slugs": [
+        "openSUSE/apache2-mod_xforward",
+        "openSUSE/catatonit",
+        "openSUSE/fcoe-utils",
+        "openSUSE/hwinfo",
+        "openSUSE/libeconf",
+        "openSUSE/libsolv",
+        "openSUSE/libzypp",
+        "openSUSE/perl-BSSolv"
+      ],
+      "sample_package_ids": [
+        "catatonit@0.1.7-1+b2",
+        "daps@3.3.2+cleaned1-4",
+        "fcoe-utils@1.0.34-2+b1",
+        "hwinfo@21.82-1",
+        "libapache2-mod-xforward@0.6-1+b2",
+        "libbssolv-perl@0.17-4",
+        "libeconf-dev@0.5.1+dfsg1-1+deb12u1",
+        "libeconf-utils@0.5.1+dfsg1-1+deb12u1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "http://opensuse.github.io/daps",
+        "https://github.com/openSUSE/apache2-mod_xforward",
+        "https://github.com/openSUSE/catatonit",
+        "https://github.com/openSUSE/fcoe-utils",
+        "https://github.com/openSUSE/hwinfo",
+        "https://github.com/openSUSE/libeconf",
+        "https://github.com/openSUSE/libsolv",
+        "https://github.com/openSUSE/libzypp"
+      ]
+    },
+    {
+      "requested_owner": "azure",
+      "package_count": 28,
+      "canonical_repo_count": 21,
+      "sample_repo_slugs": [
+        "Azure/WALinuxAgent",
+        "Azure/azure-cli",
+        "Azure/azure-cosmos-python",
+        "Azure/azure-cosmos-table-python",
+        "Azure/azure-data-lake-store-python",
+        "Azure/azure-devops-cli-extension",
+        "Azure/azure-functions-devops-build",
+        "Azure/azure-kusto-python"
+      ],
+      "sample_package_ids": [
+        "azure-cli@2.45.0-1",
+        "golang-github-azure-azure-pipeline-go-dev@0.2.3-1",
+        "golang-github-azure-azure-sdk-for-go-dev@68.0.0-2",
+        "golang-github-azure-azure-storage-blob-go-dev@0.15.0-1",
+        "golang-github-azure-go-ansiterm-dev@0.0~git20210617.d185dfc-2",
+        "golang-github-azure-go-autorest-dev@14.2.0+git20220726.711dde1-1",
+        "golang-github-azure-go-ntlmssp-dev@0.0~git20220621.cb9428e-1",
+        "python-azure-doc@20230112+git-1"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/Azure/WALinuxAgent",
+        "https://github.com/Azure/azure-cli",
+        "https://github.com/Azure/azure-cosmos-python",
+        "https://github.com/Azure/azure-cosmos-table-python",
+        "https://github.com/Azure/azure-data-lake-store-python",
+        "https://github.com/Azure/azure-devops-cli-extension",
+        "https://github.com/Azure/azure-functions-devops-build",
+        "https://github.com/Azure/azure-kusto-python"
+      ]
+    },
+    {
+      "requested_owner": "clojure",
+      "package_count": 27,
+      "canonical_repo_count": 27,
+      "sample_repo_slugs": [
+        "clojure/core.async",
+        "clojure/core.cache",
+        "clojure/core.match",
+        "clojure/core.memoize",
+        "clojure/core.specs.alpha",
+        "clojure/data.csv",
+        "clojure/data.fressian",
+        "clojure/data.generators"
+      ],
+      "sample_package_ids": [
+        "libcore-async-clojure@1.5.648-1",
+        "libcore-cache-clojure@1.0.225-2",
+        "libcore-match-clojure@1.0.0-1",
+        "libcore-memoize-clojure@1.0.257-1",
+        "libcore-specs-alpha-clojure@0.2.62-1",
+        "libdata-csv-clojure@1.0.0-1",
+        "libdata-fressian-clojure@1.0.0-3",
+        "libdata-generators-clojure@1.0.0-3"
+      ],
+      "sample_input_names": [
+        "debian-bookworm"
+      ],
+      "sample_homepages": [
+        "https://github.com/clojure/core.async",
+        "https://github.com/clojure/core.cache",
+        "https://github.com/clojure/core.match",
+        "https://github.com/clojure/core.memoize",
+        "https://github.com/clojure/core.specs.alpha",
+        "https://github.com/clojure/data.csv",
+        "https://github.com/clojure/data.fressian",
+        "https://github.com/clojure/data.generators"
+      ]
+    }
+  ]
+}

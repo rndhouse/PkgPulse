@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-pgsphere@1.1.1+2021-11-10-2+b1",
+  "homepage": "https://pgsphere.github.io/",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2a696fa8aff081e8e61df0ba931083f308d0d4257237a665c562a66c65881c14",
+  "raw_entry": "Package: postgresql-15-pgsphere\nSource: pgsphere (1.1.1+2021-11-10-2)\nVersion: 1.1.1+2021-11-10-2+b1\nInstalled-Size: 1500\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nProvides: postgresql-pgsphere\nDepends: postgresql-15, postgresql-15-jit-llvm (>= 14), libc6 (>= 2.29), libgcc-s1 (>= 3.0), libhealpix-cxx3 (>= 3.80.0), libstdc++6 (>= 5.2)\nDescription: Spherical data types for PostgreSQL\nHomepage: https://pgsphere.github.io/\nDescription-md5: b5b790b44b5c5fd7b856da395cfb12f9\nSection: database\nPriority: optional\nFilename: pool/main/p/pgsphere/postgresql-15-pgsphere_1.1.1+2021-11-10-2+b1_amd64.deb\nSize: 549160\nMD5sum: 207a46ad6413471e9a9243bded27584f\nSHA256: 2a696fa8aff081e8e61df0ba931083f308d0d4257237a665c562a66c65881c14"
+}

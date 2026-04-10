@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-hiredis@1.0.1-2+b3",
+  "homepage": "https://github.com/redis/hiredis-py",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b46f7f8fcb22e8cf823b1a0353850977ff39b957a72a9f83d95f3d68248b5544",
+  "raw_entry": "Package: python3-hiredis\nSource: python-hiredis (1.0.1-2)\nVersion: 1.0.1-2+b3\nInstalled-Size: 62\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: amd64\nDepends: python3 (<< 3.12), python3 (>= 3.11~), python3:any, libc6 (>= 2.14)\nRecommends: python3-redis\nSuggests: redis-server\nDescription: redis protocol reader for Python using hiredis\nHomepage: https://github.com/redis/hiredis-py\nDescription-md5: df9fe422c54b97f44cf2123767cc6350\nSection: python\nPriority: optional\nFilename: pool/main/p/python-hiredis/python3-hiredis_1.0.1-2+b3_amd64.deb\nSize: 17464\nMD5sum: 9dee3d4014afdf9176654d51d05fcd75\nSHA256: b46f7f8fcb22e8cf823b1a0353850977ff39b957a72a9f83d95f3d68248b5544"
+}

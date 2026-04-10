@@ -1,0 +1,8 @@
+{
+  "package_id": "freeradius-mysql@3.2.1+dfsg-4+deb12u1",
+  "homepage": "http://www.freeradius.org/",
+  "maintainer": "Debian FreeRADIUS Packaging Team <pkg-freeradius-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d4579fdaa56b2286659e96fe1443772df2e2be7062d8d4e3224ae630b5d8e81d",
+  "raw_entry": "Package: freeradius-mysql\nSource: freeradius\nVersion: 3.2.1+dfsg-4+deb12u1\nInstalled-Size: 50\nMaintainer: Debian FreeRADIUS Packaging Team <pkg-freeradius-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: freeradius (= 3.2.1+dfsg-4+deb12u1), libc6 (>= 2.4), libmariadb3 (>= 3.0.0)\nDescription: MySQL module for FreeRADIUS server\nHomepage: http://www.freeradius.org/\nDescription-md5: 4423793fbfc997cd42deec2bcb196555\nTag: devel::lang:sql, implemented-in::c, protocol::radius, role::plugin,\n security::authentication, works-with::db\nSection: net\nPriority: optional\nFilename: pool/main/f/freeradius/freeradius-mysql_3.2.1+dfsg-4+deb12u1_amd64.deb\nSize: 14876\nMD5sum: 842f4164c083f5a5d2872012bc918f54\nSHA256: d4579fdaa56b2286659e96fe1443772df2e2be7062d8d4e3224ae630b5d8e81d"
+}

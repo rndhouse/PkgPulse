@@ -1,0 +1,8 @@
+{
+  "package_id": "libplplot17@5.15.0+dfsg2-6",
+  "homepage": "http://www.plplot.org",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "46eeb4356f54cc8cd5a7ae1e003ebf418b3882b5f5f8bb27072b7bf7e23e585f",
+  "raw_entry": "Package: libplplot17\nSource: plplot\nVersion: 5.15.0+dfsg2-6\nInstalled-Size: 631\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: plplot-bin (<< 5.9.6-1)\nDepends: libc6 (>= 2.33), libcsirocsa0 (>= 5.15.0+dfsg), libcsironn0 (>= 5.15.0+dfsg), libfreetype6 (>= 2.2.1), libhpdf-2.3.0 (>= 2.3.0), libltdl7 (>= 2.4.7), libqsastime0 (>= 5.15.0+dfsg), libshp2 (>= 1.3.0), libplplot-data (= 5.15.0+dfsg2-6)\nSuggests: plplot-driver-cairo, plplot-driver-gd, plplot-driver-qt, plplot-driver-wxwidgets, plplot-driver-xwin, plplot-tcl\nBreaks: plplot-bin (<< 5.9.6-1)\nDescription: Scientific plotting library\nMulti-Arch: same\nHomepage: http://www.plplot.org\nDescription-md5: c3f3527bdbadd832ddea1189dc9fba15\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/plplot/libplplot17_5.15.0+dfsg2-6_amd64.deb\nSize: 227468\nMD5sum: 4b4fbb1cd8cc02345a478b25628ea187\nSHA256: 46eeb4356f54cc8cd5a7ae1e003ebf418b3882b5f5f8bb27072b7bf7e23e585f"
+}

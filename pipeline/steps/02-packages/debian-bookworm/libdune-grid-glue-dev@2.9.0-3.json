@@ -1,0 +1,8 @@
+{
+  "package_id": "libdune-grid-glue-dev@2.9.0-3",
+  "homepage": "https://www.dune-project.org/modules/dune-grid-glue/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c48f9a6a2544662463a49dc6ab3ffe4c8839a4cfd889251ce876d7d1c92dbeaf",
+  "raw_entry": "Package: libdune-grid-glue-dev\nSource: dune-grid-glue\nVersion: 2.9.0-3\nInstalled-Size: 539\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libdune-grid-glue-2.9.0\nDepends: libc6 (>= 2.14), libdune-common-2.9.0, libdune-geometry-2.9.0, libgcc-s1 (>= 3.0), libstdc++6 (>= 11), libdune-common-dev (>= 2.9.0), libdune-grid-dev (>= 2.9.0)\nSuggests: libdune-grid-glue-doc (= 2.9.0-3)\nDescription: toolbox for solving PDEs -- compute couplings between grids (development files)\nMulti-Arch: same\nHomepage: https://www.dune-project.org/modules/dune-grid-glue/\nDescription-md5: 5a74c74d9339484f14f7ee1862b40ef4\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/d/dune-grid-glue/libdune-grid-glue-dev_2.9.0-3_amd64.deb\nSize: 105912\nMD5sum: 7649fdcf4f7951b4f58bc5e49a180058\nSHA256: c48f9a6a2544662463a49dc6ab3ffe4c8839a4cfd889251ce876d7d1c92dbeaf"
+}

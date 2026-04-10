@@ -1,0 +1,8 @@
+{
+  "package_id": "ncbi-entrez-direct@19.0.20230216+dfsg-2+b1",
+  "homepage": "http://www.ncbi.nlm.nih.gov/books/NBK179288",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e0ff9730d71b396d6e29027acdf67d2eb60989390ad5a7e07e46a47401710ffb",
+  "raw_entry": "Package: ncbi-entrez-direct\nSource: ncbi-entrez-direct (19.0.20230216+dfsg-2)\nVersion: 19.0.20230216+dfsg-2+b1\nInstalled-Size: 26284\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: curl | wget, libc6 (>= 2.34)\nRecommends: python3:any\nSuggests: curl, libxml-simple-perl, libxml2-utils, perl:any\nDescription: NCBI Entrez utilities on the command line\nMulti-Arch: foreign\nHomepage: http://www.ncbi.nlm.nih.gov/books/NBK179288\nBuilt-Using: golang-1.19 (= 1.19.8-2)\nDescription-md5: 10c6a6866d4021f4e8969018b2d1adbc\nSection: science\nPriority: optional\nFilename: pool/main/n/ncbi-entrez-direct/ncbi-entrez-direct_19.0.20230216+dfsg-2+b1_amd64.deb\nSize: 6040884\nMD5sum: 0fd01b1bb6e78ee20d4a763338d9dc6a\nSHA256: e0ff9730d71b396d6e29027acdf67d2eb60989390ad5a7e07e46a47401710ffb"
+}

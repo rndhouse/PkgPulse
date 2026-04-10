@@ -1,0 +1,8 @@
+{
+  "package_id": "libnss-mdns@0.15.1-3",
+  "homepage": "https://github.com/lathiat/nss-mdns",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b6046c6152e3bc168aaf69c55cbe0a18237c4fde891572f8d5b7cd1ea4f0d1f3",
+  "raw_entry": "Package: libnss-mdns\nSource: nss-mdns\nVersion: 0.15.1-3\nInstalled-Size: 141\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34)\nRecommends: avahi-daemon\nSuggests: avahi-autoipd | zeroconf\nDescription: NSS module for Multicast DNS name resolution\nMulti-Arch: same\nHomepage: https://github.com/lathiat/nss-mdns\nDescription-md5: 444ce9bf0bb23eb51ed79b00c0d6d796\nTag: implemented-in::c, protocol::dns, protocol::ip, protocol::zeroconf,\n role::plugin, role::program\nSection: admin\nPriority: optional\nFilename: pool/main/n/nss-mdns/libnss-mdns_0.15.1-3_amd64.deb\nSize: 20644\nMD5sum: 41a016db7fd4ffad9a5bf543dfa4a133\nSHA256: b6046c6152e3bc168aaf69c55cbe0a18237c4fde891572f8d5b7cd1ea4f0d1f3"
+}

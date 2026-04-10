@@ -1,0 +1,8 @@
+{
+  "package_id": "grep@3.8-5",
+  "homepage": "https://www.gnu.org/software/grep/",
+  "maintainer": "Anibal Monsalve Salazar <anibal@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3264acea728df3c48a54f20e9291b965130e306b9d00adac76647049da7196df",
+  "raw_entry": "Package: grep\nVersion: 3.8-5\nEssential: yes\nInstalled-Size: 1245\nMaintainer: Anibal Monsalve Salazar <anibal@debian.org>\nArchitecture: amd64\nProvides: rgrep\nDepends: dpkg (>= 1.15.4) | install-info\nPre-Depends: libc6 (>= 2.34), libpcre2-8-0 (>= 10.32)\nConflicts: rgrep\nDescription: GNU grep, egrep and fgrep\nMulti-Arch: foreign\nHomepage: https://www.gnu.org/software/grep/\nDescription-md5: f9188c5583d41955f3b3fe60b9d445f1\nTag: implemented-in::c, interface::commandline, role::program,\n scope::utility, suite::gnu, use::filtering, use::searching,\n works-with::file, works-with::text\nSection: utils\nPriority: required\nFilename: pool/main/g/grep/grep_3.8-5_amd64.deb\nSize: 421444\nMD5sum: 27b22f639181225c8c60680519f527c5\nSHA256: 3264acea728df3c48a54f20e9291b965130e306b9d00adac76647049da7196df"
+}

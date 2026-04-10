@@ -1,0 +1,8 @@
+{
+  "package_id": "pglistener@5.0-2",
+  "homepage": "https://gitlab.collabora.com/sysadmin/pglistener/pglistener",
+  "maintainer": "Paulo Henrique de Lima Santana (phls) <phls@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2f8a3c8f0f04ca39293dc59e9bbaec98843e95cc27c0829c142e75c0cde9749b",
+  "raw_entry": "Package: pglistener\nVersion: 5.0-2\nInstalled-Size: 114\nMaintainer: Paulo Henrique de Lima Santana (phls) <phls@debian.org>\nArchitecture: all\nDepends: perl:any, python3:any, adduser, libnss-db, libnss-myhostname, libterm-readline-gnu-perl, python3-sdnotify, python3-bsddb3, python3-psycopg2\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: libdbix-class-perl\nDescription: Postgres listener\nHomepage: https://gitlab.collabora.com/sysadmin/pglistener/pglistener\nDescription-md5: 3434129014ef8f2a2d7c932b909aa7cc\nSection: misc\nPriority: optional\nFilename: pool/main/p/pglistener/pglistener_5.0-2_all.deb\nSize: 22300\nMD5sum: 915629f11f5fe264c79e4bf251e83b0c\nSHA256: 2f8a3c8f0f04ca39293dc59e9bbaec98843e95cc27c0829c142e75c0cde9749b"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "maven-repo-helper@1.11",
+  "homepage": "https://wiki.debian.org/Java/MavenRepoSpec",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1f04ead9927adf36365a9c4a816d4e8bf4710bc2afeef5c4050d1c7100744df8",
+  "raw_entry": "Package: maven-repo-helper\nVersion: 1.11\nInstalled-Size: 337\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nProvides: dh-sequence-maven-repo-helper\nDepends: default-jre-headless (>= 2:1.7) | java7-runtime-headless\nRecommends: debhelper-compat (= 13)\nSuggests: maven-debian-helper\nBreaks: maven-debian-helper (<= 1.6.6)\nDescription: Helper tools for including Maven metadata in Debian packages\nHomepage: https://wiki.debian.org/Java/MavenRepoSpec\nDescription-md5: eb08bec908759f1bd4f918393d802196\nSection: java\nPriority: optional\nFilename: pool/main/m/maven-repo-helper/maven-repo-helper_1.11_all.deb\nSize: 142500\nMD5sum: 145b057aad700de1cdfc8b53fb6abf37\nSHA256: 1f04ead9927adf36365a9c4a816d4e8bf4710bc2afeef5c4050d1c7100744df8"
+}

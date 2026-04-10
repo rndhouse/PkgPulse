@@ -1,0 +1,8 @@
+{
+  "package_id": "node-debbundle-acorn@8.8.1+ds+~cs25.17.7-2",
+  "homepage": "https://github.com/ternjs/acorn/",
+  "maintainer": "Debian Javascript Maintainers <pkg-javascript-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "179f63b37e825a37c90e47daf9ebae643b2f4280ee8f26dfe92143335839c0e5",
+  "raw_entry": "Package: node-debbundle-acorn\nSource: acorn\nVersion: 8.8.1+ds+~cs25.17.7-2\nInstalled-Size: 10\nMaintainer: Debian Javascript Maintainers <pkg-javascript-devel@lists.alioth.debian.org>\nArchitecture: all\nReplaces: node-acorn (<< 8.5.0+ds+~cs23.9.6-2~)\nDepends: node-acorn (= 8.8.1+ds+~cs25.17.7-2)\nBreaks: node-acorn (<< 8.5.0+ds+~cs23.9.6-2~)\nDescription: Transitional dummy package for upgrading to node-debbundle-acorn\nMulti-Arch: foreign\nHomepage: https://github.com/ternjs/acorn/\nDescription-md5: d53430ed77012bc3db4a2f11002c4461\nSection: javascript\nPriority: optional\nFilename: pool/main/a/acorn/node-debbundle-acorn_8.8.1+ds+~cs25.17.7-2_all.deb\nSize: 1196\nMD5sum: 9823d88a6b8904b0fabc22f7523a4c15\nSHA256: 179f63b37e825a37c90e47daf9ebae643b2f4280ee8f26dfe92143335839c0e5"
+}

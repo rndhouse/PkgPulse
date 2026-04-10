@@ -1,0 +1,8 @@
+{
+  "package_id": "libc++abi-14-dev@1:14.0.6-12",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a7ff3aa22a0bc507ddf0504c6674399857fe698271fb2e21dbd233549d24a19e",
+  "raw_entry": "Package: libc++abi-14-dev\nSource: llvm-toolchain-14\nVersion: 1:14.0.6-12\nInstalled-Size: 666\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libc++abi-x.y-dev\nProvides: libc++abi-x.y-dev\nDepends: libc++abi1-14 (= 1:14.0.6-12)\nConflicts: libc++abi-x.y-dev\nBreaks: libc++abi-dev (<= 44)\nDescription: LLVM low level support for a standard C++ library (development files)\nMulti-Arch: same\nHomepage: https://www.llvm.org/\nDescription-md5: 364169ef5dcd81ea07cbcba49d061676\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-14/libc++abi-14-dev_14.0.6-12_amd64.deb\nSize: 108624\nMD5sum: b40f34f19bbfc95dc0ef97103cde44ee\nSHA256: a7ff3aa22a0bc507ddf0504c6674399857fe698271fb2e21dbd233549d24a19e"
+}

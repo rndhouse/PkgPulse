@@ -1,0 +1,8 @@
+{
+  "package_id": "schroot@1.6.13-3+b2",
+  "homepage": "https://codeberg.org/shelter/reschroot",
+  "maintainer": "Christoph Biedl <debian.axhn@manchmal.in-ulm.de>",
+  "original_maintainer": null,
+  "sha256": "14bef231a48d657249720bfae2f014bc867891c5fffe21b297256455680444de",
+  "raw_entry": "Package: schroot\nSource: schroot (1.6.13-3)\nVersion: 1.6.13-3+b2\nInstalled-Size: 2508\nMaintainer: Christoph Biedl <debian.axhn@manchmal.in-ulm.de>\nArchitecture: amd64\nDepends: debconf (>= 0.5) | debconf-2.0, libboost-filesystem1.74.0 (>= 1.74.0+ds1), libboost-iostreams1.74.0 (>= 1.74.0+ds1), libboost-program-options1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpam0g (>= 0.99.7.1), libstdc++6 (>= 11), libuuid1 (>= 2.16), lsb-base, schroot-common (= 1.6.13-3)\nPre-Depends: debconf\nSuggests: aufs-tools | unionfs-fuse, btrfs-progs, bzip2, debootstrap, lvm2, qemu-user-static, xz-utils, zfsutils-linux, zstd\nEnhances: sbuild\nDescription: Execute commands in a chroot environment\nHomepage: https://codeberg.org/shelter/reschroot\nDescription-md5: 05ddeddba4df3515093084851a978b95\nTag: admin::TODO, admin::power-management, admin::virtualization,\n devel::TODO, implemented-in::python, interface::commandline,\n interface::graphical, interface::x11, role::program, security::TODO,\n suite::debian, suite::openstack, system::cloud, system::virtual,\n use::TODO, use::learning, x11::application\nSection: admin\nPriority: optional\nFilename: pool/main/s/schroot/schroot_1.6.13-3+b2_amd64.deb\nSize: 605564\nMD5sum: 5e970ce22cf362ed63f8cc9dd1f0b797\nSHA256: 14bef231a48d657249720bfae2f014bc867891c5fffe21b297256455680444de"
+}

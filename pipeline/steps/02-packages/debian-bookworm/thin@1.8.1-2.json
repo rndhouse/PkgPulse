@@ -1,0 +1,8 @@
+{
+  "package_id": "thin@1.8.1-2",
+  "homepage": "https://github.com/macournoyer/thin",
+  "maintainer": "Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "73da828820b82eedcc5f5c1470cab4bef7b932275e0dbfee7817706d104b22d0",
+  "raw_entry": "Package: thin\nVersion: 1.8.1-2\nInstalled-Size: 239\nMaintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: ruby, ruby-rack (>= 1), ruby-rack (<< 3), ruby-eventmachine (>= 1.0.4), ruby-daemons (>= 1.0.9), libc6 (>= 2.2.5), libruby3.1 (>= 3.1.2), libruby (>= 1:3.1~0), libruby (<< 1:3.2~)\nDescription: fast and very simple Ruby web server\nHomepage: https://github.com/macournoyer/thin\nDescription-md5: 8309d3e838caed8b87e6560e8951d182\nTag: role::metapackage, role::program, web::server\nSection: web\nPriority: optional\nFilename: pool/main/t/thin/thin_1.8.1-2_amd64.deb\nSize: 60568\nMD5sum: b54268af622b291781066d378f9d0ed2\nSHA256: 73da828820b82eedcc5f5c1470cab4bef7b932275e0dbfee7817706d104b22d0"
+}

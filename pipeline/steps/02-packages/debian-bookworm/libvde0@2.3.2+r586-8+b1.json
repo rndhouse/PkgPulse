@@ -1,0 +1,8 @@
+{
+  "package_id": "libvde0@2.3.2+r586-8+b1",
+  "homepage": "http://vde.sourceforge.net",
+  "maintainer": "Debian VSquare Team <virtualsquare@cs.unibo.it>",
+  "original_maintainer": null,
+  "sha256": "771a21172e8930b556c24c587bd19133e9c23ba3e7f86130de218c70a7b59424",
+  "raw_entry": "Package: libvde0\nSource: vde2 (2.3.2+r586-8)\nVersion: 2.3.2+r586-8+b1\nInstalled-Size: 135\nMaintainer: Debian VSquare Team <virtualsquare@cs.unibo.it>\nArchitecture: amd64\nReplaces: libvdemgmt0\nDepends: libc6 (>= 2.33), sgml-base (>= 1.28)\nConflicts: libvdemgmt0 (<= 2.2.2-3)\nDescription: Virtual Distributed Ethernet - support libraries\nHomepage: http://vde.sourceforge.net\nDescription-md5: 4e0362a4cfb49a7db124105497059a81\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/v/vde2/libvde0_2.3.2+r586-8+b1_amd64.deb\nSize: 36260\nMD5sum: 01f7ff1e4e657bc4cff4952512c59881\nSHA256: 771a21172e8930b556c24c587bd19133e9c23ba3e7f86130de218c70a7b59424"
+}

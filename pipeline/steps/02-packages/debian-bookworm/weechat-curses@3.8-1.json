@@ -1,0 +1,8 @@
+{
+  "package_id": "weechat-curses@3.8-1",
+  "homepage": "https://weechat.org/",
+  "maintainer": "Emmanuel Bouthenot <kolter@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c7a44f093638d6124f569f0346bcb91ac2d3fcdb17d5c53a624798251260307f",
+  "raw_entry": "Package: weechat-curses\nSource: weechat\nVersion: 3.8-1\nInstalled-Size: 1242\nMaintainer: Emmanuel Bouthenot <kolter@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcurl3-gnutls (>= 7.16.2), libgcrypt20 (>= 1.10.0), libgnutls30 (>= 3.7.5), libncursesw6 (>= 6), libtinfo6 (>= 6), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4), weechat-core (= 3.8-1)\nRecommends: weechat-plugins (= 3.8-1)\nSuggests: weechat-doc (= 3.8-1)\nDescription: Fast, light and extensible chat client - console client\nHomepage: https://weechat.org/\nDescription-md5: d1d4c63df1cc2d0bc918a83f2682fb67\nTag: implemented-in::c, protocol::irc, role::program, uitoolkit::ncurses,\n use::chatting\nSection: net\nPriority: optional\nFilename: pool/main/w/weechat/weechat-curses_3.8-1_amd64.deb\nSize: 486672\nMD5sum: e3277dae0d0788ad9b4a4fa03d3d3c9a\nSHA256: c7a44f093638d6124f569f0346bcb91ac2d3fcdb17d5c53a624798251260307f"
+}

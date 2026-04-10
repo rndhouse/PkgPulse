@@ -1,0 +1,8 @@
+{
+  "package_id": "nwchem-openmpi@7.0.2-4",
+  "homepage": "https://nwchemgit.github.io",
+  "maintainer": "Debichem Team <debichem-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "684859b122a700b54c8ca506595b451924d4379582b37e2cc0a9b3376f1c7408",
+  "raw_entry": "Package: nwchem-openmpi\nSource: nwchem\nVersion: 7.0.2-4\nInstalled-Size: 63957\nMaintainer: Debichem Team <debichem-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: openmpi-bin, nwchem-data (= 7.0.2-4), libblas3 | libblas.so.3, libc6 (>= 2.35), libgcc-s1 (>= 4.0), libgfortran5 (>= 10), liblapack3 | liblapack.so.3, libopenmpi3 (>= 4.1.4), libpython3.11 (>= 3.11.0), libscalapack-openmpi2.2 (>= 2.2.1)\nDescription: High-performance computational chemistry software (OpenMPI build)\nMulti-Arch: allowed\nHomepage: https://nwchemgit.github.io\nDescription-md5: eed3daa9b150455e24c0e1cb76475134\nSection: science\nPriority: optional\nFilename: pool/main/n/nwchem/nwchem-openmpi_7.0.2-4_amd64.deb\nSize: 12648956\nMD5sum: bddce3fa0bee0371fc497859cb3d85ef\nSHA256: 684859b122a700b54c8ca506595b451924d4379582b37e2cc0a9b3376f1c7408"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "mariadb-plugin-mroonga@1:10.11.14-0+deb12u2",
+  "homepage": "https://mariadb.org/",
+  "maintainer": "Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7d4b18e5f555c5e6f5078c03f13b2971f67f7e7fddb55d97d59c8f5be3128dae",
+  "raw_entry": "Package: mariadb-plugin-mroonga\nSource: mariadb\nVersion: 1:10.11.14-0+deb12u2\nInstalled-Size: 6166\nMaintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: mariadb-server-10.0, mariadb-server-10.1\nDepends: mariadb-server (= 1:10.11.14-0+deb12u2), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 4.3), zlib1g (>= 1:1.2.0)\nBreaks: mariadb-server-10.0, mariadb-server-10.1\nDescription: Mroonga storage engine for MariaDB\nHomepage: https://mariadb.org/\nDescription-md5: 38f273fa8679ace3c47de32b8f1ad726\nTag: implemented-in::c++, role::plugin, works-with::db\nSection: database\nPriority: optional\nFilename: pool/main/m/mariadb/mariadb-plugin-mroonga_10.11.14-0+deb12u2_amd64.deb\nSize: 1214036\nMD5sum: c154b151edd89329ad7615f2096b97a8\nSHA256: 7d4b18e5f555c5e6f5078c03f13b2971f67f7e7fddb55d97d59c8f5be3128dae"
+}

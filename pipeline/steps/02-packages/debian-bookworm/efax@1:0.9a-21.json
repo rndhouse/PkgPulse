@@ -1,0 +1,8 @@
+{
+  "package_id": "efax@1:0.9a-21",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e537b1b8822444a2c99e01a0edcfa50f2f226a8eb164eaba7dc15dc7379cbb06",
+  "raw_entry": "Package: efax\nVersion: 1:0.9a-21\nInstalled-Size: 268\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libpaper-utils, debconf (>= 0.5) | debconf-2.0, make\nSuggests: xloadimage | imagemagick | mgetty-viewfax\nDescription: programs to send and receive fax messages\nDescription-md5: 2786f3290be033ea8b6fd54a0c4f5bb4\nTag: hardware::modem, implemented-in::c, interface::commandline,\n role::program, scope::utility, use::transmission, works-with::fax\nSection: comm\nPriority: optional\nFilename: pool/main/e/efax/efax_0.9a-21_amd64.deb\nSize: 93572\nMD5sum: 42cd5b3aea0dae2d1d757e84d9867128\nSHA256: e537b1b8822444a2c99e01a0edcfa50f2f226a8eb164eaba7dc15dc7379cbb06"
+}

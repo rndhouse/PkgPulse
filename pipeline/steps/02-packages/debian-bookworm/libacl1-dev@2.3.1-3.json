@@ -1,0 +1,8 @@
+{
+  "package_id": "libacl1-dev@2.3.1-3",
+  "homepage": "https://savannah.nongnu.org/projects/acl/",
+  "maintainer": "Guillem Jover <guillem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b82d80354727720278b28da4d7da9165fd97d7c46e4d6e5c20d033d1f4c423c9",
+  "raw_entry": "Package: libacl1-dev\nSource: acl\nVersion: 2.3.1-3\nInstalled-Size: 223\nMaintainer: Guillem Jover <guillem@debian.org>\nArchitecture: amd64\nReplaces: acl-dev\nProvides: acl-dev\nDepends: libc6-dev | libc-dev, libacl1 (= 2.3.1-3), libattr1-dev (>= 1:2.4.46-8)\nConflicts: acl-dev\nDescription: access control list - static libraries and headers\nMulti-Arch: same\nHomepage: https://savannah.nongnu.org/projects/acl/\nDescription-md5: a045d1c523a69128d4ab4cdf4765ed94\nTag: admin::user-management, devel::lang:c, devel::library,\n implemented-in::c, role::devel-lib, role::program\nSection: libdevel\nPriority: optional\nFilename: pool/main/a/acl/libacl1-dev_2.3.1-3_amd64.deb\nSize: 92412\nMD5sum: 9f204bb650aaf5c6bfdb6d2ace087c2c\nSHA256: b82d80354727720278b28da4d7da9165fd97d7c46e4d6e5c20d033d1f4c423c9"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "finit-sysv@4.2-1",
+  "homepage": "https://troglobit.com/projects/finit/",
+  "maintainer": "Yangfl <mmyangfl@gmail.com>",
+  "original_maintainer": null,
+  "sha256": "67692e1f7ca6da8dea80cbe176558b0fbbf2ba28355a1cc38741a2c9d9d966e8",
+  "raw_entry": "Package: finit-sysv\nSource: finit\nVersion: 4.2-1\nInstalled-Size: 43\nMaintainer: Yangfl <mmyangfl@gmail.com>\nArchitecture: all\nReplaces: finit (<< 3.2~rc3-2), runit-init, systemd-sysv, sysvinit-core, upstart\nDepends: finit\nConflicts: runit-init, systemd-sysv, sysvinit-core, upstart\nBreaks: finit (<< 3.2~rc3-2)\nDescription: Fast init for Linux systems (as init system)\nHomepage: https://troglobit.com/projects/finit/\nDescription-md5: 755d76b1647633bd673401c9bbbf5019\nSection: admin\nPriority: optional\nFilename: pool/main/f/finit/finit-sysv_4.2-1_all.deb\nSize: 22712\nMD5sum: 572240bd27ffbbc110330a14553f8ce4\nSHA256: 67692e1f7ca6da8dea80cbe176558b0fbbf2ba28355a1cc38741a2c9d9d966e8"
+}

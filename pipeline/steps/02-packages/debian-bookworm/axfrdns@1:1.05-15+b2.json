@@ -1,0 +1,8 @@
+{
+  "package_id": "axfrdns@1:1.05-15+b2",
+  "homepage": "http://cr.yp.to/djbdns.html",
+  "maintainer": "Peter Pentchev <roam@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2503a3a7ec9d391d97eb698633a350977838fc8cd002ff0865d8d26b4e5ac608",
+  "raw_entry": "Package: axfrdns\nSource: djbdns (1:1.05-15)\nVersion: 1:1.05-15+b2\nInstalled-Size: 137\nMaintainer: Peter Pentchev <roam@debian.org>\nArchitecture: amd64\nDepends: init-system-helpers (>= 1.51), runit-helper (>= 2.14.0~), sysuser-helper (<< 2.0), libc6 (>= 2.34), ucspi-tcp, tinydns\nRecommends: daemon, runit\nBreaks: runit (<< 2.1.2-46~)\nDescription: DNS zone-transfer server\nMulti-Arch: foreign\nHomepage: http://cr.yp.to/djbdns.html\nDescription-md5: 0a5bf7de0ffa01d7762d606048bddb73\nSection: net\nPriority: optional\nFilename: pool/main/d/djbdns/axfrdns_1.05-15+b2_amd64.deb\nSize: 39204\nMD5sum: dcddc6d80aeb3ed2ff3a5a13eec3070a\nSHA256: 2503a3a7ec9d391d97eb698633a350977838fc8cd002ff0865d8d26b4e5ac608"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libhdf5-openmpi-hl-fortran-100@1.10.8+repack1-1",
+  "homepage": "http://hdfgroup.org/HDF5/",
+  "maintainer": "Gilles Filippini <pini@debian.org>",
+  "original_maintainer": null,
+  "sha256": "86e6f935417e3775c7469b512fdc1a42a941eb763087c117513de93480ab451c",
+  "raw_entry": "Package: libhdf5-openmpi-hl-fortran-100\nSource: hdf5\nVersion: 1.10.8+repack1-1\nInstalled-Size: 226\nMaintainer: Gilles Filippini <pini@debian.org>\nArchitecture: amd64\nReplaces: libhdf5-openmpi-100, libhdf5-openmpi-101, libhdf5-openmpi-102, libhdf5-openmpi-103 (<< 1.10.5)\nDepends: libc6 (>= 2.14), libgfortran5 (>= 8), libhdf5-openmpi-fortran-102 (>= 1.10.2), libhdf5-openmpi-hl-100 (>= 1.8.13)\nConflicts: libhdf5-openmpi-100, libhdf5-openmpi-101, libhdf5-openmpi-102, libhdf5-openmpi-103 (<< 1.10.5)\nDescription: HDF5 High Level Fortran runtime files - OpenMPI version\nMulti-Arch: same\nHomepage: http://hdfgroup.org/HDF5/\nDescription-md5: 79d7c6390a9f3f261c6c51be9d7bafca\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/h/hdf5/libhdf5-openmpi-hl-fortran-100_1.10.8+repack1-1_amd64.deb\nSize: 44472\nMD5sum: ccd83b3871bdaf74d4e7343378bf371e\nSHA256: 86e6f935417e3775c7469b512fdc1a42a941eb763087c117513de93480ab451c"
+}

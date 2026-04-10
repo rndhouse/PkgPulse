@@ -1,0 +1,8 @@
+{
+  "package_id": "erlang-redis-client@1.2.0-6",
+  "homepage": "https://github.com/wooga/eredis",
+  "maintainer": "Ejabberd Packaging Team <ejabberd@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cba9bee17258f1a96bccdcd202004b197d7995b42bb8211571ae1dce807cda83",
+  "raw_entry": "Package: erlang-redis-client\nVersion: 1.2.0-6\nInstalled-Size: 93\nMaintainer: Ejabberd Packaging Team <ejabberd@packages.debian.org>\nArchitecture: amd64\nDepends: erlang-base | erlang-abi (= 17.0), erlang-base (>= 1:23.2.3+dfsg) | erlang-base-hipe (>= 1:23.2.3+dfsg), erlang-eunit (>= 1:23.2.3+dfsg)\nDescription: Redis client for Erlang applications\nMulti-Arch: allowed\nHomepage: https://github.com/wooga/eredis\nDescription-md5: 2d5ae01983830c552add19e3b56d2fe1\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/erlang-redis-client/erlang-redis-client_1.2.0-6_amd64.deb\nSize: 47216\nMD5sum: 89b561aa5995e203e1780071f4bded3b\nSHA256: cba9bee17258f1a96bccdcd202004b197d7995b42bb8211571ae1dce807cda83"
+}

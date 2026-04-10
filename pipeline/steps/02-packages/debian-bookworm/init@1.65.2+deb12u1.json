@@ -1,0 +1,8 @@
+{
+  "package_id": "init@1.65.2+deb12u1",
+  "homepage": null,
+  "maintainer": "Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "561cd71c84e470ce8112d8d437a83abdb6b813478ae7421b0c6df562d368547b",
+  "raw_entry": "Package: init\nSource: init-system-helpers\nVersion: 1.65.2+deb12u1\nInstalled-Size: 13\nMaintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nPre-Depends: systemd-sysv | sysvinit-core\nDescription: metapackage ensuring an init system is installed\nMulti-Arch: foreign\nDescription-md5: 12a082503782e774ffe62fa80de49eb6\nImportant: yes\nTag: admin::boot, role::metapackage\nSection: metapackages\nPriority: important\nFilename: pool/main/i/init-system-helpers/init_1.65.2+deb12u1_amd64.deb\nSize: 5600\nMD5sum: 10074ce71e77548d3a06b5315f284769\nSHA256: 561cd71c84e470ce8112d8d437a83abdb6b813478ae7421b0c6df562d368547b"
+}

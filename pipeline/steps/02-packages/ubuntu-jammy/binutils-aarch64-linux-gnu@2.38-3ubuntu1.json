@@ -1,0 +1,8 @@
+{
+  "package_id": "binutils-aarch64-linux-gnu@2.38-3ubuntu1",
+  "homepage": "https://www.gnu.org/software/binutils/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Matthias Klose <doko@debian.org>",
+  "sha256": "80cda4081ceda25d3db447e3e1d2c7ada997c2d5121202ae5532999b77af7279",
+  "raw_entry": "Package: binutils-aarch64-linux-gnu\nArchitecture: amd64\nVersion: 2.38-3ubuntu1\nMulti-Arch: allowed\nPriority: extra\nSection: devel\nSource: binutils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Matthias Klose <doko@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 19517\nDepends: binutils-common (= 2.38-3ubuntu1), libc6 (>= 2.34), libgcc-s1 (>= 4.2), zlib1g (>= 1:1.1.4)\nSuggests: binutils-doc (= 2.38-3ubuntu1)\nBreaks: binutils (<< 2.29-6)\nReplaces: binutils (<< 2.29-6)\nFilename: pool/main/b/binutils/binutils-aarch64-linux-gnu_2.38-3ubuntu1_amd64.deb\nSize: 3625604\nMD5sum: af9988427c867c5a65fecfc5ff98838f\nSHA1: 7f883148b38b45545fa72ae383dd7c8b8e8278bc\nSHA256: 80cda4081ceda25d3db447e3e1d2c7ada997c2d5121202ae5532999b77af7279\nSHA512: 4c5b94a1c7c46a5373ca0675511f416686ec5226ddd2512f32d10e68ae12ff3cdcdae02904781ddff66ebc1afa96577dc64cc67acc4716b1571402487329c6a9\nHomepage: https://www.gnu.org/software/binutils/\nDescription: GNU binary utilities, for aarch64-linux-gnu target\nDescription-md5: 102820197d11c3672c0cd4ce0becb720"
+}

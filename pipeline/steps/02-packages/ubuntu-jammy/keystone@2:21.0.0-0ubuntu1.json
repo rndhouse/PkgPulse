@@ -1,0 +1,8 @@
+{
+  "package_id": "keystone@2:21.0.0-0ubuntu1",
+  "homepage": "https://opendev.org/openstack/keystone",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Monty Taylor <mordred@inaugust.com>",
+  "sha256": "41d40777a1abaaab40083cd152726b05bfc1301e71e76f811ac5ffc7f195395a",
+  "raw_entry": "Package: keystone\nArchitecture: all\nVersion: 2:21.0.0-0ubuntu1\nPriority: extra\nSection: python\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Monty Taylor <mordred@inaugust.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 32\nDepends: adduser, apache2 | httpd, libapache2-mod-wsgi-py3, python3-keystone (= 2:21.0.0-0ubuntu1), ssl-cert (>= 1.0.12)\nRecommends: apache2 (>= 2.4.6-4~) | httpd\nFilename: pool/main/k/keystone/keystone_21.0.0-0ubuntu1_all.deb\nSize: 2718\nMD5sum: c30bb423e7e6a2cc3348d0f440a463a5\nSHA1: 2bb1081780fefc051f39e5117ecfd48323bd14f2\nSHA256: 41d40777a1abaaab40083cd152726b05bfc1301e71e76f811ac5ffc7f195395a\nSHA512: 06824dfcfb38a68d1c6b5fb5669d2beda6bc7e6cb0db10aa2e183655fed3dd598d96e52b6be812b4fee7bb65a7ae0718509dbf50496e7c2d9f7c426aeeb9d820\nHomepage: https://opendev.org/openstack/keystone\nDescription: OpenStack identity service - Daemons\nDescription-md5: 27421a6db50f80b519e733aec71dae10"
+}

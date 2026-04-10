@@ -1,0 +1,8 @@
+{
+  "package_id": "binutils-x86-64-linux-gnux32@2.40-2",
+  "homepage": "https://www.gnu.org/software/binutils/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "639f89ce60b4d271a3a6970f650f3130bf0d12f398c59ebf11587db572f10c01",
+  "raw_entry": "Package: binutils-x86-64-linux-gnux32\nSource: binutils\nVersion: 2.40-2\nInstalled-Size: 14075\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nDepends: binutils-common (= 2.40-2), libbinutils (>= 2.39.50), libc6 (>= 2.36), libgcc-s1 (>= 4.2), libjansson4 (>= 2.14), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: binutils-doc (= 2.40-2)\nBreaks: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nDescription: GNU binary utilities, for x86-64-linux-gnux32 target\nMulti-Arch: allowed\nHomepage: https://www.gnu.org/software/binutils/\nDescription-md5: d70921aa8195152d1b6fc419948a8cbb\nSection: devel\nPriority: optional\nFilename: pool/main/b/binutils/binutils-x86-64-linux-gnux32_2.40-2_amd64.deb\nSize: 2632700\nMD5sum: c136179a50a4fd5959c9c624704b760f\nSHA256: 639f89ce60b4d271a3a6970f650f3130bf0d12f398c59ebf11587db572f10c01"
+}

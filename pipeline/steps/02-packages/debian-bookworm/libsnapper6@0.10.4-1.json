@@ -1,0 +1,8 @@
+{
+  "package_id": "libsnapper6@0.10.4-1",
+  "homepage": "http://snapper.io/",
+  "maintainer": "Hideki Yamane <henrich@debian.org>",
+  "original_maintainer": null,
+  "sha256": "de493a00ba572e55b1e920ea136a2f3bcdc59728796860b0130ad070f4b88746",
+  "raw_entry": "Package: libsnapper6\nSource: snapper\nVersion: 0.10.4-1\nInstalled-Size: 1235\nMaintainer: Hideki Yamane <henrich@debian.org>\nArchitecture: amd64\nReplaces: libsnapper5\nDepends: libacl1 (>= 2.2.23), libboost-thread1.74.0 (>= 1.74.0), libbtrfs0 (>= 5.3.1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libmount1 (>= 2.24.2), libstdc++6 (>= 11), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)\nBreaks: libsnapper5\nDescription: Library for Linux filesystem snapshot management tool\nMulti-Arch: same\nHomepage: http://snapper.io/\nDescription-md5: ae52d7367536a864df43c03735c4976b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/snapper/libsnapper6_0.10.4-1_amd64.deb\nSize: 335104\nMD5sum: 213b7206218fb7f0e86140e1cc260540\nSHA256: de493a00ba572e55b1e920ea136a2f3bcdc59728796860b0130ad070f4b88746"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "remind-tools@04.02.03-4",
+  "homepage": "https://dianne.skoll.ca/projects/remind/",
+  "maintainer": "Ana Beatriz Guerrero Lopez <ana@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8d282c28121fbd1c4b943b6c3cd7e5219e54c1f654e55ec04854293fab3efb01",
+  "raw_entry": "Package: remind-tools\nSource: remind\nVersion: 04.02.03-4\nInstalled-Size: 375\nMaintainer: Ana Beatriz Guerrero Lopez <ana@debian.org>\nArchitecture: amd64\nReplaces: remind (<< 03.04.01-2)\nDepends: libc6 (>= 2.34), libjsonparser1.1 (>= 1.1.0), perl:any, libjson-maybexs-perl, libpango-perl, libcairo-perl\nBreaks: remind (<< 03.04.01-2)\nDescription: sophisticated calendar and alarm program - rem2ps, 2pdf, 2html tools\nHomepage: https://dianne.skoll.ca/projects/remind/\nDescription-md5: 3b30c695940080dfe29aa30771b8d90f\nSection: utils\nPriority: optional\nFilename: pool/main/r/remind/remind-tools_04.02.03-4_amd64.deb\nSize: 129784\nMD5sum: 662428642c69450e8f415e4b1ac39b80\nSHA256: 8d282c28121fbd1c4b943b6c3cd7e5219e54c1f654e55ec04854293fab3efb01"
+}

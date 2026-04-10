@@ -1,0 +1,8 @@
+{
+  "package_id": "mtr-tiny@0.95-1",
+  "homepage": "https://www.bitwizard.nl/mtr/",
+  "maintainer": "Robert Woodcock <rcw@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3f14c574dead81a4d24c4cd8237f7abde55729365b9be392b304d616cfdc5101",
+  "raw_entry": "Package: mtr-tiny\nSource: mtr\nVersion: 0.95-1\nInstalled-Size: 161\nMaintainer: Robert Woodcock <rcw@debian.org>\nArchitecture: amd64\nReplaces: mtr\nDepends: libc6 (>= 2.33), libjansson4 (>= 2.0.1), libncurses6 (>= 6), libtinfo6 (>= 6)\nBreaks: mtr, suidmanager (<< 0.50)\nDescription: Full screen ncurses traceroute tool\nHomepage: https://www.bitwizard.nl/mtr/\nDescription-md5: 1bfbca08bdef8b364895eace26dac3e1\nTag: interface::text-mode, network::scanner, protocol::ip, role::program,\n scope::utility, uitoolkit::ncurses, use::checking\nSection: net\nPriority: optional\nFilename: pool/main/m/mtr/mtr-tiny_0.95-1_amd64.deb\nSize: 71756\nMD5sum: 030373263e8f5f60cadffd6c4ed98837\nSHA256: 3f14c574dead81a4d24c4cd8237f7abde55729365b9be392b304d616cfdc5101"
+}

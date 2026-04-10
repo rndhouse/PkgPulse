@@ -1,0 +1,8 @@
+{
+  "package_id": "xmorph@1:20150712-2",
+  "homepage": "http://xmorph.sourceforge.net/",
+  "maintainer": "Debian PhotoTools Maintainers <pkg-phototools-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e0b021e076decaba0a9fc56705b02c48c501558406712023e9182dbb9963b3d7",
+  "raw_entry": "Package: xmorph\nVersion: 1:20150712-2\nInstalled-Size: 139\nMaintainer: Debian PhotoTools Maintainers <pkg-phototools-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libmorph (<< 1:20150712-1~)\nDepends: libc6 (>= 2.34), libmorph (>= 1:20150712), libx11-6, libxaw7 (>= 2:1.0.14), libxt6\nSuggests: imagemagick | netpbm | xmorph-example\nBreaks: libmorph (<< 1:20150712-1~)\nDescription: digital image warp and morph (x11)\nHomepage: http://xmorph.sourceforge.net/\nDescription-md5: 820c4de6503a5312360d59df6aeab982\nTag: implemented-in::c, interface::graphical, interface::x11, role::program,\n scope::application, uitoolkit::athena, use::editing, works-with::image,\n works-with::image:raster, x11::application\nSection: graphics\nPriority: optional\nFilename: pool/main/x/xmorph/xmorph_20150712-2_amd64.deb\nSize: 43904\nMD5sum: 3c0ad6e548bf44aa95691456f8de5cf5\nSHA256: e0b021e076decaba0a9fc56705b02c48c501558406712023e9182dbb9963b3d7"
+}

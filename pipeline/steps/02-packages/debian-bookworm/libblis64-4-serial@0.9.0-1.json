@@ -1,0 +1,8 @@
+{
+  "package_id": "libblis64-4-serial@0.9.0-1",
+  "homepage": "https://github.com/flame/blis",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "275629e8a3a4ca0d3b60cd1a3d22b80143bfcde1e20e7a2a8b8fa598446df387",
+  "raw_entry": "Package: libblis64-4-serial\nSource: blis\nVersion: 0.9.0-1\nInstalled-Size: 24165\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libblis64-2-serial, libblis64-3-serial\nProvides: libblas64.so.3, libblis64.so.4\nDepends: libc6 (>= 2.29)\nBreaks: libblis64-2-serial, libblis64-3-serial\nDescription: BLAS-like Library Instantiation Software Framework (64bit,serial)\nMulti-Arch: same\nHomepage: https://github.com/flame/blis\nDescription-md5: 91194a3216802c63b832f9153d4c0937\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/b/blis/libblis64-4-serial_0.9.0-1_amd64.deb\nSize: 4543072\nMD5sum: a7f558d5074a5ce9c0ce5cdc89b5b614\nSHA256: 275629e8a3a4ca0d3b60cd1a3d22b80143bfcde1e20e7a2a8b8fa598446df387"
+}

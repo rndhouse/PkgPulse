@@ -1,0 +1,63 @@
+{
+  "requested_owner": "casacore",
+  "package_count": 21,
+  "canonical_repo_count": 4,
+  "sample_repo_slugs": [
+    "casacore/casacore",
+    "casacore/lines-table",
+    "casacore/observatories-table",
+    "casacore/python-casacore"
+  ],
+  "sample_package_ids": [
+    "casacore-data-lines@0+git2016.11.26-2.1",
+    "casacore-data-observatories@0+git2018.12.08-2",
+    "casacore-dev@3.5.0-2+b3",
+    "casacore-doc@3.5.0-2",
+    "casacore-tools@3.5.0-2+b3",
+    "libcasa-casa7@3.5.0-2+b3",
+    "libcasa-coordinates7@3.5.0-2+b3",
+    "libcasa-derivedmscal7@3.5.0-2+b3",
+    "libcasa-fits7@3.5.0-2+b3",
+    "libcasa-images7@3.5.0-2+b3",
+    "libcasa-lattices7@3.5.0-2+b3",
+    "libcasa-meas7@3.5.0-2+b3",
+    "libcasa-measures7@3.5.0-2+b3",
+    "libcasa-mirlib7@3.5.0-2+b3",
+    "libcasa-ms7@3.5.0-2+b3",
+    "libcasa-msfits7@3.5.0-2+b3",
+    "libcasa-python3-7@3.5.0-2+b3",
+    "libcasa-scimath-f7@3.5.0-2+b3",
+    "libcasa-scimath7@3.5.0-2+b3",
+    "libcasa-tables7@3.5.0-2+b3"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0002",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stderr.txt",
+  "batch_elapsed_ms": 211855,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "medium",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "CASAcore",
+      "responsive_steward_kind": "consortium",
+      "suggested_responsive_steward_slug": "casacore",
+      "suggested_primary_github_owner": "casacore",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": ""
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "iputils-tracepath@3:20221126-1+deb12u1",
+  "homepage": "https://github.com/iputils/iputils/",
+  "maintainer": "Noah Meyerhans <noahm@debian.org>",
+  "original_maintainer": null,
+  "sha256": "cfa0c0c946afd769481d91433c4eb7a689f8dd8770a69a0b6465c896755a33db",
+  "raw_entry": "Package: iputils-tracepath\nSource: iputils\nVersion: 3:20221126-1+deb12u1\nInstalled-Size: 46\nMaintainer: Noah Meyerhans <noahm@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34)\nSuggests: traceroute\nDescription: Tools to trace the network path to a remote host\nMulti-Arch: foreign\nHomepage: https://github.com/iputils/iputils/\nDescription-md5: b539c83ecb7c1908774c67d5389dc448\nTag: admin::monitoring, implemented-in::c, interface::commandline,\n network::scanner, protocol::ipv6, role::program, scope::utility\nSection: net\nPriority: optional\nFilename: pool/main/i/iputils/iputils-tracepath_20221126-1+deb12u1_amd64.deb\nSize: 18060\nMD5sum: d60a09df5f53d1ceed4b61ff06d41fd1\nSHA256: cfa0c0c946afd769481d91433c4eb7a689f8dd8770a69a0b6465c896755a33db"
+}

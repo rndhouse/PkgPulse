@@ -1,0 +1,8 @@
+{
+  "package_id": "ceph-base@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fd4c21aa43c195964035516382f3ba22b9d5938a70d23988fa8aa0d4fdc8c74c",
+  "raw_entry": "Package: ceph-base\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 22606\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: binutils, ceph-common (= 16.2.15+ds-0+deb12u1), cryptsetup-bin | cryptsetup, e2fsprogs, gdisk, hdparm | sdparm, logrotate, nvme-cli, parted, psmisc, smartmontools, uuid-runtime, xfsprogs, python3:any, libaio1 (>= 0.3.93), libc6 (>= 2.34), libgcc-s1 (>= 3.4), libleveldb1d (>= 1.23), liblz4-1 (>= 0.0~r130), libpmem1 (>= 1.4), librados2 (>= 16.2.15+ds), libsnappy1v5 (>= 1.1.9), libssl3 (>= 3.0.0), libstdc++6 (>= 12), zlib1g (>= 1:1.1.4)\nRecommends: btrfs-tools, ceph-mds (= 16.2.15+ds-0+deb12u1), chrony | time-daemon | ntp, librados2 (= 16.2.15+ds-0+deb12u1), libradosstriper1 (= 16.2.15+ds-0+deb12u1), librbd1 (= 16.2.15+ds-0+deb12u1)\nDescription: common ceph daemon libraries and management tools\nHomepage: http://ceph.com/\nDescription-md5: 38862c56180e1d3d93a838a6386f82bc\nSection: admin\nPriority: optional\nFilename: pool/main/c/ceph/ceph-base_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 4487256\nMD5sum: 2085810db51cc08d0b1e2181a1b146f5\nSHA256: fd4c21aa43c195964035516382f3ba22b9d5938a70d23988fa8aa0d4fdc8c74c"
+}

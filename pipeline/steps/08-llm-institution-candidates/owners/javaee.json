@@ -1,0 +1,79 @@
+{
+  "requested_owner": "javaee",
+  "package_count": 32,
+  "canonical_repo_count": 22,
+  "sample_repo_slugs": [
+    "javaee/activation",
+    "javaee/el-spec",
+    "javaee/gmbal",
+    "javaee/gmbal-commons",
+    "javaee/gmbal-pfl",
+    "javaee/javaee-jsp-api",
+    "javaee/javaee-spec",
+    "javaee/javaserverfaces-spec",
+    "javaee/javax.jws",
+    "javaee/javax.xml.rpc",
+    "javaee/jax-ws-spec",
+    "javaee/jaxb-dtd-parser",
+    "javaee/jaxb-istack-commons",
+    "javaee/jaxb-spec",
+    "javaee/jaxb-v2",
+    "javaee/jsonb-spec",
+    "javaee/metro-jax-ws",
+    "javaee/metro-mimepull",
+    "javaee/metro-policy",
+    "javaee/metro-saaj"
+  ],
+  "sample_package_ids": [
+    "jaxb@2.3.0.1-10.1",
+    "jaxws@2.3.0.2-2",
+    "libactivation-java@1.2.0-2",
+    "libcodemodel-java@2.6+jaxb2.3.0.1-10.1",
+    "libdtd-parser-java@1.2-1",
+    "libel-api-java@3.0.0-3",
+    "libgmbal-commons-java@3.2.1-b003-1.1",
+    "libgmbal-java@4.0.0-b002-1.1",
+    "libgmbal-pfl-java@4.0.1-b003-2",
+    "libistack-commons-java@3.0.6-5",
+    "libjaxb-api-java@2.3.1-1",
+    "libjaxb-java-doc@2.3.0.1-10.1",
+    "libjaxb-java@2.3.0.1-10.1",
+    "libjaxrpc-api-java@1.1.2-2",
+    "libjaxws-api-java@2.3.0-1.1",
+    "libjaxws-java@2.3.0.2-2",
+    "libjsf-api-java@2.2.8-6",
+    "libjsf-java-doc@2.2.8-6",
+    "libjsonb-api-java@1.0-2",
+    "libjsp-api-java@2.3.4-3"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-prompt.txt",
+  "registry_path": "pipeline/institutions.json",
+  "result_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-result.json",
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "likely_institutional_owner": true,
+      "confidence": "high",
+      "recommended_registry_action": "add_new_institution",
+      "institution_name": "Oracle",
+      "institution_kind": "corporation",
+      "suggested_institution_slug": "oracle",
+      "suggested_primary_github_owner": "oracle",
+      "suggested_github_owner_aliases": [
+        "javaee"
+      ],
+      "suggested_domains": [
+        "oracle.com"
+      ],
+      "existing_registry_institution_slug": "",
+      "rationale": "The `javaee` GitHub organization is explicitly the legacy Java EE organization and points to Oracle's Java EE site; that makes it best treated as an Oracle-owned alias rather than an independent institution."
+    }
+  }
+}

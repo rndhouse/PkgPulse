@@ -1,0 +1,8 @@
+{
+  "package_id": "hplip-gui@3.22.10+dfsg0-2",
+  "homepage": "https://developers.hp.com/hp-linux-imaging-and-printing",
+  "maintainer": "Debian Printing Team <debian-printing@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "28fedfdf32ef0c12d1b284b635adbc16fbbfd2016f223894923468192ee865bb",
+  "raw_entry": "Package: hplip-gui\nSource: hplip\nVersion: 3.22.10+dfsg0-2\nInstalled-Size: 68\nMaintainer: Debian Printing Team <debian-printing@lists.debian.org>\nArchitecture: all\nDepends: default-dbus-session-bus | dbus-session-bus, hplip (>= 3.22.10+dfsg0-2), python3-dbus.mainloop.pyqt5, python3-pyqt5\nRecommends: python3-notify2, xsane | simple-scan | skanlite\nDescription: HP Linux Printing and Imaging - GUI utilities (Qt-based)\nHomepage: https://developers.hp.com/hp-linux-imaging-and-printing\nDescription-md5: 0e8b9881942aaafee62df05b01b6d0d0\nTag: hardware::printer, role::program, scope::utility\nSection: utils\nPriority: optional\nFilename: pool/main/h/hplip/hplip-gui_3.22.10+dfsg0-2_all.deb\nSize: 23276\nMD5sum: c93f4a46931020dac48ea3af033b6526\nSHA256: 28fedfdf32ef0c12d1b284b635adbc16fbbfd2016f223894923468192ee865bb"
+}

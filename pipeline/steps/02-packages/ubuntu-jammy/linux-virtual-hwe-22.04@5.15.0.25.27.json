@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-virtual-hwe-22.04@5.15.0.25.27",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "d66c3ae41951c66dfd5e6319d882c0c3a4815d9e8128fbadccf48b72663b4e05",
+  "raw_entry": "Package: linux-virtual-hwe-22.04\nArchitecture: amd64\nVersion: 5.15.0.25.27\nPriority: optional\nSection: kernel\nSource: linux-meta\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 19\nDepends: linux-image-virtual-hwe-22.04 (= 5.15.0.25.27), linux-headers-virtual-hwe-22.04 (= 5.15.0.25.27)\nFilename: pool/main/l/linux-meta/linux-virtual-hwe-22.04_5.15.0.25.27_amd64.deb\nSize: 1666\nMD5sum: 8a95bccb2f91b53277a707d0e598968e\nSHA1: dffb13d17eb505d63fe64ca1cf0429eec9599ab2\nSHA256: d66c3ae41951c66dfd5e6319d882c0c3a4815d9e8128fbadccf48b72663b4e05\nSHA512: 87f7538f70d4bc684db0b1de382d2780f6148f1a94a52daf86c1896797988ac86b31cd052b754e5a13c1435391cdd604f6eb37ff8da770a2c33d5f3d6aaece51\nDescription: Minimal Generic Linux kernel and headers\nDescription-md5: 71a1a38f6977c1a1bbc8a7634f51401c"
+}

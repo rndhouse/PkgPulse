@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-extprim-dev@1.7.1-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "92bf027a8e6470dfc1ca13ab4cb3994c4cca027c3bed379fe67b39bf3056e52a",
+  "raw_entry": "Package: librust-extprim-dev\nSource: rust-extprim\nVersion: 1.7.1-1\nInstalled-Size: 223\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-extprim+use-std-dev (= 1.7.1-1), librust-extprim-1+use-std-dev (= 1.7.1-1), librust-extprim-1-dev (= 1.7.1-1), librust-extprim-1.7+use-std-dev (= 1.7.1-1), librust-extprim-1.7-dev (= 1.7.1-1), librust-extprim-1.7.1+use-std-dev (= 1.7.1-1), librust-extprim-1.7.1-dev (= 1.7.1-1)\nDepends: librust-num-traits-0.2+default-dev, librust-rustc-version-0.4+default-dev, librust-semver-0.9+default-dev\nRecommends: librust-extprim+default-dev (= 1.7.1-1)\nSuggests: librust-extprim+rand-dev (= 1.7.1-1), librust-extprim+serde-dev (= 1.7.1-1)\nDescription: Extra primitive types (u128, i128) - Rust source code\nMulti-Arch: same\nDescription-md5: 231480794aaf13c4f2ef6fab99beb75c\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-extprim/librust-extprim-dev_1.7.1-1_amd64.deb\nSize: 35712\nMD5sum: a7ad72c54ac1eb6ec445a057d280a125\nSHA256: 92bf027a8e6470dfc1ca13ab4cb3994c4cca027c3bed379fe67b39bf3056e52a"
+}

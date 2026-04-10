@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-vcf@0.6.8+git20170215.476169c-9+b1",
+  "homepage": "https://github.com/jamescasbon/PyVCF",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1ef62eb225b977a76c434e253009a2bb00bf57331b6e2a0955b9e172696fb314",
+  "raw_entry": "Package: python3-vcf\nSource: python-pyvcf (0.6.8+git20170215.476169c-9)\nVersion: 0.6.8+git20170215.476169c-9+b1\nInstalled-Size: 153\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: python3-pyvcf\nProvides: python3-pyvcf\nDepends: libc6 (>= 2.4), python3 (<< 3.12), python3 (>= 3.11~), python3-pkg-resources, python3:any, python3-pysam\nBreaks: python3-pyvcf\nDescription: Variant Call Format (VCF) parser for Python 3\nHomepage: https://github.com/jamescasbon/PyVCF\nDescription-md5: 2a19878b4f9afa9eb1fc202889cb51d2\nSection: python\nPriority: optional\nFilename: pool/main/p/python-pyvcf/python3-vcf_0.6.8+git20170215.476169c-9+b1_amd64.deb\nSize: 43060\nMD5sum: 43cff5a9ebb341ede905749152c19a45\nSHA256: 1ef62eb225b977a76c434e253009a2bb00bf57331b6e2a0955b9e172696fb314"
+}

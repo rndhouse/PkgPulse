@@ -1,0 +1,8 @@
+{
+  "package_id": "wireplumber@0.4.13-1",
+  "homepage": "https://gitlab.freedesktop.org/pipewire/wireplumber",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "6a7f3c072c3e90a1f164de9894faf12b9d76b3d894691acc5b1ba46686a4468a",
+  "raw_entry": "Package: wireplumber\nVersion: 0.4.13-1\nInstalled-Size: 502\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: pipewire-media-session\nDepends: libc6 (>= 2.34), libglib2.0-0 (>= 2.62), libpipewire-0.3-0 (>= 0.3.52), libwireplumber-0.4-0 (= 0.4.13-1), init-system-helpers (>= 1.52), pipewire (>= 0.3.52)\nRecommends: pipewire-pulse\nSuggests: libspa-0.2-bluetooth, wireplumber-doc\nConflicts: pipewire-media-session\nDescription: modular session / policy manager for PipeWire\nHomepage: https://gitlab.freedesktop.org/pipewire/wireplumber\nDescription-md5: 3063a276590e540513d209cfd5b8b411\nSection: video\nPriority: optional\nFilename: pool/main/w/wireplumber/wireplumber_0.4.13-1_amd64.deb\nSize: 80856\nMD5sum: 2dc79266b557269f183048fb55ae073a\nSHA256: 6a7f3c072c3e90a1f164de9894faf12b9d76b3d894691acc5b1ba46686a4468a"
+}

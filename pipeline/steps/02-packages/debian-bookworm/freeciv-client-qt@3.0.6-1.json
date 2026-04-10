@@ -1,0 +1,8 @@
+{
+  "package_id": "freeciv-client-qt@3.0.6-1",
+  "homepage": "https://www.freeciv.org/",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "55f83cfe8fdd327ba89eaa5eb13f4d7513bc0ac32ca4fa2fe78d859b5b56e59a",
+  "raw_entry": "Package: freeciv-client-qt\nSource: freeciv\nVersion: 3.0.6-1\nInstalled-Size: 3600\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: freeciv-client (= 3.0.6-1)\nDepends: freeciv-data (= 3.0.6-1), libbz2-1.0, libc6 (>= 2.34), libcurl3-gnutls (>= 7.56.1), libgcc-s1 (>= 3.0), libicu72 (>= 72.1~rc-1~), liblua5.3-0, liblzma5 (>= 5.1.1alpha+20120614), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5widgets5 (>= 5.15.1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-mixer-2.0-0 (>= 2.6.0), libstdc++6 (>= 5.2), zlib1g (>= 1:1.1.4)\nRecommends: freeciv-server (= 3.0.6-1)\nSuggests: freeciv-client-extras\nDescription: Civilization turn based strategy game (Qt client)\nHomepage: https://www.freeciv.org/\nDescription-md5: 9bd5456acf90e1088ced452ed2bd2aae\nTag: game::strategy, implemented-in::c, interface::graphical, interface::x11,\n role::program, uitoolkit::qt, uitoolkit::sdl, use::gameplaying,\n x11::application\nSection: games\nPriority: optional\nFilename: pool/main/f/freeciv/freeciv-client-qt_3.0.6-1_amd64.deb\nSize: 1097824\nMD5sum: 4e8bb3d65fd7fd09fd684f80d39325bb\nSHA256: 55f83cfe8fdd327ba89eaa5eb13f4d7513bc0ac32ca4fa2fe78d859b5b56e59a"
+}

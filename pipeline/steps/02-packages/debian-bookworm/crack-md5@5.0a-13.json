@@ -1,0 +1,8 @@
+{
+  "package_id": "crack-md5@5.0a-13",
+  "homepage": "https://www.crypticide.com/alecm/software/crack/",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7bf6181eca8792d2fc6a39c5d42b953f2bd01ef212dc1e3815e6e6b78e520867",
+  "raw_entry": "Package: crack-md5\nSource: crack\nVersion: 5.0a-13\nInstalled-Size: 151\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nProvides: crack\nDepends: crack-common, libc6 (>= 2.14), libcrypt1 (>= 1:4.1.0)\nConflicts: crack\nDescription: Password guessing program (MD5 variant)\nHomepage: https://www.crypticide.com/alecm/software/crack/\nDescription-md5: 110e958d3492f2ca5600b83ba5fef48a\nTag: interface::commandline, role::program, scope::utility,\n security::authentication, use::checking, works-with::dictionary\nSection: admin\nPriority: optional\nFilename: pool/main/c/crack/crack-md5_5.0a-13_amd64.deb\nSize: 30272\nMD5sum: 36a26a0dfea1acaa2320d6b09fbdd586\nSHA256: 7bf6181eca8792d2fc6a39c5d42b953f2bd01ef212dc1e3815e6e6b78e520867"
+}

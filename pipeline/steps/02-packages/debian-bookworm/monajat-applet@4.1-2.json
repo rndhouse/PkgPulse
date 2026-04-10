@@ -1,0 +1,8 @@
+{
+  "package_id": "monajat-applet@4.1-2",
+  "homepage": "https://www.launchpad.net/monajat",
+  "maintainer": "Debian Islamic Maintainers <debian-islamic-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0fe4646a9c31ade2c8c05a9c86622f362fb3d52bf8997d79b494b55e121cbe6b",
+  "raw_entry": "Package: monajat-applet\nSource: monajat\nVersion: 4.1-2\nInstalled-Size: 709\nMaintainer: Debian Islamic Maintainers <debian-islamic-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: monajat (<= 2)\nDepends: python3:any (>= 3.3.2-2~), python3-monajat, python3-gi, python3-gst-1.0\nRecommends: python3-dbus, islamic-menus\nBreaks: monajat (<= 2)\nDescription: Islamic supplications tray applet\nHomepage: https://www.launchpad.net/monajat\nDescription-md5: 8d6e10fd36396596887ec23199fe7b25\nTag: field::religion, implemented-in::python, interface::graphical,\n interface::x11, role::program, scope::utility, uitoolkit::gtk,\n x11::applet, x11::application\nSection: utils\nPriority: optional\nFilename: pool/main/m/monajat/monajat-applet_4.1-2_all.deb\nSize: 648200\nMD5sum: 42d5fb34ef838e4b56b25ba004ba4303\nSHA256: 0fe4646a9c31ade2c8c05a9c86622f362fb3d52bf8997d79b494b55e121cbe6b"
+}

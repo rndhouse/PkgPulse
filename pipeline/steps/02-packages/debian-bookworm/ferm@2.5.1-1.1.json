@@ -1,0 +1,8 @@
+{
+  "package_id": "ferm@2.5.1-1.1",
+  "homepage": "http://ferm.foo-projects.org/",
+  "maintainer": "Alexander Wirt <formorer@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1c1684ddde6c007f0e1cf1d60273e19252d3c21bb30c94e3749f75fe54e4de59",
+  "raw_entry": "Package: ferm\nVersion: 2.5.1-1.1\nInstalled-Size: 309\nMaintainer: Alexander Wirt <formorer@debian.org>\nArchitecture: all\nDepends: debconf (>= 1.2.0), iptables (>= 1.3), lsb-base (>= 3.0-6), perl (>= 5.6)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: libnet-dns-perl\nDescription: maintain and setup complicated firewall rules\nHomepage: http://ferm.foo-projects.org/\nDescription-md5: 72483f2f5f9153295b67c751fece6d34\nTag: devel::compiler, interface::commandline, network::firewall,\n protocol::ipv6, role::program, scope::utility, security::firewall,\n use::configuring\nSection: net\nPriority: optional\nFilename: pool/main/f/ferm/ferm_2.5.1-1.1_all.deb\nSize: 109644\nMD5sum: e70b3acd267aa5e32ed7151ed67519d4\nSHA256: 1c1684ddde6c007f0e1cf1d60273e19252d3c21bb30c94e3749f75fe54e4de59"
+}

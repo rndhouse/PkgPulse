@@ -1,0 +1,8 @@
+{
+  "package_id": "passwd@1:4.13+dfsg1-1+deb12u2",
+  "homepage": "https://github.com/shadow-maint/shadow",
+  "maintainer": "Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fb787363372903e03627e53fd483e51dfb6861047a1e02c7d5a5f27d66546d08",
+  "raw_entry": "Package: passwd\nSource: shadow\nVersion: 1:4.13+dfsg1-1+deb12u2\nInstalled-Size: 2827\nMaintainer: Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.36), libcrypt1 (>= 1:4.1.0), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), libsemanage2 (>= 2.0.32), libpam-modules\nRecommends: sensible-utils\nDescription: change and administer password and group data\nMulti-Arch: foreign\nHomepage: https://github.com/shadow-maint/shadow\nDescription-md5: 5bbd70e421ed3367a8299e53bd7afed4\nTag: admin::user-management, implemented-in::c, interface::commandline,\n role::program, security::authentication\nSection: admin\nPriority: required\nFilename: pool/main/s/shadow/passwd_4.13+dfsg1-1+deb12u2_amd64.deb\nSize: 972180\nMD5sum: ddd08100789cbd8f7d22ef04335f1bc0\nSHA256: fb787363372903e03627e53fd483e51dfb6861047a1e02c7d5a5f27d66546d08"
+}

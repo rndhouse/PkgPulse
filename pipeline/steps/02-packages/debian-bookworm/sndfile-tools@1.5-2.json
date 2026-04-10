@@ -1,0 +1,8 @@
+{
+  "package_id": "sndfile-tools@1.5-2",
+  "homepage": "http://www.mega-nerd.com/libsndfile/tools/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ec911068e9dfe0ebf75a5f557fc3ee8a0baf3d49c89729ab213b1ff9db68bc3e",
+  "raw_entry": "Package: sndfile-tools\nVersion: 1.5-2\nInstalled-Size: 537\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nReplaces: samplerate-programs (<< 0.2.0)\nProvides: samplerate-programs\nDepends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libfftw3-double3 (>= 3.3.5), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, libsamplerate0 (>= 0.1.7), libsndfile1 (>= 1.0.20)\nRecommends: fonts-dejavu-core\nBreaks: samplerate-programs (<< 0.2.0)\nDescription: Collection of programs for operating on sound files\nHomepage: http://www.mega-nerd.com/libsndfile/tools/\nDescription-md5: 16dba206ac4f3ea4a79b16d4364fd9d4\nTag: role::program\nSection: sound\nPriority: optional\nFilename: pool/main/s/sndfile-tools/sndfile-tools_1.5-2_amd64.deb\nSize: 404796\nMD5sum: c1ea3284b3735411aa916d72824825e1\nSHA256: ec911068e9dfe0ebf75a5f557fc3ee8a0baf3d49c89729ab213b1ff9db68bc3e"
+}

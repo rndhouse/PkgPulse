@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-netvsc23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/nics/netvsc.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9489fc987bb84ed74b8eb5a2824a87a1771e45b7dc5ab5e521f4161d78d82f67",
+  "raw_entry": "Package: librte-net-netvsc23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 124\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 20.11), librte-bus-vdev23 (>= 22.11~rc2), librte-bus-vmbus23 (>= 22.11), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11), librte-pci23 (>= 22.11~rc2), librte-ring23 (>= 22.11), librte-telemetry23 (>= 21.08)\nDescription: Data Plane Development Kit (librte-net-netvsc runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/nics/netvsc.html\nDescription-md5: 1fa0a57a4bcd4e3a5ba6f3ccf0da0afb\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-netvsc23_22.11.11-0+deb12u1_amd64.deb\nSize: 45308\nMD5sum: 0945920feb01914fd79289c18a314e66\nSHA256: 9489fc987bb84ed74b8eb5a2824a87a1771e45b7dc5ab5e521f4161d78d82f67"
+}

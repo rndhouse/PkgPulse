@@ -1,0 +1,8 @@
+{
+  "package_id": "base-files@12.4+deb12u13",
+  "homepage": null,
+  "maintainer": "Santiago Vila <sanvila@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d0aee30a91b1283e0c724e9ad0ae7394d8e56f07d20cacfcb79b8f444daa94cd",
+  "raw_entry": "Package: base-files\nVersion: 12.4+deb12u13\nEssential: yes\nInstalled-Size: 341\nMaintainer: Santiago Vila <sanvila@debian.org>\nArchitecture: amd64\nReplaces: base, dpkg (<= 1.15.0), miscutils\nProvides: base\nPre-Depends: awk\nBreaks: debian-security-support (<< 2019.04.25), initscripts (<< 2.88dsf-13.3), sendfile (<< 2.1b.20080616-5.2~)\nDescription: Debian base system miscellaneous files\nMulti-Arch: foreign\nDescription-md5: 6d16337f57b84c4747f56438355b2395\nTag: admin::configuring, admin::filesystem, admin::install, admin::login,\n role::app-data, suite::debian\nSection: admin\nPriority: required\nFilename: pool/main/b/base-files/base-files_12.4+deb12u13_amd64.deb\nSize: 70904\nMD5sum: ced213913cedb4837c78114df96ff134\nSHA256: d0aee30a91b1283e0c724e9ad0ae7394d8e56f07d20cacfcb79b8f444daa94cd"
+}

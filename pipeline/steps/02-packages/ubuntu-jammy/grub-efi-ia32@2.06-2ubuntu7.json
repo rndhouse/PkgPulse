@@ -1,0 +1,8 @@
+{
+  "package_id": "grub-efi-ia32@2.06-2ubuntu7",
+  "homepage": "https://www.gnu.org/software/grub/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "GRUB Maintainers <pkg-grub-devel@alioth-lists.debian.net>",
+  "sha256": "a4da276fa239e49d3bec4d85bbce4ef59390e9982d516ab77455e9917150846a",
+  "raw_entry": "Package: grub-efi-ia32\nArchitecture: amd64\nVersion: 2.06-2ubuntu7\nMulti-Arch: foreign\nPriority: extra\nSection: admin\nSource: grub2\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: GRUB Maintainers <pkg-grub-devel@alioth-lists.debian.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 187\nDepends: debconf (>= 0.5) | debconf-2.0, grub-common (= 2.06-2ubuntu7), grub2-common (= 2.06-2ubuntu7), grub-efi-ia32-bin (= 2.06-2ubuntu7), ucf\nConflicts: elilo, grub (<< 0.97-54), grub-coreboot, grub-efi-amd64, grub-ieee1275, grub-legacy, grub-pc, grub-xen\nReplaces: grub, grub-common (<= 1.97~beta2-1), grub-coreboot, grub-efi, grub-efi-amd64, grub-ieee1275, grub-legacy, grub-pc, grub2 (<< 2.06-2ubuntu7)\nFilename: pool/main/g/grub2/grub-efi-ia32_2.06-2ubuntu7_amd64.deb\nSize: 50058\nMD5sum: 5957bb60b7ce695b47ea7a93d20806f9\nSHA1: 558f1f867d45337d798cb81a82ddcc21d10c3f2c\nSHA256: a4da276fa239e49d3bec4d85bbce4ef59390e9982d516ab77455e9917150846a\nSHA512: 36b2fdb2a3fa6b7c4225b9178aaa71e4baded0c4de2fdcb41d8a2293bb9da37d15a9f7e456f302b4ad6c9dff7ddfea691846c2cb942cf851dcd5d0689dbdaad8\nHomepage: https://www.gnu.org/software/grub/\nDescription: GRand Unified Bootloader, version 2 (EFI-IA32 version)\nDescription-md5: b87b1ad90490c4debbe551521ed2934e"
+}

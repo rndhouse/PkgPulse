@@ -1,0 +1,8 @@
+{
+  "package_id": "xserver-xorg@1:7.7+23ubuntu2",
+  "homepage": "https://www.x.org/",
+  "maintainer": "Ubuntu X-SWAT <ubuntu-x@lists.ubuntu.com>",
+  "original_maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "sha256": "cb570148c58b413fcee81ff22dc50a1c00c8125aa63f62df2e532b0f691e6f59",
+  "raw_entry": "Package: xserver-xorg\nArchitecture: amd64\nVersion: 1:7.7+23ubuntu2\nPriority: optional\nSection: x11\nSource: xorg\nOrigin: Ubuntu\nMaintainer: Ubuntu X-SWAT <ubuntu-x@lists.ubuntu.com>\nOriginal-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 366\nProvides: xserver\nDepends: xserver-xorg-core (>= 2:1.17.2-2), xserver-xorg-input-all | xorg-driver-input, xkb-data (>= 1.4), x11-xkb-utils, python3-apport\nRecommends: libgl1-mesa-dri, mesa-vulkan-drivers, xserver-xorg-legacy, xserver-xorg-video-all\nFilename: pool/main/x/xorg/xserver-xorg_7.7+23ubuntu2_amd64.deb\nSize: 66688\nMD5sum: 3c0dd779de424e637319242e7a191132\nSHA1: ce739e701bf660315be4501d370d0d5c028e5c6f\nSHA256: cb570148c58b413fcee81ff22dc50a1c00c8125aa63f62df2e532b0f691e6f59\nSHA512: 603025e5d57c0e8d538b95e9c582fdcd75a18de0ad74467c529be200531db96f83c687c56741d787ab1a52bcd298570956b5215446385e9aa3e4e08129775e0b\nHomepage: https://www.x.org/\nDescription: X.Org X server\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-desktop-raspi, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 3d8c1d268e8af6b69f54d86fbd5a3939"
+}

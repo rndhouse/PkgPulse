@@ -1,0 +1,8 @@
+{
+  "package_id": "munin-node@2.0.73-1",
+  "homepage": "https://munin-monitoring.org",
+  "maintainer": "Munin Debian Maintainers <team+munin@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "18ca6717d0ba35bf019f057517ffd8ff199ab00ba6ec28981588563f2ff6129c",
+  "raw_entry": "Package: munin-node\nSource: munin\nVersion: 2.0.73-1\nInstalled-Size: 321\nMaintainer: Munin Debian Maintainers <team+munin@tracker.debian.org>\nArchitecture: all\nDepends: perl:any, libnet-server-perl, munin-common (>= 2.0.73-1), munin-plugins-core, netbase\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: gawk, git, jo, jq, man, munin-plugins-extra, perl-doc, procps\nSuggests: munin, munin-plugins-java\nDescription: network-wide graphing framework (node)\nHomepage: https://munin-monitoring.org\nDescription-md5: 7d6f3b57350a521bda7e61d4aa53a911\nTag: admin::monitoring, implemented-in::perl, interface::daemon,\n network::server, role::program, scope::utility, use::monitor\nSection: net\nPriority: optional\nFilename: pool/main/m/munin/munin-node_2.0.73-1_all.deb\nSize: 144788\nMD5sum: 01cfc1d05b13de49092b971336a2658e\nSHA256: 18ca6717d0ba35bf019f057517ffd8ff199ab00ba6ec28981588563f2ff6129c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "science-logic@1.14.5",
+  "homepage": "https://wiki.debian.org/DebianScience/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5ad3f1e9c6bf962b37a369ce638ce3e862c8021f79590c11bbefde7f44a54a96",
+  "raw_entry": "Package: science-logic\nSource: debian-science\nVersion: 1.14.5\nInstalled-Size: 31\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: science-config (= 1.14.5), science-tasks (= 1.14.5)\nRecommends: agda, boolector, clasp, coinor-cbc, coinor-symphony, coq, cvc4, depqbf, gringo, hol-light, hol88, lbt, maria, maude, minisat+, mona, picosat, proofgeneral, sat4j, spass, toulbar2, why3, z3\nSuggests: alt-ergo, coala, coinor-libcoinmp-dev, cvc3, mace2, matita, prover9, why\nDescription: Debian Science Logic packages\nHomepage: https://wiki.debian.org/DebianScience/\nDescription-md5: 80226a1f4eed77145a13176d0af8c5dc\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-science/science-logic_1.14.5_all.deb\nSize: 10400\nMD5sum: 2466b0a4e93b535b89c2e5e99d878ab7\nSHA256: 5ad3f1e9c6bf962b37a369ce638ce3e862c8021f79590c11bbefde7f44a54a96"
+}

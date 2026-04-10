@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-bluetooth-sendto@42.5-3",
+  "homepage": "https://wiki.gnome.org/Projects/GnomeBluetooth",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ddcb7a149004a3f9b28065fe2b7d4c1c2b479357c4a8cca12d7d9a4044432c37",
+  "raw_entry": "Package: gnome-bluetooth-sendto\nSource: gnome-bluetooth3\nVersion: 42.5-3\nInstalled-Size: 56\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: gnome-bluetooth (<< 42~)\nDepends: bluez (>= 5.5), bluez-obexd, udev (>= 154), libadwaita-1-0 (>= 1.1~), libc6 (>= 2.34), libglib2.0-0 (>= 2.44), libgnome-bluetooth-3.0-13 (>= 42~beta), libgtk-4-1 (>= 4.4)\nRecommends: gnome-control-center | budgie-control-center | unity-control-center | ayatana-indicator-bluetooth, gvfs-backends\nBreaks: gnome-bluetooth (<< 42~)\nDescription: GNOME Bluetooth Send To app\nHomepage: https://wiki.gnome.org/Projects/GnomeBluetooth\nDescription-md5: c575d745b5df439eb87101ec0aae9777\nTag: uitoolkit::gtk\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gnome-bluetooth3/gnome-bluetooth-sendto_42.5-3_amd64.deb\nSize: 17180\nMD5sum: 88f15c4541b63f7912d3bf7821909a21\nSHA256: ddcb7a149004a3f9b28065fe2b7d4c1c2b479357c4a8cca12d7d9a4044432c37"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libgretl1@2022c-1",
+  "homepage": "http://gretl.sourceforge.net/",
+  "maintainer": "Dirk Eddelbuettel <edd@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4645abcd8155ae3d4cb3f8f11cebbae1aada7c625141ea07cad719b5a8541841",
+  "raw_entry": "Package: libgretl1\nSource: gretl\nVersion: 2022c-1\nInstalled-Size: 3223\nMaintainer: Dirk Eddelbuettel <edd@debian.org>\nArchitecture: amd64\nReplaces: libesl0, libgretl0\nDepends: libblas3 | libblas.so.3, libc6 (>= 2.34), libcurl3-gnutls (>= 7.16.2), libfftw3-double3 (>= 3.3.5), libglib2.0-0 (>= 2.39.4), libgmp10 (>= 2:6.2.1+dfsg1), libgomp1 (>= 4.9), liblapack3 | liblapack.so.3, libxml2 (>= 2.7.4), zlib1g (>= 1:1.2.0.2)\nConflicts: libesl0, libgretl0\nDescription: GNU Regression, Econometric & Time-Series Library -- library package\nHomepage: http://gretl.sourceforge.net/\nDescription-md5: 280aca5449828146a212cd203161d06d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gretl/libgretl1_2022c-1_amd64.deb\nSize: 1407172\nMD5sum: 4416ebbc11be70740e2d7d400004971b\nSHA256: 4645abcd8155ae3d4cb3f8f11cebbae1aada7c625141ea07cad719b5a8541841"
+}

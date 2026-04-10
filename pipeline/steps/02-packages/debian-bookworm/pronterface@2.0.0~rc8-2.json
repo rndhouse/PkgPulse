@@ -1,0 +1,8 @@
+{
+  "package_id": "pronterface@2.0.0~rc8-2",
+  "homepage": "https://www.pronterface.com",
+  "maintainer": "Debian 3-D Printing Packages <3dprinter-general@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bc633f0bcdf42636d5c3daeece4a965844e545c445ffef4c6536c79a29fbf5a5",
+  "raw_entry": "Package: pronterface\nSource: printrun\nVersion: 2.0.0~rc8-2\nInstalled-Size: 382\nMaintainer: Debian 3-D Printing Packages <3dprinter-general@lists.alioth.debian.org>\nArchitecture: all\nReplaces: printrun (<< 2)\nDepends: pronsole (= 2.0.0~rc8-2), python3-cairosvg, python3-gi, python3-libxml2, python3-numpy, python3-pyglet, python3-wxgtk4.0, python3:any\nRecommends: slic3r\nBreaks: printrun (<< 2)\nDescription: Graphical 3D printer host\nHomepage: https://www.pronterface.com\nDescription-md5: 8e223da57019240259b4433308cc28e6\nSection: misc\nPriority: optional\nFilename: pool/main/p/printrun/pronterface_2.0.0~rc8-2_all.deb\nSize: 152928\nMD5sum: dea3192784721709663689912d3a3287\nSHA256: bc633f0bcdf42636d5c3daeece4a965844e545c445ffef4c6536c79a29fbf5a5"
+}

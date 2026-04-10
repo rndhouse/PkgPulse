@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-os-collect-config@12.0.0-2",
+  "homepage": "https://github.com/openstack/os-collect-config",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "42c04a0da806c27fb602baa57efb7b215386e2dd2a0437fb90f3c31fe612d53f",
+  "raw_entry": "Package: python3-os-collect-config\nSource: python-os-collect-config\nVersion: 12.0.0-2\nInstalled-Size: 188\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nReplaces: python-os-collect-config\nDepends: locales-all, python3-anyjson, python3-dogpile.cache, python3-eventlet, python3-heatclient, python3-iso8601, python3-keystoneclient, python3-lxml, python3-oslo.config, python3-oslo.log, python3-pbr, python3-requests, python3-six (>= 1.10.0), python3-zaqarclient, python3:any\nBreaks: python-os-collect-config\nDescription: collect and cache metadata, run hooks on changes\nHomepage: https://github.com/openstack/os-collect-config\nDescription-md5: b80374112e636224d8f769d9899d8230\nSection: python\nPriority: optional\nFilename: pool/main/p/python-os-collect-config/python3-os-collect-config_12.0.0-2_all.deb\nSize: 27384\nMD5sum: 4db0c89f7618e4ab37c0ccf32abe5a09\nSHA256: 42c04a0da806c27fb602baa57efb7b215386e2dd2a0437fb90f3c31fe612d53f"
+}

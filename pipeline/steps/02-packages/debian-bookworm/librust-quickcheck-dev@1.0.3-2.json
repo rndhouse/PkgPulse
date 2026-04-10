@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-quickcheck-dev@1.0.3-2",
+  "homepage": "https://github.com/BurntSushi/quickcheck",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "7619ad950871621d38c78736e77c74274b543ea06d57a97a12d617d7b09839cc",
+  "raw_entry": "Package: librust-quickcheck-dev\nSource: rust-quickcheck\nVersion: 1.0.3-2\nInstalled-Size: 131\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-quickcheck-1-dev (= 1.0.3-2), librust-quickcheck-1.0-dev (= 1.0.3-2), librust-quickcheck-1.0.3-dev (= 1.0.3-2)\nDepends: librust-rand-0.8+getrandom-dev, librust-rand-0.8+small-rng-dev\nRecommends: librust-quickcheck+default-dev (= 1.0.3-2)\nSuggests: librust-quickcheck+env-logger-dev (= 1.0.3-2), librust-quickcheck+log-dev (= 1.0.3-2), librust-quickcheck+regex-dev (= 1.0.3-2), librust-quickcheck+use-logging-dev (= 1.0.3-2)\nDescription: Automatic property based testing with shrinking - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/BurntSushi/quickcheck\nDescription-md5: b1df1d3140fc2d71f3cdef25aa3c8f25\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-quickcheck/librust-quickcheck-dev_1.0.3-2_amd64.deb\nSize: 27228\nMD5sum: 952efcbd5d086025487f8531c33dbf59\nSHA256: 7619ad950871621d38c78736e77c74274b543ea06d57a97a12d617d7b09839cc"
+}

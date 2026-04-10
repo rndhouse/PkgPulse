@@ -1,0 +1,8 @@
+{
+  "package_id": "clfft-client@2.12.2-3.2",
+  "homepage": "https://github.com/clMathLibraries/clFFT",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2221db3bb0d0478f8572e1d7ecf615bc42114096dec6bc532968bc8d0c6dc495",
+  "raw_entry": "Package: clfft-client\nSource: clfft\nVersion: 2.12.2-3.2\nInstalled-Size: 209\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libclfft-bin (<< 2.12.2-1)\nProvides: libclfft-bin\nDepends: libboost-program-options1.74.0 (>= 1.74.0), libc6 (>= 2.29), libclfft2 (= 2.12.2-3.2), libgcc-s1 (>= 3.0), libstdc++6 (>= 11), ocl-icd-libopencl1 | libopencl1\nBreaks: libclfft-bin (<< 2.12.2-1)\nDescription: client program for clFFT\nMulti-Arch: foreign\nHomepage: https://github.com/clMathLibraries/clFFT\nDescription-md5: 3a32a9a656d1706fffd523fa98bd2af8\nSection: utils\nPriority: optional\nFilename: pool/main/c/clfft/clfft-client_2.12.2-3.2_amd64.deb\nSize: 64556\nMD5sum: 67cc78e5ea8377255afc616bc21a363e\nSHA256: 2221db3bb0d0478f8572e1d7ecf615bc42114096dec6bc532968bc8d0c6dc495"
+}

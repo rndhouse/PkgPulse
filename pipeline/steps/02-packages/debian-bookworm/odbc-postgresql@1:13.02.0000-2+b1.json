@@ -1,0 +1,8 @@
+{
+  "package_id": "odbc-postgresql@1:13.02.0000-2+b1",
+  "homepage": "https://odbc.postgresql.org/",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "92def47f0fc15366c00da1b5c2c12026c619946074e20f7e4b0b2fc679c9f267",
+  "raw_entry": "Package: odbc-postgresql\nSource: psqlodbc (1:13.02.0000-2)\nVersion: 1:13.02.0000-2+b1\nInstalled-Size: 1345\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nDepends: odbcinst, libc6 (>= 2.34), libodbcinst2 (>= 2.3.1), libpq5 (>= 9.2~beta3)\nEnhances: unixodbc\nDescription: ODBC driver for PostgreSQL\nMulti-Arch: same\nHomepage: https://odbc.postgresql.org/\nDescription-md5: ca9991df6514508e654fa440ff1560cd\nTag: implemented-in::c, protocol::db:psql, role::plugin, suite::postgresql,\n works-with::db\nSection: database\nPriority: optional\nFilename: pool/main/p/psqlodbc/odbc-postgresql_13.02.0000-2+b1_amd64.deb\nSize: 398076\nMD5sum: d5fffc93d945f9fd274a96030726a948\nSHA256: 92def47f0fc15366c00da1b5c2c12026c619946074e20f7e4b0b2fc679c9f267"
+}

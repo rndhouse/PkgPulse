@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-crypto-ccp23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/cryptodevs/ccp.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6c2f25981d865ce62e559d388c59a0b5a91b2b58b5472cbaa550f6a4f86c9473",
+  "raw_entry": "Package: librte-crypto-ccp23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 224\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-bus-vdev23 (>= 22.11~rc2), librte-cryptodev23 (>= 21.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-pci23 (>= 22.11), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11), librte-telemetry23 (>= 21.08), libssl3 (>= 3.0.0)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-crypto-ccp runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/cryptodevs/ccp.html\nDescription-md5: 24f046ef82081b5f1d502e954c4365e7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-crypto-ccp23_22.11.11-0+deb12u1_amd64.deb\nSize: 51236\nMD5sum: 343a04ee3a8633da7ab96266f3ef5d73\nSHA256: 6c2f25981d865ce62e559d388c59a0b5a91b2b58b5472cbaa550f6a4f86c9473"
+}

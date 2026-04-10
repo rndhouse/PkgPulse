@@ -1,0 +1,8 @@
+{
+  "package_id": "qt5-image-formats-plugins@5.15.8-2",
+  "homepage": "https://doc.qt.io/qt-5/qtimageformats-index.html",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1940a41c73da980acd48d74e859b2ac46cb3b776872336b114e409865dac77c8",
+  "raw_entry": "Package: qt5-image-formats-plugins\nSource: qtimageformats-opensource-src\nVersion: 5.15.8-2\nInstalled-Size: 209\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libmng1 (>= 1.0.10), libqt5core5a (>= 5.15.8+dfsg~), libqt5gui5 (>= 5.15.8+dfsg~) | libqt5gui5-gles (>= 5.15.8+dfsg~), libstdc++6 (>= 5), libtiff6 (>= 4.0.3), libwebp7, libwebpdemux2, libwebpmux3\nPre-Depends: dpkg (>= 1.15.6~)\nDescription: Qt 5 Image Formats module\nMulti-Arch: same\nHomepage: https://doc.qt.io/qt-5/qtimageformats-index.html\nDescription-md5: 30fd0955510c2d95c63eb508d0a30b5d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/q/qtimageformats-opensource-src/qt5-image-formats-plugins_5.15.8-2_amd64.deb\nSize: 45336\nMD5sum: 2cc8f20db6e235d1d2567b30c1bf7688\nSHA256: 1940a41c73da980acd48d74e859b2ac46cb3b776872336b114e409865dac77c8"
+}

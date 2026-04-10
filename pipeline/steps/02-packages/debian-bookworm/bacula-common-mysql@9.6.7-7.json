@@ -1,0 +1,8 @@
+{
+  "package_id": "bacula-common-mysql@9.6.7-7",
+  "homepage": "https://www.bacula.org/",
+  "maintainer": "Debian Bacula Team <pkg-bacula-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7a582e1538dcc2ab94b5e98f90551c13e95500a28509838ef5700ab5162e3640",
+  "raw_entry": "Package: bacula-common-mysql\nSource: bacula\nVersion: 9.6.7-7\nInstalled-Size: 52\nMaintainer: Debian Bacula Team <pkg-bacula-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: bacula-common (= 9.6.7-7), libc6 (>= 2.14), libmariadb3 (>= 3.0.0)\nConflicts: bacula-common-pgsql, bacula-common-sqlite3\nDescription: network backup service - MySQL common files\nHomepage: https://www.bacula.org/\nDescription-md5: 64bc48d168e93df5fe6d8ddece4e207d\nTag: role::app-data, role::shared-lib\nSection: admin\nPriority: optional\nFilename: pool/main/b/bacula/bacula-common-mysql_9.6.7-7_amd64.deb\nSize: 10004\nMD5sum: 9dc66c2d1ee40724ce5ce070f3e27fdd\nSHA256: 7a582e1538dcc2ab94b5e98f90551c13e95500a28509838ef5700ab5162e3640"
+}

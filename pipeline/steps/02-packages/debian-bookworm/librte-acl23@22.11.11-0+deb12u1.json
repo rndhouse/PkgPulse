@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-acl23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/api/rte__acl_8h.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "90e99ce8ecb5f0c7e1dc9a4bcd767fc930c4779a5eca362da404d68380eca57a",
+  "raw_entry": "Package: librte-acl23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 113\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-acl runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/api/rte__acl_8h.html\nDescription-md5: a5d2ee1c7313d4b898df1e363803f19a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-acl23_22.11.11-0+deb12u1_amd64.deb\nSize: 45764\nMD5sum: db05f455eb94144e3e08a5477e967c77\nSHA256: 90e99ce8ecb5f0c7e1dc9a4bcd767fc930c4779a5eca362da404d68380eca57a"
+}

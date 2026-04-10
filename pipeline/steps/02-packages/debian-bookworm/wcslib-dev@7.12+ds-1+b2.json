@@ -1,0 +1,8 @@
+{
+  "package_id": "wcslib-dev@7.12+ds-1+b2",
+  "homepage": "https://www.atnf.csiro.au/people/mcalabre/WCS/",
+  "maintainer": "Debian Astronomy Team <debian-astro-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f1c196faf007f0dce569a594dbb3bce2b894473eda0aba67f13d0608504303e6",
+  "raw_entry": "Package: wcslib-dev\nSource: wcslib (7.12+ds-1)\nVersion: 7.12+ds-1+b2\nInstalled-Size: 2664\nMaintainer: Debian Astronomy Team <debian-astro-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libpgsbox7 (= 7.12+ds-1+b2), libwcs7 (= 7.12+ds-1+b2)\nRecommends: giza-dev\nSuggests: wcslib-doc\nDescription: Header files and static library for wcslib and pgsbox\nMulti-Arch: same\nHomepage: https://www.atnf.csiro.au/people/mcalabre/WCS/\nDescription-md5: 1cd21a072f3048eec0af049ea3483691\nTag: devel::lang:c, devel::lang:fortran, devel::library, field::astronomy,\n implemented-in::c, role::devel-lib, role::program, use::converting,\n works-with-format::TODO, works-with::file, works-with::image,\n works-with::image:raster\nSection: libdevel\nPriority: optional\nFilename: pool/main/w/wcslib/wcslib-dev_7.12+ds-1+b2_amd64.deb\nSize: 406576\nMD5sum: ac2b1741966ad70fe8ad0eb69b2a98a6\nSHA256: f1c196faf007f0dce569a594dbb3bce2b894473eda0aba67f13d0608504303e6"
+}

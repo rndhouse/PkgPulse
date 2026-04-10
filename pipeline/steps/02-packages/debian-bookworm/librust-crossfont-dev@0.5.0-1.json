@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-crossfont-dev@0.5.0-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "a09268f23c6482a27451b1583b90afd9427c6edf512e97fb2a2dcb1ddc4945e2",
+  "raw_entry": "Package: librust-crossfont-dev\nSource: rust-crossfont\nVersion: 0.5.0-1\nInstalled-Size: 155\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-crossfont+default-dev (= 0.5.0-1), librust-crossfont-0+default-dev (= 0.5.0-1), librust-crossfont-0-dev (= 0.5.0-1), librust-crossfont-0.5+default-dev (= 0.5.0-1), librust-crossfont-0.5-dev (= 0.5.0-1), librust-crossfont-0.5.0+default-dev (= 0.5.0-1), librust-crossfont-0.5.0-dev (= 0.5.0-1)\nDepends: librust-foreign-types-0.5+default-dev, librust-freetype-rs-0.26+default-dev, librust-libc-0.2+default-dev, librust-log-0.4+default-dev, librust-pkg-config-0.3+default-dev, librust-servo-fontconfig-0.5+default-dev (>= 0.5.1-~~)\nSuggests: librust-crossfont+force-system-fontconfig-dev (= 0.5.0-1)\nDescription: Cross platform native font loading and rasterization - Rust source code\nMulti-Arch: same\nDescription-md5: 716dcf5d20b95b955b11053a4f6b2974\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-crossfont/librust-crossfont-dev_0.5.0-1_amd64.deb\nSize: 32100\nMD5sum: e6ad4b2aa9effc441ab1b803e0851afa\nSHA256: a09268f23c6482a27451b1583b90afd9427c6edf512e97fb2a2dcb1ddc4945e2"
+}

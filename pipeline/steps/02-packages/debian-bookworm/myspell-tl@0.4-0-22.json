@@ -1,0 +1,8 @@
+{
+  "package_id": "myspell-tl@0.4-0-22",
+  "homepage": "https://github.com/jmalonzo/tl-wordlist",
+  "maintainer": "Agustin Martin Domingo <agmartin@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e426256734d8bb8d88af3e1b18057d1ecb22857adb2709d034ee98b0e4daf6c3",
+  "raw_entry": "Package: myspell-tl\nSource: aspell-tl\nVersion: 0.4-0-22\nInstalled-Size: 189\nMaintainer: Agustin Martin Domingo <agmartin@debian.org>\nArchitecture: all\nReplaces: openoffice.org-spellcheck-tl\nProvides: hunspell-dictionary, hunspell-dictionary-tl, hunspell-tl, myspell-dictionary, myspell-dictionary-tl, openoffice.org-spellcheck-tl\nDepends: dictionaries-common (>= 1.0)\nSuggests: hunspell, libreoffice-core | openoffice.org-hunspell | openoffice.org-core (>= 2.0.2), iceape-browser | iceweasel | icedove\nConflicts: hunspell-tl, openoffice.org-spellcheck-tl\nBreaks: openoffice.org (<= 1.0.3-2)\nDescription: Tagalog dictionary for myspell/hunspell\nHomepage: https://github.com/jmalonzo/tl-wordlist\nDescription-md5: 8ceca47616b7a9f18b3a6ac1960af3e7\nTag: culture::TODO, made-of::dictionary, role::app-data, use::checking\nSection: text\nPriority: optional\nFilename: pool/main/a/aspell-tl/myspell-tl_0.4-0-22_all.deb\nSize: 53136\nMD5sum: 753ed7ee31ec20b76bae12046a84834d\nSHA256: e426256734d8bb8d88af3e1b18057d1ecb22857adb2709d034ee98b0e4daf6c3"
+}

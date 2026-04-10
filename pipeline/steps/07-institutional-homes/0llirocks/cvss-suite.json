@@ -1,0 +1,30 @@
+{
+  "requested_repo_slug": "0llirocks/cvss-suite",
+  "requested_repo_url": "https://github.com/0llirocks/cvss-suite",
+  "resolved_repo_slug": "0llirocks/cvss-suite",
+  "resolved_repo_url": "https://github.com/0llirocks/cvss-suite",
+  "maintenance_status": "active",
+  "package_count": 1,
+  "package_refs": [
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "ruby-cvss-suite@3.1.0-2"
+    }
+  ],
+  "institution_inference": {
+    "institution_slug": "0llirocks",
+    "owner_source": "resolved_repo_owner",
+    "requested_owner": "0llirocks",
+    "resolved_owner": "0llirocks",
+    "owner_redirected": false,
+    "owner_aliases": [],
+    "homepage_domains": [
+      "cvss-suite.0lli.rocks"
+    ],
+    "security_contact_domains": [],
+    "evidence_sources": [
+      "resolved_repo_owner",
+      "homepage_domain"
+    ]
+  }
+}

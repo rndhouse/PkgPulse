@@ -1,0 +1,8 @@
+{
+  "package_id": "manila-share@1:15.1.0-2",
+  "homepage": "https://github.com/openstack/manila",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "05b4b3aea9a5814dc01ae1bc1fc304b69e25ac271b32c57377f293090a709e3b",
+  "raw_entry": "Package: manila-share\nSource: manila\nVersion: 1:15.1.0-2\nInstalled-Size: 32\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: manila-common (= 1:15.1.0-2), python3-ceph-argparse, python3-rados, lsb-base\nDescription: OpenStack shared file system as a service - Share server\nHomepage: https://github.com/openstack/manila\nDescription-md5: 53598b9980cb21643d8d022115bf9638\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/m/manila/manila-share_15.1.0-2_all.deb\nSize: 7872\nMD5sum: e3ded5e6b3c2bd727ee6b5a404374f45\nSHA256: 05b4b3aea9a5814dc01ae1bc1fc304b69e25ac271b32c57377f293090a709e3b"
+}

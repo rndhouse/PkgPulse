@@ -1,0 +1,8 @@
+{
+  "package_id": "qml-module-qtcontacts@5.0~git20201102.f9a8f0fc+dfsg1-3",
+  "homepage": "https://www.qt.io/developers",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "81e10a121810640a8ad103931c9b1eb368c9c9ae0cb6829d30ef942aec381d7f",
+  "raw_entry": "Package: qml-module-qtcontacts\nSource: qtpim-opensource-src\nVersion: 5.0~git20201102.f9a8f0fc+dfsg1-3\nInstalled-Size: 723\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: qtdeclarative5-qtcontacts-plugin (<< 5.0~git20140515~29475884-0ubuntu3~)\nDepends: libqt5contacts5a (>= 5.0~git20190618.f9a8f0fc+dfsg1), libc6 (>= 2.14), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5qml5 (>= 5.9.0~beta), libqt5versit5a (>= 5.0~git20190618.8fec622c), libstdc++6 (>= 5)\nBreaks: qtdeclarative5-qtcontacts-plugin (<< 5.0~git20140515~29475884-0ubuntu3~)\nDescription: Qt 5 Contacts QML module\nMulti-Arch: same\nHomepage: https://www.qt.io/developers\nDescription-md5: f7edd9bf5988945887cf1f220ca93d44\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/q/qtpim-opensource-src/qml-module-qtcontacts_5.0~git20201102.f9a8f0fc+dfsg1-3_amd64.deb\nSize: 162736\nMD5sum: 230433979f3e5602cd3efd5eeef4981e\nSHA256: 81e10a121810640a8ad103931c9b1eb368c9c9ae0cb6829d30ef942aec381d7f"
+}

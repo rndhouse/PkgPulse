@@ -1,0 +1,8 @@
+{
+  "package_id": "libpixelmed-java@20220618+dfsg-1",
+  "homepage": "http://www.pixelmed.com",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fe302a68a30bd33c6e22898fbd47493da775f9715e0f1d0b68f5a5b514c24e39",
+  "raw_entry": "Package: libpixelmed-java\nSource: pixelmed\nVersion: 20220618+dfsg-1\nInstalled-Size: 3513\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nReplaces: pixelmed-java\nDepends: libcommons-codec-java, libcommons-net-java, libhsqldb-java, libjaxb-api-java, libjmdns-java, libjsonp-java, libslf4j-java, libvecmath-java\nRecommends: libpixelmed-imageio-java\nSuggests: libpixelmed-java-doc\nConflicts: pixelmed-java\nDescription: DICOM implementation containing Image Viewer and a ECG Viewer\nHomepage: http://www.pixelmed.com\nDescription-md5: f90f1efa84ffb080ca0823163f82166b\nSection: java\nPriority: optional\nFilename: pool/main/p/pixelmed/libpixelmed-java_20220618+dfsg-1_all.deb\nSize: 3354692\nMD5sum: dee6dd899212207dfe5defe1b600f039\nSHA256: fe302a68a30bd33c6e22898fbd47493da775f9715e0f1d0b68f5a5b514c24e39"
+}

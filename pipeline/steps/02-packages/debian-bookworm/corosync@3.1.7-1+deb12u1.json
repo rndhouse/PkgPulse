@@ -1,0 +1,8 @@
+{
+  "package_id": "corosync@3.1.7-1+deb12u1",
+  "homepage": "https://corosync.github.io/corosync/",
+  "maintainer": "Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4437b64e9191f29de7c6eeacb656196b04f5467151a979df26222951bfda76b9",
+  "raw_entry": "Package: corosync\nVersion: 3.1.7-1+deb12u1\nInstalled-Size: 941\nMaintainer: Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcfg7 (>= 3.1.1), libcmap4 (>= 2.99.3), libcorosync-common4 (>= 1.99.9), libcpg4 (>= 1.1.0), libknet1 (>= 1.18), libnozzle1 (>= 1.6), libqb100 (>= 2.0.3), libquorum5 (>= 1.99.9), libstatgrab10 (>= 0.92.1), libsystemd0, libvotequorum8 (>= 2.4.2), lsb-base (>= 3.0-6), adduser, xsltproc\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: cluster engine daemon and utilities\nHomepage: https://corosync.github.io/corosync/\nDescription-md5: 66e7e12ea9ecefc23cd13347b02ab6dc\nTag: implemented-in::c, role::program\nSection: admin\nPriority: optional\nFilename: pool/main/c/corosync/corosync_3.1.7-1+deb12u1_amd64.deb\nSize: 497416\nMD5sum: 73549083c01ac23fea5ee7706bf96376\nSHA256: 4437b64e9191f29de7c6eeacb656196b04f5467151a979df26222951bfda76b9"
+}

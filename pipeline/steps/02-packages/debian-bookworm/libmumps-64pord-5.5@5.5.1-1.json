@@ -1,0 +1,8 @@
+{
+  "package_id": "libmumps-64pord-5.5@5.5.1-1",
+  "homepage": "http://mumps-solver.org/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0adfd9b8c8af529345f809d36b1756f95df39ba53a1139d00339f6cd700d2153",
+  "raw_entry": "Package: libmumps-64pord-5.5\nSource: mumps\nVersion: 5.5.1-1\nInstalled-Size: 9699\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgfortran5 (>= 10), liblapack3 | liblapack.so.3, libopenmpi3 (>= 4.1.4), libscalapack-openmpi2.2 (>= 2.2.1)\nSuggests: mpi-default-bin\nDescription: Direct linear systems solver (64 bit) - parallel shared libraries\nMulti-Arch: same\nHomepage: http://mumps-solver.org/\nDescription-md5: 5a888b1a342a2e94a90d63109cb8d3a2\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/mumps/libmumps-64pord-5.5_5.5.1-1_amd64.deb\nSize: 1826504\nMD5sum: c0bfa71e3d067cf4e87127f3d969b9f5\nSHA256: 0adfd9b8c8af529345f809d36b1756f95df39ba53a1139d00339f6cd700d2153"
+}

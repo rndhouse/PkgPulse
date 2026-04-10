@@ -1,0 +1,8 @@
+{
+  "package_id": "librdkafka++1@2.0.2-1",
+  "homepage": "https://github.com/confluentinc/librdkafka",
+  "maintainer": "Faidon Liambotis <paravoid@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b8d8b67db989b9ad9de93dd009c128e72db7ddea886703954d284d646042d2e2",
+  "raw_entry": "Package: librdkafka++1\nSource: librdkafka\nVersion: 2.0.2-1\nInstalled-Size: 211\nMaintainer: Faidon Liambotis <paravoid@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), librdkafka1 (>= 2.0.0), libstdc++6 (>= 5.2)\nDescription: library implementing the Apache Kafka protocol (C++ bindings)\nMulti-Arch: same\nHomepage: https://github.com/confluentinc/librdkafka\nDescription-md5: c95a91eb81b5170c3ac46ae01d89a199\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libr/librdkafka/librdkafka++1_2.0.2-1_amd64.deb\nSize: 65256\nMD5sum: fa849845d0e1e67f7f8fb5b93d6b16f2\nSHA256: b8d8b67db989b9ad9de93dd009c128e72db7ddea886703954d284d646042d2e2"
+}

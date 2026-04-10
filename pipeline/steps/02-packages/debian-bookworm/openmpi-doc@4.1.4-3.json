@@ -1,0 +1,8 @@
+{
+  "package_id": "openmpi-doc@4.1.4-3",
+  "homepage": "https://www.open-mpi.org/",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f297ec1e56a40a48b475cb62ab6283b6d2dd3cdb4f948a68c3c41cdeaaeb63c3",
+  "raw_entry": "Package: openmpi-doc\nSource: openmpi\nVersion: 4.1.4-3\nInstalled-Size: 4150\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: all\nReplaces: libopenmpi-dev (<< 4.1.2~rc1-4)\nDepends: libjs-jquery-ui\nConflicts: lam-mpidoc, lam4-dev, mpi-doc, openmpi-doc\nBreaks: libopenmpi-dev (<< 4.1.2~rc1-4)\nDescription: high performance message passing library -- man pages\nMulti-Arch: foreign\nHomepage: https://www.open-mpi.org/\nDescription-md5: 430b4b29fb2456337a6cdb19e1a4a64b\nTag: devel::doc, devel::examples, made-of::man, role::documentation\nSection: doc\nPriority: optional\nFilename: pool/main/o/openmpi/openmpi-doc_4.1.4-3_all.deb\nSize: 1077944\nMD5sum: 6f1396623b7e051f722f11afe49167ff\nSHA256: f297ec1e56a40a48b475cb62ab6283b6d2dd3cdb4f948a68c3c41cdeaaeb63c3"
+}

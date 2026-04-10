@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-compress-octeontx23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/compressdevs/octeontx.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9795a50613714c589b48fb5c480bacbf40a19464b6ea81d66f2385a83fe039fe",
+  "raw_entry": "Package: librte-compress-octeontx23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 60\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libisal2 (>= 2.15.0), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-common-octeontx23 (>= 20.11), librte-compressdev23 (>= 19.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool-octeontx23 (>= 22.11~rc2), librte-mempool23 (>= 22.11), librte-pci23 (>= 22.11), librte-ring23 (>= 22.11), librte-telemetry23 (>= 21.08)\nDescription: Data Plane Development Kit (librte-compress-octeontx runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/compressdevs/octeontx.html\nDescription-md5: 67575cb937305d4bf3136b00f039d7d0\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-compress-octeontx23_22.11.11-0+deb12u1_amd64.deb\nSize: 20096\nMD5sum: e2c64cb0af5f4de8cd4085809af2d96c\nSHA256: 9795a50613714c589b48fb5c480bacbf40a19464b6ea81d66f2385a83fe039fe"
+}

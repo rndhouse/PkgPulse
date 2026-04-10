@@ -1,0 +1,8 @@
+{
+  "package_id": "sphinx-common@4.3.2-1",
+  "homepage": "https://www.sphinx-doc.org/",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "52885501752c2393c3e8013a4bb1bb7a096cd211678b69d407e1f9e488b274e5",
+  "raw_entry": "Package: sphinx-common\nArchitecture: all\nVersion: 4.3.2-1\nMulti-Arch: foreign\nPriority: optional\nSection: python\nSource: sphinx\nOrigin: Ubuntu\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 3110\nProvides: dh-sequence-sphinxdoc\nDepends: libjs-sphinxdoc (= 4.3.2-1), perl:any\nRecommends: python3-sphinx\nConflicts: python-sphinx (<< 1.1)\nReplaces: python-sphinx (<< 1.1)\nFilename: pool/main/s/sphinx/sphinx-common_4.3.2-1_all.deb\nSize: 679608\nMD5sum: 2a6f230fb537db22d816419942ad0c4d\nSHA1: 7be2593acfc9c09bafb24a0c50e1aed74f0dc234\nSHA256: 52885501752c2393c3e8013a4bb1bb7a096cd211678b69d407e1f9e488b274e5\nSHA512: 23545f0796d25cedd1fb7f5135716506538af9d0566c1dfee01c1ce10b96f213244929aaa537bc3c4f69ccd9583f88f7a5e0cbc8f086cbd465b8b557b10c6cc3\nHomepage: https://www.sphinx-doc.org/\nDescription: documentation generator for Python projects - common data\nDescription-md5: bd9984218442c73c2721b81e265ef953"
+}

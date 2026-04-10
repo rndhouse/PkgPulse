@@ -1,0 +1,8 @@
+{
+  "package_id": "dupload@2.9.12",
+  "homepage": null,
+  "maintainer": "Dpkg Developers <debian-dpkg@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "55c018385b39de73741772e8c071c8e585c8ec5f1c51fa67cb5f2c18c11289ed",
+  "raw_entry": "Package: dupload\nVersion: 2.9.12\nInstalled-Size: 101\nMaintainer: Dpkg Developers <debian-dpkg@lists.debian.org>\nArchitecture: all\nDepends: perl:any, libdpkg-perl\nRecommends: libio-socket-ssl-perl, liburi-perl, openssh-client | ssh\nSuggests: default-mta | mail-transport-agent, lintian, libsecret-tools\nDescription: Debian package upload tool\nMulti-Arch: foreign\nDescription-md5: d0f592a1f9f069d61a7cebd39c0b1792\nTag: admin::file-distribution, devel::debian, devel::packaging,\n implemented-in::perl, interface::commandline, role::program,\n scope::utility, suite::debian, works-with::software:package\nSection: devel\nPriority: optional\nFilename: pool/main/d/dupload/dupload_2.9.12_all.deb\nSize: 41044\nMD5sum: aa4769f399ba3f3de51b71f6e960a3c0\nSHA256: 55c018385b39de73741772e8c071c8e585c8ec5f1c51fa67cb5f2c18c11289ed"
+}

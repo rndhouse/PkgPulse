@@ -1,0 +1,8 @@
+{
+  "package_id": "libapache2-mod-ldap-userdir@1.1.19-2.1+b3",
+  "homepage": "http://horde.net/~jwm/software/mod_ldap_userdir/",
+  "maintainer": "John Morrissey <jwm@horde.net>",
+  "original_maintainer": null,
+  "sha256": "954c3c08f2d72218ee223b1994a4de2c45d7cfa62f104419fe74ccdcb7854cdb",
+  "raw_entry": "Package: libapache2-mod-ldap-userdir\nSource: libapache2-mod-ldap-userdir (1.1.19-2.1)\nVersion: 1.1.19-2.1+b3\nInstalled-Size: 60\nMaintainer: John Morrissey <jwm@horde.net>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libldap-2.5-0 (>= 2.5.4), apache2-api-20120211, apache2-bin (>= 2.4.16)\nDescription: Apache module that provides UserDir lookups via LDAP\nHomepage: http://horde.net/~jwm/software/mod_ldap_userdir/\nDescription-md5: a787db1aa7a71633fb125129a2f1688a\nTag: admin::user-management, devel::library, protocol::ldap, role::plugin,\n role::program, suite::apache, works-with::db\nSection: httpd\nPriority: optional\nFilename: pool/main/liba/libapache2-mod-ldap-userdir/libapache2-mod-ldap-userdir_1.1.19-2.1+b3_amd64.deb\nSize: 17744\nMD5sum: 4174f2244252cd934613082733335bb6\nSHA256: 954c3c08f2d72218ee223b1994a4de2c45d7cfa62f104419fe74ccdcb7854cdb"
+}

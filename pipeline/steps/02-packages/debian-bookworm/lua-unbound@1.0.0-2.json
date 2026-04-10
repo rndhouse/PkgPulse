@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-unbound@1.0.0-2",
+  "homepage": "https://www.zash.se/luaunbound.html",
+  "maintainer": "Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c00747e6128e9281e2952e6b19db02db0be1f63c35f2cf67358ece49c86db82f",
+  "raw_entry": "Package: lua-unbound\nVersion: 1.0.0-2\nInstalled-Size: 118\nMaintainer: Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: lua5.1-unbound, lua5.2-unbound, lua5.3-unbound, lua5.4-unbound\nDepends: libc6 (>= 2.4), libunbound8 (>= 1.8.0)\nDescription: Unbound bindings for the Lua language\nMulti-Arch: same\nHomepage: https://www.zash.se/luaunbound.html\nDescription-md5: 79ef755a857065840537c4904f4733b7\nLua-Versions: 5.1 5.2 5.3 5.4\nSection: net\nPriority: optional\nFilename: pool/main/l/lua-unbound/lua-unbound_1.0.0-2_amd64.deb\nSize: 11752\nMD5sum: bb121b7270278341c4c07b3d427abbd7\nSHA256: c00747e6128e9281e2952e6b19db02db0be1f63c35f2cf67358ece49c86db82f"
+}

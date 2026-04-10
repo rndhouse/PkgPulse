@@ -1,0 +1,8 @@
+{
+  "package_id": "netdata-plugins-python@1.37.1-2",
+  "homepage": "https://github.com/netdata/netdata",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "96f5b3f3f4e08ad2b4e5995eec4b2134914c0e788278de43bdb2ad20145c23db",
+  "raw_entry": "Package: netdata-plugins-python\nSource: netdata\nVersion: 1.37.1-2\nInstalled-Size: 855\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: all\nReplaces: netdata-core (<< 1.17.0-1~), netdata-core-no-sse (<< 1.17.0-1~)\nProvides: netdata-plugins\nDepends: netdata-core (>= 1.37.1-2) | netdata-core-no-sse (>= 1.37.1-2), python3, python3-six, python3-urllib3 (>= 1.22), python3-yaml\nSuggests: python3-psycopg2, python3-pymysql, python3-requests\nEnhances: netdata-core, netdata-core-no-sse\nBreaks: netdata-core (<< 1.17.0-1~), netdata-core-no-sse (<< 1.17.0-1~)\nDescription: real-time performance monitoring (python plugins)\nMulti-Arch: foreign\nHomepage: https://github.com/netdata/netdata\nDescription-md5: a7be5ab574ae14d3cc0ebb401e66765e\nSection: net\nPriority: optional\nFilename: pool/main/n/netdata/netdata-plugins-python_1.37.1-2_all.deb\nSize: 141356\nMD5sum: 1a9a7565d29959c5e3a3360b9ae81160\nSHA256: 96f5b3f3f4e08ad2b4e5995eec4b2134914c0e788278de43bdb2ad20145c23db"
+}

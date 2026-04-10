@@ -1,0 +1,8 @@
+{
+  "package_id": "lzma-alone@9.22-2.2",
+  "homepage": "http://www.7-zip.org/sdk.html",
+  "maintainer": "Mohammed Adnène Trojette <adn+deb@diwi.org>",
+  "original_maintainer": null,
+  "sha256": "bc9c62d4c9ea16145906ba5fc75cd9ff884d2b82fc71896a6b37f3643ddc9335",
+  "raw_entry": "Package: lzma-alone\nSource: lzma\nVersion: 9.22-2.2\nInstalled-Size: 210\nMaintainer: Mohammed Adnène Trojette <adn+deb@diwi.org>\nArchitecture: amd64\nReplaces: lzma (<< 4.43-13)\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)\nConflicts: lzma (<< 4.43-13)\nDescription: Compression and decompression in the LZMA format - legacy utility\nHomepage: http://www.7-zip.org/sdk.html\nDescription-md5: 648a1b34905535a236d75cdc8b310d02\nTag: role::program, use::compressing\nSection: utils\nPriority: optional\nFilename: pool/main/l/lzma/lzma-alone_9.22-2.2_amd64.deb\nSize: 70520\nMD5sum: 9200268bcea0dd1bd210573bb6ca94c0\nSHA256: bc9c62d4c9ea16145906ba5fc75cd9ff884d2b82fc71896a6b37f3643ddc9335"
+}

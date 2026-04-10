@@ -1,0 +1,8 @@
+{
+  "package_id": "libspfft1@1.0.6-1",
+  "homepage": "https://github.com/eth-cscs/SpFFT",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b9d3006ad23073235aed014c56ee91360c8a2a489b1ac125ddcc7371ed2c860e",
+  "raw_entry": "Package: libspfft1\nSource: spfft\nVersion: 1.0.6-1\nInstalled-Size: 308\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.32), libfftw3-double3 (>= 3.3.5), libgcc-s1 (>= 3.0), libgomp1 (>= 4.9), libopenmpi3 (>= 4.1.2), libstdc++6 (>= 11)\nDescription: Sparse 3D FFT library with MPI, OpenMP, CUDA / ROCm support\nMulti-Arch: same\nHomepage: https://github.com/eth-cscs/SpFFT\nDescription-md5: d2f230f8888c53f250c6b0b4eb65628d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/spfft/libspfft1_1.0.6-1_amd64.deb\nSize: 90048\nMD5sum: 36464915aa1887318144d0fddc9319ef\nSHA256: b9d3006ad23073235aed014c56ee91360c8a2a489b1ac125ddcc7371ed2c860e"
+}

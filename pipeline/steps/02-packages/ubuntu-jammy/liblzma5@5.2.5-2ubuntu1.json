@@ -1,0 +1,8 @@
+{
+  "package_id": "liblzma5@5.2.5-2ubuntu1",
+  "homepage": "https://tukaani.org/xz/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Jonathan Nieder <jrnieder@gmail.com>",
+  "sha256": "8f1c46e7d3f5102a5e4fdca7c949728a343ba71c2a7c124118df2c13d4c444f7",
+  "raw_entry": "Package: liblzma5\nArchitecture: amd64\nVersion: 5.2.5-2ubuntu1\nMulti-Arch: same\nPriority: required\nSection: libs\nSource: xz-utils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Jonathan Nieder <jrnieder@gmail.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 290\nDepends: libc6 (>= 2.34)\nBreaks: liblzma2 (<< 5.1.1alpha+20110809-3~)\nFilename: pool/main/x/xz-utils/liblzma5_5.2.5-2ubuntu1_amd64.deb\nSize: 99544\nMD5sum: ca1b3d6332b59a4c7a9f938331d86946\nSHA1: 13b46eb4e85a0b6d580d9049a25343980b6e561d\nSHA256: 8f1c46e7d3f5102a5e4fdca7c949728a343ba71c2a7c124118df2c13d4c444f7\nSHA512: 62874c4a47a335bece6d05f6285455148800ae8c9bf5811d70a957da4a8698cb17af179a188ad3aa20692ea87eb759527872767f3b54009b5d1829a726370b00\nHomepage: https://tukaani.org/xz/\nDescription: XZ-format compression library\nTask: minimal, server-minimal\nDescription-md5: 0ceca09eb4ab99863be3578fa55e7d2b"
+}

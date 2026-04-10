@@ -1,0 +1,8 @@
+{
+  "package_id": "libccid@1.5.2-1",
+  "homepage": "https://ccid.apdu.fr/",
+  "maintainer": "Ludovic Rousseau <rousseau@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9250dc84a72829ad58c6e902e394e08a526476e089e37c3c0c5e7786ef46840e",
+  "raw_entry": "Package: libccid\nSource: ccid\nVersion: 1.5.2-1\nInstalled-Size: 590\nMaintainer: Ludovic Rousseau <rousseau@debian.org>\nArchitecture: amd64\nProvides: pcsc-ifd-handler\nDepends: libc6 (>= 2.34), libusb-1.0-0 (>= 2:1.0.9)\nSuggests: pcmciautils\nDescription: PC/SC driver for USB CCID smart card readers\nHomepage: https://ccid.apdu.fr/\nDescription-md5: de65e8318547c252c3b2ec42bba7a8fb\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/ccid/libccid_1.5.2-1_amd64.deb\nSize: 366964\nMD5sum: 7fe9bb25f56abb0d2400a08aacdac350\nSHA256: 9250dc84a72829ad58c6e902e394e08a526476e089e37c3c0c5e7786ef46840e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-hawkey@0.69.0-2",
+  "homepage": "https://github.com/rpm-software-management/libdnf",
+  "maintainer": "Frédéric Pierret <frederic.pierret@qubes-os.org>",
+  "original_maintainer": null,
+  "sha256": "94303640ec56940b34ba665048770a005fad26d06ac89242e245f5edee9c4b34",
+  "raw_entry": "Package: python3-hawkey\nSource: libdnf\nVersion: 0.69.0-2\nInstalled-Size: 297\nMaintainer: Frédéric Pierret <frederic.pierret@qubes-os.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libdnf2 (= 0.69.0-2), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.22.0), libpython3.11 (>= 3.11.0), libsolv1 (>= 0.7.14-1.1~), libsolvext1 (>= 0.7.14-1.1~), libstdc++6 (>= 11), python3 (<< 3.12), python3 (>= 3.11~), python3:any, python3-libdnf (= 0.69.0-2)\nSuggests: python3-hawkey-docs\nDescription: Python bindings for the hawkey library (Python 3)\nHomepage: https://github.com/rpm-software-management/libdnf\nDescription-md5: 8875e3a3fc674a09b66cf2d55b82254e\nSection: python\nPriority: optional\nFilename: pool/main/libd/libdnf/python3-hawkey_0.69.0-2_amd64.deb\nSize: 72692\nMD5sum: 74f4ee6c94e6ffc850e6ebb847b9c494\nSHA256: 94303640ec56940b34ba665048770a005fad26d06ac89242e245f5edee9c4b34"
+}

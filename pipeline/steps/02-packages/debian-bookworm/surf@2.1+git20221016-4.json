@@ -1,0 +1,8 @@
+{
+  "package_id": "surf@2.1+git20221016-4",
+  "homepage": "https://surf.suckless.org",
+  "maintainer": "Reiner Herrmann <reiner@reiner-h.de>",
+  "original_maintainer": null,
+  "sha256": "38d3130e2dff1634f8607156e51a68869cb0212e9ecabfc65ab559288e658dc7",
+  "raw_entry": "Package: surf\nVersion: 2.1+git20221016-4\nInstalled-Size: 102\nMaintainer: Reiner Herrmann <reiner@reiner-h.de>\nArchitecture: amd64\nProvides: www-browser\nDepends: libc6 (>= 2.34), libgcr-base-3-1 (>= 3.8.0), libgcr-ui-3-1 (>= 3.8.0), libglib2.0-0 (>= 2.28.0), libgtk-3-0 (>= 3.19.12), libjavascriptcoregtk-4.1-0 (>= 2.38.2), libwebkit2gtk-4.1-0 (>= 2.27.2), libx11-6\nRecommends: stterm | x-terminal-emulator, curl, suckless-tools (>= 43-1~), x11-utils\nSuggests: apparmor\nDescription: Simple web browser by suckless community\nHomepage: https://surf.suckless.org\nDescription-md5: 48b14cb1dc67b6050e5c5ab4d42accb3\nTag: implemented-in::c, interface::graphical, interface::x11,\n network::client, protocol::http, role::program, scope::utility,\n uitoolkit::gtk, use::browsing, web::browser, works-with-format::html,\n x11::application\nSection: web\nPriority: optional\nFilename: pool/main/s/surf/surf_2.1+git20221016-4_amd64.deb\nSize: 26528\nMD5sum: 02e3a2ca23c0538665e2d5f5100591b9\nSHA256: 38d3130e2dff1634f8607156e51a68869cb0212e9ecabfc65ab559288e658dc7"
+}

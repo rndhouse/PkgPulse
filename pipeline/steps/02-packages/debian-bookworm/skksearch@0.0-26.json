@@ -1,0 +1,8 @@
+{
+  "package_id": "skksearch@0.0-26",
+  "homepage": null,
+  "maintainer": "Tatsuya Kinoshita <tats@debian.org>",
+  "original_maintainer": null,
+  "sha256": "62da9f6814c4d403504ab8a06389b2ed7cb48d12ff031596a7753df763dedb2a",
+  "raw_entry": "Package: skksearch\nVersion: 0.0-26\nInstalled-Size: 46\nMaintainer: Tatsuya Kinoshita <tats@debian.org>\nArchitecture: amd64\nReplaces: skkserv\nProvides: skkserv\nDepends: libc6 (>= 2.4), libcdb1, libdb5.3, skkdic-cdb, openbsd-inetd | inet-superserver\nRecommends: skkdic-extra\nSuggests: skkdic\nEnhances: skk\nConflicts: skkserv\nDescription: SKK dictionary server handling multiple dictionaries\nDescription-md5: 46da23a2fd44dd602fd265e9b91de612\nTag: accessibility::input, culture::japanese, implemented-in::c,\n network::server, role::program, works-with::dictionary\nSection: utils\nPriority: optional\nFilename: pool/main/s/skksearch/skksearch_0.0-26_amd64.deb\nSize: 15260\nMD5sum: 68b948dee26b17bf555e8279835c8793\nSHA256: 62da9f6814c4d403504ab8a06389b2ed7cb48d12ff031596a7753df763dedb2a"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "winbind@2:4.17.12+dfsg-0+deb12u3",
+  "homepage": "https://www.samba.org",
+  "maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c691c0e1ab016490440b43be62e58ea5334b1eefbd4a5a0001f89573b9e2258c",
+  "raw_entry": "Package: winbind\nSource: samba\nVersion: 2:4.17.12+dfsg-0+deb12u3\nInstalled-Size: 1594\nMaintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: samba (<< 2:4.16.6+dfsg-5~), samba-libs (<< 2:4.16.6+dfsg-5~)\nDepends: samba-common (= 2:4.17.12+dfsg-0+deb12u3), samba-common-bin (= 2:4.17.12+dfsg-0+deb12u3), libwbclient0 (= 2:4.17.12+dfsg-0+deb12u3), passwd, libbsd0 (>= 0.6.0), libc6 (>= 2.34), libgnutls30 (>= 3.7.0), libldap-2.5-0 (>= 2.5.4), libpopt0 (>= 1.14), libtalloc2 (>= 2.3.4~), libtdb1 (>= 1.4.7~), libtevent0 (>= 0.13.0~), samba-libs (= 2:4.17.12+dfsg-0+deb12u3)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: libnss-winbind, libpam-winbind\nEnhances: libkrb5-26-heimdal\nBreaks: samba (<< 2:4.16.6+dfsg-5~), samba-libs (<< 2:4.16.6+dfsg-5~)\nDescription: service to resolve user and group information from Windows NT servers\nMulti-Arch: allowed\nHomepage: https://www.samba.org\nDescription-md5: 760987c6cfd5ae0abd5c47c9758b31b0\nTag: implemented-in::c, interface::daemon, network::server, network::service,\n protocol::smb, role::program, security::authentication, suite::samba\nSection: net\nPriority: optional\nFilename: pool/main/s/samba/winbind_4.17.12+dfsg-0+deb12u3_amd64.deb\nSize: 418200\nMD5sum: 7b2a16b263f73643dab59da472514ba0\nSHA256: c691c0e1ab016490440b43be62e58ea5334b1eefbd4a5a0001f89573b9e2258c"
+}

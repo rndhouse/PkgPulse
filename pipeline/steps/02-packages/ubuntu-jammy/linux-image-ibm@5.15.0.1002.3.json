@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-ibm@5.15.0.1002.3",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "10ba26503c1b454fdf2a1b7de070bd36f2b5979683b5ed0104f9bab8d4dc24f1",
+  "raw_entry": "Package: linux-image-ibm\nArchitecture: amd64\nVersion: 5.15.0.1002.3\nPriority: optional\nSection: kernel\nSource: linux-meta-ibm\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 9\nProvides: virtualbox-guest-modules (= 5.15.0-1002), wireguard-modules (= 1.0.0), zfs-modules (= 2.1.2-1ubuntu3)\nDepends: linux-image-5.15.0-1002-ibm, linux-modules-extra-5.15.0-1002-ibm\nFilename: pool/main/l/linux-meta-ibm/linux-image-ibm_5.15.0.1002.3_amd64.deb\nSize: 2558\nMD5sum: f300ae43cd6fc64ef02f1395a68fe83f\nSHA1: 53ba706d4dcaa0a594db2c7e323ea3acaa696e81\nSHA256: 10ba26503c1b454fdf2a1b7de070bd36f2b5979683b5ed0104f9bab8d4dc24f1\nSHA512: a89fdb60f0efee83081f2afe323973a3a5fdd3bf4a46d48c3b4276b57ff69444e51fe6bba679ae3865bbc694a804d3fe161f9584f0709ee249c06cad9b05b212\nDescription: IBM Cloud Platform (ibm) Linux kernel image\nDescription-md5: b262c281d3c130bcb913abdd3ee98449"
+}

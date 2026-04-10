@@ -1,0 +1,8 @@
+{
+  "package_id": "plplot-driver-cairo@5.15.0+dfsg2-6",
+  "homepage": "http://www.plplot.org",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fae5a6ae6b613d664420cdaf631f1386a14ceac69312c8703950d65bbd44ba15",
+  "raw_entry": "Package: plplot-driver-cairo\nSource: plplot\nVersion: 5.15.0+dfsg2-6\nInstalled-Size: 106\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: plplot12-driver-cairo\nDepends: libc6 (>= 2.4), libcairo2 (>= 1.6.0), libglib2.0-0 (>= 2.12.0), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libplplot17 (>= 5.15.0+dfsg), libx11-6\nConflicts: plplot12-driver-cairo\nDescription: Scientific plotting library (Cairo driver)\nMulti-Arch: same\nHomepage: http://www.plplot.org\nDescription-md5: a253bfbeffa7f0b503680e35c4081abf\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/plplot/plplot-driver-cairo_5.15.0+dfsg2-6_amd64.deb\nSize: 57764\nMD5sum: a9a503dca4a795715511a8d0bf2ed60b\nSHA256: fae5a6ae6b613d664420cdaf631f1386a14ceac69312c8703950d65bbd44ba15"
+}

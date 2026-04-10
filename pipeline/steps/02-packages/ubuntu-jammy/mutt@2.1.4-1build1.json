@@ -1,0 +1,8 @@
+{
+  "package_id": "mutt@2.1.4-1build1",
+  "homepage": "http://www.mutt.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Mutt maintainers <mutt@packages.debian.org>",
+  "sha256": "f1aa5d972a58a3c0f83dcc1d5df032a7f5cce1c8f9cc42ef3e2ab3b3f644acac",
+  "raw_entry": "Package: mutt\nArchitecture: amd64\nVersion: 2.1.4-1build1\nPriority: optional\nSection: mail\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Mutt maintainers <mutt@packages.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 4492\nProvides: imap-client, mail-reader\nDepends: libc6 (>= 2.34), libgnutls30 (>= 3.7.2), libgpg-error0 (>= 1.33), libgpgme11 (>= 1.11.1), libgssapi-krb5-2 (>= 1.17), libidn2-0 (>= 2.0.0), libncursesw6 (>= 6), libsasl2-2 (>= 2.1.27+dfsg2), libtinfo6 (>= 6), libtokyocabinet9 (>= 1.4.47), zlib1g (>= 1:1.1.4)\nRecommends: locales, mailcap, libsasl2-modules, sensible-utils\nSuggests: default-mta | mail-transport-agent, urlview, aspell | ispell, gnupg, openssl, ca-certificates\nFilename: pool/main/m/mutt/mutt_2.1.4-1build1_amd64.deb\nSize: 1036206\nMD5sum: 26b40da4f45304b1ab60a8583562bf73\nSHA1: d74d8543fbd8601ed4b0ddbda35d83e9bc7f38aa\nSHA256: f1aa5d972a58a3c0f83dcc1d5df032a7f5cce1c8f9cc42ef3e2ab3b3f644acac\nSHA512: 54fbba77f534b2212f1c102094473ce66c90e703492d887a3fbd6f752cae2a9ebfc1a2d2b9525d96b0da6f97f81db1cc93e906e921491ae454715a7d262cec13\nHomepage: http://www.mutt.org/\nDescription: text-based mailreader supporting MIME, GPG, PGP and threading\nTask: mail-server\nDescription-md5: 14c29b7cb02b614c08865f8fb8a0ac39"
+}

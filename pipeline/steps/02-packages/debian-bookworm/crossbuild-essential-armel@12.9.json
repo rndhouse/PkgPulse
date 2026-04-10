@@ -1,0 +1,8 @@
+{
+  "package_id": "crossbuild-essential-armel@12.9",
+  "homepage": null,
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "25da64a81cac68b25f6383d245823b765176278a7eff7bdbedfeff0e7e4287e1",
+  "raw_entry": "Package: crossbuild-essential-armel\nSource: build-essential\nVersion: 12.9\nInstalled-Size: 15\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: all\nDepends: gcc-arm-linux-gnueabi (>= 4:10.2) | gcc:armel, g++-arm-linux-gnueabi (>= 4:10.2) | g++:armel, dpkg-cross\nDescription: Informational list of cross-build-essential packages\nDescription-md5: 9b2629bcd07961cfcb27934f1371078a\nSection: devel\nPriority: optional\nFilename: pool/main/b/build-essential/crossbuild-essential-armel_12.9_all.deb\nSize: 6704\nMD5sum: 4dd187a741fd5d41daaa318d5c65cc8a\nSHA256: 25da64a81cac68b25f6383d245823b765176278a7eff7bdbedfeff0e7e4287e1"
+}

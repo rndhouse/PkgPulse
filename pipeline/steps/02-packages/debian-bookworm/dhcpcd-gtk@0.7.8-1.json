@@ -1,0 +1,8 @@
+{
+  "package_id": "dhcpcd-gtk@0.7.8-1",
+  "homepage": "https://roy.marples.name/projects/dhcpcd-ui",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b22fc55985a5f324f53aa820bef864ced60330dc4a869e81d9c14a60aa0f6f4e",
+  "raw_entry": "Package: dhcpcd-gtk\nSource: dhcpcd-ui\nVersion: 0.7.8-1\nInstalled-Size: 1182\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: dhcpcd-common (<< 0.7.6)\nDepends: dhcpcd-dbus, libc6 (>= 2.17), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.24.0), libgtk-3-0 (>= 3.0.0), libnotify4 (>= 0.7.0)\nBreaks: dhcpcd-common (<< 0.7.6)\nDescription: GTK+ frontend for dhcpcd and wpa_supplicant\nHomepage: https://roy.marples.name/projects/dhcpcd-ui\nDescription-md5: b7ee5a89ba3cb85415dae76259d42723\nTag: interface::graphical, interface::x11, role::program, uitoolkit::gtk,\n use::monitor\nSection: net\nPriority: optional\nFilename: pool/main/d/dhcpcd-ui/dhcpcd-gtk_0.7.8-1_amd64.deb\nSize: 116892\nMD5sum: c1a64fc8388d818027f6bfc5a72aedf9\nSHA256: b22fc55985a5f324f53aa820bef864ced60330dc4a869e81d9c14a60aa0f6f4e"
+}

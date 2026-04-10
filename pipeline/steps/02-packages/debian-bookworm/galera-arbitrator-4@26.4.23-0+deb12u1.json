@@ -1,0 +1,8 @@
+{
+  "package_id": "galera-arbitrator-4@26.4.23-0+deb12u1",
+  "homepage": "https://www.galeracluster.com/",
+  "maintainer": "Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cd677c9eae90745683fd5678ba1101f6584f2009437717f52f71c87238f28b57",
+  "raw_entry": "Package: galera-arbitrator-4\nSource: galera-4\nVersion: 26.4.23-0+deb12u1\nInstalled-Size: 1689\nMaintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: percona-xtradb-cluster-galera-2.x\nDepends: libboost-program-options1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libssl3 (>= 3.0.0), libstdc++6 (>= 11)\nConflicts: galera-arbitrator-3, garbd-2, garbd2, percona-galera-arbitrator-3, percona-galera-arbitrator-4, percona-xtradb-cluster-garbd-2.x\nBreaks: percona-xtradb-cluster-galera-2.x\nDescription: Galera arbitrator daemon\nHomepage: https://www.galeracluster.com/\nDescription-md5: da518f05c411048167552722fda305be\nSection: database\nPriority: optional\nFilename: pool/main/g/galera-4/galera-arbitrator-4_26.4.23-0+deb12u1_amd64.deb\nSize: 590424\nMD5sum: aba04e197e9125bc3c63e08884934970\nSHA256: cd677c9eae90745683fd5678ba1101f6584f2009437717f52f71c87238f28b57"
+}

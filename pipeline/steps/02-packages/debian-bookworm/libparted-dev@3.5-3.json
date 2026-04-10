@@ -1,0 +1,8 @@
+{
+  "package_id": "libparted-dev@3.5-3",
+  "homepage": "https://www.gnu.org/software/parted",
+  "maintainer": "Parted Maintainer Team <parted-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "e6f822b7291d79f764c0d9104d4e3387a676bb90851768add753fe7cfbed45d6",
+  "raw_entry": "Package: libparted-dev\nSource: parted\nVersion: 3.5-3\nInstalled-Size: 950\nMaintainer: Parted Maintainer Team <parted-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: libc6-dev, libparted2 (= 3.5-3), libparted-fs-resize0 (= 3.5-3), libdevmapper-dev (>= 1.02.33), uuid-dev, libblkid-dev\nSuggests: parted (= 3.5-3), parted-doc\nDescription: disk partition manipulator - development files\nMulti-Arch: same\nHomepage: https://www.gnu.org/software/parted\nDescription-md5: d9820491205202cf089e9bf9709d4f3e\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/parted/libparted-dev_3.5-3_amd64.deb\nSize: 186876\nMD5sum: dbb42a73c04c8e1fbb0ec375f03361c2\nSHA256: e6f822b7291d79f764c0d9104d4e3387a676bb90851768add753fe7cfbed45d6"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "sbuild@0.85.0",
+  "homepage": null,
+  "maintainer": "sbuild maintainers <sbuild@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a6c42633fc6fc73eee44431b3e3ffc3ecb2c6b92ac00047e573bfdd169e08cec",
+  "raw_entry": "Package: sbuild\nVersion: 0.85.0\nInstalled-Size: 242\nMaintainer: sbuild maintainers <sbuild@packages.debian.org>\nArchitecture: all\nDepends: adduser, libsbuild-perl (= 0.85.0), perl:any\nRecommends: autopkgtest (>= 4.0.4), debootstrap, schroot (>= 1.6.0), uidmap\nSuggests: deborphan, e2fsprogs, kmod, wget\nDescription: Tool for building Debian binary packages from Debian sources\nDescription-md5: 9e15ceda32607c62e78e4f4d946f038e\nTag: devel::buildtools, devel::packaging, interface::commandline,\n role::program, scope::utility, suite::debian,\n works-with::software:package, works-with::software:source\nSection: devel\nPriority: optional\nFilename: pool/main/s/sbuild/sbuild_0.85.0_all.deb\nSize: 92448\nMD5sum: 1045826f8fdbd7c7fd031ca6d051a861\nSHA256: a6c42633fc6fc73eee44431b3e3ffc3ecb2c6b92ac00047e573bfdd169e08cec"
+}

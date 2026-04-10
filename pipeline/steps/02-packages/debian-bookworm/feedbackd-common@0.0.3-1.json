@@ -1,0 +1,8 @@
+{
+  "package_id": "feedbackd-common@0.0.3-1",
+  "homepage": "https://source.puri.sm/Librem5/feedbackd",
+  "maintainer": "DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "782f3d9c32f0c1837a0e5dbe7d748971f4596c83076fee951398fec7e6790893",
+  "raw_entry": "Package: feedbackd-common\nSource: feedbackd\nVersion: 0.0.3-1\nInstalled-Size: 15\nMaintainer: DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>\nArchitecture: all\nReplaces: feedbackd (<< 0.0.0+git20200304)\nDepends: dconf-gsettings-backend | gsettings-backend\nBreaks: feedbackd (<< 0.0.0+git20200304)\nDescription: Shared files for feedbackd\nHomepage: https://source.puri.sm/Librem5/feedbackd\nDescription-md5: 812930eada2bcc5af2bda4eee870c0b7\nSection: x11\nPriority: optional\nFilename: pool/main/f/feedbackd/feedbackd-common_0.0.3-1_all.deb\nSize: 4124\nMD5sum: b9c4c72d417133f05c2ab5eb8353330d\nSHA256: 782f3d9c32f0c1837a0e5dbe7d748971f4596c83076fee951398fec7e6790893"
+}

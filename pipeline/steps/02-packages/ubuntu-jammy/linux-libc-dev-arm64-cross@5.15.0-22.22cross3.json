@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-libc-dev-arm64-cross@5.15.0-22.22cross3",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Cross Toolchain Base Team <cross-toolchain-base-devs@lists.launchpad.net>",
+  "sha256": "5f62ce5bee284a4c02ecb68bddcd96334ed71eda7e87c1638fac47e4f58f098d",
+  "raw_entry": "Package: linux-libc-dev-arm64-cross\nArchitecture: all\nVersion: 5.15.0-22.22cross3\nBuilt-Using: linux (= 5.15.0-22.22)\nMulti-Arch: foreign\nPriority: extra\nSection: devel\nSource: cross-toolchain-base (59ubuntu3)\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Cross Toolchain Base Team <cross-toolchain-base-devs@lists.launchpad.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 6123\nProvides: linux-kernel-headers-arm64-cross, linux-libc-dev-arm64-dcv1\nFilename: pool/main/c/cross-toolchain-base/linux-libc-dev-arm64-cross_5.15.0-22.22cross3_all.deb\nSize: 1215842\nMD5sum: 4423510352492fd45902c56b9cfc2c10\nSHA1: e33ab5a1f1d55ff9f80a3a9f0ea84141171a4eaf\nSHA256: 5f62ce5bee284a4c02ecb68bddcd96334ed71eda7e87c1638fac47e4f58f098d\nSHA512: a6999c947216d096b78bc54d1a0b6f6b017a9b74a5a980612b1e366946f3c0661eabfb695d711fd7b9fb6d6c5d6a4390c8b0e451a822fde5f6cec4b0544d714c\nDescription: Linux Kernel Headers for development (for cross-compiling)\nDescription-md5: 1451bbb6883623d253eaf0cf7565213a"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libgnuradio-iqbalance3.9.0@0.38.2-2+b7",
+  "homepage": "https://git.osmocom.org/gr-iqbal",
+  "maintainer": "A. Maitland Bottoms <bottoms@debian.org>",
+  "original_maintainer": null,
+  "sha256": "70eee83153b9ab6327cf36ab811280ead554ec5eccccf6a7f8b23589204882a8",
+  "raw_entry": "Package: libgnuradio-iqbalance3.9.0\nSource: gr-iqbal (0.38.2-2)\nVersion: 0.38.2-2+b7\nInstalled-Size: 72\nMaintainer: A. Maitland Bottoms <bottoms@debian.org>\nArchitecture: amd64\nReplaces: libgnuradio-iqbalance0\nDepends: libc6 (>= 2.32), libfftw3-single3 (>= 3.3.10), libgcc-s1 (>= 4.0), libgnuradio-pmt3.10.5 (>= 3.10.5.0), libgnuradio-runtime3.10.5 (>= 3.10.5.0), libstdc++6 (>= 11)\nRecommends: gr-iqbal\nBreaks: libgnuradio-iqbalance0\nDescription: GNU Radio Blind IQ imbalance estimator and correction (shared library)\nHomepage: https://git.osmocom.org/gr-iqbal\nDescription-md5: f3fa21c85b7648b2254e19f56b652c7b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gr-iqbal/libgnuradio-iqbalance3.9.0_0.38.2-2+b7_amd64.deb\nSize: 21424\nMD5sum: 75000ae685073d82ef15afd08383e99b\nSHA256: 70eee83153b9ab6327cf36ab811280ead554ec5eccccf6a7f8b23589204882a8"
+}

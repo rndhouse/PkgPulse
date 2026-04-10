@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-lowlatency-hwe-22.04@5.15.0.24.27",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "a9fd8b5a8be6920cc51fdc7179457702ca32038f4cb31e697da8ae78db830a62",
+  "raw_entry": "Package: linux-image-lowlatency-hwe-22.04\nArchitecture: amd64\nVersion: 5.15.0.24.27\nPriority: optional\nSection: kernel\nSource: linux-meta-lowlatency\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 19\nProvides: virtualbox-guest-modules (= 5.15.0-24), wireguard-modules (= 1.0.0), zfs-modules (= 2.1.2-1ubuntu3)\nDepends: linux-image-5.15.0-24-lowlatency, linux-firmware, intel-microcode\nRecommends: thermald\nFilename: pool/main/l/linux-meta-lowlatency/linux-image-lowlatency-hwe-22.04_5.15.0.24.27_amd64.deb\nSize: 2594\nMD5sum: 5526f71a9e50491e25ad4eb097b48458\nSHA1: fdf7f4ee75d7491226cdebfe57bdc73a446655fa\nSHA256: a9fd8b5a8be6920cc51fdc7179457702ca32038f4cb31e697da8ae78db830a62\nSHA512: ecacdd8fa98066bb1bff88ba9c7a276a941f564d0f8091ede0b30746fa8819203daff9f5ba191f2f6a5426dae018fa05699495f450429dc63decdced118697c6\nDescription: lowlatency Linux kernel image\nDescription-md5: 81c6fc6425f7566aa856ff1be6d8b320"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "esmtp@1.2-18+b1",
+  "homepage": "http://esmtp.sourceforge.net/",
+  "maintainer": "Salvatore Bonaccorso <carnil@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ab1368c51bd780bae1a12478993808bc8240d057061530e04caa3b2b73f59ea7",
+  "raw_entry": "Package: esmtp\nSource: esmtp (1.2-18)\nVersion: 1.2-18+b1\nInstalled-Size: 129\nMaintainer: Salvatore Bonaccorso <carnil@debian.org>\nArchitecture: amd64\nDepends: debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34), libesmtp6 (>= 1.1.0)\nSuggests: esmtp-run, procmail | maildrop\nDescription: user configurable relay-only MTA\nHomepage: http://esmtp.sourceforge.net/\nDescription-md5: 7c6c6c9056c9e1f21f4ef37dd0c68b0f\nTag: implemented-in::c, interface::daemon, mail::transport-agent,\n network::server, protocol::smtp, role::program, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/e/esmtp/esmtp_1.2-18+b1_amd64.deb\nSize: 51164\nMD5sum: c0852b6c8d8767d98fe4b82327cb6e03\nSHA256: ab1368c51bd780bae1a12478993808bc8240d057061530e04caa3b2b73f59ea7"
+}

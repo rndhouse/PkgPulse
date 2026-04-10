@@ -1,0 +1,8 @@
+{
+  "package_id": "sugar-session@0.120-1",
+  "homepage": "http://wiki.sugarlabs.org/go/Sugar",
+  "maintainer": "Debian Sugar Team <pkg-sugar-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "61eed915a3a862b59e08642cc7eed420df767d75d6ced0ee924ec1002fe45cc4",
+  "raw_entry": "Package: sugar-session\nSource: sugar\nVersion: 0.120-1\nInstalled-Size: 3259\nMaintainer: Debian Sugar Team <pkg-sugar-devel@lists.alioth.debian.org>\nArchitecture: all\nProvides: sugar, x-session-manager\nDepends: python3-sugar3, python3-jarabe, python3-dbus, python3-cairo, gir1.2-glib-2.0, gir1.2-gtk-3.0, gir1.2-pango-1.0, gir1.2-xkl-1.0, gir1.2-gudev-1.0, gir1.2-upowerglib-1.0, gir1.2-nm-1.0, sugar-themes (>= 0.120), python3, dconf-gsettings-backend | gsettings-backend, python3:any\nRecommends: lsb-release, network-manager, modemmanager, ethtool, upower, gvfs, tzdata, fonts-dejavu-core, default-dbus-session-bus | dbus-session-bus, mobile-broadband-provider-info, telepathy-gabble, telepathy-salut, sugar-chat-activity, sugar-browse-activity, sugar-read-activity, sugar-calculate-activity, sugar-log-activity, sugar-write-activity, sugar-terminal-activity, sugar-pippy-activity, sugar-imageviewer-activity, sugar-jukebox-activity\nSuggests: gdb-minimal | gdb, olpc-powerd, sucrose, sugar-etoys-activity, sugar-turtleart-activity\nDescription: Sugar Learning Platform - window manager\nHomepage: http://wiki.sugarlabs.org/go/Sugar\nDescription-md5: 0b2d6ea122fe38ab2c96e5db6207cbb7\nSection: x11\nPriority: optional\nFilename: pool/main/s/sugar/sugar-session_0.120-1_all.deb\nSize: 500624\nMD5sum: fdf8ad33f6064536052d450f6c350943\nSHA256: 61eed915a3a862b59e08642cc7eed420df767d75d6ced0ee924ec1002fe45cc4"
+}

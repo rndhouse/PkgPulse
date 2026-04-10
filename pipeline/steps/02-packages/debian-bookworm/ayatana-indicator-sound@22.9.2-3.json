@@ -1,0 +1,8 @@
+{
+  "package_id": "ayatana-indicator-sound@22.9.2-3",
+  "homepage": "https://github.com/AyatanaIndicators/ayatana-indicator-sound",
+  "maintainer": "Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b5945aeac80bf8c5ecba861679573a491a36076a0f8d40f0cd47677285d90654",
+  "raw_entry": "Package: ayatana-indicator-sound\nVersion: 22.9.2-3\nInstalled-Size: 1041\nMaintainer: Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: indicator-sound\nDepends: libaccountsservice0 (>= 0.6.8), libayatana-common0 (>= 0.9.5), libc6 (>= 2.34), libgee-0.8-2 (>= 0.8.3), libglib2.0-0 (>= 2.43.92), libnotify4 (>= 0.7.0), libpulse-mainloop-glib0 (>= 5.0), libpulse0 (>= 5.0), dconf-gsettings-backend | gsettings-backend, init-system-helpers (>= 1.52), pulseaudio | pipewire-pulse, ayatana-indicator-common (>= 0.8.0), libglib2.0-bin\nRecommends: unity-control-center | gnome-control-center | pavucontrol | mate-media | lomiri-system-settings, accountsservice\nSuggests: lomiri-greeter-session-broadcast\nBreaks: indicator-sound\nDescription: Ayatana Indicator for managing system sound\nHomepage: https://github.com/AyatanaIndicators/ayatana-indicator-sound\nDescription-md5: 54f86d45d87d74624415675a3536a3b8\nSection: misc\nPriority: optional\nFilename: pool/main/a/ayatana-indicator-sound/ayatana-indicator-sound_22.9.2-3_amd64.deb\nSize: 157212\nMD5sum: 5946195ff5737f6b90752e1710842bc4\nSHA256: b5945aeac80bf8c5ecba861679573a491a36076a0f8d40f0cd47677285d90654"
+}

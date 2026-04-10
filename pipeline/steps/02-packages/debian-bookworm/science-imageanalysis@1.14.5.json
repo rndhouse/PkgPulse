@@ -1,0 +1,8 @@
+{
+  "package_id": "science-imageanalysis@1.14.5",
+  "homepage": "https://wiki.debian.org/DebianScience/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "decb552243147a3adae5e8e9716dbf9e689ea97a352b547c9e5f45afde09a614",
+  "raw_entry": "Package: science-imageanalysis\nSource: debian-science\nVersion: 1.14.5\nInstalled-Size: 31\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: science-config (= 1.14.5), science-tasks (= 1.14.5)\nRecommends: gwyddion, libcvd-tools, teem-apps\nSuggests: gpiv, gpivtools, limereg\nDescription: Debian Science image analysis packages\nHomepage: https://wiki.debian.org/DebianScience/\nDescription-md5: 219fc26877b26d8b9e3a2317733ed79a\nTag: role::metapackage, suite::debian\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-science/science-imageanalysis_1.14.5_all.deb\nSize: 10272\nMD5sum: 3f67c0526ad5bba71cb975d70bc21001\nSHA256: decb552243147a3adae5e8e9716dbf9e689ea97a352b547c9e5f45afde09a614"
+}

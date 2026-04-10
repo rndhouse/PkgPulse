@@ -1,0 +1,66 @@
+{
+  "requested_owner": "googlefonts",
+  "package_count": 14,
+  "canonical_repo_count": 10,
+  "sample_repo_slugs": [
+    "googlefonts/carlito",
+    "googlefonts/gflanguages",
+    "googlefonts/gftools",
+    "googlefonts/glyphsLib",
+    "googlefonts/glyphsets",
+    "googlefonts/morisawa-biz-ud-gothic",
+    "googlefonts/morisawa-biz-ud-mincho",
+    "googlefonts/noto-cjk",
+    "googlefonts/nototools",
+    "googlefonts/ots-python"
+  ],
+  "sample_package_ids": [
+    "fonts-crosextra-carlito@20220224-1",
+    "fonts-morisawa-bizud-gothic@1.05-2",
+    "fonts-morisawa-bizud-mincho@1.05-2",
+    "fonts-noto-cjk-extra@1:20220127+repack1-1",
+    "fonts-noto-cjk@1:20220127+repack1-1",
+    "gftools@0.5.2+dfsg-3",
+    "glyphslib@6.0.6+ds1-1",
+    "python3-gflanguages@0.4.0-2",
+    "python3-glyphsets@0.5.4-2",
+    "python3-glyphslib@6.0.6+ds1-1",
+    "python3-nototools@0.2.17-1",
+    "python3-ots@8.2.1-2"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_alias_to_existing_responsive_steward",
+      "responsive_steward_name": "Google",
+      "responsive_steward_kind": "corporation",
+      "suggested_responsive_steward_slug": "google",
+      "suggested_primary_github_owner": "google",
+      "suggested_github_owner_aliases": [
+        "googlefonts"
+      ],
+      "suggested_domains": [
+        "google.com"
+      ],
+      "existing_registry_responsive_steward_slug": "google",
+      "rationale": "Google Fonts is a Google-backed project namespace and maps cleanly to the existing Google steward."
+    }
+  }
+}

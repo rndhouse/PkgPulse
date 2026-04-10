@@ -1,0 +1,8 @@
+{
+  "package_id": "libstrongswan-extra-plugins@5.9.8-5+deb12u2",
+  "homepage": "http://www.strongswan.org",
+  "maintainer": "strongSwan Maintainers <pkg-swan-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f002436c567fb4bc838d126258f997f4b3d23321eb52ab5bfebaa93e0960d07e",
+  "raw_entry": "Package: libstrongswan-extra-plugins\nSource: strongswan\nVersion: 5.9.8-5+deb12u2\nInstalled-Size: 782\nMaintainer: strongSwan Maintainers <pkg-swan-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libcharon-extra-plugins (<= 5.5.3-1)\nDepends: libstrongswan (= 5.9.8-5+deb12u2), libc6 (>= 2.34), libcurl4 (>= 7.16.2), libgcrypt20 (>= 1.10.0), libgpg-error0 (>= 1.14), libldap-2.5-0 (>= 2.5.4), libtss2-sys1 (>= 3.0.1)\nBreaks: libcharon-extra-plugins (<= 5.5.3-1)\nDescription: strongSwan utility and crypto library (extra plugins)\nHomepage: http://www.strongswan.org\nDescription-md5: 112ef95d98a82ca00ff9d13bd96c5067\nSection: net\nPriority: optional\nFilename: pool/main/s/strongswan/libstrongswan-extra-plugins_5.9.8-5+deb12u2_amd64.deb\nSize: 270760\nMD5sum: 0068b611300c90797af0d6685d6033ae\nSHA256: f002436c567fb4bc838d126258f997f4b3d23321eb52ab5bfebaa93e0960d07e"
+}

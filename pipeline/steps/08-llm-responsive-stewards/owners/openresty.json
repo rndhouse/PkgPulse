@@ -1,0 +1,66 @@
+{
+  "requested_owner": "openresty",
+  "package_count": 14,
+  "canonical_repo_count": 11,
+  "sample_repo_slugs": [
+    "openresty/headers-more-nginx-module",
+    "openresty/lua-nginx-module",
+    "openresty/lua-resty-core",
+    "openresty/lua-resty-dns",
+    "openresty/lua-resty-lrucache",
+    "openresty/lua-resty-string",
+    "openresty/lua-resty-websocket",
+    "openresty/luajit2",
+    "openresty/memc-nginx-module",
+    "openresty/set-misc-nginx-module",
+    "openresty/srcache-nginx-module"
+  ],
+  "sample_package_ids": [
+    "libluajit2-5.1-2@2.1-20230119-1",
+    "libluajit2-5.1-common@2.1-20230119-1",
+    "libluajit2-5.1-dev@2.1-20230119-1",
+    "libnginx-mod-http-headers-more-filter@1:0.34-3",
+    "libnginx-mod-http-lua@1:0.10.23-1+deb12u1",
+    "libnginx-mod-http-memc@0.19-2",
+    "libnginx-mod-http-set-misc@0.33-3",
+    "libnginx-mod-http-srcache-filter@0.33-1",
+    "lua-nginx-dns@0.20-1",
+    "lua-nginx-string@0.11-1",
+    "lua-nginx-websocket@0.08-1",
+    "lua-resty-core@0.1.25-1",
+    "lua-resty-lrucache@0.13-10",
+    "luajit2@2.1-20230119-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "OpenResty",
+      "responsive_steward_kind": "project_org",
+      "suggested_responsive_steward_slug": "openresty",
+      "suggested_primary_github_owner": "openresty",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [
+        "openresty.com"
+      ],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Official upstream home for a durable web platform project."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "php8.1-curl@8.1.2-1ubuntu2",
+  "homepage": "http://www.php.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian PHP Maintainers <team+pkg-php@tracker.debian.org>",
+  "sha256": "49f718b7487ee22e91c413e5047f7eaef73490eca0499781e447dd55b41e059f",
+  "raw_entry": "Package: php8.1-curl\nArchitecture: amd64\nVersion: 8.1.2-1ubuntu2\nPriority: optional\nSection: php\nSource: php8.1\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 144\nProvides: php-curl\nDepends: php-common (>= 1:81~), ucf, php8.1-common (= 8.1.2-1ubuntu2), libc6 (>= 2.14), libcurl4 (>= 7.56.1)\nBreaks: php7.0-curl (<< 7.0.33-1~)\nFilename: pool/main/p/php8.1/php8.1-curl_8.1.2-1ubuntu2_amd64.deb\nSize: 38712\nMD5sum: 6320d6029a44ac95a2196f1a1989c0d2\nSHA1: 3552657fb9738aef101c9ae1f6b360f1dece9773\nSHA256: 49f718b7487ee22e91c413e5047f7eaef73490eca0499781e447dd55b41e059f\nSHA512: 0111fed7b3814f3ce33ecfc1fa671c6558e436f815836b7b82b16e4ab8f0a2a2fc38c4dc5eecd309bbadbe5101a650ad88929b5f63c5f5011ad28b67625d0702\nHomepage: http://www.php.net/\nDescription: CURL module for PHP\nDescription-md5: 037ff48845e2cbd8c4409f1910d1d1c2"
+}

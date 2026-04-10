@@ -1,0 +1,8 @@
+{
+  "package_id": "libscalapack-mpich2.2@2.2.1-2+b1",
+  "homepage": "http://www.netlib.org/scalapack/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "30cc1a29ca8266164b0d787aa959f85ed88f0a44fc34ab7663ab5dfb1dd42f82",
+  "raw_entry": "Package: libscalapack-mpich2.2\nSource: scalapack (2.2.1-2)\nVersion: 2.2.1-2+b1\nInstalled-Size: 5714\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libscalapack-mpi1 (<< 1.8.0-9.1), scalapack1-mpich\nDepends: mpi-default-bin, libblas3 | libblas.so.3, libc6 (>= 2.29), libgcc-s1 (>= 4.0), libgfortran5 (>= 8), liblapack3 | liblapack.so.3, libmpich12 (>= 4.0.2-3+b1)\nSuggests: scalapack-doc\nConflicts: scalapack2-mpich\nBreaks: libscalapack-mpi1 (<< 1.8.0-9.1)\nDescription: Scalable Linear Algebra Package - Shared libs for MPICH\nMulti-Arch: same\nHomepage: http://www.netlib.org/scalapack/\nDescription-md5: b31a0092a02c5a68725ec03655de6969\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/scalapack/libscalapack-mpich2.2_2.2.1-2+b1_amd64.deb\nSize: 1554916\nMD5sum: 12955d424c70837957540d7aeed29662\nSHA256: 30cc1a29ca8266164b0d787aa959f85ed88f0a44fc34ab7663ab5dfb1dd42f82"
+}

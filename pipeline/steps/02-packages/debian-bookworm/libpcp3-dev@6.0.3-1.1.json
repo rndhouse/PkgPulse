@@ -1,0 +1,8 @@
+{
+  "package_id": "libpcp3-dev@6.0.3-1.1",
+  "homepage": "https://pcp.io",
+  "maintainer": "PCP Development Team <pcp@groups.io>",
+  "original_maintainer": null,
+  "sha256": "346d3f95602f9b39be74ad4eda642e6c1dc3b9825ca7943766acc707c8d7c5fe",
+  "raw_entry": "Package: libpcp3-dev\nSource: pcp\nVersion: 6.0.3-1.1\nInstalled-Size: 2188\nMaintainer: PCP Development Team <pcp@groups.io>\nArchitecture: amd64\nReplaces: libpcp-gui2-dev (<< 3.11.10~), pcp-manager (<< 5.2.0), pcp-webapi (<< 5.0.0)\nDepends: libpcp3 (= 6.0.3-1.1), libc6-dev | libc-dev\nBreaks: libpcp-gui2-dev (<< 3.11.10~), pcp (<< 4.3.4), pcp-manager (<< 5.2.0), pcp-webapi (<< 5.0.0)\nDescription: Performance Co-Pilot library and headers\nHomepage: https://pcp.io\nDescription-md5: 423764500dbadb4d718476c57083e2fe\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/pcp/libpcp3-dev_6.0.3-1.1_amd64.deb\nSize: 760632\nMD5sum: 91a32f79c1043b4ede10a60bb2dc5cd5\nSHA256: 346d3f95602f9b39be74ad4eda642e6c1dc3b9825ca7943766acc707c8d7c5fe"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gprbuild@2023.0.0-3",
+  "homepage": "https://github.com/AdaCore/gprbuild",
+  "maintainer": "Nicolas Boulenguez <nicolas@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2679df881695417ea5532f3edabc1c9cab2b35c94c4ffde1665d0fd956e424c6",
+  "raw_entry": "Package: gprbuild\nVersion: 2023.0.0-3\nInstalled-Size: 45487\nMaintainer: Nicolas Boulenguez <nicolas@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgnat-12 (>= 12.2.0), libgnatprj10 (>= 2023.0.0), libxmlada-dom8 (>= 23.0.0), libxmlada-input7 (>= 23.0.0), libxmlada-sax7 (>= 23.0.0), libxmlada-schema7 (>= 23.0.0), libxmlada-unicode7 (>= 23.0.0), gprconfig-kb (>= 23~20220701-1)\nSuggests: gnat, g++, gcc, gfortran, gprbuild-doc\nDescription: multi-language extensible build tool\nHomepage: https://github.com/AdaCore/gprbuild\nDescription-md5: 90e6a9920fa4fd1fe7eb6c0e9471cf2a\nTag: devel::buildtools, devel::lang:ada, implemented-in::ada,\n interface::commandline, role::program, scope::utility\nSection: devel\nPriority: optional\nFilename: pool/main/g/gprbuild/gprbuild_2023.0.0-3_amd64.deb\nSize: 7182072\nMD5sum: 3a94093adc256a1bca36a6520ebd4648\nSHA256: 2679df881695417ea5532f3edabc1c9cab2b35c94c4ffde1665d0fd956e424c6"
+}

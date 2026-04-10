@@ -1,0 +1,8 @@
+{
+  "package_id": "prometheus-squid-exporter@1.10.3+ds-1+b6",
+  "homepage": "https://github.com/boynux/squid-exporter",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c969f74a4e53e99b2f869d365849e4cf9be758773bba7f6a37f6a84e50de99b9",
+  "raw_entry": "Package: prometheus-squid-exporter\nSource: prometheus-squid-exporter (1.10.3+ds-1)\nVersion: 1.10.3+ds-1+b6\nInstalled-Size: 8730\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: amd64\nDepends: daemon | systemd-sysv, libc6 (>= 2.34)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: Prometheus exporter for Squid proxy servers\nHomepage: https://github.com/boynux/squid-exporter\nBuilt-Using: golang-1.19 (= 1.19.8-2), golang-github-beorn7-perks (= 1.0.1-1), golang-github-cespare-xxhash (= 2.1.1-2), golang-github-golang-protobuf-1-3 (= 1.3.5-4), golang-github-pires-go-proxyproto (= 0.4.2-3), golang-github-prometheus-client-golang (= 1.14.0-3), golang-github-prometheus-client-model (= 0.3.0-3), golang-github-prometheus-common (= 0.39.0-2), golang-github-prometheus-procfs (= 0.8.0-3), golang-golang-x-sys (= 0.3.0-1), golang-google-protobuf (= 1.28.1-3), golang-protobuf-extensions (= 1.0.1-3)\nDescription-md5: fd5696f5e49e10b5f480edadffa9782f\nSection: net\nPriority: optional\nFilename: pool/main/p/prometheus-squid-exporter/prometheus-squid-exporter_1.10.3+ds-1+b6_amd64.deb\nSize: 2721700\nMD5sum: e8e1652af6b64d78c46b4f185f8f5fab\nSHA256: c969f74a4e53e99b2f869d365849e4cf9be758773bba7f6a37f6a84e50de99b9"
+}

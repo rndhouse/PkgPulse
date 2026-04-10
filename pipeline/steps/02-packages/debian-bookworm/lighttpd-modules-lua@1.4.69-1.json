@@ -1,0 +1,8 @@
+{
+  "package_id": "lighttpd-modules-lua@1.4.69-1",
+  "homepage": "https://www.lighttpd.net/",
+  "maintainer": "Debian lighttpd maintainers <team+lighttpd@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c515888e5f5e6d4ef85c4d775f6570d17613aa2f2217440ddddea0e4bdedbfc5",
+  "raw_entry": "Package: lighttpd-modules-lua\nSource: lighttpd\nVersion: 1.4.69-1\nInstalled-Size: 83\nMaintainer: Debian lighttpd maintainers <team+lighttpd@tracker.debian.org>\nArchitecture: amd64\nReplaces: lighttpd (<< 1.4.56~rc7-0+exp2), lighttpd-mod-magnet (<< 1.4.56~rc7-0+exp2)\nProvides: lighttpd-mod-magnet\nDepends: lighttpd (= 1.4.69-1), libc6 (>= 2.17), liblua5.4-0 (>= 5.4.4), libnettle8\nConflicts: lighttpd-mod-cml\nBreaks: lighttpd-mod-magnet (<< 1.4.56~rc7-0+exp2)\nDescription: LUA-based modules for lighttpd\nHomepage: https://www.lighttpd.net/\nDescription-md5: 6da7f32d5e2d0e0f8330d329063c526e\nSection: httpd\nPriority: optional\nFilename: pool/main/l/lighttpd/lighttpd-modules-lua_1.4.69-1_amd64.deb\nSize: 22360\nMD5sum: e5ce3ce3992c406a0ad9431a89da45f1\nSHA256: c515888e5f5e6d4ef85c4d775f6570d17613aa2f2217440ddddea0e4bdedbfc5"
+}

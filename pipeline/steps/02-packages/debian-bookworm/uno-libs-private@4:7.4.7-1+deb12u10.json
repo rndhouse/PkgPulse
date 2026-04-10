@@ -1,0 +1,8 @@
+{
+  "package_id": "uno-libs-private@4:7.4.7-1+deb12u10",
+  "homepage": "http://www.libreoffice.org",
+  "maintainer": "Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d59cb4c028a88732f56d7c8af91c7d3dfaa65c0cd1b63edfa839fbc86a3984dd",
+  "raw_entry": "Package: uno-libs-private\nSource: libreoffice\nVersion: 4:7.4.7-1+deb12u10\nInstalled-Size: 660\nMaintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>\nArchitecture: amd64\nReplaces: uno-libs3\nDepends: libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), libuno-cppu3 (>= 1.4.0), libuno-sal3 (>= 5.3.0~alpha), libuno-salhelpergcc3-3 (>= 1.4.0)\nBreaks: uno-libs3\nDescription: LibreOffice UNO runtime environment -- private libraries used by public ones\nHomepage: http://www.libreoffice.org\nDescription-md5: e2b126a07040410322c2e32e97809c88\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libr/libreoffice/uno-libs-private_7.4.7-1+deb12u10_amd64.deb\nSize: 227548\nMD5sum: d782734ac5301e32fd7821d3912440a9\nSHA256: d59cb4c028a88732f56d7c8af91c7d3dfaa65c0cd1b63edfa839fbc86a3984dd"
+}

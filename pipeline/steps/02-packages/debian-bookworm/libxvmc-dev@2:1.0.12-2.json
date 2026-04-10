@@ -1,0 +1,8 @@
+{
+  "package_id": "libxvmc-dev@2:1.0.12-2",
+  "homepage": null,
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8d9716e4c16cf322ea28aa07f273622d797fda0d8cb4107805a6f9bd1b80aded",
+  "raw_entry": "Package: libxvmc-dev\nSource: libxvmc\nVersion: 2:1.0.12-2\nInstalled-Size: 99\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nReplaces: x11proto-dev (<< 2019.2-1)\nDepends: libxvmc1 (= 2:1.0.12-2), libx11-dev (>= 2:1.0.0-1), libxext-dev (>= 1:1.0.0-2), x11proto-dev, libxv-dev\nBreaks: x11proto-dev (<< 2019.2-1)\nDescription: X11 Video extension library (development headers)\nMulti-Arch: same\nDescription-md5: 6714e75f838e1dd58bf1305ffbb9df99\nTag: devel::library, interface::graphical, interface::x11, role::devel-lib,\n role::program, works-with::video, x11::application, x11::library\nSection: libdevel\nPriority: optional\nFilename: pool/main/libx/libxvmc/libxvmc-dev_1.0.12-2_amd64.deb\nSize: 36500\nMD5sum: 1c432c7fb21ab93fe132ba4442ba385d\nSHA256: 8d9716e4c16cf322ea28aa07f273622d797fda0d8cb4107805a6f9bd1b80aded"
+}

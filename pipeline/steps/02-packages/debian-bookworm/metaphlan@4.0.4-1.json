@@ -1,0 +1,8 @@
+{
+  "package_id": "metaphlan@4.0.4-1",
+  "homepage": "https://github.com/biobakery/MetaPhlAn",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "14b33661eb4da843facb0c32ed26335ea452204d8046fd079dc03e38c6fd744f",
+  "raw_entry": "Package: metaphlan\nVersion: 4.0.4-1\nInstalled-Size: 6184\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nReplaces: metaphlan2\nProvides: metaphlan2\nDepends: python3-biom-format, python3-biopython, python3-dendropy, python3-numpy, python3-pandas, python3-pysam, python3-requests, python3-scipy, python3:any, metaphlan2-data, python3-msgpack, bowtie2\nConflicts: metaphlan2\nDescription: Metagenomic Phylogenetic Analysis\nHomepage: https://github.com/biobakery/MetaPhlAn\nDescription-md5: a763566d3ad6d39c5520b905f564f76f\nSection: science\nPriority: optional\nFilename: pool/main/m/metaphlan/metaphlan_4.0.4-1_all.deb\nSize: 2010612\nMD5sum: f318f642ce83ca575e00e4e996050b5a\nSHA256: 14b33661eb4da843facb0c32ed26335ea452204d8046fd079dc03e38c6fd744f"
+}

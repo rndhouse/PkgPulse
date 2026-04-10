@@ -1,0 +1,8 @@
+{
+  "package_id": "libqt5xdgiconloader3@3.10.0-2+b2",
+  "homepage": "https://github.com/lxqt/libqtxdg",
+  "maintainer": "LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dbe97a0f459388d173c4aa43bf1013b4c31a0ae2ebd39fcc89464f92132adc0e",
+  "raw_entry": "Package: libqt5xdgiconloader3\nSource: libqtxdg (3.10.0-2)\nVersion: 3.10.0-2+b2\nInstalled-Size: 100\nMaintainer: LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libqt5xdgiconloader\nDepends: libc6 (>= 2.14), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5svg5 (>= 5.6.0~beta), libstdc++6 (>= 5), qtbase-abi-5-15-8\nRecommends: gtk-update-icon-cache\nDescription: Implementation of the XDG Iconloader for Qt (shared lib)\nMulti-Arch: same\nHomepage: https://github.com/lxqt/libqtxdg\nDescription-md5: f52ca23c74d3bb1788b5787d10a785b4\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libq/libqtxdg/libqt5xdgiconloader3_3.10.0-2+b2_amd64.deb\nSize: 37868\nMD5sum: de384f05e326b4a06bd1af389f85c810\nSHA256: dbe97a0f459388d173c4aa43bf1013b4c31a0ae2ebd39fcc89464f92132adc0e"
+}

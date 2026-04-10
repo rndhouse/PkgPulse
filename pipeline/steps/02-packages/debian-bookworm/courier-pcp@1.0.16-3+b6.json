@@ -1,0 +1,8 @@
+{
+  "package_id": "courier-pcp@1.0.16-3+b6",
+  "homepage": "http://www.courier-mta.org/",
+  "maintainer": "Markus Wanner <markus@bluegap.ch>",
+  "original_maintainer": null,
+  "sha256": "c5948a0e13279a13366afd55dceff7b6fa4639381bcb7cbcf9985b98b62ece74",
+  "raw_entry": "Package: courier-pcp\nSource: courier (1.0.16-3)\nVersion: 1.0.16-3+b6\nInstalled-Size: 198\nMaintainer: Markus Wanner <markus@bluegap.ch>\nArchitecture: amd64\nDepends: sqwebmail, courier-authlib (>= 0.71), libc6 (>= 2.34)\nSuggests: courier-doc\nBreaks: courier-webadmin (<< 1.0.14-2~)\nDescription: Courier mail server - PCP server\nHomepage: http://www.courier-mta.org/\nDescription-md5: 2607844768fa146876c3a6247b36dad9\nTag: interface::daemon, network::server, role::program, use::organizing,\n works-with::mail, works-with::pim\nSection: mail\nPriority: optional\nFilename: pool/main/c/courier/courier-pcp_1.0.16-3+b6_amd64.deb\nSize: 121600\nMD5sum: 0fa5b3a348bb130e26dafef584e69ca9\nSHA256: c5948a0e13279a13366afd55dceff7b6fa4639381bcb7cbcf9985b98b62ece74"
+}

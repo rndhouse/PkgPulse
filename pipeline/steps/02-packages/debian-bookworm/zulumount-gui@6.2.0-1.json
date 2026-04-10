@@ -1,0 +1,8 @@
+{
+  "package_id": "zulumount-gui@6.2.0-1",
+  "homepage": "http://mhogomchungu.github.io/zuluCrypt",
+  "maintainer": "Marcio de Souza Oliveira <marciosouza@debian.org>",
+  "original_maintainer": null,
+  "sha256": "66518dd6c5c562d00099106bc772c8221ba600b32baafb13dc15457cfd41bb86",
+  "raw_entry": "Package: zulumount-gui\nSource: zulucrypt\nVersion: 6.2.0-1\nInstalled-Size: 1403\nMaintainer: Marcio de Souza Oliveira <marciosouza@debian.org>\nArchitecture: amd64\nDepends: libblkid1 (>= 2.16), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgcrypt20 (>= 1.10.0), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.14.1), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5network5 (>= 5.0.2), libqt5widgets5 (>= 5.14.1), libsecret-1-0 (>= 0.7), libstdc++6 (>= 5), libzulucryptpluginmanager1.0.0 (>= 5.0.2), zulumount-cli, zulupolkit\nSuggests: cryfs, encfs, gocryptfs, ecryptfs-utils\nDescription: graphical front end for zulumount-cli\nHomepage: http://mhogomchungu.github.io/zuluCrypt\nDescription-md5: 746afd29dc50507c0e8a1fa7d5a7ddb4\nTag: uitoolkit::qt\nSection: utils\nPriority: optional\nFilename: pool/main/z/zulucrypt/zulumount-gui_6.2.0-1_amd64.deb\nSize: 384544\nMD5sum: 8f566db396d5c02af2d5fa66ca5eb5a7\nSHA256: 66518dd6c5c562d00099106bc772c8221ba600b32baafb13dc15457cfd41bb86"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "bdii@6.0.0-1",
+  "homepage": "https://github.com/EGI-Federation/bdii",
+  "maintainer": "Mattias Ellert <mattias.ellert@physics.uu.se>",
+  "original_maintainer": null,
+  "sha256": "2436433983b797df3b57903c250fa1328723f7e996e74a40abe4cfea138ce5c0",
+  "raw_entry": "Package: bdii\nVersion: 6.0.0-1\nInstalled-Size: 122\nMaintainer: Mattias Ellert <mattias.ellert@physics.uu.se>\nArchitecture: all\nDepends: slapd, ldap-utils, glue-schema (>= 2.0.10), whois, ucf, python3:any\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: logrotate\nDescription: Berkeley Database Information Index (BDII)\nHomepage: https://github.com/EGI-Federation/bdii\nDescription-md5: cd4a8e45aa35a08d87f1792cdf0d0350\nTag: implemented-in::python, role::program\nSection: net\nPriority: optional\nFilename: pool/main/b/bdii/bdii_6.0.0-1_all.deb\nSize: 22184\nMD5sum: 27a26eef4d227856ab8781f07f576323\nSHA256: 2436433983b797df3b57903c250fa1328723f7e996e74a40abe4cfea138ce5c0"
+}

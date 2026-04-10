@@ -1,0 +1,8 @@
+{
+  "package_id": "bfh-container-server@20211009-20",
+  "homepage": "https://bfh.science",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "cdf5226b1bd62eb897fda95e9d68cfc16408a6cfcca53ea1c1f29fda911bb101",
+  "raw_entry": "Package: bfh-container-server\nSource: bfh-metapackages\nVersion: 20211009-20\nInstalled-Size: 11\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: all\nDepends: bfh-server, open-infrastructure-container-tools, curl, mmdebstrap | debootstrap, irker, pv, bridge-utils, netdata, netdata-apache2, netdata-plugins-python, apache2, lldpd, numad\nSuggests: ttyd\nEnhances: bfh-base-system, bfh-server\nDescription: BFH - Container Server Metapackage\nHomepage: https://bfh.science\nDescription-md5: d96ad2274ad347304e052daa08a8b780\nSection: metapackages\nPriority: optional\nFilename: pool/main/b/bfh-metapackages/bfh-container-server_20211009-20_all.deb\nSize: 4120\nMD5sum: c6c6d13c0450fea8d857e614f041cf66\nSHA256: cdf5226b1bd62eb897fda95e9d68cfc16408a6cfcca53ea1c1f29fda911bb101"
+}

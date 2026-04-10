@@ -1,0 +1,8 @@
+{
+  "package_id": "libguvcview-2.1-2@2.0.8-2",
+  "homepage": "http://guvcview.sourceforge.net/",
+  "maintainer": "Nobuhiro Iwamatsu <iwamatsu@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3558a52d98429d810cd9a0a0dd2583b590fc14a11b1859b546c2e0e7e6294b88",
+  "raw_entry": "Package: libguvcview-2.1-2\nSource: guvcview\nVersion: 2.0.8-2\nInstalled-Size: 361\nMaintainer: Nobuhiro Iwamatsu <iwamatsu@debian.org>\nArchitecture: amd64\nReplaces: libguvcview-2.0-2\nDepends: libavcodec59 (>= 7:5.0), libavutil57 (>= 7:5.0), libc6 (>= 2.29), libgsl27 (>= 2.7.1), libpng16-16 (>= 1.6.2-1), libportaudio2 (>= 19+svn20101113), libpulse0 (>= 0.99.1), libsdl2-2.0-0 (>= 2.0.12), libudev1 (>= 183), libusb-1.0-0 (>= 2:1.0.8), libv4l-0 (>= 0.5.0)\nBreaks: libguvcview-2.0-2\nDescription: GTK+ base UVC Viewer - runtime\nMulti-Arch: same\nHomepage: http://guvcview.sourceforge.net/\nDescription-md5: a54cca276b3412f2e182aff47eca90cc\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/guvcview/libguvcview-2.1-2_2.0.8-2_amd64.deb\nSize: 120560\nMD5sum: 9d78dffefe7f4b6a24d78a5fd6265373\nSHA256: 3558a52d98429d810cd9a0a0dd2583b590fc14a11b1859b546c2e0e7e6294b88"
+}

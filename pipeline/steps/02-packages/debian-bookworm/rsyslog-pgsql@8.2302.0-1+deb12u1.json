@@ -1,0 +1,8 @@
+{
+  "package_id": "rsyslog-pgsql@8.2302.0-1+deb12u1",
+  "homepage": "https://www.rsyslog.com/",
+  "maintainer": "Michael Biebl <biebl@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2ca9d7a21e483aacb46cfd431d57bd40d5a00feb4360656312507f26d6ccf938",
+  "raw_entry": "Package: rsyslog-pgsql\nSource: rsyslog\nVersion: 8.2302.0-1+deb12u1\nInstalled-Size: 316\nMaintainer: Michael Biebl <biebl@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libpq5, debconf (>= 0.5) | debconf-2.0, rsyslog (= 8.2302.0-1+deb12u1), dbconfig-common, ucf\nRecommends: postgresql-client\nSuggests: postgresql\nDescription: PostgreSQL output plugin for rsyslog\nHomepage: https://www.rsyslog.com/\nDescription-md5: 1d2cf23cdf0c487b7ba6462ff29414d9\nTag: admin::logging, implemented-in::c, role::plugin, works-with::db\nSection: admin\nPriority: optional\nFilename: pool/main/r/rsyslog/rsyslog-pgsql_8.2302.0-1+deb12u1_amd64.deb\nSize: 284544\nMD5sum: 50fcf3e9286c75c9400b3cb8a4c73713\nSHA256: 2ca9d7a21e483aacb46cfd431d57bd40d5a00feb4360656312507f26d6ccf938"
+}

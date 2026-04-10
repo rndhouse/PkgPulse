@@ -1,0 +1,8 @@
+{
+  "package_id": "gtkmorph@1:20150712-2",
+  "homepage": "http://xmorph.sourceforge.net/",
+  "maintainer": "Debian PhotoTools Maintainers <pkg-phototools-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "95236fe471082ef5d9d71599fad72d2c3b0a383c3e2e62c1386ad661aee61e3b",
+  "raw_entry": "Package: gtkmorph\nSource: xmorph\nVersion: 1:20150712-2\nInstalled-Size: 382\nMaintainer: Debian PhotoTools Maintainers <pkg-phototools-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libmorph (<< 1:20150712-1~)\nDepends: libatk1.0-0 (>= 1.12.4), libc6 (>= 2.34), libgcc-s1 (>= 4.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.24.0), libgtk2.0-0 (>= 2.8.0), libmorph (>= 1:20150712), libstdc++6 (>= 5), libwaili1c2\nSuggests: imagemagick, gtkmorph-example\nBreaks: libmorph (<< 1:20150712-1~)\nDescription: Digital image warp and morph (gtk)\nHomepage: http://xmorph.sourceforge.net/\nDescription-md5: 836bc70bc8eb32b70faf1ac6246c6c56\nTag: interface::graphical, interface::x11, role::program, scope::application,\n uitoolkit::gtk, use::editing, works-with::image,\n works-with::image:raster, x11::application\nSection: graphics\nPriority: optional\nFilename: pool/main/x/xmorph/gtkmorph_20150712-2_amd64.deb\nSize: 126264\nMD5sum: 3bb765a536bc0c07d554633893649a55\nSHA256: 95236fe471082ef5d9d71599fad72d2c3b0a383c3e2e62c1386ad661aee61e3b"
+}

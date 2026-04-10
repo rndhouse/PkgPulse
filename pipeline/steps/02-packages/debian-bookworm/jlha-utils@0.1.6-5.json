@@ -1,0 +1,8 @@
+{
+  "package_id": "jlha-utils@0.1.6-5",
+  "homepage": "http://sourceforge.net/projects/jlhafrontend/",
+  "maintainer": "Ying-Chun Liu (PaulLiu) <paulliu@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c2badc9904a7efd4c8935afbb2d5668a2e10c01b8a590825afe2ab5686967c26",
+  "raw_entry": "Package: jlha-utils\nVersion: 0.1.6-5\nInstalled-Size: 51\nMaintainer: Ying-Chun Liu (PaulLiu) <paulliu@debian.org>\nArchitecture: all\nProvides: lha, lzh-archiver\nDepends: default-jre-headless | java-runtime-headless | java2-runtime-headless, libjlha-java\nConflicts: lha (<< 1.14i-10.4)\nDescription: command-line lzh archiver written in Java\nHomepage: http://sourceforge.net/projects/jlhafrontend/\nDescription-md5: b2e2ad193d4d5d3e6739ff6da7fe0828\nTag: implemented-in::java, interface::commandline, role::program,\n scope::utility, use::compressing, works-with::archive\nSection: utils\nPriority: optional\nFilename: pool/main/j/jlha-utils/jlha-utils_0.1.6-5_all.deb\nSize: 34528\nMD5sum: d91d309577bbfcfe745c3e98723ce322\nSHA256: c2badc9904a7efd4c8935afbb2d5668a2e10c01b8a590825afe2ab5686967c26"
+}

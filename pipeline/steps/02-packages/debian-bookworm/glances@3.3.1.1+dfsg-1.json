@@ -1,0 +1,8 @@
+{
+  "package_id": "glances@3.3.1.1+dfsg-1",
+  "homepage": "https://github.com/nicolargo/glances",
+  "maintainer": "Daniel Echeverri <epsilon@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3e76d0c25fa0ae7ed49ae51db2211221c8143b6f947278f24e2d02b8f09bb3f2",
+  "raw_entry": "Package: glances\nVersion: 3.3.1.1+dfsg-1\nInstalled-Size: 1739\nMaintainer: Daniel Echeverri <epsilon@debian.org>\nArchitecture: all\nDepends: adduser, sysvinit-utils (>= 3.05-4~), python3-pkg-resources, python3-defusedxml, python3-packaging, python3-psutil (>= 2.0.0), python3-ujson | python3 (<< 3.7), python3:any\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: lm-sensors, python3-bottle, python3-docker, python3-influxdb, python3-matplotlib, python3-netifaces, python3-pysnmp4, python3-pystache\nSuggests: glances-doc, python3-pynvml\nDescription: Curses-based monitoring tool\nHomepage: https://github.com/nicolargo/glances\nDescription-md5: b985e0253103aa5027d5b25058344340\nTag: admin::monitoring, implemented-in::python, interface::text-mode,\n protocol::xmlrpc, role::program, uitoolkit::ncurses, use::monitor\nSection: utils\nPriority: optional\nFilename: pool/main/g/glances/glances_3.3.1.1+dfsg-1_all.deb\nSize: 312220\nMD5sum: 760490b4e2fdd4d92b5d283a5f198f5a\nSHA256: 3e76d0c25fa0ae7ed49ae51db2211221c8143b6f947278f24e2d02b8f09bb3f2"
+}

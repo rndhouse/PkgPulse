@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-remove-dir-all-dev@0.7.0-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "261bc2223ce16b6e6e7ed021a2c1ccefd2ab6ea22f315482a0d7f1a5921829f5",
+  "raw_entry": "Package: librust-remove-dir-all-dev\nSource: rust-remove-dir-all\nVersion: 0.7.0-1\nInstalled-Size: 43\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-remove-dir-all+default-dev (= 0.7.0-1), librust-remove-dir-all-0+default-dev (= 0.7.0-1), librust-remove-dir-all-0-dev (= 0.7.0-1), librust-remove-dir-all-0.7+default-dev (= 0.7.0-1), librust-remove-dir-all-0.7-dev (= 0.7.0-1), librust-remove-dir-all-0.7.0+default-dev (= 0.7.0-1), librust-remove-dir-all-0.7.0-dev (= 0.7.0-1)\nDepends: librust-libc-0.2+default-dev, librust-log-0.4+default-dev (>= 0.4.11-~~), librust-num-cpus-1+default-dev (>= 1.13-~~), librust-rayon-1+default-dev (>= 1.4-~~), librust-winapi-0.3+default-dev, librust-winapi-0.3+errhandlingapi-dev, librust-winapi-0.3+fileapi-dev, librust-winapi-0.3+std-dev, librust-winapi-0.3+winbase-dev, librust-winapi-0.3+winerror-dev\nDescription: Safe, reliable implementation of remove_dir_all for Windows - Rust source code\nMulti-Arch: same\nDescription-md5: d72d50d34f8e1116b8d6b74aa60f9bc7\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-remove-dir-all/librust-remove-dir-all-dev_0.7.0-1_amd64.deb\nSize: 10708\nMD5sum: 80578cdb95354085991d71d5bfd7fac4\nSHA256: 261bc2223ce16b6e6e7ed021a2c1ccefd2ab6ea22f315482a0d7f1a5921829f5"
+}

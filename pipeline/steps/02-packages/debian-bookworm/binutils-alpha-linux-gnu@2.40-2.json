@@ -1,0 +1,8 @@
+{
+  "package_id": "binutils-alpha-linux-gnu@2.40-2",
+  "homepage": "https://www.gnu.org/software/binutils/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b634e36cc15638bb55e0f7dd878f90052797ec519397eb6f87742510ee89bcf2",
+  "raw_entry": "Package: binutils-alpha-linux-gnu\nSource: binutils\nVersion: 2.40-2\nInstalled-Size: 4872\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nDepends: binutils-common (= 2.40-2), libbinutils (>= 2.39.50), libc6 (>= 2.34), libjansson4 (>= 2.14), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: binutils-doc (= 2.40-2)\nBreaks: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nDescription: GNU binary utilities, for alpha-linux-gnu target\nMulti-Arch: allowed\nHomepage: https://www.gnu.org/software/binutils/\nDescription-md5: cf6453387519bb9b858412d4d85d0cce\nSection: devel\nPriority: optional\nFilename: pool/main/b/binutils/binutils-alpha-linux-gnu_2.40-2_amd64.deb\nSize: 1274588\nMD5sum: b9266e60e3822c80291864be7c51211f\nSHA256: b634e36cc15638bb55e0f7dd878f90052797ec519397eb6f87742510ee89bcf2"
+}

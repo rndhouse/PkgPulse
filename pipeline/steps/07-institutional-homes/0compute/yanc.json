@@ -1,0 +1,27 @@
+{
+  "requested_repo_slug": "0compute/yanc",
+  "requested_repo_url": "https://github.com/0compute/yanc",
+  "resolved_repo_slug": "0compute/yanc",
+  "resolved_repo_url": "https://github.com/0compute/yanc",
+  "maintenance_status": "archived",
+  "package_count": 1,
+  "package_refs": [
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "python3-nose-yanc@0.3.3-4"
+    }
+  ],
+  "institution_inference": {
+    "institution_slug": "0compute",
+    "owner_source": "resolved_repo_owner",
+    "requested_owner": "0compute",
+    "resolved_owner": "0compute",
+    "owner_redirected": false,
+    "owner_aliases": [],
+    "homepage_domains": [],
+    "security_contact_domains": [],
+    "evidence_sources": [
+      "resolved_repo_owner"
+    ]
+  }
+}

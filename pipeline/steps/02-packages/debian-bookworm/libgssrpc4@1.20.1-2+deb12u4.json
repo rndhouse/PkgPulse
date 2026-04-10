@@ -1,0 +1,8 @@
+{
+  "package_id": "libgssrpc4@1.20.1-2+deb12u4",
+  "homepage": "https://web.mit.edu/kerberos/",
+  "maintainer": "Sam Hartman <hartmans@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1e3e133136425d360cf84ea2db9bec12e0819b57e4f4b7574805558088d8d3b0",
+  "raw_entry": "Package: libgssrpc4\nSource: krb5\nVersion: 1.20.1-2+deb12u4\nInstalled-Size: 201\nMaintainer: Sam Hartman <hartmans@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgssapi-krb5-2 (>= 1.17)\nSuggests: krb5-doc, krb5-user\nDescription: MIT Kerberos runtime libraries - GSS enabled ONCRPC\nMulti-Arch: same\nHomepage: https://web.mit.edu/kerberos/\nDescription-md5: f18b3ce27893cc2b96de6c617dc25d94\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/krb5/libgssrpc4_1.20.1-2+deb12u4_amd64.deb\nSize: 58736\nMD5sum: b58b7ce2d4a6d0975556805d65cf6467\nSHA256: 1e3e133136425d360cf84ea2db9bec12e0819b57e4f4b7574805558088d8d3b0"
+}

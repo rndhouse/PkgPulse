@@ -1,0 +1,8 @@
+{
+  "package_id": "sarg@2.4.0-3",
+  "homepage": "https://sourceforge.net/projects/sarg/",
+  "maintainer": "Fabio Augusto De Muzio Tobich <ftobich@debian.org>",
+  "original_maintainer": null,
+  "sha256": "570eae7f0c2ba0ef3aca5979cce196d2a3a853bbd43bc628e0fc0fd96f27c536",
+  "raw_entry": "Package: sarg\nVersion: 2.4.0-3\nInstalled-Size: 845\nMaintainer: Fabio Augusto De Muzio Tobich <ftobich@debian.org>\nArchitecture: amd64\nReplaces: sqmgrlog\nDepends: libc6 (>= 2.34), libgd3 (>= 2.1.0~alpha~), libldap-2.5-0 (>= 2.5.4), liblzma5 (>= 5.1.1alpha+20120614), zlib1g (>= 1:1.1.4), fonts-dejavu-core | fonts-freefont-ttf\nSuggests: squid, httpd | apache2, squidguard, libapache2-mod-php5\nConflicts: sqmgrlog\nDescription: squid analysis report generator\nHomepage: https://sourceforge.net/projects/sarg/\nDescription-md5: 47783ec159b639b4f49169270643e68d\nTag: admin::monitoring, implemented-in::c, interface::commandline,\n role::program, scope::utility, security::log-analyzer, use::monitor,\n use::viewing, works-with-format::html, works-with::logfile,\n works-with::text\nSection: web\nPriority: optional\nFilename: pool/main/s/sarg/sarg_2.4.0-3_amd64.deb\nSize: 242340\nMD5sum: 3f360bb487fcdfed600f5cec9430c0cf\nSHA256: 570eae7f0c2ba0ef3aca5979cce196d2a3a853bbd43bc628e0fc0fd96f27c536"
+}

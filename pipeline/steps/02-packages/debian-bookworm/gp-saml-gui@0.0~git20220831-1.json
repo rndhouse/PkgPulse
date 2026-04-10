@@ -1,0 +1,8 @@
+{
+  "package_id": "gp-saml-gui@0.0~git20220831-1",
+  "homepage": "https://github.com/dlenski/gp-saml-gui",
+  "maintainer": "Luca Falavigna <dktrkranz@debian.org>",
+  "original_maintainer": null,
+  "sha256": "68ce00122e74212c4b6bb1449ad798a29c8d79fb0a6f362e0be7e3781acc53c6",
+  "raw_entry": "Package: gp-saml-gui\nVersion: 0.0~git20220831-1\nInstalled-Size: 49\nMaintainer: Luca Falavigna <dktrkranz@debian.org>\nArchitecture: all\nDepends: python3:any, python3-gi, gir1.2-gtk-3.0, gir1.2-webkit2-4.0, gir1.2-glib-2.0, python3-requests, openconnect (>= 8.06~), vpnc-scripts (>= 0.1~git20200226~)\nDescription: login to a GlobalProtect VPN that uses SAML authentication\nHomepage: https://github.com/dlenski/gp-saml-gui\nDescription-md5: ee67f5ca3f8e0a80c901d49f9bbbf177\nSection: net\nPriority: optional\nFilename: pool/main/g/gp-saml-gui/gp-saml-gui_0.0~git20220831-1_all.deb\nSize: 14264\nMD5sum: 2ffa99cd5f90616d63c577133dcfac4d\nSHA256: 68ce00122e74212c4b6bb1449ad798a29c8d79fb0a6f362e0be7e3781acc53c6"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "cbindgen-web@0.27.0-1~deb12u1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "70abe4b1aa4a7b5640ef57ee9c0b8336ddba6510ba534eacffa817675add2625",
+  "raw_entry": "Package: cbindgen-web\nSource: rust-cbindgen-web\nVersion: 0.27.0-1~deb12u1\nInstalled-Size: 5498\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: cbindgen\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)\nConflicts: cbindgen\nDescription: Generates C bindings from Rust code\nMulti-Arch: allowed\nBuilt-Using: rustc-web (= 1.85.0+dfsg3-1~deb12u3)\nDescription-md5: bf5e9ab6d22f73ffe6c064b48141f318\nX-Cargo-Built-Using: rustc-web (= 1.85.0+dfsg3-1~deb12u3)\nSection: utils\nPriority: optional\nFilename: pool/main/r/rust-cbindgen-web/cbindgen-web_0.27.0-1~deb12u1_amd64.deb\nSize: 1487004\nMD5sum: 3d94ecaaf4b6c73e07a7da4d56770d0c\nSHA256: 70abe4b1aa4a7b5640ef57ee9c0b8336ddba6510ba534eacffa817675add2625"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-grib@2.1.4-2+b3",
+  "homepage": "https://github.com/jswhit/pygrib",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1236ecc952fc3ebea2f0c5776e3aab20041a91d3f8c429ce32c5993455b224a1",
+  "raw_entry": "Package: python3-grib\nSource: pygrib (2.1.4-2)\nVersion: 2.1.4-2+b3\nInstalled-Size: 599\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nReplaces: python-grib (<< 2.0.0-1), python-grib-doc (<< 2.0.0-2)\nDepends: libc6 (>= 2.4), libeccodes0 (>= 2.27.1), libeccodes-data, python3-numpy (>= 1:1.22.0), python3-numpy-abi9, python3 (<< 3.12), python3 (>= 3.11~), python3-pyproj, python3:any, python3-distutils, libeccodes-dev, libg2c-dev | libgrib2c-dev\nRecommends: python-grib-doc\nBreaks: python-grib (<< 2.0.0-1), python-grib-doc (<< 2.0.0-2)\nDescription: Python 3 module for reading and writing GRIB files\nHomepage: https://github.com/jswhit/pygrib\nDescription-md5: 914b7563eb5a65791173632367a72e64\nSection: python\nPriority: optional\nFilename: pool/main/p/pygrib/python3-grib_2.1.4-2+b3_amd64.deb\nSize: 175288\nMD5sum: 24a38b5feb57d57d52a809dc989a4293\nSHA256: 1236ecc952fc3ebea2f0c5776e3aab20041a91d3f8c429ce32c5993455b224a1"
+}

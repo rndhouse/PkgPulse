@@ -1,0 +1,8 @@
+{
+  "package_id": "debian-edu-router-config@2.12.8~deb12u1",
+  "homepage": "https://wiki.debian.org/DebianEdu/Router",
+  "maintainer": "Debian Edu Developers <debian-edu@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "39a62edbbae37d4060d0730a069507b67ed209aa857b6ad94d36a27f3969e201",
+  "raw_entry": "Package: debian-edu-router-config\nSource: debian-edu-router\nVersion: 2.12.8~deb12u1\nInstalled-Size: 811\nMaintainer: Debian Edu Developers <debian-edu@lists.debian.org>\nArchitecture: all\nDepends: debconf (>= 0.5) | debconf-2.0, ifupdown, iptraf, uif (>= 1.99.0-3~), vlan, iproute2, procps\nRecommends: dnsmasq, ipcalc, ipv6calc\nConflicts: connman, firehol, ifupdown2, netplan.io, network-manager, shorewall, ufw\nDescription: Debian Edu Router Configuration\nMulti-Arch: foreign\nHomepage: https://wiki.debian.org/DebianEdu/Router\nDescription-md5: dd646b90683237ab04fdc2424008aed7\nSection: admin\nPriority: optional\nFilename: pool/main/d/debian-edu-router/debian-edu-router-config_2.12.8~deb12u1_all.deb\nSize: 69640\nMD5sum: 828d77a4a659e7a0eea2fc94b672509a\nSHA256: 39a62edbbae37d4060d0730a069507b67ed209aa857b6ad94d36a27f3969e201"
+}

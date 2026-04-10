@@ -1,0 +1,8 @@
+{
+  "package_id": "toil@5.9.2-2+deb12u1",
+  "homepage": "https://github.com/BD2KGenomics/toil",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "02b49fa44b9b6760ee13fdc63360d62140df801105b1614dfce0306896ac5433",
+  "raw_entry": "Package: toil\nVersion: 5.9.2-2+deb12u1\nInstalled-Size: 3427\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nProvides: cwl-runner\nDepends: python3-dateutil, python3-dill, python3-docker, python3-enlighten, python3-psutil, python3-pubsub, python3-requests, python3-typing-extensions, python3-tz, python3:any, python3-distutils, cwltool (>= 3.1.20221201130942), python3-schema-salad (>= 8.4.20230128170514), python3-boto, python3-boto3\nRecommends: python3-wdlparse, python3-libcloud\nSuggests: podman | docker.io | singularity-container | docker-ce, python3-azure, python3-azure-storage, python3-idna\nDescription: cross-platform workflow engine\nHomepage: https://github.com/BD2KGenomics/toil\nDescription-md5: be04c7b7e5f339860cab15c0630008b8\nSection: net\nPriority: optional\nFilename: pool/main/t/toil/toil_5.9.2-2+deb12u1_all.deb\nSize: 674576\nMD5sum: 84e85a679c0b709aa2797e354ae84d3b\nSHA256: 02b49fa44b9b6760ee13fdc63360d62140df801105b1614dfce0306896ac5433"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "docbook-xsl@1.79.2+dfsg-2",
+  "homepage": "https://github.com/docbook/wiki/wiki/DocBookXslStylesheets",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4e6e02268b2e02ece218880703fab427df40c52887c8b4076b0b76c11ea7b0fe",
+  "raw_entry": "Package: docbook-xsl\nVersion: 1.79.2+dfsg-2\nInstalled-Size: 14870\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nProvides: docbook-xsl-nons\nDepends: xml-core (>= 0.14)\nRecommends: docbook-xml\nSuggests: dbtoepub, docbook-xsl-doc-html | docbook-xsl-doc-pdf | docbook-xsl-doc-text | docbook-xsl-doc, docbook-xsl-saxon, fop, libsaxon-java, libxalan2-java, libxslthl-java, xalan\nDescription: stylesheets for processing DocBook XML to various output formats\nMulti-Arch: foreign\nHomepage: https://github.com/docbook/wiki/wiki/DocBookXslStylesheets\nDescription-md5: 4798e7d834fe4007ed35a5da76675e12\nTag: role::app-data, role::program, use::editing, use::typesetting,\n works-with-format::docbook, works-with::text\nSection: text\nPriority: optional\nFilename: pool/main/d/docbook-xsl/docbook-xsl_1.79.2+dfsg-2_all.deb\nSize: 1236512\nMD5sum: 97e679c4081fe0d2ba3d313f42550ed7\nSHA256: 4e6e02268b2e02ece218880703fab427df40c52887c8b4076b0b76c11ea7b0fe"
+}

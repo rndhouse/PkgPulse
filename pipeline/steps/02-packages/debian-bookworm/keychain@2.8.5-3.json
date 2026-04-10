@@ -1,0 +1,8 @@
+{
+  "package_id": "keychain@2.8.5-3",
+  "homepage": "https://www.funtoo.org/Keychain",
+  "maintainer": "Peter Pentchev <roam@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d50917de6c902d6e582698ec4f27e85e862923e7f8e6770c0ca0823cc16ea003",
+  "raw_entry": "Package: keychain\nVersion: 2.8.5-3\nInstalled-Size: 83\nMaintainer: Peter Pentchev <roam@debian.org>\nArchitecture: all\nDepends: openssh-client | ssh-client\nSuggests: gnupg-agent, ssh-askpass\nDescription: key manager for OpenSSH\nMulti-Arch: foreign\nHomepage: https://www.funtoo.org/Keychain\nDescription-md5: aee669baa71e3017fbfdcaf59344fd72\nTag: implemented-in::shell, interface::daemon, network::server,\n protocol::ssh, role::program, security::cryptography, use::login\nSection: net\nPriority: optional\nFilename: pool/main/k/keychain/keychain_2.8.5-3_all.deb\nSize: 38480\nMD5sum: 7403c466cfdd8b619a9356c5b6ae2068\nSHA256: d50917de6c902d6e582698ec4f27e85e862923e7f8e6770c0ca0823cc16ea003"
+}

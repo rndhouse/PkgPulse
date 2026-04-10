@@ -1,0 +1,8 @@
+{
+  "package_id": "system-tools-backends@2.10.2-3.1",
+  "homepage": "http://system-tools-backends.freedesktop.org/",
+  "maintainer": "Andriy Grytsenko <andrej@rep.kiev.ua>",
+  "original_maintainer": null,
+  "sha256": "fbc05a53f872eb1a1531ee157017e4e5a1a4f00c416fea10115480934f1c28da",
+  "raw_entry": "Package: system-tools-backends\nVersion: 2.10.2-3.1\nInstalled-Size: 802\nMaintainer: Andriy Grytsenko <andrej@rep.kiev.ua>\nArchitecture: amd64\nReplaces: gnome-system-tools (<< 1.1)\nDepends: libc6 (>= 2.4), libdbus-1-3 (>= 1.9.14), libdbus-glib-1-2 (>= 0.78), libglib2.0-0 (>= 2.37.3), libpolkit-gobject-1-0 (>= 0.94), libnet-dbus-perl, dbus (>= 1.1.2)\nConflicts: liboobs-1-3\nBreaks: gnome-system-tools (<< 2.30), liboobs-1-4 (<< 2.30)\nDescription: System Tools to manage computer configuration -- scripts\nHomepage: http://system-tools-backends.freedesktop.org/\nDescription-md5: 147a0f0580f08b843e73f46fcc22a97f\nTag: admin::configuring, admin::user-management, implemented-in::perl,\n interface::daemon, role::program, use::configuring\nSection: admin\nPriority: optional\nFilename: pool/main/s/system-tools-backends/system-tools-backends_2.10.2-3.1_amd64.deb\nSize: 175796\nMD5sum: a6617ffa4fa3453185cd4136054afdf4\nSHA256: fbc05a53f872eb1a1531ee157017e4e5a1a4f00c416fea10115480934f1c28da"
+}

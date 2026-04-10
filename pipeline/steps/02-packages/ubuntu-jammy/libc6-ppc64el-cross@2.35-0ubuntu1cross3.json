@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-ppc64el-cross@2.35-0ubuntu1cross3",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "de55ccdcb80ae76e1fe0ed037f7471c3bd626a1f666607c17aff5169a2cbe43e",
+  "raw_entry": "Package: libc6-ppc64el-cross\nArchitecture: all\nVersion: 2.35-0ubuntu1cross3\nBuilt-Using: binutils (= 2.38-2ubuntu1), linux (= 5.15.0-22.22), gcc-11 (= 11.2.0-16ubuntu1), glibc (= 2.35-0ubuntu1)\nMulti-Arch: foreign\nPriority: extra\nSection: libs\nSource: cross-toolchain-base (59ubuntu3)\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nProvides: libc6-ppc64el-dcv1\nFilename: pool/main/c/cross-toolchain-base/libc6-ppc64el-cross_2.35-0ubuntu1cross3_all.deb\nSize: 1624020\nMD5sum: 214a46ec4eafee79e7644152e9b57c27\nSHA1: 9136c74a0aa98678a2271cb3e061cc74f1c8fc9d\nSHA256: de55ccdcb80ae76e1fe0ed037f7471c3bd626a1f666607c17aff5169a2cbe43e\nSHA512: cf2e37f3385e1075a39e53616242cc484f3d955fa6dd169df6cf909dd6b727d10aee45a8c46f537d5d0a4c1d5ae4c08822203c85cda53cca41a16f2bf07d69c2\nDescription: GNU C Library: Shared libraries (for cross-compiling)\nDescription-md5: b266351f0a5ff19b39a85a1e2ab438d7"
+}

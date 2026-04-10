@@ -1,0 +1,8 @@
+{
+  "package_id": "libsasl2-modules-gssapi-mit@2.1.27+dfsg2-3ubuntu1",
+  "homepage": "https://www.cyrusimap.org/sasl/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Cyrus Team <team+cyrus@tracker.debian.org>",
+  "sha256": "c563b928abb6b7eacb1f624ee65e2de94705a2555f862f5a807502bc72727bee",
+  "raw_entry": "Package: libsasl2-modules-gssapi-mit\nArchitecture: amd64\nVersion: 2.1.27+dfsg2-3ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: cyrus-sasl2\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Cyrus Team <team+cyrus@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 190\nDepends: libsasl2-modules (= 2.1.27+dfsg2-3ubuntu1), libc6 (>= 2.14), libgssapi-krb5-2 (>= 1.17), libssl3 (>= 3.0.0~~alpha1)\nConflicts: libsasl2-modules-gssapi-heimdal\nFilename: pool/main/c/cyrus-sasl2/libsasl2-modules-gssapi-mit_2.1.27+dfsg2-3ubuntu1_amd64.deb\nSize: 43368\nMD5sum: 2c01d4f6bfb0794329c89fb75f063322\nSHA1: 14994c94d78873d9a688e56f89d7b26116f93f77\nSHA256: c563b928abb6b7eacb1f624ee65e2de94705a2555f862f5a807502bc72727bee\nSHA512: 3c99b19106db5a28ce2f343f9e92299dbd223fcecb4ae5c1049b04908e30f65a0b4332a81a963265941d43200d0e0e8521ea9b171c3d7be1017a9a851ae5bb2d\nHomepage: https://www.cyrusimap.org/sasl/\nDescription: Cyrus SASL - pluggable authentication modules (GSSAPI)\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-mate-core, ubuntu-mate-desktop\nDescription-md5: b1eb80e47fbc2a5ec747847f924fba48"
+}

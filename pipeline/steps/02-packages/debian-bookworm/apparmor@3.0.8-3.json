@@ -1,0 +1,8 @@
+{
+  "package_id": "apparmor@3.0.8-3",
+  "homepage": "https://apparmor.net/",
+  "maintainer": "Debian AppArmor Team <pkg-apparmor-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8185d7f9c14618bca0e0230f71b33f87a316182e35f569b4f25e1159904778b2",
+  "raw_entry": "Package: apparmor\nVersion: 3.0.8-3\nInstalled-Size: 2567\nMaintainer: Debian AppArmor Team <pkg-apparmor-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: fcitx-data (<< 1:4.2.9.1-1ubuntu2)\nDepends: debconf, debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.36)\nSuggests: apparmor-profiles-extra, apparmor-utils\nBreaks: apparmor-profiles-extra (<< 1.21), fcitx-data (<< 1:4.2.9.1-1ubuntu2), snapd (<< 2.44.3+20.04~)\nDescription: user-space parser utility for AppArmor\nHomepage: https://apparmor.net/\nDescription-md5: 9fdfbb456943ca7bfea9e5fd580a5b7f\nTag: admin::user-management, implemented-in::ruby, role::program,\n security::privacy\nSection: admin\nPriority: optional\nFilename: pool/main/a/apparmor/apparmor_3.0.8-3_amd64.deb\nSize: 616144\nMD5sum: f65975a0aeccb2b663a5a3179246b9fb\nSHA256: 8185d7f9c14618bca0e0230f71b33f87a316182e35f569b4f25e1159904778b2"
+}

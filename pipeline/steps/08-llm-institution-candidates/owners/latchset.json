@@ -1,0 +1,66 @@
+{
+  "requested_owner": "latchset",
+  "package_count": 31,
+  "canonical_repo_count": 10,
+  "sample_repo_slugs": [
+    "latchset/clevis",
+    "latchset/custodia",
+    "latchset/jose",
+    "latchset/jwcrypto",
+    "latchset/kdcproxy",
+    "latchset/libverto",
+    "latchset/luksmeta",
+    "latchset/mod_auth_mellon",
+    "latchset/nagios-tang",
+    "latchset/tang"
+  ],
+  "sample_package_ids": [
+    "clevis-dracut@19-2",
+    "clevis-initramfs@19-2",
+    "clevis-luks@19-2",
+    "clevis-systemd@19-2",
+    "clevis-tpm2@19-2",
+    "clevis-udisks2@19-2",
+    "clevis@19-2",
+    "custodia@0.6.0-5",
+    "jose@11-2+deb12u1",
+    "libapache2-mod-auth-mellon@0.18.0-1build1",
+    "libapache2-mod-auth-mellon@0.18.1-1",
+    "libjose-dev@11-2+deb12u1",
+    "libjose0@11-2+deb12u1",
+    "libluksmeta-dev@9-4+deb12u1",
+    "libluksmeta0@9-4+deb12u1",
+    "libverto-dev@0.3.1-1",
+    "libverto-dev@0.3.1-1ubuntu3",
+    "libverto-glib1@0.3.1-1",
+    "libverto-glib1@0.3.1-1ubuntu3",
+    "libverto-libev1@0.3.1-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-prompt.txt",
+  "registry_path": "pipeline/institutions.json",
+  "result_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-result.json",
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "likely_institutional_owner": false,
+      "confidence": "medium",
+      "recommended_registry_action": "no_registry_change",
+      "institution_name": "Latchset",
+      "institution_kind": "unknown",
+      "suggested_institution_slug": "",
+      "suggested_primary_github_owner": "latchset",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_institution_slug": "",
+      "rationale": "Latchset has a public site and a persistent umbrella identity for security software, but the evidence is still borderline and does not clearly establish a separate institution entry."
+    }
+  }
+}

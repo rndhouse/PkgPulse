@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-source-6.1@6.1.148-1",
+  "homepage": "https://www.kernel.org/",
+  "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "227419ac6110efd8791509bc4a334453e536eecce4812c40b2015edb5fc08224",
+  "raw_entry": "Package: linux-source-6.1\nSource: linux\nVersion: 6.1.148-1\nInstalled-Size: 135642\nMaintainer: Debian Kernel Team <debian-kernel@lists.debian.org>\nArchitecture: all\nDepends: binutils, xz-utils\nRecommends: build-essential, bc, rsync, kmod, cpio, bison, flex, libelf-dev, libssl-dev, linux-config-6.1\nSuggests: libncurses-dev | ncurses-dev, qtbase5-dev, pkg-config\nDescription: Linux kernel source for version 6.1 with Debian patches\nMulti-Arch: foreign\nHomepage: https://www.kernel.org/\nDescription-md5: d43d23de60e09bde0da59cf504ca703d\nSection: kernel\nPriority: optional\nFilename: pool/main/l/linux/linux-source-6.1_6.1.148-1_all.deb\nSize: 138894724\nMD5sum: 0e4de95c73615c1f8cffd99af23a199e\nSHA256: 227419ac6110efd8791509bc4a334453e536eecce4812c40b2015edb5fc08224"
+}

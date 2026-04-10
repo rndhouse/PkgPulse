@@ -1,0 +1,8 @@
+{
+  "package_id": "xz-utils@5.4.1-1",
+  "homepage": "https://tukaani.org/xz/",
+  "maintainer": "Sebastian Andrzej Siewior <sebastian@breakpoint.cc>",
+  "original_maintainer": null,
+  "sha256": "ca9c0fa95174175ebf60c046eeb3fdfb5059bb135a505532f27681bdb9290dbb",
+  "raw_entry": "Package: xz-utils\nVersion: 5.4.1-1\nInstalled-Size: 1226\nMaintainer: Sebastian Andrzej Siewior <sebastian@breakpoint.cc>\nArchitecture: amd64\nReplaces: lzip (<< 1.8~rc2), manpages-de (<< 4.17.0-2~bpo11+1), manpages-fr (<< 4.17.0-2~bpo11+1), xz-lzma\nProvides: lzma\nDepends: libc6 (>= 2.34), liblzma5 (>= 5.4.0)\nConflicts: lzma (<< 9.22-1), xz-lzma\nBreaks: lzip (<< 1.8~rc2), manpages-de (<< 4.17.0-2~bpo11+1), manpages-fr (<< 4.17.0-2~bpo11+1)\nDescription: XZ-format compression utilities\nMulti-Arch: foreign\nHomepage: https://tukaani.org/xz/\nDescription-md5: ea97a558c8575aebbed2c11cbd20e0f2\nTag: implemented-in::c, interface::commandline, role::program,\n scope::utility, use::checking, use::compressing, use::storing,\n works-with::archive, works-with::file\nSection: utils\nPriority: standard\nFilename: pool/main/x/xz-utils/xz-utils_5.4.1-1_amd64.deb\nSize: 470868\nMD5sum: 6234a06c1b22e60928825d90f7a68169\nSHA256: ca9c0fa95174175ebf60c046eeb3fdfb5059bb135a505532f27681bdb9290dbb"
+}

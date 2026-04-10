@@ -1,0 +1,8 @@
+{
+  "package_id": "charliecloud-builders@0.31-1",
+  "homepage": "https://hpc.github.io/charliecloud/",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "577d5d813d1a0d13046f5558b120af6e6ecc0cc6eb6b4cb8abec643d1c054b5d",
+  "raw_entry": "Package: charliecloud-builders\nSource: charliecloud\nVersion: 0.31-1\nInstalled-Size: 93\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nReplaces: charliecloud (<< 0.16-1)\nDepends: buildah, charliecloud-common, docker.io, python3, python3-lark, python3-requests, squashfs-tools\nRecommends: git\nSuggests: charliecloud-doc, charliecloud-runtime, pigz, pv\nBreaks: charliecloud (<< 0.16-1)\nDescription: user-defined software stacks (UDSS) for HPC centers (builders)\nMulti-Arch: foreign\nHomepage: https://hpc.github.io/charliecloud/\nDescription-md5: b7dc89814676ae204f1fc0bb2df35902\nSection: admin\nPriority: optional\nFilename: pool/main/c/charliecloud/charliecloud-builders_0.31-1_amd64.deb\nSize: 46208\nMD5sum: 9a9a98bdd7b4ec4ee0935229360be13c\nSHA256: 577d5d813d1a0d13046f5558b120af6e6ecc0cc6eb6b4cb8abec643d1c054b5d"
+}

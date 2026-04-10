@@ -1,0 +1,8 @@
+{
+  "package_id": "ocaml-dune@2.9.3-1",
+  "homepage": "https://github.com/ocaml/dune",
+  "maintainer": "Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fe59f5b646b3cd386d0aa5011d2ebe63ff1d5df7724b2ec16ebbd95bded32de1",
+  "raw_entry": "Package: ocaml-dune\nVersion: 2.9.3-1\nInstalled-Size: 8719\nMaintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>\nArchitecture: amd64\nReplaces: dune (<< 1.6.2-3), jbuilder (<< 1.0~beta20-1), whitedune (<< 0.30.10-2.2)\nProvides: jbuilder\nDepends: libc6 (>= 2.35)\nBreaks: dune (<< 1.6.2-3), jbuilder (<< 1.0~beta20-1), libsedlex-ocaml-dev (<< 2.1-4), whitedune (<< 0.30.10-2.2)\nDescription: composable build system for OCaml projects\nHomepage: https://github.com/ocaml/dune\nDescription-md5: 64e99a37284441f470dcebd25a8f5953\nTag: uitoolkit::ncurses\nSection: ocaml\nPriority: optional\nFilename: pool/main/o/ocaml-dune/ocaml-dune_2.9.3-1_amd64.deb\nSize: 2239384\nMD5sum: ea25b8c32edc1e4f1bba07619cd0e00e\nSHA256: fe59f5b646b3cd386d0aa5011d2ebe63ff1d5df7724b2ec16ebbd95bded32de1"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libcurl4-openssl-dev@7.88.1-10+deb12u14",
+  "homepage": "https://curl.se/",
+  "maintainer": "Alessandro Ghedini <ghedo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "57f8c309f98a7e25e10eb9b003398df1af9194bd9500c9dba8c82c6e630b5429",
+  "raw_entry": "Package: libcurl4-openssl-dev\nSource: curl\nVersion: 7.88.1-10+deb12u14\nInstalled-Size: 1778\nMaintainer: Alessandro Ghedini <ghedo@debian.org>\nArchitecture: amd64\nProvides: libcurl-dev, libcurl-ssl-dev, libcurl3-dev, libcurl3-openssl-dev, libcurl4-dev\nDepends: libcurl4 (= 7.88.1-10+deb12u14)\nSuggests: libcurl4-doc, libidn-dev, libkrb5-dev, libldap2-dev, librtmp-dev, libssh2-1-dev, libssl-dev, pkg-config, zlib1g-dev\nConflicts: libcurl4-gnutls-dev, libcurl4-nss-dev, libssl1.0-dev\nDescription: development files and documentation for libcurl (OpenSSL flavour)\nMulti-Arch: same\nHomepage: https://curl.se/\nDescription-md5: 133120dd689c1a9785ccd7cd427dd344\nTag: devel::lang:c, devel::library, implemented-in::c, protocol::ftp,\n protocol::http, protocol::ssl, role::devel-lib, role::program\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/curl/libcurl4-openssl-dev_7.88.1-10+deb12u14_amd64.deb\nSize: 492376\nMD5sum: c34ea4e9bb4de31f468181d9a2b59203\nSHA256: 57f8c309f98a7e25e10eb9b003398df1af9194bd9500c9dba8c82c6e630b5429"
+}

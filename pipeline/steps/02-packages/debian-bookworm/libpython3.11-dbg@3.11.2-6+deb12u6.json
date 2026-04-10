@@ -1,0 +1,8 @@
+{
+  "package_id": "libpython3.11-dbg@3.11.2-6+deb12u6",
+  "homepage": null,
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4150587d270c71972f68f270cd488de4f8e5c16e5fdfb042785fbcae7552ffc1",
+  "raw_entry": "Package: libpython3.11-dbg\nSource: python3.11\nVersion: 3.11.2-6+deb12u6\nInstalled-Size: 80183\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: python3-gdbm-dbg (<< 3.9.9-1~)\nDepends: libpython3.11-stdlib (= 3.11.2-6+deb12u6), libbz2-1.0, libc6 (>= 2.35), libcrypt1 (>= 1:4.1.0), libdb5.3, libexpat1 (>= 2.1~beta3), libffi8 (>= 3.4), liblzma5 (>= 5.1.1alpha+20120614), libncursesw6 (>= 6.1), libnsl2 (>= 1.0), libreadline8 (>= 7.0~beta), libsqlite3-0 (>= 3.36.0), libssl3 (>= 3.0.0), libtinfo6 (>= 6), libtirpc3 (>= 1.0.2), libuuid1 (>= 2.20.1), zlib1g (>= 1:1.2.0)\nBreaks: python3-gdbm-dbg (<< 3.9.9-1~)\nDescription: Debug Build of the Python Interpreter (version 3.11)\nMulti-Arch: same\nDescription-md5: 9aa4bdb4afaf28c6590cc14761161d0a\nTag: role::debug-symbols\nSection: debug\nPriority: optional\nFilename: pool/main/p/python3.11/libpython3.11-dbg_3.11.2-6+deb12u6_amd64.deb\nSize: 16779164\nMD5sum: de54ad24aee1ab4b1fa897b7129a3ddf\nSHA256: 4150587d270c71972f68f270cd488de4f8e5c16e5fdfb042785fbcae7552ffc1"
+}

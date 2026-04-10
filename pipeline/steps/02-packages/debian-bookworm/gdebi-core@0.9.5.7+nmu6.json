@@ -1,0 +1,8 @@
+{
+  "package_id": "gdebi-core@0.9.5.7+nmu6",
+  "homepage": null,
+  "maintainer": "gdebi developers <gdebi@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a4ba7a8af444a2b34c8f5077cf8d65dcc35e90f897d9aab495259f93c3b3512f",
+  "raw_entry": "Package: gdebi-core\nSource: gdebi\nVersion: 0.9.5.7+nmu6\nInstalled-Size: 855\nMaintainer: gdebi developers <gdebi@packages.debian.org>\nArchitecture: all\nDepends: python3:any (>= 3.3~), python3-apt, python3-debian, file\nSuggests: xz-utils | xz-lzma\nDescription: simple tool to install deb files\nDescription-md5: be54e484aff287af04dab9e4a2dae2d9\nTag: admin::package-management, implemented-in::python,\n interface::commandline, role::program, works-with::software:package\nSection: admin\nPriority: optional\nFilename: pool/main/g/gdebi/gdebi-core_0.9.5.7+nmu6_all.deb\nSize: 130012\nMD5sum: 35eaa104d7254533acb45563d3f35b46\nSHA256: a4ba7a8af444a2b34c8f5077cf8d65dcc35e90f897d9aab495259f93c3b3512f"
+}

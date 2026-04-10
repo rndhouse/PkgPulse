@@ -1,0 +1,8 @@
+{
+  "package_id": "pronsole@2.0.0~rc8-2",
+  "homepage": "https://www.pronterface.com",
+  "maintainer": "Debian 3-D Printing Packages <3dprinter-general@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a5e07f0748a869274c1c5bb7be471257095014c760c931041940cf60f36f2dd1",
+  "raw_entry": "Package: pronsole\nSource: printrun\nVersion: 2.0.0~rc8-2\nInstalled-Size: 33\nMaintainer: Debian 3-D Printing Packages <3dprinter-general@lists.alioth.debian.org>\nArchitecture: all\nReplaces: printrun (<< 2)\nDepends: printcore (>= 2.0.0~rc8-2), printrun-common (= 2.0.0~rc8-2), python3-appdirs, python3:any\nRecommends: slic3r\nBreaks: printrun (<< 2)\nDescription: Command-line 3D printer host\nHomepage: https://www.pronterface.com\nDescription-md5: c17ba2c4f94965754f156dc3b3bb0a56\nSection: misc\nPriority: optional\nFilename: pool/main/p/printrun/pronsole_2.0.0~rc8-2_all.deb\nSize: 11684\nMD5sum: 487ae1921726d81a8d8ac22963c60067\nSHA256: a5e07f0748a869274c1c5bb7be471257095014c760c931041940cf60f36f2dd1"
+}

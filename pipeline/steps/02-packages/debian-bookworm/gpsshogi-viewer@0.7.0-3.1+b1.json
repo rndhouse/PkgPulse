@@ -1,0 +1,8 @@
+{
+  "package_id": "gpsshogi-viewer@0.7.0-3.1+b1",
+  "homepage": "http://gps.tanaka.ecc.u-tokyo.ac.jp/gpsshogi/pukiwiki.php",
+  "maintainer": "Yann Dirson <dirson@debian.org>",
+  "original_maintainer": null,
+  "sha256": "53002d9a508f3148cc98eac7ff3ba4e30cf0c12063191bb74a506f97407bcea3",
+  "raw_entry": "Package: gpsshogi-viewer\nSource: gpsshogi (0.7.0-3.1)\nVersion: 0.7.0-3.1+b1\nInstalled-Size: 801\nMaintainer: Yann Dirson <dirson@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libosl1v5 (>= 0.8.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.8.0) | libqt5gui5-gles (>= 5.8.0), libqt5network5 (>= 5.0.2), libqt5widgets5 (>= 5.14.1), libstdc++6 (>= 11), gpsshogi-data (= 0.7.0-3.1)\nDescription: Shogi studying GUI based on OpenShogiLib\nHomepage: http://gps.tanaka.ecc.u-tokyo.ac.jp/gpsshogi/pukiwiki.php\nDescription-md5: 027a42620f55acdf27e7e916511ab0ae\nTag: uitoolkit::qt\nSection: games\nPriority: optional\nFilename: pool/main/g/gpsshogi/gpsshogi-viewer_0.7.0-3.1+b1_amd64.deb\nSize: 231072\nMD5sum: f7759ed2528554fd9573ad6cf6901349\nSHA256: 53002d9a508f3148cc98eac7ff3ba4e30cf0c12063191bb74a506f97407bcea3"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "corosync-qnetd@3.0.3-1",
+  "homepage": "https://github.com/corosync/corosync-qdevice",
+  "maintainer": "Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bd30b531cf9288f44e76258f328c1fbc371cb41338536f5bc69b61de2a86d5e2",
+  "raw_entry": "Package: corosync-qnetd\nSource: corosync-qdevice\nVersion: 3.0.3-1\nInstalled-Size: 206\nMaintainer: Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: adduser, libnss3-tools, procps, libc6 (>= 2.34), libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.13.4-2~), libsystemd0\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: cluster engine quorum device network daemon\nHomepage: https://github.com/corosync/corosync-qdevice\nDescription-md5: bff85f5a0e5ea885658c965bdf6463f8\nSection: admin\nPriority: optional\nFilename: pool/main/c/corosync-qdevice/corosync-qnetd_3.0.3-1_amd64.deb\nSize: 69872\nMD5sum: 1d5bdbba7a6c86c6ac651deaef558ac0\nSHA256: bd30b531cf9288f44e76258f328c1fbc371cb41338536f5bc69b61de2a86d5e2"
+}

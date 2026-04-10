@@ -1,0 +1,8 @@
+{
+  "package_id": "libzip-ocaml@1.11-1+b1",
+  "homepage": "https://github.com/xavierleroy/camlzip/",
+  "maintainer": "Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "77e8ae9b7d22c4b36014f40d68fa52421a8dc0a8dda998acc68aa34aaf81448b",
+  "raw_entry": "Package: libzip-ocaml\nSource: camlzip (1.11-1)\nVersion: 1.11-1+b1\nInstalled-Size: 286\nMaintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>\nArchitecture: amd64\nReplaces: libzip-ocaml-dev (<< 1.04-4)\nProvides: libzip-ocaml-kj2q1\nDepends: ocaml-base-4.13.1, libc6 (>= 2.4), zlib1g (>= 1:1.1.4)\nBreaks: libzip-ocaml-dev (<< 1.04-4)\nDescription: OCaml compression libraries (runtime libraries)\nHomepage: https://github.com/xavierleroy/camlzip/\nDescription-md5: 93bbca4cf779b63adcc43e93ccab9e39\nTag: implemented-in::ocaml, role::program, role::shared-lib,\n use::compressing, works-with-format::zip, works-with::archive,\n works-with::file\nSection: ocaml\nPriority: optional\nFilename: pool/main/c/camlzip/libzip-ocaml_1.11-1+b1_amd64.deb\nSize: 86596\nMD5sum: 74dcd2a5c6a78b4e4271315457013f43\nSHA256: 77e8ae9b7d22c4b36014f40d68fa52421a8dc0a8dda998acc68aa34aaf81448b"
+}

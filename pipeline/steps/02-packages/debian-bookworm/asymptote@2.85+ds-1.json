@@ -1,0 +1,8 @@
+{
+  "package_id": "asymptote@2.85+ds-1",
+  "homepage": "https://asymptote.sourceforge.net/",
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "061bbe87206fdffbf93cbe84d750dbbc257af7f53c6e003201fa6b49aee341c1",
+  "raw_entry": "Package: asymptote\nVersion: 2.85+ds-1\nInstalled-Size: 8178\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: amd64\nDepends: tex-common (>= 6.13), python3:any, libboost-filesystem1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.35), libcurl3-gnutls (>= 7.16.2), libfftw3-double3 (>= 3.3.10), libgc1 (>= 1:7.2d), libgcc-s1 (>= 4.0), libgl1, libglew2.2 (>= 2.2.0-4+b1), libglut3.12 (>= 3.4.0), libglx0, libgsl27 (>= 2.7.1), libreadline8 (>= 6.0), libsigsegv2 (>= 2.9), libstdc++6 (>= 12), libtinfo6 (>= 6), libtirpc3 (>= 1.0.2), zlib1g (>= 1:1.2.0), ghostscript, imagemagick, texlive-binaries, texlive-latex-base, texlive-pstricks, texlive-plain-generic, xdg-utils\nRecommends: asymptote-doc\nSuggests: asymptote-x11\nDescription: script-based vector graphics language inspired by MetaPost\nHomepage: https://asymptote.sourceforge.net/\nDescription-md5: c1b6aa3ffb76bbaec115cd7c61f16b76\nTag: interface::graphical, interface::text-mode, interface::x11,\n role::program, uitoolkit::ncurses, uitoolkit::tk, use::typesetting,\n works-with-format::tex, works-with::image, works-with::image:vector,\n works-with::text, x11::application\nSection: tex\nPriority: optional\nFilename: pool/main/a/asymptote/asymptote_2.85+ds-1_amd64.deb\nSize: 2515160\nMD5sum: 180df4a1970a6567be3e68509ce38ca5\nSHA256: 061bbe87206fdffbf93cbe84d750dbbc257af7f53c6e003201fa6b49aee341c1"
+}

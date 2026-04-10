@@ -1,0 +1,8 @@
+{
+  "package_id": "sshfs@3.7.3-1.1",
+  "homepage": "https://github.com/libfuse/sshfs",
+  "maintainer": "Bartosz Fenski <fenio@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7b74cc250efd2826491154e44e58338e68490c14994fcc0cdf621f7585a2f470",
+  "raw_entry": "Package: sshfs\nSource: sshfs-fuse\nVersion: 3.7.3-1.1\nInstalled-Size: 122\nMaintainer: Bartosz Fenski <fenio@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libfuse3-3 (>= 3.2.3), libglib2.0-0 (>= 2.24.0), fuse3, openssh-client\nBreaks: fuse (<< 3)\nDescription: filesystem client based on SSH File Transfer Protocol\nHomepage: https://github.com/libfuse/sshfs\nDescription-md5: 53290533db24b88f6a76ffb069dba11c\nTag: admin::filesystem, implemented-in::c, interface::shell, network::client,\n protocol::ssh, role::program, security::cryptography\nSection: utils\nPriority: optional\nFilename: pool/main/s/sshfs-fuse/sshfs_3.7.3-1.1_amd64.deb\nSize: 45648\nMD5sum: 2f7b95ffb543242ca688a14dea552bbd\nSHA256: 7b74cc250efd2826491154e44e58338e68490c14994fcc0cdf621f7585a2f470"
+}

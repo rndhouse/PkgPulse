@@ -1,0 +1,8 @@
+{
+  "package_id": "libunity9@7.1.4+19.04.20190319-6+b1",
+  "homepage": "https://launchpad.net/libunity",
+  "maintainer": "Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "debb0fa7b9a09905496d6584a6cbc3a36296355bbad52c7733449559f502ad7b",
+  "raw_entry": "Package: libunity9\nSource: libunity (7.1.4+19.04.20190319-6)\nVersion: 7.1.4+19.04.20190319-6+b1\nInstalled-Size: 854\nMaintainer: Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libdbusmenu-glib4 (>= 0.4.90), libdee-1.0-4 (>= 1.2.7+15.04.20150304), libglib2.0-0 (>= 2.43.92), libunity-protocol-private0 (= 7.1.4+19.04.20190319-6+b1), dconf-gsettings-backend | gsettings-backend, libunity-scopes-json-def-desktop (>= 7.1.4+19.04.20190319-6) | unity-scopes-json-def\nSuggests: unity-common (>= 7.1.2)\nBreaks: unity-common (<< 7.1.2)\nDescription: binding to get places into the launcher - shared library\nMulti-Arch: same\nHomepage: https://launchpad.net/libunity\nDescription-md5: 0bdcbe46903d5a11a88d8cfa7be5f803\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libu/libunity/libunity9_7.1.4+19.04.20190319-6+b1_amd64.deb\nSize: 234888\nMD5sum: 796cf8813b97f1f1226ed0f503b70a97\nSHA256: debb0fa7b9a09905496d6584a6cbc3a36296355bbad52c7733449559f502ad7b"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "guestfish@1:1.48.6-2",
+  "homepage": "http://libguestfs.org",
+  "maintainer": "Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7bc93f33bb2b04cbce30429bd163e6cf7afca03ace3492274454c46254e8a77c",
+  "raw_entry": "Package: guestfish\nSource: libguestfs\nVersion: 1:1.48.6-2\nInstalled-Size: 1558\nMaintainer: Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libguestfs-tools (<< 1:1.46)\nDepends: libguestfs0 (= 1:1.48.6-2), libc6 (>= 2.34), libconfig9, libreadline8 (>= 6.0), libtinfo6 (>= 6), libtirpc3 (>= 1.0.2), libxml2 (>= 2.7.4)\nBreaks: libguestfs-tools (<< 1:1.46)\nDescription: guest filesystem shell\nHomepage: http://libguestfs.org\nDescription-md5: fe3347006f63bfea9da9eb4d41b7fda0\nSection: admin\nPriority: optional\nFilename: pool/main/libg/libguestfs/guestfish_1.48.6-2_amd64.deb\nSize: 617844\nMD5sum: 2d87a1b5a519bdbd8fe9c409f7764831\nSHA256: 7bc93f33bb2b04cbce30429bd163e6cf7afca03ace3492274454c46254e8a77c"
+}

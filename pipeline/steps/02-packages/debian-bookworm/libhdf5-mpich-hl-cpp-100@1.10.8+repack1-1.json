@@ -1,0 +1,8 @@
+{
+  "package_id": "libhdf5-mpich-hl-cpp-100@1.10.8+repack1-1",
+  "homepage": "http://hdfgroup.org/HDF5/",
+  "maintainer": "Gilles Filippini <pini@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9d025ba599da935fa238b1ad08e456fb365566e704af90d54dde6e76c703072a",
+  "raw_entry": "Package: libhdf5-mpich-hl-cpp-100\nSource: hdf5\nVersion: 1.10.8+repack1-1\nInstalled-Size: 67\nMaintainer: Gilles Filippini <pini@debian.org>\nArchitecture: amd64\nReplaces: libhdf5-cpp-100, libhdf5-cpp-101, libhdf5-cpp-102, libhdf5-cpp-103 (<< 1.10.5)\nDepends: libc6 (>= 2.4), libgcc-s1 (>= 3.0), libhdf5-mpich-hl-100 (>= 1.10.0), libstdc++6 (>= 5)\nConflicts: libhdf5-cpp-100, libhdf5-cpp-101, libhdf5-cpp-102, libhdf5-cpp-103 (<< 1.10.5)\nDescription: HDF5 High Level C++ runtime files - MPICH2 version - unsupported\nMulti-Arch: same\nHomepage: http://hdfgroup.org/HDF5/\nDescription-md5: 6fd2ea9b5a1de5f2dab545703dded2bd\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/h/hdf5/libhdf5-mpich-hl-cpp-100_1.10.8+repack1-1_amd64.deb\nSize: 25524\nMD5sum: 7ec04405d25019513c4133f7c3386d63\nSHA256: 9d025ba599da935fa238b1ad08e456fb365566e704af90d54dde6e76c703072a"
+}

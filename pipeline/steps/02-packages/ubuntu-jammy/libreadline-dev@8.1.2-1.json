@@ -1,0 +1,8 @@
+{
+  "package_id": "libreadline-dev@8.1.2-1",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Matthias Klose <doko@debian.org>",
+  "sha256": "c30b3af432e58094d33fdd852c13f3c96460b8d778dd1f8f155aa9fca5758b86",
+  "raw_entry": "Package: libreadline-dev\nArchitecture: amd64\nVersion: 8.1.2-1\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: readline\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Matthias Klose <doko@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 784\nProvides: libreadline6-dev\nDepends: libreadline8 (= 8.1.2-1), libncurses-dev, dpkg (>= 1.15.4) | install-info\nSuggests: readline-doc\nConflicts: libreadline-gplv2-dev, libreadline5-dev, libreadline6-dev\nFilename: pool/main/r/readline/libreadline-dev_8.1.2-1_amd64.deb\nSize: 166034\nMD5sum: d5025b4f9e24bad0e348539f5dd40155\nSHA1: fd70b1fb46f98316a77ad5bfa28354581d86cd75\nSHA256: c30b3af432e58094d33fdd852c13f3c96460b8d778dd1f8f155aa9fca5758b86\nSHA512: e2699a04eaf742b40754e94a3e93eb58059cf3a96cee52e52f15d04559ce87516599ab43106b87976179f9107dba601e074b5ca73ead58256f9353dfd10dc936\nDescription: GNU readline and history libraries, development files\nDescription-md5: 3793ef1d4c2c0318abafe0980aadcd30"
+}

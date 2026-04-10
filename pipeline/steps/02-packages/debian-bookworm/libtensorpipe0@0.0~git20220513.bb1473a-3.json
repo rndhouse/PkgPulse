@@ -1,0 +1,8 @@
+{
+  "package_id": "libtensorpipe0@0.0~git20220513.bb1473a-3",
+  "homepage": "https://github.com/pytorch/tensorpipe",
+  "maintainer": "Debian Deep Learning Team <debian-ai@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cb9a4983a874762d159d73853df0b6603533c4b17448b5bc49f4bf6309d58d93",
+  "raw_entry": "Package: libtensorpipe0\nSource: tensorpipe\nVersion: 0.0~git20220513.bb1473a-3\nInstalled-Size: 2438\nMaintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 12), libuv1 (>= 1.18.0)\nDescription: tensor-aware point-to-point communication primitive for machine learning\nHomepage: https://github.com/pytorch/tensorpipe\nDescription-md5: b49a93726d4da68e6161824dc04f12b3\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/t/tensorpipe/libtensorpipe0_0.0~git20220513.bb1473a-3_amd64.deb\nSize: 537252\nMD5sum: 152cb06a51e7a7556ae0f62be0b7b212\nSHA256: cb9a4983a874762d159d73853df0b6603533c4b17448b5bc49f4bf6309d58d93"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "psi@1.5+dfsg1-1+b1",
+  "homepage": "https://psi-im.org/",
+  "maintainer": "Debian XMPP Maintainers <pkg-xmpp-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3dd6a3727b30420af240a875a295683213bf423b9fb9ec30dfcfc3fd95fc098a",
+  "raw_entry": "Package: psi\nSource: psi (1.5+dfsg1-1)\nVersion: 1.5+dfsg1-1+b1\nInstalled-Size: 10477\nMaintainer: Debian XMPP Maintainers <pkg-xmpp-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libqca-qt5-2-plugins, libqt5sql5-sqlite, libsasl2-modules, libc6 (>= 2.14), libgcc-s1 (>= 3.0), libhunspell-1.7-0, libidn12 (>= 1.13), libminizip1 (>= 1.1), libqca-qt5-2 (>= 2.0.2), libqt5concurrent5 (>= 5.6.0~rc), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.14.1), libqt5gui5 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5network5 (>= 5.0.2), libqt5svg5 (>= 5.6.0~beta), libqt5widgets5 (>= 5.15.1), libqt5x11extras5 (>= 5.6.0), libqt5xml5 (>= 5.1.0), libstdc++6 (>= 5.2), libx11-6, libxcb1, zlib1g (>= 1:1.1.4)\nRecommends: psi-l10n | psi-translations, sox\nSuggests: xdg-utils\nDescription: Qt-based XMPP client\nHomepage: https://psi-im.org/\nDescription-md5: ba1f8b215b597834bc79eb6d9f372ecb\nTag: implemented-in::c++, interface::graphical, interface::x11,\n network::client, protocol::jabber, protocol::ssl, role::program,\n uitoolkit::qt, use::chatting, x11::application\nSection: net\nPriority: optional\nFilename: pool/main/p/psi/psi_1.5+dfsg1-1+b1_amd64.deb\nSize: 3293864\nMD5sum: 988e4ca4abbc9665c9852ff325a3544e\nSHA256: 3dd6a3727b30420af240a875a295683213bf423b9fb9ec30dfcfc3fd95fc098a"
+}

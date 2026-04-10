@@ -1,0 +1,8 @@
+{
+  "package_id": "kea-ctrl-agent@2.2.0-6",
+  "homepage": "http://kea.isc.org/",
+  "maintainer": "Kea <isc-kea@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d98dbb62cb716e13c754f3aabfee1ca8ee7715193424e186c46da08a3fa2a570",
+  "raw_entry": "Package: kea-ctrl-agent\nSource: isc-kea\nVersion: 2.2.0-6\nInstalled-Size: 680\nMaintainer: Kea <isc-kea@packages.debian.org>\nArchitecture: amd64\nDepends: kea-common (= 2.2.0-6), python3-kea-connector, python3:any, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libssl3 (>= 3.0.0), libstdc++6 (>= 11)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: kea-doc\nDescription: REST API service for Kea DHCP server\nHomepage: http://kea.isc.org/\nDescription-md5: db4bd1bd86aae7a2b696add4d20af49d\nSection: net\nPriority: optional\nFilename: pool/main/i/isc-kea/kea-ctrl-agent_2.2.0-6_amd64.deb\nSize: 341480\nMD5sum: ec2552e03cb7ff3c974356b27eb45426\nSHA256: d98dbb62cb716e13c754f3aabfee1ca8ee7715193424e186c46da08a3fa2a570"
+}

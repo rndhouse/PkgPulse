@@ -1,0 +1,8 @@
+{
+  "package_id": "muffin@5.6.4-1",
+  "homepage": "http://cinnamon.linuxmint.com/",
+  "maintainer": "Debian Cinnamon Team <debian-cinnamon@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bf98596419cbecd2b5409cd5e974b430b39885c3bb8883038c40b6fb1c9ef1d2",
+  "raw_entry": "Package: muffin\nVersion: 5.6.4-1\nInstalled-Size: 278\nMaintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>\nArchitecture: amd64\nReplaces: muffin-doc\nProvides: x-window-manager\nDepends: adwaita-icon-theme, muffin-common (>= 5.6.4-1), zenity, libc6 (>= 2.34), libgles2, libglib2.0-0 (>= 2.61.1), libmuffin0 (>= 5.4.1), libx11-6, libxcomposite1 (>= 1:0.4.5)\nRecommends: cinnamon-session (>= 5.4~) | x-session-manager\nSuggests: cinnamon-control-center (>= 5.4~), xdg-user-dirs\nBreaks: cinnamon (<< 5.6~), cinnamon-core (<< 5.4~)\nDescription: window and compositing manager\nHomepage: http://cinnamon.linuxmint.com/\nDescription-md5: c2578888eaa4782e6998bf561b152036\nTag: uitoolkit::gtk\nSection: x11\nPriority: optional\nFilename: pool/main/m/muffin/muffin_5.6.4-1_amd64.deb\nSize: 122424\nMD5sum: 422c4d494fe8f641ee889cd64d8cde67\nSHA256: bf98596419cbecd2b5409cd5e974b430b39885c3bb8883038c40b6fb1c9ef1d2"
+}

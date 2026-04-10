@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-enetc23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/guides/nics/enetc.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e8cede89e729f1db1006927b47a390f454047f94436fc4d94eae54953df0941f",
+  "raw_entry": "Package: librte-net-enetc23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 64\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-bus-vdev23 (>= 22.11~rc2), librte-common-dpaax23 (>= 20.08), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 22.11), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11), librte-pci23 (>= 22.11~rc2), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-enetc runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/guides/nics/enetc.html\nDescription-md5: c46f100079b8a14e953a9bb23e7238ea\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-enetc23_22.11.11-0+deb12u1_amd64.deb\nSize: 20808\nMD5sum: f6f232fd253b79c4e46451eb3793559e\nSHA256: e8cede89e729f1db1006927b47a390f454047f94436fc4d94eae54953df0941f"
+}

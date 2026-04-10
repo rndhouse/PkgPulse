@@ -1,0 +1,8 @@
+{
+  "package_id": "debsig-verify@0.28+b3",
+  "homepage": null,
+  "maintainer": "Dpkg Developers <debian-dpkg@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "578981f236f54aef612218a73ce0e5bac1efac42d9238a2d4115d7b223bc1196",
+  "raw_entry": "Package: debsig-verify\nSource: debsig-verify (0.28)\nVersion: 0.28+b3\nInstalled-Size: 100\nMaintainer: Dpkg Developers <debian-dpkg@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libexpat1 (>= 2.0.1), libmd0 (>= 0.0.0), gpg | gnupg\nSuggests: debian-keyring, debsigs\nEnhances: dpkg\nDescription: Debian package signature verification tool\nBuilt-Using: dpkg (= 1.21.22)\nDescription-md5: 17721b51f633c58de657ee56060e3c57\nTag: devel::packaging, implemented-in::c, role::program, security::integrity,\n suite::debian\nSection: admin\nPriority: optional\nFilename: pool/main/d/debsig-verify/debsig-verify_0.28+b3_amd64.deb\nSize: 37124\nMD5sum: d1df0ef2845240c4e3a9277d58f22b38\nSHA256: 578981f236f54aef612218a73ce0e5bac1efac42d9238a2d4115d7b223bc1196"
+}

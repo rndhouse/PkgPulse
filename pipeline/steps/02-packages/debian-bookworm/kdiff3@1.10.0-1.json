@@ -1,0 +1,8 @@
+{
+  "package_id": "kdiff3@1.10.0-1",
+  "homepage": "https://kde.org/applications/development/kdiff3",
+  "maintainer": "Debian KDE Extras Team <pkg-kde-extras@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "527dd16042eb507dca2499ddfbce7907867a6505ac76f82edebeded061e8222d",
+  "raw_entry": "Package: kdiff3\nVersion: 1.10.0-1\nInstalled-Size: 6161\nMaintainer: Debian KDE Extras Team <pkg-kde-extras@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: kdiff3-qt (<< 1.0)\nDepends: kio, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf5configcore5 (>= 5.50.0~), libkf5configwidgets5 (>= 5.23.0), libkf5coreaddons5 (>= 5.50.0~), libkf5crash5 (>= 5.50.0~), libkf5i18n5 (>= 5.50.0~), libkf5kiocore5 (>= 5.69.0), libkf5kiowidgets5 (>= 5.69.0), libkf5parts5 (>= 5.50.0~), libkf5widgetsaddons5 (>= 5.50.0~), libkf5xmlgui5 (>= 4.98.0), libqt5core5a (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~), libqt5printsupport5 (>= 5.15.2~), libqt5widgets5 (>= 5.15.2~), libstdc++6 (>= 11)\nRecommends: kdiff3-doc\nBreaks: kdiff3-qt (<< 1.0)\nDescription: compares and merges 2 or 3 files or directories\nHomepage: https://kde.org/applications/development/kdiff3\nDescription-md5: 0354c91a49f8aa55cacf41eda53c73a1\nTag: implemented-in::c++, interface::commandline, interface::graphical,\n interface::x11, role::program, scope::utility, suite::kde,\n uitoolkit::qt, use::comparing, works-with::software:source,\n works-with::text, x11::application\nSection: kde\nPriority: optional\nFilename: pool/main/k/kdiff3/kdiff3_1.10.0-1_amd64.deb\nSize: 1079296\nMD5sum: 740a56c8ce084e6cf89e2551b8620686\nSHA256: 527dd16042eb507dca2499ddfbce7907867a6505ac76f82edebeded061e8222d"
+}

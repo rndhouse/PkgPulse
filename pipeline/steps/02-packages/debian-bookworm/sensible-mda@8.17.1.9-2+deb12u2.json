@@ -1,0 +1,8 @@
+{
+  "package_id": "sensible-mda@8.17.1.9-2+deb12u2",
+  "homepage": "http://www.sendmail.org",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d092f533cda733bc158f6aea72f243fc8bfa62ab34457991c39d4ec8664e28b8",
+  "raw_entry": "Package: sensible-mda\nSource: sendmail\nVersion: 8.17.1.9-2+deb12u2\nInstalled-Size: 245\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: sendmail-bin | mail-transport-agent, procmail | maildrop | deliver, libc6 (>= 2.34)\nDescription: Mail Delivery Agent wrapper\nHomepage: http://www.sendmail.org\nDescription-md5: bea515eec8582f9eac6796d823698ba5\nTag: interface::commandline, mail::delivery-agent, role::metapackage,\n role::program, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/s/sendmail/sensible-mda_8.17.1.9-2+deb12u2_amd64.deb\nSize: 219688\nMD5sum: 3223be98b14466510f9965bc632b5092\nSHA256: d092f533cda733bc158f6aea72f243fc8bfa62ab34457991c39d4ec8664e28b8"
+}

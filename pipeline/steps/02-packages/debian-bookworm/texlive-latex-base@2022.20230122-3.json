@@ -1,0 +1,8 @@
+{
+  "package_id": "texlive-latex-base@2022.20230122-3",
+  "homepage": "http://www.tug.org/texlive/",
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "503da57b049873b4c0a2402b602fd1d9dc8653494bc34680537379abf02a88ee",
+  "raw_entry": "Package: texlive-latex-base\nSource: texlive-base\nVersion: 2022.20230122-3\nInstalled-Size: 12315\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: all\nReplaces: texlive-latex-extra (<< 2022.20220923), texlive-latex-recommended (<< 2022.20230122)\nDepends: tex-common (>= 6.13), fonts-lmodern, texlive-base (>= 2022.20220405), texlive-binaries (>= 2022.20220321)\nSuggests: texlive-latex-base-doc, wp2latex\nBreaks: latexml (<= 0.8.6-4), texlive-base (<< 2022.20220405), texlive-formats-extra (<< 2020.20201129), texlive-lang-japanese (<= 2022.20221123-1), texlive-latex-extra (<< 2022.20220923), texlive-latex-recommended (<< 2022.20230122)\nDescription: TeX Live: LaTeX fundamental packages\nMulti-Arch: foreign\nHomepage: http://www.tug.org/texlive/\nDescription-md5: b0d19f29c0b91db13e907467f914a8db\nTag: made-of::font, made-of::html, made-of::pdf, made-of::tex,\n role::app-data, role::data, role::documentation, role::program,\n suite::TODO, use::typesetting, works-with-format::pdf,\n works-with-format::postscript, works-with-format::tex,\n works-with::font, works-with::image, works-with::image:vector,\n works-with::text, x11::font\nSection: tex\nPriority: optional\nFilename: pool/main/t/texlive-base/texlive-latex-base_2022.20230122-3_all.deb\nSize: 1181512\nMD5sum: d128549d530e21b4a14e6f94461027b0\nSHA256: 503da57b049873b4c0a2402b602fd1d9dc8653494bc34680537379abf02a88ee"
+}

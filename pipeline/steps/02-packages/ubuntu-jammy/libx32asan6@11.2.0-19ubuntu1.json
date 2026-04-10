@@ -1,0 +1,8 @@
+{
+  "package_id": "libx32asan6@11.2.0-19ubuntu1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "a2c3668bd0cc24e02bc90af3ddd85d6d007709b74bce9abc3d75a4e1586eff6c",
+  "raw_entry": "Package: libx32asan6\nArchitecture: amd64\nVersion: 11.2.0-19ubuntu1\nPriority: optional\nSection: libs\nSource: gcc-11\nOrigin: Ubuntu\nMaintainer: Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 6569\nDepends: gcc-11-base (= 11.2.0-19ubuntu1), libc6-x32 (>= 2.34), libx32gcc-s1\nFilename: pool/main/g/gcc-11/libx32asan6_11.2.0-19ubuntu1_amd64.deb\nSize: 2128444\nMD5sum: d143cfdaf5cad8dddd27cf6d9321d930\nSHA1: 0b85757e1a2cbb39e23a8b3f7bf231680902e8f5\nSHA256: a2c3668bd0cc24e02bc90af3ddd85d6d007709b74bce9abc3d75a4e1586eff6c\nSHA512: 370c47dab86054faada2331bbf845720c2cb68b2df878e95dd632861bd9f994ab1452c900c28a580ed3583693d23481318fafea57548e3615d06da697e1fb78c\nHomepage: http://gcc.gnu.org/\nDescription: AddressSanitizer -- a fast memory error detector (x32)\nDescription-md5: 51a639c3760e456ac48834fb47045c42"
+}

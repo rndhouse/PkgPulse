@@ -1,0 +1,8 @@
+{
+  "package_id": "w3m@0.5.3+git20230121-2",
+  "homepage": "https://tracker.debian.org/pkg/w3m",
+  "maintainer": "Tatsuya Kinoshita <tats@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ca17595d7857c200e4557c9dc58f560aa1fe8955b6156ae15b2d5d0f5e23d3a7",
+  "raw_entry": "Package: w3m\nVersion: 0.5.3+git20230121-2\nInstalled-Size: 2828\nMaintainer: Tatsuya Kinoshita <tats@debian.org>\nArchitecture: amd64\nReplaces: w3m-ssl, w3mmee\nProvides: www-browser\nDepends: libc6 (>= 2.34), libgc1 (>= 1:7.2d), libgpm2 (>= 1.20.7), libssl3 (>= 3.0.0), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4)\nRecommends: ca-certificates\nSuggests: brotli, bzip2, cmigemo, compface, dict, dict-wn, dictd, libsixel-bin, mailcap, man-db, media-types, sensible-utils, w3m-el, w3m-img, wget | curl, xdg-utils, xsel\nConflicts: w3m-ssl\nDescription: WWW browsable pager with excellent tables/frames support\nMulti-Arch: foreign\nHomepage: https://tracker.debian.org/pkg/w3m\nDescription-md5: 26efbac8f49a7336867e47878e631edd\nTag: implemented-in::c, interface::text-mode, network::client,\n protocol::http, protocol::ip, protocol::ipv6, role::program,\n uitoolkit::ncurses, use::browsing, web::browser,\n works-with-format::html, works-with::text\nSection: web\nPriority: optional\nFilename: pool/main/w/w3m/w3m_0.5.3+git20230121-2_amd64.deb\nSize: 1102260\nMD5sum: d0fa9ccce1c19fdf1e4eb81d370a62e8\nSHA256: ca17595d7857c200e4557c9dc58f560aa1fe8955b6156ae15b2d5d0f5e23d3a7"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "vdradmin-am@3.6.10-4.1",
+  "homepage": "http://andreas.vdr-developer.org/vdradmin-am/index.html",
+  "maintainer": "Debian VDR Team <pkg-vdr-dvb-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1db3730c7ec5041dfc650b7e5795dcbc02dfc9be33da89cc11436b058ad0c14d",
+  "raw_entry": "Package: vdradmin-am\nVersion: 3.6.10-4.1\nInstalled-Size: 1374\nMaintainer: Debian VDR Team <pkg-vdr-dvb-devel@lists.alioth.debian.org>\nArchitecture: all\nReplaces: vdradmin\nProvides: vdradmin\nDepends: perl:any, libio-compress-perl, libtemplate-perl, liburi-perl, libio-socket-inet6-perl, libsocket6-perl, liblocale-gettext-perl | libintl-perl, libwww-perl, adduser, lsb-base, libtemplate-plugin-javascript-perl, libcgi-pm-perl\nSuggests: vdr (>= 1.7.15), libauthen-sasl-perl, vdr-plugin-epgsearch (>= 0.9.23)\nConflicts: vdradmin\nDescription: Web-based administration tool for vdr\nHomepage: http://andreas.vdr-developer.org/vdradmin-am/index.html\nDescription-md5: 8b6373c8bf4cf5c720125d96bc9a7a9d\nTag: implemented-in::perl, interface::web, network::server, role::program,\n web::application, works-with::video\nSection: video\nPriority: optional\nFilename: pool/main/v/vdradmin-am/vdradmin-am_3.6.10-4.1_all.deb\nSize: 296608\nMD5sum: de0fd8bedc28a69046852eb2d0cf7048\nSHA256: 1db3730c7ec5041dfc650b7e5795dcbc02dfc9be33da89cc11436b058ad0c14d"
+}

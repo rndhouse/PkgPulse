@@ -1,0 +1,8 @@
+{
+  "package_id": "chiark-scripts@7.0.0",
+  "homepage": null,
+  "maintainer": "Ian Jackson <ijackson@chiark.greenend.org.uk>",
+  "original_maintainer": null,
+  "sha256": "0a38609ea1de7b9b14cca06e22d0b0bc29d6be5f5f0acd8a8bc901205a86b576",
+  "raw_entry": "Package: chiark-scripts\nSource: chiark-utils\nVersion: 7.0.0\nInstalled-Size: 248\nMaintainer: Ian Jackson <ijackson@chiark.greenend.org.uk>\nArchitecture: all\nReplaces: chiark-named-conf, sync-accounts\nDepends: libgit-wrapper-perl, libtry-tiny-perl\nRecommends: libdatetime-format-strptime-perl, libio-fdpass-perl\nSuggests: tcl8.6, python3, gdb\nConflicts: chiark-named-conf, sync-accounts\nDescription: chiark system administration scripts\nDescription-md5: cadc0f86d9d3f5e1078bf0410384d520\nTag: admin::user-management, interface::commandline, protocol::dns,\n role::program, scope::utility, use::checking, use::synchronizing\nSection: admin\nPriority: optional\nFilename: pool/main/c/chiark-utils/chiark-scripts_7.0.0_all.deb\nSize: 84936\nMD5sum: 5c600649fc74c7f9397d86d14136da93\nSHA256: 0a38609ea1de7b9b14cca06e22d0b0bc29d6be5f5f0acd8a8bc901205a86b576"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "liblapacke64-dev@3.11.0-2",
+  "homepage": "https://www.netlib.org/lapack/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0258898a2cce7e825c47e77c9a08feb8dbab4fcf41d64e04cecc2fa08390465a",
+  "raw_entry": "Package: liblapacke64-dev\nSource: lapack\nVersion: 3.11.0-2\nInstalled-Size: 6665\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: liblapacke64 (= 3.11.0-2), libblas64-dev | libblas64.so, liblapack64-dev | liblapack64.so, libtmglib64-dev\nSuggests: liblapack-doc\nDescription: Library of linear algebra routines 3 - Headers (64bit-index)\nMulti-Arch: same\nHomepage: https://www.netlib.org/lapack/\nDescription-md5: 10dcab46f24d32744e1606f781f49fba\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/lapack/liblapacke64-dev_3.11.0-2_amd64.deb\nSize: 276556\nMD5sum: 4748b4f3fb19d037f2d6c2b16aca1692\nSHA256: 0258898a2cce7e825c47e77c9a08feb8dbab4fcf41d64e04cecc2fa08390465a"
+}

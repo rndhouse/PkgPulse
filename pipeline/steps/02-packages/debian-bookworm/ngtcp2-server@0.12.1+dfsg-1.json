@@ -1,0 +1,8 @@
+{
+  "package_id": "ngtcp2-server@0.12.1+dfsg-1",
+  "homepage": "https://github.com/ngtcp2/ngtcp2",
+  "maintainer": "Sakirnth Nagarasa <sakirnth@gmail.com>",
+  "original_maintainer": null,
+  "sha256": "af0b90ec4727924e53bb9d66503ea0bdd3b8766cf6115e876e4bc6e57025e354",
+  "raw_entry": "Package: ngtcp2-server\nSource: ngtcp2\nVersion: 0.12.1+dfsg-1\nInstalled-Size: 239\nMaintainer: Sakirnth Nagarasa <sakirnth@gmail.com>\nArchitecture: amd64\nDepends: libngtcp2-9 (= 0.12.1+dfsg-1), ssl-cert, libc6 (>= 2.34), libev4 (>= 1:4.04), libgcc-s1 (>= 3.0), libgnutls30 (>= 3.7.5), libnghttp3-3 (>= 0.7.0), libngtcp2-crypto-gnutls2 (>= 0.8.0+dfsg), libstdc++6 (>= 11)\nDescription: implementation of QUIC protocol (development)\nMulti-Arch: foreign\nHomepage: https://github.com/ngtcp2/ngtcp2\nDescription-md5: 317c4ab3577cfa9021a6a5e76901eeb2\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/n/ngtcp2/ngtcp2-server_0.12.1+dfsg-1_amd64.deb\nSize: 85884\nMD5sum: a0a98ae1028f4a30a30c340309bd9ec7\nSHA256: af0b90ec4727924e53bb9d66503ea0bdd3b8766cf6115e876e4bc6e57025e354"
+}

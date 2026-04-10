@@ -1,0 +1,8 @@
+{
+  "package_id": "ewf-tools@20140813-1+b1",
+  "homepage": "https://github.com/libyal/libewf-legacy",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b8c105832dec2250b27ac8e2dcc454e71ec3c9a3471e49f7b6d82d3181bafccd",
+  "raw_entry": "Package: ewf-tools\nSource: libewf (20140813-1)\nVersion: 20140813-1+b1\nInstalled-Size: 6721\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nReplaces: libewf1 (<< 20090606+debian-1)\nDepends: libc6 (>= 2.34), libewf2 (= 20140813-1+b1), libfuse2 (>= 2.6), libssl3 (>= 3.0.0)\nConflicts: libewf1 (<< 20090606+debian-1)\nDescription: collection of tools for reading and writing EWF files\nHomepage: https://github.com/libyal/libewf-legacy\nDescription-md5: a239a460d54374da59b5d48cafc00166\nTag: admin::filesystem, admin::forensics, implemented-in::c,\n interface::commandline, role::program, security::forensics\nSection: admin\nPriority: optional\nFilename: pool/main/libe/libewf/ewf-tools_20140813-1+b1_amd64.deb\nSize: 754268\nMD5sum: c84c30cb5649f518cc2b111cadeeffbd\nSHA256: b8c105832dec2250b27ac8e2dcc454e71ec3c9a3471e49f7b6d82d3181bafccd"
+}

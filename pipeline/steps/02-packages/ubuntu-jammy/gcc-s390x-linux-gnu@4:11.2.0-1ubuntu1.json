@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-s390x-linux-gnu@4:11.2.0-1ubuntu1",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "fe306967ee171b2a22d951816ce3f78fef6f587754d9a8f2d50ac8a2f26ae412",
+  "raw_entry": "Package: gcc-s390x-linux-gnu\nArchitecture: amd64\nVersion: 4:11.2.0-1ubuntu1\nMulti-Arch: foreign\nPriority: optional\nSection: devel\nSource: gcc-defaults (1.193ubuntu1)\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 25\nDepends: cpp-s390x-linux-gnu (= 4:11.2.0-1ubuntu1), gcc-11-s390x-linux-gnu (>= 11.2.0-1~)\nRecommends: libc6-dev-s390x-cross | libc-dev-s390x-cross\nSuggests: make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb-s390x-linux-gnu, gcc-doc\nFilename: pool/main/g/gcc-defaults/gcc-s390x-linux-gnu_11.2.0-1ubuntu1_amd64.deb\nSize: 1226\nMD5sum: 594cdce9ad96d830f0214dae4593dc93\nSHA1: b77cdbecca76d487fa1b1dd5e91a9a8562af8221\nSHA256: fe306967ee171b2a22d951816ce3f78fef6f587754d9a8f2d50ac8a2f26ae412\nSHA512: 9b2240517874733a0e0a99bc0cc482f0aa8f4363f9f5ad9794d9205c7cd648050a109c81a68018c53ba0af144c5f85d460716958ad6dc04678c1d180719dc355\nDescription: GNU C compiler for the s390x architecture\nDescription-md5: 0e9bad3b62304d1f54438e18e774f9bd"
+}

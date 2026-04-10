@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-afs-session@2.6-3+b1",
+  "homepage": "https://www.eyrie.org/~eagle/software/pam-afs-session/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d0b778dfc14ce4a240ece6fa5a2d3f01aabcc20aff90273903d5ecc127163550",
+  "raw_entry": "Package: libpam-afs-session\nSource: libpam-afs-session (2.6-3)\nVersion: 2.6-3+b1\nInstalled-Size: 100\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libpam-runtime, libpam0g (>= 0.99.7.1), libc6 (>= 2.26), libkrb5-3 (>= 1.6.dfsg.2)\nRecommends: libpam-krb5 | libpam-heimdal, openafs-client, openafs-krb5 | heimdal-clients\nDescription: PAM module to set up a PAG and obtain AFS tokens\nMulti-Arch: same\nHomepage: https://www.eyrie.org/~eagle/software/pam-afs-session/\nDescription-md5: 7a08b5843f4c8a2abbb8d29ebcc472cf\nTag: admin::filesystem, admin::login, implemented-in::c, role::plugin,\n role::program, security::authentication, use::login\nSection: admin\nPriority: optional\nFilename: pool/main/libp/libpam-afs-session/libpam-afs-session_2.6-3+b1_amd64.deb\nSize: 46004\nMD5sum: c2002b2c44a29f9305d50d5b83ed0d06\nSHA256: d0b778dfc14ce4a240ece6fa5a2d3f01aabcc20aff90273903d5ecc127163550"
+}

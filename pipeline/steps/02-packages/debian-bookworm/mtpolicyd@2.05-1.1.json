@@ -1,0 +1,8 @@
+{
+  "package_id": "mtpolicyd@2.05-1.1",
+  "homepage": "https://metacpan.org/release/Mail-MtPolicyd",
+  "maintainer": "Mtpolicyd Maintainers <pkg-mtpolicyd-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9aaa909243e1f3b6354c1d6da98d8e5712fb75cc98af689ae6dbb0e85413239a",
+  "raw_entry": "Package: mtpolicyd\nVersion: 2.05-1.1\nInstalled-Size: 503\nMaintainer: Mtpolicyd Maintainers <pkg-mtpolicyd-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: perl:any, adduser, libcache-memcached-perl, libdbi-perl, libmoose-perl, libmail-rbl-perl, libconfig-general-perl, libnamespace-autoclean-perl, libmoosex-getopt-perl, libmoosex-role-parameterized-perl, libmoosex-singleton-perl, libtie-ixhash-perl, lsb-base, libnet-server-perl, libjson-perl, libdbd-sqlite3-perl, libmail-spf-perl, libgeo-ip-perl\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: libtime-piece-mysql-perl, libnet-ldap-perl\nDescription: modular policy daemon for postfix\nHomepage: https://metacpan.org/release/Mail-MtPolicyd\nDescription-md5: 32cf89d7807c6a2fe295e8a8126ca9fc\nSection: mail\nPriority: optional\nFilename: pool/main/m/mtpolicyd/mtpolicyd_2.05-1.1_all.deb\nSize: 181896\nMD5sum: 3b3942a7afa9ea4816ad92b423635943\nSHA256: 9aaa909243e1f3b6354c1d6da98d8e5712fb75cc98af689ae6dbb0e85413239a"
+}

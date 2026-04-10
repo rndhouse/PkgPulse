@@ -1,0 +1,8 @@
+{
+  "package_id": "ovmf@2022.02-3",
+  "homepage": "http://www.tianocore.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>",
+  "sha256": "3fb2f83bf53622dcbc9a36e6d7bb88808db5635a5c67a648cb967d0e83b1fe9e",
+  "raw_entry": "Package: ovmf\nArchitecture: all\nVersion: 2022.02-3\nMulti-Arch: foreign\nPriority: extra\nSection: misc\nSource: edk2\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 14922\nReplaces: qemu-system-common (<< 1.7.0+dfsg-3ubuntu4)\nFilename: pool/main/e/edk2/ovmf_2022.02-3_all.deb\nSize: 7552490\nMD5sum: b5610209adac0ba0493242a52a35a768\nSHA1: ca838e664912d12cb38357d909a84d829d72b9c5\nSHA256: 3fb2f83bf53622dcbc9a36e6d7bb88808db5635a5c67a648cb967d0e83b1fe9e\nSHA512: 355459b9bd4abf6cb7faf5696c42ee94e7a0f641b091cfaf790468909339cbdc0cab2f2c85d4f17ad33bd2692e7c31282c6ff506c55a72b7b498234bdd4f9583\nHomepage: http://www.tianocore.org\nDescription: UEFI firmware for 64-bit x86 virtual machines\nDescription-md5: f5518b7d256400637ca9512a6cfc4bac"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-meta-baseband@22.11.11-0+deb12u1",
+  "homepage": "https://www.dpdk.org",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d35faaaec7ae1ab1cec04da9d25754e3f7a71254223e8017a069505c7e03bae8",
+  "raw_entry": "Package: librte-meta-baseband\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 21\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: librte-baseband-acc23 (= 22.11.11-0+deb12u1), librte-baseband-fpga-5gnr-fec23 (= 22.11.11-0+deb12u1), librte-baseband-fpga-lte-fec23 (= 22.11.11-0+deb12u1), librte-baseband-la12xx23 (= 22.11.11-0+deb12u1), librte-baseband-null23 (= 22.11.11-0+deb12u1), librte-baseband-turbo-sw23 (= 22.11.11-0+deb12u1)\nDescription: Data Plane Development Kit (baseband libraries)\nMulti-Arch: same\nHomepage: https://www.dpdk.org\nDescription-md5: e2cc28d70939a29f985175aeba36d488\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-meta-baseband_22.11.11-0+deb12u1_amd64.deb\nSize: 11684\nMD5sum: 59933e4eb85174d1ae473ee0cf63dc1a\nSHA256: d35faaaec7ae1ab1cec04da9d25754e3f7a71254223e8017a069505c7e03bae8"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libnettle8@3.7.3-1build2",
+  "homepage": "http://www.lysator.liu.se/~nisse/nettle/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Magnus Holmgren <holmgren@debian.org>",
+  "sha256": "6da09e685e5587f8873f662b007de45f75424fb33d2c4a51837380e683d33c7e",
+  "raw_entry": "Package: libnettle8\nArchitecture: amd64\nVersion: 3.7.3-1build2\nMulti-Arch: same\nPriority: important\nSection: libs\nSource: nettle\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Magnus Holmgren <holmgren@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 356\nDepends: libc6 (>= 2.17)\nFilename: pool/main/n/nettle/libnettle8_3.7.3-1build2_amd64.deb\nSize: 158864\nMD5sum: 4e6cd742f86538afa0ed0ddb35bb60d9\nSHA1: 14b5c52802e9e9060293a03af0aca21f71327e8c\nSHA256: 6da09e685e5587f8873f662b007de45f75424fb33d2c4a51837380e683d33c7e\nSHA512: bcb0163f4b6264e7d7f5f4eddb08beb181165151fec7724d19f840d7de91d959605714275f23bb74f2b1e2bf2a3d4993fa0cd13ac242ac7c2d80f60577a3c3bf\nHomepage: http://www.lysator.liu.se/~nisse/nettle/\nDescription: low level cryptographic library (symmetric and one-way cryptos)\nTask: minimal, server-minimal\nDescription-md5: 9dcb77a61a93b06eb5b005f9c8c509a4\nBuild-Essential: yes"
+}

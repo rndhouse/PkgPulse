@@ -1,0 +1,65 @@
+{
+  "requested_owner": "ultimaker",
+  "package_count": 15,
+  "canonical_repo_count": 9,
+  "sample_repo_slugs": [
+    "Ultimaker/Cura",
+    "Ultimaker/CuraEngine",
+    "Ultimaker/Uranium",
+    "Ultimaker/fdm_materials",
+    "Ultimaker/libArcus",
+    "Ultimaker/libCharon",
+    "Ultimaker/libSavitar",
+    "Ultimaker/libnest2d",
+    "Ultimaker/pynest2d"
+  ],
+  "sample_package_ids": [
+    "cura-engine@1:4.13.0-1+b1",
+    "cura@4.13.0-1",
+    "fdm-materials@4.13.0-1",
+    "libarcus-dev@4.13.0-3+b4",
+    "libarcus3@4.13.0-3+b4",
+    "libnest2d-dev@5.0.0-1",
+    "libsavitar-dev@4.13.0-2+b3",
+    "libsavitar0@4.13.0-2+b3",
+    "python3-arcus@4.13.0-3+b4",
+    "python3-charon@4.13.0-2",
+    "python3-pynest2d@4.13~beta-1+b3",
+    "python3-savitar@4.13.0-2+b3",
+    "python3-uranium@4.13.0-1",
+    "uranium-plugins@4.13.0-1",
+    "uranium-tools@4.13.0-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "Ultimaker",
+      "responsive_steward_kind": "corporation",
+      "suggested_responsive_steward_slug": "ultimaker",
+      "suggested_primary_github_owner": "ultimaker",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [
+        "ultimaker.com"
+      ],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Corporate steward with established product and upstream teams."
+    }
+  }
+}

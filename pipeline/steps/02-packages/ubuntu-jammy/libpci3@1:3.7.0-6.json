@@ -1,0 +1,8 @@
+{
+  "package_id": "libpci3@1:3.7.0-6",
+  "homepage": "https://mj.ucw.cz/sw/pciutils/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Guillem Jover <guillem@debian.org>",
+  "sha256": "624bea7b5a9073a5bc2dfa5d956571d6127c20400fcfcfca1e47b7448ba5d351",
+  "raw_entry": "Package: libpci3\nArchitecture: amd64\nVersion: 1:3.7.0-6\nMulti-Arch: same\nPriority: standard\nSection: libs\nSource: pciutils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Guillem Jover <guillem@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 90\nDepends: libc6 (>= 2.34), libudev1 (>= 196), zlib1g (>= 1:1.1.4), pci.ids (>= 0.0~2019.11.10-2)\nFilename: pool/main/p/pciutils/libpci3_3.7.0-6_amd64.deb\nSize: 28896\nMD5sum: 43ea23620aec4f9ed69d561545d526a6\nSHA1: 7ea441b97fa18b35d512a5af73e799f438faf295\nSHA256: 624bea7b5a9073a5bc2dfa5d956571d6127c20400fcfcfca1e47b7448ba5d351\nSHA512: 58a5546b65c27701efeeeaecf9f3cd3b16fd111117239c6fb6ed51cb058fac1a442109d0743a9db9cbdf1899369e78da53ad823ca74a090bd5113ea3b408ee68\nHomepage: https://mj.ucw.cz/sw/pciutils/\nDescription: PCI utilities (shared library)\nTask: standard, server-minimal\nDescription-md5: cdf141af2a0724cff95006bdfa1a4a56"
+}

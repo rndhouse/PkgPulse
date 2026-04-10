@@ -1,0 +1,8 @@
+{
+  "package_id": "systemd-timesyncd@249.11-0ubuntu3",
+  "homepage": "https://www.freedesktop.org/wiki/Software/systemd",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "sha256": "30c87092bcf4e422fb41ff97b832e47611c36acdfa447b3e8513d9e07085908a",
+  "raw_entry": "Package: systemd-timesyncd\nArchitecture: amd64\nVersion: 249.11-0ubuntu3\nMulti-Arch: foreign\nPriority: important\nSection: admin\nSource: systemd\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 265\nProvides: time-daemon\nDepends: libc6 (>= 2.34), systemd (= 249.11-0ubuntu3), adduser\nConflicts: time-daemon\nBreaks: systemd (<< 245.4-2~)\nReplaces: systemd (<< 245.4-2~), time-daemon\nFilename: pool/main/s/systemd/systemd-timesyncd_249.11-0ubuntu3_amd64.deb\nSize: 31180\nMD5sum: 01a584709e14d6342f72e60017fa5d8c\nSHA1: dadc4f6c86ffe91291e76db9c2c718c87f7f15dc\nSHA256: 30c87092bcf4e422fb41ff97b832e47611c36acdfa447b3e8513d9e07085908a\nSHA512: 644cf27c2d728dc4a1efd4415f009e7189da18e6b83f3c1a9708ac3f6f25503033e7afa88c836473c3303dc6eba0e34947f3ad2b2e0733aa54a16b36118b19cb\nHomepage: https://www.freedesktop.org/wiki/Software/systemd\nDescription: minimalistic service to synchronize local time with NTP servers\nTask: minimal\nDescription-md5: cc67d85c248836d96a6310e58a659de0"
+}

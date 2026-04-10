@@ -1,0 +1,8 @@
+{
+  "package_id": "libboinc7@7.20.5+dfsg-1.1",
+  "homepage": "https://boinc.berkeley.edu/",
+  "maintainer": "Debian BOINC Maintainers <pkg-boinc-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3ff4cd182df286d0bc264cff05ee8620a094dc2e4c3eb0d2d7e2fd93ee08eaf7",
+  "raw_entry": "Package: libboinc7\nSource: boinc\nVersion: 7.20.5+dfsg-1.1\nInstalled-Size: 1586\nMaintainer: Debian BOINC Maintainers <pkg-boinc-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: boinc-dev (<< 7.0.28+dfsg-3), libboinc (<= 7.0.34+dfsg-1)\nProvides: libboinc\nDepends: libc6 (>= 2.33), libgcc-s1 (>= 3.3.1), libssl3 (>= 3.0.0), libstdc++6 (>= 11)\nBreaks: boinc-dev (<< 7.0.28+dfsg-3), libboinc (<= 7.0.34+dfsg-1)\nDescription: libraries of BOINC the client depends on\nMulti-Arch: same\nHomepage: https://boinc.berkeley.edu/\nDescription-md5: 11081d0d4ad203dafbfd2b8fc5e1425b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/b/boinc/libboinc7_7.20.5+dfsg-1.1_amd64.deb\nSize: 398008\nMD5sum: d220ebd6525e695024a2c7ae77496d94\nSHA256: 3ff4cd182df286d0bc264cff05ee8620a094dc2e4c3eb0d2d7e2fd93ee08eaf7"
+}

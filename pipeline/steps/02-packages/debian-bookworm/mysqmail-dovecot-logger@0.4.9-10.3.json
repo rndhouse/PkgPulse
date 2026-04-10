@@ -1,0 +1,8 @@
+{
+  "package_id": "mysqmail-dovecot-logger@0.4.9-10.3",
+  "homepage": "http://www.gplhost.com/software-mysqmail.html",
+  "maintainer": "Thomas Goirand <zigo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "615b7d59a8db8dbd507d4fd40aabf76f8d5633c42d7fb293748b9056acf45a0b",
+  "raw_entry": "Package: mysqmail-dovecot-logger\nSource: mysqmail\nVersion: 0.4.9-10.3\nInstalled-Size: 45\nMaintainer: Thomas Goirand <zigo@debian.org>\nArchitecture: amd64\nDepends: dovecot-pop3d, dovecot-imapd, lsb-base, mysqmail, libc6 (>= 2.14), libdotconf0 (>= 1.0.13), libmariadb3 (>= 3.0.0)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: real-time logging system in MySQL - Dovecot traffic-logger\nHomepage: http://www.gplhost.com/software-mysqmail.html\nDescription-md5: e0558e9f995a547580fb07d66626d5d8\nSection: mail\nPriority: optional\nFilename: pool/main/m/mysqmail/mysqmail-dovecot-logger_0.4.9-10.3_amd64.deb\nSize: 8140\nMD5sum: e67575f045680a62c11aa9182f916949\nSHA256: 615b7d59a8db8dbd507d4fd40aabf76f8d5633c42d7fb293748b9056acf45a0b"
+}

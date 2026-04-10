@@ -1,0 +1,8 @@
+{
+  "package_id": "libevas1-engines-x@1.26.3-1+b1",
+  "homepage": "https://www.enlightenment.org",
+  "maintainer": "Debian Pkg-e Team <pkg-e-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "39a85c98593d6c3c019574b1d7208c08985f05b687e160127f5538e37ceb9dc0",
+  "raw_entry": "Package: libevas1-engines-x\nSource: efl (1.26.3-1)\nVersion: 1.26.3-1+b1\nInstalled-Size: 1239\nMaintainer: Debian Pkg-e Team <pkg-e-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libevas-engines, libevas-engines-extras\nProvides: libevas1-engine, libevas1-engine-gl-x11, libevas1-engine-software-x11\nDepends: libc6 (>= 2.34), libecore-x1 (>= 1.26.3-0~eo), libector1 (>= 1.26.3-0~eo), libeet1 (>= 1.26.3-0~eo), libegl1, libeina1a (>= 1.26.3-0~eo), libevas1 (>= 1.26.3-0~eo), libgles2, libx11-6, libxext6, libxrender1\nBreaks: libeina1a (<< 1.26.3)\nDescription: Evas module providing the X11 engines\nMulti-Arch: same\nHomepage: https://www.enlightenment.org\nDescription-md5: 81e634cc76207669c8eb8e147fd21e75\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/efl/libevas1-engines-x_1.26.3-1+b1_amd64.deb\nSize: 357372\nMD5sum: d23325bf482e8c3481461bfed2350f32\nSHA256: 39a85c98593d6c3c019574b1d7208c08985f05b687e160127f5538e37ceb9dc0"
+}

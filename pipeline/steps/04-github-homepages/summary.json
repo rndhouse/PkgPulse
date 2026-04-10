@@ -1,0 +1,62 @@
+{
+  "analyzed_input_dir": "pipeline/steps/02-packages",
+  "output_dir": "pipeline/steps/04-github-homepages",
+  "total_package_records": 69545,
+  "packages_with_github_homepage": 21701,
+  "packages_with_canonical_repo_url": 20875,
+  "stale_records": 85,
+  "unique_normalized_github_urls": 13340,
+  "unique_canonical_repo_urls": 13142,
+  "written_records": 0,
+  "skipped_records": 21701,
+  "kind_counts": [
+    {
+      "kind": "repo",
+      "record_count": 19865
+    },
+    {
+      "kind": "owner",
+      "record_count": 225
+    },
+    {
+      "kind": "pages_project",
+      "record_count": 931
+    },
+    {
+      "kind": "pages_root",
+      "record_count": 595
+    },
+    {
+      "kind": "legacy_pages_project",
+      "record_count": 69
+    },
+    {
+      "kind": "legacy_pages_root",
+      "record_count": 6
+    },
+    {
+      "kind": "legacy_wiki",
+      "record_count": 10
+    }
+  ],
+  "input_summaries": [
+    {
+      "input_name": "debian-bookworm",
+      "total_package_records": 63455,
+      "packages_with_github_homepage": 20877,
+      "packages_with_canonical_repo_url": 20087,
+      "stale_records": 82,
+      "written_records": 0,
+      "skipped_records": 20877
+    },
+    {
+      "input_name": "ubuntu-jammy",
+      "total_package_records": 6090,
+      "packages_with_github_homepage": 824,
+      "packages_with_canonical_repo_url": 788,
+      "stale_records": 3,
+      "written_records": 0,
+      "skipped_records": 824
+    }
+  ]
+}

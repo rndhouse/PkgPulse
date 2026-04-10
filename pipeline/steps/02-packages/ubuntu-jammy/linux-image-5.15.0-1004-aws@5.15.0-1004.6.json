@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-5.15.0-1004-aws@5.15.0-1004.6",
+  "homepage": null,
+  "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "8005411bad49794c4dd36ca7f6c667020b52228e5b827d2fb2244fe6ccb8f7f4",
+  "raw_entry": "Package: linux-image-5.15.0-1004-aws\nArchitecture: amd64\nVersion: 5.15.0-1004.6\nBuilt-Using: linux-aws (= 5.15.0-1004.6)\nPriority: optional\nSection: kernel\nSource: linux-signed-aws\nOrigin: Ubuntu\nMaintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 10879\nProvides: fuse-module, linux-image, spl-dkms, spl-modules, zfs-dkms, zfs-modules\nDepends: kmod, linux-base (>= 4.5ubuntu1~16.04.1), linux-modules-5.15.0-1004-aws\nRecommends: grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo, initramfs-tools | linux-initramfs-tool\nSuggests: fdutils, linux-aws-doc-5.15.0 | linux-aws-source-5.15.0, linux-aws-tools, linux-headers-5.15.0-1004-aws\nConflicts: linux-image-unsigned-5.15.0-1004-aws\nFilename: pool/main/l/linux-signed-aws/linux-image-5.15.0-1004-aws_5.15.0-1004.6_amd64.deb\nSize: 10951120\nMD5sum: f4c8bd6866241be445077301d9907a5e\nSHA1: bd09311b8e4854b93c537975b37ccac070768341\nSHA256: 8005411bad49794c4dd36ca7f6c667020b52228e5b827d2fb2244fe6ccb8f7f4\nSHA512: 49ba4d94d33d403cca5c6283ed8d2df3e26b3194e9bd6951ef6b0406fb18c36fa300944bf47d5a4031104c5e042c3cffc387c2a2b835a34732248e06f003fcba\nDescription: Signed kernel image aws\nDescription-md5: 123c4e0b89c636c6826d8e988a3dac7c"
+}

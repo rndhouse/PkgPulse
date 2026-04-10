@@ -1,0 +1,8 @@
+{
+  "package_id": "libwayland-client0@1.21.0-1",
+  "homepage": "https://wayland.freedesktop.org/",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1f002d028b8b79eec9847c636d8886d10dfe8c884cc2bebe18086b1391c5a28d",
+  "raw_entry": "Package: libwayland-client0\nSource: wayland\nVersion: 1.21.0-1\nInstalled-Size: 89\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nReplaces: libwayland0 (<< 1.1.0-1)\nDepends: libc6 (>= 2.28), libffi8 (>= 3.4)\nConflicts: libwayland0 (<< 1.1.0-1)\nDescription: wayland compositor infrastructure - client library\nMulti-Arch: same\nHomepage: https://wayland.freedesktop.org/\nDescription-md5: 3ba4c2bc4efd026f8d9a8404817c3664\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/w/wayland/libwayland-client0_1.21.0-1_amd64.deb\nSize: 28320\nMD5sum: 8eca08a6899fb386383502099a225d3d\nSHA256: 1f002d028b8b79eec9847c636d8886d10dfe8c884cc2bebe18086b1391c5a28d"
+}

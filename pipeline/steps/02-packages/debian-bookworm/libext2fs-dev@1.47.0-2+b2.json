@@ -1,0 +1,8 @@
+{
+  "package_id": "libext2fs-dev@1.47.0-2+b2",
+  "homepage": "http://e2fsprogs.sourceforge.net",
+  "maintainer": "Theodore Y. Ts'o <tytso@mit.edu>",
+  "original_maintainer": null,
+  "sha256": "7b4588f466f93ceb7bcd4df8b1875a84fe46d02af7fb102a3019791ee2ab08c9",
+  "raw_entry": "Package: libext2fs-dev\nSource: e2fsprogs (1.47.0-2)\nVersion: 1.47.0-2+b2\nInstalled-Size: 1134\nMaintainer: Theodore Y. Ts'o <tytso@mit.edu>\nArchitecture: amd64\nReplaces: e2fslibs-dev (<< 1.43.9-1~)\nProvides: e2fslibs-dev (= 1.47.0-2+b2)\nDepends: libc6-dev | libc-dev, comerr-dev, libext2fs2 (= 1.47.0-2+b2)\nSuggests: doc-base\nBreaks: e2fslibs-dev (<< 1.43.9-1~)\nDescription: ext2/ext3/ext4 file system libraries - headers and static libraries\nHomepage: http://e2fsprogs.sourceforge.net\nDescription-md5: 6c413fbf2fbe007c87112b744560fc94\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/e/e2fsprogs/libext2fs-dev_1.47.0-2+b2_amd64.deb\nSize: 289140\nMD5sum: b8265e19eac367c183f0d84135dffd51\nSHA256: 7b4588f466f93ceb7bcd4df8b1875a84fe46d02af7fb102a3019791ee2ab08c9"
+}

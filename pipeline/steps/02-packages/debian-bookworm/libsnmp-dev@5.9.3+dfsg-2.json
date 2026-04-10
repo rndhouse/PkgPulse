@@ -1,0 +1,8 @@
+{
+  "package_id": "libsnmp-dev@5.9.3+dfsg-2",
+  "homepage": "https://net-snmp.sourceforge.net/",
+  "maintainer": "Craig Small <csmall@debian.org>",
+  "original_maintainer": null,
+  "sha256": "548a655d8b3abd2ba53b46f70ff426a2ca10023bfbfd5cde6b234b267be28ec6",
+  "raw_entry": "Package: libsnmp-dev\nSource: net-snmp\nVersion: 5.9.3+dfsg-2\nInstalled-Size: 1280\nMaintainer: Craig Small <csmall@debian.org>\nArchitecture: amd64\nDepends: libc6-dev, libsnmp40 (= 5.9.3+dfsg-2), libnetsnmptrapd40 (= 5.9.3+dfsg-2), libwrap0-dev, libssl-dev, procps, libsensors-dev, libpci-dev\nRecommends: libsnmp-perl\nDescription: SNMP (Simple Network Management Protocol) development files\nHomepage: https://net-snmp.sourceforge.net/\nDescription-md5: d6e7a0327e4d2dff90f716b8894baf02\nTag: devel::doc, devel::lang:c, devel::library, implemented-in::c,\n role::devel-lib, role::documentation\nSection: libdevel\nPriority: optional\nFilename: pool/main/n/net-snmp/libsnmp-dev_5.9.3+dfsg-2_amd64.deb\nSize: 201440\nMD5sum: e51ff9a012555754fd6504ec4ea7d106\nSHA256: 548a655d8b3abd2ba53b46f70ff426a2ca10023bfbfd5cde6b234b267be28ec6"
+}

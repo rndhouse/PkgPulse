@@ -1,0 +1,8 @@
+{
+  "package_id": "libofficebean-java@4:7.4.7-1+deb12u10",
+  "homepage": "http://www.libreoffice.org",
+  "maintainer": "Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "489fddd1f471debc51dce698cd18a56428e8ae9b6f3693bbbc8b6b24bbf3d75b",
+  "raw_entry": "Package: libofficebean-java\nSource: libreoffice\nVersion: 4:7.4.7-1+deb12u10\nInstalled-Size: 114\nMaintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>\nArchitecture: amd64\nReplaces: libreoffice-officebean (<< 1:6.4.0~rc2-1)\nDepends: liblibreoffice-java, default-jre (>= 2:1.8) | java-runtime (>= 8) | java8-runtime | jre, ure, libc6 (>= 2.4)\nRecommends: libreoffice-core-nogui | libreoffice-core\nBreaks: libreoffice-officebean (<< 1:6.4.0~rc2-1)\nDescription: generic Java Bean wrapper for LibreOffice components\nHomepage: http://www.libreoffice.org\nDescription-md5: e07555977ea770bba6aa36e951ee2753\nSection: java\nPriority: optional\nFilename: pool/main/libr/libreoffice/libofficebean-java_7.4.7-1+deb12u10_amd64.deb\nSize: 62544\nMD5sum: 6516f5955e622bd766ff67273de3ebf6\nSHA256: 489fddd1f471debc51dce698cd18a56428e8ae9b6f3693bbbc8b6b24bbf3d75b"
+}

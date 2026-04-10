@@ -1,0 +1,8 @@
+{
+  "package_id": "git-daemon-sysvinit@1:2.39.5-0+deb12u3",
+  "homepage": "https://git-scm.com/",
+  "maintainer": "Jonathan Nieder <jrnieder@gmail.com>",
+  "original_maintainer": null,
+  "sha256": "352e63899a1af53c79e242a032884e9901373ab80145c07564b13f111bb5cda2",
+  "raw_entry": "Package: git-daemon-sysvinit\nSource: git\nVersion: 1:2.39.5-0+deb12u3\nInstalled-Size: 993\nMaintainer: Jonathan Nieder <jrnieder@gmail.com>\nArchitecture: all\nDepends: git (>> 1:2.39.5), git (<< 1:2.39.5-.), adduser, lsb-base (>= 3.0-6)\nConflicts: git-daemon-run\nDescription: fast, scalable, distributed revision control system (git-daemon service)\nMulti-Arch: foreign\nHomepage: https://git-scm.com/\nDescription-md5: b9035bef841508be61c9ba878690987d\nSection: vcs\nPriority: optional\nFilename: pool/main/g/git/git-daemon-sysvinit_2.39.5-0+deb12u3_all.deb\nSize: 984000\nMD5sum: 39056244575cc49ba7b055a0f8939026\nSHA256: 352e63899a1af53c79e242a032884e9901373ab80145c07564b13f111bb5cda2"
+}

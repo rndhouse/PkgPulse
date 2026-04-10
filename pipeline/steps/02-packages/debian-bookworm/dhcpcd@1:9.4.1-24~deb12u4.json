@@ -1,0 +1,8 @@
+{
+  "package_id": "dhcpcd@1:9.4.1-24~deb12u4",
+  "homepage": "https://roy.marples.name/projects/dhcpcd",
+  "maintainer": "Martin-Éric Racine <martin-eric.racine@iki.fi>",
+  "original_maintainer": null,
+  "sha256": "6e779ec574d4eed8f22aa9b804018270a2b75d67ed4adbe037dd2545f32ab52d",
+  "raw_entry": "Package: dhcpcd\nSource: dhcpcd5 (9.4.1-24~deb12u4)\nVersion: 1:9.4.1-24~deb12u4\nInstalled-Size: 37\nMaintainer: Martin-Éric Racine <martin-eric.racine@iki.fi>\nArchitecture: all\nReplaces: dhcpcd5 (<< 9.4.1-12)\nProvides: dhcpcd\nDepends: dhcpcd-base, sysvinit-utils (>= 3.05-4~) | lsb-base (>= 3.0-6)\nSuggests: dhcpcd-gtk\nBreaks: dhcpcd5 (<< 9.4.1-12)\nDescription: DHCPv4 and DHCPv6 dual-stack client (init.d script and systemd unit)\nHomepage: https://roy.marples.name/projects/dhcpcd\nDescription-md5: bb9afe2be8ed8a68c7770f809127d5cb\nSection: net\nPriority: optional\nFilename: pool/main/d/dhcpcd5/dhcpcd_9.4.1-24~deb12u4_all.deb\nSize: 11140\nMD5sum: 68f33dfc3e9b3d340afb3c94adaee019\nSHA256: 6e779ec574d4eed8f22aa9b804018270a2b75d67ed4adbe037dd2545f32ab52d"
+}

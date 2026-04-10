@@ -1,0 +1,8 @@
+{
+  "package_id": "php-luasandbox@4.1.0-1+b1",
+  "homepage": "https://www.mediawiki.org/wiki/LuaSandbox",
+  "maintainer": "MediaWiki packaging team <mediawiki-debian@lists.wikimedia.org>",
+  "original_maintainer": null,
+  "sha256": "934a29e0128810d4b03ef5f3ce28c7069aab1d8d9d7d7fee28d44652a37a1aa4",
+  "raw_entry": "Package: php-luasandbox\nSource: php-luasandbox (4.1.0-1)\nVersion: 4.1.0-1+b1\nInstalled-Size: 110\nMaintainer: MediaWiki packaging team <mediawiki-debian@lists.wikimedia.org>\nArchitecture: amd64\nDepends: php | php-cli, libc6 (>= 2.34), liblua5.1-0, php-common (>= 1:7.0+33~), phpapi-20220829\nDescription: PHP extension that provides a sandboxed Lua environment\nHomepage: https://www.mediawiki.org/wiki/LuaSandbox\nDescription-md5: a88a912b9961dad3b4f3736ab1be0369\nSection: web\nPriority: optional\nFilename: pool/main/p/php-luasandbox/php-luasandbox_4.1.0-1+b1_amd64.deb\nSize: 31404\nMD5sum: e053128ff2f659825c10a156d054e797\nSHA256: 934a29e0128810d4b03ef5f3ce28c7069aab1d8d9d7d7fee28d44652a37a1aa4"
+}

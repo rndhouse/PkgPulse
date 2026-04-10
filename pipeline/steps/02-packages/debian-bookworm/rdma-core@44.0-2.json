@@ -1,0 +1,8 @@
+{
+  "package_id": "rdma-core@44.0-2",
+  "homepage": "https://github.com/linux-rdma/rdma-core",
+  "maintainer": "Benjamin Drung <bdrung@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "c2451f269d558cc92f05d8280b08b25cd3e03a6a4916c4c91005cb9618458439",
+  "raw_entry": "Package: rdma-core\nVersion: 44.0-2\nInstalled-Size: 211\nMaintainer: Benjamin Drung <bdrung@ubuntu.com>\nArchitecture: amd64\nReplaces: infiniband-diags (<< 2.0.0)\nDepends: lsb-base (>= 3.2-14~), udev, libc6 (>= 2.34), libnl-3-200 (>= 3.2.7), libsystemd0, libudev1 (>= 183)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: dmidecode, ethtool, iproute2\nBreaks: infiniband-diags (<< 2.0.0)\nDescription: RDMA core userspace infrastructure and documentation\nHomepage: https://github.com/linux-rdma/rdma-core\nDescription-md5: 74509a513e1c0b6b24ae460289072ec0\nSection: net\nPriority: optional\nFilename: pool/main/r/rdma-core/rdma-core_44.0-2_amd64.deb\nSize: 59464\nMD5sum: 52dcec784234a529afabd11ee530f007\nSHA256: c2451f269d558cc92f05d8280b08b25cd3e03a6a4916c4c91005cb9618458439"
+}

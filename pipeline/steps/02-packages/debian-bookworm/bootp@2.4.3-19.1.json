@@ -1,0 +1,8 @@
+{
+  "package_id": "bootp@2.4.3-19.1",
+  "homepage": "ftp://ftp.ntplx.net/pub/networking/bootp/",
+  "maintainer": "Anibal Monsalve Salazar <anibal@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e3f7065683f60eec799355a45e1a0c69d5b100a1efa9e7c33832c21846bfc0bd",
+  "raw_entry": "Package: bootp\nVersion: 2.4.3-19.1\nInstalled-Size: 205\nMaintainer: Anibal Monsalve Salazar <anibal@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), netbase, update-inetd\nDescription: server for the bootp protocol with DHCP support\nHomepage: ftp://ftp.ntplx.net/pub/networking/bootp/\nDescription-md5: fecd82a0cca42b2c7e5ec410b50e2641\nTag: admin::boot, interface::daemon, network::configuration, network::server,\n protocol::dhcp, role::program, use::configuring\nSection: net\nPriority: optional\nFilename: pool/main/b/bootp/bootp_2.4.3-19.1_amd64.deb\nSize: 64084\nMD5sum: 4dbf8b9d276c9c3aec85533c59051133\nSHA256: e3f7065683f60eec799355a45e1a0c69d5b100a1efa9e7c33832c21846bfc0bd"
+}

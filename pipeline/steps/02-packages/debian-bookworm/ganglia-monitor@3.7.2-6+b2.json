@@ -1,0 +1,8 @@
+{
+  "package_id": "ganglia-monitor@3.7.2-6+b2",
+  "homepage": "http://ganglia.info/",
+  "maintainer": "Marcos Fouces <marcos@debian.org>",
+  "original_maintainer": null,
+  "sha256": "34d403317f781a86fbfcd6a114a4ab74942d1e211044d193ab63597629589da1",
+  "raw_entry": "Package: ganglia-monitor\nSource: ganglia (3.7.2-6)\nVersion: 3.7.2-6+b2\nInstalled-Size: 252\nMaintainer: Marcos Fouces <marcos@debian.org>\nArchitecture: amd64\nDepends: libapr1 (>= 1.2.7), libc6 (>= 2.34), libconfuse2 (>= 3.2.1~), libganglia1 (= 3.7.2-6+b2), libpcre3, libtirpc3 (>= 1.0.2), zlib1g (>= 1:1.1.4), adduser, lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: cluster monitoring toolkit - node daemon\nHomepage: http://ganglia.info/\nDescription-md5: e6167c4774ceeb94f240d06dbcc5d219\nTag: admin::cluster, admin::monitoring, interface::daemon, network::server,\n network::service, role::program, use::monitor, works-with-format::xml\nSection: net\nPriority: optional\nFilename: pool/main/g/ganglia/ganglia-monitor_3.7.2-6+b2_amd64.deb\nSize: 75344\nMD5sum: a3726c26c8f56e972a9665355c1553e6\nSHA256: 34d403317f781a86fbfcd6a114a4ab74942d1e211044d193ab63597629589da1"
+}

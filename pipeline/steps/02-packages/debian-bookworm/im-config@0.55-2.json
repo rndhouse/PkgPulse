@@ -1,0 +1,8 @@
+{
+  "package_id": "im-config@0.55-2",
+  "homepage": "https://salsa.debian.org/input-method-team/im-config",
+  "maintainer": "Debian Input Method Team <debian-input-method@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "460aab7a97139799d0747571e90f5d093523f222f5fabd16192c4275419816b9",
+  "raw_entry": "Package: im-config\nVersion: 0.55-2\nInstalled-Size: 400\nMaintainer: Debian Input Method Team <debian-input-method@lists.debian.org>\nArchitecture: all\nProvides: im-switch\nDepends: gettext-base\nRecommends: x11-common, zenity | kdialog | kde-baseapps-bin (<< 4:16.08.3-2~) | whiptail\nConflicts: im-switch\nDescription: Input method configuration framework\nMulti-Arch: foreign\nHomepage: https://salsa.debian.org/input-method-team/im-config\nDescription-md5: 9445a1f2f884ad29ea2f4b0692472110\nTag: accessibility::input, admin::configuring, implemented-in::shell,\n role::program\nSection: x11\nPriority: optional\nFilename: pool/main/i/im-config/im-config_0.55-2_all.deb\nSize: 57336\nMD5sum: 437a549fa9df9f2301e77e1a6b7f8cb6\nSHA256: 460aab7a97139799d0747571e90f5d093523f222f5fabd16192c4275419816b9"
+}

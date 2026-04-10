@@ -1,0 +1,8 @@
+{
+  "package_id": "imagemagick-doc@8:6.9.11.60+dfsg-1.6+deb12u5",
+  "homepage": "https://www.imagemagick.org/",
+  "maintainer": "ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5915a461ab5de2352bbfd8609259ad57ee4e47b50f6bd0b17b41928174cd0bf8",
+  "raw_entry": "Package: imagemagick-doc\nSource: imagemagick\nVersion: 8:6.9.11.60+dfsg-1.6+deb12u5\nInstalled-Size: 13\nMaintainer: ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>\nArchitecture: all\nReplaces: imagemagick-doc (<< 8:6.9.2.10+dfsg-1~)\nDepends: imagemagick-6-common (= 8:6.9.11.60+dfsg-1.6+deb12u5), imagemagick-6-doc (>> 8:6.9.2.10+dfsg-1)\nPre-Depends: dpkg (>= 1.17.5)\nConflicts: imagemagick (<= 7:6.4.0)\nDescription: document files of ImageMagick -- dummy package\nMulti-Arch: foreign\nHomepage: https://www.imagemagick.org/\nDescription-md5: b0721b7d624a0d684407c0c9ca6fc3de\nTag: devel::doc, made-of::html, role::documentation\nSection: doc\nPriority: optional\nFilename: pool/main/i/imagemagick/imagemagick-doc_6.9.11.60+dfsg-1.6+deb12u5_all.deb\nSize: 1616\nMD5sum: 58e30c244280df07d6aedd5e92825eca\nSHA256: 5915a461ab5de2352bbfd8609259ad57ee4e47b50f6bd0b17b41928174cd0bf8"
+}

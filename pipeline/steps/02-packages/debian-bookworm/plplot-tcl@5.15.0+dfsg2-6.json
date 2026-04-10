@@ -1,0 +1,8 @@
+{
+  "package_id": "plplot-tcl@5.15.0+dfsg2-6",
+  "homepage": "http://www.plplot.org",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f84d899ef56217616014384b5912f7916053b7e7848a12902a68bb330ec674a5",
+  "raw_entry": "Package: plplot-tcl\nSource: plplot\nVersion: 5.15.0+dfsg2-6\nInstalled-Size: 687\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: iwidgets4, plplot-driver-xwin (= 5.15.0+dfsg2-6), libc6 (>= 2.14), libplplot17 (>= 5.15.0+dfsg), libtcl8.6 (>= 8.6.0), libtk8.6 (>= 8.6.0), libx11-6\nRecommends: plplot-tcl-bin\nDescription: Tcl/Tk support for PLplot, a plotting library\nHomepage: http://www.plplot.org\nDescription-md5: f48cc16d95409ce8988c70453b1f3aa6\nTag: devel::lang:tcl, interface::graphical, interface::x11, role::program,\n scope::utility, uitoolkit::tk, use::converting, works-with::image,\n works-with::image:vector, x11::application\nSection: math\nPriority: optional\nFilename: pool/main/p/plplot/plplot-tcl_5.15.0+dfsg2-6_amd64.deb\nSize: 187736\nMD5sum: 3553f6b362a267ff4b9217ce9a0b7256\nSHA256: f84d899ef56217616014384b5912f7916053b7e7848a12902a68bb330ec674a5"
+}

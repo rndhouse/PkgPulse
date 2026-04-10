@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam0g-dev@1.5.2-6+deb12u2",
+  "homepage": "http://www.linux-pam.org/",
+  "maintainer": "Sam Hartman <hartmans@debian.org>",
+  "original_maintainer": null,
+  "sha256": "acee39196e2e3ccf51fd7ccdf1247d7a4bd061cd6fd17c277eccbdcc87d6b6f1",
+  "raw_entry": "Package: libpam0g-dev\nSource: pam\nVersion: 1.5.2-6+deb12u2\nInstalled-Size: 409\nMaintainer: Sam Hartman <hartmans@debian.org>\nArchitecture: amd64\nProvides: libpam-dev\nDepends: libpam0g (= 1.5.2-6+deb12u2), libc6-dev | libc-dev\nDescription: Development files for PAM\nMulti-Arch: same\nHomepage: http://www.linux-pam.org/\nDescription-md5: 61cf45bcc7cd0edb21f16d49deed0ea2\nTag: devel::library, role::devel-lib, role::program,\n security::authentication, use::configuring\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/pam/libpam0g-dev_1.5.2-6+deb12u2_amd64.deb\nSize: 147992\nMD5sum: 6452e5b62c96c3eab782b67607b3d174\nSHA256: acee39196e2e3ccf51fd7ccdf1247d7a4bd061cd6fd17c277eccbdcc87d6b6f1"
+}

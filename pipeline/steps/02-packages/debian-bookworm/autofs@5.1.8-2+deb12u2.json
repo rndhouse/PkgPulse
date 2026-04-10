@@ -1,0 +1,8 @@
+{
+  "package_id": "autofs@5.1.8-2+deb12u2",
+  "homepage": "https://www.kernel.org/pub/linux/daemons/autofs/v5/",
+  "maintainer": "Mike Gabriel <sunweaver@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f860143a8b12a3c341c4284d5d52573fa7e490d23a578511c10f84a125502f84",
+  "raw_entry": "Package: autofs\nVersion: 5.1.8-2+deb12u2\nInstalled-Size: 921\nMaintainer: Mike Gabriel <sunweaver@debian.org>\nArchitecture: amd64\nReplaces: autofs5 (<< 5.0.6-1~)\nProvides: autofs5\nDepends: libc6 (>= 2.34), libnsl2 (>= 1.0), libtirpc3 (>= 1.0.2), libxml2 (>= 2.7.4), ucf\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: nfs-common, kmod | module-init-tools, e2fsprogs\nBreaks: autofs5 (<< 5.0.6-1~)\nDescription: kernel-based automounter for Linux\nHomepage: https://www.kernel.org/pub/linux/daemons/autofs/v5/\nDescription-md5: c2943d4026686519e74f5ea404af6a90\nTag: admin::filesystem, hardware::storage, implemented-in::c,\n interface::daemon, role::program, scope::utility\nSection: utils\nPriority: optional\nFilename: pool/main/a/autofs/autofs_5.1.8-2+deb12u2_amd64.deb\nSize: 284044\nMD5sum: 09b4014ad64bf39580a1848158e6f090\nSHA256: f860143a8b12a3c341c4284d5d52573fa7e490d23a578511c10f84a125502f84"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gettext@0.21-4ubuntu4",
+  "homepage": "https://www.gnu.org/software/gettext/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Santiago Vila <sanvila@debian.org>",
+  "sha256": "d7ca7d040b80cfeef9f85248af63f5796d8ebc59c95a37e942de85b602e9baac",
+  "raw_entry": "Package: gettext\nArchitecture: amd64\nVersion: 0.21-4ubuntu4\nMulti-Arch: foreign\nPriority: optional\nSection: devel\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Santiago Vila <sanvila@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2636\nDepends: libc6 (>= 2.34), libgomp1 (>= 6), libunistring2 (>= 1.0), libxml2 (>= 2.9.1), gettext-base, dpkg (>= 1.15.4) | install-info\nRecommends: curl | wget | lynx\nSuggests: gettext-doc, autopoint, libasprintf-dev, libgettextpo-dev\nBreaks: autopoint (<= 0.17-11)\nFilename: pool/main/g/gettext/gettext_0.21-4ubuntu4_amd64.deb\nSize: 867856\nMD5sum: e0dfe9f2022ae8db726b56f426a97a7d\nSHA1: 55f0cfddcc562a3ef5cf99c489af1389737796b8\nSHA256: d7ca7d040b80cfeef9f85248af63f5796d8ebc59c95a37e942de85b602e9baac\nSHA512: e542d814997a026114155a8a8bc9f72772afd201c44c67209aee2cf95b4e4233cda4198c10397e2eaf42ded5ee7c57fd3255e211d50b678bb0e32bf0ef07eea8\nHomepage: https://www.gnu.org/software/gettext/\nDescription: GNU Internationalization utilities\nTask: ubuntu-mate-core, ubuntu-mate-desktop\nDescription-md5: 0db85b3962766eeef57d5324263a308e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "colord@1.4.6-2.2",
+  "homepage": "https://www.freedesktop.org/software/colord/",
+  "maintainer": "Christopher James Halse Rogers <raof@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "2a1f7dd456df316e03d7ec21edcaef3cbb61643f8ebcbce4454e4db796babb66",
+  "raw_entry": "Package: colord\nVersion: 1.4.6-2.2\nInstalled-Size: 948\nMaintainer: Christopher James Halse Rogers <raof@ubuntu.com>\nArchitecture: amd64\nDepends: acl, adduser, colord-data, polkitd | policykit-1 (>= 0.103), dconf-gsettings-backend | gsettings-backend, libc6 (>= 2.34), libcolord2 (>= 1.4.3), libcolorhug2 (>= 0.1.30), libdbus-1-3 (>= 1.9.14), libglib2.0-0 (>= 2.58), libgudev-1.0-0 (>= 146), libgusb2 (>= 0.2.7), liblcms2-2 (>= 2.2+git20110628), libpolkit-gobject-1-0 (>= 0.103), libsane1 (>= 1.0.27), libsqlite3-0 (>= 3.5.9), libsystemd0\nSuggests: colord-sensor-argyll\nDescription: system service to manage device colour profiles -- system daemon\nMulti-Arch: foreign\nHomepage: https://www.freedesktop.org/software/colord/\nDescription-md5: 64e70acbf5b727798902cde7ba73ee66\nTag: implemented-in::c, interface::daemon, role::program\nSection: graphics\nPriority: optional\nFilename: pool/main/c/colord/colord_1.4.6-2.2_amd64.deb\nSize: 195092\nMD5sum: 241ccc1c46a7b95de34c44f721f35eea\nSHA256: 2a1f7dd456df316e03d7ec21edcaef3cbb61643f8ebcbce4454e4db796babb66"
+}

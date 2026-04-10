@@ -1,0 +1,8 @@
+{
+  "package_id": "ifupdown-extra@0.33+nmu1",
+  "homepage": null,
+  "maintainer": "Javier Fernandez-Sanguino Peña <jfs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3211786dbc267de18cf88d391ea6b02cd0f31623ed14931395fa987135d3d15b",
+  "raw_entry": "Package: ifupdown-extra\nVersion: 0.33+nmu1\nInstalled-Size: 103\nMaintainer: Javier Fernandez-Sanguino Peña <jfs@debian.org>\nArchitecture: all\nDepends: lsb-base, iproute2, iputils-ping | ping, netcat-openbsd | ncat, iputils-arping | arping, net-tools, host, curl\nPre-Depends: dpkg (>= 1.15.7.2)\nRecommends: ethtool, ndisc6\nConflicts: debian-goodies (<< 0.39)\nDescription: Network scripts for ifupdown\nDescription-md5: c953dc7fe8401eca495e66e61ccf450f\nTag: admin::configuring, network::configuration, network::routing,\n role::program, scope::utility, use::checking, use::configuring,\n works-with::network-traffic\nSection: admin\nPriority: optional\nFilename: pool/main/i/ifupdown-extra/ifupdown-extra_0.33+nmu1_all.deb\nSize: 24224\nMD5sum: 85b347f3c4a69d40263016f499403d0d\nSHA256: 3211786dbc267de18cf88d391ea6b02cd0f31623ed14931395fa987135d3d15b"
+}

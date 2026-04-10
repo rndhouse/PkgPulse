@@ -1,0 +1,8 @@
+{
+  "package_id": "libtesseract-dev@5.3.0-2",
+  "homepage": "https://github.com/tesseract-ocr/",
+  "maintainer": "Alexander Pozdnyakov <almipo@mail.ru>",
+  "original_maintainer": null,
+  "sha256": "a899cc7c6c7af8c2a5488f886483f29c730389dcf97a5a614b9df1a72348b7fa",
+  "raw_entry": "Package: libtesseract-dev\nSource: tesseract\nVersion: 5.3.0-2\nInstalled-Size: 7312\nMaintainer: Alexander Pozdnyakov <almipo@mail.ru>\nArchitecture: amd64\nReplaces: tesseract-ocr-dev (<< 3.0.1-1~)\nDepends: libtesseract5 (= 5.3.0-2), libleptonica-dev, libarchive-dev, libcurl4-dev | libcurl4-gnutls-dev\nBreaks: tesseract-ocr-dev (<< 3.0.1-1~)\nDescription: Development files for the tesseract command line OCR tool\nMulti-Arch: same\nHomepage: https://github.com/tesseract-ocr/\nDescription-md5: f6e772057deff3bcd995b32a578efb48\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/t/tesseract/libtesseract-dev_5.3.0-2_amd64.deb\nSize: 1494960\nMD5sum: 440e631601f9e92e551ff86565a90112\nSHA256: a899cc7c6c7af8c2a5488f886483f29c730389dcf97a5a614b9df1a72348b7fa"
+}

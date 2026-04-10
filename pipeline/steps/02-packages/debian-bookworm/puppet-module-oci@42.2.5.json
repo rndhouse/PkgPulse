@@ -1,0 +1,8 @@
+{
+  "package_id": "puppet-module-oci@42.2.5",
+  "homepage": "https://salsa.debian.org/openstack-team/debian/openstack-cluster-installer",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "46090bffb184f09eb0b470d729be3022ea110341581d23440ecc59f735b28c4b",
+  "raw_entry": "Package: puppet-module-oci\nSource: openstack-cluster-installer\nVersion: 42.2.5\nInstalled-Size: 639\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: openstack-puppet-modules, puppet-module-aboe-chrony, puppet-module-camptocamp-postfix, puppet-module-cristifalcas-etcd, puppet-module-deric-zookeeper, puppet-module-etcddiscovery, puppet-module-magnum, puppet-module-pcfens-filebeat, puppet-module-placement, puppet-module-puppetlabs-cron-core, puppet-module-puppetlabs-mount-core, puppet-module-puppetlabs-mysql (>= 8.1.0), puppet-module-saz-ssh, puppet-module-tempest, puppet-module-voxpupuli-alternatives, puppet-module-voxpupuli-collectd\nDescription: automatic PXE and puppet-master installer for OpenStack - puppet module\nHomepage: https://salsa.debian.org/openstack-team/debian/openstack-cluster-installer\nDescription-md5: a57908137d2648b7836fbc4646232dd0\nSection: net\nPriority: optional\nFilename: pool/main/o/openstack-cluster-installer/puppet-module-oci_42.2.5_all.deb\nSize: 81580\nMD5sum: ca82dabff2591cd6c854f4d1496ed823\nSHA256: 46090bffb184f09eb0b470d729be3022ea110341581d23440ecc59f735b28c4b"
+}

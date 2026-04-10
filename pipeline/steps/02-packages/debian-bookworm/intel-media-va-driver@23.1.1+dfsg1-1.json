@@ -1,0 +1,8 @@
+{
+  "package_id": "intel-media-va-driver@23.1.1+dfsg1-1",
+  "homepage": "https://github.com/intel/media-driver",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c4df8a55dd645ca67caad7a5c3c1a7cfe363bd16e9a48393dfc4a2b1742b5388",
+  "raw_entry": "Package: intel-media-va-driver\nSource: intel-media-driver\nVersion: 23.1.1+dfsg1-1\nInstalled-Size: 14168\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nProvides: va-driver\nDepends: libva-driver-abi-1.17, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libigdgmm12 (>= 22.3.3+ds1), libstdc++6 (>= 11)\nDescription: VAAPI driver for the Intel GEN8+ Graphics family\nMulti-Arch: same\nHomepage: https://github.com/intel/media-driver\nDescription-md5: 0bc04cc9f325da8c27e992628b428e97\nSection: video\nPriority: optional\nFilename: pool/main/i/intel-media-driver/intel-media-va-driver_23.1.1+dfsg1-1_amd64.deb\nSize: 2881740\nMD5sum: adacf15639f600175f4fb50d30ee989b\nSHA256: c4df8a55dd645ca67caad7a5c3c1a7cfe363bd16e9a48393dfc4a2b1742b5388"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "apt-dater@1.0.4-7",
+  "homepage": "https://github.com/DE-IBH/apt-dater",
+  "maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b661a5e77e741b51d1044d7460a076573af0e8807fdae62b4e8d150396d40e32",
+  "raw_entry": "Package: apt-dater\nVersion: 1.0.4-7\nInstalled-Size: 285\nMaintainer: Patrick Matthäi <pmatthaei@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libglib2.0-0 (>= 2.33.14), libncursesw6 (>= 6), libpopt0 (>= 1.14), libtcl8.6 (>= 8.6.0), libtinfo6 (>= 6), libxml2 (>= 2.7.4), perl:any, libxml-writer-perl, libglib-perl, tmux, lockfile-progs | procmail, openssh-client\nSuggests: apt-dater-host, xsltproc\nDescription: terminal-based remote package update manager\nHomepage: https://github.com/DE-IBH/apt-dater\nDescription-md5: 7f58a625b0d0a2bf7e57283f92a8be8d\nTag: admin::automation, admin::package-management, implemented-in::c,\n protocol::ssh, role::program, scope::application, uitoolkit::ncurses\nSection: admin\nPriority: optional\nFilename: pool/main/a/apt-dater/apt-dater_1.0.4-7_amd64.deb\nSize: 79260\nMD5sum: f51ba7b343aadc3aff03e15b8d867746\nSHA256: b661a5e77e741b51d1044d7460a076573af0e8807fdae62b4e8d150396d40e32"
+}

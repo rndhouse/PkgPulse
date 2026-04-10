@@ -1,0 +1,8 @@
+{
+  "package_id": "libtrapperkeeper-webserver-jetty9-clojure@4.4.1-5",
+  "homepage": "https://github.com/puppetlabs/trapperkeeper-webserver-jetty9",
+  "maintainer": "Debian Clojure Maintainers <team+clojure@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "02b6500a88eeff3212626fed77820024f470a9f4da293c48ae82a42ae1dd0f96",
+  "raw_entry": "Package: libtrapperkeeper-webserver-jetty9-clojure\nSource: trapperkeeper-webserver-jetty9-clojure\nVersion: 4.4.1-5\nInstalled-Size: 432\nMaintainer: Debian Clojure Maintainers <team+clojure@tracker.debian.org>\nArchitecture: all\nDepends: libclojure-java, libjanino-java, libjava-jmx-clojure, libjetty9-extra-java, libjetty9-java, libkitchensink-clojure (>= 3.1.1-2), libprismatic-schema-clojure (>= 1.1.12), libpuppetlabs-i18n-clojure (>= 0.9.0-2), libring-codec-clojure (>= 1.1.2), libring-servlet-clojure, libservlet-api-java, libslf4j-java, libssl-utils-clojure (>= 3.1.0), libtools-logging-clojure, libtrapperkeeper-clojure (>= 3.1.0), libtrapperkeeper-filesystem-watcher-clojure (>= 1.2.2-2), libordered-clojure\nBreaks: puppetserver (<= 7.9.4-2)\nDescription: trapperkeeper webserver service\nHomepage: https://github.com/puppetlabs/trapperkeeper-webserver-jetty9\nDescription-md5: 73eac4f589e5eb757b263af187c894fa\nSection: java\nPriority: optional\nFilename: pool/main/t/trapperkeeper-webserver-jetty9-clojure/libtrapperkeeper-webserver-jetty9-clojure_4.4.1-5_all.deb\nSize: 213140\nMD5sum: 7db5d0218c96b582fa918f75d2b106c1\nSHA256: 02b6500a88eeff3212626fed77820024f470a9f4da293c48ae82a42ae1dd0f96"
+}

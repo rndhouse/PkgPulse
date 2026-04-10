@@ -1,0 +1,8 @@
+{
+  "package_id": "resource-agents@1:4.12.0-2",
+  "homepage": "https://github.com/ClusterLabs/resource-agents",
+  "maintainer": "Debian HA Maintainers <debian-ha-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "8e4194dc833f7fa83ea976516774a8ad1cbb4a362037d1efbf217e97b1f27b43",
+  "raw_entry": "Package: resource-agents\nVersion: 1:4.12.0-2\nInstalled-Size: 2985\nMaintainer: Debian HA Maintainers <debian-ha-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: resource-agents-dev\nDepends: libc6 (>= 2.34), libnet1 (>= 1.1.2.1), libplumb2, python3:any, bc, cluster-glue, gawk\nRecommends: libxml2-utils, net-tools, python3-googleapi\nDescription: Cluster Resource Agents\nHomepage: https://github.com/ClusterLabs/resource-agents\nDescription-md5: 349ae7e0c9c60a551681ce0c655b159e\nSection: admin\nPriority: optional\nFilename: pool/main/r/resource-agents/resource-agents_4.12.0-2_amd64.deb\nSize: 717280\nMD5sum: 0716c797f4464077a17c192093c2c3d6\nSHA256: 8e4194dc833f7fa83ea976516774a8ad1cbb4a362037d1efbf217e97b1f27b43"
+}

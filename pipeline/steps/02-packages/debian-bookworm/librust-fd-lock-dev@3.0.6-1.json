@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-fd-lock-dev@3.0.6-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "878a9a54a54acd53e90642201ff8ced87292f7d5294db513d5486baa7964a7ba",
+  "raw_entry": "Package: librust-fd-lock-dev\nSource: rust-fd-lock\nVersion: 3.0.6-1\nInstalled-Size: 85\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-fd-lock+default-dev (= 3.0.6-1), librust-fd-lock-3+default-dev (= 3.0.6-1), librust-fd-lock-3-dev (= 3.0.6-1), librust-fd-lock-3.0+default-dev (= 3.0.6-1), librust-fd-lock-3.0-dev (= 3.0.6-1), librust-fd-lock-3.0.6+default-dev (= 3.0.6-1), librust-fd-lock-3.0.6-dev (= 3.0.6-1)\nDepends: librust-cfg-if-1+default-dev, librust-rustix-0.35+default-dev (>= 0.35.6-~~), librust-rustix-0.35+fs-dev (>= 0.35.6-~~)\nDescription: Advisory cross-platform lock on a file using a file descriptor to it - Rust source code\nMulti-Arch: same\nDescription-md5: 46465c4701606ae34eba102a12408fe4\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-fd-lock/librust-fd-lock-dev_3.0.6-1_amd64.deb\nSize: 15648\nMD5sum: 0b0dfc353f0fd9d7ed977dfa962f6306\nSHA256: 878a9a54a54acd53e90642201ff8ced87292f7d5294db513d5486baa7964a7ba"
+}

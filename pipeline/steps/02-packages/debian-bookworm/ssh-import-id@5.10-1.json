@@ -1,0 +1,8 @@
+{
+  "package_id": "ssh-import-id@5.10-1",
+  "homepage": "http://launchpad.net/ssh-import-id",
+  "maintainer": "Andrew Starr-Bochicchio <asb@debian.org>",
+  "original_maintainer": null,
+  "sha256": "065a352869473d7fc4762e4fe35b1a3f28e8bda72330aa592b34e6baae69c75b",
+  "raw_entry": "Package: ssh-import-id\nVersion: 5.10-1\nInstalled-Size: 52\nMaintainer: Andrew Starr-Bochicchio <asb@debian.org>\nArchitecture: all\nDepends: ca-certificates, openssh-client, python3-requests (>= 1.1.0), python3-distro, wget, python3:any\nRecommends: openssh-server\nDescription: securely retrieve an SSH public key and install it locally\nHomepage: http://launchpad.net/ssh-import-id\nDescription-md5: 28404285c28db44d2e1c02dc4290d166\nSection: misc\nPriority: optional\nFilename: pool/main/s/ssh-import-id/ssh-import-id_5.10-1_all.deb\nSize: 13340\nMD5sum: de484aba94aacffb3be0dd06ba0ede95\nSHA256: 065a352869473d7fc4762e4fe35b1a3f28e8bda72330aa592b34e6baae69c75b"
+}

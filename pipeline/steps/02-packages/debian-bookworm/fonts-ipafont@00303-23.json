@@ -1,0 +1,8 @@
+{
+  "package_id": "fonts-ipafont@00303-23",
+  "homepage": "https://moji.or.jp/ipafont/",
+  "maintainer": "Debian Fonts Task Force <debian-fonts@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "38260b713d1f30de9cdba868e8dd74b81b6a88c39ecf7081df87d2780f32c11c",
+  "raw_entry": "Package: fonts-ipafont\nVersion: 00303-23\nInstalled-Size: 34\nMaintainer: Debian Fonts Task Force <debian-fonts@lists.debian.org>\nArchitecture: all\nReplaces: otf-ipafont (<< 00303-1)\nDepends: fonts-ipafont-gothic, fonts-ipafont-mincho\nPre-Depends: dpkg (>= 1.15.6~)\nBreaks: otf-ipafont (<< 00303-1), ttf-ipafont (<= 00203-13)\nDescription: Japanese OpenType font set (Mincho and Gothic)\nMulti-Arch: foreign\nHomepage: https://moji.or.jp/ipafont/\nDescription-md5: 565e35c4818db1d5b865d8a7e3706f5c\nTag: culture::japanese, made-of::font, role::data, role::metapackage,\n x11::font\nSection: fonts\nPriority: optional\nFilename: pool/main/f/fonts-ipafont/fonts-ipafont_00303-23_all.deb\nSize: 12560\nMD5sum: d42e5c5d1f0d8b5b96602a2ea2f188d3\nSHA256: 38260b713d1f30de9cdba868e8dd74b81b6a88c39ecf7081df87d2780f32c11c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "krb5-admin-server@1.20.1-2+deb12u4",
+  "homepage": "https://web.mit.edu/kerberos/",
+  "maintainer": "Sam Hartman <hartmans@debian.org>",
+  "original_maintainer": null,
+  "sha256": "99488a1fd7862a95831bd943b8baf7f8f1d7b4c5f687043798a0a0126c3209fe",
+  "raw_entry": "Package: krb5-admin-server\nSource: krb5\nVersion: 1.20.1-2+deb12u4\nInstalled-Size: 333\nMaintainer: Sam Hartman <hartmans@debian.org>\nArchitecture: amd64\nDepends: debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libgssapi-krb5-2 (>= 1.17), libgssrpc4 (>= 1.12~beta2+dfsg), libk5crypto3 (>= 1.18.2), libkadm5srv-mit12 (>= 1.18.2), libkdb5-10 (>= 1.20.1), libkrb5-3 (= 1.20.1-2+deb12u4), libkrb5support0 (>= 1.13~alpha1+dfsg), libss2 (>= 1.01), libverto1 (>= 0.2.4), krb5-kdc (>= 1.10+dfsg~), lsb-base (>= 3.0-6)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: MIT Kerberos master server (kadmind)\nMulti-Arch: foreign\nHomepage: https://web.mit.edu/kerberos/\nDescription-md5: 768e84fbe9ad60b9ec2130a96ea21ea4\nTag: admin::user-management, implemented-in::c, interface::daemon,\n network::server, protocol::kerberos, role::program,\n security::authentication\nSection: net\nPriority: optional\nFilename: pool/main/k/krb5/krb5-admin-server_1.20.1-2+deb12u4_amd64.deb\nSize: 94192\nMD5sum: bc985019dbbd2bea50872c56c3ace317\nSHA256: 99488a1fd7862a95831bd943b8baf7f8f1d7b4c5f687043798a0a0126c3209fe"
+}

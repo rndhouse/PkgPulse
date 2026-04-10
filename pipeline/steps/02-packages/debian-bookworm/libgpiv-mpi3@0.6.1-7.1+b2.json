@@ -1,0 +1,8 @@
+{
+  "package_id": "libgpiv-mpi3@0.6.1-7.1+b2",
+  "homepage": "http://libgpiv.sourceforge.net/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f4e9e19bef70176d71c662767ed01db40c8828195c871988984006fdf78d47dc",
+  "raw_entry": "Package: libgpiv-mpi3\nSource: libgpiv (0.6.1-7.1)\nVersion: 0.6.1-7.1+b2\nInstalled-Size: 247\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libgpiv3-common (= 0.6.1-7.1+b2), libc6 (>= 2.29), libfftw3-double3 (>= 3.3.5), libglib2.0-0 (>= 2.35.9), libgomp1 (>= 4.9), libgsl27 (>= 2.7.1), libhdf5-103-1, libpng16-16 (>= 1.6.2-1)\nConflicts: libgpiv3\nDescription: library for Particle Image Velocimetry (PIV) - MPI version\nHomepage: http://libgpiv.sourceforge.net/\nDescription-md5: 096864e840ebfad22ffc8b0daeb9610e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libg/libgpiv/libgpiv-mpi3_0.6.1-7.1+b2_amd64.deb\nSize: 88420\nMD5sum: c65ee32410d5311a7b6b5bf5aaca8a48\nSHA256: f4e9e19bef70176d71c662767ed01db40c8828195c871988984006fdf78d47dc"
+}

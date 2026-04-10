@@ -1,0 +1,8 @@
+{
+  "package_id": "libyubikey-udev@1.20.0-3",
+  "homepage": "https://developers.yubico.com/yubikey-personalization/",
+  "maintainer": "Debian Authentication Maintainers <team+auth@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fcfd0f3fa9c5d2b5987ce10f1427e4eee6feb8adfab3fd9b825f21284d40bf54",
+  "raw_entry": "Package: libyubikey-udev\nSource: yubikey-personalization\nVersion: 1.20.0-3\nInstalled-Size: 54\nMaintainer: Debian Authentication Maintainers <team+auth@tracker.debian.org>\nArchitecture: all\nReplaces: libykpers-1-1 (<< 1.19.3)\nDepends: udev\nBreaks: libykpers-1-1 (<< 1.19.3)\nDescription: udev rules for unprivileged access to YubiKeys\nMulti-Arch: foreign\nHomepage: https://developers.yubico.com/yubikey-personalization/\nDescription-md5: 838dead41765ab19cb1c0a6c22a82ce0\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/y/yubikey-personalization/libyubikey-udev_1.20.0-3_all.deb\nSize: 41748\nMD5sum: 71e3d796e2c25e86df712cccbb1dd48c\nSHA256: fcfd0f3fa9c5d2b5987ce10f1427e4eee6feb8adfab3fd9b825f21284d40bf54"
+}

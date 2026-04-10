@@ -1,0 +1,8 @@
+{
+  "package_id": "gifti-bin@1.0.9-6",
+  "homepage": "http://www.nitrc.org/projects/gifti",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cd2760224590557ffbdc769836f582be63c240e739f974bbe35221d65a102457",
+  "raw_entry": "Package: gifti-bin\nSource: gifticlib\nVersion: 1.0.9-6\nInstalled-Size: 104\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libgiftiio0 (>= 1.0.9), libniftiio2 (>= 3.0.1)\nDescription: tools shipped with the GIFTI library\nHomepage: http://www.nitrc.org/projects/gifti\nDescription-md5: f0f940dbb5976ff7387b3eae3ecbd19d\nTag: role::program\nSection: utils\nPriority: optional\nFilename: pool/main/g/gifticlib/gifti-bin_1.0.9-6_amd64.deb\nSize: 34096\nMD5sum: 3936bff830179ad4b5ee4660f7516c32\nSHA256: cd2760224590557ffbdc769836f582be63c240e739f974bbe35221d65a102457"
+}

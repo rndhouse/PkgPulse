@@ -1,0 +1,8 @@
+{
+  "package_id": "elpa-php-mode@1.24.2-2",
+  "homepage": "https://github.com/emacs-php/php-mode",
+  "maintainer": "Debian Emacsen team <debian-emacsen@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e8730f2c557639b185f7bfc1bd223ee2104824bd3148d1d4e5124c14439bd5d4",
+  "raw_entry": "Package: elpa-php-mode\nSource: php-elisp\nVersion: 1.24.2-2\nInstalled-Size: 302\nMaintainer: Debian Emacsen team <debian-emacsen@lists.debian.org>\nArchitecture: all\nReplaces: php-elisp (<< 1.21.4-1~)\nProvides: php-elisp\nDepends: dh-elpa-helper, emacsen-common\nRecommends: emacs (>= 46.0)\nSuggests: elpa-flycheck, elpa-imenu-list, elpa-web-mode, php8.2-cli | php8.2 | php-cli, php-codesniffer, php8.2-dev | php-dev, phpunit\nEnhances: emacs\nBreaks: php-elisp (<< 1.21.4-1~)\nDescription: PHP Mode for GNU Emacs\nHomepage: https://github.com/emacs-php/php-mode\nDescription-md5: ba651b1e3ea4735a0275b98ce4c2f035\nTag: devel::lang:php, implemented-in::lisp, role::plugin, suite::emacs,\n works-with::software:source\nSection: lisp\nPriority: optional\nFilename: pool/main/p/php-elisp/elpa-php-mode_1.24.2-2_all.deb\nSize: 81768\nMD5sum: 02df2be7e135c13939e2312344c6de7d\nSHA256: e8730f2c557639b185f7bfc1bd223ee2104824bd3148d1d4e5124c14439bd5d4"
+}

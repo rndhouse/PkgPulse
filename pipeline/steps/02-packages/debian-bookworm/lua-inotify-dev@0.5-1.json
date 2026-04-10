@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-inotify-dev@0.5-1",
+  "homepage": "https://github.com/hoelzro/linotify",
+  "maintainer": "Sophie Brun <sophie@freexian.com>",
+  "original_maintainer": null,
+  "sha256": "e751d7b9ed5813657cec019dcd565ba1a646d13b5f0149eae647d5b8f280565a",
+  "raw_entry": "Package: lua-inotify-dev\nSource: lua-inotify\nVersion: 0.5-1\nInstalled-Size: 65\nMaintainer: Sophie Brun <sophie@freexian.com>\nArchitecture: amd64\nProvides: lua5.1-inotify-dev, lua5.2-inotify-dev, lua5.3-inotify-dev\nDepends: lua-inotify (= 0.5-1)\nDescription: inotify bindings for Lua (development files)\nMulti-Arch: same\nHomepage: https://github.com/hoelzro/linotify\nDescription-md5: cb679a865d12e9006c421e269c2e1d26\nLua-Versions: 5.1 5.2 5.3\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/lua-inotify/lua-inotify-dev_0.5-1_amd64.deb\nSize: 6768\nMD5sum: 27782883881e9eb6d700e5a1f62c8939\nSHA256: e751d7b9ed5813657cec019dcd565ba1a646d13b5f0149eae647d5b8f280565a"
+}

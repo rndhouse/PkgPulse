@@ -1,0 +1,8 @@
+{
+  "package_id": "dia@0.97.3+git20220525-5",
+  "homepage": "https://wiki.gnome.org/Apps/Dia/",
+  "maintainer": "Philippe SWARTVAGHER <phil.swart@gmx.fr>",
+  "original_maintainer": null,
+  "sha256": "d81198b90f4dd08f141d79d6d1bf15e77675ca44d4b6d3ca1de17cc10c241b93",
+  "raw_entry": "Package: dia\nVersion: 0.97.3+git20220525-5\nInstalled-Size: 3908\nMaintainer: Philippe SWARTVAGHER <phil.swart@gmx.fr>\nArchitecture: amd64\nReplaces: dia-common (<< 0.97.3+git20160930-10~), dia-libs (<< 0.97.3+git20160904-1~)\nDepends: libc6 (>= 2.34), libcairo2 (>= 1.12.0), libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.30.1), libglib2.0-0 (>= 2.57.2), libgraphene-1.0-0 (>= 1.9.4), libgtk2.0-0 (>= 2.24.0), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libpoppler126 (>= 22.12.0), libpython3.11 (>= 3.11.0), libstdc++6 (>= 11), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4), dia-common (= 0.97.3+git20220525-5), gir1.2-gtk-2.0\nRecommends: fonts-urw-base35, dia-shapes\nBreaks: dia-common (<< 0.97.3+git20160930-10~), dia-libs (<< 0.97.3+git20160904-1~)\nDescription: Diagram editor\nHomepage: https://wiki.gnome.org/Apps/Dia/\nDescription-md5: 018aa331acc6ffa4e440b38dd58114c1\nTag: implemented-in::c, interface::graphical, interface::x11, role::program,\n scope::application, suite::gnu, uitoolkit::gtk, use::editing,\n works-with::image, works-with::image:vector, x11::application\nSection: graphics\nPriority: optional\nFilename: pool/main/d/dia/dia_0.97.3+git20220525-5_amd64.deb\nSize: 1009536\nMD5sum: 76875abef7af9484c89da1d954204512\nSHA256: d81198b90f4dd08f141d79d6d1bf15e77675ca44d4b6d3ca1de17cc10c241b93"
+}

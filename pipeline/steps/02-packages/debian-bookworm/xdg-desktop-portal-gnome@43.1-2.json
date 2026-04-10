@@ -1,0 +1,8 @@
+{
+  "package_id": "xdg-desktop-portal-gnome@43.1-2",
+  "homepage": "https://gitlab.gnome.org/GNOME/xdg-desktop-portal-gnome",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e34f3a5b7904accf6eb7517c441c815b4de5e251487b03af4bed83ef07c1f406",
+  "raw_entry": "Package: xdg-desktop-portal-gnome\nVersion: 43.1-2\nInstalled-Size: 1000\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: xdg-desktop-portal-backend (= 1.7.1)\nDepends: dbus-user-session | dbus-x11, gsettings-desktop-schemas, xdg-desktop-portal (>= 1.15.0), xdg-desktop-portal-gtk, dconf-gsettings-backend | gsettings-backend, libadwaita-1-0 (>= 1.0.0), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libfontconfig1 (>= 2.12.6), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.55.1), libgnome-bg-4-2 (>= 3.17.92), libgnome-desktop-4-2 (>= 3.17.92), libgtk-4-1 (>= 4.0.0), libx11-6\nRecommends: gnome-shell (>= 41~) | budgie-desktop (>= 10.5.3-3~), gnome-settings-daemon (>= 41~)\nSuggests: accountsservice, evince\nDescription: GNOME portal backend for xdg-desktop-portal\nMulti-Arch: foreign\nHomepage: https://gitlab.gnome.org/GNOME/xdg-desktop-portal-gnome\nDescription-md5: 48e6db76e7ddf15403a8632bb6fae9b8\nTag: uitoolkit::gtk\nSection: gnome\nPriority: optional\nFilename: pool/main/x/xdg-desktop-portal-gnome/xdg-desktop-portal-gnome_43.1-2_amd64.deb\nSize: 174808\nMD5sum: 9d4376c52afccfda6cb8c1eee6951576\nSHA256: e34f3a5b7904accf6eb7517c441c815b4de5e251487b03af4bed83ef07c1f406"
+}

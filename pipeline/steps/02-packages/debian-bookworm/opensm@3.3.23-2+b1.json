@@ -1,0 +1,8 @@
+{
+  "package_id": "opensm@3.3.23-2+b1",
+  "homepage": "https://github.com/linux-rdma/opensm",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "468ac4c33acc7fe2a788d73adf3f3f2613cb134fcaf765aae6276d0d44c7168f",
+  "raw_entry": "Package: opensm\nSource: opensm (3.3.23-2)\nVersion: 3.3.23-2+b1\nInstalled-Size: 1231\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nDepends: infiniband-diags, libopensm9 (= 3.3.23-2+b1), lsb-base, libc6 (>= 2.34), libosmcomp5 (>= 3.3.22), libosmvendor5 (>= 3.3.22), libwrap0 (>= 7.6-4~)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: InfiniBand subnet manager\nHomepage: https://github.com/linux-rdma/opensm\nDescription-md5: aa0213ccb9da6844f500ef5a01217d72\nTag: implemented-in::c, role::program\nSection: net\nPriority: optional\nFilename: pool/main/o/opensm/opensm_3.3.23-2+b1_amd64.deb\nSize: 458764\nMD5sum: e560bb35c0748bbe0330d04fb8690a82\nSHA256: 468ac4c33acc7fe2a788d73adf3f3f2613cb134fcaf765aae6276d0d44c7168f"
+}

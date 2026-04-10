@@ -1,0 +1,8 @@
+{
+  "package_id": "varnish-redis@15.1-1",
+  "homepage": "https://github.com/carlosabalde/libvmod-redis/",
+  "maintainer": "Varnish Package Maintainers <team+varnish-team@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8ab00a6a84b9c350df64209e02d7577395b70e1019c35d308da4043d9c4b345b",
+  "raw_entry": "Package: varnish-redis\nSource: libvmod-redis\nVersion: 15.1-1\nInstalled-Size: 209\nMaintainer: Varnish Package Maintainers <team+varnish-team@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libev4 (>= 1:4.04), libhiredis0.14 (>= 0.14.1), libvarnishapi3 (>= 7.1.0)\nDescription: access Redis servers from VCL\nHomepage: https://github.com/carlosabalde/libvmod-redis/\nDescription-md5: 5c3d4f4de9d2199b0073b6bf4d0ec917\nSection: web\nPriority: optional\nFilename: pool/main/libv/libvmod-redis/varnish-redis_15.1-1_amd64.deb\nSize: 60340\nMD5sum: ddb3fa884219918b56c42a91fe8bc4dc\nSHA256: 8ab00a6a84b9c350df64209e02d7577395b70e1019c35d308da4043d9c4b345b"
+}

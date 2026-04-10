@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-certbot-nginx@2.1.0-2",
+  "homepage": "https://letsencrypt.org/",
+  "maintainer": "Debian Let's Encrypt <team+letsencrypt@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "50d7598e5855c320e55912810f104a81a7022dc3b4189a1162bb932b585b61a2",
+  "raw_entry": "Package: python3-certbot-nginx\nSource: python-certbot-nginx\nVersion: 2.1.0-2\nInstalled-Size: 171\nMaintainer: Debian Let's Encrypt <team+letsencrypt@tracker.debian.org>\nArchitecture: all\nDepends: certbot, nginx, python3-acme-abi-2 (>= 2.1), python3-certbot-abi-2 (>= 2.1), python3-acme, python3-certbot, python3-openssl, python3-pkg-resources, python3-pyparsing, python3:any\nSuggests: python-certbot-nginx-doc\nDescription: Nginx plugin for Certbot\nHomepage: https://letsencrypt.org/\nDescription-md5: a4b0f37cf92adc225368ca044499723c\nSection: python\nPriority: optional\nFilename: pool/main/p/python-certbot-nginx/python3-certbot-nginx_2.1.0-2_all.deb\nSize: 37356\nMD5sum: 0200778a8e0e217089447e131c2a2af1\nSHA256: 50d7598e5855c320e55912810f104a81a7022dc3b4189a1162bb932b585b61a2"
+}

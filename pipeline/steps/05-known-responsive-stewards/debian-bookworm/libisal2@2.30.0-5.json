@@ -1,0 +1,28 @@
+{
+  "package_id": "libisal2@2.30.0-5",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/01org/isa-l",
+  "normalized_github_url": "https://github.com/01org/isa-l",
+  "canonical_repo_url": "https://github.com/01org/isa-l",
+  "canonical_repo_slug": "01org/isa-l",
+  "requested_owner": "01org",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_responsive_steward_registry"
+  ],
+  "known_responsive_steward": {
+    "responsive_steward_slug": "intel",
+    "display_name": "Intel",
+    "kind": "corporation",
+    "primary_github_owner": "intel",
+    "matched_github_owner": "01org",
+    "matched_owner_is_alias": true,
+    "domains": [
+      "intel.com"
+    ],
+    "assumptions_applied": [
+      "known_responsive_steward_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

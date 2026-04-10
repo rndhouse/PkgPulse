@@ -1,0 +1,8 @@
+{
+  "package_id": "ibus@1.5.27-5",
+  "homepage": "https://github.com/ibus/ibus",
+  "maintainer": "Debian Input Method Team <debian-input-method@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "26e6d3af16b19059ff12bdeed4fb7a3c9d5c98bce8c57091bfc5a94bf0fec974",
+  "raw_entry": "Package: ibus\nVersion: 1.5.27-5\nInstalled-Size: 1637\nMaintainer: Debian Input Method Team <debian-input-method@lists.debian.org>\nArchitecture: amd64\nReplaces: ibus-data (<< 1.5.21-4~exp1)\nDepends: init-system-helpers (>= 1.52), python3:any, libatk1.0-0 (>= 1.12.4), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libdconf1 (>= 0.14.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.68.0), libgtk-3-0 (>= 3.21.5), libibus-1.0-5 (>= 1.5.19), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libx11-6, libxfixes3 (>= 1:6.0.0), libxi6 (>= 2:1.2.99.4), adwaita-icon-theme, dconf-cli, ibus-data (= 1.5.27-5), gir1.2-gtk-3.0 (>= 3.8.5), gir1.2-ibus-1.0 (= 1.5.27-5), python3-gi, python3-ibus-1.0 (= 1.5.27-5)\nRecommends: ibus-gtk, ibus-gtk3, ibus-gtk4, im-config\nSuggests: ibus-clutter, ibus-doc\nBreaks: ibus-data (<< 1.5.21-4~exp1), ibus-el (<< 0.3.2-2), ibus-googlepinyin (<< 0.1.2-2)\nDescription: Intelligent Input Bus - core\nMulti-Arch: foreign\nHomepage: https://github.com/ibus/ibus\nDescription-md5: 489faf3b419b10c90a2fd62eb552cc93\nTag: accessibility::input, implemented-in::c, interface::graphical,\n interface::x11, role::program, uitoolkit::gtk, use::typesetting\nSection: utils\nPriority: optional\nFilename: pool/main/i/ibus/ibus_1.5.27-5_amd64.deb\nSize: 568052\nMD5sum: 48ef4e1667f8c5c89ea06188a0eefec1\nSHA256: 26e6d3af16b19059ff12bdeed4fb7a3c9d5c98bce8c57091bfc5a94bf0fec974"
+}

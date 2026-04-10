@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-location@0.9.16-2",
+  "homepage": "https://location.ipfire.org/",
+  "maintainer": "libloc maintainers <team+libloc@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "27fdff116dc1bd7223deacf06bfd032b114755789d9417841da53fc86ad7bbd0",
+  "raw_entry": "Package: python3-location\nSource: libloc\nVersion: 0.9.16-2\nInstalled-Size: 117\nMaintainer: libloc maintainers <team+libloc@tracker.debian.org>\nArchitecture: amd64\nReplaces: location-python (<< 0.9.14-1~)\nDepends: python3 (<< 3.12), python3 (>= 3.11~), python3:any, libc6 (>= 2.4), libloc1 (>= 0.9.5), python3-psycopg2\nBreaks: location-importer (<< 0.9.14-1~), location-python (<< 0.9.14-1~)\nDescription: IP geolocation query library (Python 3 bindings)\nMulti-Arch: foreign\nHomepage: https://location.ipfire.org/\nDescription-md5: 2bf32f76a4a9a9f7ac03e51819d6b645\nSection: python\nPriority: optional\nFilename: pool/main/libl/libloc/python3-location_0.9.16-2_amd64.deb\nSize: 26608\nMD5sum: 5850accf84f425bc8c01cfdf7265a495\nSHA256: 27fdff116dc1bd7223deacf06bfd032b114755789d9417841da53fc86ad7bbd0"
+}

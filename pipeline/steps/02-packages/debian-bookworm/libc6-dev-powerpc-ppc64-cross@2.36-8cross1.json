@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-dev-powerpc-ppc64-cross@2.36-8cross1",
+  "homepage": null,
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "48e36d6c0910b0aa017d5f3117ffa1049d1c9a1a29ecbfaa7f1e30d012b8e946",
+  "raw_entry": "Package: libc6-dev-powerpc-ppc64-cross\nSource: cross-toolchain-base-ports (62)\nVersion: 2.36-8cross1\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: all\nProvides: lib32c-dev-ppc64-cross, libc6-dev-powerpc-ppc64-dcv1\nDepends: libc6-powerpc-ppc64-cross (= 2.36-8cross1), libc6-dev-ppc64-cross (= 2.36-8cross1)\nDescription: GNU C Library: 32bit powerpc development libraries for ppc64 (for cross-compiling)\nMulti-Arch: foreign\nBuilt-Using: binutils (= 2.40-2), linux (= 6.1.4-1), gcc-12 (= 12.2.0-14), glibc (= 2.36-8)\nDescription-md5: 75670e8b467db3ae588c19a0f750d72f\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/cross-toolchain-base-ports/libc6-dev-powerpc-ppc64-cross_2.36-8cross1_all.deb\nSize: 1180028\nMD5sum: 1b570833821b58f2213f0a335b62e4c0\nSHA256: 48e36d6c0910b0aa017d5f3117ffa1049d1c9a1a29ecbfaa7f1e30d012b8e946"
+}

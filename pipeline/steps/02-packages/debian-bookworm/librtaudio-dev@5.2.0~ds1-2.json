@@ -1,0 +1,8 @@
+{
+  "package_id": "librtaudio-dev@5.2.0~ds1-2",
+  "homepage": "https://www.music.mcgill.ca/~gary/rtaudio/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b9269e5778361f2e3ba89965d4453e3b99489edd8aed0592c25631c9642dbc5a",
+  "raw_entry": "Package: librtaudio-dev\nSource: rtaudio\nVersion: 5.2.0~ds1-2\nInstalled-Size: 87\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nDepends: libasound2-dev, libjack-dev | libjack-jackd2-dev, libpulse-dev, librtaudio6 (= 5.2.0~ds1-2)\nSuggests: librtmidi-dev\nDescription: C++ library for realtime audio input/ouput (development files)\nMulti-Arch: same\nHomepage: https://www.music.mcgill.ca/~gary/rtaudio/\nDescription-md5: dd73f8e0509286e46be77e27a5193600\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/r/rtaudio/librtaudio-dev_5.2.0~ds1-2_amd64.deb\nSize: 22660\nMD5sum: fd6455a9a37c55237336e96c8f1da29d\nSHA256: b9269e5778361f2e3ba89965d4453e3b99489edd8aed0592c25631c9642dbc5a"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "rygel-playbin@0.42.1-1",
+  "homepage": "https://wiki.gnome.org/Projects/Rygel",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a85e44d32feb53fba1b6cac532021b5b83b56a4a5d1c8b8752b60f0b6900d1e9",
+  "raw_entry": "Package: rygel-playbin\nSource: rygel\nVersion: 0.42.1-1\nInstalled-Size: 51\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: rygel-gst-renderer (<< 0.8.3-1~)\nDepends: gstreamer1.0-plugins-good, rygel (= 0.42.1-1), libc6 (>= 2.4), libglib2.0-0 (>= 2.56.0), libgstreamer1.0-0 (>= 1.12), librygel-core-2.8-0 (>= 0.42.1), librygel-renderer-2.8-0 (>= 0.42.1), librygel-renderer-gst-2.8-0 (>= 0.42.1)\nEnhances: rygel\nConflicts: rygel-gst-renderer (<< 0.8.3-1~)\nDescription: GNOME UPnP/DLNA services - GStreamer Media Renderer plugin\nHomepage: https://wiki.gnome.org/Projects/Rygel\nDescription-md5: ee8ee080e5f0171b2581d0eba6bb1687\nTag: role::plugin\nSection: net\nPriority: optional\nFilename: pool/main/r/rygel/rygel-playbin_0.42.1-1_amd64.deb\nSize: 13884\nMD5sum: f4b79d247d4d9f2416982af3319dc988\nSHA256: a85e44d32feb53fba1b6cac532021b5b83b56a4a5d1c8b8752b60f0b6900d1e9"
+}

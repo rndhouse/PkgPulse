@@ -1,0 +1,8 @@
+{
+  "package_id": "libqt5keychain1@0.13.2-5",
+  "homepage": "https://github.com/frankosterfeld/qtkeychain",
+  "maintainer": "ownCloud for Debian maintainers <pkg-owncloud-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c2ea933f4d1d49ac13d2230a463c483082f4dff1249e2d49cbd7a874e751598d",
+  "raw_entry": "Package: libqt5keychain1\nSource: qtkeychain\nVersion: 0.13.2-5\nInstalled-Size: 196\nMaintainer: ownCloud for Debian maintainers <pkg-owncloud-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libqt5keychain0\nDepends: libc6 (>= 2.4), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.12.0), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.14.1), libstdc++6 (>= 4.1.1)\nRecommends: gnome-keyring | kwalletmanager\nBreaks: libqt5keychain0\nDescription: Qt API to store passwords (QT5 version)\nMulti-Arch: same\nHomepage: https://github.com/frankosterfeld/qtkeychain\nDescription-md5: 001442bf2d80114e15e50328524f500c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/q/qtkeychain/libqt5keychain1_0.13.2-5_amd64.deb\nSize: 49696\nMD5sum: f5cd1c9ce83f3f3d12aaa074b8ab2b25\nSHA256: c2ea933f4d1d49ac13d2230a463c483082f4dff1249e2d49cbd7a874e751598d"
+}

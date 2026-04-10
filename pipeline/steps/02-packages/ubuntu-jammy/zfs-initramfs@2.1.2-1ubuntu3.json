@@ -1,0 +1,8 @@
+{
+  "package_id": "zfs-initramfs@2.1.2-1ubuntu3",
+  "homepage": "https://zfsonlinux.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian ZFS on Linux maintainers <pkg-zfsonlinux-devel@alioth-lists.debian.net>",
+  "sha256": "c6470787ddd5aa302299e8048cf649be5304d206269e0a60b435c73ec067eba3",
+  "raw_entry": "Package: zfs-initramfs\nArchitecture: amd64\nVersion: 2.1.2-1ubuntu3\nPriority: extra\nSection: kernel\nSource: zfs-linux\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian ZFS on Linux maintainers <pkg-zfsonlinux-devel@alioth-lists.debian.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 118\nDepends: busybox-initramfs | busybox-static | busybox, initramfs-tools, zfsutils-linux (>= 2.1.2-1ubuntu3)\nBreaks: busybox-initramfs (<< 1:1.30.1-7ubuntu3), zfsutils-linux (<= 0.7.11-2)\nReplaces: zfsutils-linux (<= 0.7.11-2)\nFilename: pool/main/z/zfs-linux/zfs-initramfs_2.1.2-1ubuntu3_amd64.deb\nSize: 24812\nMD5sum: 3a519c0b4ea8c5f68e445b7bd2778d3b\nSHA1: 0cab44e9629d1c4b3e8ef86f61581a7693543f5d\nSHA256: c6470787ddd5aa302299e8048cf649be5304d206269e0a60b435c73ec067eba3\nSHA512: 624abfab5c7322ce82234c232d9a8f9ba5610a3a82b5f7e8bfdb5585bcedab5a099a444c0c656a65541bff2cbf248a2599c9f8100bf3f4495f6d4b880d7b3ce1\nHomepage: https://zfsonlinux.org/\nDescription: OpenZFS root filesystem capabilities for Linux - initramfs\nTask: ubuntu-live, xubuntu-live, ubuntukylin-live, ubuntu-mate-live, ubuntu-budgie-live\nDescription-md5: ed136876804c562cd1f81b87863a33a9"
+}

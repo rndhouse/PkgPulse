@@ -1,0 +1,8 @@
+{
+  "package_id": "libgtksourceview-4-dev@4.8.4-4",
+  "homepage": "https://wiki.gnome.org/Projects/GtkSourceView",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6f07bf95c12eeb0d91f22b1cbc0660fb92edf3a0474c10b0e40bd5a5862b11d0",
+  "raw_entry": "Package: libgtksourceview-4-dev\nSource: gtksourceview4\nVersion: 4.8.4-4\nInstalled-Size: 1221\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libgtksourceview-3.0-dev (<< 3.24.7-2~)\nDepends: libgtksourceview-4-0 (= 4.8.4-4), gir1.2-gtksource-4 (= 4.8.4-4), libgtk-3-dev (>= 3.19.6), libxml2-dev (>= 2.6.0)\nSuggests: libgtksourceview-4-doc\nBreaks: libgtksourceview-3.0-dev (<< 3.24.7-2~)\nDescription: development files for the GTK+ syntax highlighting widget\nMulti-Arch: same\nHomepage: https://wiki.gnome.org/Projects/GtkSourceView\nDescription-md5: 63bb614e6573822ae0f4723474fb9ea4\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gtksourceview4/libgtksourceview-4-dev_4.8.4-4_amd64.deb\nSize: 95024\nMD5sum: 8fff56403debb682dc5ea0bb8d7715fd\nSHA256: 6f07bf95c12eeb0d91f22b1cbc0660fb92edf3a0474c10b0e40bd5a5862b11d0"
+}

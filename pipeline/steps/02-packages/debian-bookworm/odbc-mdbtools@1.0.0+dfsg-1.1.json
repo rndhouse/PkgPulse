@@ -1,0 +1,8 @@
+{
+  "package_id": "odbc-mdbtools@1.0.0+dfsg-1.1",
+  "homepage": "https://github.com/mdbtools/mdbtools",
+  "maintainer": "Jean-Michel Vourgère <nirgal@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5d1541dc13faa2ef2e666f8cc6d222ec7b6bd91748ae03543ee520c87c50cdbe",
+  "raw_entry": "Package: odbc-mdbtools\nSource: mdbtools\nVersion: 1.0.0+dfsg-1.1\nInstalled-Size: 99\nMaintainer: Jean-Michel Vourgère <nirgal@debian.org>\nArchitecture: amd64\nReplaces: libmdbodbc1 (<< 0.7.1-1~)\nDepends: libmdb3 (= 1.0.0+dfsg-1.1), libc6 (>= 2.14), libglib2.0-0 (>= 2.12.0), libmdbsql3 (>= 0.5.99.0.6pre1.0.20051109), libodbcinst2 (>= 2.3.1), odbcinst\nRecommends: libodbc1\nBreaks: libiodbc2 (<< 3.52.7-2+deb7u1), libmdbodbc1 (<< 0.7.1-1~), odbcinst1debian2 (<< 2.2.14p2-3), unixodbc (<< 2.2.14p2-3)\nDescription: MDB tools ODBC driver\nMulti-Arch: same\nHomepage: https://github.com/mdbtools/mdbtools\nDescription-md5: adbbf5e7276666b028b26a318ba16b8c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/mdbtools/odbc-mdbtools_1.0.0+dfsg-1.1_amd64.deb\nSize: 19364\nMD5sum: d8b5bff454bcef03ee258e6ae7ed7d94\nSHA256: 5d1541dc13faa2ef2e666f8cc6d222ec7b6bd91748ae03543ee520c87c50cdbe"
+}

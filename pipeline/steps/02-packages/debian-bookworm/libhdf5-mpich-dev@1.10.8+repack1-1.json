@@ -1,0 +1,8 @@
+{
+  "package_id": "libhdf5-mpich-dev@1.10.8+repack1-1",
+  "homepage": "http://hdfgroup.org/HDF5/",
+  "maintainer": "Gilles Filippini <pini@debian.org>",
+  "original_maintainer": null,
+  "sha256": "09200d518946111a05f5165a8440e05059af2bb15a12b564fab2ad6c08167148",
+  "raw_entry": "Package: libhdf5-mpich-dev\nSource: hdf5\nVersion: 1.10.8+repack1-1\nInstalled-Size: 12847\nMaintainer: Gilles Filippini <pini@debian.org>\nArchitecture: amd64\nDepends: libhdf5-mpich-103-1 (= 1.10.8+repack1-1), libhdf5-mpich-fortran-102 (= 1.10.8+repack1-1), libhdf5-mpich-hl-100 (= 1.10.8+repack1-1), libhdf5-mpich-hl-fortran-100 (= 1.10.8+repack1-1), libhdf5-mpich-cpp-103-1 (= 1.10.8+repack1-1), libhdf5-mpich-hl-cpp-100 (= 1.10.8+repack1-1), zlib1g-dev, libaec-dev, libjpeg-dev, libcurl4-openssl-dev | libcurl-dev, libssl-dev, libmpich-dev (>= 3.3-3~)\nSuggests: libhdf5-doc\nBreaks: libhdf5-mpi-dev (= 1.10.6+repack-1~exp4)\nDescription: HDF5 - development files - MPICH2 version\nHomepage: http://hdfgroup.org/HDF5/\nDescription-md5: 397c20324c15b9ca40ee6269f59b8c3d\nTag: devel::lang:c, devel::library, field::physics, implemented-in::c,\n role::devel-lib, role::program, use::storing\nSection: libdevel\nPriority: optional\nFilename: pool/main/h/hdf5/libhdf5-mpich-dev_1.10.8+repack1-1_amd64.deb\nSize: 2672280\nMD5sum: bf5c8b697f215129c3f72a9c017ca275\nSHA256: 09200d518946111a05f5165a8440e05059af2bb15a12b564fab2ad6c08167148"
+}

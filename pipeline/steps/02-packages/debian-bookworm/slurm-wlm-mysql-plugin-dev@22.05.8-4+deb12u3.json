@@ -1,0 +1,8 @@
+{
+  "package_id": "slurm-wlm-mysql-plugin-dev@22.05.8-4+deb12u3",
+  "homepage": "http://slurm.schedmd.com",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ee4cc051295ca128edb0bc5e6e67a7272bebac9a3e7601681512803db104e8c8",
+  "raw_entry": "Package: slurm-wlm-mysql-plugin-dev\nSource: slurm-wlm\nVersion: 22.05.8-4+deb12u3\nInstalled-Size: 1061\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nReplaces: slurm-wlm-basic-plugins-dev (<< 22.05.7-1)\nDepends: slurm-wlm-basic-plugins-dev (= 22.05.8-4+deb12u3), slurm-wlm-jwt-plugin (= 22.05.8-4+deb12u3)\nBreaks: slurm-wlm-basic-plugins-dev (<< 22.05.7-1)\nDescription: Slurm MySQL plugins development files\nHomepage: http://slurm.schedmd.com\nDescription-md5: 539d70e4b9309548ea7f944245c8fbdb\nSection: devel\nPriority: optional\nFilename: pool/main/s/slurm-wlm/slurm-wlm-mysql-plugin-dev_22.05.8-4+deb12u3_amd64.deb\nSize: 192876\nMD5sum: 2507d8251c042d2a0e03a8853571f609\nSHA256: ee4cc051295ca128edb0bc5e6e67a7272bebac9a3e7601681512803db104e8c8"
+}

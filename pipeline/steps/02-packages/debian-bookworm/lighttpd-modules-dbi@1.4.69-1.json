@@ -1,0 +1,8 @@
+{
+  "package_id": "lighttpd-modules-dbi@1.4.69-1",
+  "homepage": "https://www.lighttpd.net/",
+  "maintainer": "Debian lighttpd maintainers <team+lighttpd@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5d4b21cdcc560cac60cb1f6b550bba64c88b7bd3f8b83a94b5eba0721f44d3c1",
+  "raw_entry": "Package: lighttpd-modules-dbi\nSource: lighttpd\nVersion: 1.4.69-1\nInstalled-Size: 46\nMaintainer: Debian lighttpd maintainers <team+lighttpd@tracker.debian.org>\nArchitecture: amd64\nReplaces: lighttpd (<< 1.4.56~rc7-0+exp2), lighttpd-mod-vhostdb-dbi (<< 1.4.56~rc7-0+exp2)\nProvides: lighttpd-mod-authn-dbi, lighttpd-mod-vhostdb-dbi\nDepends: lighttpd (= 1.4.69-1), libc6 (>= 2.14), libcrypt1 (>= 1:4.1.0), libdbi1 (>= 0.9.0), libnettle8\nBreaks: lighttpd-mod-vhostdb-dbi (<< 1.4.56~rc7-0+exp2)\nDescription: DBI-based modules for lighttpd\nHomepage: https://www.lighttpd.net/\nDescription-md5: 4cd8984307699480039a82d4bd3028cd\nSection: httpd\nPriority: optional\nFilename: pool/main/l/lighttpd/lighttpd-modules-dbi_1.4.69-1_amd64.deb\nSize: 7792\nMD5sum: 86f0afdb5e96effb8b7d99024bc42c31\nSHA256: 5d4b21cdcc560cac60cb1f6b550bba64c88b7bd3f8b83a94b5eba0721f44d3c1"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "prometheus-xmpp-alerts@0.5.3-1.1",
+  "homepage": "https://jelmer.uk/code/prometheus-xmpp-alerts",
+  "maintainer": "Jelmer Vernooĳ <jelmer@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5d5c522773e070d1cc4d12e4b3bc3cae5131b2a998813bfdbd92a5ba3448a41d",
+  "raw_entry": "Package: prometheus-xmpp-alerts\nVersion: 0.5.3-1.1\nInstalled-Size: 42\nMaintainer: Jelmer Vernooĳ <jelmer@debian.org>\nArchitecture: all\nDepends: python3-aiohttp, python3-prometheus-client, python3-slixmpp, python3-tz, python3-yaml, python3:any\nSuggests: prometheus-alertmanager\nEnhances: prometheus-alertmanager\nDescription: web hook that forwards prometheus alerts over XMPP\nHomepage: https://jelmer.uk/code/prometheus-xmpp-alerts\nDescription-md5: ef25cdc74cc26235cbd03313de447e61\nSection: net\nPriority: optional\nFilename: pool/main/p/prometheus-xmpp-alerts/prometheus-xmpp-alerts_0.5.3-1.1_all.deb\nSize: 8348\nMD5sum: 6696a41cc6002a5148531a220621d0c1\nSHA256: 5d5c522773e070d1cc4d12e4b3bc3cae5131b2a998813bfdbd92a5ba3448a41d"
+}

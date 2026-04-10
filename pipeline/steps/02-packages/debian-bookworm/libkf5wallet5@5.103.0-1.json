@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5wallet5@5.103.0-1",
+  "homepage": "https://invent.kde.org/frameworks/kwallet",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "312c1d9300694cc60885d2532a44a8a3fab63425b8440ba77e20fdbc342696f1",
+  "raw_entry": "Package: libkf5wallet5\nSource: kwallet-kf5\nVersion: 5.103.0-1\nInstalled-Size: 161\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: libkf5wallet-data (= 5.103.0-1), libkwalletbackend5-5 (= 5.103.0-1), libc6 (>= 2.4), libkf5configcore5 (>= 5.103.0~), libkf5windowsystem5 (>= 5.103.0~), libqt5core5a (>= 5.15.2~), libqt5dbus5 (>= 5.15.2~), libstdc++6 (>= 5)\nBreaks: kio (<< 5.54), libkf5khtml5 (<< 5.54), libkf5webkit5 (<< 5.54)\nDescription: Secure and unified container for user passwords.\nMulti-Arch: same\nHomepage: https://invent.kde.org/frameworks/kwallet\nDescription-md5: 4b8a59e49c160aad863444c9dcb72b93\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/kwallet-kf5/libkf5wallet5_5.103.0-1_amd64.deb\nSize: 44124\nMD5sum: 94e4c5f25f4c8d3877097d188073bc37\nSHA256: 312c1d9300694cc60885d2532a44a8a3fab63425b8440ba77e20fdbc342696f1"
+}

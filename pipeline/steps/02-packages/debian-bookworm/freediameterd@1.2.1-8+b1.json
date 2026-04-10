@@ -1,0 +1,8 @@
+{
+  "package_id": "freediameterd@1.2.1-8+b1",
+  "homepage": "http://www.freediameter.net/trac/",
+  "maintainer": "Debian Mobcom Maintainers <Debian-mobcom-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8841a4bae16e5b252e4f892bde68eec46ce812aceba5a89a9c24198ea0f118bd",
+  "raw_entry": "Package: freediameterd\nSource: freediameter (1.2.1-8)\nVersion: 1.2.1-8+b1\nInstalled-Size: 48\nMaintainer: Debian Mobcom Maintainers <Debian-mobcom-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libfdcore6 (<< 1.2.1-3)\nDepends: libfdcore6 (= 1.2.1-8+b1), libfdproto6 (= 1.2.1-8+b1), libc6 (>= 2.4), libgnutls30 (>= 3.7.0)\nBreaks: libfdcore6 (<< 1.2.1-3)\nDescription: Daemon for the Diameter protocol\nHomepage: http://www.freediameter.net/trac/\nDescription-md5: 05f932bf8d26130521e3288df48e30ab\nSection: utils\nPriority: optional\nFilename: pool/main/f/freediameter/freediameterd_1.2.1-8+b1_amd64.deb\nSize: 15144\nMD5sum: afb83a21afa3457046e89ac562cf0e5c\nSHA256: 8841a4bae16e5b252e4f892bde68eec46ce812aceba5a89a9c24198ea0f118bd"
+}

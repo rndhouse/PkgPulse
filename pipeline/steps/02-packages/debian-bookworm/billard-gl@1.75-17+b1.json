@@ -1,0 +1,8 @@
+{
+  "package_id": "billard-gl@1.75-17+b1",
+  "homepage": "http://www.billardgl.de/index-en.html",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a2bf5d65f4e159a5b7c880ad7005111d0aeffa43388361da6c58111ab7c945cb",
+  "raw_entry": "Package: billard-gl\nSource: billard-gl (1.75-17)\nVersion: 1.75-17+b1\nInstalled-Size: 240\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: billard-gl-data (= 1.75-17), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgl1, libglu1-mesa | libglu1, libglut3.12 (>= 3.4.0), libstdc++6 (>= 5)\nDescription: 3D billiards game\nHomepage: http://www.billardgl.de/index-en.html\nDescription-md5: c4e33f43bba455925ad4b1ee732ef1f5\nTag: game::simulation, hardware::opengl, implemented-in::c++, interface::3d,\n interface::graphical, interface::x11, role::program, uitoolkit::xlib,\n use::gameplaying, x11::application\nSection: games\nPriority: optional\nFilename: pool/main/b/billard-gl/billard-gl_1.75-17+b1_amd64.deb\nSize: 85760\nMD5sum: 8e5656ad60f48ae34c0a90a58cb423d0\nSHA256: a2bf5d65f4e159a5b7c880ad7005111d0aeffa43388361da6c58111ab7c945cb"
+}

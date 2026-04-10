@@ -1,0 +1,8 @@
+{
+  "package_id": "binutils-common@2.38-3ubuntu1",
+  "homepage": "https://www.gnu.org/software/binutils/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Matthias Klose <doko@debian.org>",
+  "sha256": "721fcaea1cd4f6748cd3c35b6a16391d164df3882ed55347c5322798ca0d7427",
+  "raw_entry": "Package: binutils-common\nArchitecture: amd64\nVersion: 2.38-3ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: devel\nSource: binutils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Matthias Klose <doko@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 504\nBreaks: binutils (<< 2.29.1-3.1~)\nReplaces: binutils (<< 2.29.1-3.1~)\nFilename: pool/main/b/binutils/binutils-common_2.38-3ubuntu1_amd64.deb\nSize: 220780\nMD5sum: 7703dc7ed8b5cec3d62b33063485bc1f\nSHA1: 72b768c3e89b28c2cefde5434cf1d84dffc3f45f\nSHA256: 721fcaea1cd4f6748cd3c35b6a16391d164df3882ed55347c5322798ca0d7427\nSHA512: c36ac8cf441e68bb8c5bdf6620261dcc148cf6ea90a20e432e9e9bd9ce8d1a70768685fe528d8dcee8c4b1ad6b7cfa2c76cbeab95356a68e610d2d5eea925443\nHomepage: https://www.gnu.org/software/binutils/\nDescription: Common files for the GNU assembler, linker and binary utilities\nTask: server-minimal, cloud-image, ubuntu-wsl, server, ubuntu-server-raspi, ubuntustudio-video, ubuntustudio-publishing, ubuntu-mate-core, ubuntu-mate-desktop\nDescription-md5: 4ccec6ceb2c180320ed503f61b81ec4b\nBuild-Essential: yes"
+}

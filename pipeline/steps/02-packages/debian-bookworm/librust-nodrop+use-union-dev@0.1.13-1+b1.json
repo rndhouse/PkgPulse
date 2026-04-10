@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-nodrop+use-union-dev@0.1.13-1+b1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "9084088dd6d51c1d72abe7e74b0d47a58051ffaaf52fa6e8b1328aad76496a2f",
+  "raw_entry": "Package: librust-nodrop+use-union-dev\nSource: rust-nodrop (0.1.13-1)\nVersion: 0.1.13-1+b1\nInstalled-Size: 6\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-nodrop-0+use-union-dev (= 0.1.13-1+b1), librust-nodrop-0.1+use-union-dev (= 0.1.13-1+b1), librust-nodrop-0.1.13+use-union-dev (= 0.1.13-1+b1)\nDepends: librust-nodrop-dev (= 0.1.13-1+b1), librust-nodrop-union-0.1+default-dev (>= 0.1.8-~~)\nDescription: Wrapper type to inhibit drop (destructor) - feature \"use_union\"\nMulti-Arch: same\nDescription-md5: a27e3660313d4f46eefe7fe8f5063a75\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-nodrop/librust-nodrop+use-union-dev_0.1.13-1+b1_amd64.deb\nSize: 1084\nMD5sum: ef50d834a55ccc306d45c9de7aaaecd6\nSHA256: 9084088dd6d51c1d72abe7e74b0d47a58051ffaaf52fa6e8b1328aad76496a2f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-pylibacl@0.6.0-2ubuntu2",
+  "homepage": "https://pylibacl.k1024.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Iustin Pop <iustin@debian.org>",
+  "sha256": "85021942f1809c7f52420594a7e25b1127eecdd787a333f035c60f163f264c7c",
+  "raw_entry": "Package: python3-pylibacl\nArchitecture: amd64\nVersion: 0.6.0-2ubuntu2\nMulti-Arch: same\nPriority: optional\nSection: python\nSource: python-pylibacl\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Iustin Pop <iustin@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 77\nProvides: python3.10-pylibacl\nDepends: python3 (<< 3.11), python3 (>= 3.10~), libacl1 (>= 2.2.23), libc6 (>= 2.4)\nSuggests: python-pylibacl-doc\nFilename: pool/main/p/python-pylibacl/python3-pylibacl_0.6.0-2ubuntu2_amd64.deb\nSize: 18780\nMD5sum: ac40433dbd4ab997efcbcdabbd29f6f9\nSHA1: d53722fe3e012e930a186ef7df6654312deb451e\nSHA256: 85021942f1809c7f52420594a7e25b1127eecdd787a333f035c60f163f264c7c\nSHA512: 376e4dac5275a80ce7cd1c97c594a81aa13fad855530a50f2251c38276894f68c43e7af8704f2c1997f59510ebdcb3acdb22c7a5027f8702d9d5fe40e6651ad4\nHomepage: https://pylibacl.k1024.org/\nDescription: module for manipulating POSIX.1e ACLs (Python3 version)\nTask: kubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop\nDescription-md5: 4bd59e818435be53a6aa0808ebf948f8"
+}

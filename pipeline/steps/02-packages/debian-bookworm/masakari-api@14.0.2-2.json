@@ -1,0 +1,8 @@
+{
+  "package_id": "masakari-api@14.0.2-2",
+  "homepage": "https://opendev.org/openstack/masakari",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5fce8717a57d0e209498ac1884373b20e391ca20209ecb8147cb8a5575a802b0",
+  "raw_entry": "Package: masakari-api\nSource: masakari\nVersion: 14.0.2-2\nInstalled-Size: 152\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, masakari-common (= 14.0.2-2), python3-openstackclient, python3-pastescript, q-text-as-data, uwsgi-plugin-python3, debconf (>= 0.5) | debconf-2.0, lsb-base\nDescription: OpenStack Virtual Machine High Availability (VMHA) - API Server\nHomepage: https://opendev.org/openstack/masakari\nDescription-md5: 0d1ca761f153df2139e19a838911abaa\nSection: net\nPriority: optional\nFilename: pool/main/m/masakari/masakari-api_14.0.2-2_all.deb\nSize: 23616\nMD5sum: 5bb6687984248219e585672a4f84b681\nSHA256: 5fce8717a57d0e209498ac1884373b20e391ca20209ecb8147cb8a5575a802b0"
+}

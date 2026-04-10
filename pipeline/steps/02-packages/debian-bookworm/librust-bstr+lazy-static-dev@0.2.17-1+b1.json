@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-bstr+lazy-static-dev@0.2.17-1+b1",
+  "homepage": "https://github.com/BurntSushi/bstr",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "41b9552a117987703e41f5e54259c34d3e63f69c59f984e038e76618c520e544",
+  "raw_entry": "Package: librust-bstr+lazy-static-dev\nSource: rust-bstr (0.2.17-1)\nVersion: 0.2.17-1+b1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-bstr-0+lazy-static-dev (= 0.2.17-1+b1), librust-bstr-0.2+lazy-static-dev (= 0.2.17-1+b1), librust-bstr-0.2.17+lazy-static-dev (= 0.2.17-1+b1)\nDepends: librust-bstr-dev (= 0.2.17-1+b1), librust-lazy-static-1+default-dev (>= 1.2.0-~~)\nDescription: String type that is not required to be valid UTF-8 - feature \"lazy_static\"\nMulti-Arch: same\nHomepage: https://github.com/BurntSushi/bstr\nDescription-md5: 6d8bfc627e07a1374551f3b27abec026\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-bstr/librust-bstr+lazy-static-dev_0.2.17-1+b1_amd64.deb\nSize: 1256\nMD5sum: d99b917f3ce6595f3272c2cd640fb4ca\nSHA256: 41b9552a117987703e41f5e54259c34d3e63f69c59f984e038e76618c520e544"
+}

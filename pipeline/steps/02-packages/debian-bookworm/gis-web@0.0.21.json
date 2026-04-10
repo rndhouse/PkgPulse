@@ -1,0 +1,8 @@
+{
+  "package_id": "gis-web@0.0.21",
+  "homepage": "https://debian-gis-team.pages.debian.net/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "07a331a10d9f8f9e0519f805f158553e859712aad21d44572def08ef908c0889",
+  "raw_entry": "Package: gis-web\nSource: debian-gis\nVersion: 0.0.21\nInstalled-Size: 21\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: gis-tasks (= 0.0.21)\nRecommends: cgi-mapserver, libapache2-mod-mapcache, mapcache-tools, mapproxy, mapserver-bin, php-mapscript-ng, python3-mapscript, python3-owslib, pywps, qgis-server, routino-www, twms\nSuggests: mapcache-cgi, musmap, php-geos, postgresql-pgrouting, pycsw, tinyows\nDescription: Present geographic information via web map server\nHomepage: https://debian-gis-team.pages.debian.net/\nDescription-md5: f0f6179ff4878bb34b20e24de1181ba1\nTag: field::geography, role::metapackage\nSection: misc\nPriority: optional\nFilename: pool/main/d/debian-gis/gis-web_0.0.21_all.deb\nSize: 5920\nMD5sum: 1753f201a77da54d87f96c4a14609e5c\nSHA256: 07a331a10d9f8f9e0519f805f158553e859712aad21d44572def08ef908c0889"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "rsync@3.2.3-8ubuntu3",
+  "homepage": "https://rsync.samba.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Paul Slootman <paul@debian.org>",
+  "sha256": "0cc2e202c65697641abcda21f1a7ddd0f346f293716df745f369d63ada1f5b83",
+  "raw_entry": "Package: rsync\nArchitecture: amd64\nVersion: 3.2.3-8ubuntu3\nMulti-Arch: foreign\nPriority: standard\nSection: net\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Paul Slootman <paul@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 742\nPre-Depends: init-system-helpers (>= 1.54~)\nDepends: lsb-base, libacl1 (>= 2.2.23), libc6 (>= 2.34), liblz4-1 (>= 0.0~r130), libpopt0 (>= 1.14), libssl3 (>= 3.0.0~~alpha1), libxxhash0 (>= 0.8.0), libzstd1 (>= 1.4.0), zlib1g (>= 1:1.1.4)\nSuggests: openssh-client, openssh-server, python3\nFilename: pool/main/r/rsync/rsync_3.2.3-8ubuntu3_amd64.deb\nSize: 403630\nMD5sum: 527e17ef24be90e524744264c70551c5\nSHA1: 5b43a6cfe267ae330b29b0bdb26798b8c47ab635\nSHA256: 0cc2e202c65697641abcda21f1a7ddd0f346f293716df745f369d63ada1f5b83\nSHA512: 5e9256985629740da800131957090e6d86a0561d102863257cd9fbf3523354b6c00ba205010991ef83e5e870e658dd8cdac6b0bac1907d2ac08534feac778b82\nHomepage: https://rsync.samba.org/\nDescription: fast, versatile, remote (and local) file-copying tool\nTask: standard\nDescription-md5: 3bf40f318d2abfed74fa472aaff46d5f"
+}

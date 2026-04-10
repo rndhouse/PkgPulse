@@ -1,0 +1,8 @@
+{
+  "package_id": "fossil@1:2.21-1+deb12u1",
+  "homepage": "https://fossil-scm.org",
+  "maintainer": "Barak A. Pearlmutter <bap@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a5a11e9989bb915c9b620ade3f16c7990d901fc0423caab713d9dabb7abea70f",
+  "raw_entry": "Package: fossil\nVersion: 1:2.21-1+deb12u1\nInstalled-Size: 5108\nMaintainer: Barak A. Pearlmutter <bap@debian.org>\nArchitecture: amd64\nDepends: libtcl8.6 | libtcl, libc6 (>= 2.35), libfuse2 (>= 2.6), libssl3 (>= 3.0.0), zlib1g (>= 1:1.2.0)\nSuggests: gnupg | gnupg2\nDescription: DSCM with built-in wiki, http interface and server, tickets database\nMulti-Arch: foreign\nHomepage: https://fossil-scm.org\nDescription-md5: 21b5c8af5ad471c6f1c111bbfb3ccfe7\nTag: devel::bugtracker, devel::rcs, implemented-in::c, interface::web,\n network::client, network::server, protocol::http, role::program,\n web::server, web::wiki, works-with-format::html,\n works-with::software:source, works-with::text, works-with::vcs\nSection: vcs\nPriority: optional\nFilename: pool/main/f/fossil/fossil_2.21-1+deb12u1_amd64.deb\nSize: 1909452\nMD5sum: 65f3507a752b46a3ad733edd281ef550\nSHA256: a5a11e9989bb915c9b620ade3f16c7990d901fc0423caab713d9dabb7abea70f"
+}

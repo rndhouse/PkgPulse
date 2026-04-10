@@ -1,0 +1,8 @@
+{
+  "package_id": "libclc-14-dev@1:14.0.6-12",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a1b42dc96cf91d3cafcb55f42daa311bcc13ab438b8387d345f6d3dd5f16545e",
+  "raw_entry": "Package: libclc-14-dev\nSource: llvm-toolchain-14\nVersion: 1:14.0.6-12\nInstalled-Size: 437\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libclc-dev, libclc-x.y-dev\nProvides: libclc-x.y-dev\nConflicts: libclc-x.y-dev\nBreaks: libclc-dev\nDescription: OpenCL C language implementation - development files\nMulti-Arch: foreign\nHomepage: https://www.llvm.org/\nDescription-md5: af42cc63b204a8c47b782398389a6170\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-14/libclc-14-dev_14.0.6-12_all.deb\nSize: 52100\nMD5sum: 98d3a1f1c330127c438408a58418a067\nSHA256: a1b42dc96cf91d3cafcb55f42daa311bcc13ab438b8387d345f6d3dd5f16545e"
+}

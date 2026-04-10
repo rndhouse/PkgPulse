@@ -1,0 +1,8 @@
+{
+  "package_id": "asterisk-core-sounds-en@1.6.1-1",
+  "homepage": null,
+  "maintainer": "Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "973e797d28e37fa6ca3c0a9d6fa717e77cf1268ae916bf09fd3503113cdffa50",
+  "raw_entry": "Package: asterisk-core-sounds-en\nSource: asterisk-core-sounds\nVersion: 1.6.1-1\nInstalled-Size: 60\nMaintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>\nArchitecture: all\nProvides: asterisk-prompt-en, asterisk-prompt-en-us\nDepends: asterisk-core-sounds-en-gsm | asterisk-core-sounds-en-g722 | asterisk-core-sounds-en-wav\nEnhances: asterisk\nConflicts: asterisk-core-sounds-en-gsm (<< 1.4.21-2)\nDescription: asterisk PBX sound files - US English\nDescription-md5: b7bbb9ba060616fa0fa5dc0a6a92c879\nSection: comm\nPriority: optional\nFilename: pool/main/a/asterisk-core-sounds/asterisk-core-sounds-en_1.6.1-1_all.deb\nSize: 22844\nMD5sum: 8474b5d9815c33e3e7d1de0395befa3f\nSHA256: 973e797d28e37fa6ca3c0a9d6fa717e77cf1268ae916bf09fd3503113cdffa50"
+}

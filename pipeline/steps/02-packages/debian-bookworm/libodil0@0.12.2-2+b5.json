@@ -1,0 +1,8 @@
+{
+  "package_id": "libodil0@0.12.2-2+b5",
+  "homepage": "https://github.com/lamyj/odil",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fc4b0545e06dd222ca281bbac8fd3dbf6cd668b4ec87873a149e91dea16474dc",
+  "raw_entry": "Package: libodil0\nSource: odil (0.12.2-2)\nVersion: 0.12.2-2+b5\nInstalled-Size: 11484\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libdcmtkpp0\nProvides: libdcmtkpp0\nDepends: libboost-filesystem1.74.0 (>= 1.74.0+ds1), libboost-log1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libdcmtk17 (>= 3.6.7), libgcc-s1 (>= 3.0), libicu72 (>= 72.1~rc-1~), libjsoncpp25 (>= 1.9.5), libstdc++6 (>= 11)\nConflicts: libdcmtkpp0\nDescription: C++11 library for the DICOM standard\nMulti-Arch: same\nHomepage: https://github.com/lamyj/odil\nDescription-md5: e2d4d5529d9b8f2f8199d67a281dfb8e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/odil/libodil0_0.12.2-2+b5_amd64.deb\nSize: 1863524\nMD5sum: fdb3343ae2d63a95a33149413e580702\nSHA256: fc4b0545e06dd222ca281bbac8fd3dbf6cd668b4ec87873a149e91dea16474dc"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "bacula-common@9.6.7-7",
+  "homepage": "https://www.bacula.org/",
+  "maintainer": "Debian Bacula Team <pkg-bacula-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ed750b9232879c83ea26da96c10e8e55e699be485b690ce9bf23bb13ce0a392d",
+  "raw_entry": "Package: bacula-common\nSource: bacula\nVersion: 9.6.7-7\nInstalled-Size: 2119\nMaintainer: Debian Bacula Team <pkg-bacula-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcap2 (>= 1:2.10), libssl3 (>= 3.0.0), libstdc++6 (>= 5), libwrap0 (>= 7.6-4~), zlib1g (>= 1:1.1.4)\nPre-Depends: adduser\nSuggests: gdb\nDescription: network backup service - common support files\nHomepage: https://www.bacula.org/\nDescription-md5: ea0a644926ceb853a5dc7364f1c409cc\nTag: admin::backup, network::service, role::app-data, role::program,\n use::storing\nSection: admin\nPriority: optional\nFilename: pool/main/b/bacula/bacula-common_9.6.7-7_amd64.deb\nSize: 815996\nMD5sum: ed591ed52be290db1a7e77ddb2b86692\nSHA256: ed750b9232879c83ea26da96c10e8e55e699be485b690ce9bf23bb13ce0a392d"
+}

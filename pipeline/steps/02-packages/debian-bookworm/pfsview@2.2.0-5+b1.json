@@ -1,0 +1,8 @@
+{
+  "package_id": "pfsview@2.2.0-5+b1",
+  "homepage": "http://pfstools.sourceforge.net/",
+  "maintainer": "Debian PhotoTools Maintainers <pkg-phototools-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "648ddfab77214643902ac7057a4fd70fe00dc0ff701896800429261264ee61f6",
+  "raw_entry": "Package: pfsview\nSource: pfstools (2.2.0-5)\nVersion: 2.2.0-5+b1\nInstalled-Size: 166\nMaintainer: Debian PhotoTools Maintainers <pkg-phototools-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: pfstools (<< 1.6.2-2)\nDepends: pfstools (= 2.2.0-5+b1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgomp1 (>= 4.9), libpfs2 (>= 2.1.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5widgets5 (>= 5.2.0~alpha1), libstdc++6 (>= 5)\nDescription: command line HDR manipulation programs (Qt viewer)\nHomepage: http://pfstools.sourceforge.net/\nDescription-md5: 9bbe0c942e5a402f685231c125067757\nTag: interface::graphical, interface::x11, role::program, uitoolkit::qt,\n use::viewing, works-with::image, x11::application\nSection: graphics\nPriority: optional\nFilename: pool/main/p/pfstools/pfsview_2.2.0-5+b1_amd64.deb\nSize: 57228\nMD5sum: 0bd27d529b6c0a0dd773409d98b9a042\nSHA256: 648ddfab77214643902ac7057a4fd70fe00dc0ff701896800429261264ee61f6"
+}

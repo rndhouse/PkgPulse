@@ -1,0 +1,8 @@
+{
+  "package_id": "libgpm-dev@1.20.7-10+b1",
+  "homepage": "https://nico.schottelius.org/software/gpm/",
+  "maintainer": "Axel Beckert <abe@debian.org>",
+  "original_maintainer": null,
+  "sha256": "24d90d24cef02f8e517537b864914ffc18669151253637d02f328cf9ebe5aa32",
+  "raw_entry": "Package: libgpm-dev\nSource: gpm (1.20.7-10)\nVersion: 1.20.7-10+b1\nInstalled-Size: 64\nMaintainer: Axel Beckert <abe@debian.org>\nArchitecture: amd64\nProvides: libgpmg1-dev\nDepends: libc6-dev | libc-dev, libgpm2 (= 1.20.7-10+b1)\nConflicts: libgpmg1-dev\nDescription: General Purpose Mouse - development files\nMulti-Arch: same\nHomepage: https://nico.schottelius.org/software/gpm/\nDescription-md5: eefc2308cd62c7d7bd58bea18a9ce9ac\nTag: devel::lang:c, devel::library, hardware::input, hardware::input:mouse,\n implemented-in::c, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gpm/libgpm-dev_1.20.7-10+b1_amd64.deb\nSize: 16920\nMD5sum: 7ca04ee50c25b73a2c2b4fc56c003be3\nSHA256: 24d90d24cef02f8e517537b864914ffc18669151253637d02f328cf9ebe5aa32"
+}

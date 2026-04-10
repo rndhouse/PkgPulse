@@ -1,0 +1,8 @@
+{
+  "package_id": "cinder-backup@2:21.3.1-1~deb12u1",
+  "homepage": "https://github.com/openstack/cinder",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "de21abd6633ac72f168fdfb39e50258b2fac0ea7cd6da25ab6e82971cd51e4db",
+  "raw_entry": "Package: cinder-backup\nSource: cinder\nVersion: 2:21.3.1-1~deb12u1\nInstalled-Size: 36\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, cinder-common (= 2:21.3.1-1~deb12u1), lsb-base (>= 3.0-6), python3:any\nDescription: OpenStack block storage system - Backup server\nHomepage: https://github.com/openstack/cinder\nDescription-md5: 73f2900a0d8182e872df1b4487831aa0\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/c/cinder/cinder-backup_21.3.1-1~deb12u1_all.deb\nSize: 9228\nMD5sum: 01578216a8d0c8b3e7e87d7e8f5d5db9\nSHA256: de21abd6633ac72f168fdfb39e50258b2fac0ea7cd6da25ab6e82971cd51e4db"
+}

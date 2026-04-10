@@ -1,0 +1,8 @@
+{
+  "package_id": "moosefs-client@3.0.117-1",
+  "homepage": "http://moosefs.org/",
+  "maintainer": "Dmitry Smirnov <onlyjob@debian.org>",
+  "original_maintainer": null,
+  "sha256": "077f9e94e2136798ecde6fbf3d47c6b8751d5557d141f9fcce9a2b78f8274857",
+  "raw_entry": "Package: moosefs-client\nSource: moosefs\nVersion: 3.0.117-1\nInstalled-Size: 1051\nMaintainer: Dmitry Smirnov <onlyjob@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libfuse3-3 (>= 3.12.0), libmfsio1 (>= 3.0.103)\nRecommends: fuse3\nConflicts: lizardfs-client (<< 3.12.0+dfsg-4)\nDescription: MooseFS - client tools and mount utility\nHomepage: http://moosefs.org/\nDescription-md5: 0a3bd90a33471b0442fa64680b84902c\nSection: admin\nPriority: optional\nFilename: pool/main/m/moosefs/moosefs-client_3.0.117-1_amd64.deb\nSize: 336548\nMD5sum: 93c41e1c7c609d01fe0aa3ef411c9954\nSHA256: 077f9e94e2136798ecde6fbf3d47c6b8751d5557d141f9fcce9a2b78f8274857"
+}

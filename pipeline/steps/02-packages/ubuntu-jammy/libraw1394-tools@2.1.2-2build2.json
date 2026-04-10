@@ -1,0 +1,8 @@
+{
+  "package_id": "libraw1394-tools@2.1.2-2build2",
+  "homepage": "https://ieee1394.wiki.kernel.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Guus Sliepen <guus@debian.org>",
+  "sha256": "c6a27e161ba58d211c96636dac49c561a20775ed6432fcdf24017a9f8b77905a",
+  "raw_entry": "Package: libraw1394-tools\nArchitecture: amd64\nVersion: 2.1.2-2build2\nMulti-Arch: foreign\nPriority: optional\nSection: utils\nSource: libraw1394\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Guus Sliepen <guus@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 79\nDepends: libraw1394-11 (= 2.1.2-2build2), libc6 (>= 2.34)\nSuggests: libraw1394-doc\nBreaks: libraw1394-dev (<= 2.0.7-1ubuntu1)\nReplaces: libraw1394-dev (<= 2.0.7-1ubuntu1)\nFilename: pool/main/libr/libraw1394/libraw1394-tools_2.1.2-2build2_amd64.deb\nSize: 16918\nMD5sum: 792b183c4007b4b71ad865b494e2b116\nSHA1: 032c16f96ee7074b16464e2735b78f4237482182\nSHA256: c6a27e161ba58d211c96636dac49c561a20775ed6432fcdf24017a9f8b77905a\nSHA512: b3ebbe208caac216e3e5c9719499854456cc9539fc84db40ccecd783391c2aade487b77934f6a891402683ab2ce153f1d29cea7a770c02dd9e4a6a0556809e81\nHomepage: https://ieee1394.wiki.kernel.org/\nDescription: library for direct access to IEEE 1394 bus (aka FireWire)\nDescription-md5: 37acd10ddc8cc0179de11218ed797e1e"
+}

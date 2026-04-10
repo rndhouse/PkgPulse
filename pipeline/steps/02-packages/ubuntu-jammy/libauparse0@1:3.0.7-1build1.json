@@ -1,0 +1,8 @@
+{
+  "package_id": "libauparse0@1:3.0.7-1build1",
+  "homepage": "https://people.redhat.com/sgrubb/audit/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Laurent Bigonville <bigon@debian.org>",
+  "sha256": "736f06f6d9765a27987ea0b70bcba8fd422e8056385169ca75d1b7422725f99c",
+  "raw_entry": "Package: libauparse0\nArchitecture: amd64\nVersion: 1:3.0.7-1build1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: audit\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Laurent Bigonville <bigon@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 165\nDepends: libaudit1 (= 1:3.0.7-1build1), libc6 (>= 2.17)\nFilename: pool/main/a/audit/libauparse0_3.0.7-1build1_amd64.deb\nSize: 58024\nMD5sum: 0051c4e7b5ae4aee8d6a762f3a27a915\nSHA1: c02da5cb230de1d6d92afa6d8f590c5191cf19cc\nSHA256: 736f06f6d9765a27987ea0b70bcba8fd422e8056385169ca75d1b7422725f99c\nSHA512: ec6b76a521db86f3b2dc552e12fb0041c32ced1df3215e948ec69b6a1c132f2fcdd4915e17a12785a49b06a6b3c40f120110b2404a9a260da0b1062165b9b893\nHomepage: https://people.redhat.com/sgrubb/audit/\nDescription: Dynamic library for parsing security auditing\nDescription-md5: 364e3e4ce52a621a1d7dbb7226da14a7"
+}

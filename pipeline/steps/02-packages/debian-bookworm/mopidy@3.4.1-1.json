@@ -1,0 +1,8 @@
+{
+  "package_id": "mopidy@3.4.1-1",
+  "homepage": "https://mopidy.com/",
+  "maintainer": "Stein Magnus Jodal <jodal@debian.org>",
+  "original_maintainer": null,
+  "sha256": "500fe5f42a0e33ed3a9a4c5528517fbb353c4deec16d536ad621cd26f020b1e3",
+  "raw_entry": "Package: mopidy\nVersion: 3.4.1-1\nInstalled-Size: 499\nMaintainer: Stein Magnus Jodal <jodal@debian.org>\nArchitecture: all\nDepends: adduser, debconf, gir1.2-gst-plugins-base-1.0, gir1.2-gstreamer-1.0, gstreamer1.0-plugins-good, gstreamer1.0-plugins-ugly, lsb-base, python3-gst-1.0, python3-tornado (>= 4.4), debconf (>= 0.5) | debconf-2.0, python3-pkg-resources, python3-pykka (>= 2.0.1), python3-requests, python3:any\nRecommends: gstreamer1.0-alsa, gstreamer1.0-pulseaudio, gstreamer1.0-tools\nSuggests: mopidy-doc\nDescription: extensible music server\nHomepage: https://mopidy.com/\nDescription-md5: 72560d4cd04b5a15f8be0cfe54877dc3\nTag: implemented-in::python, interface::commandline, interface::daemon,\n interface::web, network::server, protocol::TODO, protocol::http,\n protocol::zeroconf, role::program, sound::player, use::entertaining,\n use::playing, works-with-format::mp3, works-with-format::oggvorbis,\n works-with-format::wav, works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/m/mopidy/mopidy_3.4.1-1_all.deb\nSize: 102844\nMD5sum: 9965bf91401eaadc79be9367bdab2512\nSHA256: 500fe5f42a0e33ed3a9a4c5528517fbb353c4deec16d536ad621cd26f020b1e3"
+}

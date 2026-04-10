@@ -1,0 +1,14 @@
+{
+  "package_id": "python3-hiredis@1.0.1-2+b3",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/redis/hiredis-py",
+  "normalized_github_url": "https://github.com/redis/hiredis-py",
+  "canonical_repo_url": "https://github.com/redis/hiredis-py",
+  "canonical_repo_slug": "redis/hiredis-py",
+  "requested_owner": "redis",
+  "url_kind": "repo",
+  "analysis_lane": "needs_github_resolution",
+  "reason_codes": [
+    "requested_repo_owner_not_in_known_institution_registry"
+  ]
+}

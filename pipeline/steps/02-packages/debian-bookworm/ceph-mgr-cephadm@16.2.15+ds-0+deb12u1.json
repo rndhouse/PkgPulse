@@ -1,0 +1,8 @@
+{
+  "package_id": "ceph-mgr-cephadm@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "efa5bc4f96aa748ff54971b6e292ad59e141111bc397fdff30297a4e23cbaea2",
+  "raw_entry": "Package: ceph-mgr-cephadm\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 623\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: all\nDepends: ceph-mgr (<< 16.2.15+ds-0+deb12u1.1~), ceph-mgr (>= 16.2.15+ds-0+deb12u1), cephadm, openssh-client, python3-jinja2\nDescription: cephadm orchestrator module for ceph-mgr\nHomepage: http://ceph.com/\nDescription-md5: 0da38d6bcb55495002fa13c0136a25ef\nSection: admin\nPriority: optional\nFilename: pool/main/c/ceph/ceph-mgr-cephadm_16.2.15+ds-0+deb12u1_all.deb\nSize: 122152\nMD5sum: 13a9ba06d02624d78dd9ceb4479eb3d7\nSHA256: efa5bc4f96aa748ff54971b6e292ad59e141111bc397fdff30297a4e23cbaea2"
+}

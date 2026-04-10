@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-prost-types-dev@0.11.6-2",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "1441a4b99740114aefa9913ed4bd1b509cc650561d1e665eaf2b7ad8a7c52d43",
+  "raw_entry": "Package: librust-prost-types-dev\nSource: rust-prost-types\nVersion: 0.11.6-2\nInstalled-Size: 186\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-prost-types+default-dev (= 0.11.6-2), librust-prost-types+std-dev (= 0.11.6-2), librust-prost-types-0+default-dev (= 0.11.6-2), librust-prost-types-0+std-dev (= 0.11.6-2), librust-prost-types-0-dev (= 0.11.6-2), librust-prost-types-0.11+default-dev (= 0.11.6-2), librust-prost-types-0.11+std-dev (= 0.11.6-2), librust-prost-types-0.11-dev (= 0.11.6-2), librust-prost-types-0.11.6+default-dev (= 0.11.6-2), librust-prost-types-0.11.6+std-dev (= 0.11.6-2), librust-prost-types-0.11.6-dev (= 0.11.6-2)\nDepends: librust-bytes-1-dev, librust-prost-0.11+prost-derive-dev (>= 0.11.6-~~), librust-prost-0.11+std-dev (>= 0.11.6-~~)\nDescription: Protocol Buffers implementation for the Rust Language - Rust source code\nMulti-Arch: same\nDescription-md5: 9715a47151dc0174c114651231470910\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-prost-types/librust-prost-types-dev_0.11.6-2_amd64.deb\nSize: 37636\nMD5sum: 8143ba24138b48432575492d24619de1\nSHA256: 1441a4b99740114aefa9913ed4bd1b509cc650561d1e665eaf2b7ad8a7c52d43"
+}

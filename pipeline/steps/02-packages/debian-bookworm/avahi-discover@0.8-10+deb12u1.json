@@ -1,0 +1,8 @@
+{
+  "package_id": "avahi-discover@0.8-10+deb12u1",
+  "homepage": "https://avahi.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "997268574de0c1397e5dc7b8c7f53f9008b0b7056a7f202c46a21c056a13b520",
+  "raw_entry": "Package: avahi-discover\nSource: avahi\nVersion: 0.8-10+deb12u1\nInstalled-Size: 65\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: python3:any, python3-avahi (>= 0.8-10+deb12u1), python3-dbus, python3-gi, gir1.2-glib-2.0, gir1.2-gtk-3.0, avahi-daemon (>= 0.8-10+deb12u1)\nDescription: Service discover user interface for avahi\nHomepage: https://avahi.org/\nDescription-md5: bd2a23e6143f793e37bb138e29fb30b9\nTag: implemented-in::python, interface::graphical, interface::x11,\n network::client, network::scanner, protocol::dns, role::program,\n scope::utility, uitoolkit::gtk, use::scanning, x11::application\nSection: net\nPriority: optional\nFilename: pool/main/a/avahi/avahi-discover_0.8-10+deb12u1_all.deb\nSize: 30128\nMD5sum: 4a3af7457dc5f17633257e62386cda02\nSHA256: 997268574de0c1397e5dc7b8c7f53f9008b0b7056a7f202c46a21c056a13b520"
+}

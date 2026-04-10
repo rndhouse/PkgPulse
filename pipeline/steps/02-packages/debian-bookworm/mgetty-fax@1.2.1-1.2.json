@@ -1,0 +1,8 @@
+{
+  "package_id": "mgetty-fax@1.2.1-1.2",
+  "homepage": "http://mgetty.greenie.net/",
+  "maintainer": "Andreas Barth <aba@ayous.org>",
+  "original_maintainer": null,
+  "sha256": "2dc38eb7bff18cdcf36c524ca49607390b1ea6818f41c95c5c815512f27c36b8",
+  "raw_entry": "Package: mgetty-fax\nSource: mgetty\nVersion: 1.2.1-1.2\nInstalled-Size: 489\nMaintainer: Andreas Barth <aba@ayous.org>\nArchitecture: amd64\nReplaces: mgetty\nDepends: libc6 (>= 2.33), debconf (>= 0.5) | debconf-2.0, cron, mgetty (= 1.2.1-1.2), perl\nSuggests: debianutils (>= 1.6), netpbm, ghostscript, mgetty-viewfax (>= 1.2.1-1.2)\nConflicts: mgetty (<= 1.1.30-9)\nDescription: Faxing tools for mgetty\nHomepage: http://mgetty.greenie.net/\nDescription-md5: 9d149b8c3ab687e4d875ba8146ecf3ca\nTag: hardware::modem, role::program, use::transmission, works-with::fax\nSection: comm\nPriority: optional\nFilename: pool/main/m/mgetty/mgetty-fax_1.2.1-1.2_amd64.deb\nSize: 137248\nMD5sum: 1c93d1043270b146730e35b85806461e\nSHA256: 2dc38eb7bff18cdcf36c524ca49607390b1ea6818f41c95c5c815512f27c36b8"
+}

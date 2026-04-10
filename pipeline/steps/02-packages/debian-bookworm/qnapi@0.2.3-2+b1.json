@@ -1,0 +1,8 @@
+{
+  "package_id": "qnapi@0.2.3-2+b1",
+  "homepage": "http://qnapi.github.io/",
+  "maintainer": "Patryk Cisek <patryk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8722fb158ffbe5f0f0859616b53915ad2b5bb38939f3cd149c6632f29a39a5ca",
+  "raw_entry": "Package: qnapi\nSource: qnapi (0.2.3-2)\nVersion: 0.2.3-2+b1\nInstalled-Size: 1261\nMaintainer: Patryk Cisek <patryk@debian.org>\nArchitecture: amd64\nReplaces: qnapi-gnome, qnapi-kde\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libmediainfo0v5 (>= 0.7.56), libqt5core5a (>= 5.12.2), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5network5 (>= 5.8.0), libqt5widgets5 (>= 5.11.0~rc1), libqt5xml5 (>= 5.0.2), libstdc++6 (>= 5.2), p7zip-full\nSuggests: ffmpeg\nDescription: application that downloads Polish subtitles from www.napiprojekt.pl\nHomepage: http://qnapi.github.io/\nDescription-md5: 9fb7752cefd8ffc09e5a9010654e060d\nTag: culture::polish, interface::graphical, interface::x11, role::program,\n uitoolkit::qt, x11::application\nSection: net\nPriority: optional\nFilename: pool/main/q/qnapi/qnapi_0.2.3-2+b1_amd64.deb\nSize: 523164\nMD5sum: 3e5599b107dd95f72621bdbd9bcc055f\nSHA256: 8722fb158ffbe5f0f0859616b53915ad2b5bb38939f3cd149c6632f29a39a5ca"
+}

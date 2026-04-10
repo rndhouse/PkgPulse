@@ -1,0 +1,8 @@
+{
+  "package_id": "pconsole@1.2.0-1",
+  "homepage": "https://walterdejong.github.io/pconsole/",
+  "maintainer": "Axel Beckert <abe@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f4829760ee64219c06638fd6ba1b94b0f88f084f332562b838a8a3bc80704b87",
+  "raw_entry": "Package: pconsole\nVersion: 1.2.0-1\nInstalled-Size: 89\nMaintainer: Axel Beckert <abe@debian.org>\nArchitecture: amd64\nDepends: debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34)\nSuggests: sudo, xterm | x-terminal-emulator\nDescription: parallel interactive shell console\nHomepage: https://walterdejong.github.io/pconsole/\nDescription-md5: 86980d903f9587312989be058fc8ff97\nTag: admin::cluster, admin::login, implemented-in::c, interface::graphical,\n interface::shell, interface::x11, role::program, scope::utility,\n use::login, x11::application\nSection: utils\nPriority: optional\nFilename: pool/main/p/pconsole/pconsole_1.2.0-1_amd64.deb\nSize: 24056\nMD5sum: fdf18f72e639636808280fdf99071049\nSHA256: f4829760ee64219c06638fd6ba1b94b0f88f084f332562b838a8a3bc80704b87"
+}

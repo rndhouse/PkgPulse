@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-meta-common@22.11.11-0+deb12u1",
+  "homepage": "https://www.dpdk.org",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a9b9016dae34fc902146b33da7d4e96f94aadc9b40f7789eccd756ca2a0654ed",
+  "raw_entry": "Package: librte-meta-common\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 21\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: librte-common-cnxk23 (= 22.11.11-0+deb12u1), librte-common-cpt23 (= 22.11.11-0+deb12u1), librte-common-dpaax23 (= 22.11.11-0+deb12u1), librte-common-iavf23 (= 22.11.11-0+deb12u1), librte-common-idpf23 (= 22.11.11-0+deb12u1), librte-common-mlx5-23 (= 22.11.11-0+deb12u1), librte-common-octeontx23 (= 22.11.11-0+deb12u1), librte-common-qat23 (= 22.11.11-0+deb12u1), librte-common-sfc-efx23 (= 22.11.11-0+deb12u1)\nDescription: Data Plane Development Kit (common libraries)\nMulti-Arch: same\nHomepage: https://www.dpdk.org\nDescription-md5: 14ae31a5236f6641dd196a1da8f4d6a8\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-meta-common_22.11.11-0+deb12u1_amd64.deb\nSize: 11684\nMD5sum: 078ed081a9caccd468a2e362d425f47d\nSHA256: a9b9016dae34fc902146b33da7d4e96f94aadc9b40f7789eccd756ca2a0654ed"
+}

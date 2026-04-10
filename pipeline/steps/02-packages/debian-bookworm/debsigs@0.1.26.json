@@ -1,0 +1,8 @@
+{
+  "package_id": "debsigs@0.1.26",
+  "homepage": null,
+  "maintainer": "Peter Pentchev <roam@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9b7c29c1c10bf07717c06e1d106c1434f2c12cdbf844437a8760159576d839e4",
+  "raw_entry": "Package: debsigs\nVersion: 0.1.26\nInstalled-Size: 98\nMaintainer: Peter Pentchev <roam@debian.org>\nArchitecture: all\nDepends: perl:any, gnupg, binutils\nRecommends: debsig-verify\nDescription: toolset for cryptographically signing Debian packages\nMulti-Arch: foreign\nDescription-md5: 8f96a6aad49c0ea26b8f1f71de461a6d\nTag: admin::package-management, devel::packaging, implemented-in::perl,\n interface::commandline, role::program, scope::utility,\n security::authentication, security::cryptography, suite::debian,\n use::checking, works-with::software:package\nSection: devel\nPriority: optional\nFilename: pool/main/d/debsigs/debsigs_0.1.26_all.deb\nSize: 48272\nMD5sum: b90bf9934d92818294fc877f988d2bae\nSHA256: 9b7c29c1c10bf07717c06e1d106c1434f2c12cdbf844437a8760159576d839e4"
+}

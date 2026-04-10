@@ -1,0 +1,8 @@
+{
+  "package_id": "libsctp-dev@1.0.19+dfsg-2",
+  "homepage": "http://lksctp.sf.net/",
+  "maintainer": "Michael Biebl <biebl@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5fe257fdd4f8e335f2963cc256949c4a79336f199802d37e4bfa53a049d65b0b",
+  "raw_entry": "Package: libsctp-dev\nSource: lksctp-tools\nVersion: 1.0.19+dfsg-2\nInstalled-Size: 231\nMaintainer: Michael Biebl <biebl@debian.org>\nArchitecture: amd64\nDepends: libsctp1 (= 1.0.19+dfsg-2), libc6-dev | libc-dev\nDescription: user-space access to Linux kernel SCTP - development files\nMulti-Arch: same\nHomepage: http://lksctp.sf.net/\nDescription-md5: e82bf1b06bfb6c5bd99a203fc73cc2c2\nTag: devel::lang:c, devel::library, implemented-in::c,\n network::configuration, role::devel-lib, role::program\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/lksctp-tools/libsctp-dev_1.0.19+dfsg-2_amd64.deb\nSize: 72188\nMD5sum: 245b3e67449bbf16c13a2e436ddedccb\nSHA256: 5fe257fdd4f8e335f2963cc256949c4a79336f199802d37e4bfa53a049d65b0b"
+}

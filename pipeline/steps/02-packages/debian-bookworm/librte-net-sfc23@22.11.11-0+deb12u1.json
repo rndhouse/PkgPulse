@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-sfc23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/nics/sfc_efx.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "298cc257d8208802a5e3a0edbf8976fa63c6793c16a4466ee7497924c85f3cde",
+  "raw_entry": "Package: librte-net-sfc23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 389\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libatomic1 (>= 4.8), libbsd0 (>= 0.0), libc6 (>= 2.34), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-bus-vdev23 (>= 22.11~rc2), librte-common-sfc-efx23 (>= 22.11.3), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 22.11), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11), librte-pci23 (>= 22.11), librte-ring23 (>= 22.11), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-sfc runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/nics/sfc_efx.html\nDescription-md5: 6cc36008fe7d31fcdb25fe5a6edf8dde\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-sfc23_22.11.11-0+deb12u1_amd64.deb\nSize: 139276\nMD5sum: 536881671b4fd8e69e163fff94fa1408\nSHA256: 298cc257d8208802a5e3a0edbf8976fa63c6793c16a4466ee7497924c85f3cde"
+}

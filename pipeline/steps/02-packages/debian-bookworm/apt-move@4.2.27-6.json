@@ -1,0 +1,8 @@
+{
+  "package_id": "apt-move@4.2.27-6",
+  "homepage": "http://sourceforge.net/projects/apt-move/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1ee539af24ec5060eee70f452a0438f75eff9b3b45e4141751451d40a615a6fb",
+  "raw_entry": "Package: apt-move\nVersion: 4.2.27-6\nInstalled-Size: 135\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: bc, dash, libapt-pkg6.0 (>= 1.9~), libc6 (>= 2.4), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)\nRecommends: apt\nDescription: maintain Debian packages in a package pool\nHomepage: http://sourceforge.net/projects/apt-move/\nDescription-md5: 822a3c3c140c24f028e4e1f35062786a\nTag: hardware::storage, implemented-in::shell, interface::commandline,\n role::program, scope::utility, suite::debian, use::organizing,\n works-with::software:package\nSection: admin\nPriority: optional\nFilename: pool/main/a/apt-move/apt-move_4.2.27-6_amd64.deb\nSize: 46512\nMD5sum: 758c744e1f6ab0887836d3f365b3d7fc\nSHA256: 1ee539af24ec5060eee70f452a0438f75eff9b3b45e4141751451d40a615a6fb"
+}

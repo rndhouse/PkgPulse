@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-calendar@43.1-2",
+  "homepage": "https://wiki.gnome.org/Apps/Calendar",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9450a87456994688aabc8d70d479003cfacd48a2018a9baa79f1940ba009795e",
+  "raw_entry": "Package: gnome-calendar\nVersion: 43.1-2\nInstalled-Size: 2013\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: dconf-gsettings-backend | gsettings-backend, libadwaita-1-0 (>= 1.2~alpha), libc6 (>= 2.34), libecal-2.0-2 (>= 3.45.1), libedataserver-1.2-27 (>= 3.45.2), libedataserverui4-1.0-0 (>= 3.45.1), libgeoclue-2-0 (>= 2.4.0), libglib2.0-0 (>= 2.67.5), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.6.0), libgweather-4-0 (>= 4.1), libical3 (>= 3.0.0), libpango-1.0-0 (>= 1.14.0), libsoup-3.0-0 (>= 3.0.3), gsettings-desktop-schemas (>= 3.21.2)\nRecommends: evolution-data-server\nDescription: Calendar application for GNOME\nHomepage: https://wiki.gnome.org/Apps/Calendar\nDescription-md5: 13e1cc2e339fc76ade59c93ff99cff33\nTag: implemented-in::c, interface::graphical, interface::x11, role::program,\n scope::application, suite::gnome, uitoolkit::gtk, works-with::calendar,\n works-with::pim, x11::application\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gnome-calendar/gnome-calendar_43.1-2_amd64.deb\nSize: 398008\nMD5sum: 34cfc8b0ebae8df01b4eb0ad9a8b33fd\nSHA256: 9450a87456994688aabc8d70d479003cfacd48a2018a9baa79f1940ba009795e"
+}

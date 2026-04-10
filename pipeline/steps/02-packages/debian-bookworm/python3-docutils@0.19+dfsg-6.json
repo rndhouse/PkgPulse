@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-docutils@0.19+dfsg-6",
+  "homepage": "https://docutils.sourceforge.io/",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ada9a80195375262c50dc0acf21a00a51166fee3fc96f6ca6d20a1a27868ba2c",
+  "raw_entry": "Package: python3-docutils\nSource: python-docutils\nVersion: 0.19+dfsg-6\nInstalled-Size: 1777\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nProvides: docutils\nDepends: docutils-common (= 0.19+dfsg-6), python3-roman, python3:any\nRecommends: libpaper-utils, python3-pil, python3-pygments\nSuggests: docutils-doc, fonts-linuxlibertine | ttf-linux-libertine, texlive-lang-french, texlive-latex-base, texlive-latex-recommended\nBreaks: python-docutils (<< 0.16+dfsg-3), python3-m2r (<< 0.3), python3-sphinx (<< 4.0), ruby-github-markup (<< 1.7.0+dfsg-5)\nDescription: text processing system for reStructuredText (implemented in Python 3)\nMulti-Arch: foreign\nHomepage: https://docutils.sourceforge.io/\nDescription-md5: 01bddb85f9679cb9c0960674ca84d929\nTag: devel::docsystem, devel::lang:python, devel::library,\n implemented-in::python, interface::commandline, role::devel-lib,\n role::program, use::converting, use::text-formatting,\n works-with-format::html, works-with-format::tex,\n works-with-format::xml, works-with::text\nSection: python\nPriority: optional\nFilename: pool/main/p/python-docutils/python3-docutils_0.19+dfsg-6_all.deb\nSize: 382132\nMD5sum: cd3981eddc92ad4be9e17061fcce04de\nSHA256: ada9a80195375262c50dc0acf21a00a51166fee3fc96f6ca6d20a1a27868ba2c"
+}

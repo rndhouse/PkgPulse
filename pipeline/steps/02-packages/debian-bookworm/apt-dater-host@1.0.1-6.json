@@ -1,0 +1,8 @@
+{
+  "package_id": "apt-dater-host@1.0.1-6",
+  "homepage": "https://github.com/DE-IBH/apt-dater-host",
+  "maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "original_maintainer": null,
+  "sha256": "88ae5fa65055f512ac4b2c8d4c5db1a6d1df81aa647ef7bcc35310def0c13209",
+  "raw_entry": "Package: apt-dater-host\nVersion: 1.0.1-6\nInstalled-Size: 63\nMaintainer: Patrick Matthäi <pmatthaei@debian.org>\nArchitecture: all\nDepends: perl:any, openssh-server, lsb-release, libimvirt-perl, libapt-pkg-perl\nRecommends: imvirt, needrestart, sudo\nDescription: host helper application for apt-dater\nHomepage: https://github.com/DE-IBH/apt-dater-host\nDescription-md5: 58e10c802c22113fc3d12211d59adac1\nTag: admin::automation, admin::package-management, implemented-in::perl,\n interface::commandline, role::program, scope::utility,\n works-with::software:package\nSection: admin\nPriority: optional\nFilename: pool/main/a/apt-dater-host/apt-dater-host_1.0.1-6_all.deb\nSize: 22632\nMD5sum: 57955b84232bdb55070ca30bc5569ea2\nSHA256: 88ae5fa65055f512ac4b2c8d4c5db1a6d1df81aa647ef7bcc35310def0c13209"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "ceph-resource-agents@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "35594da72cf21f6274b91ab54cc2067e0cb88a1481d1ee83bc89f6b2c40ae4db",
+  "raw_entry": "Package: ceph-resource-agents\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 85\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: all\nDepends: ceph (>= 16.2.15+ds-0+deb12u1), resource-agents\nRecommends: pacemaker\nDescription: OCF-compliant resource agents for Ceph\nHomepage: http://ceph.com/\nDescription-md5: f350d6a1d9754497356ffd017b1cd63e\nSection: admin\nPriority: optional\nFilename: pool/main/c/ceph/ceph-resource-agents_16.2.15+ds-0+deb12u1_all.deb\nSize: 29572\nMD5sum: abdceee3165b7b653be595334caf3971\nSHA256: 35594da72cf21f6274b91ab54cc2067e0cb88a1481d1ee83bc89f6b2c40ae4db"
+}

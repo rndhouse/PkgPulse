@@ -1,0 +1,8 @@
+{
+  "package_id": "gem-plugin-v4l2@1:0.94-8+b1",
+  "homepage": "https://gem.iem.at/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "50f7b70d4593fe057b3cb236d6095bfacd27ee50b9807f7a08bd2fa27a55db57",
+  "raw_entry": "Package: gem-plugin-v4l2\nSource: gem (1:0.94-8)\nVersion: 1:0.94-8+b1\nInstalled-Size: 234\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nProvides: gem-plugin-record, gem-plugin-video\nDepends: gem (<< 1:0.94+1~), gem (>= 1:0.94-8), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2), libv4l-0 (>= 0.5.0)\nSuggests: v4l2loopback-dkms | v4l2loopback-modules\nDescription: Graphics Environment for Multimedia - V4L2 output support\nHomepage: https://gem.iem.at/\nDescription-md5: 8ad179c790ef5e00d4fa8f9e8c835e97\nSection: graphics\nPriority: optional\nFilename: pool/main/g/gem/gem-plugin-v4l2_0.94-8+b1_amd64.deb\nSize: 143064\nMD5sum: 818741de0e7511a6c5c783cde3f7ab96\nSHA256: 50f7b70d4593fe057b3cb236d6095bfacd27ee50b9807f7a08bd2fa27a55db57"
+}

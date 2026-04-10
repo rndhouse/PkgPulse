@@ -1,0 +1,8 @@
+{
+  "package_id": "libslurm-dev@22.05.8-4+deb12u3",
+  "homepage": "http://slurm.schedmd.com",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "21a11f53f84696c498e139e17ff6dcb9b61dbd5b649b88562662157541982980",
+  "raw_entry": "Package: libslurm-dev\nSource: slurm-wlm\nVersion: 22.05.8-4+deb12u3\nInstalled-Size: 4546\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nReplaces: libslurm10-dev, libslurm11-dev, libslurm12-dev, libslurm13-dev, libslurm20-dev, libslurm21-dev, libslurmdb-dev\nDepends: libslurm38 (= 22.05.8-4+deb12u3)\nConflicts: libslurm10-dev, libslurm11-dev, libslurm12-dev, libslurm13-dev, libslurm20-dev, libslurm21-dev\nBreaks: libslurmdb-dev\nDescription: Slurm development files\nHomepage: http://slurm.schedmd.com\nDescription-md5: fe0f2aba26475144fd65d4073a4ded5c\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/slurm-wlm/libslurm-dev_22.05.8-4+deb12u3_amd64.deb\nSize: 818900\nMD5sum: 98ae0d881b06c135bf8f522180a15730\nSHA256: 21a11f53f84696c498e139e17ff6dcb9b61dbd5b649b88562662157541982980"
+}

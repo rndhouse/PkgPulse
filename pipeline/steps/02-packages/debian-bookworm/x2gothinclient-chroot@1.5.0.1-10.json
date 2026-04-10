@@ -1,0 +1,8 @@
+{
+  "package_id": "x2gothinclient-chroot@1.5.0.1-10",
+  "homepage": "https://code.x2go.org/releases/source/x2gothinclient",
+  "maintainer": "Debian Remote Maintainers <debian-remote@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1f1a61e7f4b1439679aea5b4341028d8e4965eec688e7580709d394cc0580a89",
+  "raw_entry": "Package: x2gothinclient-chroot\nSource: x2gothinclient\nVersion: 1.5.0.1-10\nInstalled-Size: 53\nMaintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>\nArchitecture: all\nDepends: nfs-common, patch, plymouth, plymouth-themes-all, pulseaudio-x11 | pulseaudio, dbus-x11, dbus-user-session, x2gothinclient-displaymanager | x2gothinclient-minidesktop, locales, polkitd\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: acpid, gnupg-agent, pinentry-x2go, pcscd, pcsc-tools, scdaemon, gpgsm, less, mc, memtest86+, syslinux, vim, x11-xserver-utils, x2gothinclient-cdmanager, x2gothinclient-usbmount, x2gothinclient-smartcardrules, ntp\nSuggests: firmware-linux-nonfree, firmware-bnx2, firmware-ralink, firmware-realtek, intel-microcode, amd64-microcode\nDescription: Install X2Go Thin Client chroot (metapackage)\nHomepage: https://code.x2go.org/releases/source/x2gothinclient\nDescription-md5: 71c4ffc841bd25631b54e0ebb2396101\nSection: admin\nPriority: optional\nFilename: pool/main/x/x2gothinclient/x2gothinclient-chroot_1.5.0.1-10_all.deb\nSize: 20024\nMD5sum: a7e91a640ecaf15799f001e2eb7af1df\nSHA256: 1f1a61e7f4b1439679aea5b4341028d8e4965eec688e7580709d394cc0580a89"
+}

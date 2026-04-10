@@ -1,0 +1,8 @@
+{
+  "package_id": "muscle@1:5.1.0-1",
+  "homepage": "https://www.drive5.com/muscle/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c5e430df742b60889bacf3b10fc3532f5cac4fa0f1e4fbfd2485a3696f88a806",
+  "raw_entry": "Package: muscle\nVersion: 1:5.1.0-1\nInstalled-Size: 843\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: muscle-doc\nProvides: muscle-doc\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgomp1 (>= 4.9), libstdc++6 (>= 11)\nEnhances: seaview, t-coffee\nConflicts: muscle-doc\nDescription: Multiple alignment program of protein sequences\nHomepage: https://www.drive5.com/muscle/\nDescription-md5: 51d4f2e83475ff9053d976047d4951e4\nTag: biology::format:aln, biology::peptidic, field::biology,\n field::biology:bioinformatics, implemented-in::c++,\n interface::commandline, role::program, scope::utility, use::comparing,\n works-with-format::plaintext, works-with::TODO\nSection: science\nPriority: optional\nFilename: pool/main/m/muscle/muscle_5.1.0-1_amd64.deb\nSize: 297416\nMD5sum: bc46ee080b9f715bb15448e76a615a9a\nSHA256: c5e430df742b60889bacf3b10fc3532f5cac4fa0f1e4fbfd2485a3696f88a806"
+}

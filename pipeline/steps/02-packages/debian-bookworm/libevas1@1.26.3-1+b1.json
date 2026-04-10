@@ -1,0 +1,8 @@
+{
+  "package_id": "libevas1@1.26.3-1+b1",
+  "homepage": "https://www.enlightenment.org",
+  "maintainer": "Debian Pkg-e Team <pkg-e-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e23f9950b9ad32eec1a057d72dda932a85b63726f8d6eb74be3c3acdb9be1de7",
+  "raw_entry": "Package: libevas1\nSource: efl (1.26.3-1)\nVersion: 1.26.3-1+b1\nInstalled-Size: 3510\nMaintainer: Debian Pkg-e Team <pkg-e-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libevas1-engines-x | libevas1-engine, libc6 (>= 2.34), libecore1 (>= 1.26.3-0~eo), libector1 (>= 1.26.3-0~eo), libeet1 (>= 1.26.3-0~eo), libeina1a (>= 1.26.3-0~eo), libemile1 (>= 1.26.3-0~eo), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.4.11), libfribidi0 (>= 1.0.0), libgif7 (>= 5.1), libharfbuzz0b (>= 0.9.4), libheif1 (>= 1.4.0), libjpeg62-turbo (>= 1.3.1), liblua5.2-0 (>= 5.2.4), liblz4-1 (>= 0.0~r130), libopenjp2-7 (>= 2.0.0), libpng16-16 (>= 1.6.2-1), libtiff6 (>= 4.0.3), libwebp7, libwebpdemux2\nRecommends: libevas-loaders, libevas1-engines-drm, libevas1-engines-fb, libevas1-engines-wayland, libevas1-engines-x\nBreaks: libeina1a (<< 1.26.3)\nDescription: EFL advanced canvas library\nMulti-Arch: same\nHomepage: https://www.enlightenment.org\nDescription-md5: acc39c72c897423f4db066d0b95f88c0\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/efl/libevas1_1.26.3-1+b1_amd64.deb\nSize: 1014316\nMD5sum: abd8c2234c69c1e45dd1cf6b215b26b0\nSHA256: e23f9950b9ad32eec1a057d72dda932a85b63726f8d6eb74be3c3acdb9be1de7"
+}

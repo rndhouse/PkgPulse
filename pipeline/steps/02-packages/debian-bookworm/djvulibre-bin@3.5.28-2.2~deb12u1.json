@@ -1,0 +1,8 @@
+{
+  "package_id": "djvulibre-bin@3.5.28-2.2~deb12u1",
+  "homepage": "http://djvu.sourceforge.net/",
+  "maintainer": "Barak A. Pearlmutter <bap@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f67130dafd00ac51137b8553cfbbe5e8fc7d934e23bd6354df0011e81edca99e",
+  "raw_entry": "Package: djvulibre-bin\nSource: djvulibre\nVersion: 3.5.28-2.2~deb12u1\nInstalled-Size: 1111\nMaintainer: Barak A. Pearlmutter <bap@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libdjvulibre21 (= 3.5.28-2.2~deb12u1), libgcc-s1 (>= 3.0), libstdc++6 (>= 5), libtiff6 (>= 4.0.3), curl\nRecommends: pdf2djvu\nSuggests: djvulibre-desktop, djview4 | djvu-viewer | evince\nDescription: Utilities for the DjVu image format\nMulti-Arch: foreign\nHomepage: http://djvu.sourceforge.net/\nDescription-md5: c7421d25ec9e74924d5b7540e469b4bd\nTag: interface::commandline, role::program, scope::utility, use::compressing,\n use::converting, works-with-format::djvu, works-with::image,\n works-with::image:raster\nSection: graphics\nPriority: optional\nFilename: pool/main/d/djvulibre/djvulibre-bin_3.5.28-2.2~deb12u1_amd64.deb\nSize: 295400\nMD5sum: 1d64267077211e964ad40b0174cb65d0\nSHA256: f67130dafd00ac51137b8553cfbbe5e8fc7d934e23bd6354df0011e81edca99e"
+}

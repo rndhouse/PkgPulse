@@ -1,0 +1,8 @@
+{
+  "package_id": "libblis4-pthread@0.9.0-1",
+  "homepage": "https://github.com/flame/blis",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "02f19b125265c7ec007cf7ee10680f0a5a92c8e4b8f580bca13b564189195009",
+  "raw_entry": "Package: libblis4-pthread\nSource: blis\nVersion: 0.9.0-1\nInstalled-Size: 24165\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libblis2-pthread, libblis3-pthread\nProvides: libblas.so.3, libblis.so.4\nDepends: libc6 (>= 2.29)\nBreaks: libblis2-pthread, libblis3-pthread\nDescription: BLAS-like Library Instantiation Software Framework (32bit,pthread)\nMulti-Arch: same\nHomepage: https://github.com/flame/blis\nDescription-md5: 3f4a1ad71e227f07af6a18e9a8874e20\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/b/blis/libblis4-pthread_0.9.0-1_amd64.deb\nSize: 4550884\nMD5sum: 5587a2612f3e2244c098747aa4324038\nSHA256: 02f19b125265c7ec007cf7ee10680f0a5a92c8e4b8f580bca13b564189195009"
+}

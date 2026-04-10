@@ -1,0 +1,8 @@
+{
+  "package_id": "libzfsbootenv1linux@2.1.2-1ubuntu3",
+  "homepage": "https://zfsonlinux.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian ZFS on Linux maintainers <pkg-zfsonlinux-devel@alioth-lists.debian.net>",
+  "sha256": "529bebc306251994f2a6ae2ae2d3ce681cd508d99744feb0ffc22920155c6ad2",
+  "raw_entry": "Package: libzfsbootenv1linux\nArchitecture: amd64\nVersion: 2.1.2-1ubuntu3\nPriority: optional\nSection: libs\nSource: zfs-linux\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian ZFS on Linux maintainers <pkg-zfsonlinux-devel@alioth-lists.debian.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 110\nDepends: libc6 (>= 2.8), libnvpair3linux (>= 0.8.2), libzfs4linux (>= 2.0)\nBreaks: libzfs2, libzfs4\nReplaces: libzfs2, libzfs4\nFilename: pool/main/z/zfs-linux/libzfsbootenv1linux_2.1.2-1ubuntu3_amd64.deb\nSize: 18880\nMD5sum: 90c84b0ef43aac55ac10a1a44359abbb\nSHA1: e0bfcca312bd64254af02839d0b330b862ba524b\nSHA256: 529bebc306251994f2a6ae2ae2d3ce681cd508d99744feb0ffc22920155c6ad2\nSHA512: 2e341503e17d4c8533ce21b0eaf8c6f45fafa802bd5f0e431811630a1972024691adb7c4be986747598510947cfbc4840e00215a721b4371ab54b978e4f18eac\nHomepage: https://zfsonlinux.org/\nDescription: OpenZFS filesystem library for Linux - label info support\nDescription-md5: ba1246d18e334f582c2be912dfe69655"
+}

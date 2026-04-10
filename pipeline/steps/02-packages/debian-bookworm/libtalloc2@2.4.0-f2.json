@@ -1,0 +1,8 @@
+{
+  "package_id": "libtalloc2@2.4.0-f2",
+  "homepage": "https://talloc.samba.org/",
+  "maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2cbba68ca13003a0da794f5bcc44d95d0a191514fdd2d2764858b37215f0867c",
+  "raw_entry": "Package: libtalloc2\nSource: talloc\nVersion: 2.4.0-f2\nInstalled-Size: 86\nMaintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.16)\nBreaks: python3-talloc (<< 2.1.13-2~)\nDescription: hierarchical pool based memory allocator\nMulti-Arch: same\nHomepage: https://talloc.samba.org/\nDescription-md5: 23f3872767580f46840e3abd41107394\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/t/talloc/libtalloc2_2.4.0-f2_amd64.deb\nSize: 25616\nMD5sum: aa08b92c6337ca3bc2ddb819343037bc\nSHA256: 2cbba68ca13003a0da794f5bcc44d95d0a191514fdd2d2764858b37215f0867c"
+}

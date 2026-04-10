@@ -1,0 +1,8 @@
+{
+  "package_id": "libsuperlu-dist8@8.1.2+dfsg1-1+b1",
+  "homepage": "https://github.com/xiaoyeli/superlu_dist",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "272b144a0a57037e0f763c7f8df0b58f3dbee3d750bbc260282c0261ccaa1746",
+  "raw_entry": "Package: libsuperlu-dist8\nSource: superlu-dist (8.1.2+dfsg1-1)\nVersion: 8.1.2+dfsg1-1+b1\nInstalled-Size: 1893\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libblas3 | libblas.so.3, libc6 (>= 2.32), libcombblas1.16.0 (>= 1.6.2), libgcc-s1 (>= 3.0), libgomp1 (>= 6), liblapack3 | liblapack.so.3, libmetis5 (>= 5.1.0.dfsg), libopenmpi3 (>= 4.1.4), libptscotch-7.0 (>= 7.0.3), libstdc++6 (>= 11)\nDescription: Highly distributed solution of sparse linear equations\nMulti-Arch: same\nHomepage: https://github.com/xiaoyeli/superlu_dist\nDescription-md5: a030a487e8e91b47850002f33c867c9c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/superlu-dist/libsuperlu-dist8_8.1.2+dfsg1-1+b1_amd64.deb\nSize: 594912\nMD5sum: 92e5b4951172cb4712435165f4052cc1\nSHA256: 272b144a0a57037e0f763c7f8df0b58f3dbee3d750bbc260282c0261ccaa1746"
+}

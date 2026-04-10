@@ -1,0 +1,8 @@
+{
+  "package_id": "g++-11@11.2.0-19ubuntu1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "373f35df458c26a7461473409628f88c0787679068e0fc794be6d01ebc8cfb3d",
+  "raw_entry": "Package: g++-11\nArchitecture: amd64\nVersion: 11.2.0-19ubuntu1\nPriority: optional\nSection: devel\nSource: gcc-11\nOrigin: Ubuntu\nMaintainer: Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 28780\nProvides: c++-compiler, c++abi2-dev\nDepends: gcc-11-base (= 11.2.0-19ubuntu1), gcc-11 (= 11.2.0-19ubuntu1), libstdc++-11-dev (= 11.2.0-19ubuntu1), libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libzstd1 (>= 1.4.0), zlib1g (>= 1:1.1.4)\nSuggests: g++-11-multilib, gcc-11-doc (>= 11)\nFilename: pool/main/g/gcc-11/g++-11_11.2.0-19ubuntu1_amd64.deb\nSize: 11391844\nMD5sum: 6ac7c92cefa041aca50c00dcc668b0b8\nSHA1: 942f18913ee804fcc319169dcd405f1b5eae7758\nSHA256: 373f35df458c26a7461473409628f88c0787679068e0fc794be6d01ebc8cfb3d\nSHA512: e688f880f470a9d0fc45d52c8e2794b1a18d8af76ddb142e9ae24a03eec9061254eed995f4f382f4239fbf6f7259825bb6130f292f20b9f239cdef6665600b28\nHomepage: http://gcc.gnu.org/\nDescription: GNU C++ compiler\nTask: ubuntustudio-video, ubuntustudio-publishing, ubuntu-mate-core, ubuntu-mate-desktop\nDescription-md5: 0a3fad3367cb994bd16c61b0e16a8b9c\nBuild-Essential: yes"
+}

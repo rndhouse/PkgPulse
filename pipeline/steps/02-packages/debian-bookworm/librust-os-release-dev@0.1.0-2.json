@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-os-release-dev@0.1.0-2",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "7026b549ed8ee44932042d443e904b03511bda7e1bb5290b2fddf0083bd86cbf",
+  "raw_entry": "Package: librust-os-release-dev\nSource: rust-os-release\nVersion: 0.1.0-2\nInstalled-Size: 28\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-os-release+default-dev (= 0.1.0-2), librust-os-release-0+default-dev (= 0.1.0-2), librust-os-release-0-dev (= 0.1.0-2), librust-os-release-0.1+default-dev (= 0.1.0-2), librust-os-release-0.1-dev (= 0.1.0-2), librust-os-release-0.1.0+default-dev (= 0.1.0-2), librust-os-release-0.1.0-dev (= 0.1.0-2)\nDepends: librust-lazy-static-1+default-dev (>= 1.1.0-~~)\nDescription: Parse /etc/os-release files on Linux distributions - Rust source code\nMulti-Arch: same\nDescription-md5: 9fd5fa85eaec89dc5bbda9dfa94b0636\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-os-release/librust-os-release-dev_0.1.0-2_amd64.deb\nSize: 5600\nMD5sum: 0d02406cf9ffc8b76d564b18c973f932\nSHA256: 7026b549ed8ee44932042d443e904b03511bda7e1bb5290b2fddf0083bd86cbf"
+}

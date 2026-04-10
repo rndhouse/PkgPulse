@@ -1,0 +1,8 @@
+{
+  "package_id": "neutron-l3-agent@2:21.0.0-7",
+  "homepage": "http://neutron.openstack.org/",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "accbb6e0f68bf5a30cf652425e5819ac56b4b94765fc0ff0b3bc5adb0bec4971",
+  "raw_entry": "Package: neutron-l3-agent\nSource: neutron\nVersion: 2:21.0.0-7\nInstalled-Size: 32\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, debconf, haproxy, iptables, iputils-arping, keepalived, neutron-common (= 2:21.0.0-7), radvd, sudo, lsb-base (>= 3.0.6)\nRecommends: openvswitch-switch\nConflicts: neutron-vpn-agent\nDescription: OpenStack virtual network service - l3 agent\nHomepage: http://neutron.openstack.org/\nDescription-md5: d05a7678d49ef9a85809ada9d821ab32\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/n/neutron/neutron-l3-agent_21.0.0-7_all.deb\nSize: 9248\nMD5sum: ad987b2978112907aca39c4342c73e66\nSHA256: accbb6e0f68bf5a30cf652425e5819ac56b4b94765fc0ff0b3bc5adb0bec4971"
+}

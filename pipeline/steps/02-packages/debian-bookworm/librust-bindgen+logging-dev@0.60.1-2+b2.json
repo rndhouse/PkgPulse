@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-bindgen+logging-dev@0.60.1-2+b2",
+  "homepage": "https://rust-lang.github.io/rust-bindgen/",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "9125114084a3fdef37ae74f75a702253ad76893b0536f882fdd7a4d5e72ca90e",
+  "raw_entry": "Package: librust-bindgen+logging-dev\nSource: rust-bindgen (0.60.1-2)\nVersion: 0.60.1-2+b2\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-bindgen-0+logging-dev (= 0.60.1-2+b2), librust-bindgen-0.60+logging-dev (= 0.60.1-2+b2), librust-bindgen-0.60.1+logging-dev (= 0.60.1-2+b2)\nDepends: librust-bindgen-dev (= 0.60.1-2+b2), librust-bindgen+env-logger-dev (= 0.60.1-2+b2), librust-bindgen+log-dev (= 0.60.1-2+b2)\nDescription: Automatically generates Rust FFI bindings to C and C++ libraries - feature \"logging\"\nMulti-Arch: same\nHomepage: https://rust-lang.github.io/rust-bindgen/\nDescription-md5: b5354fc92d2059ffe25bc602edb4ca1e\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-bindgen/librust-bindgen+logging-dev_0.60.1-2+b2_amd64.deb\nSize: 1248\nMD5sum: cb831abef7909e17a2fe66187294f4f3\nSHA256: 9125114084a3fdef37ae74f75a702253ad76893b0536f882fdd7a4d5e72ca90e"
+}

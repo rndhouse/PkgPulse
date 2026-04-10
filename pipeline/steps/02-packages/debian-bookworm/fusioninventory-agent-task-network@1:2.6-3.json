@@ -1,0 +1,8 @@
+{
+  "package_id": "fusioninventory-agent-task-network@1:2.6-3",
+  "homepage": "https://fusioninventory.org/",
+  "maintainer": "Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d5ba1b7c84dfd8e4d88b2f706c89c53bb081df66903ce237608a0d3e21e8435d",
+  "raw_entry": "Package: fusioninventory-agent-task-network\nSource: fusioninventory-agent\nVersion: 1:2.6-3\nInstalled-Size: 302\nMaintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: perl:any, fusioninventory-agent (>= 1:2.6-3), libcrypt-des-perl, libdigest-hmac-perl, libnet-ip-perl, libnet-snmp-perl, libnet-nbname-perl\nDescription: network device discovery for FusionInventory Agent\nHomepage: https://fusioninventory.org/\nDescription-md5: 164a5ef9f517c219a4accb7da881c9f0\nSection: net\nPriority: optional\nFilename: pool/main/f/fusioninventory-agent/fusioninventory-agent-task-network_2.6-3_all.deb\nSize: 94592\nMD5sum: 5d4b09815c0a37717a322b1ee27126c8\nSHA256: d5ba1b7c84dfd8e4d88b2f706c89c53bb081df66903ce237608a0d3e21e8435d"
+}

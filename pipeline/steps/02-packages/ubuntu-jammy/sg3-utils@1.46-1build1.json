@@ -1,0 +1,8 @@
+{
+  "package_id": "sg3-utils@1.46-1build1",
+  "homepage": "http://sg.danny.cz/sg/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Ritesh Raj Sarraf <rrs@debian.org>",
+  "sha256": "d7c1ceecdc40ebe7173735c76950f693f1b1429217cbdf9506b94164ac6ec64e",
+  "raw_entry": "Package: sg3-utils\nArchitecture: amd64\nVersion: 1.46-1build1\nPriority: optional\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Ritesh Raj Sarraf <rrs@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2789\nDepends: libc6 (>= 2.34), libsgutils2-2 (>= 1.46)\nConflicts: cdwrite, sg-utils\nReplaces: sg-utils\nFilename: pool/main/s/sg3-utils/sg3-utils_1.46-1build1_amd64.deb\nSize: 840976\nMD5sum: ac307de29edc391e7c71bb78e9419797\nSHA1: efc66ccbfd5d86c6db6dfb987b3d4bc08524e2ee\nSHA256: d7c1ceecdc40ebe7173735c76950f693f1b1429217cbdf9506b94164ac6ec64e\nSHA512: c9ff8b0d1b337da2c243c79cd13cca4e45eb79b95afaf02146db6c5ead5bd60890a14a0227fd0f6b63c4c341a507681824633029e9d79b429c3508ec7f54bce7\nHomepage: http://sg.danny.cz/sg/\nDescription: utilities for devices using the SCSI command set\nTask: server-minimal, cloud-image, server, ubuntu-server-raspi\nDescription-md5: 87527871471a549569721d9f87e03c31"
+}

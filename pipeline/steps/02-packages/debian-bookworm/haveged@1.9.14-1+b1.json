@@ -1,0 +1,8 @@
+{
+  "package_id": "haveged@1.9.14-1+b1",
+  "homepage": "https://issihosts.com/haveged/",
+  "maintainer": "Jérémy Bobbio <lunar@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b0c34ed37adea666d517da4407ecf5a52c549b5c800051ded937023a6e3405e1",
+  "raw_entry": "Package: haveged\nSource: haveged (1.9.14-1)\nVersion: 1.9.14-1+b1\nInstalled-Size: 90\nMaintainer: Jérémy Bobbio <lunar@debian.org>\nArchitecture: amd64\nDepends: lsb-base (>= 3.2-14), libc6 (>= 2.34), libhavege2 (>= 1.9.13)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: apparmor\nDescription: Linux entropy source using the HAVEGE algorithm\nHomepage: https://issihosts.com/haveged/\nDescription-md5: e29e090ec35dfe759c8580ce04904d0c\nTag: implemented-in::c, interface::daemon, role::program, scope::utility,\n security::cryptography\nSection: misc\nPriority: optional\nFilename: pool/main/h/haveged/haveged_1.9.14-1+b1_amd64.deb\nSize: 37396\nMD5sum: ac6cd6307517497892afe2b820686ac0\nSHA256: b0c34ed37adea666d517da4407ecf5a52c549b5c800051ded937023a6e3405e1"
+}

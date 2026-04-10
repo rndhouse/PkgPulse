@@ -1,0 +1,8 @@
+{
+  "package_id": "janus-tools@1.1.2-1",
+  "homepage": "https://janus.conf.meetecho.com",
+  "maintainer": "Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "57d9ded7d995a62d987bac96e0b14d94993c6e7706fff575ae38a89162dfb699",
+  "raw_entry": "Package: janus-tools\nSource: janus\nVersion: 1.1.2-1\nInstalled-Size: 452\nMaintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libavcodec59 (>= 7:5.0), libavformat59 (>= 7:5.0), libavutil57 (>= 7:5.0), libc6 (>= 2.34), libglib2.0-0 (>= 2.51.2), libjansson4 (>= 2.14), libpcap0.8 (>= 0.9.8), libssl3 (>= 3.0.0), zlib1g (>= 1:1.1.4)\nSuggests: gstreamer1.0-plugins-good, gstreamer1.0-tools, gstreamer1.0-x\nEnhances: janus\nDescription: general purpose WebRTC server/gateway - helper tools\nHomepage: https://janus.conf.meetecho.com\nDescription-md5: 1057f39fa11fc64fe9effaf649942463\nSection: comm\nPriority: optional\nFilename: pool/main/j/janus/janus-tools_1.1.2-1_amd64.deb\nSize: 142500\nMD5sum: 02b39395895ac8092c8ff59241537150\nSHA256: 57d9ded7d995a62d987bac96e0b14d94993c6e7706fff575ae38a89162dfb699"
+}

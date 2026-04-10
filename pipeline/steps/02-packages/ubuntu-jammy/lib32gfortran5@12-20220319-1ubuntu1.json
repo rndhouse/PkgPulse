@@ -1,0 +1,8 @@
+{
+  "package_id": "lib32gfortran5@12-20220319-1ubuntu1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "75702dfe727f27509127c8a0e9767e4bd356bcd741be54f758f4af4714d47133",
+  "raw_entry": "Package: lib32gfortran5\nArchitecture: amd64\nVersion: 12-20220319-1ubuntu1\nPriority: optional\nSection: libs\nSource: gcc-12\nOrigin: Ubuntu\nMaintainer: Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2825\nDepends: gcc-12-base (= 12-20220319-1ubuntu1), lib32gcc-s1 (>= 4.4), lib32quadmath0 (>= 4.6), libc6-i386 (>= 2.34)\nFilename: pool/main/g/gcc-12/lib32gfortran5_12-20220319-1ubuntu1_amd64.deb\nSize: 782632\nMD5sum: 8b39fd830d78526d5268794a7e1b6d8b\nSHA1: 7d1c4140c860714319dda92bf6af71876c43909d\nSHA256: 75702dfe727f27509127c8a0e9767e4bd356bcd741be54f758f4af4714d47133\nSHA512: b3535c2ef22f09e5ece951a53f247b6a26653d15ad25c3ead78af7c7ad61a37555ddcdb61c9a958d792c6e027822b7f46256679c452ee2bef77d91f15b1dc0a4\nHomepage: http://gcc.gnu.org/\nDescription: Runtime library for GNU Fortran applications (32bit)\nDescription-md5: 6b1141cbf03c78b07b329d00c2e7823f"
+}

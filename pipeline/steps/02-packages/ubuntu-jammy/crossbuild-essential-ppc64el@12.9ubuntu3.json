@@ -1,0 +1,8 @@
+{
+  "package_id": "crossbuild-essential-ppc64el@12.9ubuntu3",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Matthias Klose <doko@debian.org>",
+  "sha256": "459fde284d40402f3a6653bd764bd45788fd6de6cac7cced37ab2782f57af91c",
+  "raw_entry": "Package: crossbuild-essential-ppc64el\nArchitecture: all\nVersion: 12.9ubuntu3\nPriority: optional\nSection: devel\nSource: build-essential\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Matthias Klose <doko@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 16\nDepends: gcc-powerpc64le-linux-gnu (>= 4:10.2) | gcc:ppc64el, g++-powerpc64le-linux-gnu (>= 4:10.2) | g++:ppc64el, dpkg-cross\nFilename: pool/main/b/build-essential/crossbuild-essential-ppc64el_12.9ubuntu3_all.deb\nSize: 3716\nMD5sum: 86d15538710d861bc885676f4544016b\nSHA1: c2f2350815186b6b2852759b7a282301b86dfded\nSHA256: 459fde284d40402f3a6653bd764bd45788fd6de6cac7cced37ab2782f57af91c\nSHA512: e68dad04deb200aadd331dab8f6e15c743292f2746bd462231be8af497a35782b6d5c6ca8b6226befd64dd772217d7499a130536c3ac49597a818361535db624\nDescription: Informational list of cross-build-essential packages\nDescription-md5: 9b2629bcd07961cfcb27934f1371078a"
+}

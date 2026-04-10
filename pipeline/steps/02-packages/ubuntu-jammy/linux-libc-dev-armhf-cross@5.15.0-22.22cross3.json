@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-libc-dev-armhf-cross@5.15.0-22.22cross3",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Cross Toolchain Base Team <cross-toolchain-base-devs@lists.launchpad.net>",
+  "sha256": "2fa54111c79766d181bb4b1ec562309c93829c748ef1f379cc8601c6e1a38a51",
+  "raw_entry": "Package: linux-libc-dev-armhf-cross\nArchitecture: all\nVersion: 5.15.0-22.22cross3\nBuilt-Using: linux (= 5.15.0-22.22)\nMulti-Arch: foreign\nPriority: extra\nSection: devel\nSource: cross-toolchain-base (59ubuntu3)\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Cross Toolchain Base Team <cross-toolchain-base-devs@lists.launchpad.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 6082\nProvides: linux-kernel-headers-armhf-cross, linux-libc-dev-armhf-dcv1\nFilename: pool/main/c/cross-toolchain-base/linux-libc-dev-armhf-cross_5.15.0-22.22cross3_all.deb\nSize: 1203512\nMD5sum: 64f1f126e2d367ccba0e2f00b366ed60\nSHA1: c22d8388de4e001c7ae2617df45b355d02dae71a\nSHA256: 2fa54111c79766d181bb4b1ec562309c93829c748ef1f379cc8601c6e1a38a51\nSHA512: abb88f47f0d825ee4fef9066fe10e36ff72a3d9c80631dbb7658c2a0fbe96453692cca5c40d7a318b9afe224c0f6f938f8fa3836b9426203a695a9f17e26890c\nDescription: Linux Kernel Headers for development (for cross-compiling)\nDescription-md5: 1451bbb6883623d253eaf0cf7565213a"
+}

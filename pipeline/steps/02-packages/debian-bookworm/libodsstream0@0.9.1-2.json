@@ -1,0 +1,8 @@
+{
+  "package_id": "libodsstream0@0.9.1-2",
+  "homepage": "https://forgemia.inra.fr/pappso/libodsstream",
+  "maintainer": "The Debichem Group <debichem-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "4614efc3f932a388c4c439a5174acc68832c76e87c022cd587abf73fb9d2e250",
+  "raw_entry": "Package: libodsstream0\nSource: libodsstream\nVersion: 0.9.1-2\nInstalled-Size: 270\nMaintainer: The Debichem Group <debichem-devel@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: libodsstream-qt5-0 (<< 0.7.9-1~)\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libqt6core6 (>= 6.3.0), libqt6gui6 (>= 6.1.2), libquazip1-qt6-1 (>= 1.3), libstdc++6 (>= 5.2)\nBreaks: libodsstream-qt5-0 (<< 0.7.9-1~)\nDescription: C++ library to read or write ODS files\nMulti-Arch: same\nHomepage: https://forgemia.inra.fr/pappso/libodsstream\nDescription-md5: 60169ab21e2254cc02d9117a7310d2d3\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libo/libodsstream/libodsstream0_0.9.1-2_amd64.deb\nSize: 78856\nMD5sum: aa0b937f9b9dc5ef930d45d895b83ff0\nSHA256: 4614efc3f932a388c4c439a5174acc68832c76e87c022cd587abf73fb9d2e250"
+}

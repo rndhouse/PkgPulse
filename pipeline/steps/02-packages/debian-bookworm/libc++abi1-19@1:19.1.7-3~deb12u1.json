@@ -1,0 +1,8 @@
+{
+  "package_id": "libc++abi1-19@1:19.1.7-3~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3d046f5f5c2491bd1b811fe2d362ddfb2413452ceee9d0c14d23396fbba0ad2c",
+  "raw_entry": "Package: libc++abi1-19\nSource: llvm-toolchain-19\nVersion: 1:19.1.7-3~deb12u1\nInstalled-Size: 297\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libc++abi-x.y\nProvides: libc++abi-x.y\nDepends: libc6 (>= 2.18), libunwind-19 (>= 1:19.1.7)\nConflicts: libc++abi-x.y\nDescription: LLVM low level support for a standard C++ library\nMulti-Arch: same\nHomepage: https://www.llvm.org/\nDescription-md5: 6a197f8a8ae8385e801b369ea97886ce\nSection: libs\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-19/libc++abi1-19_19.1.7-3~deb12u1_amd64.deb\nSize: 104884\nMD5sum: 9f369e7d5b737255c6d44913720bfb4a\nSHA256: 3d046f5f5c2491bd1b811fe2d362ddfb2413452ceee9d0c14d23396fbba0ad2c"
+}

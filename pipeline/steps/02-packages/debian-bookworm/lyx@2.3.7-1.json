@@ -1,0 +1,8 @@
+{
+  "package_id": "lyx@2.3.7-1",
+  "homepage": "https://www.lyx.org/",
+  "maintainer": "Dr. Tobias Quathamer <toddy@debian.org>",
+  "original_maintainer": null,
+  "sha256": "eb4c0a4a7b5d6fc68edf3027271fddc80ff4df8fa28906ba69ae7b03af845581",
+  "raw_entry": "Package: lyx\nVersion: 2.3.7-1\nInstalled-Size: 17974\nMaintainer: Dr. Tobias Quathamer <toddy@debian.org>\nArchitecture: amd64\nDepends: lyx-common (= 2.3.7-1), xdg-utils, libc6 (>= 2.34), libenchant-2-2 (>= 2.2.3), libgcc-s1 (>= 3.0), libmagic1 (>= 5.12), libmythes-1.2-0, libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5svg5 (>= 5.6.0~beta), libqt5widgets5 (>= 5.14.1), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)\nRecommends: dvipng, evince | pdf-viewer, fonts-lyx, ghostscript, imagemagick, poppler-utils, preview-latex-style, psutils, texlive-fonts-recommended, texlive-latex-extra, texlive-latex-recommended, texlive-plain-generic, texlive-science\nSuggests: chktex, gnuhtml2latex, groff, latex2rtf, librsvg2-bin | inkscape, libtiff-tools, linuxdoc-tools, noweb, rcs, sgmltools-lite, tex4ht | hevea | tth | latex2html, texlive-xetex, writer2latex, wv\nDescription: document processor\nHomepage: https://www.lyx.org/\nDescription-md5: 8d42dce15e6499d7299de9ed8a95e051\nTag: implemented-in::c++, interface::commandline, interface::graphical,\n interface::x11, role::program, scope::application, uitoolkit::qt,\n use::editing, use::text-formatting, use::typesetting,\n works-with-format::tex, works-with::text, x11::application\nSection: editors\nPriority: optional\nFilename: pool/main/l/lyx/lyx_2.3.7-1_amd64.deb\nSize: 8254868\nMD5sum: 2d7e677e6da33eb7b0917f1ad5efaa75\nSHA256: eb4c0a4a7b5d6fc68edf3027271fddc80ff4df8fa28906ba69ae7b03af845581"
+}

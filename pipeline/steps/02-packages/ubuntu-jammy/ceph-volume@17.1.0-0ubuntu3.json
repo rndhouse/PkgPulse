@@ -1,0 +1,8 @@
+{
+  "package_id": "ceph-volume@17.1.0-0ubuntu3",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "sha256": "7b307437802036b4db00f8ce7ad2c64be77820305c34ddf423c2f9ceb56f9ade",
+  "raw_entry": "Package: ceph-volume\nArchitecture: all\nVersion: 17.1.0-0ubuntu3\nPriority: optional\nSection: python\nSource: ceph\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1257\nDepends: cryptsetup-bin, e2fsprogs, lvm2, parted, util-linux, xfsprogs\nBreaks: ceph-osd (<< 17.0.0~)\nReplaces: ceph-osd (<< 17.0.0~)\nEnhances: ceph-osd\nFilename: pool/main/c/ceph/ceph-volume_17.1.0-0ubuntu3_all.deb\nSize: 241248\nMD5sum: 5f18d643b7d2b58807520aa36709c75d\nSHA1: 2b07caa6d1e5e1210c0288e7255aa7cb12f56425\nSHA256: 7b307437802036b4db00f8ce7ad2c64be77820305c34ddf423c2f9ceb56f9ade\nSHA512: 54dab28f161b54ffed6db99e80588872f1e87e58de7e22127e9644de174913222d7772bd7946ed697f5e959b1fc781bd59d32e2b6c72d2585ba4340f6f65bf12\nHomepage: http://ceph.com/\nDescription: tool to facilidate OSD deployment\nDescription-md5: d771b38d2bcd53eaaebd0646e4edece3"
+}

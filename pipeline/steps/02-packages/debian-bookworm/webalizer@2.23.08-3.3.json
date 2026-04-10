@@ -1,0 +1,8 @@
+{
+  "package_id": "webalizer@2.23.08-3.3",
+  "homepage": "http://www.mrunix.net/webalizer/",
+  "maintainer": "Julien Viard de Galbert <julien@vdg.blogsite.org>",
+  "original_maintainer": null,
+  "sha256": "0b02f90cff404169f80c3da24da5e94ab1c6d90688b1ef0c071cf622e5d0c23c",
+  "raw_entry": "Package: webalizer\nVersion: 2.23.08-3.3\nInstalled-Size: 1296\nMaintainer: Julien Viard de Galbert <julien@vdg.blogsite.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libdb5.3, libgd3 (>= 2.1.0~alpha~), libgeoip1 (>= 1.6.12), zlib1g (>= 1:1.1.4)\nPre-Depends: debconf (>= 1.4.58) | debconf-2.0\nRecommends: geoip-database\nSuggests: httpd, fonts-dejavu-core | fonts-freefont-ttf\nDescription: web server log analysis program\nHomepage: http://www.mrunix.net/webalizer/\nDescription-md5: 456cc4c45310085fa8f9646f690d7d87\nTag: admin::accounting, interface::web, role::program, use::monitor,\n works-with::db, works-with::logfile\nSection: web\nPriority: optional\nFilename: pool/main/w/webalizer/webalizer_2.23.08-3.3_amd64.deb\nSize: 280740\nMD5sum: 4e3dc607369f4ec41677cbc27abffe77\nSHA256: 0b02f90cff404169f80c3da24da5e94ab1c6d90688b1ef0c071cf622e5d0c23c"
+}

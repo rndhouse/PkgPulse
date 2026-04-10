@@ -1,0 +1,8 @@
+{
+  "package_id": "znc@1.8.2-3.1+deb12u1",
+  "homepage": "https://www.znc.in/",
+  "maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a13a6ed60725eb7f63c15ff963b6b04c1b0be2d67d248ca416577511bcfb8023",
+  "raw_entry": "Package: znc\nVersion: 1.8.2-3.1+deb12u1\nInstalled-Size: 8379\nMaintainer: Patrick Matthäi <pmatthaei@debian.org>\nArchitecture: amd64\nReplaces: znc-extra, znc-webadmin\nDepends: libboost-locale1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libicu72 (>= 72.1~rc-1~), libsasl2-2 (>= 2.1.28+dfsg), libssl3 (>= 3.0.0), libstdc++6 (>= 12), zlib1g (>= 1:1.1.4), adduser, openssl\nRecommends: znc-tcl, znc-perl, znc-python\nConflicts: znc-extra, znc-webadmin\nBreaks: znc-extra (<< 1.8.2-3.1+deb12u1)\nDescription: advanced modular IRC bouncer\nHomepage: https://www.znc.in/\nDescription-md5: 9b4612c45a69774bb76ba3e438f750c7\nTag: implemented-in::c++, network::server, protocol::irc, protocol::ssl,\n role::program, use::proxying\nSection: net\nPriority: optional\nFilename: pool/main/z/znc/znc_1.8.2-3.1+deb12u1_amd64.deb\nSize: 1846164\nMD5sum: 65757c31f6af8065040b010e17063014\nSHA256: a13a6ed60725eb7f63c15ff963b6b04c1b0be2d67d248ca416577511bcfb8023"
+}

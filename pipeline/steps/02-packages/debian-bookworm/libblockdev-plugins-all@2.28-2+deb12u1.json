@@ -1,0 +1,8 @@
+{
+  "package_id": "libblockdev-plugins-all@2.28-2+deb12u1",
+  "homepage": "https://github.com/storaged-project/libblockdev",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "18a170af78452a178a5b533a87bb696318bd26e91e7c1a1c12339b614b0d6a0a",
+  "raw_entry": "Package: libblockdev-plugins-all\nSource: libblockdev\nVersion: 2.28-2+deb12u1\nInstalled-Size: 10\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libblockdev2 (= 2.28-2+deb12u1), libblockdev-btrfs2 (= 2.28-2+deb12u1), libblockdev-crypto2 (= 2.28-2+deb12u1), libblockdev-dm2 (= 2.28-2+deb12u1), libblockdev-fs2 (= 2.28-2+deb12u1), libblockdev-kbd2 (= 2.28-2+deb12u1), libblockdev-loop2 (= 2.28-2+deb12u1), libblockdev-lvm2 (= 2.28-2+deb12u1), libblockdev-lvm-dbus2 (= 2.28-2+deb12u1), libblockdev-mdraid2 (= 2.28-2+deb12u1), libblockdev-nvdimm2 (= 2.28-2+deb12u1), libblockdev-mpath2 (= 2.28-2+deb12u1), libblockdev-part2 (= 2.28-2+deb12u1), libblockdev-part-err2 (= 2.28-2+deb12u1), libblockdev-swap2 (= 2.28-2+deb12u1), libblockdev-utils2 (= 2.28-2+deb12u1)\nDescription: All plugins for libblockdev\nMulti-Arch: same\nHomepage: https://github.com/storaged-project/libblockdev\nDescription-md5: e0bcdd0554389520673c4ce623bd4b06\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libb/libblockdev/libblockdev-plugins-all_2.28-2+deb12u1_amd64.deb\nSize: 3924\nMD5sum: 7f0400d600c6378de92595d10e84189b\nSHA256: 18a170af78452a178a5b533a87bb696318bd26e91e7c1a1c12339b614b0d6a0a"
+}

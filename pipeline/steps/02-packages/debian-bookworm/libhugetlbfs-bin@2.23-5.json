@@ -1,0 +1,8 @@
+{
+  "package_id": "libhugetlbfs-bin@2.23-5",
+  "homepage": "https://github.com/libhugetlbfs/libhugetlbfs",
+  "maintainer": "Punit Agrawal <punit@debian.org>",
+  "original_maintainer": null,
+  "sha256": "177b0a91cd0c4325bfeef7f8f4586607648155aef64ce3c858ec6e1582539e56",
+  "raw_entry": "Package: libhugetlbfs-bin\nSource: libhugetlbfs\nVersion: 2.23-5\nInstalled-Size: 246\nMaintainer: Punit Agrawal <punit@debian.org>\nArchitecture: amd64\nReplaces: libhugetlbfs0 (<< 2.21-2)\nDepends: libc6 (>= 2.34)\nSuggests: libhugetlbfs\nBreaks: libhugetlbfs0 (<< 2.21-2)\nDescription: Tools to ease use of hugetlbfs\nHomepage: https://github.com/libhugetlbfs/libhugetlbfs\nDescription-md5: d12bbd65734e63ceb8fb9609be55a07d\nSection: utils\nPriority: optional\nFilename: pool/main/libh/libhugetlbfs/libhugetlbfs-bin_2.23-5_amd64.deb\nSize: 53976\nMD5sum: a65c3e8d50a2e3d90cb9114072aa524d\nSHA256: 177b0a91cd0c4325bfeef7f8f4586607648155aef64ce3c858ec6e1582539e56"
+}

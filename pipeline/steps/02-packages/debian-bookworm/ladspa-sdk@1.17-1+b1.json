@@ -1,0 +1,8 @@
+{
+  "package_id": "ladspa-sdk@1.17-1+b1",
+  "homepage": "https://www.ladspa.org/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "670fd287b5fa11bdaba6acd804652bac887fc26bd41b8c2338c24d80d2a9f8bb",
+  "raw_entry": "Package: ladspa-sdk\nSource: ladspa-sdk (1.17-1)\nVersion: 1.17-1+b1\nInstalled-Size: 204\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nProvides: ladspa-host, ladspa-plugin, ladspa-sdk-dev\nDepends: libc6 (>= 2.34), libsndfile1 (>= 1.0.20), libstdc++6 (>= 5)\nConflicts: ladspa-sdk-dev\nDescription: sample tools for linux-audio-dev plugin architecture\nHomepage: https://www.ladspa.org/\nDescription-md5: 66ff3a8386fca67afc6b6b13438548a7\nTag: devel::examples, devel::library, role::devel-lib, works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/l/ladspa-sdk/ladspa-sdk_1.17-1+b1_amd64.deb\nSize: 36540\nMD5sum: 276539dc9d1da5122f3c493d9a09ad9c\nSHA256: 670fd287b5fa11bdaba6acd804652bac887fc26bd41b8c2338c24d80d2a9f8bb"
+}

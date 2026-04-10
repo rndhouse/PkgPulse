@@ -1,0 +1,8 @@
+{
+  "package_id": "libodbc2@2.3.11-2+deb12u1",
+  "homepage": "http://www.unixodbc.org/",
+  "maintainer": "Hugh McMaster <hugh.mcmaster@outlook.com>",
+  "original_maintainer": null,
+  "sha256": "0af106cc7545f86bfa2d6f4fe644b98470704e73568feb395e07d5d60eeaefe4",
+  "raw_entry": "Package: libodbc2\nSource: unixodbc\nVersion: 2.3.11-2+deb12u1\nInstalled-Size: 457\nMaintainer: Hugh McMaster <hugh.mcmaster@outlook.com>\nArchitecture: amd64\nReplaces: libodbc1 (<< 2.3.9-1~)\nDepends: libc6 (>= 2.17), libltdl7 (>= 2.4.7)\nSuggests: odbc-postgresql, tdsodbc\nBreaks: libodbc1 (<< 2.3.9-1~)\nDescription: ODBC Driver Manager library for Unix\nMulti-Arch: same\nHomepage: http://www.unixodbc.org/\nDescription-md5: 90f65e1ce9ca75cf5973c8778c1615b5\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/u/unixodbc/libodbc2_2.3.11-2+deb12u1_amd64.deb\nSize: 150120\nMD5sum: 972c6044a881b768dc5c714bc41957b7\nSHA256: 0af106cc7545f86bfa2d6f4fe644b98470704e73568feb395e07d5d60eeaefe4"
+}

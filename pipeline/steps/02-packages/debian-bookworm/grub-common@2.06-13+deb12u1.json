@@ -1,0 +1,8 @@
+{
+  "package_id": "grub-common@2.06-13+deb12u1",
+  "homepage": "https://www.gnu.org/software/grub/",
+  "maintainer": "GRUB Maintainers <pkg-grub-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "0e04e5339cd45398ae32406651f4f5bdd54c2a271aeea9aa3d95b571888a19f3",
+  "raw_entry": "Package: grub-common\nSource: grub2\nVersion: 2.06-13+deb12u1\nInstalled-Size: 17773\nMaintainer: GRUB Maintainers <pkg-grub-devel@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: grub-coreboot (<< 2.00-4), grub-efi (<< 1.99-1), grub-efi-amd64 (<< 2.00-4), grub-efi-ia32 (<< 2.00-4), grub-efi-ia64 (<< 2.00-4), grub-ieee1275 (<< 2.00-4), grub-linuxbios (<< 1.96+20080831-1), grub-pc (<< 2.00-4), grub-yeeloong (<< 2.00-4), init-select\nDepends: libc6 (>= 2.34), libdevmapper1.02.1 (>= 2:1.02.36), libefiboot1 (>= 37), libefivar1 (>= 37), libfreetype6 (>= 2.2.1), libfuse2 (>= 2.8.4-1.4), liblzma5 (>= 5.1.1alpha+20120614), gettext-base\nRecommends: os-prober (>= 1.33)\nSuggests: multiboot-doc, grub-emu, mtools, xorriso (>= 0.5.6.pl00), desktop-base (>= 4.0.6), console-setup\nConflicts: init-select\nBreaks: apport (<< 2.1.1), friendly-recovery (<< 0.2.13), lupin-support (<< 0.55), mdadm (<< 2.6.7-2)\nDescription: GRand Unified Bootloader (common files)\nMulti-Arch: foreign\nHomepage: https://www.gnu.org/software/grub/\nDescription-md5: 9c75036dc0a0792fedbc58df208ed227\nTag: admin::boot, admin::configuring, devel::TODO, implemented-in::c,\n implemented-in::shell, role::app-data, role::examples, role::program\nSection: admin\nPriority: optional\nFilename: pool/main/g/grub2/grub-common_2.06-13+deb12u1_amd64.deb\nSize: 2708792\nMD5sum: 91171573aa5b430d77f5205adad0a00d\nSHA256: 0e04e5339cd45398ae32406651f4f5bdd54c2a271aeea9aa3d95b571888a19f3"
+}

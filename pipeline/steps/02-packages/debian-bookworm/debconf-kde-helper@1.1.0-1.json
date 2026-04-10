@@ -1,0 +1,8 @@
+{
+  "package_id": "debconf-kde-helper@1.1.0-1",
+  "homepage": "https://projects.kde.org/projects/extragear/sysadmin/libdebconf-kde",
+  "maintainer": "Debian KDE Extras Team <pkg-kde-extras@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "119d0eacb4582f38538e2c79607ab446b2fdcc482acfb64b2525a8e4472e0825",
+  "raw_entry": "Package: debconf-kde-helper\nSource: debconf-kde\nVersion: 1.1.0-1\nInstalled-Size: 39\nMaintainer: Debian KDE Extras Team <pkg-kde-extras@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libdebconf-kde1 (>= 0.1+git20110702), libkf5coreaddons5 (>= 5.0.0), libkf5i18n5 (>= 5.0.0), libqt5core5a (>= 5.15.1), libqt5widgets5 (>= 5.2.0), libstdc++6 (>= 4.4)\nDescription: Debconf KDE GUI frontend tool\nHomepage: https://projects.kde.org/projects/extragear/sysadmin/libdebconf-kde\nDescription-md5: 3a4ff114eecf9feaf76f8d75f57d810b\nTag: admin::configuring, implemented-in::c++, interface::graphical,\n interface::x11, role::program, suite::debian, uitoolkit::qt,\n use::configuring, x11::application\nSection: kde\nPriority: optional\nFilename: pool/main/d/debconf-kde/debconf-kde-helper_1.1.0-1_amd64.deb\nSize: 11040\nMD5sum: eb115fcf46fccf6b2a407b182760e034\nSHA256: 119d0eacb4582f38538e2c79607ab446b2fdcc482acfb64b2525a8e4472e0825"
+}

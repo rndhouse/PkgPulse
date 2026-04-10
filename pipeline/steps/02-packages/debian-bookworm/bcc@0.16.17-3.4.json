@@ -1,0 +1,8 @@
+{
+  "package_id": "bcc@0.16.17-3.4",
+  "homepage": null,
+  "maintainer": "Juan Cespedes <cespedes@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f441bf5863a96559beeded0ac3e90725d55f130cfe56708b523f4b8192260d38",
+  "raw_entry": "Package: bcc\nSource: linux86\nVersion: 0.16.17-3.4\nInstalled-Size: 300\nMaintainer: Juan Cespedes <cespedes@debian.org>\nArchitecture: amd64\nReplaces: linux86\nDepends: libc6 (>= 2.14), bin86 (= 0.16.17-3.4)\nRecommends: elks-libc (= 0.16.17-3.4)\nConflicts: linux86\nDescription: 16-bit x86 C compiler\nMulti-Arch: foreign\nDescription-md5: 94a771a7960d74aa5756bcf089ebb595\nTag: admin::boot, devel::compiler, devel::lang:c, devel::library,\n implemented-in::c, interface::commandline, role::devel-lib,\n role::program, scope::utility, works-with::software:source\nSection: devel\nPriority: optional\nFilename: pool/main/l/linux86/bcc_0.16.17-3.4_amd64.deb\nSize: 126052\nMD5sum: 08ad93529d30c71f6d51347baaf5ed60\nSHA256: f441bf5863a96559beeded0ac3e90725d55f130cfe56708b523f4b8192260d38"
+}

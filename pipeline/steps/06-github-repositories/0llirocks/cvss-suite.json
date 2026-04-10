@@ -1,0 +1,103 @@
+{
+  "requested_repo_slug": "0llirocks/cvss-suite",
+  "requested_repo_url": "https://github.com/0llirocks/cvss-suite",
+  "package_count": 1,
+  "package_refs": [
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "ruby-cvss-suite@3.1.0-2",
+      "homepage": "https://github.com/0llirocks/cvss-suite",
+      "normalized_github_url": "https://github.com/0llirocks/cvss-suite",
+      "url_kind": "repo"
+    }
+  ],
+  "maintenance_assessment": {
+    "status": "active",
+    "reasons": [
+      "recent_merged_pull_requests",
+      "recent_releases"
+    ]
+  },
+  "repo_metadata": {
+    "resolved_repo_slug": "0llirocks/cvss-suite",
+    "resolved_repo_url": "https://github.com/0llirocks/cvss-suite",
+    "homepage_url": "https://cvss-suite.0lli.rocks",
+    "is_archived": false,
+    "is_fork": false,
+    "is_private": false,
+    "created_at": "2016-07-13T11:05:10Z",
+    "updated_at": "2026-01-19T20:10:09Z",
+    "pushed_at": "2025-12-05T18:20:48Z",
+    "default_branch": "master",
+    "stargazer_count": 27,
+    "fork_count": 18
+  },
+  "recent_activity": {
+    "recent_default_branch_commit_count_90d": 0,
+    "recent_commit_author_logins_90d": [],
+    "recent_merged_pull_request_count_180d": 1,
+    "recent_merge_logins_180d": [
+      "0llirocks"
+    ],
+    "recent_pull_request_author_logins_180d": [
+      "sachin-sandhu"
+    ],
+    "recent_release_count_365d": 3,
+    "recent_release_author_logins_365d": [
+      "0llirocks"
+    ],
+    "latest_merged_pull_request_at": "2025-12-05T18:13:28Z",
+    "latest_release_at": "2025-12-05T18:19:49Z"
+  },
+  "responsiveness_signals": {
+    "open_pull_request_count": 1,
+    "oldest_open_pull_request_created_at": "2026-03-11T19:40:09Z",
+    "open_issue_count": 3,
+    "oldest_open_issue_created_at": "2019-01-29T16:06:30Z",
+    "sampled_merged_pull_requests_180d": 1,
+    "median_time_to_merge_hours_180d": 16,
+    "sampled_open_issues": 3,
+    "issues_with_non_author_response_sampled": 2,
+    "median_time_to_first_non_author_response_hours_open_issues_sampled": 6695,
+    "issues_with_maintainer_response_sampled": 1,
+    "median_time_to_first_maintainer_response_hours_open_issues_sampled": 5
+  },
+  "maintainer_signals": {
+    "explicit_maintainer_handles": [],
+    "explicit_maintainer_files": [],
+    "maintainer_candidates": [
+      "0llirocks"
+    ]
+  },
+  "maintainer_concentration_signals": {
+    "authority_actor_count": 1,
+    "authority_actors": [
+      "0llirocks"
+    ],
+    "activity_actor_count": 1,
+    "activity_actors": [
+      "0llirocks"
+    ],
+    "effective_maintainer_actor_count": 1,
+    "effective_maintainer_actors": [
+      "0llirocks"
+    ],
+    "actor_roles": [
+      {
+        "actor": "0llirocks",
+        "roles": [
+          "recent_merger",
+          "recent_releaser"
+        ]
+      }
+    ],
+    "single_active_maintainer_risk": true,
+    "single_active_maintainer": "0llirocks",
+    "risk_basis": "authority_actors"
+  },
+  "security_signals": {
+    "security_policy_files": [],
+    "security_contact_handles": [],
+    "security_contact_emails": []
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-lru-cache+heapsize-dev@0.1.2-1+b1",
+  "homepage": "https://github.com/contain-rs/lru-cache",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "80ee9a9f7f95b802a656a0e6e131a5237db9d3abef12f1b4829ed375aae714df",
+  "raw_entry": "Package: librust-lru-cache+heapsize-dev\nSource: rust-lru-cache (0.1.2-1)\nVersion: 0.1.2-1+b1\nInstalled-Size: 6\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-lru-cache-0+heapsize-dev (= 0.1.2-1+b1), librust-lru-cache-0.1+heapsize-dev (= 0.1.2-1+b1), librust-lru-cache-0.1.2+heapsize-dev (= 0.1.2-1+b1)\nDepends: librust-lru-cache-dev (= 0.1.2-1+b1), librust-heapsize-0.4+default-dev\nDescription: Cache that holds a limited number of key-value pairs - feature \"heapsize\"\nMulti-Arch: same\nHomepage: https://github.com/contain-rs/lru-cache\nDescription-md5: 575e88b8794b6cf22f13beb63ea9feda\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-lru-cache/librust-lru-cache+heapsize-dev_0.1.2-1+b1_amd64.deb\nSize: 1084\nMD5sum: 6fc99ebf9b7b0c19a171621d045c3895\nSHA256: 80ee9a9f7f95b802a656a0e6e131a5237db9d3abef12f1b4829ed375aae714df"
+}

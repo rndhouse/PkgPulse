@@ -1,0 +1,8 @@
+{
+  "package_id": "libtesseract5@5.3.0-2",
+  "homepage": "https://github.com/tesseract-ocr/",
+  "maintainer": "Alexander Pozdnyakov <almipo@mail.ru>",
+  "original_maintainer": null,
+  "sha256": "19b1719f30235eaf209866b219d4dbdd4dddd813758a8d5b9715c78c40702ff1",
+  "raw_entry": "Package: libtesseract5\nSource: tesseract\nVersion: 5.3.0-2\nInstalled-Size: 3514\nMaintainer: Alexander Pozdnyakov <almipo@mail.ru>\nArchitecture: amd64\nReplaces: tesseract-ocr (<< 3.01~)\nDepends: libarchive13 (>= 3.0.4), libc6 (>= 2.34), libcurl4 (>= 7.16.2), libgcc-s1 (>= 3.0), libgomp1 (>= 4.9), liblept5 (>= 1.75.3), libstdc++6 (>= 11)\nBreaks: ocropus (<< 0.4.0~), tesseract-ocr (<< 3.01~)\nDescription: Tesseract OCR library\nMulti-Arch: same\nHomepage: https://github.com/tesseract-ocr/\nDescription-md5: 1c67aa6c8fa00c9ab066f4cbab95b7c2\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/t/tesseract/libtesseract5_5.3.0-2_amd64.deb\nSize: 1278876\nMD5sum: 4cb9b90ecb23ee54d8030b72b4149dbc\nSHA256: 19b1719f30235eaf209866b219d4dbdd4dddd813758a8d5b9715c78c40702ff1"
+}

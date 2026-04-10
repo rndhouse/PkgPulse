@@ -1,0 +1,8 @@
+{
+  "package_id": "libodbcinst2@2.3.11-2+deb12u1",
+  "homepage": "http://www.unixodbc.org/",
+  "maintainer": "Hugh McMaster <hugh.mcmaster@outlook.com>",
+  "original_maintainer": null,
+  "sha256": "416463622a35f7e981577f0c817a3d6148a7eb99225d5f9cf433187be3f91c33",
+  "raw_entry": "Package: libodbcinst2\nSource: unixodbc\nVersion: 2.3.11-2+deb12u1\nInstalled-Size: 100\nMaintainer: Hugh McMaster <hugh.mcmaster@outlook.com>\nArchitecture: amd64\nReplaces: odbcinst1debian2 (<< 2.3.9-1~)\nDepends: unixodbc-common (>= 2.3.11-2+deb12u1), libc6 (>= 2.14), libltdl7 (>= 2.4.7)\nBreaks: odbcinst1debian2 (<< 2.3.9-1~)\nDescription: Support library for accessing ODBC configuration files\nMulti-Arch: same\nHomepage: http://www.unixodbc.org/\nDescription-md5: b796c5aadd934ee11aea6aac309806fb\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/u/unixodbc/libodbcinst2_2.3.11-2+deb12u1_amd64.deb\nSize: 34216\nMD5sum: 7c3f95926a167983c8c79137fe6fdb6d\nSHA256: 416463622a35f7e981577f0c817a3d6148a7eb99225d5f9cf433187be3f91c33"
+}

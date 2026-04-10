@@ -1,0 +1,8 @@
+{
+  "package_id": "ircd-irc2@2.11.2p3~dfsg-7+b2",
+  "homepage": "http://www.irc.org/",
+  "maintainer": "Kurt Roeckx <kurt@roeckx.be>",
+  "original_maintainer": null,
+  "sha256": "d2fdd777c3bb553c3ecb51c70e0a85d1885c8337552ddaf7359b5d170785cab1",
+  "raw_entry": "Package: ircd-irc2\nSource: ircd-irc2 (2.11.2p3~dfsg-7)\nVersion: 2.11.2p3~dfsg-7+b2\nInstalled-Size: 808\nMaintainer: Kurt Roeckx <kurt@roeckx.be>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), zlib1g (>= 1:1.1.4), m4, lsb-base\nConflicts: dancer-ircd, ircd, ircd-dalnet\nDescription: The original IRC server daemon\nHomepage: http://www.irc.org/\nDescription-md5: c0464a4a31446446f9ff1ca05b32cd1e\nTag: implemented-in::c, interface::daemon, network::server, protocol::dcc,\n protocol::irc, role::program, use::chatting\nSection: net\nPriority: optional\nFilename: pool/main/i/ircd-irc2/ircd-irc2_2.11.2p3~dfsg-7+b2_amd64.deb\nSize: 428444\nMD5sum: cb65ec7b1968948431c7b87adc032d5f\nSHA256: d2fdd777c3bb553c3ecb51c70e0a85d1885c8337552ddaf7359b5d170785cab1"
+}

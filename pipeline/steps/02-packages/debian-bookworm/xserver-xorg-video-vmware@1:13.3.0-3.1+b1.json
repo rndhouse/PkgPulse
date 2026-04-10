@@ -1,0 +1,8 @@
+{
+  "package_id": "xserver-xorg-video-vmware@1:13.3.0-3.1+b1",
+  "homepage": null,
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1c6266b3d2966e19fc14a53c51e4fde98dcccfb08709454375e5773c281f8fec",
+  "raw_entry": "Package: xserver-xorg-video-vmware\nSource: xserver-xorg-video-vmware (1:13.3.0-3.1)\nVersion: 1:13.3.0-3.1+b1\nInstalled-Size: 252\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nProvides: xorg-driver-video\nDepends: libc6 (>= 2.34), libdrm2 (>= 2.4.60), libudev1 (>= 183), libx11-6 (>= 2:1.4.99.1), libxatracker2 (>= 11.1.0~), libxext6, xorg-video-abi-25, xserver-xorg-core (>= 2:21.1.1)\nDescription: X.Org X server -- VMware display driver\nDescription-md5: 21afce1387bf1052ec99956e90ec2d1c\nTag: admin::hardware, implemented-in::c, role::shared-lib, use::driver,\n x11::library, x11::xserver\nSection: x11\nPriority: optional\nFilename: pool/main/x/xserver-xorg-video-vmware/xserver-xorg-video-vmware_13.3.0-3.1+b1_amd64.deb\nSize: 113908\nMD5sum: 8a5320f97ad88ecbf36f787c6082d474\nSHA256: 1c6266b3d2966e19fc14a53c51e4fde98dcccfb08709454375e5773c281f8fec"
+}

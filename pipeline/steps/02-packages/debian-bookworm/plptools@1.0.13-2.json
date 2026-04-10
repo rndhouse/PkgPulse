@@ -1,0 +1,8 @@
+{
+  "package_id": "plptools@1.0.13-2",
+  "homepage": "http://plptools.sourceforge.net/",
+  "maintainer": "John Lines <john@paladyn.org>",
+  "original_maintainer": null,
+  "sha256": "86e5aabbe63c5e130a54bb228f5415f78d8ed3253d346c226660f8e5a0b2f882",
+  "raw_entry": "Package: plptools\nVersion: 1.0.13-2\nInstalled-Size: 1114\nMaintainer: John Lines <john@paladyn.org>\nArchitecture: amd64\nReplaces: libplpc2a\nProvides: libplpc2a\nDepends: libc6 (>= 2.15), libfuse2 (>= 2.8), libgcc-s1 (>= 3.0), libreadline8 (>= 6.0), libstdc++6 (>= 5.2), debconf (>= 0.5) | debconf-2.0, fuse, lsb-base\nConflicts: klipsi, kpsion, plptools-kde\nDescription: Access EPOC device (Psion PDA) over a serial link\nHomepage: http://plptools.sourceforge.net/\nDescription-md5: 24e4ec4bc5282c457f12858c38c3a24e\nTag: admin::backup, admin::filesystem, interface::commandline,\n interface::daemon, role::program, scope::utility, uitoolkit::ncurses,\n use::printing, use::synchronizing, works-with::archive,\n works-with::file\nSection: otherosfs\nPriority: optional\nFilename: pool/main/p/plptools/plptools_1.0.13-2_amd64.deb\nSize: 234640\nMD5sum: 1e7a1cf57773ed5cb2022b81e5d7a943\nSHA256: 86e5aabbe63c5e130a54bb228f5415f78d8ed3253d346c226660f8e5a0b2f882"
+}

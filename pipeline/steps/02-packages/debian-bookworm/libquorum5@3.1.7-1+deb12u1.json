@@ -1,0 +1,8 @@
+{
+  "package_id": "libquorum5@3.1.7-1+deb12u1",
+  "homepage": "https://corosync.github.io/corosync/",
+  "maintainer": "Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "88bd44ecc4d50d617265db799270b653bc4460ac903a049bece5ebb899c108ec",
+  "raw_entry": "Package: libquorum5\nSource: corosync\nVersion: 3.1.7-1+deb12u1\nInstalled-Size: 272\nMaintainer: Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libcorosync-common4 (>= 1.99.9), libqb100 (>= 2.0.1)\nDescription: cluster engine Quorum library\nMulti-Arch: same\nHomepage: https://corosync.github.io/corosync/\nDescription-md5: 35ffe992b65b5cabe7c61af39d1f05ed\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/corosync/libquorum5_3.1.7-1+deb12u1_amd64.deb\nSize: 254540\nMD5sum: cb4f9cbabf61eb73cb38b66c4f804c04\nSHA256: 88bd44ecc4d50d617265db799270b653bc4460ac903a049bece5ebb899c108ec"
+}

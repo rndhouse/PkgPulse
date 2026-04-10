@@ -1,0 +1,8 @@
+{
+  "package_id": "qshutdown@1.7.4-1+b1",
+  "homepage": "https://launchpad.net/~hakaishi",
+  "maintainer": "Christian Metscher <hakaishi@web.de>",
+  "original_maintainer": null,
+  "sha256": "b79d4f5432af33f464cbe9c5b135934b7993448b13f6a09e220554347f416cfc",
+  "raw_entry": "Package: qshutdown\nSource: shutdown-qapps (1.7.4-1)\nVersion: 1.7.4-1+b1\nInstalled-Size: 1085\nMaintainer: Christian Metscher <hakaishi@web.de>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libgcc1 (>= 1:3.0), libqt5core5a (>= 5.12.2), libqt5dbus5 (>= 5.0.2), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5widgets5 (>= 5.0.2), libstdc++6 (>= 5)\nSuggests: hibernate\nDescription: Qt program to shutdown/reboot/suspend/hibernate the system\nHomepage: https://launchpad.net/~hakaishi\nDescription-md5: e721d7e00d63271e0be1c67ad02d2773\nTag: admin::power-management, devel::lang:c++, devel::library,\n hardware::power, implemented-in::c++, interface::commandline,\n interface::graphical, interface::x11, role::devel-lib, role::program,\n scope::utility, uitoolkit::qt, use::monitor, x11::application\nSection: utils\nPriority: optional\nFilename: pool/main/s/shutdown-qapps/qshutdown_1.7.4-1+b1_amd64.deb\nSize: 209364\nMD5sum: da763c2e1041ccfca4ce6ca7efc9a749\nSHA256: b79d4f5432af33f464cbe9c5b135934b7993448b13f6a09e220554347f416cfc"
+}

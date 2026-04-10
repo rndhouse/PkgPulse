@@ -1,0 +1,8 @@
+{
+  "package_id": "lsyncd@2.2.3-1+b1",
+  "homepage": "https://github.com/axkibe/lsyncd",
+  "maintainer": "Jan Dittberner <jandd@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5863837a71071cf5b52fd2fbd64bb747f1a9032bdf04cb69d8c70521249c1454",
+  "raw_entry": "Package: lsyncd\nSource: lsyncd (2.2.3-1)\nVersion: 2.2.3-1+b1\nInstalled-Size: 227\nMaintainer: Jan Dittberner <jandd@debian.org>\nArchitecture: amd64\nDepends: lsb-base (>= 3.0-6), lua5.3, rsync, libc6 (>= 2.15), liblua5.3-0\nDescription: daemon to synchronize local directories using rsync\nHomepage: https://github.com/axkibe/lsyncd\nDescription-md5: b50c48762e5bbefa2bd6a930543472c8\nTag: admin::backup, implemented-in::c, interface::commandline,\n interface::daemon, role::program, scope::utility, use::synchronizing,\n works-with::file\nSection: admin\nPriority: optional\nFilename: pool/main/l/lsyncd/lsyncd_2.2.3-1+b1_amd64.deb\nSize: 74360\nMD5sum: 18c496321c3ff4acf7a4e240297301be\nSHA256: 5863837a71071cf5b52fd2fbd64bb747f1a9032bdf04cb69d8c70521249c1454"
+}

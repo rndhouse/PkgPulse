@@ -1,0 +1,29 @@
+{
+  "package_id": "python3-vitrage@9.0.0-3.1",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/openstack/vitrage.git",
+  "normalized_github_url": "https://github.com/openstack/vitrage",
+  "canonical_repo_url": "https://github.com/openstack/vitrage",
+  "canonical_repo_slug": "openstack/vitrage",
+  "requested_owner": "openstack",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_institution_registry"
+  ],
+  "known_institution": {
+    "institution_slug": "openinfra-foundation",
+    "display_name": "OpenInfra Foundation",
+    "kind": "foundation",
+    "primary_github_owner": "openstack",
+    "matched_github_owner": "openstack",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "openinfra.org",
+      "openstack.org"
+    ],
+    "assumptions_applied": [
+      "known_institution_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

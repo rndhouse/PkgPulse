@@ -1,0 +1,8 @@
+{
+  "package_id": "cairo-dock-desklet-rendering-plug-in@3.4.1+git20201022.a0d3415c-1+b1",
+  "homepage": "http://www.glx-dock.org/",
+  "maintainer": "Debian Cairo-dock Maintainers <team+pkg-cairo-dock-devel@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "57aa8a06b88ddf90b420a4490dff394c0db70761601aa8610775561dbb364777",
+  "raw_entry": "Package: cairo-dock-desklet-rendering-plug-in\nSource: cairo-dock-plug-ins (3.4.1+git20201022.a0d3415c-1)\nVersion: 3.4.1+git20201022.a0d3415c-1+b1\nInstalled-Size: 603\nMaintainer: Debian Cairo-dock Maintainers <team+pkg-cairo-dock-devel@tracker.debian.org>\nArchitecture: amd64\nReplaces: cairo-dock-desklet-rendering-plugin (<< 2.4.0~2-1)\nDepends: libc6 (>= 2.2.5), libcairo2 (>= 1.8.0), libgl1, libglib2.0-0 (>= 2.12.0), libgtk-3-0 (>= 3.0.0), sgml-base (>= 1.28), cairo-dock-plug-in-data (= 3.4.1+git20201022.a0d3415c-1)\nBreaks: cairo-dock-desklet-rendering-plugin (<< 2.4.0~2-1)\nDescription: Desklet rendering plug-in for Cairo-dock\nHomepage: http://www.glx-dock.org/\nDescription-md5: 14ca59cbf6127379890f944bf95a76dc\nTag: role::plugin, uitoolkit::gtk\nSection: x11\nPriority: optional\nFilename: pool/main/c/cairo-dock-plug-ins/cairo-dock-desklet-rendering-plug-in_3.4.1+git20201022.a0d3415c-1+b1_amd64.deb\nSize: 425172\nMD5sum: d59d941dbece24deed1bb8b48d643082\nSHA256: 57aa8a06b88ddf90b420a4490dff394c0db70761601aa8610775561dbb364777"
+}

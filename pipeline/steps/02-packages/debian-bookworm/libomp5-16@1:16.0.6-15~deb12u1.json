@@ -1,0 +1,8 @@
+{
+  "package_id": "libomp5-16@1:16.0.6-15~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bb0373aaacb5a4f22ae136e4eb1ee985082e777fe154d8a52cb3f288580ee85a",
+  "raw_entry": "Package: libomp5-16\nSource: llvm-toolchain-16\nVersion: 1:16.0.6-15~deb12u1\nInstalled-Size: 3354\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libomp-x.y\nProvides: libomp-x.y\nDepends: libc6 (>= 2.34), libffi8 (>= 3.4), libgcc-s1 (>= 3.0), libllvm16, libstdc++6 (>= 11)\nConflicts: libomp-x.y\nBreaks: libomp5 (<< 44)\nDescription: LLVM OpenMP runtime\nMulti-Arch: same\nHomepage: https://www.llvm.org/\nDescription-md5: e28f50eb4beb8e316b69da2c1c0194c3\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-16/libomp5-16_16.0.6-15~deb12u1_amd64.deb\nSize: 587512\nMD5sum: c31847d55a2a7d5b1d71e790ff305912\nSHA256: bb0373aaacb5a4f22ae136e4eb1ee985082e777fe154d8a52cb3f288580ee85a"
+}

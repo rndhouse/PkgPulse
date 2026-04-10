@@ -1,0 +1,8 @@
+{
+  "package_id": "singular-data@1:4.3.1-p3+ds-2",
+  "homepage": "https://www.singular.uni-kl.de/",
+  "maintainer": "Debian Math Team <team+math@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e436386d694682efdd5b3e97ed3df64e9cccaa58c1ebe21294d29f837260c4e2",
+  "raw_entry": "Package: singular-data\nSource: singular\nVersion: 1:4.3.1-p3+ds-2\nInstalled-Size: 14838\nMaintainer: Debian Math Team <team+math@tracker.debian.org>\nArchitecture: all\nReplaces: libsingular (<< 4), libsingular-3-0-4-3, singular (<< 4)\nRecommends: singular-ui (= 1:4.3.1-p3+ds-2), graphviz, 4ti2, normaliz, surf-alggeo, topcom, python3-brial\nSuggests: singular-doc (= 1:4.3.1-p3+ds-2), graphicsmagick-imagemagick-compat | imagemagick\nBreaks: libsingular (<< 4), libsingular-3-0-4-3, singular (<< 4)\nDescription: Computer Algebra System for Polynomial Computations -- shared data\nMulti-Arch: foreign\nHomepage: https://www.singular.uni-kl.de/\nDescription-md5: 9c3603191f1f8dc87fce657c5406c089\nSection: math\nPriority: optional\nFilename: pool/main/s/singular/singular-data_4.3.1-p3+ds-2_all.deb\nSize: 4714724\nMD5sum: eaeccb182d9c9ed3c9ede47dcd026683\nSHA256: e436386d694682efdd5b3e97ed3df64e9cccaa58c1ebe21294d29f837260c4e2"
+}

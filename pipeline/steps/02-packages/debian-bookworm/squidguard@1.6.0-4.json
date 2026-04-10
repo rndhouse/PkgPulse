@@ -1,0 +1,8 @@
+{
+  "package_id": "squidguard@1.6.0-4",
+  "homepage": "http://www.squidguard.org",
+  "maintainer": "Joachim Wiedorn <joodebian@joonet.de>",
+  "original_maintainer": null,
+  "sha256": "3f09801bc03056019ad02ea3a538c8557bf2f3192e28931ad4dc2aa5024c568a",
+  "raw_entry": "Package: squidguard\nVersion: 1.6.0-4\nInstalled-Size: 352\nMaintainer: Joachim Wiedorn <joodebian@joonet.de>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libdb5.3, libldap-2.5-0 (>= 2.5.4), debconf (>= 0.5) | debconf-2.0\nRecommends: squid-openssl | squid, liburi-perl, libwww-perl\nSuggests: ldap-utils, squidguard-doc\nDescription: filter and redirector plugin for Squid\nHomepage: http://www.squidguard.org\nDescription-md5: e2e156eba1b4edf0e2b9f6dfec3e09e6\nTag: admin::logging, admin::monitoring, implemented-in::c, interface::daemon,\n protocol::ftp, protocol::http, role::plugin, role::program,\n use::configuring, use::proxying, web::appserver,\n works-with-format::html, works-with::logfile, works-with::text\nSection: web\nPriority: optional\nFilename: pool/main/s/squidguard/squidguard_1.6.0-4_amd64.deb\nSize: 94208\nMD5sum: 1486aaee8539fb80087e26696b0709cc\nSHA256: 3f09801bc03056019ad02ea3a538c8557bf2f3192e28931ad4dc2aa5024c568a"
+}

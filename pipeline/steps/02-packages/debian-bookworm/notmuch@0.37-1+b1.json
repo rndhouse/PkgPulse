@@ -1,0 +1,8 @@
+{
+  "package_id": "notmuch@0.37-1+b1",
+  "homepage": "https://notmuchmail.org/",
+  "maintainer": "Carl Worth <cworth@debian.org>",
+  "original_maintainer": null,
+  "sha256": "51d3280baf34488ecfa03e50edb66e1237d17fc8e3f7bbd17b0b940b23976257",
+  "raw_entry": "Package: notmuch\nSource: notmuch (0.37-1)\nVersion: 0.37-1+b1\nInstalled-Size: 349\nMaintainer: Carl Worth <cworth@debian.org>\nArchitecture: amd64\nDepends: libnotmuch5 (= 0.37-1+b1), libc6 (>= 2.34), libglib2.0-0 (>= 2.28.0), libgmime-3.0-0 (>= 3.0.4), libtalloc2 (>= 2.0.4~git20101213), zlib1g (>= 1:1.2.6)\nRecommends: elpa-notmuch | notmuch-vim | notmuch-mutt | alot, gnupg-agent, gpgsm\nSuggests: mailscripts, notmuch-doc\nDescription: thread-based email index, search and tagging\nHomepage: https://notmuchmail.org/\nDescription-md5: b9742d71f401790653f0272a6f8abd43\nTag: implemented-in::c, implemented-in::lisp, interface::text-mode,\n mail::user-agent, role::program, role::shared-lib, use::filtering,\n use::searching, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/n/notmuch/notmuch_0.37-1+b1_amd64.deb\nSize: 181320\nMD5sum: 01eb98f4511e3f4a22b1d2a5ebec11d6\nSHA256: 51d3280baf34488ecfa03e50edb66e1237d17fc8e3f7bbd17b0b940b23976257"
+}

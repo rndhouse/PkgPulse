@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-minimal@3.11.2-1+b1",
+  "homepage": "https://www.python.org/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "30f9618670e686d781afbfc713eb0830c29d2819e9cb2a0488800dad6bb99faa",
+  "raw_entry": "Package: python3-minimal\nSource: python3-defaults (3.11.2-1)\nVersion: 3.11.2-1+b1\nInstalled-Size: 111\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nDepends: dpkg (>= 1.13.20)\nPre-Depends: python3.11-minimal (>= 3.11.2-1~)\nDescription: minimal subset of the Python language (default python3 version)\nMulti-Arch: allowed\nHomepage: https://www.python.org/\nCnf-Visible-Pkgname: python3\nDescription-md5: 41717b1122fcd4cd4c0cdf425684f8dc\nTag: devel::interpreter, devel::lang:python, devel::library,\n implemented-in::c, implemented-in::python, role::devel-lib,\n role::program, role::shared-lib\nSection: python\nPriority: optional\nFilename: pool/main/p/python3-defaults/python3-minimal_3.11.2-1+b1_amd64.deb\nSize: 26312\nMD5sum: 7da16408b487a394fd646619b08970f9\nSHA256: 30f9618670e686d781afbfc713eb0830c29d2819e9cb2a0488800dad6bb99faa"
+}

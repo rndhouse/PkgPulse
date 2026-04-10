@@ -1,0 +1,8 @@
+{
+  "package_id": "libgnatprj10-dev@2023.0.0-3",
+  "homepage": "https://github.com/AdaCore/gprbuild",
+  "maintainer": "Nicolas Boulenguez <nicolas@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d8bb648513db9440bf5d901e872d1c5ce61adbc6719318171a885e7c619ab6bf",
+  "raw_entry": "Package: libgnatprj10-dev\nSource: gprbuild\nVersion: 2023.0.0-3\nInstalled-Size: 15453\nMaintainer: Nicolas Boulenguez <nicolas@debian.org>\nArchitecture: amd64\nReplaces: libgnatprj7-dev, libgnatprj8-dev, libgnatprj9-dev\nDepends: gnat (<< 13), gnat (>= 12), libgnatprj10 (= 2023.0.0-3), libxmlada-dom12-dev, libxmlada-input12-dev, libxmlada-sax12-dev, libxmlada-schema12-dev\nSuggests: gprbuild-doc\nBreaks: libgnatprj7-dev, libgnatprj8-dev, libgnatprj9-dev\nDescription: support for programs processing GNAT projects (development)\nHomepage: https://github.com/AdaCore/gprbuild\nDescription-md5: 0312c686dd6f58d9fd3e8c1000d21285\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gprbuild/libgnatprj10-dev_2023.0.0-3_amd64.deb\nSize: 2118092\nMD5sum: c3a0e0b0fea9777c58a4bcdaa41d2a58\nSHA256: d8bb648513db9440bf5d901e872d1c5ce61adbc6719318171a885e7c619ab6bf"
+}

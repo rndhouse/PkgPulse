@@ -1,0 +1,8 @@
+{
+  "package_id": "appstream-compose@0.16.1-2",
+  "homepage": "https://www.freedesktop.org/wiki/Distributions/AppStream/",
+  "maintainer": "Matthias Klumpp <mak@debian.org>",
+  "original_maintainer": null,
+  "sha256": "07ea51d0279a7e3fb35f857c321dae8d4e3636d984ee3be59a3d3003cc10913c",
+  "raw_entry": "Package: appstream-compose\nSource: appstream\nVersion: 0.16.1-2\nInstalled-Size: 111\nMaintainer: Matthias Klumpp <mak@debian.org>\nArchitecture: amd64\nReplaces: appstream (<< 0.15.2)\nDepends: appstream, libappstream-compose0 (>= 0.16.1), libappstream4 (>= 0.15.0), libc6 (>= 2.34), libglib2.0-0 (>= 2.62)\nRecommends: ffmpeg, optipng\nBreaks: appstream (<< 0.15.2)\nDescription: Compose metadata catalogs from directory trees\nHomepage: https://www.freedesktop.org/wiki/Distributions/AppStream/\nDescription-md5: b3a9d0f5abf91cbc1d139569f1ccc935\nSection: admin\nPriority: optional\nFilename: pool/main/a/appstream/appstream-compose_0.16.1-2_amd64.deb\nSize: 29532\nMD5sum: c8e4eafea79e566eba88ed78babae20f\nSHA256: 07ea51d0279a7e3fb35f857c321dae8d4e3636d984ee3be59a3d3003cc10913c"
+}

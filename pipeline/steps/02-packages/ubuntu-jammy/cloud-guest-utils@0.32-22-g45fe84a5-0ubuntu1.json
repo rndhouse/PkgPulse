@@ -1,0 +1,8 @@
+{
+  "package_id": "cloud-guest-utils@0.32-22-g45fe84a5-0ubuntu1",
+  "homepage": "https://launchpad.net/cloud-utils",
+  "maintainer": "Scott Moser <smoser@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "b1069b47639cbc9642802385ddeee31a7b5ae003ae66fd3390712603d0034f23",
+  "raw_entry": "Package: cloud-guest-utils\nArchitecture: all\nVersion: 0.32-22-g45fe84a5-0ubuntu1\nPriority: extra\nSection: admin\nSource: cloud-utils\nOrigin: Ubuntu\nMaintainer: Scott Moser <smoser@ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 65\nDepends: fdisk | gdisk, python3:any\nBreaks: cloud-utils (<< 0.27-0ubuntu3)\nReplaces: cloud-utils (<< 0.27-0ubuntu3)\nFilename: pool/main/c/cloud-utils/cloud-guest-utils_0.32-22-g45fe84a5-0ubuntu1_all.deb\nSize: 18496\nMD5sum: b90b597960adf849adaf6e8c4848e7f1\nSHA1: 3a795a83f207861546d29676876260d25d8087e1\nSHA256: b1069b47639cbc9642802385ddeee31a7b5ae003ae66fd3390712603d0034f23\nSHA512: 99071c118db37386ec0be6d2ddbbcf5d64854e022e2ebb10a9940f7204297037b0d7e7d9f453e3185a0f6eef861b1b83e9b8a48e0e6a4bde9fbaf00c8ab48ee6\nHomepage: https://launchpad.net/cloud-utils\nDescription: cloud guest utilities\nTask: server-minimal, cloud-image, ubuntu-desktop-raspi, server, ubuntu-server-raspi\nDescription-md5: fda0c5237d2eca0ed770cea9796a01fa"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-distupgrade@1:22.04.10",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "eed0429fc32e31ae239452df156c8c5b28ee2375152e062ddc859f045030d346",
+  "raw_entry": "Package: python3-distupgrade\nArchitecture: all\nVersion: 1:22.04.10\nPriority: standard\nSection: python\nSource: ubuntu-release-upgrader\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 630\nDepends: python3:any, python3-update-manager (>= 1:19.04.2~), python3-apt (>= 0.8.5~), python3-dbus, python3-distro-info, gpgv, lsb-release, sensible-utils, procps\nBreaks: python3-update-manager (<< 1:0.165)\nReplaces: python3-update-manager (<< 1:0.165)\nFilename: pool/main/u/ubuntu-release-upgrader/python3-distupgrade_22.04.10_all.deb\nSize: 104914\nMD5sum: b85b20fc8e121d9519882a67a38bc497\nSHA1: c22348d761363377825d792abf40d266fc56241f\nSHA256: eed0429fc32e31ae239452df156c8c5b28ee2375152e062ddc859f045030d346\nSHA512: 588e9d680ce4c4779cee7a564cb8497f89ae65595b1d5dd5434e1cdf7739399ff51a2e9c8f7f52e82bb1b5ee470b3a048a16a6772b9a6c4908e77e56564d044b\nDescription: manage release upgrades\nTask: standard, server-minimal\nDescription-md5: f6e22affea82016bac7bf2c9371af261"
+}

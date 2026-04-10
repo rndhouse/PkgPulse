@@ -1,0 +1,8 @@
+{
+  "package_id": "libpopt-dev@1.18-3build1",
+  "homepage": "https://github.com/rpm-software-management/popt",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Michael Jeanson <mjeanson@debian.org>",
+  "sha256": "a64cae99d5d1a8a87d4e8e48ee37fd8c7d29aff05ba27d8a8ad70f495f19ae33",
+  "raw_entry": "Package: libpopt-dev\nArchitecture: amd64\nVersion: 1.18-3build1\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: popt\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Michael Jeanson <mjeanson@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 147\nDepends: libc6-dev | libc-dev, libpopt0 (= 1.18-3build1)\nConflicts: popt\nReplaces: popt\nFilename: pool/main/p/popt/libpopt-dev_1.18-3build1_amd64.deb\nSize: 47252\nMD5sum: 529f70777cc011e79e33ef7c09d14c3c\nSHA1: 63ab3af0847bb0dd29f2bb89af133396577ed70b\nSHA256: a64cae99d5d1a8a87d4e8e48ee37fd8c7d29aff05ba27d8a8ad70f495f19ae33\nSHA512: 964d00b05b2680b4b7fc2481ce5b688142da1ef67ac34482f973e73e5ef217b07f3e0781cebf2fa4ec73ed90fed1e7f8865f3c0acfe15c7ac4718dcba9fb2584\nHomepage: https://github.com/rpm-software-management/popt\nDescription: lib for parsing cmdline parameters - development files\nDescription-md5: ace33b20a6121b7b5a6c26940bbab356"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libapophenia2@1.0+ds-8+b3",
+  "homepage": "http://apophenia.info/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f74808829a2bde1d804a4d462822d62b66182e25434da99fd15e52bfd3214ec1",
+  "raw_entry": "Package: libapophenia2\nSource: apophenia (1.0+ds-8)\nVersion: 1.0+ds-8+b3\nInstalled-Size: 722\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libapophenia\nDepends: libc6 (>= 2.29), libgomp1 (>= 4.9), libgsl27 (>= 2.7.1), libgslcblas0 (>= 2.7.1), libmariadb3 (>= 3.0.0), libsqlite3-0 (>= 3.5.9)\nSuggests: apophenia-doc (= 1.0+ds-8+b3)\nConflicts: libapophenia\nDescription: Apophenia Statistical C Library -- library package\nMulti-Arch: same\nHomepage: http://apophenia.info/\nDescription-md5: 46b14b2909d0fca1b562ee0fa6f7d9f6\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/a/apophenia/libapophenia2_1.0+ds-8+b3_amd64.deb\nSize: 281508\nMD5sum: d14aaf36520f68824715d20840d9e22f\nSHA256: f74808829a2bde1d804a4d462822d62b66182e25434da99fd15e52bfd3214ec1"
+}

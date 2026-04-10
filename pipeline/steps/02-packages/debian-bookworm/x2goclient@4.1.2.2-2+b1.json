@@ -1,0 +1,8 @@
+{
+  "package_id": "x2goclient@4.1.2.2-2+b1",
+  "homepage": "https://wiki.x2go.org/",
+  "maintainer": "Debian Remote Maintainers <debian-remote@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d99e1d6500b8ad45bcc44d0f7240d6fec375d5224fffe27bdd00b25d685d5aed",
+  "raw_entry": "Package: x2goclient\nSource: x2goclient (4.1.2.2-2)\nVersion: 4.1.2.2-2+b1\nInstalled-Size: 2637\nMaintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>\nArchitecture: amd64\nReplaces: x2goclient-gtk\nDepends: libc6 (>= 2.15), libcups2 (>= 1.4.0), libgcc-s1 (>= 3.0), libldap-2.5-0 (>= 2.5.4), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5network5 (>= 5.14.1), libqt5svg5 (>= 5.6.0~beta), libqt5widgets5 (>= 5.15.1), libqt5x11extras5 (>= 5.6.0), libssh-4 (>= 0.8.0), libstdc++6 (>= 5.2), libx11-6, libxpm4, openssh-client, nxproxy\nRecommends: openssh-server, rdesktop | freerdp-x11\nSuggests: pinentry-x2go\nConflicts: x2goclient-gtk\nDescription: X2Go Client application (Qt5)\nHomepage: https://wiki.x2go.org/\nDescription-md5: 382c392ada5d061dcc91d9fd62249894\nTag: uitoolkit::qt\nSection: x11\nPriority: optional\nFilename: pool/main/x/x2goclient/x2goclient_4.1.2.2-2+b1_amd64.deb\nSize: 1240356\nMD5sum: 2a2086820e1028bee430c39014a97a1f\nSHA256: d99e1d6500b8ad45bcc44d0f7240d6fec375d5224fffe27bdd00b25d685d5aed"
+}

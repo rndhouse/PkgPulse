@@ -1,0 +1,8 @@
+{
+  "package_id": "tinc@1.0.36-2+b2",
+  "homepage": "http://www.tinc-vpn.org/",
+  "maintainer": "Guus Sliepen <guus@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f53b00865ebbbe24a03e6d24e1c08d0996ad29bb958895ff6bb613fedfe2e6a8",
+  "raw_entry": "Package: tinc\nSource: tinc (1.0.36-2)\nVersion: 1.0.36-2+b2\nInstalled-Size: 638\nMaintainer: Guus Sliepen <guus@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), liblzo2-2 (>= 2.02), libssl3 (>= 3.0.0), zlib1g (>= 1:1.1.4), lsb-base (>= 3.0-6)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: Virtual Private Network daemon\nHomepage: http://www.tinc-vpn.org/\nDescription-md5: 927734357d793d7ebde564ee023d38d2\nTag: implemented-in::c, interface::daemon, network::client, network::server,\n network::vpn, protocol::ethernet, protocol::ip, protocol::ipv6,\n role::program, security::cryptography, works-with::network-traffic\nSection: net\nPriority: optional\nFilename: pool/main/t/tinc/tinc_1.0.36-2+b2_amd64.deb\nSize: 204196\nMD5sum: aaf05944419db50ca6bd8b9e481c37a9\nSHA256: f53b00865ebbbe24a03e6d24e1c08d0996ad29bb958895ff6bb613fedfe2e6a8"
+}

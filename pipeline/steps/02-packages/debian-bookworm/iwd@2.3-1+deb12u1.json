@@ -1,0 +1,8 @@
+{
+  "package_id": "iwd@2.3-1+deb12u1",
+  "homepage": "https://iwd.wiki.kernel.org/",
+  "maintainer": "Jonas Smedegaard <dr@jones.dk>",
+  "original_maintainer": null,
+  "sha256": "835c21d2eeb39e95c83064910a377764b49177e0bf07b81899aa7c37e0bf28f3",
+  "raw_entry": "Package: iwd\nVersion: 2.3-1+deb12u1\nInstalled-Size: 1955\nMaintainer: Jonas Smedegaard <dr@jones.dk>\nArchitecture: amd64\nDepends: init-system-helpers (>= 1.51), libc6 (>= 2.34), libell0 (>= 0.56), libreadline8 (>= 6.0)\nRecommends: dbus | dbus-system-bus, wireless-regdb\nBreaks: orphan-sysvinit-scripts (<< 0.11)\nDescription: wireless daemon for Linux\nHomepage: https://iwd.wiki.kernel.org/\nDescription-md5: a38d828be9cfba0c12dd17c9690833ce\nSection: net\nPriority: optional\nFilename: pool/main/i/iwd/iwd_2.3-1+deb12u1_amd64.deb\nSize: 492488\nMD5sum: 8ea867b5c673c1911d944259076d730e\nSHA256: 835c21d2eeb39e95c83064910a377764b49177e0bf07b81899aa7c37e0bf28f3"
+}

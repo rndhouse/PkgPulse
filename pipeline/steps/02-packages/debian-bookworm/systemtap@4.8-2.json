@@ -1,0 +1,8 @@
+{
+  "package_id": "systemtap@4.8-2",
+  "homepage": "http://sourceware.org/systemtap/",
+  "maintainer": "Emanuele Rocca <ema@debian.org>",
+  "original_maintainer": null,
+  "sha256": "efd13b3889137fb1cf838934d1c09ac2e8f52cb038534d96ec3fd6398b443854",
+  "raw_entry": "Package: systemtap\nVersion: 4.8-2\nInstalled-Size: 4042\nMaintainer: Emanuele Rocca <ema@debian.org>\nArchitecture: amd64\nDepends: systemtap-runtime (= 4.8-2), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.34), libdw1 (>= 0.167), libelf1 (>= 0.142), libgcc-s1 (>= 3.0), libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.13.4-2~), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 11), systemtap-common (= 4.8-2), make, lsb-release, python3\nSuggests: systemtap-doc, vim-addon-manager\nDescription: instrumentation system for Linux\nHomepage: http://sourceware.org/systemtap/\nDescription-md5: 0aaa66102baf710a00ed98dc88fd7534\nTag: devel::debugger, implemented-in::c++, interface::commandline,\n role::program, use::monitor\nSection: devel\nPriority: optional\nFilename: pool/main/s/systemtap/systemtap_4.8-2_amd64.deb\nSize: 1366396\nMD5sum: 4ba5fdef06d1fc3264c3ddc69b5591f6\nSHA256: efd13b3889137fb1cf838934d1c09ac2e8f52cb038534d96ec3fd6398b443854"
+}

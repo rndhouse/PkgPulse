@@ -1,0 +1,8 @@
+{
+  "package_id": "lookup-el@1.4.1-21",
+  "homepage": "http://openlab.jp/edict/lookup/",
+  "maintainer": "Tatsuya Kinoshita <tats@debian.org>",
+  "original_maintainer": null,
+  "sha256": "50c43f4e669dfe6d5b3af7496e7a1cd784420ebafe989800cdb1d1b90a739dd0",
+  "raw_entry": "Package: lookup-el\nVersion: 1.4.1-21\nInstalled-Size: 688\nMaintainer: Tatsuya Kinoshita <tats@debian.org>\nArchitecture: all\nProvides: dict-client\nDepends: emacsen-common\nRecommends: emacs-nox | emacs, eblook | ndtpd, dictd | dict-server, dict-jargon | dictd-dictionary\nSuggests: bitmap-mule, namazu2, flim, dictzip, sufary, kakasi, ispell | hunspell, edict-fpw, dict-foldoc, dict-vera, dict-gcide\nDescription: emacsen interface to electronic dictionaries\nHomepage: http://openlab.jp/edict/lookup/\nDescription-md5: d87992dda0c9bc9b2fb296695dca7381\nTag: implemented-in::lisp, role::plugin, suite::emacs, works-with::dictionary\nSection: lisp\nPriority: optional\nFilename: pool/main/l/lookup-el/lookup-el_1.4.1-21_all.deb\nSize: 228908\nMD5sum: b03b0226bd55cee7ed14483c401ee4a6\nSHA256: 50c43f4e669dfe6d5b3af7496e7a1cd784420ebafe989800cdb1d1b90a739dd0"
+}

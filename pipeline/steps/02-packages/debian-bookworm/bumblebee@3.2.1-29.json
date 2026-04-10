@@ -1,0 +1,8 @@
+{
+  "package_id": "bumblebee@3.2.1-29",
+  "homepage": "https://launchpad.net/~bumblebee",
+  "maintainer": "Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "22afa7e5b09c53f7427e8ddf51eaedd7174c263ead9f146ad17581fbc2277680",
+  "raw_entry": "Package: bumblebee\nVersion: 3.2.1-29\nInstalled-Size: 202\nMaintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: xserver-xorg-core, libbsd0 (>= 0.2.0), libc6 (>= 2.34), libglib2.0-0 (>= 2.12.0), libkmod2 (>= 5~), libx11-6\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: bbswitch-dkms | bbswitch-source, primus-libs\nSuggests: bumblebee-nvidia (= 3.2.1-29)\nDescription: NVIDIA Optimus support for Linux\nHomepage: https://launchpad.net/~bumblebee\nDescription-md5: 603c350e38f498eb44849c8eb81822e8\nSection: utils\nPriority: optional\nFilename: pool/main/b/bumblebee/bumblebee_3.2.1-29_amd64.deb\nSize: 48776\nMD5sum: e74c2cea1fe8a4192e53781fa1c56bef\nSHA256: 22afa7e5b09c53f7427e8ddf51eaedd7174c263ead9f146ad17581fbc2277680"
+}

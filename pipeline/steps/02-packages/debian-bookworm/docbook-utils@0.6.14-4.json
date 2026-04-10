@@ -1,0 +1,8 @@
+{
+  "package_id": "docbook-utils@0.6.14-4",
+  "homepage": "http://sources.redhat.com/docbook-tools/",
+  "maintainer": "Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7c0f88ad29e8f30b157f8a94497783ced088dc7e8a6a2e3f6890fc8ef487089c",
+  "raw_entry": "Package: docbook-utils\nVersion: 0.6.14-4\nInstalled-Size: 287\nMaintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>\nArchitecture: all\nReplaces: cygnus-stylesheets, docbk-xml2x, docbook2man, docbook2texi, docbook2x-doc\nDepends: docbook-dsssl, jadetex, lynx | links | links2 | w3m, sgmlspl, opensp, perl:any\nRecommends: docbook-xml\nDescription: Convert DocBook files to other formats (HTML, RTF, PS, man, PDF)\nMulti-Arch: foreign\nHomepage: http://sources.redhat.com/docbook-tools/\nDescription-md5: cd7e3cec0a19dc4f52d33b1b531aacb1\nTag: implemented-in::perl, interface::commandline, role::program,\n scope::utility, use::converting, use::editing, use::text-formatting,\n works-with-format::docbook, works-with-format::html,\n works-with-format::man, works-with-format::pdf,\n works-with-format::postscript, works-with::text\nSection: text\nPriority: optional\nFilename: pool/main/d/docbook-utils/docbook-utils_0.6.14-4_all.deb\nSize: 64524\nMD5sum: 99f1fe7eb90da32124f19f11d99ec4e8\nSHA256: 7c0f88ad29e8f30b157f8a94497783ced088dc7e8a6a2e3f6890fc8ef487089c"
+}

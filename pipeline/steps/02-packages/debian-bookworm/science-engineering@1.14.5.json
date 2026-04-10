@@ -1,0 +1,8 @@
+{
+  "package_id": "science-engineering@1.14.5",
+  "homepage": "https://wiki.debian.org/DebianScience/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "63d07ceb65aab38a119dfa33cfa7ffc416b0cc8292cdd547c2c57cbc0a9e8028",
+  "raw_entry": "Package: science-engineering\nSource: debian-science\nVersion: 1.14.5\nInstalled-Size: 31\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: science-config (= 1.14.5), science-tasks (= 1.14.5)\nRecommends: calculix-ccx, calculix-cgx, cba, cgns-convert, code-saturne, dime, fenics, freecad, gerris, getdp, gmsh, libadios-bin, librecad, libsilo-bin, lxi-tools, netgen, oce-draw, openfoam, persalys, python3-admesh, python3-dolfin, python3-escript | python3-escript-mpi, python3-fiat, python3-openturns, python3-persalys, python3-silo, sailcut, scram, solvespace, syrthes, tetgen, z88\nSuggests: ann-tools, avl, brlcad, calculix-ccx-doc, calculix-ccx-test, calculix-cgx-examples, code-aster, code-aster-gui, diet-agent, eficas, feel++-apps, hdfview, logcentral, logcentral-tools, metis-edf, openmeca, pycgns, r-cran-spc, salome-gui, salome-jobmanager, salome-kernel, salome-med, salome-paravis, salome-smesh, salome-yacs, sfc, tochnog, varkon\nDescription: Debian Science Engineering packages\nHomepage: https://wiki.debian.org/DebianScience/\nDescription-md5: 3ff49da9cd140839d1f263ec2e8537f2\nTag: role::metapackage, suite::debian\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-science/science-engineering_1.14.5_all.deb\nSize: 10620\nMD5sum: bf01d706679d0db384b4f0a54791468d\nSHA256: 63d07ceb65aab38a119dfa33cfa7ffc416b0cc8292cdd547c2c57cbc0a9e8028"
+}

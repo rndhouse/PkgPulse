@@ -1,0 +1,8 @@
+{
+  "package_id": "lttng-tools@2.13.9-1+deb12u1",
+  "homepage": "https://lttng.org/",
+  "maintainer": "Jon Bernard <jbernard@debian.org>",
+  "original_maintainer": null,
+  "sha256": "75528e3c1e467b6858929c285dbff0c68289ab311a0aec72dcd7ff8690e2ac0e",
+  "raw_entry": "Package: lttng-tools\nSource: ltt-control\nVersion: 2.13.9-1+deb12u1\nInstalled-Size: 4438\nMaintainer: Jon Bernard <jbernard@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libkmod2 (>= 5~), liblttng-ctl0 (>= 2.13.1), liblttng-ust-common1 (>= 2.13.0), liblttng-ust-ctl5 (>= 2.13.0), libpopt0 (>= 1.14), liburcu8 (>= 0.13.0), libxml2 (>= 2.7.6~), lsb-base (>= 3.0-6)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: babeltrace\nSuggests: lttng-modules-dkms\nDescription: LTTng control and utility programs\nHomepage: https://lttng.org/\nDescription-md5: 7b1ddadc5c0e006d514c38704904991e\nSection: utils\nPriority: optional\nFilename: pool/main/l/ltt-control/lttng-tools_2.13.9-1+deb12u1_amd64.deb\nSize: 1233448\nMD5sum: 2f105c52dadcddc91c591106e918271c\nSHA256: 75528e3c1e467b6858929c285dbff0c68289ab311a0aec72dcd7ff8690e2ac0e"
+}

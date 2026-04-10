@@ -1,0 +1,8 @@
+{
+  "package_id": "libgeocode-glib-2-0@3.26.3-6",
+  "homepage": null,
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9471d72b83b1f777b6ad108969bc1a0ba131d2ecc8a557cc5cfd19fa1e60f469",
+  "raw_entry": "Package: libgeocode-glib-2-0\nSource: geocode-glib\nVersion: 3.26.3-6\nInstalled-Size: 162\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libglib2.0-0 (>= 2.65.1), libjson-glib-1.0-0 (>= 1.5.2), libsoup-3.0-0 (>= 3.0.3), geocode-glib-common (>= 3.26.3-6)\nBreaks: gnome-clocks (<< 43~beta-2~), gnome-initial-setup (<< 43~), gnome-maps (<< 43~), gnome-settings-daemon (<< 43~beta-2~)\nDescription: geocoding and reverse geocoding GLib library using Nominatim\nMulti-Arch: same\nDescription-md5: 4334de37bcb40608a7d5597210348c9d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/geocode-glib/libgeocode-glib-2-0_3.26.3-6_amd64.deb\nSize: 43740\nMD5sum: 12f63dc8078b2f08d2a1ecd028b9fb6a\nSHA256: 9471d72b83b1f777b6ad108969bc1a0ba131d2ecc8a557cc5cfd19fa1e60f469"
+}

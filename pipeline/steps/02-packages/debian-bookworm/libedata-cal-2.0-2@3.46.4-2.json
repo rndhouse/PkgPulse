@@ -1,0 +1,8 @@
+{
+  "package_id": "libedata-cal-2.0-2@3.46.4-2",
+  "homepage": "https://wiki.gnome.org/Apps/Evolution",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b98aabfdabe00aade9d11ab5deb7f6f68029b1ce332caf748d34bd5f11bbb6af",
+  "raw_entry": "Package: libedata-cal-2.0-2\nSource: evolution-data-server\nVersion: 3.46.4-2\nInstalled-Size: 492\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libcamel-1.2-64 (>= 3.19.92), libebackend-1.2-11 (>= 3.33.91), libecal-2.0-2 (>= 3.39.3), libedataserver-1.2-27 (>= 3.45.2), libglib2.0-0 (>= 2.70.0), libical3 (>= 3.0.7), libsoup-3.0-0 (>= 3.1.1), libsqlite3-0 (>= 3.5.9)\nConflicts: evolution-data-server (<< 3.26.3), evolution-data-server-tests (<< 3.26.3), evolution-ews (<< 3.26.3)\nDescription: Backend library for evolution calendars\nMulti-Arch: same\nHomepage: https://wiki.gnome.org/Apps/Evolution\nDescription-md5: 6f9b6ccd1e5738678caa1d75cb84cf43\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/evolution-data-server/libedata-cal-2.0-2_3.46.4-2_amd64.deb\nSize: 132668\nMD5sum: 071059a5b6112554f0ac797484adcb04\nSHA256: b98aabfdabe00aade9d11ab5deb7f6f68029b1ce332caf748d34bd5f11bbb6af"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "krb5-pkinit@1.20.1-2+deb12u4",
+  "homepage": "https://web.mit.edu/kerberos/",
+  "maintainer": "Sam Hartman <hartmans@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a3c2f8b3ce73279390d02b2d1f7695e8f8973251f01fa3944a44090755f6cdae",
+  "raw_entry": "Package: krb5-pkinit\nSource: krb5\nVersion: 1.20.1-2+deb12u4\nInstalled-Size: 198\nMaintainer: Sam Hartman <hartmans@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.25), libcom-err2 (>= 1.43.9), libk5crypto3 (>= 1.8+dfsg), libkrb5-3 (= 1.20.1-2+deb12u4), libkrb5support0 (>= 1.17), libssl3 (>= 3.0.0)\nSuggests: opensc\nBreaks: krb5-kdc (<< 1.14+dfsg)\nDescription: PKINIT plugin for MIT Kerberos\nMulti-Arch: same\nHomepage: https://web.mit.edu/kerberos/\nDescription-md5: 5b95da6e663d16f53b0cdeb2712ed0f3\nTag: implemented-in::c, network::client, protocol::kerberos, role::plugin,\n role::program, security::authentication, security::cryptography,\n use::login\nSection: net\nPriority: optional\nFilename: pool/main/k/krb5/krb5-pkinit_1.20.1-2+deb12u4_amd64.deb\nSize: 57840\nMD5sum: 23f66b95dc596d290822afcb5b8e1a2f\nSHA256: a3c2f8b3ce73279390d02b2d1f7695e8f8973251f01fa3944a44090755f6cdae"
+}

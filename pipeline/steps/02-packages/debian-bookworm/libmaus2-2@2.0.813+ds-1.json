@@ -1,0 +1,8 @@
+{
+  "package_id": "libmaus2-2@2.0.813+ds-1",
+  "homepage": "https://gitlab.com/german.tischler/libmaus2",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "03518082453c476306d8231be67e3239b11e5530e3d83144830f0df6221c31cb",
+  "raw_entry": "Package: libmaus2-2\nSource: libmaus2\nVersion: 2.0.813+ds-1\nInstalled-Size: 10088\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.4), libgmp10 (>= 2:6.2.1+dfsg1), libgomp1 (>= 6), libgpgme11 (>= 1.2.0), libnettle8, libstdc++6 (>= 12.2.0-12), zlib1g (>= 1:1.2.0)\nSuggests: secrecy\nBreaks: biobambam2 (<< 2.0.183~)\nDescription: collection of data structures and algorithms for biobambam\nMulti-Arch: same\nHomepage: https://gitlab.com/german.tischler/libmaus2\nBuilt-Using: libsecrecy (= 0.0.5+ds-2)\nDescription-md5: 7b52f6dbc57ca0d2e08c74363898d9fd\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libm/libmaus2/libmaus2-2_2.0.813+ds-1_amd64.deb\nSize: 1963048\nMD5sum: 679e38d94bbb12156413fbca28f591c6\nSHA256: 03518082453c476306d8231be67e3239b11e5530e3d83144830f0df6221c31cb"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "afl++@4.04c-4",
+  "homepage": "https://github.com/vanhauser-thc/AFLplusplus",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a2ddbb07c449ff576989bad4863c53f0c37e482955b633f191410c711286feba",
+  "raw_entry": "Package: afl++\nSource: aflplusplus\nVersion: 4.04c-4\nInstalled-Size: 2353\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nReplaces: afl (<< 2.53c), afl++-clang (<< 3.14c)\nDepends: build-essential, procps, clang-14, clang, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpython3.11 (>= 3.11.0), libstdc++6 (>= 11)\nRecommends: afl++-doc\nSuggests: gnuplot\nBreaks: afl (<< 2.53c), afl++-clang (<< 3.14c)\nDescription: instrumentation-driven fuzzer for binary formats\nHomepage: https://github.com/vanhauser-thc/AFLplusplus\nDescription-md5: dad03c98adce45fdfb6d2610388bb2e7\nTag: devel::debugger, devel::testing-qa, implemented-in::c,\n implemented-in::c++, interface::text-mode, role::program,\n scope::application, use::checking, works-with::software:running\nSection: devel\nPriority: optional\nFilename: pool/main/a/aflplusplus/afl++_4.04c-4_amd64.deb\nSize: 519668\nMD5sum: 24572b00cff0d581fe99f1459088de63\nSHA256: a2ddbb07c449ff576989bad4863c53f0c37e482955b633f191410c711286feba"
+}

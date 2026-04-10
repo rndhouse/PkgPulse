@@ -1,0 +1,8 @@
+{
+  "package_id": "libcrypt1@1:4.4.33-2",
+  "homepage": null,
+  "maintainer": "Marco d'Itri <md@linux.it>",
+  "original_maintainer": null,
+  "sha256": "f5f60a5cdfd4e4eaa9438ade5078a57741a7a78d659fcb0c701204f523e8bd29",
+  "raw_entry": "Package: libcrypt1\nSource: libxcrypt\nVersion: 1:4.4.33-2\nInstalled-Size: 233\nMaintainer: Marco d'Itri <md@linux.it>\nArchitecture: amd64\nReplaces: libc6 (<< 2.29-4)\nDepends: libc6 (>= 2.36)\nConflicts: libpam0g (<< 1.4.0-10)\nDescription: libcrypt shared library\nMulti-Arch: same\nDescription-md5: deac8c9adc422e925bdaf6bffdd3e875\nImportant: yes\nProtected: yes\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libx/libxcrypt/libcrypt1_4.4.33-2_amd64.deb\nSize: 89464\nMD5sum: 62f2b13bce2b331289624fbd095c29f0\nSHA256: f5f60a5cdfd4e4eaa9438ade5078a57741a7a78d659fcb0c701204f523e8bd29"
+}

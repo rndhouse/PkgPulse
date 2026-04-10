@@ -1,0 +1,8 @@
+{
+  "package_id": "libvulkan1@1.3.204.1-2",
+  "homepage": "https://github.com/KhronosGroup/Vulkan-Loader",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "sha256": "192adcff489996b3398e7e7c0012b98e9586b46fe9a9eb13fb02c0feba88548b",
+  "raw_entry": "Package: libvulkan1\nArchitecture: amd64\nVersion: 1.3.204.1-2\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: vulkan-loader\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 494\nDepends: libc6 (>= 2.34)\nRecommends: mesa-vulkan-drivers | vulkan-icd\nBreaks: libvulkan-dev (<< 1.1.70+dfsg1-2), vulkan-loader\nReplaces: libvulkan-dev (<< 1.1.70+dfsg1-2), vulkan-loader\nFilename: pool/main/v/vulkan-loader/libvulkan1_1.3.204.1-2_amd64.deb\nSize: 128014\nMD5sum: a8180adcf4aa615b1b8916a052b72c12\nSHA1: e781c97241d49988455ddeb6cd7cd8c50873138e\nSHA256: 192adcff489996b3398e7e7c0012b98e9586b46fe9a9eb13fb02c0feba88548b\nSHA512: 6b99e1d3c2e1b3aa6482c9e27b36a8df9f444c8fbbdb6bb7180803ad6428b08a1dfefde1e1f1d716a3f8d230870f460cce3cb5aaf80d432864729c434e98f161\nHomepage: https://github.com/KhronosGroup/Vulkan-Loader\nDescription: Vulkan loader library\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-desktop-raspi, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: f5e062d54743b536f33527b69a36753e"
+}

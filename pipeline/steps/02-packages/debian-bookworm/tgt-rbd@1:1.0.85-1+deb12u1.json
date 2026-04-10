@@ -1,0 +1,8 @@
+{
+  "package_id": "tgt-rbd@1:1.0.85-1+deb12u1",
+  "homepage": "https://github.com/fujita/tgt",
+  "maintainer": "Apollon Oikonomopoulos <apoikos@debian.org>",
+  "original_maintainer": null,
+  "sha256": "0ea8cd01a04ffc7d1c1b0e2d0c93ff9201b43738e456f501e9c6127d4c54ce05",
+  "raw_entry": "Package: tgt-rbd\nSource: tgt\nVersion: 1:1.0.85-1+deb12u1\nInstalled-Size: 37\nMaintainer: Apollon Oikonomopoulos <apoikos@debian.org>\nArchitecture: amd64\nDepends: tgt (= 1:1.0.85-1+deb12u1), libc6 (>= 2.4), librados2 (>= 16.2.11+ds), librbd1 (>= 0.72.2)\nDescription: Linux SCSI target user-space daemon and tools - RBD support\nHomepage: https://github.com/fujita/tgt\nDescription-md5: cba9d5b15fa5ef15d13698228e477688\nSection: net\nPriority: optional\nFilename: pool/main/t/tgt/tgt-rbd_1.0.85-1+deb12u1_amd64.deb\nSize: 10208\nMD5sum: d904d4631b540fe2debfe628498a3f63\nSHA256: 0ea8cd01a04ffc7d1c1b0e2d0c93ff9201b43738e456f501e9c6127d4c54ce05"
+}

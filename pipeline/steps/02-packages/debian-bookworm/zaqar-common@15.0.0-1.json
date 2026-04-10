@@ -1,0 +1,8 @@
+{
+  "package_id": "zaqar-common@15.0.0-1",
+  "homepage": "https://github.com/openstack/zaqar/",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9e4a3069e83ece74cc86360e664e72c1349cccef126de12de27e982508e735d8",
+  "raw_entry": "Package: zaqar-common\nSource: zaqar\nVersion: 15.0.0-1\nInstalled-Size: 223\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, dbconfig-common, debconf, python3-zaqar (= 15.0.0-1), sqlite3, debconf (>= 0.5) | debconf-2.0, python3:any\nDescription: OpenStack Queueing as a Service - common files\nHomepage: https://github.com/openstack/zaqar/\nDescription-md5: 0f76b758a4a39adf86814dd9dbbe1c53\nTag: admin::virtualization, implemented-in::python, role::app-data,\n role::program, suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/z/zaqar/zaqar-common_15.0.0-1_all.deb\nSize: 41016\nMD5sum: ecfc0004860d6b215548c98321514b18\nSHA256: 9e4a3069e83ece74cc86360e664e72c1349cccef126de12de27e982508e735d8"
+}

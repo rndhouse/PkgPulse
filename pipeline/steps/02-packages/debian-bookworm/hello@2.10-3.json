@@ -1,0 +1,8 @@
+{
+  "package_id": "hello@2.10-3",
+  "homepage": "https://www.gnu.org/software/hello/",
+  "maintainer": "Santiago Vila <sanvila@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2e6e2f1a0007dc43bc91c273fd36e91e40a4f1c2765a03eca68b70a42103878a",
+  "raw_entry": "Package: hello\nVersion: 2.10-3\nInstalled-Size: 277\nMaintainer: Santiago Vila <sanvila@debian.org>\nArchitecture: amd64\nReplaces: hello-debhelper (<< 2.9), hello-traditional\nDepends: libc6 (>= 2.34)\nConflicts: hello-traditional\nBreaks: hello-debhelper (<< 2.9)\nDescription: example package based on GNU hello\nHomepage: https://www.gnu.org/software/hello/\nDescription-md5: c4a4aec43084cfb4a44c959b27e3a6d6\nTag: devel::debian, devel::examples, devel::lang:c, devel::lang:posix-shell,\n devel::packaging, implemented-in::c, interface::commandline,\n role::documentation, role::program, scope::utility, suite::debian,\n suite::gnu\nSection: devel\nPriority: optional\nFilename: pool/main/h/hello/hello_2.10-3_amd64.deb\nSize: 53080\nMD5sum: d04c2e9639dee67aa836d8232b1ca658\nSHA256: 2e6e2f1a0007dc43bc91c273fd36e91e40a4f1c2765a03eca68b70a42103878a"
+}

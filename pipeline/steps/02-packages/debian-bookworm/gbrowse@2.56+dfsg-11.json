@@ -1,0 +1,8 @@
+{
+  "package_id": "gbrowse@2.56+dfsg-11",
+  "homepage": "http://gmod.org/wiki/GBrowse",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "62905c963c60f04b91a1a95b8d5bf927832d7df393da58efd28948a6e71ae3be",
+  "raw_entry": "Package: gbrowse\nVersion: 2.56+dfsg-11\nInstalled-Size: 7018\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nDepends: perl:any, apache2 | httpd-cgi, bioperl, libbio-graphics-perl, libbio-coordinate-perl, libbio-db-seqfeature-perl, libcgi-session-perl, libgd-gd2-noxpm-perl | libgd-gd2-perl, libio-string-perl, libjson-perl, libstatistics-descriptive-perl, libwww-perl, libhttp-daemon-perl, libterm-readkey-perl, sqlite3, libdbd-sqlite3-perl, libjs-prototype, libjs-scriptaculous, libvm-ec2-perl, lsb-base\nRecommends: apache2 (>= 2.4.6-4~) | httpd\nSuggests: gbrowse-data, gbrowse-calign, libfile-nfslock-perl\nDescription: GMOD Generic Genome Browser\nMulti-Arch: foreign\nHomepage: http://gmod.org/wiki/GBrowse\nDescription-md5: 0aa2912bfc190ad55fe33a0ecfc2aabe\nTag: field::biology, field::biology:bioinformatics, implemented-in::perl,\n interface::web, role::program, use::analysing, use::viewing,\n web::application, web::cgi\nSection: science\nPriority: optional\nFilename: pool/main/g/gbrowse/gbrowse_2.56+dfsg-11_all.deb\nSize: 2375328\nMD5sum: aad585880c9040e7f9e9a5e688eab5b8\nSHA256: 62905c963c60f04b91a1a95b8d5bf927832d7df393da58efd28948a6e71ae3be"
+}

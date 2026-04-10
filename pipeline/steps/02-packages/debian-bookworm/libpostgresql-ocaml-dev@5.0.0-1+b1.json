@@ -1,0 +1,8 @@
+{
+  "package_id": "libpostgresql-ocaml-dev@5.0.0-1+b1",
+  "homepage": "https://mmottl.github.io/postgresql-ocaml/",
+  "maintainer": "Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "69c26da869b13609ea9a6cb189fd32cb1285797c16fca3089f31f9b9bc7c39cc",
+  "raw_entry": "Package: libpostgresql-ocaml-dev\nSource: postgresql-ocaml (5.0.0-1)\nVersion: 5.0.0-1+b1\nInstalled-Size: 1249\nMaintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>\nArchitecture: amd64\nProvides: libpostgresql-ocaml-dev-wqmr3\nDepends: libpq-dev, libpostgresql-ocaml-wqmr3, ocaml-4.13.1\nRecommends: ocaml-findlib\nSuggests: ocamlmakefile\nDescription: OCaml bindings to PostgreSQL's libpq\nHomepage: https://mmottl.github.io/postgresql-ocaml/\nDescription-md5: 0df7c2b97d5fb18845f885e61a3b8925\nTag: devel::lang:ocaml, devel::lang:sql, devel::library,\n implemented-in::ocaml, role::devel-lib, works-with::db\nSection: ocaml\nPriority: optional\nFilename: pool/main/p/postgresql-ocaml/libpostgresql-ocaml-dev_5.0.0-1+b1_amd64.deb\nSize: 276716\nMD5sum: ddf26546aa99ff3163298b6eebfefa17\nSHA256: 69c26da869b13609ea9a6cb189fd32cb1285797c16fca3089f31f9b9bc7c39cc"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-luaossl@20220711-1",
+  "homepage": "http://25thandclement.com/~william/projects/luaossl.html",
+  "maintainer": "Ondřej Surý <ondrej@debian.org>",
+  "original_maintainer": null,
+  "sha256": "574a39c5d9380bbfa3e4a9016d3bc23c5796418b41af341fd26ba87e14b22beb",
+  "raw_entry": "Package: lua-luaossl\nVersion: 20220711-1\nInstalled-Size: 984\nMaintainer: Ondřej Surý <ondrej@debian.org>\nArchitecture: amd64\nReplaces: lua-openssl (<< 20161208-2~)\nProvides: lua5.1-luaossl, lua5.2-luaossl, lua5.3-luaossl, lua5.4-luaossl\nDepends: libc6 (>= 2.33), libssl3 (>= 3.0.0)\nBreaks: lua-openssl (<< 20161208-2~)\nDescription: OpenSSL bindings for Lua\nMulti-Arch: same\nHomepage: http://25thandclement.com/~william/projects/luaossl.html\nDescription-md5: 204ac4dfc0575bc9c61c4bc4268bb8b2\nLua-Versions: 5.1 5.2 5.3 5.4\nSection: interpreters\nPriority: optional\nFilename: pool/main/l/lua-luaossl/lua-luaossl_20220711-1_amd64.deb\nSize: 127572\nMD5sum: 378717f25b760bc2e090b550b2785f80\nSHA256: 574a39c5d9380bbfa3e4a9016d3bc23c5796418b41af341fd26ba87e14b22beb"
+}

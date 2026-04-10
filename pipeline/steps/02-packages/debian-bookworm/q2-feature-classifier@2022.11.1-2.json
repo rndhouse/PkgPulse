@@ -1,0 +1,8 @@
+{
+  "package_id": "q2-feature-classifier@2022.11.1-2",
+  "homepage": "https://qiime2.org/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0ab2bd6f44dd4cd5a0e830d4c10a705c501b1e342f139f88f498e21378b6e44c",
+  "raw_entry": "Package: q2-feature-classifier\nVersion: 2022.11.1-2\nInstalled-Size: 890\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nDepends: python3:any, python3-sklearn, python3-skbio, python3-joblib, python3-biom-format, ncbi-blast+, vsearch, qiime (>= 2022.11.1), q2-types (>= 2022.11.1), q2-quality-control (>= 2022.11.1), q2-taxa (>= 2022.11.1), q2-feature-table (>= 2022.11.1)\nDescription: QIIME 2 plugin supporting taxonomic classification\nHomepage: https://qiime2.org/\nDescription-md5: e5f6366a8a8ea5dc0ebd2973ee95d9e3\nSection: science\nPriority: optional\nFilename: pool/main/q/q2-feature-classifier/q2-feature-classifier_2022.11.1-2_all.deb\nSize: 117848\nMD5sum: e5e80efe68e1b8ca6bc91284e855e02e\nSHA256: 0ab2bd6f44dd4cd5a0e830d4c10a705c501b1e342f139f88f498e21378b6e44c"
+}

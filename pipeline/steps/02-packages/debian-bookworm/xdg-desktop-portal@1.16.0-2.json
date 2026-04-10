@@ -1,0 +1,8 @@
+{
+  "package_id": "xdg-desktop-portal@1.16.0-2",
+  "homepage": "https://github.com/flatpak/xdg-desktop-portal",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8ea89880666eabcbe436c6dfbcb96eabf411404df5a95ba9b8b0f44654932dbc",
+  "raw_entry": "Package: xdg-desktop-portal\nVersion: 1.16.0-2\nInstalled-Size: 1773\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: flatpak (<< 0.10.4-1~)\nDepends: bubblewrap, default-dbus-session-bus | dbus-session-bus, fuse3, init-system-helpers (>= 1.52), libc6 (>= 2.34), libfuse3-3 (>= 3.12.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.70.0), libjson-glib-1.0-0 (>= 1.5.2), libpipewire-0.3-0 (>= 0.3.10), libsystemd0\nBreaks: flatpak (<< 0.10.4-1~)\nDescription: desktop integration portal for Flatpak and Snap\nMulti-Arch: foreign\nHomepage: https://github.com/flatpak/xdg-desktop-portal\nDescription-md5: 7eac259f6a9a24c9e234ad737a8c6945\nSection: admin\nPriority: optional\nFilename: pool/main/x/xdg-desktop-portal/xdg-desktop-portal_1.16.0-2_amd64.deb\nSize: 331716\nMD5sum: 894750985956dfede6904761061f759a\nSHA256: 8ea89880666eabcbe436c6dfbcb96eabf411404df5a95ba9b8b0f44654932dbc"
+}

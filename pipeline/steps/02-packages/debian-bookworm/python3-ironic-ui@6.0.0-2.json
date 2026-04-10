@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-ironic-ui@6.0.0-2",
+  "homepage": "https://github.com/openstack/ironic-ui",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "aac918af9338e2aa743171dada134c883df033bcddbc3c55200371c0dc23f12a",
+  "raw_entry": "Package: python3-ironic-ui\nSource: ironic-ui\nVersion: 6.0.0-2\nInstalled-Size: 526\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: openstack-dashboard (>= 3:20.0.0+git2020.09.21.27036cc0eb), python3-django, python3-ironicclient, python3-pbr, python3-six, python3-django-horizon, python3:any\nBreaks: python3-django-horizon (<< 3:19.2.0-2~)\nDescription: bare metal hypervisor API for OpenStack - Dashboard plugin\nHomepage: https://github.com/openstack/ironic-ui\nDescription-md5: 72db15c987c6c3da01dc0c1a6423ecfa\nSection: python\nPriority: optional\nFilename: pool/main/i/ironic-ui/python3-ironic-ui_6.0.0-2_all.deb\nSize: 61340\nMD5sum: 0be5672acd311bac7db0da0a46a35f0e\nSHA256: aac918af9338e2aa743171dada134c883df033bcddbc3c55200371c0dc23f12a"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "exim4-config@4.95-4ubuntu2",
+  "homepage": "https://www.exim.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Exim4 Maintainers <pkg-exim4-maintainers@lists.alioth.debian.org>",
+  "sha256": "3e756109cc43eb2c6231e85270c029037c7bee7d38e343ed8fa8323be342afcc",
+  "raw_entry": "Package: exim4-config\nArchitecture: all\nVersion: 4.95-4ubuntu2\nPriority: extra\nSection: mail\nSource: exim4\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Exim4 Maintainers <pkg-exim4-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1007\nProvides: exim4-config-2\nDepends: adduser, debconf (>= 0.5) | debconf-2.0\nRecommends: ca-certificates\nConflicts: citadel-server, courier-mta, dma, esmtp-run, exim, exim-tls, exim4-config, exim4-config-2, hula-mta, masqmail, msmtp-mta, mta-dummy, nullmailer, opensmtpd, postfix, qmail-run, sendmail-bin, smail, ssmtp, xmail, zmailer\nBreaks: exim4-daemon-heavy (<< 4.94), exim4-daemon-light (<< 4.94)\nFilename: pool/main/e/exim4/exim4-config_4.95-4ubuntu2_all.deb\nSize: 252318\nMD5sum: bccb5bd2377e53f7760fa0c312e2e1bf\nSHA1: 1546dd273ff1ab7effdb4b24d640ba696f8f277e\nSHA256: 3e756109cc43eb2c6231e85270c029037c7bee7d38e343ed8fa8323be342afcc\nSHA512: b721bd5f8fc9e71d23d2af9acf188c41d0a2ad11fda193c00dd6121ae35bbc37b6de75e6be3445f792f101d70add17cfa2789bcbb3029397b3000ff27b2005dc\nHomepage: https://www.exim.org/\nDescription: configuration for the Exim MTA (v4)\nDescription-md5: 32395c972fcf7f5014c06bce8ee1c59a"
+}

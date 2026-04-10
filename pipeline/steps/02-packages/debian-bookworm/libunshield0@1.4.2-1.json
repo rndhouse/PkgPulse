@@ -1,0 +1,8 @@
+{
+  "package_id": "libunshield0@1.4.2-1",
+  "homepage": "https://github.com/twogood/unshield/",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3e3ee67614a1589a8754b1a7c7bd0ea40ba7a478fafdd65f0f6c851a2dfa45a9",
+  "raw_entry": "Package: libunshield0\nSource: unshield\nVersion: 1.4.2-1\nInstalled-Size: 59\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libunshield\nDepends: libc6 (>= 2.4), zlib1g (>= 1:1.1.4)\nConflicts: liborange, libunshield\nDescription: library to extract CAB files from InstallShield installers\nMulti-Arch: same\nHomepage: https://github.com/twogood/unshield/\nDescription-md5: ecabf129265c9587ce2fd292ab982c0d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/u/unshield/libunshield0_1.4.2-1_amd64.deb\nSize: 21590\nMD5sum: 54ea3100c371fa616d1e579d2e539297\nSHA256: 3e3ee67614a1589a8754b1a7c7bd0ea40ba7a478fafdd65f0f6c851a2dfa45a9"
+}

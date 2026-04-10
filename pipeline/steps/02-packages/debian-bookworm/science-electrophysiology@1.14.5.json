@@ -1,0 +1,8 @@
+{
+  "package_id": "science-electrophysiology@1.14.5",
+  "homepage": "https://wiki.debian.org/DebianScience/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d1f781ae3b1b2e3bd5a9e9155149bd4221fe839e4b5f0b6924426254b6aa5825",
+  "raw_entry": "Package: science-electrophysiology\nSource: debian-science\nVersion: 1.14.5\nInstalled-Size: 31\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: science-config (= 1.14.5), science-tasks (= 1.14.5)\nRecommends: libgdf-dev, sigviewer\nSuggests: aghermann, bluespike, chronus, eeglab, eegview, klustakwik, libbiosig-dev, libdrawtk-dev, libeegdev-dev, libmcpanel-dev, librtfilter-dev, libxdffileio-dev, mclust, meabench, neo, neurodata, nspike, openelectrophy, patchclamp, pymeg, python3-bioxtasraw, python3-neo, qrtailab, relacs, rtxi, science-dataacquisition, science-neuroscience-modeling, spike, spykeview, stimfit, trellis-neuro\nDescription: Debian Science packages for Electrophysiology\nHomepage: https://wiki.debian.org/DebianScience/\nDescription-md5: ba960a78d9c5942a13c981e35e9ade59\nTag: role::metapackage, suite::debian\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-science/science-electrophysiology_1.14.5_all.deb\nSize: 10572\nMD5sum: 79386e4a4a493e677ea8a7d41306f4f3\nSHA256: d1f781ae3b1b2e3bd5a9e9155149bd4221fe839e4b5f0b6924426254b6aa5825"
+}

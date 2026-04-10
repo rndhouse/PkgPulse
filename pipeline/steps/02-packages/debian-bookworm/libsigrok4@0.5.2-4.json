@@ -1,0 +1,8 @@
+{
+  "package_id": "libsigrok4@0.5.2-4",
+  "homepage": "http://sigrok.org/wiki/Libsigrok",
+  "maintainer": "Debian Electronics Packaging Team <pkg-electronics-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "df699353febd6467dead33840d0a0173ef35a82412e047a189847580e526b4d1",
+  "raw_entry": "Package: libsigrok4\nSource: libsigrok\nVersion: 0.5.2-4\nInstalled-Size: 1686\nMaintainer: Debian Electronics Packaging Team <pkg-electronics-devel@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: libbluetooth3 (>= 4.91), libc6 (>= 2.29), libftdi1-2 (>= 1.2), libglib2.0-0 (>= 2.37.5), libhidapi-hidraw0 (>= 0.8.0~rc1+git20140201.3a66d4e+dfsg), libieee1284-3 (>= 0.2.11), libserialport0, libusb-1.0-0 (>= 2:1.0.20), libzip4 (>= 0.11.2)\nDescription: sigrok hardware driver library - shared library\nMulti-Arch: same\nHomepage: http://sigrok.org/wiki/Libsigrok\nDescription-md5: 2e43895a132fca24faea76a0d1152887\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libs/libsigrok/libsigrok4_0.5.2-4_amd64.deb\nSize: 810548\nMD5sum: d5e80386cc7bb86b0d7b7ecbf06719e4\nSHA256: df699353febd6467dead33840d0a0173ef35a82412e047a189847580e526b4d1"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gobjc-12-multilib-i686-linux-gnu@12.2.0-14cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "23011dc91f7d42feb7eae112e757f3537dfa78f2dddbec1b3b16751377556340",
+  "raw_entry": "Package: gobjc-12-multilib-i686-linux-gnu\nSource: gcc-12-cross (15)\nVersion: 12.2.0-14cross1\nInstalled-Size: 6\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-12-i686-linux-gnu-base (= 12.2.0-14cross1), gobjc-12-i686-linux-gnu (= 12.2.0-14cross1), gcc-12-multilib-i686-linux-gnu (= 12.2.0-14cross1), lib64objc-12-dev-i386-cross (>= 12.2.0-14cross1), libx32objc-12-dev-i386-cross (>= 12.2.0-14cross1)\nDescription: GNU Objective-C compiler (multilib support) (cross compiler for i386 architecture)\nMulti-Arch: foreign\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: 57713f452312d3724f7fd8c252419b42\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross/gobjc-12-multilib-i686-linux-gnu_12.2.0-14cross1_amd64.deb\nSize: 1136\nMD5sum: 2963e3e662924a3c78c1160650c3ebbe\nSHA256: 23011dc91f7d42feb7eae112e757f3537dfa78f2dddbec1b3b16751377556340"
+}

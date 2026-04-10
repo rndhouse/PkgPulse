@@ -1,0 +1,8 @@
+{
+  "package_id": "libnss-nis@3.1-4",
+  "homepage": "https://github.com/thkukuk/libnss_nis",
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d4611d7e23f262683dd3cdaac312e52e087e20dcaed17a68627cd0f917ca42a2",
+  "raw_entry": "Package: libnss-nis\nVersion: 3.1-4\nInstalled-Size: 84\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: amd64\nReplaces: libc6 (<< 2.31-4)\nDepends: libc6 (>= 2.14), libnsl2 (>= 1.0)\nBreaks: libc6 (<< 2.31-4)\nDescription: NSS module for using NIS as a naming service\nMulti-Arch: same\nHomepage: https://github.com/thkukuk/libnss_nis\nDescription-md5: 565c2da031d683347dde58984d1547f2\nSection: admin\nPriority: optional\nFilename: pool/main/libn/libnss-nis/libnss-nis_3.1-4_amd64.deb\nSize: 25648\nMD5sum: 887062175bc7fdad8107a722d8ce807a\nSHA256: d4611d7e23f262683dd3cdaac312e52e087e20dcaed17a68627cd0f917ca42a2"
+}

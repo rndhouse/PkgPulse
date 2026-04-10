@@ -1,0 +1,8 @@
+{
+  "package_id": "gwhois@20120626.0-1",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1d3296c0223f81f64f8b47615a7e57af8477a1f18518d8b07318c3a4948d2abb",
+  "raw_entry": "Package: gwhois\nVersion: 20120626.0-1\nInstalled-Size: 103\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: curl, debconf (>= 0.5) | debconf-2.0, libnet-libidn-perl, libwww-perl, lynx, perl:any\nSuggests: openbsd-inetd | inet-superserver\nDescription: generic Whois Client / Server\nDescription-md5: 700acfb94991db15492e8b8feade951e\nTag: implemented-in::perl, interface::commandline, interface::daemon,\n network::client, network::server, protocol::dns, role::program,\n use::searching\nSection: net\nPriority: optional\nFilename: pool/main/g/gwhois/gwhois_20120626.0-1_all.deb\nSize: 27588\nMD5sum: b9bb7210b8167c262eaf8b4ec14bd98c\nSHA256: 1d3296c0223f81f64f8b47615a7e57af8477a1f18518d8b07318c3a4948d2abb"
+}

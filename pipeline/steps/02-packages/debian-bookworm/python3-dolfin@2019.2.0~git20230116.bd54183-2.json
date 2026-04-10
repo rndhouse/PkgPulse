@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-dolfin@2019.2.0~git20230116.bd54183-2",
+  "homepage": "http://fenicsproject.org",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "244d04155f53b6f29b8511bb3791ad6842f29ef5705b59172d23c6385aa44019",
+  "raw_entry": "Package: python3-dolfin\nSource: dolfin\nVersion: 2019.2.0~git20230116.bd54183-2\nInstalled-Size: 160\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: python3-dolfin-real | python3-dolfin64-real, python3-dijitso (>= 2019.2), python3-dijitso (<< 2019.3~), python3-ffc (>= 2019.2), python3-ffc (<< 2019.3~), python3-ufl (>= 2019.2), python3-numpy (>= 1:1.22.0), python3-petsc4py (>= 3.18), python3-petsc4py (<< 3.19), python3-slepc4py (>= 3.18), python3-slepc4py (<< 3.19), python3-ply, python3-pybind11 (>= 2.10), python3-pybind11 (<< 3), python3-six, python3-sympy, python3-mpi4py, python3-numpy-abi9, python3-pkgconfig, python3:any\nSuggests: dolfin-doc\nDescription: Base Python interface for DOLFIN (Python 3)\nHomepage: http://fenicsproject.org\nDescription-md5: 77ebd7f575379d4276cb20694043b9c2\nSection: python\nPriority: extra\nFilename: pool/main/d/dolfin/python3-dolfin_2019.2.0~git20230116.bd54183-2_amd64.deb\nSize: 57912\nMD5sum: 06f2632b54443d4321f72ef43fc8752b\nSHA256: 244d04155f53b6f29b8511bb3791ad6842f29ef5705b59172d23c6385aa44019"
+}

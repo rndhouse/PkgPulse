@@ -1,0 +1,8 @@
+{
+  "package_id": "rtpengine@10.5.3.5-1",
+  "homepage": "https://github.com/sipwise/rtpengine/",
+  "maintainer": "Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "98912bb8f8b6abdf993200081e368229120ae3292f7a48e7c5b3a731a2a7843d",
+  "raw_entry": "Package: rtpengine\nVersion: 10.5.3.5-1\nInstalled-Size: 71\nMaintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: rtpengine-daemon (>= 10.5.3.5-1), rtpengine-iptables (>= 10.5.3.5-1), rtpengine-kernel-dkms (>= 10.5.3.5-1), rtpengine-recording-daemon (>= 10.5.3.5-1), rtpengine-utils (>= 10.5.3.5-1)\nConflicts: ngcp-rtpengine\nDescription: NGCP RTP/media proxy - metapackage\nMulti-Arch: foreign\nHomepage: https://github.com/sipwise/rtpengine/\nDescription-md5: ff2ff6afc221559454e6cb2d402d73da\nSection: net\nPriority: optional\nFilename: pool/main/r/rtpengine/rtpengine_10.5.3.5-1_all.deb\nSize: 64716\nMD5sum: 27755ea99ab57a25a888df01296e48bc\nSHA256: 98912bb8f8b6abdf993200081e368229120ae3292f7a48e7c5b3a731a2a7843d"
+}

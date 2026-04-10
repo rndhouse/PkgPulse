@@ -1,0 +1,8 @@
+{
+  "package_id": "svxlink-calibration-tools@19.09.2-1",
+  "homepage": "http://www.svxlink.org",
+  "maintainer": "Debian Hamradio Maintainers <debian-hams@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "80271a56d2f72ffbabb4bd5610ea3d1aa7f70eded4f02d679548c33c7c791bb5",
+  "raw_entry": "Package: svxlink-calibration-tools\nSource: svxlink\nVersion: 19.09.2-1\nInstalled-Size: 1690\nMaintainer: Debian Hamradio Maintainers <debian-hams@lists.debian.org>\nArchitecture: amd64\nReplaces: svxlink-server (<< 17.12.1-1)\nDepends: libasyncaudio1.6 (>= 19.09.2), libasynccore1.6 (>= 19.09.2), libasynccpp1.6 (>= 19.09.2), libc6 (>= 2.34), libgcc-s1 (>= 4.0), libgcrypt20 (>= 1.10.0), libpopt0 (>= 1.14), librtlsdr0 (>= 0.6.0), libsigc++-2.0-0v5 (>= 2.8.0), libstdc++6 (>= 11)\nBreaks: svxlink-server (<< 17.12.1-1)\nDescription: Calibration tools for SvxLink amateur radio suite\nHomepage: http://www.svxlink.org\nDescription-md5: eb27fa52f03f88817f4755a22e1dbea0\nSection: hamradio\nPriority: optional\nFilename: pool/main/s/svxlink/svxlink-calibration-tools_19.09.2-1_amd64.deb\nSize: 392040\nMD5sum: 6c9bdacba0d175da580b8f5a68a11693\nSHA256: 80271a56d2f72ffbabb4bd5610ea3d1aa7f70eded4f02d679548c33c7c791bb5"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "ruby-activesupport@2:6.1.7.10+dfsg-1~deb12u2",
+  "homepage": "https://rubyonrails.org/",
+  "maintainer": "Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f6e2a418ee9d9c8a04874b869df9e20d02daa15e27271a62b3acb8359b82078f",
+  "raw_entry": "Package: ruby-activesupport\nSource: rails\nVersion: 2:6.1.7.10+dfsg-1~deb12u2\nInstalled-Size: 1042\nMaintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: ruby:any (>= 1:2.5.0), ruby-concurrent (<< 2.0), ruby-concurrent (>= 1.0.2), ruby-i18n (>= 1.6~), ruby-minitest (<< 6.0), ruby-tzinfo (>= 2.0), ruby-zeitwerk (>= 2.3~)\nBreaks: gitaly (<= 1.78.0+dfsg-2~), ruby-delayed-job (<< 4.1.9~), ruby-globalid (<< 0.5.0~)\nDescription: collection of utility classes used by the Rails framework\nHomepage: https://rubyonrails.org/\nDescription-md5: 6cff4f7a1fa46db59a64f4136d68066b\nTag: implemented-in::ruby, role::shared-lib\nSection: ruby\nPriority: optional\nFilename: pool/main/r/rails/ruby-activesupport_6.1.7.10+dfsg-1~deb12u2_all.deb\nSize: 202740\nMD5sum: ccf8b207e94a14747027028830a2ad8f\nSHA256: f6e2a418ee9d9c8a04874b869df9e20d02daa15e27271a62b3acb8359b82078f"
+}

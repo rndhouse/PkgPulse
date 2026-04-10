@@ -1,0 +1,8 @@
+{
+  "package_id": "libclanlib-dev@1.0~svn3827-8",
+  "homepage": "https://github.com/sphair/ClanLib",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b2f4f9d40b8e7cee245d9b07310b0737943cdc71ab5edc705c6c85d90a9ab30b",
+  "raw_entry": "Package: libclanlib-dev\nSource: clanlib\nVersion: 1.0~svn3827-8\nInstalled-Size: 8705\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: clanlib-dev\nProvides: clanlib-dev\nDepends: libclanapp-1.0v5 (= 1.0~svn3827-8), libclansdl-1.0v5 (= 1.0~svn3827-8)\nRecommends: libfreetype6-dev, libglu1-mesa-dev | xlibmesa-dev | libgl-dev, libjpeg-dev, libmikmod-dev, libpng-dev, libvorbis-dev\nSuggests: clanlib-doc\nConflicts: clanlib-dev, clanlib0-common, clanlib2 (<< 0.6.1-1-3), libutahglx-dev\nDescription: ClanLib game SDK development files\nHomepage: https://github.com/sphair/ClanLib\nDescription-md5: 84088a62ba08f7c37c39a217e41ab169\nTag: devel::library, implemented-in::c++, interface::graphical,\n interface::x11, role::devel-lib, role::program, use::gameplaying,\n x11::application\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/clanlib/libclanlib-dev_1.0~svn3827-8_amd64.deb\nSize: 1031776\nMD5sum: 2edc0a069e4d1347aaa9f5225ace991c\nSHA256: b2f4f9d40b8e7cee245d9b07310b0737943cdc71ab5edc705c6c85d90a9ab30b"
+}

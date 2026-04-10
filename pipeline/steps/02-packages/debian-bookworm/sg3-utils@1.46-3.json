@@ -1,0 +1,8 @@
+{
+  "package_id": "sg3-utils@1.46-3",
+  "homepage": "https://sg.danny.cz/sg/",
+  "maintainer": "Ritesh Raj Sarraf <rrs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1ba7fd275f90fa9d030fa9df021d66aa970910967971a793c1ba51a930a8c4f9",
+  "raw_entry": "Package: sg3-utils\nVersion: 1.46-3\nInstalled-Size: 2802\nMaintainer: Ritesh Raj Sarraf <rrs@debian.org>\nArchitecture: amd64\nReplaces: sg-utils\nDepends: libc6 (>= 2.34), libsgutils2-1.46-2 (>= 1.46)\nConflicts: cdwrite, sg-utils\nDescription: utilities for devices using the SCSI command set\nHomepage: https://sg.danny.cz/sg/\nDescription-md5: 87527871471a549569721d9f87e03c31\nTag: admin::configuring, admin::hardware, admin::kernel, devel::lang:c,\n devel::library, hardware::storage, implemented-in::c,\n interface::commandline, role::devel-lib, role::program, use::checking,\n use::configuring, use::driver, use::viewing\nSection: admin\nPriority: optional\nFilename: pool/main/s/sg3-utils/sg3-utils_1.46-3_amd64.deb\nSize: 844956\nMD5sum: 8f6c3c920a594aced4b32628ff338c5b\nSHA256: 1ba7fd275f90fa9d030fa9df021d66aa970910967971a793c1ba51a930a8c4f9"
+}

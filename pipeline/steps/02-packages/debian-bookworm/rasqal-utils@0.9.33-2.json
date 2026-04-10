@@ -1,0 +1,8 @@
+{
+  "package_id": "rasqal-utils@0.9.33-2",
+  "homepage": "https://librdf.org/rasqal/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5457294c531dddc64550147e85b39d37bb7e8d168b65bf15439a4601f23e44a6",
+  "raw_entry": "Package: rasqal-utils\nSource: rasqal\nVersion: 0.9.33-2\nInstalled-Size: 91\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libraptor2-0 (>= 2.0.15), librasqal3 (>= 0.9.31)\nSuggests: raptor2-utils, redland-utils\nDescription: Rasqal RDF Query utilities\nHomepage: https://librdf.org/rasqal/\nDescription-md5: d9e47d46a0ae7f54974dfce008320fcb\nTag: devel::lang:sparql, interface::commandline, role::program,\n scope::utility, works-with-format::xml, works-with::semantic-data\nSection: text\nPriority: optional\nFilename: pool/main/r/rasqal/rasqal-utils_0.9.33-2_amd64.deb\nSize: 43712\nMD5sum: 5b6d754c6654a094c0d1b409e1d0da0a\nSHA256: 5457294c531dddc64550147e85b39d37bb7e8d168b65bf15439a4601f23e44a6"
+}

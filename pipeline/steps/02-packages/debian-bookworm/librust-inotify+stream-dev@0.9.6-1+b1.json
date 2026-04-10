@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-inotify+stream-dev@0.9.6-1+b1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "11bf3d31822cdaeaeacaab62ec568094bc7cc06456163e873831eb4d8077ffcf",
+  "raw_entry": "Package: librust-inotify+stream-dev\nSource: rust-inotify (0.9.6-1)\nVersion: 0.9.6-1+b1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-inotify+default-dev (= 0.9.6-1+b1), librust-inotify-0+default-dev (= 0.9.6-1+b1), librust-inotify-0+stream-dev (= 0.9.6-1+b1), librust-inotify-0.9+default-dev (= 0.9.6-1+b1), librust-inotify-0.9+stream-dev (= 0.9.6-1+b1), librust-inotify-0.9.6+default-dev (= 0.9.6-1+b1), librust-inotify-0.9.6+stream-dev (= 0.9.6-1+b1)\nDepends: librust-inotify-dev (= 0.9.6-1+b1), librust-inotify+futures-core-dev (= 0.9.6-1+b1), librust-inotify+tokio-dev (= 0.9.6-1+b1)\nDescription: Idiomatic wrapper for inotify - feature \"stream\" and 1 more\nMulti-Arch: same\nDescription-md5: ab7dea90cec2084178f47233499809bc\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-inotify/librust-inotify+stream-dev_0.9.6-1+b1_amd64.deb\nSize: 1240\nMD5sum: c1faa623d370355eeca5a2d797ea9e54\nSHA256: 11bf3d31822cdaeaeacaab62ec568094bc7cc06456163e873831eb4d8077ffcf"
+}

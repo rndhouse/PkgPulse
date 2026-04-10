@@ -1,0 +1,8 @@
+{
+  "package_id": "i965-va-driver@2.4.1+dfsg1-1",
+  "homepage": "https://01.org/linuxmedia/vaapi",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a18dff2fd6637bd8fbafdb23a1d1e0332dec76c00e6f3e10f25247299d0e8f2e",
+  "raw_entry": "Package: i965-va-driver\nSource: intel-vaapi-driver\nVersion: 2.4.1+dfsg1-1\nInstalled-Size: 1752\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nProvides: va-driver\nDepends: libva-driver-abi-1.8, libc6 (>= 2.29), libdrm-intel1 (>= 2.4.46), libdrm2 (>= 2.3.1)\nSuggests: i965-va-driver-shaders\nEnhances: libva2\nDescription: VAAPI driver for Intel G45 & HD Graphics family\nMulti-Arch: same\nHomepage: https://01.org/linuxmedia/vaapi\nDescription-md5: fe43e5416d8dfcc2afdd343101427eec\nTag: hardware::video, role::shared-lib, use::driver\nSection: video\nPriority: optional\nFilename: pool/main/i/intel-vaapi-driver/i965-va-driver_2.4.1+dfsg1-1_amd64.deb\nSize: 308624\nMD5sum: 87a68008f5128b20f492d449c3fcdd5f\nSHA256: a18dff2fd6637bd8fbafdb23a1d1e0332dec76c00e6f3e10f25247299d0e8f2e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libx32gcc-s1@12-20220319-1ubuntu1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "9a60834376a05d37f8bc33be1f287914f555bcc504b38cb1e77ad92ee6e43faf",
+  "raw_entry": "Package: libx32gcc-s1\nArchitecture: amd64\nVersion: 12-20220319-1ubuntu1\nPriority: optional\nSection: libs\nSource: gcc-12\nOrigin: Ubuntu\nMaintainer: Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 135\nDepends: gcc-12-base (= 12-20220319-1ubuntu1), libc6-x32 (>= 2.35)\nBreaks: libx32gcc1 (<< 1:10)\nReplaces: libx32gcc1 (<< 1:10)\nFilename: pool/main/g/gcc-12/libx32gcc-s1_12-20220319-1ubuntu1_amd64.deb\nSize: 54418\nMD5sum: 818a1d492a9352f0d095cb1873780185\nSHA1: 1f611be26706a6ef3f401c39e0f52e9c71f7c406\nSHA256: 9a60834376a05d37f8bc33be1f287914f555bcc504b38cb1e77ad92ee6e43faf\nSHA512: 888efe9615dc8136b301f7930fc0c4feebc15a69c1e3eb1163a1b33c47fe13e5a3b5b3de8a46e1e85d173dabdc615cf192132950ee6648d1103b85909d586f77\nHomepage: http://gcc.gnu.org/\nDescription: GCC support library (x32)\nDescription-md5: 23c4abc6ef9d972b6f047316897bf30d"
+}

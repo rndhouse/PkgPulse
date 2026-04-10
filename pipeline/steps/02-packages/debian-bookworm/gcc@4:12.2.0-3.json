@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc@4:12.2.0-3",
+  "homepage": null,
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bb63b0fb2797e2a3a294dab8a02614930c557ec1f4ea96637c244b8b5f87e630",
+  "raw_entry": "Package: gcc\nSource: gcc-defaults (1.203)\nVersion: 4:12.2.0-3\nInstalled-Size: 47\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nProvides: c-compiler, gcc-x86-64-linux-gnu (= 4:12.2.0-3)\nDepends: cpp (= 4:12.2.0-3), gcc-12 (>= 12.2.0-1~)\nRecommends: libc6-dev | libc-dev\nSuggests: gcc-multilib, make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb, gcc-doc\nConflicts: gcc-doc (<< 1:2.95.3)\nDescription: GNU C compiler\nDescription-md5: c7efd71c7c651a9ac8b2adf36b137790\nBuild-Essential: yes\nTag: devel::compiler, devel::lang:c, devel::library, implemented-in::c,\n interface::commandline, role::devel-lib, role::metapackage,\n role::program, suite::gnu, works-with::software:source\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-defaults/gcc_12.2.0-3_amd64.deb\nSize: 5216\nMD5sum: f3dcf34728690484124bce954cc2c734\nSHA256: bb63b0fb2797e2a3a294dab8a02614930c557ec1f4ea96637c244b8b5f87e630"
+}

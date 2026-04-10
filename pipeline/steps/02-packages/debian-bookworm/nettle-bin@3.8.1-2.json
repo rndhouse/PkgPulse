@@ -1,0 +1,8 @@
+{
+  "package_id": "nettle-bin@3.8.1-2",
+  "homepage": "http://www.lysator.liu.se/~nisse/nettle/",
+  "maintainer": "Magnus Holmgren <holmgren@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b89447c76a075bea26d00fc378e181642b0d11da9cc50be98c9ef7e5eb07d156",
+  "raw_entry": "Package: nettle-bin\nSource: nettle\nVersion: 3.8.1-2\nInstalled-Size: 114\nMaintainer: Magnus Holmgren <holmgren@debian.org>\nArchitecture: amd64\nReplaces: lsh-utils (<< 2.0.4-dfsg-1)\nDepends: libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg1), libhogweed6, libnettle8 (= 3.8.1-2)\nSuggests: lsh-doc\nBreaks: lsh-utils (<< 2.0.4-dfsg-1)\nDescription: low level cryptographic library (binary tools)\nMulti-Arch: foreign\nHomepage: http://www.lysator.liu.se/~nisse/nettle/\nDescription-md5: b9c201f42c4b4fea02c357189015a9c0\nTag: implemented-in::c, interface::commandline, role::program,\n scope::utility, security::cryptography\nSection: misc\nPriority: optional\nFilename: pool/main/n/nettle/nettle-bin_3.8.1-2_amd64.deb\nSize: 25232\nMD5sum: de96593deffb50ad1892490e51116924\nSHA256: b89447c76a075bea26d00fc378e181642b0d11da9cc50be98c9ef7e5eb07d156"
+}

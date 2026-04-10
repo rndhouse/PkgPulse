@@ -1,0 +1,8 @@
+{
+  "package_id": "open-infrastructure-system-build@20190301-lts1-3",
+  "homepage": "https://open-infrastructure.net/software/system-tools",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "6df804eae62b25b49e43fc53694b377c3cfeedbb93c5719dce44c2d6b42720b9",
+  "raw_entry": "Package: open-infrastructure-system-build\nSource: open-infrastructure-system-tools\nVersion: 20190301-lts1-3\nInstalled-Size: 687\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: all\nReplaces: live-build\nProvides: system-build\nDepends: debootstrap\nRecommends: apt-utils, cpio, live-manual-html | live-manual, wget\nSuggests: debian-keyring, gpgv\nConflicts: live-build\nDescription: Build Debian-based system images\nHomepage: https://open-infrastructure.net/software/system-tools\nDescription-md5: 63e5dc5c97509adbd1e116f16223bc29\nSection: admin\nPriority: optional\nFilename: pool/main/o/open-infrastructure-system-tools/open-infrastructure-system-build_20190301-lts1-3_all.deb\nSize: 109780\nMD5sum: 021e2f48eb1f1d83d740577297ccc8dc\nSHA256: 6df804eae62b25b49e43fc53694b377c3cfeedbb93c5719dce44c2d6b42720b9"
+}

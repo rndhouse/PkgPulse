@@ -1,0 +1,8 @@
+{
+  "package_id": "qgis-plugin-grass@3.22.16+dfsg-1",
+  "homepage": "https://qgis.org/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d4d59111fcb1f4049a2a66670c5d8ef773c008f4cd87e90aa1a34f68afe05502",
+  "raw_entry": "Package: qgis-plugin-grass\nSource: qgis\nVersion: 3.22.16+dfsg-1\nInstalled-Size: 4387\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: qgis-provider-grass (<< 2.11.0+git20151002)\nDepends: qgis (= 3.22.16+dfsg-1), qgis-plugin-grass-common (= 3.22.16+dfsg-1), qgis-provider-grass (= 3.22.16+dfsg-1), grass-core (>= 8.2.0), grass821, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgdal32 (>= 1.11), libqgis-app3.22.16 (>= 3.10.2), libqgis-core3.22.16 (>= 3.22.4), libqgis-gui3.22.16 (>= 3.22.4), libqgisgrass8-3.22.16 (>= 3.4.5), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5svg5 (>= 5.6.0~beta), libqt5webkit5 (>= 5.212.0~alpha3), libqt5widgets5 (>= 5.11.0~rc1), libqt5xml5 (>= 5.0.2), libstdc++6 (>= 5.2)\nBreaks: qgis-provider-grass (<< 2.11.0+git20151002)\nDescription: GRASS plugin for QGIS\nHomepage: https://qgis.org/\nDescription-md5: 1e0ef88deac60b0e3936bb19ebb9a831\nTag: field::geography, implemented-in::c++, interface::graphical,\n interface::x11, role::plugin, role::program, scope::utility,\n uitoolkit::qt, use::converting, use::viewing, works-with::image,\n works-with::image:raster, x11::application\nSection: science\nPriority: optional\nFilename: pool/main/q/qgis/qgis-plugin-grass_3.22.16+dfsg-1_amd64.deb\nSize: 3374320\nMD5sum: ce77d4e3edd0a901ac6521a0545c2600\nSHA256: d4d59111fcb1f4049a2a66670c5d8ef773c008f4cd87e90aa1a34f68afe05502"
+}

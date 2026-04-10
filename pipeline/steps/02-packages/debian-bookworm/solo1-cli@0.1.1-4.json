@@ -1,0 +1,8 @@
+{
+  "package_id": "solo1-cli@0.1.1-4",
+  "homepage": "https://github.com/solokeys/solo1-cli",
+  "maintainer": "Philip Rinn <rinni@debian.org>",
+  "original_maintainer": null,
+  "sha256": "6dcb900076e6adc0d20d90e27fa50abb79be3dfebee0e8b65cb40e823b97fa6f",
+  "raw_entry": "Package: solo1-cli\nVersion: 0.1.1-4\nInstalled-Size: 165\nMaintainer: Philip Rinn <rinni@debian.org>\nArchitecture: all\nReplaces: solo-python (<< 0.1.1-3~)\nDepends: python3-click (>= 7.1), python3-cryptography, python3-ecdsa, python3-fido2 (>= 0.9.1), python3-intelhex, python3-requests, python3-serial, python3-usb, python3:any\nBreaks: solo-python (<< 0.1.1-3~)\nDescription: command line interface for SoloKeys Solo 1\nHomepage: https://github.com/solokeys/solo1-cli\nDescription-md5: 754e0d399891c7bab85863a69f67c950\nSection: utils\nPriority: optional\nFilename: pool/main/s/solo1-cli/solo1-cli_0.1.1-4_all.deb\nSize: 39516\nMD5sum: b70190df664e2d61d701d3c33020e1d8\nSHA256: 6dcb900076e6adc0d20d90e27fa50abb79be3dfebee0e8b65cb40e823b97fa6f"
+}

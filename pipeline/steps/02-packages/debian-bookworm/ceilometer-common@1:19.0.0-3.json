@@ -1,0 +1,8 @@
+{
+  "package_id": "ceilometer-common@1:19.0.0-3",
+  "homepage": "http://wiki.openstack.org/Ceilometer",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ca0c83f15e84acf969463752d9a9552aa993e26a200b5ada35c032fb957a0a10",
+  "raw_entry": "Package: ceilometer-common\nSource: ceilometer\nVersion: 1:19.0.0-3\nInstalled-Size: 192\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, dpkg-dev, python3-ceilometer (= 1:19.0.0-3), debconf (>= 0.5) | debconf-2.0, python3:any\nConflicts: ceilometer-api, ceilometer-collector\nDescription: OpenStack efficient metering counters system - common files\nHomepage: http://wiki.openstack.org/Ceilometer\nDescription-md5: 57f81ef9becc1e19a17945de9b645926\nTag: admin::virtualization, implemented-in::python, role::app-data,\n role::program, suite::openstack, system::cloud, system::virtual\nSection: web\nPriority: optional\nFilename: pool/main/c/ceilometer/ceilometer-common_19.0.0-3_all.deb\nSize: 32392\nMD5sum: 633c30e9601c9337d50ea03051b4264a\nSHA256: ca0c83f15e84acf969463752d9a9552aa993e26a200b5ada35c032fb957a0a10"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libpreferencepanes-dev@1.2.0-2+b8",
+  "homepage": "http://gnustep.org/experience/systempreferences.html",
+  "maintainer": "Debian GNUstep maintainers <pkg-gnustep-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e291f0a1abaa3c91e115c8b8b9622825c25786c180c086f8a6d5185be95e4b9a",
+  "raw_entry": "Package: libpreferencepanes-dev\nSource: systempreferences.app (1.2.0-2)\nVersion: 1.2.0-2+b8\nInstalled-Size: 42\nMaintainer: Debian GNUstep maintainers <pkg-gnustep-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libpreferencepanes1 (<< 1.2.0-2), systempreferences.app (<< 1.2.0)\nDepends: libpreferencepanes1 (= 1.2.0-2+b8), libgnustep-gui-dev\nBreaks: libpreferencepanes1 (<< 1.2.0-2), systempreferences.app (<< 1.2.0)\nDescription: GNUstep preferences library - development files\nHomepage: http://gnustep.org/experience/systempreferences.html\nDescription-md5: 5e71eb28f38d0ae53204c25d9cf8b776\nTag: devel::lang:objc, devel::library, implemented-in::objc, role::devel-lib,\n suite::gnustep\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/systempreferences.app/libpreferencepanes-dev_1.2.0-2+b8_amd64.deb\nSize: 8132\nMD5sum: 45374441a694c59bcf27366d111ab56a\nSHA256: e291f0a1abaa3c91e115c8b8b9622825c25786c180c086f8a6d5185be95e4b9a"
+}

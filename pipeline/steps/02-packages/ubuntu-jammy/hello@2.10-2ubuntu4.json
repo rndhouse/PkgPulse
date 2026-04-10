@@ -1,0 +1,8 @@
+{
+  "package_id": "hello@2.10-2ubuntu4",
+  "homepage": "http://www.gnu.org/software/hello/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Santiago Vila <sanvila@debian.org>",
+  "sha256": "750335248ccc68d07397e2b843d94fd1a164ddeca23892ca8398b5d528cd89eb",
+  "raw_entry": "Package: hello\nArchitecture: amd64\nVersion: 2.10-2ubuntu4\nPriority: optional\nSection: devel\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Santiago Vila <sanvila@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 108\nDepends: libc6 (>= 2.34)\nConflicts: hello-traditional\nBreaks: hello-debhelper (<< 2.9)\nReplaces: hello-debhelper (<< 2.9), hello-traditional\nFilename: pool/main/h/hello/hello_2.10-2ubuntu4_amd64.deb\nSize: 26600\nMD5sum: 0c3547513e118ddd909c17f45950a77c\nSHA1: d8c1f9634007b54c1e9aa3ba3b51395b643933c3\nSHA256: 750335248ccc68d07397e2b843d94fd1a164ddeca23892ca8398b5d528cd89eb\nSHA512: c0e09cd1b66f9793d88ccf427eb0cb2b56c696dd8673744d3dc8c8721354c449e32b3275140a3799f18478d8b9129de9add962794d148f1d6cbe952094eb68a2\nHomepage: http://www.gnu.org/software/hello/\nDescription: example package based on GNU hello\nDescription-md5: c4a4aec43084cfb4a44c959b27e3a6d6"
+}

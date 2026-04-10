@@ -1,0 +1,8 @@
+{
+  "package_id": "ntpsec@1.2.2+dfsg1-1+deb12u1",
+  "homepage": "https://www.ntpsec.org",
+  "maintainer": "Richard Laager <rlaager@debian.org>",
+  "original_maintainer": null,
+  "sha256": "6ef804d1a7e37cb308a9f5b0ff67c9a981cc9cf956dadb44496110943efad9a2",
+  "raw_entry": "Package: ntpsec\nVersion: 1.2.2+dfsg1-1+deb12u1\nInstalled-Size: 894\nMaintainer: Richard Laager <rlaager@debian.org>\nArchitecture: amd64\nReplaces: ntp (<< 1:4.2.8p15+dfsg-2~), time-daemon\nProvides: time-daemon\nDepends: adduser, lsb-base, netbase, python3, python3-ntp (= 1.2.2+dfsg1-1+deb12u1), tzdata, libbsd0 (>= 0.0), libc6 (>= 2.34), libcap2 (>= 1:2.10), libssl3 (>= 3.0.0)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: systemd | cron | cron-daemon\nSuggests: apparmor, certbot, ntpsec-doc, ntpsec-ntpviz\nConflicts: time-daemon\nBreaks: ntp (<< 1:4.2.8p15+dfsg-2~)\nDescription: Network Time Protocol daemon and utility programs\nHomepage: https://www.ntpsec.org\nDescription-md5: c455d4fac72d8d6e46cfdbc0a5ddb7b3\nTag: implemented-in::c, implemented-in::python, implemented-in::shell,\n interface::commandline, interface::daemon, network::client,\n network::server, role::program, use::timekeeping\nSection: net\nPriority: optional\nFilename: pool/main/n/ntpsec/ntpsec_1.2.2+dfsg1-1+deb12u1_amd64.deb\nSize: 339764\nMD5sum: 9ace9d1851930d6bad097ee5287d4edb\nSHA256: 6ef804d1a7e37cb308a9f5b0ff67c9a981cc9cf956dadb44496110943efad9a2"
+}

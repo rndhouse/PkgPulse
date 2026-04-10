@@ -1,0 +1,8 @@
+{
+  "package_id": "barnowl@1.10-2+b4",
+  "homepage": "https://barnowl.mit.edu/",
+  "maintainer": "Sam Hartman <hartmans@debian.org>",
+  "original_maintainer": null,
+  "sha256": "0da3152e95ee8b13b471a432cb6c618a8744c14ab5bd2a8c2d306ba8a38fb609",
+  "raw_entry": "Package: barnowl\nSource: barnowl (1.10-2)\nVersion: 1.10-2+b4\nInstalled-Size: 1078\nMaintainer: Sam Hartman <hartmans@debian.org>\nArchitecture: amd64\nReplaces: barnowl-irc\nProvides: barnowl-irc\nDepends: libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libglib2.0-0 (>= 2.41.1), libncursesw6 (>= 6), libperl5.36 (>= 5.36.0), libssl3 (>= 3.0.0), libtinfo6 (>= 6), libzephyr4, libnet-dns-perl, libauthen-sasl-perl, libgssapi-perl, libio-socket-ssl-perl, libpar-perl, libtext-autoformat-perl, libanyevent-irc-perl, libclass-accessor-perl, libglib-perl, libmime-base64-urlsafe-perl, libdatetime-perl, libdatetime-format-strptime-perl, liburi-perl, liburi-encode-perl\nSuggests: zephyr-clients, libnet-twitter-lite-perl\nConflicts: barnowl-irc\nDescription: A curses-based tty Jabber, IRC, AIM  and Zephyr client\nHomepage: https://barnowl.mit.edu/\nDescription-md5: 433996a434a354683f4eb690c5630cfb\nTag: role::program, uitoolkit::ncurses, use::chatting\nSection: net\nPriority: optional\nFilename: pool/main/b/barnowl/barnowl_1.10-2+b4_amd64.deb\nSize: 521776\nMD5sum: fc8a593b7148247390ee371d2090b3c2\nSHA256: 0da3152e95ee8b13b471a432cb6c618a8744c14ab5bd2a8c2d306ba8a38fb609"
+}

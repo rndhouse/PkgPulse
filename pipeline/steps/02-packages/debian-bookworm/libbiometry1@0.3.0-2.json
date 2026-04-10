@@ -1,0 +1,8 @@
+{
+  "package_id": "libbiometry1@0.3.0-2",
+  "homepage": "https://gitlab.com/ubports/development/core/biometryd/",
+  "maintainer": "Debian UBports Team <team+ubports@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f8b9e71354cb4cc9796952d613ce70b27b79ef371953e15a817a577efb0967d0",
+  "raw_entry": "Package: libbiometry1\nSource: biometryd\nVersion: 0.3.0-2\nInstalled-Size: 1043\nMaintainer: Debian UBports Team <team+ubports@tracker.debian.org>\nArchitecture: amd64\nReplaces: libiometryd1 (<< 0.0.3~)\nDepends: libboost-filesystem1.74.0 (>= 1.74.0+ds1), libboost-program-options1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libdbus-cpp5 (>= 5.0.1), libelf1 (>= 0.142), libgcc-s1 (>= 3.0), libprocess-cpp3 (>= 1.0.0+14.04.20140326.2), libstdc++6 (>= 11)\nRecommends: biometryd-bin\nBreaks: libbiometryd1 (<< 0.0.3~)\nDescription: biometryd mediates/multiplexes to biometric devices - runtime library\nMulti-Arch: same\nHomepage: https://gitlab.com/ubports/development/core/biometryd/\nDescription-md5: c0e47b13ff10587deca73bb66f3ed12f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/b/biometryd/libbiometry1_0.3.0-2_amd64.deb\nSize: 259260\nMD5sum: 1b749d3fdba8579e2631eee928d87978\nSHA256: f8b9e71354cb4cc9796952d613ce70b27b79ef371953e15a817a577efb0967d0"
+}

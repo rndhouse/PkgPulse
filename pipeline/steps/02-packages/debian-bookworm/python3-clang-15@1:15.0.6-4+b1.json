@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-clang-15@1:15.0.6-4+b1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6a709006ceb377ed62c9087c8e586347797e06bd7b644443f4b33986abed4346",
+  "raw_entry": "Package: python3-clang-15\nSource: llvm-toolchain-15 (1:15.0.6-4)\nVersion: 1:15.0.6-4+b1\nInstalled-Size: 173\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: python-clang-x.y\nProvides: python-clang-x.y\nDepends: python3, libclang-15-dev\nConflicts: python-clang-x.y\nDescription: Clang Python Bindings\nHomepage: https://www.llvm.org/\nDescription-md5: 2c9b6237594ba364f2afb9b0458f2f14\nSection: python\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-15/python3-clang-15_15.0.6-4+b1_amd64.deb\nSize: 57416\nMD5sum: b4c712e91b8badde08b5c99e7828bae3\nSHA256: 6a709006ceb377ed62c9087c8e586347797e06bd7b644443f4b33986abed4346"
+}

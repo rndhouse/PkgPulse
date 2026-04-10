@@ -1,0 +1,8 @@
+{
+  "package_id": "libp11-3@0.4.12-0.1",
+  "homepage": "https://github.com/OpenSC/libp11",
+  "maintainer": "Debian OpenSC Maintainers <pkg-opensc-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2cef532ec06efe7490a052ee04dee1b81ed4100ee2a01bb5d8b55bf3fee016fc",
+  "raw_entry": "Package: libp11-3\nSource: libp11\nVersion: 0.4.12-0.1\nInstalled-Size: 92\nMaintainer: Debian OpenSC Maintainers <pkg-opensc-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libp11-2\nDepends: libc6 (>= 2.34), libssl3 (>= 3.0.0)\nBreaks: libp11-2\nDescription: pkcs#11 convenience library\nMulti-Arch: same\nHomepage: https://github.com/OpenSC/libp11\nDescription-md5: c1bc0ac5ee7b3b8ed3f9341c5678a0cb\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libp/libp11/libp11-3_0.4.12-0.1_amd64.deb\nSize: 25552\nMD5sum: f4c73c9ce7d513d284925e05dd7462ce\nSHA256: 2cef532ec06efe7490a052ee04dee1b81ed4100ee2a01bb5d8b55bf3fee016fc"
+}

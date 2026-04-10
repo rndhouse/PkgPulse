@@ -1,0 +1,8 @@
+{
+  "package_id": "nordugrid-arc-arex@6.17.0-3",
+  "homepage": "http://www.nordugrid.org",
+  "maintainer": "Mattias Ellert <mattias.ellert@physics.uu.se>",
+  "original_maintainer": null,
+  "sha256": "c186fa7b15a6e6e1dbe3c745d655a44ec5ce3af27591d869a4b304a3ff9670b2",
+  "raw_entry": "Package: nordugrid-arc-arex\nSource: nordugrid-arc\nVersion: 6.17.0-3\nInstalled-Size: 6948\nMaintainer: Mattias Ellert <mattias.ellert@physics.uu.se>\nArchitecture: amd64\nReplaces: libarccommon3v5 (<< 6.5.0~), nordugrid-arc-aris (<< 6.0.0~), nordugrid-arc-cache-service (<< 6.0.0~), nordugrid-arc-candypond (<< 6.0.0~)\nProvides: nordugrid-arc-cache-service, nordugrid-arc-candypond\nDepends: libarccommon3v5 (= 6.17.0-3), libc6 (>= 2.34), libdb5.3++, libgcc-s1 (>= 3.0), libglibmm-2.4-1v5 (>= 2.66.5), libsigc++-2.0-0v5 (>= 2.2.0), libsqlite3-0 (>= 3.7.15), libssl3 (>= 3.0.0), libstdc++6 (>= 11), perl:any, python3:any, nordugrid-arc-hed (= 6.17.0-3), nordugrid-arc-plugins-needed (= 6.17.0-3), nordugrid-arc-arcctl-service (= 6.17.0-3), libjson-xs-perl, libxml-simple-perl\nPre-Depends: init-system-helpers (>= 1.54~)\nConflicts: nordugrid-arc-cache-service (<< 6.0.0~), nordugrid-arc-candypond (<< 6.0.0~)\nBreaks: libarccommon3v5 (<< 6.5.0~), nordugrid-arc-aris (<< 6.0.0~)\nDescription: ARC Resource-coupled EXecution service\nHomepage: http://www.nordugrid.org\nDescription-md5: 300b960e90b117b0353dbf89c0e3b06d\nSection: net\nPriority: optional\nFilename: pool/main/n/nordugrid-arc/nordugrid-arc-arex_6.17.0-3_amd64.deb\nSize: 1191688\nMD5sum: e4ebc337b9d64db8b7cd37a88accde14\nSHA256: c186fa7b15a6e6e1dbe3c745d655a44ec5ce3af27591d869a4b304a3ff9670b2"
+}

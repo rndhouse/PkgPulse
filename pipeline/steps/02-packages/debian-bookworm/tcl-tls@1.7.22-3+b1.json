@@ -1,0 +1,8 @@
+{
+  "package_id": "tcl-tls@1.7.22-3+b1",
+  "homepage": "https://core.tcl.tk/tcltls",
+  "maintainer": "Debian Tcl/Tk Packagers <pkg-tcltk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "95d67d392da19ee1b5e2cd87cc2631508b31c587a533a513c5a108a406dd6c3c",
+  "raw_entry": "Package: tcl-tls\nSource: tcltls (1.7.22-3)\nVersion: 1.7.22-3+b1\nInstalled-Size: 233\nMaintainer: Debian Tcl/Tk Packagers <pkg-tcltk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libtls0, tcltls\nProvides: tcltls\nDepends: libc6 (>= 2.14), libssl3 (>= 3.0.0), libtcl8.6 (>= 8.6.11+dfsg-1~) | libtcl\nConflicts: libtls0, tcltls\nDescription: TLS OpenSSL extension to Tcl\nMulti-Arch: same\nHomepage: https://core.tcl.tk/tcltls\nDescription-md5: 3a2c2e9ca9338a6eae0db2c161e18e8f\nTag: protocol::ssl, role::shared-lib\nSection: interpreters\nPriority: optional\nFilename: pool/main/t/tcltls/tcl-tls_1.7.22-3+b1_amd64.deb\nSize: 69860\nMD5sum: 41e94e110bdbed39dbb2141b9d4fce8f\nSHA256: 95d67d392da19ee1b5e2cd87cc2631508b31c587a533a513c5a108a406dd6c3c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "heimdal-servers@7.8.git20221117.28daf24+dfsg-2",
+  "homepage": "http://www.h5l.org/",
+  "maintainer": "Brian May <bam@debian.org>",
+  "original_maintainer": null,
+  "sha256": "253df004f668902eb1ec24212a9be5f1c34d34df9e2225d00a88b24b781dc8c2",
+  "raw_entry": "Package: heimdal-servers\nSource: heimdal\nVersion: 7.8.git20221117.28daf24+dfsg-2\nInstalled-Size: 46\nMaintainer: Brian May <bam@debian.org>\nArchitecture: amd64\nDepends: krb5-config, openbsd-inetd | inet-superserver, libc6 (>= 2.34), libkrb5-26-heimdal (>= 1.4.0+git20110226), libroken19-heimdal (>= 1.4.0+git20110226)\nSuggests: heimdal-docs\nDescription: Heimdal Kerberos - server programs\nHomepage: http://www.h5l.org/\nDescription-md5: 9208757d7183097184487952fa5b222d\nTag: implemented-in::c, network::server, protocol::ftp, protocol::kerberos,\n protocol::ssl, role::program, security::cryptography, use::downloading\nSection: net\nPriority: optional\nFilename: pool/main/h/heimdal/heimdal-servers_7.8.git20221117.28daf24+dfsg-2_amd64.deb\nSize: 15588\nMD5sum: d1d6c52cf8699065cceacad04f387cb4\nSHA256: 253df004f668902eb1ec24212a9be5f1c34d34df9e2225d00a88b24b781dc8c2"
+}

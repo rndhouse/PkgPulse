@@ -1,0 +1,8 @@
+{
+  "package_id": "gridengine-drmaa-dev@8.1.9+dfsg-10+b1",
+  "homepage": "https://arc.liv.ac.uk/trac/SGE/",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f20abc2e1f48ad480daffd246d97cfb82ff5157b17216bed8c91ad37082ccbf4",
+  "raw_entry": "Package: gridengine-drmaa-dev\nSource: gridengine (8.1.9+dfsg-10)\nVersion: 8.1.9+dfsg-10+b1\nInstalled-Size: 218\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nReplaces: libdrmaa-dev (<< 6.2u5-5)\nDepends: gridengine-drmaa1.0 (= 8.1.9+dfsg-10+b1)\nBreaks: libdrmaa-dev (<< 6.2u5-5)\nDescription: Distributed resource management Application API library - development files\nHomepage: https://arc.liv.ac.uk/trac/SGE/\nDescription-md5: 82baba8c373bfa06b4bfa008d3a9f7b5\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gridengine/gridengine-drmaa-dev_8.1.9+dfsg-10+b1_amd64.deb\nSize: 89208\nMD5sum: 3d75510ce7ae626ef4bbd562ea7c4124\nSHA256: f20abc2e1f48ad480daffd246d97cfb82ff5157b17216bed8c91ad37082ccbf4"
+}

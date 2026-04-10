@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-cupshelpers@1.5.18-1",
+  "homepage": "https://github.com/OpenPrinting/system-config-printer",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "21c897af68ee79778bf261f08c6284a72e4116989b6209152e4f3608dc66797e",
+  "raw_entry": "Package: python3-cupshelpers\nSource: system-config-printer\nVersion: 1.5.18-1\nInstalled-Size: 250\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: python-cupshelpers (<= 1.5)\nDepends: python3-cups (>= 1.9.42), python3-dbus, python3:any\nBreaks: python-cupshelpers (<= 1.5)\nDescription: Python utility modules around the CUPS printing system\nHomepage: https://github.com/OpenPrinting/system-config-printer\nDescription-md5: f284eb91fc3370f65c6c88e79684cfc5\nSection: python\nPriority: optional\nFilename: pool/main/s/system-config-printer/python3-cupshelpers_1.5.18-1_all.deb\nSize: 127296\nMD5sum: 610c25da49b339a0a59b0e81632a1ccb\nSHA256: 21c897af68ee79778bf261f08c6284a72e4116989b6209152e4f3608dc66797e"
+}

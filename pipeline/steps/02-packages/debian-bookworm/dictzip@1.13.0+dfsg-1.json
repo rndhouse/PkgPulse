@@ -1,0 +1,8 @@
+{
+  "package_id": "dictzip@1.13.0+dfsg-1",
+  "homepage": "https://sourceforge.net/projects/dict/",
+  "maintainer": "Robert Luberda <robert@debian.org>",
+  "original_maintainer": null,
+  "sha256": "43b10177c28948e2fd78253fd54d0177f867bf53eb477271eb45a1fefa079c91",
+  "raw_entry": "Package: dictzip\nSource: dictd\nVersion: 1.13.0+dfsg-1\nInstalled-Size: 103\nMaintainer: Robert Luberda <robert@debian.org>\nArchitecture: amd64\nReplaces: dictd (<< 1.7.1-1)\nDepends: libc6 (>= 2.14), libmaa4 (>= 1.4.2), zlib1g (>= 1:1.1.4)\nDescription: compression utility for dictionary databases\nHomepage: https://sourceforge.net/projects/dict/\nDescription-md5: 8b6985a0311f25c9b6975297145471f8\nTag: interface::commandline, role::program, scope::utility, use::compressing,\n works-with::dictionary\nSection: text\nPriority: optional\nFilename: pool/main/d/dictd/dictzip_1.13.0+dfsg-1_amd64.deb\nSize: 55348\nMD5sum: fd5d1ad596079f9a96749c39e5fcfa9e\nSHA256: 43b10177c28948e2fd78253fd54d0177f867bf53eb477271eb45a1fefa079c91"
+}

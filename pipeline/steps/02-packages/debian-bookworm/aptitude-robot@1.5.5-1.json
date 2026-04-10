@@ -1,0 +1,8 @@
+{
+  "package_id": "aptitude-robot@1.5.5-1",
+  "homepage": "https://github.com/elmar/aptitude-robot",
+  "maintainer": "Elmar S. Heeb <elmar@heebs.ch>",
+  "original_maintainer": null,
+  "sha256": "bc5f17466a84340267590f555007812fc448baa4fd5bb95ae72479e7504e44d3",
+  "raw_entry": "Package: aptitude-robot\nVersion: 1.5.5-1\nInstalled-Size: 84\nMaintainer: Elmar S. Heeb <elmar@heebs.ch>\nArchitecture: all\nDepends: aptitude, libmoo-perl, librun-parts-perl, sysvinit-utils (>= 3.05-4~) | lsb-base, perl, psmisc, perl:any\nRecommends: perl-doc\nSuggests: needrestart, needrestart-session, apt-listbugs, bsd-mailx | mailx, xymon-client\nEnhances: aptitude\nDescription: Automate package choice management\nHomepage: https://github.com/elmar/aptitude-robot\nDescription-md5: 13637d834d4b5f75beafa69aa2cf395d\nTag: implemented-in::perl, implemented-in::shell, interface::commandline,\n role::program, scope::utility, suite::debian, use::configuring,\n works-with::software:package\nSection: admin\nPriority: optional\nFilename: pool/main/a/aptitude-robot/aptitude-robot_1.5.5-1_all.deb\nSize: 25180\nMD5sum: b13e265f9caaab34a2d1d4a037fda10a\nSHA256: bc5f17466a84340267590f555007812fc448baa4fd5bb95ae72479e7504e44d3"
+}

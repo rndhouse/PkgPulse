@@ -1,0 +1,8 @@
+{
+  "package_id": "libgpgme-dev@1.18.0-3+b1",
+  "homepage": "https://www.gnupg.org/related_software/gpgme/",
+  "maintainer": "Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9e3cdde93514139e90a3038c05fd2a9da42009f21fe6bf077ae7f5d8510ff209",
+  "raw_entry": "Package: libgpgme-dev\nSource: gpgme1.0 (1.18.0-3)\nVersion: 1.18.0-3+b1\nInstalled-Size: 1257\nMaintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libgpgme11-dev\nProvides: libgpgme11-dev (= 1.18.0-3+b1)\nDepends: libassuan-dev, libc6-dev, libgpg-error-dev, libgpgme11 (= 1.18.0-3+b1), libassuan0 (>= 2.4.2), libc6 (>= 2.34), libgpg-error0 (>= 1.36)\nBreaks: libgpgme11-dev\nDescription: GPGME - GnuPG Made Easy (development files)\nHomepage: https://www.gnupg.org/related_software/gpgme/\nDescription-md5: 025318585b10ac584c814b2079ede759\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gpgme1.0/libgpgme-dev_1.18.0-3+b1_amd64.deb\nSize: 510816\nMD5sum: 8ddf86721382931b9a9317bf9ba5f738\nSHA256: 9e3cdde93514139e90a3038c05fd2a9da42009f21fe6bf077ae7f5d8510ff209"
+}

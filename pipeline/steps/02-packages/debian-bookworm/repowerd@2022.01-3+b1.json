@@ -1,0 +1,8 @@
+{
+  "package_id": "repowerd@2022.01-3+b1",
+  "homepage": "https://gitlab.com/ubports/development/core/repowerd/",
+  "maintainer": "Debian UBports Team <team+ubports@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "508204ff6554e5b926707de7b4005bca7b3d57fa57eaa85b6061982797f31014",
+  "raw_entry": "Package: repowerd\nSource: repowerd (2022.01-3)\nVersion: 2022.01-3+b1\nInstalled-Size: 668\nMaintainer: Debian UBports Team <team+ubports@tracker.debian.org>\nArchitecture: amd64\nReplaces: powerd\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.35.8), libstdc++6 (>= 12), repowerd-data (= 2022.01-3)\nBreaks: powerd\nDescription: Power daemon to monitor and control system power state (daemon)\nHomepage: https://gitlab.com/ubports/development/core/repowerd/\nDescription-md5: dc440d8c4a5bce27f30d9755c7dd6155\nSection: admin\nPriority: optional\nFilename: pool/main/r/repowerd/repowerd_2022.01-3+b1_amd64.deb\nSize: 172260\nMD5sum: a26a3c956a6ebb004669971fd47b88df\nSHA256: 508204ff6554e5b926707de7b4005bca7b3d57fa57eaa85b6061982797f31014"
+}

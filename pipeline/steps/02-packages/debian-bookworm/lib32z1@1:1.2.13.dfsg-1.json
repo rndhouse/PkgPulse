@@ -1,0 +1,8 @@
+{
+  "package_id": "lib32z1@1:1.2.13.dfsg-1",
+  "homepage": "http://zlib.net/",
+  "maintainer": "Mark Brown <broonie@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9e1040f57ad4756609fa13f58272b7fe5463ba1d8bf7996fe891ddacac807a40",
+  "raw_entry": "Package: lib32z1\nSource: zlib\nVersion: 1:1.2.13.dfsg-1\nInstalled-Size: 158\nMaintainer: Mark Brown <broonie@debian.org>\nArchitecture: amd64\nReplaces: ia32-libs (<< 1.5)\nDepends: libc6-i386 (>= 2.4)\nConflicts: libc6-i386 (<= 2.9-18)\nDescription: compression library - 32 bit runtime\nHomepage: http://zlib.net/\nDescription-md5: 8844cb824b8b6f7b621a350ef76f732a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/z/zlib/lib32z1_1.2.13.dfsg-1_amd64.deb\nSize: 82580\nMD5sum: 23eb886714b6b3f2bd79643ee007d171\nSHA256: 9e1040f57ad4756609fa13f58272b7fe5463ba1d8bf7996fe891ddacac807a40"
+}

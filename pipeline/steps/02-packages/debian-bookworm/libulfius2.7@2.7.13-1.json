@@ -1,0 +1,8 @@
+{
+  "package_id": "libulfius2.7@2.7.13-1",
+  "homepage": "https://github.com/babelouest/ulfius",
+  "maintainer": "Debian IoT Maintainers <debian-iot-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fb15f5dfccc702bb8049360e25b926bcd117fe022f47680d5a7541c13e7550ea",
+  "raw_entry": "Package: libulfius2.7\nSource: ulfius\nVersion: 2.7.13-1\nInstalled-Size: 163\nMaintainer: Debian IoT Maintainers <debian-iot-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libulfius2.5, libulfius2.6\nDepends: libc6 (>= 2.34), libcurl3-gnutls (>= 7.16.2), libgnutls30 (>= 3.7.5), libjansson4 (>= 2.14), libmicrohttpd12 (>= 0.9.61), liborcania2.3 (>= 2.3.0), libyder2.0 (>= 1.4.10), zlib1g (>= 1:1.1.4)\nBreaks: libulfius2.5, libulfius2.6\nDescription: Web Framework for REST Applications in C\nMulti-Arch: same\nHomepage: https://github.com/babelouest/ulfius\nDescription-md5: 0f6f71402b67cc0e5db473ef700a5373\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/u/ulfius/libulfius2.7_2.7.13-1_amd64.deb\nSize: 55328\nMD5sum: c770251717dd583e6bce3273770e365c\nSHA256: fb15f5dfccc702bb8049360e25b926bcd117fe022f47680d5a7541c13e7550ea"
+}

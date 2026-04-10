@@ -1,0 +1,61 @@
+{
+  "requested_owner": "hughsie",
+  "package_count": 21,
+  "canonical_repo_count": 3,
+  "sample_repo_slugs": [
+    "hughsie/appstream-glib",
+    "hughsie/libjcat",
+    "hughsie/libxmlb"
+  ],
+  "sample_package_ids": [
+    "appstream-glib-doc@0.8.2-1",
+    "appstream-util@0.8.2-1",
+    "gir1.2-appstreamglib-1.0@0.8.2-1",
+    "gir1.2-jcat-1.0@0.1.9-1",
+    "gir1.2-xmlb-2.0@0.3.10-2",
+    "gir1.2-xmlb-2.0@0.3.6-2build1",
+    "jcat@0.1.9-1",
+    "libappstream-glib-dev@0.8.2-1",
+    "libappstream-glib8@0.8.2-1",
+    "libjcat-dev@0.1.9-1",
+    "libjcat-tests@0.1.9-1",
+    "libjcat1@0.1.9-1",
+    "libxmlb-dev@0.3.10-2",
+    "libxmlb-dev@0.3.6-2build1",
+    "libxmlb-tests@0.3.10-2",
+    "libxmlb-utils@0.3.10-2",
+    "libxmlb2@0.3.10-2",
+    "libxmlb2@0.3.6-2build1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0002",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stderr.txt",
+  "batch_elapsed_ms": 211855,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unlikely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "no_registry_change",
+      "responsive_steward_name": "hughsie",
+      "responsive_steward_kind": "other",
+      "suggested_responsive_steward_slug": "hughsie",
+      "suggested_primary_github_owner": "hughsie",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": ""
+    }
+  }
+}

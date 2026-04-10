@@ -1,0 +1,8 @@
+{
+  "package_id": "libsidplay1v5@1.36.60-1",
+  "homepage": null,
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e34cbbde2ee6eb6db75a58250f3ad4df2da14386357d47b95f14e6276327525a",
+  "raw_entry": "Package: libsidplay1v5\nSource: libsidplay\nVersion: 1.36.60-1\nInstalled-Size: 251\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: libsidplay1, libsidplay1-c102 (<= 1.36.59-2), libsidplay1.36\nDepends: libc6 (>= 2.29), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)\nSuggests: sidplay-base\nConflicts: libsidplay1, libsidplay1-c102 (<= 1.36.59-2), libsidplay1.36, sidplay (<= 1.36.36)\nDescription: SID (MOS 6581) emulation library\nMulti-Arch: same\nDescription-md5: dcbaf1f85bd767e4e37f554749bb8cdd\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libs/libsidplay/libsidplay1v5_1.36.60-1_amd64.deb\nSize: 66732\nMD5sum: 7c6fb606b4522fe45c3cb2a756ed9175\nSHA256: e34cbbde2ee6eb6db75a58250f3ad4df2da14386357d47b95f14e6276327525a"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "singular-modules@1:4.3.1-p3+ds-2",
+  "homepage": "https://www.singular.uni-kl.de/",
+  "maintainer": "Debian Math Team <team+math@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ad6e3936baabe44de57fa6134fd9e57977004058df69891ce855a60b3e51d8e7",
+  "raw_entry": "Package: singular-modules\nSource: singular\nVersion: 1:4.3.1-p3+ds-2\nInstalled-Size: 5203\nMaintainer: Debian Math Team <team+math@tracker.debian.org>\nArchitecture: amd64\nReplaces: libsingular (<< 4), libsingular-3-0-4-3, singular (<< 4)\nDepends: libsingular4m3n0 (= 1:4.3.1-p3+ds-2), libc6 (>= 2.34), libcdd0d, libgcc-s1 (>= 3.0), libgmp10 (>= 2:6.2.1+dfsg1), libstdc++6 (>= 12)\nBreaks: libsingular (<< 4), libsingular-3-0-4-3, singular (<< 4)\nDescription: Computer Algebra System for Polynomial Computations -- module package\nMulti-Arch: same\nHomepage: https://www.singular.uni-kl.de/\nDescription-md5: 6bd5bb907a67c0e32bd2c1aa7872cad9\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/singular/singular-modules_4.3.1-p3+ds-2_amd64.deb\nSize: 1138132\nMD5sum: 4de3078ac316cc82ae112f9bff68aa8a\nSHA256: ad6e3936baabe44de57fa6134fd9e57977004058df69891ce855a60b3e51d8e7"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "rails@2:6.1.7.10+dfsg-1~deb12u2",
+  "homepage": "https://rubyonrails.org/",
+  "maintainer": "Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5b821bcddf516963e2b31f8e08a135875213952ffbe13b424c7d7cb605a1cf95",
+  "raw_entry": "Package: rails\nVersion: 2:6.1.7.10+dfsg-1~deb12u2\nInstalled-Size: 49\nMaintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: ruby-rails (= 2:6.1.7.10+dfsg-1~deb12u2), bundler, puma (>= 5~), ruby-bootsnap (>= 1.4.2~), ruby-byebug, ruby-capybara (>= 2.15), ruby-jbuilder, ruby-listen (>= 3.2~), ruby-sass-rails (>= 6.0~), ruby-selenium-webdriver (>= 4.0.0), ruby-spring, ruby-spring-watcher-listen, ruby-sqlite3, ruby-turbolinks (>= 5.0), ruby-terser, ruby-web-console (>= 4.1~), ruby-webpacker\nRecommends: yarnpkg\nDescription: MVC ruby based framework geared for web application development (metapackage)\nHomepage: https://rubyonrails.org/\nDescription-md5: 584dbe2af2cbe2732009dcf02baf0aba\nTag: devel::code-generator, devel::lang:ruby, devel::lang:sql,\n devel::library, devel::web, implemented-in::ruby, interface::web,\n protocol::http, role::devel-lib, role::program, scope::suite,\n use::TODO, web::application, works-with-format::html, works-with::db,\n works-with::text\nSection: ruby\nPriority: optional\nFilename: pool/main/r/rails/rails_6.1.7.10+dfsg-1~deb12u2_all.deb\nSize: 18500\nMD5sum: f756ba80ee9e98722569791764ac79fa\nSHA256: 5b821bcddf516963e2b31f8e08a135875213952ffbe13b424c7d7cb605a1cf95"
+}

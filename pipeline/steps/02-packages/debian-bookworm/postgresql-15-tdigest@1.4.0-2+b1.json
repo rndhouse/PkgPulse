@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-tdigest@1.4.0-2+b1",
+  "homepage": "https://github.com/tvondra/tdigest",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9cbc3b5ff2602865b76836a6555386210e4438d13e4c9f77df2c61d4c6093820",
+  "raw_entry": "Package: postgresql-15-tdigest\nSource: tdigest (1.4.0-2)\nVersion: 1.4.0-2+b1\nInstalled-Size: 160\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), postgresql-15, postgresql-15-jit-llvm (>= 14)\nDescription: t-digest algorithm for on-line accumulation of rank-based statistics\nHomepage: https://github.com/tvondra/tdigest\nDescription-md5: 614f684b1a474fc6ac93fabd4b88a607\nSection: database\nPriority: optional\nFilename: pool/main/t/tdigest/postgresql-15-tdigest_1.4.0-2+b1_amd64.deb\nSize: 61804\nMD5sum: b72c436a27052e5fd0831fe413201d89\nSHA256: 9cbc3b5ff2602865b76836a6555386210e4438d13e4c9f77df2c61d4c6093820"
+}

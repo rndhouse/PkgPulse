@@ -1,0 +1,8 @@
+{
+  "package_id": "virt-what@1.25-1",
+  "homepage": "https://people.redhat.com/~rjones/virt-what/",
+  "maintainer": "Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "50167144dcb7b55d2c961be1ac82710d075836018fbf5af5ca2173203663a196",
+  "raw_entry": "Package: virt-what\nVersion: 1.25-1\nInstalled-Size: 49\nMaintainer: Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: dmidecode, libc6 (>= 2.34)\nDescription: detect if we are running in a virtual machine\nHomepage: https://people.redhat.com/~rjones/virt-what/\nDescription-md5: 5d47386fbabb50c244e6526dada61a44\nTag: admin::virtualization, implemented-in::c, implemented-in::python,\n implemented-in::shell, interface::commandline, role::program,\n scope::utility, suite::openstack, system::cloud, system::virtual\nSection: admin\nPriority: optional\nFilename: pool/main/v/virt-what/virt-what_1.25-1_amd64.deb\nSize: 15036\nMD5sum: a43e68d6af5bfba93a47d8c434d618c9\nSHA256: 50167144dcb7b55d2c961be1ac82710d075836018fbf5af5ca2173203663a196"
+}

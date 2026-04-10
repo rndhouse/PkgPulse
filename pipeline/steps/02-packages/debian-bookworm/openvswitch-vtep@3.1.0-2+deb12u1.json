@@ -1,0 +1,8 @@
+{
+  "package_id": "openvswitch-vtep@3.1.0-2+deb12u1",
+  "homepage": "http://openvswitch.org/",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ae201b715955605c1d5ec4864ec3f216e3a14becfd8757b5f9995433a08e7eea",
+  "raw_entry": "Package: openvswitch-vtep\nSource: openvswitch\nVersion: 3.1.0-2+deb12u1\nInstalled-Size: 2700\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: amd64\nReplaces: openvswitch-common (<< 2.17~)\nDepends: lsb-release, openvswitch-common (>= 3.1.0-2+deb12u1), openvswitch-switch (>= 3.1.0-2+deb12u1), python3-openvswitch (>= 3.1.0-2+deb12u1), libbpf1 (>= 1:0.7.0), libc6 (>= 2.34), libnuma1 (>= 2.0.11), libssl3 (>= 3.0.0), libunbound8 (>= 1.8.0), libxdp1 (>= 1.2.9~)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: python3:any\nBreaks: openvswitch-common (<< 2.17~)\nDescription: Open vSwitch VTEP utilities\nHomepage: http://openvswitch.org/\nDescription-md5: be45108f46f34bd9625673e3854b516b\nSection: net\nPriority: optional\nFilename: pool/main/o/openvswitch/openvswitch-vtep_3.1.0-2+deb12u1_amd64.deb\nSize: 841592\nMD5sum: ca243bdd64cd16733699c4326023b8d7\nSHA256: ae201b715955605c1d5ec4864ec3f216e3a14becfd8757b5f9995433a08e7eea"
+}

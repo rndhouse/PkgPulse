@@ -1,0 +1,8 @@
+{
+  "package_id": "libguestfs-tools@1:1.48.6-2",
+  "homepage": "http://libguestfs.org",
+  "maintainer": "Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "af1fd34303fa79b1585b6824a75b731c8a576b2bfebd5d8e9e7dbf79f97e9d09",
+  "raw_entry": "Package: libguestfs-tools\nSource: libguestfs\nVersion: 1:1.48.6-2\nInstalled-Size: 83\nMaintainer: Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: guestfish (<< 1:1.22.6-1~), guestmount (<< 1.24.2-1~), libguestfs0 (<< 1:1.18.2-1~)\nDepends: libguestfs0 (= 1:1.48.6-2), libc6 (>= 2.34), guestfs-tools, guestmount, guestfish\nBreaks: guestfish (<< 1:1.22.6-1~), guestmount (<< 1.24.2-1~), libguestfs0 (<< 1:1.18.2-1~)\nDescription: guest disk image management system - tools\nHomepage: http://libguestfs.org\nDescription-md5: 78f66f90dcf70b3221e57798fa59a02e\nTag: interface::graphical, interface::x11, role::program, uitoolkit::gtk,\n uitoolkit::ncurses, x11::application\nSection: admin\nPriority: optional\nFilename: pool/main/libg/libguestfs/libguestfs-tools_1.48.6-2_amd64.deb\nSize: 36828\nMD5sum: bfa3a857b03d8e497452a2569609a458\nSHA256: af1fd34303fa79b1585b6824a75b731c8a576b2bfebd5d8e9e7dbf79f97e9d09"
+}

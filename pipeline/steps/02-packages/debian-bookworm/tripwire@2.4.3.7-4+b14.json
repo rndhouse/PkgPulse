@@ -1,0 +1,8 @@
+{
+  "package_id": "tripwire@2.4.3.7-4+b14",
+  "homepage": "https://github.com/Tripwire/tripwire-open-source",
+  "maintainer": "Alberto Gonzalez Iniesta <agi@inittab.org>",
+  "original_maintainer": null,
+  "sha256": "471afdeab065e9c66613f59e0558dce876cddffdbd1d20d515c52ea3c881ff01",
+  "raw_entry": "Package: tripwire\nSource: tripwire (2.4.3.7-4)\nVersion: 2.4.3.7-4+b14\nInstalled-Size: 11955\nMaintainer: Alberto Gonzalez Iniesta <agi@inittab.org>\nArchitecture: amd64\nDepends: default-mta | mail-transport-agent\nPre-Depends: debconf (>= 0.5) | debconf-2.0\nDescription: file and directory integrity checker\nHomepage: https://github.com/Tripwire/tripwire-open-source\nBuilt-Using: gcc-12 (= 12.2.0-14+deb12u1), glibc (= 2.36-9+deb12u13)\nDescription-md5: bccf840623e14c4e29080900b721cf83\nTag: admin::monitoring, interface::commandline, interface::daemon,\n mail::TODO, role::program, security::ids, security::integrity,\n use::monitor, works-with::file, works-with::mail\nSection: utils\nPriority: optional\nFilename: pool/main/t/tripwire/tripwire_2.4.3.7-4+b14_amd64.deb\nSize: 1720784\nMD5sum: 6e45e00ebc1e0e2085746e563381af43\nSHA256: 471afdeab065e9c66613f59e0558dce876cddffdbd1d20d515c52ea3c881ff01"
+}

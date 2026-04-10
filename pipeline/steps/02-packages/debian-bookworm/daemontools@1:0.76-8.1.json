@@ -1,0 +1,8 @@
+{
+  "package_id": "daemontools@1:0.76-8.1",
+  "homepage": "https://cr.yp.to/daemontools.html",
+  "maintainer": "Joost van Baal-Ilić <joostvb@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8ae52d3632da06d39abd1f7911e8c5a58a5d7dcac752c831b9d185a2fa442132",
+  "raw_entry": "Package: daemontools\nVersion: 1:0.76-8.1\nInstalled-Size: 391\nMaintainer: Joost van Baal-Ilić <joostvb@debian.org>\nArchitecture: amd64\nReplaces: daemontools-doc\nDepends: libc6 (>= 2.34)\nSuggests: daemontools-run | runit\nDescription: collection of tools for managing UNIX services\nMulti-Arch: foreign\nHomepage: https://cr.yp.to/daemontools.html\nDescription-md5: e3a2597df223fd85ad4e36dea5a8a777\nTag: admin::boot, admin::logging, admin::monitoring, implemented-in::c,\n interface::commandline, interface::daemon, role::program, use::monitor,\n works-with::logfile, works-with::software:running\nSection: admin\nPriority: optional\nFilename: pool/main/d/daemontools/daemontools_0.76-8.1_amd64.deb\nSize: 61208\nMD5sum: 58a69d712f54af918098eb733f23dcdb\nSHA256: 8ae52d3632da06d39abd1f7911e8c5a58a5d7dcac752c831b9d185a2fa442132"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "aide@0.18.3-1+deb12u4",
+  "homepage": "https://aide.github.io",
+  "maintainer": "Aide Maintainers <aide@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "792ac1d050075b26e700c8d24c3ca665366b9e78cf89d547c37f5edbe7a711c2",
+  "raw_entry": "Package: aide\nVersion: 0.18.3-1+deb12u4\nInstalled-Size: 293\nMaintainer: Aide Maintainers <aide@packages.debian.org>\nArchitecture: amd64\nReplaces: aide-dynamic, aide-xen\nProvides: aide-binary\nDepends: libacl1 (>= 2.2.23), libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), libcap2 (>= 1:2.10), libext2fs2 (>= 1.46.2), libmhash2 (>= 0.9.9.9), libpcre2-8-0 (>= 10.22), libselinux1 (>= 3.1~), zlib1g (>= 1:1.1.4)\nRecommends: aide-common (= 0.18.3-1+deb12u4)\nSuggests: figlet\nDescription: Advanced Intrusion Detection Environment - dynamic binary\nHomepage: https://aide.github.io\nDescription-md5: 1d70ba920a3b80bc791be197bf18814c\nTag: implemented-in::c, interface::commandline, role::program,\n scope::utility, security::ids, security::integrity, use::monitor,\n works-with::file, works-with::mail\nSection: admin\nPriority: optional\nFilename: pool/main/a/aide/aide_0.18.3-1+deb12u4_amd64.deb\nSize: 134168\nMD5sum: b2d15075a61366921945968beb8b29d1\nSHA256: 792ac1d050075b26e700c8d24c3ca665366b9e78cf89d547c37f5edbe7a711c2"
+}

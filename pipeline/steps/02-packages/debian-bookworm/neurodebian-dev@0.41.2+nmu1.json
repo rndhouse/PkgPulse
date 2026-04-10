@@ -1,0 +1,8 @@
+{
+  "package_id": "neurodebian-dev@0.41.2+nmu1",
+  "homepage": "http://neuro.debian.net",
+  "maintainer": "NeuroDebian Team <team@neuro.debian.net>",
+  "original_maintainer": null,
+  "sha256": "e7e792af8026d3119795a7062def3eb93d5b0e3bb335c95eb297290e665426dd",
+  "raw_entry": "Package: neurodebian-dev\nSource: neurodebian\nVersion: 0.41.2+nmu1\nInstalled-Size: 109\nMaintainer: NeuroDebian Team <team@neuro.debian.net>\nArchitecture: all\nDepends: devscripts, neurodebian-archive-keyring\nRecommends: python3, zerofree, moreutils, time, debian-archive-keyring, apt-utils, cowbuilder, neurodebian-freeze\nSuggests: virtualbox-ose, virtualbox-ose-fuse, singularity-container\nDescription: neuroscience-oriented distribution - development tools\nHomepage: http://neuro.debian.net\nDescription-md5: 31a32ea6b9958b6345181209963bc566\nSection: science\nPriority: optional\nFilename: pool/main/n/neurodebian/neurodebian-dev_0.41.2+nmu1_all.deb\nSize: 29504\nMD5sum: b2115bf3ea14cba18485abee814646bc\nSHA256: e7e792af8026d3119795a7062def3eb93d5b0e3bb335c95eb297290e665426dd"
+}

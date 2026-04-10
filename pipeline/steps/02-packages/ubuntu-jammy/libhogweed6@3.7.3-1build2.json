@@ -1,0 +1,8 @@
+{
+  "package_id": "libhogweed6@3.7.3-1build2",
+  "homepage": "http://www.lysator.liu.se/~nisse/nettle/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Magnus Holmgren <holmgren@debian.org>",
+  "sha256": "2402ac51ebc760799b01f3fd4933126c5eb446e5b043832601fb589f5e50c363",
+  "raw_entry": "Package: libhogweed6\nArchitecture: amd64\nVersion: 3.7.3-1build2\nMulti-Arch: same\nPriority: important\nSection: libs\nSource: nettle\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Magnus Holmgren <holmgren@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 336\nDepends: libc6 (>= 2.14), libgmp10 (>= 2:6.2.1+dfsg), libnettle8\nFilename: pool/main/n/nettle/libhogweed6_3.7.3-1build2_amd64.deb\nSize: 199324\nMD5sum: 0fd3b5357114877071b67accbf49a73f\nSHA1: d39a621c4b9d6f6b9493aa28f21b5acf78a5b657\nSHA256: 2402ac51ebc760799b01f3fd4933126c5eb446e5b043832601fb589f5e50c363\nSHA512: 74d80f0e235596ecdf248d17622e7cb5fc58220e098a4b2bef588dfcc76a1a784652eb6893bfd20096747d4283c4e18777263d25e69c5e67a92950ad24d6e741\nHomepage: http://www.lysator.liu.se/~nisse/nettle/\nDescription: low level cryptographic library (public-key cryptos)\nTask: minimal, server-minimal\nDescription-md5: 2a20554eaadbd355079396956d5d3edb\nBuild-Essential: yes"
+}

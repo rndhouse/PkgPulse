@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-headers-5.15.0-1004-kvm@5.15.0-1004.4",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "2c053b6f395b926bc21354d9da6e86063fbf9d3655e1f7c2b0225bdaf883d104",
+  "raw_entry": "Package: linux-headers-5.15.0-1004-kvm\nArchitecture: amd64\nVersion: 5.15.0-1004.4\nPriority: optional\nSection: devel\nSource: linux-kvm\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 21956\nProvides: linux-headers, linux-headers-3.0\nDepends: linux-kvm-headers-5.15.0-1004, libc6 (>= 2.34), libelf1 (>= 0.142), libssl3 (>= 3.0.0~~alpha1), zlib1g (>= 1:1.2.3.3)\nFilename: pool/main/l/linux-kvm/linux-headers-5.15.0-1004-kvm_5.15.0-1004.4_amd64.deb\nSize: 2425890\nMD5sum: 67c1ba14eba62a1e8012dfaccfd0ec9e\nSHA1: 8a23247efc2a9fc892cb9a88e5b92c519391f8c0\nSHA256: 2c053b6f395b926bc21354d9da6e86063fbf9d3655e1f7c2b0225bdaf883d104\nSHA512: 2bd98d0073b4b9e07bf2524eb8253790dedff8ebf7e08acfea2800457dd2bd40f4daac3788927fc02c5252b0868a3d062387a4c4a04657ae222468d2776fdf20\nDescription: Linux kernel headers for version 5.15.0 on 64 bit x86 SMP\nDescription-md5: 0b905169e10615e6a8faad14c6fcc9fd"
+}

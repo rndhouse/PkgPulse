@@ -1,0 +1,8 @@
+{
+  "package_id": "openjdk-17-dbg@17.0.17+10-1~deb12u1",
+  "homepage": "https://openjdk.java.net/",
+  "maintainer": "OpenJDK Team <openjdk-17@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5410efc20ed2c1b0c4421f11008d6ea48cb58755b04e5fd2ab742e773c763108",
+  "raw_entry": "Package: openjdk-17-dbg\nSource: openjdk-17\nVersion: 17.0.17+10-1~deb12u1\nInstalled-Size: 242155\nMaintainer: OpenJDK Team <openjdk-17@packages.debian.org>\nArchitecture: amd64\nDepends: openjdk-17-jre-headless (= 17.0.17+10-1~deb12u1)\nRecommends: openjdk-17-jre (= 17.0.17+10-1~deb12u1)\nSuggests: openjdk-17-jdk (= 17.0.17+10-1~deb12u1)\nDescription: Java runtime based on OpenJDK (debugging symbols)\nMulti-Arch: same\nHomepage: https://openjdk.java.net/\nDescription-md5: d73cb0a41450fd194ce774f2b26510b8\nTag: role::debug-symbols\nSection: debug\nPriority: optional\nFilename: pool/main/o/openjdk-17/openjdk-17-dbg_17.0.17+10-1~deb12u1_amd64.deb\nSize: 240639796\nMD5sum: d43723fd0b310138982673f4eec36a56\nSHA256: 5410efc20ed2c1b0c4421f11008d6ea48cb58755b04e5fd2ab742e773c763108"
+}

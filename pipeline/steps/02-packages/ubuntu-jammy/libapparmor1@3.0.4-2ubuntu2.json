@@ -1,0 +1,8 @@
+{
+  "package_id": "libapparmor1@3.0.4-2ubuntu2",
+  "homepage": "https://apparmor.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian AppArmor Team <pkg-apparmor-team@lists.alioth.debian.org>",
+  "sha256": "9b5c5e1420e146bae5145cdb38ee4e4f3b2fa94c0346ef0539e5f87a43fd37d3",
+  "raw_entry": "Package: libapparmor1\nArchitecture: amd64\nVersion: 3.0.4-2ubuntu2\nMulti-Arch: same\nPriority: important\nSection: libs\nSource: apparmor\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian AppArmor Team <pkg-apparmor-team@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 170\nDepends: libc6 (>= 2.34)\nBreaks: libapparmor-perl (<< 3.0.3-3)\nReplaces: libapparmor-perl (<< 3.0.3-3)\nFilename: pool/main/a/apparmor/libapparmor1_3.0.4-2ubuntu2_amd64.deb\nSize: 38672\nMD5sum: 17c0027fec9c15756625ca6da762e296\nSHA1: c0dabdaff4a9ec3628cc977e8eac02c9d1877a7d\nSHA256: 9b5c5e1420e146bae5145cdb38ee4e4f3b2fa94c0346ef0539e5f87a43fd37d3\nSHA512: d465819e936f6a415643d175821986be6dbc51ac96238f93dbfec2c65468b8ca9798ff40efe7b45460a6ee29af4c72f966ab581f6bea8b5ca930a9c85a46fc3d\nHomepage: https://apparmor.net/\nDescription: changehat AppArmor library\nTask: minimal, server-minimal\nDescription-md5: f5c1acf1bc73c3aa32ae8c2037c1d85a"
+}

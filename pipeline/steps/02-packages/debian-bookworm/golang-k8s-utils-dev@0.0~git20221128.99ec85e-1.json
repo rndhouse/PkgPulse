@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-k8s-utils-dev@0.0~git20221128.99ec85e-1",
+  "homepage": "https://github.com/kubernetes/utils",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0d7483672d3ed00a251d645c77d2d0b0b0c221e70271542b4d44cf9fda857467",
+  "raw_entry": "Package: golang-k8s-utils-dev\nSource: golang-k8s-utils\nVersion: 0.0~git20221128.99ec85e-1\nInstalled-Size: 532\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: all\nDepends: golang-github-davecgh-go-spew-dev, golang-github-spf13-afero-dev, golang-github-stretchr-testify-dev, golang-k8s-klog-dev\nDescription: Non-Kubernetes-specific utility libraries (library)\nMulti-Arch: foreign\nHomepage: https://github.com/kubernetes/utils\nDescription-md5: bc708fc7c611665ba484bb48e1db1ca0\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-k8s-utils/golang-k8s-utils-dev_0.0~git20221128.99ec85e-1_all.deb\nSize: 82416\nMD5sum: c419b42946f0576ab7f1863c66be6477\nSHA256: 0d7483672d3ed00a251d645c77d2d0b0b0c221e70271542b4d44cf9fda857467"
+}

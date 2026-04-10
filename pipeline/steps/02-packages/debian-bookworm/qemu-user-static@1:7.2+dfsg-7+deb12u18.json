@@ -1,0 +1,8 @@
+{
+  "package_id": "qemu-user-static@1:7.2+dfsg-7+deb12u18",
+  "homepage": "http://www.qemu.org/",
+  "maintainer": "Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "aa94da7df89eb348f408939a8632efda9abf6dd7b725888aa3e855589782a17b",
+  "raw_entry": "Package: qemu-user-static\nSource: qemu\nVersion: 1:7.2+dfsg-7+deb12u18\nInstalled-Size: 379185\nMaintainer: Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: qemu-user-binfmt\nRecommends: systemd | binfmt-support\nConflicts: qemu-user-binfmt\nBreaks: binfmt-support (<< 2.1.7~)\nDescription: QEMU user mode emulation binaries (static version)\nMulti-Arch: foreign\nHomepage: http://www.qemu.org/\nBuilt-Using: capstone (= 4.0.2-5), gcc-12 (= 12.2.0-14+deb12u1), glib2.0 (= 2.74.6-2+deb12u8), glibc (= 2.36-9+deb12u13), gnutls28 (= 3.7.9-2+deb12u5), liburing (= 2.3-3), numactl (= 2.0.16-1), zlib (= 1:1.2.13.dfsg-1)\nDescription-md5: 745cf1fdce8807e14d332ae512779b8f\nSection: otherosfs\nPriority: optional\nFilename: pool/main/q/qemu/qemu-user-static_7.2+dfsg-7+deb12u18_amd64.deb\nSize: 62581008\nMD5sum: 7efef400a95452248a5bef3db065dea1\nSHA256: aa94da7df89eb348f408939a8632efda9abf6dd7b725888aa3e855589782a17b"
+}

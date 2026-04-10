@@ -1,0 +1,8 @@
+{
+  "package_id": "mediathekview@13.2.1+ds-1",
+  "homepage": "https://mediathekview.de/",
+  "maintainer": "Markus Koschany <apo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2daa8e8bdc2bc706c09378e34debc24ecc7a7ef09f7c1fce8609fabb76661fe3",
+  "raw_entry": "Package: mediathekview\nVersion: 13.2.1+ds-1\nInstalled-Size: 3772\nMaintainer: Markus Koschany <apo@debian.org>\nArchitecture: all\nDepends: default-jre (>= 2:1.9) | java9-runtime, java-wrappers (>= 0.3), libjide-oss-java (>= 3.7.4), libopenjfx-java (>= 11), libcommons-compress-java, libcommons-configuration2-java, libcommons-dbcp2-java, libcommons-lang3-java, libcommons-pool2-java, libcontrolsfx-java, libguava-java, libjackson2-core-java, libjchart2d-java, libjiconfont-font-awesome-java, libjiconfont-java, libjiconfont-swing-java, liblog4j2-java, libmbassador-java, libmiglayout-java, libokhttp-java, libslf4j-java, libswingx-java, libxz-java\nRecommends: flvstreamer, vlc | mpv | mplayer\nSuggests: ffmpeg\nDescription: view streams from German public television stations\nHomepage: https://mediathekview.de/\nDescription-md5: 9a8934c0155e368af01a5c78e9d60aed\nTag: culture::german, implemented-in::java, interface::graphical,\n interface::x11, role::program, uitoolkit::xlib, use::downloading,\n use::entertaining, use::playing, works-with::audio, x11::application\nSection: video\nPriority: optional\nFilename: pool/main/m/mediathekview/mediathekview_13.2.1+ds-1_all.deb\nSize: 3534636\nMD5sum: 85cb7ee99f641327d44ac12367d4efb4\nSHA256: 2daa8e8bdc2bc706c09378e34debc24ecc7a7ef09f7c1fce8609fabb76661fe3"
+}

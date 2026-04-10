@@ -1,0 +1,8 @@
+{
+  "package_id": "radioclk@1.0.pristine-3+b1",
+  "homepage": "http://www.buzzard.me.uk/jonathan/radioclock.html",
+  "maintainer": "Paride Legovini <paride@debian.org>",
+  "original_maintainer": null,
+  "sha256": "05b9655cac848a670c121d6fa1a6661fd52ff9d0f6be819e5efd6e7d87c67136",
+  "raw_entry": "Package: radioclk\nSource: radioclk (1.0.pristine-3)\nVersion: 1.0.pristine-3+b1\nInstalled-Size: 68\nMaintainer: Paride Legovini <paride@debian.org>\nArchitecture: amd64\nDepends: debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: ntp (>= 1:4.2.2+dfsg-1) | ntpsec | chrony\nDescription: simple ntp refclock daemon for MSF/WWVB/DCF77 time signals\nHomepage: http://www.buzzard.me.uk/jonathan/radioclock.html\nDescription-md5: 21679d71da952b3457c2393945658d74\nTag: hardware::TODO, implemented-in::c, interface::daemon, network::server,\n role::program, use::timekeeping\nSection: net\nPriority: optional\nFilename: pool/main/r/radioclk/radioclk_1.0.pristine-3+b1_amd64.deb\nSize: 20300\nMD5sum: 2592a7d5d4f285bf9d192edcb1f7299c\nSHA256: 05b9655cac848a670c121d6fa1a6661fd52ff9d0f6be819e5efd6e7d87c67136"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "bitlbee@3.6-1.3",
+  "homepage": "http://www.bitlbee.org/",
+  "maintainer": "Wilmer van der Gaast <wilmer@gaast.net>",
+  "original_maintainer": null,
+  "sha256": "441139b432ad43de950ee78df5d96b91a54fb8de4898919240e4acf159a2ce68",
+  "raw_entry": "Package: bitlbee\nVersion: 3.6-1.3\nInstalled-Size: 406\nMaintainer: Wilmer van der Gaast <wilmer@gaast.net>\nArchitecture: amd64\nReplaces: bitlbee-libpurple\nDepends: bitlbee-common (= 3.6-1.3), libc6 (>= 2.33), libevent-2.1-7 (>= 2.1.8-stable), libgcrypt20 (>= 1.10.0), libglib2.0-0 (>= 2.31.8), libgnutls30 (>= 3.7.2), debianutils (>= 1.16)\nConflicts: bitlbee-libpurple\nDescription: IRC to other chat networks gateway (default version)\nHomepage: http://www.bitlbee.org/\nDescription-md5: fd5ccc252b6f38fb85639e46ece6b2b2\nTag: implemented-in::c, interface::daemon, network::server, protocol::ipv6,\n protocol::irc, protocol::jabber, protocol::msn-messenger,\n protocol::oscar, protocol::ssl, protocol::yahoo-messenger,\n role::program, use::chatting, use::converting, use::proxying,\n works-with::im\nSection: net\nPriority: optional\nFilename: pool/main/b/bitlbee/bitlbee_3.6-1.3_amd64.deb\nSize: 158452\nMD5sum: 54ceef5f7cbd3b9baf20d3a7a403a330\nSHA256: 441139b432ad43de950ee78df5d96b91a54fb8de4898919240e4acf159a2ce68"
+}

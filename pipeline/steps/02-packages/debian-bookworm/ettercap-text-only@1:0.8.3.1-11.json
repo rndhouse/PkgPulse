@@ -1,0 +1,8 @@
+{
+  "package_id": "ettercap-text-only@1:0.8.3.1-11",
+  "homepage": "https://ettercap.github.io/ettercap/",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0c166d98cec7ed745192b72c72b5d06f5f98a268254cfa68b28c4d03343c6738",
+  "raw_entry": "Package: ettercap-text-only\nSource: ettercap\nVersion: 1:0.8.3.1-11\nInstalled-Size: 304\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nReplaces: ettercap, ettercap-common (<< 1:0.8.3-1~), ettercap-gtk\nProvides: ettercap\nDepends: ettercap-common (= 1:0.8.3.1-11), libbsd0 (>= 0.0), libc6 (>= 2.34), libncurses6 (>= 6), libpcre2-8-0 (>= 10.22), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4)\nConflicts: ettercap, ettercap-gtk\nBreaks: ettercap-common (<< 1:0.8.3-1~)\nDescription: Ettercap console-mode executable\nHomepage: https://ettercap.github.io/ettercap/\nDescription-md5: 13f098001b1382bd3f06297dee73a36f\nTag: uitoolkit::ncurses\nSection: net\nPriority: optional\nFilename: pool/main/e/ettercap/ettercap-text-only_0.8.3.1-11_amd64.deb\nSize: 91156\nMD5sum: 583b0a6f0fd31d05dcd9aa21bd187645\nSHA256: 0c166d98cec7ed745192b72c72b5d06f5f98a268254cfa68b28c4d03343c6738"
+}

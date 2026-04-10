@@ -1,0 +1,8 @@
+{
+  "package_id": "sysfsutils@2.1.1-1build1",
+  "homepage": "https://github.com/linux-ras/sysfsutils",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Guillem Jover <guillem@debian.org>",
+  "sha256": "b026b10ec01f667acd4d25de1c0b7cf5b26afd6748c4220f7f7ea37228c3b58a",
+  "raw_entry": "Package: sysfsutils\nArchitecture: amd64\nVersion: 2.1.1-1build1\nMulti-Arch: foreign\nPriority: extra\nSection: utils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Guillem Jover <guillem@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 58\nPre-Depends: init-system-helpers (>= 1.54~)\nDepends: libc6 (>= 2.34), libsysfs2 (>= 2.1.1), lsb-base, pci.ids\nFilename: pool/main/s/sysfsutils/sysfsutils_2.1.1-1build1_amd64.deb\nSize: 12820\nMD5sum: e837857b28be186c9833e71a47ba9913\nSHA1: 19fad8ac4aad343fe24869c13d521cead1777c81\nSHA256: b026b10ec01f667acd4d25de1c0b7cf5b26afd6748c4220f7f7ea37228c3b58a\nSHA512: ff61eae445d864b7669e41bba112542c0ebd1f8bfe182116ddc42a44f9b9c785702139768b423fd8653510041a8100eeb67b4c8d2a5fb126e7123751c30b6460\nHomepage: https://github.com/linux-ras/sysfsutils\nDescription: sysfs query tool and boot-time setup\nDescription-md5: 07811d91c926da426d94db98052434b1"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "tzdata@2025b-0+deb12u2",
+  "homepage": "https://www.iana.org/time-zones",
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "719b61acbc9974a86b92c1d043b9f3b7883dbfe9f5824f9a43c575445fa55d2a",
+  "raw_entry": "Package: tzdata\nVersion: 2025b-0+deb12u2\nInstalled-Size: 2565\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: all\nProvides: tzdata-bookworm\nDepends: debconf (>= 0.5) | debconf-2.0\nDescription: time zone and daylight-saving time data\nMulti-Arch: foreign\nHomepage: https://www.iana.org/time-zones\nDescription-md5: a77a3cc9a67658dd7cfdc6547391b8f8\nTag: role::app-data, use::timekeeping\nSection: localization\nPriority: required\nFilename: pool/main/t/tzdata/tzdata_2025b-0+deb12u2_all.deb\nSize: 299756\nMD5sum: 07faeacc54e5fdbbc38d5e2429dc67be\nSHA256: 719b61acbc9974a86b92c1d043b9f3b7883dbfe9f5824f9a43c575445fa55d2a"
+}

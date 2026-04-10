@@ -1,0 +1,8 @@
+{
+  "package_id": "ppp@2.4.9-1+1ubuntu3",
+  "homepage": "https://ppp.samba.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Chris Boot <bootc@debian.org>",
+  "sha256": "81170b630bfdb20b8f7990f52223fd56e68bcb95fa5e2b985f9d789570f99044",
+  "raw_entry": "Package: ppp\nArchitecture: amd64\nVersion: 2.4.9-1+1ubuntu3\nPriority: optional\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Chris Boot <bootc@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1083\nDepends: libpam-modules, libpam-runtime, procps, libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libpam0g (>= 0.99.7.1), libpcap0.8 (>= 0.9.8), libssl3 (>= 3.0.0~~alpha1), libsystemd0\nBreaks: network-manager (<< 0.9.8.8-7~), network-manager-pptp (<< 0.9.8.4-3~), pppdcapiplugin (<< 1:3.25+dfsg1-3.4~)\nFilename: pool/main/p/ppp/ppp_2.4.9-1+1ubuntu3_amd64.deb\nSize: 362856\nMD5sum: 7a4f185fa04a62a0449ecf72d034bdab\nSHA1: 24f19cfecaaaa1baad77d8246bd8a2a8b2a7aa7b\nSHA256: 81170b630bfdb20b8f7990f52223fd56e68bcb95fa5e2b985f9d789570f99044\nSHA512: fa05290add1c9ccbf699cbf549634d4db47baa063a3465a7e0bb08ccfe7dd970e43b98e7fa106e5fcfd29d88b76e168ea6a9540519eb3afb5ad94059693a27be\nHomepage: https://ppp.samba.org/\nDescription: Point-to-Point Protocol (PPP) - daemon\nTask: ubuntu-desktop-minimal, ubuntu-desktop, kubuntu-desktop, kubuntu-full, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 30c8068bb5c8dc59b8b1cfb452d03c8a"
+}

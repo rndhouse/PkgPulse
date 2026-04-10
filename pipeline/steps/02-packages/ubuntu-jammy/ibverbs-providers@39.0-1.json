@@ -1,0 +1,8 @@
+{
+  "package_id": "ibverbs-providers@39.0-1",
+  "homepage": "https://github.com/linux-rdma/rdma-core",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Benjamin Drung <benjamin.drung@ionos.com>",
+  "sha256": "ed5da6e56919508e5d9f231ccbb0e75433107db562553acea8d7c08ae72a5576",
+  "raw_entry": "Package: ibverbs-providers\nArchitecture: amd64\nVersion: 39.0-1\nMulti-Arch: same\nPriority: optional\nSection: net\nSource: rdma-core\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Benjamin Drung <benjamin.drung@ionos.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1170\nProvides: libefa1, libipathverbs1, libmlx4-1, libmlx5-1, libmthca1\nDepends: libc6 (>= 2.34), libibverbs1 (>= 38)\nBreaks: libipathverbs1 (<< 15), libmlx4-1 (<< 15), libmlx5-1 (<< 15), libmthca1 (<< 15)\nReplaces: libipathverbs1 (<< 15), libmlx4-1 (<< 15), libmlx5-1 (<< 15), libmthca1 (<< 15)\nFilename: pool/main/r/rdma-core/ibverbs-providers_39.0-1_amd64.deb\nSize: 340678\nMD5sum: 65189f37783bbacee8706d004e2224d1\nSHA1: 04094dd0f57c0536ac549abb26b1fbd05b3560b4\nSHA256: ed5da6e56919508e5d9f231ccbb0e75433107db562553acea8d7c08ae72a5576\nSHA512: e4c2eb7d6fa332985507ec706bb14b27f9456fe195d6ab15e702f768e44601692d6bfa225cc9e3124b01cb6c7c10bd42578c35f35a3d163abe7bcf0bb31b58de\nHomepage: https://github.com/linux-rdma/rdma-core\nDescription: User space provider drivers for libibverbs\nTask: samba-server, ubuntu-desktop-raspi, ubuntukylin-desktop\nDescription-md5: abf2d930aaf1d3ae64f4bccb35f3e708"
+}

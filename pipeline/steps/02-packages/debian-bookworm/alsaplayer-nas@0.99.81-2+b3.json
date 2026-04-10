@@ -1,0 +1,8 @@
+{
+  "package_id": "alsaplayer-nas@0.99.81-2+b3",
+  "homepage": "http://alsaplayer.sourceforge.net/",
+  "maintainer": "Paul Brossier <piem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "614066e55488e05d70208505782f188add66c9e98a1f09bff7f95259ae1533d6",
+  "raw_entry": "Package: alsaplayer-nas\nSource: alsaplayer (0.99.81-2)\nVersion: 0.99.81-2+b3\nInstalled-Size: 48\nMaintainer: Paul Brossier <piem@debian.org>\nArchitecture: amd64\nProvides: alsaplayer-output\nDepends: libaudio2, libc6 (>= 2.14)\nRecommends: alsaplayer-common\nDescription: alsaplayer output module for NAS\nHomepage: http://alsaplayer.sourceforge.net/\nDescription-md5: 89193f5335712b72838d93ef967ae5e8\nTag: admin::hardware, admin::kernel, devel::lang:c, devel::library,\n implemented-in::c, interface::graphical, interface::x11,\n role::devel-lib, role::plugin, role::program, sound::player,\n use::playing, works-with-format::mp3, works-with-format::oggvorbis,\n works-with-format::wav, works-with::audio, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/a/alsaplayer/alsaplayer-nas_0.99.81-2+b3_amd64.deb\nSize: 25388\nMD5sum: 433b4f8074897545e9ac281c8af33c82\nSHA256: 614066e55488e05d70208505782f188add66c9e98a1f09bff7f95259ae1533d6"
+}

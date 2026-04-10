@@ -1,0 +1,8 @@
+{
+  "package_id": "syslog-ng-mod-http@3.38.1-5+deb12u1",
+  "homepage": "https://www.syslog-ng.com/",
+  "maintainer": "syslog-ng maintainers <syslog-ng-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "7ecea3fbca6d1ce66d6ba45c6c1ae906b97b0e46020e2f8256a63742f0e73fd2",
+  "raw_entry": "Package: syslog-ng-mod-http\nSource: syslog-ng\nVersion: 3.38.1-5+deb12u1\nInstalled-Size: 150\nMaintainer: syslog-ng maintainers <syslog-ng-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: syslog-ng-core (<< 3.26.1~)\nDepends: libc6 (>= 2.33), libcurl4 (>= 7.16.2), syslog-ng-core (>= 3.38.1-5+deb12u1), syslog-ng-core (<< 3.38.1-5+deb12u1.1~)\nBreaks: syslog-ng-core (<< 3.26.1~)\nDescription: Enhanced system logging daemon (HTTP destination)\nMulti-Arch: foreign\nHomepage: https://www.syslog-ng.com/\nDescription-md5: 407ec9ef3e0d4d6809b0d556a073792c\nSection: admin\nPriority: optional\nFilename: pool/main/s/syslog-ng/syslog-ng-mod-http_3.38.1-5+deb12u1_amd64.deb\nSize: 35984\nMD5sum: 9bfc8a9b7f7a58d33bfef2078b6fb378\nSHA256: 7ecea3fbca6d1ce66d6ba45c6c1ae906b97b0e46020e2f8256a63742f0e73fd2"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libpcsclite-dev@1.9.9-2",
+  "homepage": "https://pcsclite.apdu.fr/",
+  "maintainer": "Ludovic Rousseau <rousseau@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3d577d6cbc8308ecba4df3956faec4600aa47bfd5fe2c0db3b171d51c38906aa",
+  "raw_entry": "Package: libpcsclite-dev\nSource: pcsc-lite\nVersion: 1.9.9-2\nInstalled-Size: 204\nMaintainer: Ludovic Rousseau <rousseau@debian.org>\nArchitecture: amd64\nDepends: libpcsclite1 (= 1.9.9-2), libc6 (>= 2.34)\nRecommends: python3\nDescription: Middleware to access a smart card using PC/SC (development files)\nMulti-Arch: same\nHomepage: https://pcsclite.apdu.fr/\nDescription-md5: 79cb78e4120cf41d9b79039b6d0786e4\nTag: admin::hardware, devel::lang:c, devel::library, implemented-in::c,\n role::devel-lib, role::shared-lib, security::authentication,\n security::cryptography\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/pcsc-lite/libpcsclite-dev_1.9.9-2_amd64.deb\nSize: 66940\nMD5sum: 5c0b85abf8dc07bf6471efd5f58e364b\nSHA256: 3d577d6cbc8308ecba4df3956faec4600aa47bfd5fe2c0db3b171d51c38906aa"
+}

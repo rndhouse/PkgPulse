@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-12-multilib-mipsisa64r6-linux-gnuabi64@12.2.0-14cross5",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ba8f435d98abbc53f42f4cd98ba0386947a260a0d10efadceb3ddb69521ac26c",
+  "raw_entry": "Package: gcc-12-multilib-mipsisa64r6-linux-gnuabi64\nSource: gcc-12-cross-mipsen (3+c3)\nVersion: 12.2.0-14cross5\nInstalled-Size: 6\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-12-mipsisa64r6-linux-gnuabi64-base (= 12.2.0-14cross5), gcc-12-mipsisa64r6-linux-gnuabi64 (= 12.2.0-14cross5), libc6-dev-mips32-mips64r6-cross (>= 2.23-1~), libc6-dev-mipsn32-mips64r6-cross (>= 2.23-1~), lib32gcc-12-dev-mips64r6-cross (>= 12.2.0-14cross5), libn32gcc-12-dev-mips64r6-cross (>= 12.2.0-14cross5)\nDescription: GNU C compiler (multilib support) (cross compiler for mips64r6 architecture)\nMulti-Arch: foreign\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: f75ec31d220e018a7619e3f92623e417\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-mipsen/gcc-12-multilib-mipsisa64r6-linux-gnuabi64_12.2.0-14cross5_amd64.deb\nSize: 1144\nMD5sum: 13b3e49a10ae17699a5e4724138c3abc\nSHA256: ba8f435d98abbc53f42f4cd98ba0386947a260a0d10efadceb3ddb69521ac26c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "ffmpeg@7:5.1.8-0+deb12u1",
+  "homepage": "https://ffmpeg.org/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9d527677796742c3a40a5e8fdab6345f9a28934a6a48c4e56b92d5a2f4db0aed",
+  "raw_entry": "Package: ffmpeg\nVersion: 7:5.1.8-0+deb12u1\nInstalled-Size: 2385\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nDepends: libavcodec59 (>= 7:5.0), libavdevice59 (>= 7:5.0), libavfilter8 (>= 7:5.1), libavformat59 (>= 7:5.1), libavutil57 (>= 7:5.1), libc6 (>= 2.35), libpostproc56 (>= 7:5.0), libsdl2-2.0-0 (>= 2.0.12), libswresample4 (>= 7:5.1), libswscale6 (>= 7:5.0)\nSuggests: ffmpeg-doc\nDescription: Tools for transcoding, streaming and playing of multimedia files\nMulti-Arch: foreign\nHomepage: https://ffmpeg.org/\nDescription-md5: 65e8a3535a2f8cd488043b49edb871b2\nTag: implemented-in::c, interface::commandline, interface::graphical,\n interface::x11, network::server, role::program, role::shared-lib,\n scope::utility, uitoolkit::sdl, use::compressing, use::converting,\n use::playing, works-with::audio, works-with::video, x11::application\nSection: video\nPriority: optional\nFilename: pool/main/f/ffmpeg/ffmpeg_5.1.8-0+deb12u1_amd64.deb\nSize: 1818608\nMD5sum: c4961f097fc0f6b7b3855fc4f9a317a4\nSHA256: 9d527677796742c3a40a5e8fdab6345f9a28934a6a48c4e56b92d5a2f4db0aed"
+}

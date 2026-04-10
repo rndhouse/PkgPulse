@@ -1,0 +1,8 @@
+{
+  "package_id": "sysvinit-utils@3.06-4",
+  "homepage": "https://github.com/slicer69/sysvinit",
+  "maintainer": "Debian sysvinit maintainers <debian-init-diversity@chiark.greenend.org.uk>",
+  "original_maintainer": null,
+  "sha256": "11790842108768ec52432ea22e7b4f057232813b7c27ef6dfe1aba776a5cb90e",
+  "raw_entry": "Package: sysvinit-utils\nSource: sysvinit\nVersion: 3.06-4\nEssential: yes\nInstalled-Size: 100\nMaintainer: Debian sysvinit maintainers <debian-init-diversity@chiark.greenend.org.uk>\nArchitecture: amd64\nReplaces: lsb-base\nProvides: lsb-base (= 11.1.0)\nDepends: libc6 (>= 2.34)\nConflicts: lsb-base (<< 11.3~)\nDescription: System-V-like utilities\nMulti-Arch: foreign\nHomepage: https://github.com/slicer69/sysvinit\nDescription-md5: 6de18cd5530693b7e1a01d243c037661\nTag: implemented-in::c, interface::commandline, role::program,\n scope::utility, use::analysing, use::checking, use::monitor,\n works-with::software:running\nSection: admin\nPriority: required\nFilename: pool/main/s/sysvinit/sysvinit-utils_3.06-4_amd64.deb\nSize: 30996\nMD5sum: 931432082ae59bf88b9c52100e82d003\nSHA256: 11790842108768ec52432ea22e7b4f057232813b7c27ef6dfe1aba776a5cb90e"
+}

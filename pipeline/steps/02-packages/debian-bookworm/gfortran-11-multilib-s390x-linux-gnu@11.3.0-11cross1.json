@@ -1,0 +1,8 @@
+{
+  "package_id": "gfortran-11-multilib-s390x-linux-gnu@11.3.0-11cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bc58f4ae2add1bb9bb0edcf9a9aaced21de4615c1af76ae711de7799554593dc",
+  "raw_entry": "Package: gfortran-11-multilib-s390x-linux-gnu\nSource: gcc-11-cross (17)\nVersion: 11.3.0-11cross1\nInstalled-Size: 6\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-11-s390x-linux-gnu-base (= 11.3.0-11cross1), gfortran-11-s390x-linux-gnu (= 11.3.0-11cross1), gcc-11-multilib-s390x-linux-gnu (= 11.3.0-11cross1), lib32gfortran-11-dev-s390x-cross (>= 11.3.0-11cross1)\nDescription: GNU Fortran compiler (multilib support) (cross compiler for s390x architecture)\nMulti-Arch: foreign\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-11 (= 11.3.0-11)\nDescription-md5: cdf1338eada70b056385899bef888cbf\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-11-cross/gfortran-11-multilib-s390x-linux-gnu_11.3.0-11cross1_amd64.deb\nSize: 1128\nMD5sum: d6bce60665021c8cf4af6be0d41b7f22\nSHA256: bc58f4ae2add1bb9bb0edcf9a9aaced21de4615c1af76ae711de7799554593dc"
+}

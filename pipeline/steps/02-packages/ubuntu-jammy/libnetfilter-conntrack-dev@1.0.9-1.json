@@ -1,0 +1,8 @@
+{
+  "package_id": "libnetfilter-conntrack-dev@1.0.9-1",
+  "homepage": "https://www.netfilter.org/projects/libnetfilter_conntrack/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "sha256": "79155c4dd6fba620309c19315b129a0fb7f6bf4107ba30aed78354db144ec1b1",
+  "raw_entry": "Package: libnetfilter-conntrack-dev\nArchitecture: amd64\nVersion: 1.0.9-1\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: libnetfilter-conntrack\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 92\nDepends: libnetfilter-conntrack3 (= 1.0.9-1), libnfnetlink-dev, pkg-config\nSuggests: libnetfilter-conntrack-doc (= 1.0.9-1)\nFilename: pool/main/libn/libnetfilter-conntrack/libnetfilter-conntrack-dev_1.0.9-1_amd64.deb\nSize: 12890\nMD5sum: b9a959eef6822a2ac415386881cd6250\nSHA1: adb8ac3a9f2d8e3cd1c5bbaa73a9af13dbed0fad\nSHA256: 79155c4dd6fba620309c19315b129a0fb7f6bf4107ba30aed78354db144ec1b1\nSHA512: 78baafe19885f19e291eb3d0a5a9b5325aee9627291818e8b0b51e26a678b6a51009d4cf66cfd73a6fe46c9a5d5247c7d521070fd4f34a172e28b34de066ec4e\nHomepage: https://www.netfilter.org/projects/libnetfilter_conntrack/\nDescription: Development files for libnetfilter-conntrack3\nDescription-md5: 56003153efb66d702a954e538a57f5fc"
+}

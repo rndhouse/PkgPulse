@@ -1,0 +1,8 @@
+{
+  "package_id": "lsh-utils@2.1-13+b1",
+  "homepage": "http://www.lysator.liu.se/~nisse/lsh/",
+  "maintainer": "Magnus Holmgren <holmgren@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7cd96fc81c54fbb9a1ddd17afb5ecdda188db6c35332afe126be94569ad7550b",
+  "raw_entry": "Package: lsh-utils\nSource: lsh-utils (2.1-13)\nVersion: 2.1-13+b1\nInstalled-Size: 1312\nMaintainer: Magnus Holmgren <holmgren@debian.org>\nArchitecture: amd64\nDepends: nettle-bin (>= 2.0-2), libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg1), libhogweed6 (>= 3.4~), libnettle8 (>= 3.4~), liboop4 (>= 1.0~), zlib1g (>= 1:1.1.4)\nSuggests: lsh-server, lsh-client, lsh-doc\nDescription: Secure Shell v2 (SSH2) protocol utilities\nHomepage: http://www.lysator.liu.se/~nisse/lsh/\nDescription-md5: b55228f724c2bde97c0aa4d63a3d9857\nTag: implemented-in::c, interface::text-mode, protocol::ssh, role::program,\n scope::utility, security::authentication, security::cryptography,\n suite::gnu, use::login\nSection: net\nPriority: optional\nFilename: pool/main/l/lsh-utils/lsh-utils_2.1-13+b1_amd64.deb\nSize: 267072\nMD5sum: 9dc6872282898693291af3b961004cdd\nSHA256: 7cd96fc81c54fbb9a1ddd17afb5ecdda188db6c35332afe126be94569ad7550b"
+}

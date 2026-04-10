@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-sched23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/api/rte__sched_8h.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "342c06148a7a97b5d03d2efee87d1ad3ec8221ad35705e370059b69cf645981e",
+  "raw_entry": "Package: librte-sched23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 77\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.29), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-sched runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/api/rte__sched_8h.html\nDescription-md5: 1824929c3e3ed254edfe8be76c5f0fb7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-sched23_22.11.11-0+deb12u1_amd64.deb\nSize: 30396\nMD5sum: 9a4ee69ce8fb867a8cbc415f4a3a2e61\nSHA256: 342c06148a7a97b5d03d2efee87d1ad3ec8221ad35705e370059b69cf645981e"
+}

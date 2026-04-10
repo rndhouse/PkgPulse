@@ -1,0 +1,8 @@
+{
+  "package_id": "postfix-mta-sts-resolver@1.1.2-1.1",
+  "homepage": "https://github.com/Snawoot/postfix-mta-sts-resolver",
+  "maintainer": "Benjamin Hof <vexel@vexel.net>",
+  "original_maintainer": null,
+  "sha256": "4d79a47a69c13edc1447dc0ec259388dcd1b49e09252398d770e1af196723ca4",
+  "raw_entry": "Package: postfix-mta-sts-resolver\nVersion: 1.1.2-1.1\nInstalled-Size: 137\nMaintainer: Benjamin Hof <vexel@vexel.net>\nArchitecture: all\nDepends: python3-aiodns, python3-aiohttp, python3-yaml, python3:any, adduser, ca-certificates, python3-aiosqlite, python3-aioredis\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: python3-uvloop\nEnhances: postfix\nDescription: Daemon providing MTA-STS map to Postfix\nHomepage: https://github.com/Snawoot/postfix-mta-sts-resolver\nDescription-md5: 41f80f5aacee2c642d3b99898d2fade1\nSection: mail\nPriority: optional\nFilename: pool/main/p/postfix-mta-sts-resolver/postfix-mta-sts-resolver_1.1.2-1.1_all.deb\nSize: 34052\nMD5sum: a83ea6d912356148b1a9cafc5f73eefb\nSHA256: 4d79a47a69c13edc1447dc0ec259388dcd1b49e09252398d770e1af196723ca4"
+}

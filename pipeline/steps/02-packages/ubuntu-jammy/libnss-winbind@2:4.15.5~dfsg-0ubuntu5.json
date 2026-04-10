@@ -1,0 +1,8 @@
+{
+  "package_id": "libnss-winbind@2:4.15.5~dfsg-0ubuntu5",
+  "homepage": "http://www.samba.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "sha256": "dc7f72ea8362d0056ff3e408e514551168bf6a3ba14890508206f577089c8c1d",
+  "raw_entry": "Package: libnss-winbind\nArchitecture: amd64\nVersion: 2:4.15.5~dfsg-0ubuntu5\nMulti-Arch: same\nPriority: optional\nSection: net\nSource: samba\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 188\nPre-Depends: dpkg (>= 1.15.6~)\nDepends: samba-common (= 2:4.15.5~dfsg-0ubuntu5), winbind:any (= 2:4.15.5~dfsg-0ubuntu5), libbsd0 (>= 0.0), libc6 (>= 2.14), libwbclient0 (= 2:4.15.5~dfsg-0ubuntu5)\nSuggests: libpam-winbind\nFilename: pool/main/s/samba/libnss-winbind_4.15.5~dfsg-0ubuntu5_amd64.deb\nSize: 14496\nMD5sum: 8817b679ef7812ffc176195fd29a4171\nSHA1: 5664d58e189b33433f0c093f2617a5d18d8e2e0c\nSHA256: dc7f72ea8362d0056ff3e408e514551168bf6a3ba14890508206f577089c8c1d\nSHA512: 7a23772a7285e56942628dcd5daa377d88a01abddf8134500662a2237738974276d197158118851d2bdb3687bae61819bf620cfb73604d712de43d9e168773f5\nHomepage: http://www.samba.org\nDescription: Samba nameservice integration plugins\nTask: samba-server\nDescription-md5: 223d38d764a9bb35ad3be4c8d048957d"
+}

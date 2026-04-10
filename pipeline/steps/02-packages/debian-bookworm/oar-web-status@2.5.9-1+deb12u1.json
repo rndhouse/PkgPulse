@@ -1,0 +1,8 @@
+{
+  "package_id": "oar-web-status@2.5.9-1+deb12u1",
+  "homepage": "http://oar.imag.fr/",
+  "maintainer": "Pierre Neyron <pierre.neyron@free.fr>",
+  "original_maintainer": null,
+  "sha256": "4ddfda17999496553a0718024b93c8db8802e10153501b83d7f66efb270aa0b7",
+  "raw_entry": "Package: oar-web-status\nSource: oar\nVersion: 2.5.9-1+deb12u1\nInstalled-Size: 239\nMaintainer: Pierre Neyron <pierre.neyron@free.fr>\nArchitecture: all\nDepends: apache2 | httpd-cgi, perl:any, libdbi-perl, libdbd-mysql-perl | libdbd-pg-perl, libtie-ixhash-perl, libappconfig-perl, libsort-naturally-perl, libcgi-fast-perl, php, php-mysql | php-pgsql\nSuggests: oar-doc\nDescription: OAR batch scheduler visualization tool package\nHomepage: http://oar.imag.fr/\nDescription-md5: 2caa2e99cfc3ef4c1f7f073f7c114bb2\nSection: science\nPriority: optional\nFilename: pool/main/o/oar/oar-web-status_2.5.9-1+deb12u1_all.deb\nSize: 55288\nMD5sum: 331bfae232e3cc288782ce6da2dedee8\nSHA256: 4ddfda17999496553a0718024b93c8db8802e10153501b83d7f66efb270aa0b7"
+}

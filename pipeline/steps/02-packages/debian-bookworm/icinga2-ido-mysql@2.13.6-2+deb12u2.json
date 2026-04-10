@@ -1,0 +1,8 @@
+{
+  "package_id": "icinga2-ido-mysql@2.13.6-2+deb12u2",
+  "homepage": "https://icinga.com",
+  "maintainer": "Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d75c51069f15665ea14a7aa168861aa6dc83a20bc77ba6cb523679978defe0ee",
+  "raw_entry": "Package: icinga2-ido-mysql\nSource: icinga2\nVersion: 2.13.6-2+deb12u2\nInstalled-Size: 366\nMaintainer: Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: dbconfig-common, icinga2-bin (= 2.13.6-2+deb12u2), icinga2-common (= 2.13.6-2+deb12u2), ucf, debconf (>= 0.5) | debconf-2.0, libmariadb3 (>= 3.0.0), libstdc++6 (>= 4.1.1)\nRecommends: default-mysql-client | virtual-mysql-client\nSuggests: default-mysql-server | virtual-mysql-server\nConflicts: icinga2-ido-pgsql\nDescription: host and network monitoring system - MySQL support\nHomepage: https://icinga.com\nDescription-md5: 52c90cfa8b96fd2c669519e8c63cec0c\nTag: admin::monitoring, implemented-in::c++, role::plugin, role::program,\n works-with::db\nSection: admin\nPriority: optional\nFilename: pool/main/i/icinga2/icinga2-ido-mysql_2.13.6-2+deb12u2_amd64.deb\nSize: 124760\nMD5sum: 12ab0060b9730bc73ed88d7d9dbe2f52\nSHA256: d75c51069f15665ea14a7aa168861aa6dc83a20bc77ba6cb523679978defe0ee"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-onig-dev@6.3.2-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "2ec859d2f85d17b8c13ac155291270bc27a888003280588f16a177685912062e",
+  "raw_entry": "Package: librust-onig-dev\nSource: rust-onig\nVersion: 6.3.2-1\nInstalled-Size: 151\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-onig+default-dev (= 6.3.2-1), librust-onig+std-pattern-dev (= 6.3.2-1), librust-onig-6+default-dev (= 6.3.2-1), librust-onig-6+std-pattern-dev (= 6.3.2-1), librust-onig-6-dev (= 6.3.2-1), librust-onig-6.3+default-dev (= 6.3.2-1), librust-onig-6.3+std-pattern-dev (= 6.3.2-1), librust-onig-6.3-dev (= 6.3.2-1), librust-onig-6.3.2+default-dev (= 6.3.2-1), librust-onig-6.3.2+std-pattern-dev (= 6.3.2-1), librust-onig-6.3.2-dev (= 6.3.2-1)\nDepends: librust-bitflags-1+default-dev (>= 1.3-~~), librust-lazy-static-1+default-dev (>= 1.4-~~), librust-libc-0.2+default-dev, librust-onig-sys-69-dev (>= 69.8.0-~~)\nSuggests: librust-onig+posix-api-dev (= 6.3.2-1), librust-onig+print-debug-dev (= 6.3.2-1)\nDescription: Bindings for the Oniguruma regex library - Rust source code\nMulti-Arch: same\nDescription-md5: 40b851cf593ce900ebb0645c2b099d3a\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-onig/librust-onig-dev_6.3.2-1_amd64.deb\nSize: 27212\nMD5sum: 92bc57faa48a69ae9431f84c7bf4d96d\nSHA256: 2ec859d2f85d17b8c13ac155291270bc27a888003280588f16a177685912062e"
+}

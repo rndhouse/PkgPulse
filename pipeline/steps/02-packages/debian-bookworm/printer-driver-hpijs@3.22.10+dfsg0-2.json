@@ -1,0 +1,8 @@
+{
+  "package_id": "printer-driver-hpijs@3.22.10+dfsg0-2",
+  "homepage": "https://developers.hp.com/hp-linux-imaging-and-printing",
+  "maintainer": "Debian Printing Team <debian-printing@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b234ad849adaee03ac383a4081d7f849cd9793e00d08331abc65e0cadeadd7c1",
+  "raw_entry": "Package: printer-driver-hpijs\nSource: hplip\nVersion: 3.22.10+dfsg0-2\nInstalled-Size: 2133\nMaintainer: Debian Printing Team <debian-printing@lists.debian.org>\nArchitecture: amd64\nDepends: libhpmud0 (= 3.22.10+dfsg0-2), libc6 (>= 2.34), libdbus-1-3 (>= 1.9.14), libgcc-s1 (>= 3.0), libjpeg62-turbo (>= 1.3.1), libstdc++6 (>= 5)\nRecommends: cups | hpijs-ppds, cups-filters | foomatic-filters, ghostscript\nSuggests: hpijs-ppds, hplip, hplip-doc\nDescription: HP Linux Printing and Imaging - printer driver (hpijs)\nHomepage: https://developers.hp.com/hp-linux-imaging-and-printing\nDescription-md5: 6ab962d256c4da1e18d9397ae22fbd86\nSection: text\nPriority: optional\nFilename: pool/main/h/hplip/printer-driver-hpijs_3.22.10+dfsg0-2_amd64.deb\nSize: 294168\nMD5sum: 175e5570d700d6bb9bbc38c5fb69b9ac\nSHA256: b234ad849adaee03ac383a4081d7f849cd9793e00d08331abc65e0cadeadd7c1"
+}

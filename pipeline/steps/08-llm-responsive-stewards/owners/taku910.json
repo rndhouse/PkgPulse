@@ -1,0 +1,62 @@
+{
+  "requested_owner": "taku910",
+  "package_count": 22,
+  "canonical_repo_count": 2,
+  "sample_repo_slugs": [
+    "taku910/mecab",
+    "taku910/zinnia"
+  ],
+  "sample_package_ids": [
+    "libmecab-dev@0.996-14+b14",
+    "libmecab-dev@0.996-14build9",
+    "libmecab-java@0.996-14",
+    "libmecab-jni@0.996-14+b14",
+    "libmecab-perl@0.996-14+b14",
+    "libmecab2@0.996-14+b14",
+    "libmecab2@0.996-14build9",
+    "libzinnia-dev@0.06-7",
+    "libzinnia-doc@0.06-7",
+    "libzinnia0@0.06-7",
+    "mecab-ipadic-utf8@2.7.0-20070801+main-3",
+    "mecab-ipadic@2.7.0-20070801+main-3",
+    "mecab-jumandic-utf8@7.0-20130310-7",
+    "mecab-jumandic@7.0-20130310-7",
+    "mecab-utils@0.996-14+b14",
+    "mecab-utils@0.996-14build9",
+    "mecab@0.996-14+b14",
+    "python3-mecab@0.996-14+b14",
+    "ruby-mecab@0.996-14+b14",
+    "zinnia-utils@0.06-7"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0002",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stderr.txt",
+  "batch_elapsed_ms": 211855,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unlikely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "no_registry_change",
+      "responsive_steward_name": "taku910",
+      "responsive_steward_kind": "other",
+      "suggested_responsive_steward_slug": "taku910",
+      "suggested_primary_github_owner": "taku910",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": ""
+    }
+  }
+}

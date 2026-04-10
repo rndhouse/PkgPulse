@@ -1,0 +1,8 @@
+{
+  "package_id": "packaging-dev@0.8.2",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e4f086d7c09111c9ffd9b66a636219277427537ff4a396c530a91262b7e05c13",
+  "raw_entry": "Package: packaging-dev\nVersion: 0.8.2\nInstalled-Size: 8\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: build-essential, debhelper, devscripts, dput-ng | dput | dupload, lintian, sbuild | cowbuilder | pbuilder, quilt\nRecommends: apt-file, autoconf, automake, autopkgtest, autotools-dev, bzr-debian, cdbs, cmake, debian-policy, developers-reference | developers-reference-de | developers-reference-fr | developers-reference-ja, dh-autoreconf, dh-make, git-buildpackage, gnome-pkg-tools, gnupg, libtool, piuparts, pkg-kde-tools, svn-buildpackage\nSuggests: mercurial-buildpackage\nDescription: convenient tools to develop packages\nDescription-md5: 69fde7bf0682bc5dae673fd770d8eefa\nTag: devel::debian, devel::packaging, role::metapackage\nSection: metapackages\nPriority: optional\nFilename: pool/main/p/packaging-dev/packaging-dev_0.8.2_all.deb\nSize: 2592\nMD5sum: 3eb7f6585908b0e18b77d37634ace4ca\nSHA256: e4f086d7c09111c9ffd9b66a636219277427537ff4a396c530a91262b7e05c13"
+}

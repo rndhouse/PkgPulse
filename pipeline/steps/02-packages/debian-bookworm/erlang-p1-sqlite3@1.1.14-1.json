@@ -1,0 +1,8 @@
+{
+  "package_id": "erlang-p1-sqlite3@1.1.14-1",
+  "homepage": "https://github.com/processone/erlang-sqlite3",
+  "maintainer": "Ejabberd Packaging Team <ejabberd@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fc41ce94f05d2aad76bf56df1e3441e57e5f569196590953a5f15de9d7313747",
+  "raw_entry": "Package: erlang-p1-sqlite3\nVersion: 1.1.14-1\nInstalled-Size: 127\nMaintainer: Ejabberd Packaging Team <ejabberd@packages.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libsqlite3-0 (>= 3.5.9), erlang-base (>= 1:25.2.2+dfsg), erlang-abi (= 17.0)\nDescription: SQLite3 wrapper for Erlang applications\nMulti-Arch: allowed\nHomepage: https://github.com/processone/erlang-sqlite3\nDescription-md5: 6c51fb472a7c127084f662066b23d8bf\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/erlang-p1-sqlite3/erlang-p1-sqlite3_1.1.14-1_amd64.deb\nSize: 61496\nMD5sum: 0c5afd6410887e9a94fc51644c8cbda1\nSHA256: fc41ce94f05d2aad76bf56df1e3441e57e5f569196590953a5f15de9d7313747"
+}

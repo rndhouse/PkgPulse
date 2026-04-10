@@ -1,0 +1,8 @@
+{
+  "package_id": "smartmontools@7.3-1+b1",
+  "homepage": "https://www.smartmontools.org/",
+  "maintainer": "Dmitry Smirnov <onlyjob@debian.org>",
+  "original_maintainer": null,
+  "sha256": "724cd3dd49dec76f6fb0297252aeb860db54716d131387493180209f54d68d51",
+  "raw_entry": "Package: smartmontools\nSource: smartmontools (7.3-1)\nVersion: 7.3-1+b1\nInstalled-Size: 2199\nMaintainer: Dmitry Smirnov <onlyjob@debian.org>\nArchitecture: amd64\nDepends: debianutils (>= 2.2), lsb-base (>= 3.2-14), libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), libgcc-s1 (>= 3.0), libselinux1 (>= 3.1~), libstdc++6 (>= 11), libsystemd0\nSuggests: gsmartcontrol, smart-notifier, mailx | mailutils, curl | wget | lynx, gpg\nConflicts: smartsuite, ucsc-smartsuite\nDescription: control and monitor storage systems using S.M.A.R.T.\nHomepage: https://www.smartmontools.org/\nDescription-md5: ea81561661ccfc1b07aa52e4cc37874a\nTag: admin::configuring, admin::monitoring, hardware::storage,\n implemented-in::c++, interface::commandline, interface::daemon,\n role::program, use::checking, use::monitor, works-with::mail\nSection: utils\nPriority: optional\nFilename: pool/main/s/smartmontools/smartmontools_7.3-1+b1_amd64.deb\nSize: 592772\nMD5sum: 9d493e4e11c52f5dcdd1524b6ba6ceff\nSHA256: 724cd3dd49dec76f6fb0297252aeb860db54716d131387493180209f54d68d51"
+}

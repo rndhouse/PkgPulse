@@ -1,0 +1,8 @@
+{
+  "package_id": "proxsmtp@1.10-4",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6604c93fb1c47ad78844a1fa555555786dfc4d65541eccea4470a20a0ac3dfcd",
+  "raw_entry": "Package: proxsmtp\nVersion: 1.10-4\nInstalled-Size: 116\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: dpkg (>= 1.10.11), lsb-base, libc6 (>= 2.34), libcap2 (>= 1:2.10)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: postfix | mail-transport-agent\nDescription: multi purpose SMTP Proxy\nDescription-md5: 389351b21c04ea291ba17d1690f4adbd\nTag: protocol::smtp, role::program, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/p/proxsmtp/proxsmtp_1.10-4_amd64.deb\nSize: 48272\nMD5sum: b70a704e79e5bee64cbd687560955822\nSHA256: 6604c93fb1c47ad78844a1fa555555786dfc4d65541eccea4470a20a0ac3dfcd"
+}

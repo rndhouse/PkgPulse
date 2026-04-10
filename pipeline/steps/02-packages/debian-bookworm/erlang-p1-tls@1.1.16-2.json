@@ -1,0 +1,8 @@
+{
+  "package_id": "erlang-p1-tls@1.1.16-2",
+  "homepage": "https://github.com/processone/fast_tls",
+  "maintainer": "Ejabberd Packaging Team <ejabberd@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "64caf7523c06d9947113767b4e1fefe9de793e5086a426f5759b22d3bf0cdb0c",
+  "raw_entry": "Package: erlang-p1-tls\nVersion: 1.1.16-2\nInstalled-Size: 114\nMaintainer: Ejabberd Packaging Team <ejabberd@packages.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libssl3 (>= 3.0.0), erlang-base (>= 1:25.2.2+dfsg), erlang-abi (= 17.0), erlang-crypto (>= 1:25.2.2+dfsg), erlang-public-key (>= 1:25.2.2+dfsg), erlang-p1-utils (>= 1.0.25)\nDescription: native TLS / SSL driver for Erlang / Elixir\nMulti-Arch: allowed\nHomepage: https://github.com/processone/fast_tls\nDescription-md5: 0164ba8863deb83be3bb1a86c3742f94\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/erlang-p1-tls/erlang-p1-tls_1.1.16-2_amd64.deb\nSize: 47564\nMD5sum: d0fa6f9728396c1d842b3ccaed4b1cef\nSHA256: 64caf7523c06d9947113767b4e1fefe9de793e5086a426f5759b22d3bf0cdb0c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "xzip@1:1.8.2-4+b1",
+  "homepage": "http://www.eblong.com/zarf/xzip.html",
+  "maintainer": "Daniel Schepler <schepler@debian.org>",
+  "original_maintainer": null,
+  "sha256": "99d684aa2cbaf76a2c5d7e288de9e33c5bf688ae29f9c4448c2ed1258edb7213",
+  "raw_entry": "Package: xzip\nSource: xzip (1:1.8.2-4)\nVersion: 1:1.8.2-4+b1\nInstalled-Size: 128\nMaintainer: Daniel Schepler <schepler@debian.org>\nArchitecture: amd64\nReplaces: zcode-support\nProvides: zcode-interpreter\nDepends: libc6 (>= 2.15), libx11-6\nSuggests: zcode-game\nConflicts: gsn-curses (= 16-1), gsn-jigsaw (= 3-1), gumshoe (= 1-1), so-far (= 6-1), weather (= 6-1), zcode-support\nDescription: Interpreter of Infocom-format story-files\nHomepage: http://www.eblong.com/zarf/xzip.html\nDescription-md5: 847596b3d3ffd0a0a895746d516d2e1d\nTag: devel::interpreter, game::adventure, interface::graphical,\n interface::x11, role::program, scope::utility, use::gameplaying,\n x11::application\nSection: games\nPriority: optional\nFilename: pool/main/x/xzip/xzip_1.8.2-4+b1_amd64.deb\nSize: 53942\nMD5sum: acc43e2cd345df00f735f1d218f0ec13\nSHA256: 99d684aa2cbaf76a2c5d7e288de9e33c5bf688ae29f9c4448c2ed1258edb7213"
+}

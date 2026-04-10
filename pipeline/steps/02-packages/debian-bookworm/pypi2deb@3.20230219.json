@@ -1,0 +1,8 @@
+{
+  "package_id": "pypi2deb@3.20230219",
+  "homepage": "https://salsa.debian.org/python-team/tools/pypi2deb",
+  "maintainer": "Piotr Ożarowski <piotr@debian.org>",
+  "original_maintainer": null,
+  "sha256": "6de5fe8e8016beb06e69fb820d1054f82016328245baa8d50854c6a87a379b02",
+  "raw_entry": "Package: pypi2deb\nVersion: 3.20230219\nInstalled-Size: 119\nMaintainer: Piotr Ożarowski <piotr@debian.org>\nArchitecture: all\nDepends: build-essential, devscripts, dh-python, python3-aiohttp (>= 0.17), python3-debian (>= 0.1.45), python3-github, python3-jinja2, python3-redis, python3:any\nRecommends: python3-msgpack\nSuggests: cython, cython3, pypy, python-all-dev, python-nose, python-pytest, python-setuptools, python3-all-dev, python3-nose, python3-pytest, python3-setuptools, python3-sphinx\nDescription: PyPI to Debian converter\nHomepage: https://salsa.debian.org/python-team/tools/pypi2deb\nDescription-md5: fc56ff349e35fceb46f4507008bda163\nSection: python\nPriority: optional\nFilename: pool/main/p/pypi2deb/pypi2deb_3.20230219_all.deb\nSize: 19992\nMD5sum: 14f55b657c4d99625f60c8f3c04c8f74\nSHA256: 6de5fe8e8016beb06e69fb820d1054f82016328245baa8d50854c6a87a379b02"
+}

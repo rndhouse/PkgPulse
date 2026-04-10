@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-mlx4-23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/guides/nics/mlx4.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c926524f97bf569f1c675fe6eb45d621b699b7aa42a38b432b58646fb73c1c39",
+  "raw_entry": "Package: librte-net-mlx4-23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 153\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: ibverbs-providers (>= 23~), libbsd0 (>= 0.0), libc6 (>= 2.34), libfdt1 (>= 1.6.1), libibverbs1 (>= 28), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-bus-vdev23 (>= 22.11~rc2), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-pci23 (>= 22.11~rc2), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08), rdma-core\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-mlx4 runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/guides/nics/mlx4.html\nDescription-md5: 9baee737b4839b80aad9bee0f62aa133\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-mlx4-23_22.11.11-0+deb12u1_amd64.deb\nSize: 57020\nMD5sum: 0a1d20271e11da90b47e0146ea937b18\nSHA256: c926524f97bf569f1c675fe6eb45d621b699b7aa42a38b432b58646fb73c1c39"
+}

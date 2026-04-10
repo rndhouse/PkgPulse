@@ -1,0 +1,8 @@
+{
+  "package_id": "dpkg-www@2.64",
+  "homepage": null,
+  "maintainer": "Dpkg Developers <debian-dpkg@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "37d6094b6423b9f03b7b2a49a0bf6464e33888761abecb7cef5f64f872674eeb",
+  "raw_entry": "Package: dpkg-www\nVersion: 2.64\nInstalled-Size: 110\nMaintainer: Dpkg Developers <debian-dpkg@lists.debian.org>\nArchitecture: all\nDepends: dpkg (>= 1.19.3), apt, perl, libcgi-pm-perl\nRecommends: apache2 (>= 2.4.6-4~) | httpd, dwww, info2www\nSuggests: dlocate, grep-dctrl, sensible-utils, man2html, tasksel, www-browser\nDescription: Debian package management web interface\nMulti-Arch: foreign\nDescription-md5: 421691801418401754f1cd59b864533a\nTag: admin::package-management, implemented-in::shell, interface::web,\n network::server, protocol::http, role::program, suite::debian,\n use::browsing, use::searching, web::cgi, works-with::software:package\nSection: doc\nPriority: optional\nFilename: pool/main/d/dpkg-www/dpkg-www_2.64_all.deb\nSize: 36180\nMD5sum: b331743f2a486b72d3b6672c53722dfd\nSHA256: 37d6094b6423b9f03b7b2a49a0bf6464e33888761abecb7cef5f64f872674eeb"
+}

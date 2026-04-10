@@ -1,0 +1,8 @@
+{
+  "package_id": "xserver-xorg-input-libinput@1.2.1-1",
+  "homepage": "https://www.x.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "sha256": "7528e111ff99c88f01bfdd7ad2e30e8b6d1f9c57e403f811095fed6f16855b33",
+  "raw_entry": "Package: xserver-xorg-input-libinput\nArchitecture: amd64\nVersion: 1.2.1-1\nPriority: optional\nSection: x11\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 115\nProvides: xorg-driver-input\nDepends: libc6 (>= 2.7), libinput10 (>= 1.19.1), xorg-input-abi-24, xserver-xorg-core (>= 2:1.18.99.901)\nFilename: pool/main/x/xserver-xorg-input-libinput/xserver-xorg-input-libinput_1.2.1-1_amd64.deb\nSize: 38676\nMD5sum: a1a8f561de7484ec175dfae195c16aec\nSHA1: cc5d12c31ff2fbaed464440ddc387b269606cdac\nSHA256: 7528e111ff99c88f01bfdd7ad2e30e8b6d1f9c57e403f811095fed6f16855b33\nSHA512: 954ffb1aa906c2c90a9aac777e27bee2c1cfb2284a59f247ac824e055a57986484983e0f35a0ecd56805a72b4bb02f09ca0bff927e934a34518c96d704e7c6e6\nHomepage: https://www.x.org\nDescription: X.Org X server -- libinput input driver\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-desktop-raspi, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: f8bfd1aa5c6b0f14ea81809036429317"
+}

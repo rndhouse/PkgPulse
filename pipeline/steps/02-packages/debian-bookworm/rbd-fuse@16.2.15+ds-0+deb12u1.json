@@ -1,0 +1,8 @@
+{
+  "package_id": "rbd-fuse@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "74d52837d7103ef019265a843fee2a922dc09371fbc23f92063790cb4a8eb3e9",
+  "raw_entry": "Package: rbd-fuse\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 311\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libfuse2 (>= 2.6), libgcc-s1 (>= 3.0), librados2 (>= 16.2.15+ds), librbd1 (>= 14.2.0), libstdc++6 (>= 11)\nRecommends: fuse\nDescription: FUSE-based rbd client for the Ceph distributed file system\nHomepage: http://ceph.com/\nDescription-md5: 15cf24eaec74387c1ae6ddef87cdb866\nSection: admin\nPriority: optional\nFilename: pool/main/c/ceph/rbd-fuse_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 101076\nMD5sum: 3ac7398ff02653499f694a6a149bf7de\nSHA256: 74d52837d7103ef019265a843fee2a922dc09371fbc23f92063790cb4a8eb3e9"
+}

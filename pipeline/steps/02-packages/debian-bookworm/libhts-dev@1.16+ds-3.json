@@ -1,0 +1,8 @@
+{
+  "package_id": "libhts-dev@1.16+ds-3",
+  "homepage": "https://github.com/samtools/htslib",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "044d6f62ee5eeb4183bf00163ba3006a4a19a8029975584537a7d2ecac237206",
+  "raw_entry": "Package: libhts-dev\nSource: htslib\nVersion: 1.16+ds-3\nInstalled-Size: 6548\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libhts3 (= 1.16+ds-3), libcurl4-gnutls-dev, libdeflate-dev, liblzma-dev, zlib1g-dev\nDescription: development files for the HTSlib\nMulti-Arch: same\nHomepage: https://github.com/samtools/htslib\nDescription-md5: 08dc5334cfd009072c9aa396c09f63e3\nTag: devel::lang:c, devel::library, implemented-in::c, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/h/htslib/libhts-dev_1.16+ds-3_amd64.deb\nSize: 1600988\nMD5sum: 805ef623c5c30b1127ccae6670c7299c\nSHA256: 044d6f62ee5eeb4183bf00163ba3006a4a19a8029975584537a7d2ecac237206"
+}

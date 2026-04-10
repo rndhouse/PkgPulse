@@ -1,0 +1,8 @@
+{
+  "package_id": "uif@1.99.0-4.1+deb12u1",
+  "homepage": "https://github.com/cajus/uif",
+  "maintainer": "Mike Gabriel <sunweaver@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4e70ef82d8d3c8ef3cbb019df0b1108ee7147f1f168ac27a58ff27da6f8307f1",
+  "raw_entry": "Package: uif\nVersion: 1.99.0-4.1+deb12u1\nInstalled-Size: 205\nMaintainer: Mike Gabriel <sunweaver@debian.org>\nArchitecture: all\nDepends: perl:any, debconf (>= 0.5) | debconf-2.0, libdata-validate-ip-perl, libfile-which-perl, libnetaddr-ip-perl (>= 3.0), libsocket-perl, iptables, bsdutils (>= 2.11u), lsb-base, mailutils | mailx\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: libnet-ldap-perl\nSuggests: fwlogwatch\nConflicts: fiaif, firewall-easy, knetfilter, shorewall\nDescription: Advanced iptables-firewall script\nHomepage: https://github.com/cajus/uif\nDescription-md5: ef0e7a2e4f0b7809c0ae3a8e35b0d9c3\nTag: admin::configuring, implemented-in::perl, network::firewall,\n role::program, security::firewall, use::configuring\nSection: net\nPriority: optional\nFilename: pool/main/u/uif/uif_1.99.0-4.1+deb12u1_all.deb\nSize: 52804\nMD5sum: 9aa5b1d1f94b3ae6a8e1fbbc4447c35e\nSHA256: 4e70ef82d8d3c8ef3cbb019df0b1108ee7147f1f168ac27a58ff27da6f8307f1"
+}

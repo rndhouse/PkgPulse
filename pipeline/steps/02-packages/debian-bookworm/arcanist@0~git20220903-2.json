@@ -1,0 +1,8 @@
+{
+  "package_id": "arcanist@0~git20220903-2",
+  "homepage": "http://phabricator.org/",
+  "maintainer": "Sylvestre Ledru <sylvestre@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3dded08546c874d07292ae7afd18e3209c584e7fd2f7fd6f46b6caf05ed964e7",
+  "raw_entry": "Package: arcanist\nSource: phabricator\nVersion: 0~git20220903-2\nInstalled-Size: 9432\nMaintainer: Sylvestre Ledru <sylvestre@debian.org>\nArchitecture: all\nDepends: libphutil (= 0~git20220903-2), php-cli, php-curl, debconf (>= 0.5) | debconf-2.0, php-xml\nSuggests: python\nConflicts: arc\nDescription: Command line interface for Phabricator (review platform)\nHomepage: http://phabricator.org/\nDescription-md5: 9ea91c64cccc7e76aadf0b86ce0ee93d\nSection: web\nPriority: optional\nFilename: pool/main/p/phabricator/arcanist_0~git20220903-2_all.deb\nSize: 1236736\nMD5sum: ae1d6e11ea0881eca79560affd774f7b\nSHA256: 3dded08546c874d07292ae7afd18e3209c584e7fd2f7fd6f46b6caf05ed964e7"
+}

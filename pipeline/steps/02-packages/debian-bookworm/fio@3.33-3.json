@@ -1,0 +1,8 @@
+{
+  "package_id": "fio@3.33-3",
+  "homepage": "https://github.com/axboe/fio",
+  "maintainer": "Martin Steigerwald <martin.steigerwald@proact.de>",
+  "original_maintainer": null,
+  "sha256": "dc79dae895125512620fcd16465f1a19edec8f2d73736fe76a9fbf8195cfb745",
+  "raw_entry": "Package: fio\nVersion: 3.33-3\nInstalled-Size: 2129\nMaintainer: Martin Steigerwald <martin.steigerwald@proact.de>\nArchitecture: amd64\nDepends: libaio1 (>= 0.3.93), libc6 (>= 2.34), libgfapi0 (>= 10.3), libibverbs1 (>= 1.1.6), libnbd0 (>= 1.0.0), libnuma1 (>= 2.0.11), libpmem1 (>= 1.5), libpmemblk1 (>= 1.4), librados2 (>= 16.2.10+ds), librbd1 (>= 10.1.0), librdmacm1 (>= 1.0.15), zlib1g (>= 1:1.2.0), init-system-helpers (>= 1.51), python3\nSuggests: fio-examples, gnuplot, gfio\nDescription: flexible I/O tester\nHomepage: https://github.com/axboe/fio\nDescription-md5: 22eed234cde2fab8cfa6a92ce3988dc2\nTag: admin::benchmarking, admin::filesystem, hardware::storage,\n implemented-in::c, interface::commandline, role::program,\n scope::utility, use::analysing, use::checking, use::measuring,\n use::simulating\nSection: utils\nPriority: optional\nFilename: pool/main/f/fio/fio_3.33-3_amd64.deb\nSize: 537684\nMD5sum: 8c5549eb0d7e814e49740fb51f026d69\nSHA256: dc79dae895125512620fcd16465f1a19edec8f2d73736fe76a9fbf8195cfb745"
+}

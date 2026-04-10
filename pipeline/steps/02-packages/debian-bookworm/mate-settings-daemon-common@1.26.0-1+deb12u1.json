@@ -1,0 +1,8 @@
+{
+  "package_id": "mate-settings-daemon-common@1.26.0-1+deb12u1",
+  "homepage": "http://www.mate-desktop.org/",
+  "maintainer": "Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bd04ae288eb0b783694b8aee36b11e7995ecdbf6aa83349de0f904904e94c1e3",
+  "raw_entry": "Package: mate-settings-daemon-common\nSource: mate-settings-daemon\nVersion: 1.26.0-1+deb12u1\nInstalled-Size: 2783\nMaintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>\nArchitecture: all\nReplaces: mate-desktop-common (<< 1.24.0-1~), mate-settings-daemon-gstreamer (<< 1.9.0), mate-settings-daemon-pulse (<< 1.9.0)\nDepends: dconf-gsettings-backend | gsettings-backend\nBreaks: mate-desktop-common (<< 1.24.0-1~), mate-settings-daemon-gstreamer (<< 1.9.0), mate-settings-daemon-pulse (<< 1.9.0)\nDescription: daemon handling the MATE session settings (common files)\nHomepage: http://www.mate-desktop.org/\nDescription-md5: 45308d8cd59887f565e9e87163d3bc72\nSection: x11\nPriority: optional\nFilename: pool/main/m/mate-settings-daemon/mate-settings-daemon-common_1.26.0-1+deb12u1_all.deb\nSize: 395428\nMD5sum: 9b6ce04608e266f4139db8a5700ec963\nSHA256: bd04ae288eb0b783694b8aee36b11e7995ecdbf6aa83349de0f904904e94c1e3"
+}

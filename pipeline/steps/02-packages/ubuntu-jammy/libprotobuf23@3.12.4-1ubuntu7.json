@@ -1,0 +1,8 @@
+{
+  "package_id": "libprotobuf23@3.12.4-1ubuntu7",
+  "homepage": "https://github.com/google/protobuf/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "sha256": "8c9942e9130ab7c343438b1b81603bdd86509d7e2a9cc877ae35a998dbf5e0a8",
+  "raw_entry": "Package: libprotobuf23\nArchitecture: amd64\nVersion: 3.12.4-1ubuntu7\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: protobuf\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2846\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)\nBreaks: cura-engine (<< 1:3.3.0-2.1+b1), libarcus3 (<< 3.3.0-2)\nFilename: pool/main/p/protobuf/libprotobuf23_3.12.4-1ubuntu7_amd64.deb\nSize: 876338\nMD5sum: 9f280c555c0e70cc9fed20b2c240ce09\nSHA1: 9574b6fb2b6f43444ef21c7a7f7410994e9d41c1\nSHA256: 8c9942e9130ab7c343438b1b81603bdd86509d7e2a9cc877ae35a998dbf5e0a8\nSHA512: 0ec428728925db4273b446405640450695cd62426508205967b1fa970d1f2d9200646939a69d0429bd0d19c0c5f0e30092eef37476d5f63622363e70922bf1b5\nHomepage: https://github.com/google/protobuf/\nDescription: protocol buffers C++ library\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntustudio-video, ubuntustudio-photography, ubuntustudio-graphics, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: c69f5af146ab9bc64e44b912e5af457e"
+}

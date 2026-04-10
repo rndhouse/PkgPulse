@@ -1,0 +1,8 @@
+{
+  "package_id": "libdnf-dev@0.69.0-2",
+  "homepage": "https://github.com/rpm-software-management/libdnf",
+  "maintainer": "Frédéric Pierret <frederic.pierret@qubes-os.org>",
+  "original_maintainer": null,
+  "sha256": "f8773ed5c9653fd344bf65f1b2e310833b026333958edd3757a3c55f1ec13bc4",
+  "raw_entry": "Package: libdnf-dev\nSource: libdnf\nVersion: 0.69.0-2\nInstalled-Size: 259\nMaintainer: Frédéric Pierret <frederic.pierret@qubes-os.org>\nArchitecture: amd64\nDepends: libdnf2 (= 0.69.0-2), libsolv-dev (>= 0.7.14-1.1~), libsolvext-dev (>= 0.7.14-1.1~)\nBreaks: gir1.2-libdnf-1.0 (<< 0.69.0-2)\nDescription: libdnf - development files\nMulti-Arch: same\nHomepage: https://github.com/rpm-software-management/libdnf\nDescription-md5: 11ac53425576efcb85ea20d0a392449c\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libd/libdnf/libdnf-dev_0.69.0-2_amd64.deb\nSize: 30568\nMD5sum: 064610bb00cc6fbcb65bb7f30920a746\nSHA256: f8773ed5c9653fd344bf65f1b2e310833b026333958edd3757a3c55f1ec13bc4"
+}

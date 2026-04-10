@@ -1,0 +1,8 @@
+{
+  "package_id": "bacula-fd@9.6.7-7",
+  "homepage": "https://www.bacula.org/",
+  "maintainer": "Debian Bacula Team <pkg-bacula-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "370151257c99ed821ba49591b089a9c7acac353962f2735e0f7a77cad01beff9",
+  "raw_entry": "Package: bacula-fd\nSource: bacula\nVersion: 9.6.7-7\nInstalled-Size: 383\nMaintainer: Debian Bacula Team <pkg-bacula-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: bacula-common (<< 9.6.4-1)\nDepends: bacula-common (= 9.6.7-7), sysvinit-utils (>= 3.05-1), ucf, libacl1 (>= 2.2.23), libc6 (>= 2.34), liblzo2-2 (>= 2.02), libstdc++6 (>= 5), zlib1g (>= 1:1.1.4)\nPre-Depends: init-system-helpers (>= 1.54~)\nBreaks: bacula-common (<< 9.6.4-1)\nDescription: network backup service - file daemon\nHomepage: https://www.bacula.org/\nDescription-md5: 3f35bd3a108c70141218cdf190a0ec97\nTag: admin::backup, interface::daemon, network::client, network::service,\n role::program, use::storing, works-with::file\nSection: admin\nPriority: optional\nFilename: pool/main/b/bacula/bacula-fd_9.6.7-7_amd64.deb\nSize: 119224\nMD5sum: e3ee5603d35c54e3fc1bac0e3977ba98\nSHA256: 370151257c99ed821ba49591b089a9c7acac353962f2735e0f7a77cad01beff9"
+}

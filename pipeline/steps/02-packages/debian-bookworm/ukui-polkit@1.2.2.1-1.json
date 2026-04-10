@@ -1,0 +1,8 @@
+{
+  "package_id": "ukui-polkit@1.2.2.1-1",
+  "homepage": "https://github.com/ukui/ukui-biometric-auth",
+  "maintainer": "Kylin Team <team+kylin@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1ec9a24a6638ec1a5bd0d44267c2a601cebf2d1d752be0f03d5c4a38e43a0f49",
+  "raw_entry": "Package: ukui-polkit\nSource: ukui-biometric-auth\nVersion: 1.2.2.1-1\nInstalled-Size: 297\nMaintainer: Kylin Team <team+kylin@tracker.debian.org>\nArchitecture: amd64\nProvides: polkit-1-auth-agent\nDepends: policykit-1, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.26.0), libopencv-core406 (>= 4.6.0+dfsg), libopencv-imgcodecs406 (>= 4.6.0+dfsg), libpolkit-qt5-1-1 (>= 0.112.0), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.14.1), libqt5gui5 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5widgets5 (>= 5.0.2), libstdc++6 (>= 5.2)\nSuggests: biometric-auth\nDescription: UKUI authentication agent for PolicyKit-1\nHomepage: https://github.com/ukui/ukui-biometric-auth\nDescription-md5: a780ff72e2a847907f298c2c42b7d0b8\nTag: uitoolkit::qt\nSection: admin\nPriority: optional\nFilename: pool/main/u/ukui-biometric-auth/ukui-polkit_1.2.2.1-1_amd64.deb\nSize: 84872\nMD5sum: 0c545e0e722c7de1a3b30bcaf9703738\nSHA256: 1ec9a24a6638ec1a5bd0d44267c2a601cebf2d1d752be0f03d5c4a38e43a0f49"
+}

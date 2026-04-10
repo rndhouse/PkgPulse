@@ -1,0 +1,8 @@
+{
+  "package_id": "backintime-qt@1.3.3-4",
+  "homepage": "https://github.com/bit-team/backintime",
+  "maintainer": "Jonathan Wiltshire <jmw@debian.org>",
+  "original_maintainer": null,
+  "sha256": "cbe0dde4f8dd54d1ab811685facbb8d348264122b947386787c8b7d612f9c3fe",
+  "raw_entry": "Package: backintime-qt\nSource: backintime\nVersion: 1.3.3-4\nInstalled-Size: 406\nMaintainer: Jonathan Wiltshire <jmw@debian.org>\nArchitecture: all\nReplaces: backintime-kde4, backintime-qt4 (<< 1.2.1-0.1~)\nDepends: backintime-common (= 1.3.3-4), libnotify-bin, pkexec, polkitd, python3-dbus.mainloop.pyqt5, python3-pyqt5, x11-utils, python3:any\nRecommends: python3-secretstorage\nSuggests: meld | kompare\nConflicts: backintime-kde4\nBreaks: backintime-qt4 (<< 1.2.1-0.1~)\nDescription: simple backup/snapshot system (graphical interface)\nHomepage: https://github.com/bit-team/backintime\nDescription-md5: 2587da36d484aa3c1b54d050acb99a6b\nSection: utils\nPriority: optional\nFilename: pool/main/b/backintime/backintime-qt_1.3.3-4_all.deb\nSize: 73780\nMD5sum: 36058192b6e659dc2642372293d6d0d0\nSHA256: cbe0dde4f8dd54d1ab811685facbb8d348264122b947386787c8b7d612f9c3fe"
+}

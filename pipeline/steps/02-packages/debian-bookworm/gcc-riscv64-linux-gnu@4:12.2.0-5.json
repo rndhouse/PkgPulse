@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-riscv64-linux-gnu@4:12.2.0-5",
+  "homepage": null,
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b648d78c8e0bc0b36b14ae191fa1054f2ca658d1131ad30eeff14abbef482c7e",
+  "raw_entry": "Package: gcc-riscv64-linux-gnu\nSource: gcc-defaults-ports (1.204)\nVersion: 4:12.2.0-5\nInstalled-Size: 25\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: cpp-riscv64-linux-gnu (= 4:12.2.0-5), gcc-12-riscv64-linux-gnu (>= 12.2.0-1~)\nRecommends: libc6-dev-riscv64-cross | libc-dev-riscv64-cross\nSuggests: make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb-riscv64-linux-gnu, gcc-doc\nDescription: GNU C compiler for the riscv64 architecture\nMulti-Arch: foreign\nDescription-md5: 076e3ddf958518fce5f91a3ca856f2b9\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-defaults-ports/gcc-riscv64-linux-gnu_12.2.0-5_amd64.deb\nSize: 1472\nMD5sum: 52f9bfc93ae4250709781f043d71c14b\nSHA256: b648d78c8e0bc0b36b14ae191fa1054f2ca658d1131ad30eeff14abbef482c7e"
+}

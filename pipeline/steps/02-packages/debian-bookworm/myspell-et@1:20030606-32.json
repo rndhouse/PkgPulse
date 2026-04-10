@@ -1,0 +1,8 @@
+{
+  "package_id": "myspell-et@1:20030606-32",
+  "homepage": "http://www.meso.ee/~jjpp/speller/",
+  "maintainer": "Agustin Martin Domingo <agmartin@debian.org>",
+  "original_maintainer": null,
+  "sha256": "06a2339aa99026ff95871f81878cf1bf67de5babd3a38d4c920fda3ac2f0dce1",
+  "raw_entry": "Package: myspell-et\nSource: ispell-et\nVersion: 1:20030606-32\nInstalled-Size: 4563\nMaintainer: Agustin Martin Domingo <agmartin@debian.org>\nArchitecture: all\nProvides: hunspell-dictionary, hunspell-dictionary-et, hunspell-et, hyphen-et, hyphen-hyphenation-patterns, hyphen-hyphenation-patterns-et, myspell-dictionary, myspell-dictionary-et\nDepends: dictionaries-common (>= 1.0)\nConflicts: hunspell-et, hyphen-et\nBreaks: openoffice.org (<= 1.0.3-2)\nDescription: Estonian dictionary for MySpell\nHomepage: http://www.meso.ee/~jjpp/speller/\nDescription-md5: 73bc3a5d26efc85296706cbd418a6d49\nTag: culture::estonian, made-of::dictionary, role::app-data, use::checking\nSection: text\nPriority: optional\nFilename: pool/main/i/ispell-et/myspell-et_20030606-32_all.deb\nSize: 640336\nMD5sum: a4f19596c0383ae4bd26611bb3649760\nSHA256: 06a2339aa99026ff95871f81878cf1bf67de5babd3a38d4c920fda3ac2f0dce1"
+}

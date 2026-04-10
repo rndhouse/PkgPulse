@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-curl+force-system-lib-on-osx-dev@0.4.44-1",
+  "homepage": "https://github.com/alexcrichton/curl-rust",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "f10a4aeaeb1a4cbbe542eddc7250c3943a46a7525800e6217c5a43927d1b6e67",
+  "raw_entry": "Package: librust-curl+force-system-lib-on-osx-dev\nSource: rust-curl\nVersion: 0.4.44-1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-curl-0+force-system-lib-on-osx-dev (= 0.4.44-1), librust-curl-0.4+force-system-lib-on-osx-dev (= 0.4.44-1), librust-curl-0.4.44+force-system-lib-on-osx-dev (= 0.4.44-1)\nDepends: librust-curl-dev (= 0.4.44-1), librust-curl-sys-0.4+force-system-lib-on-osx-dev (>= 0.4.56-~~)\nDescription: Rust bindings to libcurl for making HTTP requests - feature \"force-system-lib-on-osx\"\nMulti-Arch: same\nHomepage: https://github.com/alexcrichton/curl-rust\nDescription-md5: c9c14ecb03fe5f4cf59f2a1883a0dfa1\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-curl/librust-curl+force-system-lib-on-osx-dev_0.4.44-1_amd64.deb\nSize: 1248\nMD5sum: 0a1fc6dd3197fb084f1655e1fc804c0d\nSHA256: f10a4aeaeb1a4cbbe542eddc7250c3943a46a7525800e6217c5a43927d1b6e67"
+}

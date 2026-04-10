@@ -1,0 +1,8 @@
+{
+  "package_id": "psad@2.4.6-3",
+  "homepage": "https://www.cipherdyne.org/psad/",
+  "maintainer": "Thiago Andrade Marques <andrade@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f0566910a7805e1e7d53f755f521d75a0ae6ab25066eba9200b7ce7ce9324f25",
+  "raw_entry": "Package: psad\nVersion: 2.4.6-3\nInstalled-Size: 732\nMaintainer: Thiago Andrade Marques <andrade@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), perl:any, libunix-syslog-perl, iptables, rsyslog | system-log-daemon, libnet-ip-perl, libdate-calc-perl, libcarp-clan-perl, whois, psmisc, libiptables-parse-perl, libiptables-chainmgr-perl, default-mta | mail-transport-agent, bsd-mailx | mailx | mailutils, lsb-base, net-tools, iproute2\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: fwsnort\nDescription: Port Scan Attack Detector\nHomepage: https://www.cipherdyne.org/psad/\nDescription-md5: e3992a132756dd53e418757efcf09239\nTag: admin::monitoring, implemented-in::perl, interface::daemon,\n network::firewall, network::server, role::program, security::firewall,\n security::ids, use::checking\nSection: admin\nPriority: optional\nFilename: pool/main/p/psad/psad_2.4.6-3_amd64.deb\nSize: 171676\nMD5sum: bd872bc420dabdff0511139214172cf9\nSHA256: f0566910a7805e1e7d53f755f521d75a0ae6ab25066eba9200b7ce7ce9324f25"
+}

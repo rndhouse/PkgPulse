@@ -1,0 +1,8 @@
+{
+  "package_id": "flang-19@1:19.1.7-3~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "01e053b21c56a0482e54257f26c9ce198cd7a11b68226d26b9dcd33e64bcbc4f",
+  "raw_entry": "Package: flang-19\nSource: llvm-toolchain-19\nVersion: 1:19.1.7-3~deb12u1\nInstalled-Size: 136707\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: fortran-compiler, gfortran-mod-15\nDepends: libc6 (>= 2.34), libclang-cpp19 (>= 1:19.1.7), libgcc-s1 (>= 3.0), libllvm19, libstdc++6 (>= 11), libstdc++-12-dev, libgcc-12-dev, libflang-19-dev (= 1:19.1.7-3~deb12u1)\nDescription: Fortran compiler\nHomepage: https://www.llvm.org/\nDescription-md5: bd017b88c85853e1292c78015b1d62a8\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-19/flang-19_19.1.7-3~deb12u1_amd64.deb\nSize: 24226728\nMD5sum: 0389145b7263208fc3afd1d43f7641c2\nSHA256: 01e053b21c56a0482e54257f26c9ce198cd7a11b68226d26b9dcd33e64bcbc4f"
+}

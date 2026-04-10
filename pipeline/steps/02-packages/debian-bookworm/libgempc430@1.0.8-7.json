@@ -1,0 +1,8 @@
+{
+  "package_id": "libgempc430@1.0.8-7",
+  "homepage": "http://ludovic.rousseau.free.fr/softwares/ifd-GemPC/",
+  "maintainer": "Ludovic Rousseau <rousseau@debian.org>",
+  "original_maintainer": null,
+  "sha256": "457bbe227c340264840cd80a3d80f5e9ba1506f9abd2a404b5cbb3e52ac7448e",
+  "raw_entry": "Package: libgempc430\nSource: ifd-gempc\nVersion: 1.0.8-7\nInstalled-Size: 70\nMaintainer: Ludovic Rousseau <rousseau@debian.org>\nArchitecture: amd64\nProvides: pcsc-ifd-handler\nDepends: libc6 (>= 2.14), libusb-0.1-4 (>= 2:0.1.12), pcscd\nDescription: PC/SC driver for the GemPC 430, 432, 435 smart card readers\nHomepage: http://ludovic.rousseau.free.fr/softwares/ifd-GemPC/\nDescription-md5: 1e6c2d75e9c5e83cecf54370830626e3\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/i/ifd-gempc/libgempc430_1.0.8-7_amd64.deb\nSize: 33468\nMD5sum: 94f932019bd082ee85fb16f9a8ff9679\nSHA256: 457bbe227c340264840cd80a3d80f5e9ba1506f9abd2a404b5cbb3e52ac7448e"
+}

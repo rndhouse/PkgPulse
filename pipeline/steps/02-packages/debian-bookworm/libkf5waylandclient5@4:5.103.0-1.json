@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5waylandclient5@4:5.103.0-1",
+  "homepage": "https://invent.kde.org/frameworks/kwayland",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "269c53aaa59e99aef65de6deba450c6d6c0145a203712a3129acdf63c6343e9e",
+  "raw_entry": "Package: libkf5waylandclient5\nSource: kwayland\nVersion: 4:5.103.0-1\nInstalled-Size: 1154\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: kwayland-data (= 4:5.103.0-1), libc6 (>= 2.27), libqt5core5a (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~), libqt5waylandclient5 (>= 5.15.2~), libstdc++6 (>= 5), libwayland-client0 (>= 1.20.0), qtbase-abi-5-15-8, qtwayland-client-abi-5-15-8\nBreaks: libkf5plasmaquick5 (<< 5.54)\nDescription: Qt library wrapper for Wayland libraries\nMulti-Arch: same\nHomepage: https://invent.kde.org/frameworks/kwayland\nDescription-md5: bee918373877d21733cbf5894eb67d58\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/kwayland/libkf5waylandclient5_5.103.0-1_amd64.deb\nSize: 201640\nMD5sum: d3765ae96000a2620ed343f9a9cd64b5\nSHA256: 269c53aaa59e99aef65de6deba450c6d6c0145a203712a3129acdf63c6343e9e"
+}

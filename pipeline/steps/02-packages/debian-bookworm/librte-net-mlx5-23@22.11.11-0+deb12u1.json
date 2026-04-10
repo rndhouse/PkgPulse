@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-mlx5-23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/guides/nics/mlx5.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f61ee6d143c4c938d5eda9deb224bc2171ca1ad01cd8101c11c1fbada9a83d52",
+  "raw_entry": "Package: librte-net-mlx5-23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 2502\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: ibverbs-providers (>= 23~), libbsd0 (>= 0.0), libc6 (>= 2.34), libfdt1 (>= 1.6.1), libibverbs1 (>= 23~), libnuma1 (>= 2.0.11), librte-bus-auxiliary23 (>= 22.11.11), librte-bus-pci23 (>= 20.11), librte-bus-vdev23 (>= 22.11~rc2), librte-common-mlx5-23 (>= 22.11.11), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-hash23 (>= 18.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 22.11), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11), librte-pci23 (>= 22.11), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11), librte-telemetry23 (>= 21.08), rdma-core\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-mlx5 runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/guides/nics/mlx5.html\nDescription-md5: b0f30a3aef89c3a8545ec69e7469ad93\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-mlx5-23_22.11.11-0+deb12u1_amd64.deb\nSize: 664964\nMD5sum: 4da879161bd37b07fec55d74772f9e8b\nSHA256: f61ee6d143c4c938d5eda9deb224bc2171ca1ad01cd8101c11c1fbada9a83d52"
+}

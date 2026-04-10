@@ -1,0 +1,8 @@
+{
+  "package_id": "libodbccr2@2.3.9-5",
+  "homepage": "http://www.unixodbc.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Hugh McMaster <hugh.mcmaster@outlook.com>",
+  "sha256": "f3070a773579238124521c763905773d2a90c0ff3d116b0e8176303c9301d541",
+  "raw_entry": "Package: libodbccr2\nArchitecture: amd64\nVersion: 2.3.9-5\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: unixodbc\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Hugh McMaster <hugh.mcmaster@outlook.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 77\nDepends: libodbc2 (= 2.3.9-5), libc6 (>= 2.14)\nBreaks: libodbc1 (<< 2.3.9-1~)\nReplaces: libodbc1 (<< 2.3.9-1~)\nFilename: pool/main/u/unixodbc/libodbccr2_2.3.9-5_amd64.deb\nSize: 16874\nMD5sum: aec1f08320ef6365fcfe799e45ce6c51\nSHA1: daf1fc299823da57a37ca3d8147f67101f4034dd\nSHA256: f3070a773579238124521c763905773d2a90c0ff3d116b0e8176303c9301d541\nSHA512: 0238e0435a6cb46a3285483e907aeef0a2b20ae99476c2dababb6f58f5e97a75328b73b0b04c495f229ccd24e6ec689d7041cf90773fcf64f0e393a5310697d6\nHomepage: http://www.unixodbc.org/\nDescription: ODBC Cursor library for Unix\nDescription-md5: 56ea10ffc063d60ebf25cfca319c565f"
+}

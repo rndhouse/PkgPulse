@@ -1,0 +1,8 @@
+{
+  "package_id": "iiod@0.24-4",
+  "homepage": "https://github.com/analogdevicesinc/libiio",
+  "maintainer": "A. Maitland Bottoms <bottoms@debian.org>",
+  "original_maintainer": null,
+  "sha256": "fdbd7081cf8f91e906cc2d05128a3fa0bc0a458ab9e6d91dcd233f65965497ce",
+  "raw_entry": "Package: iiod\nSource: libiio\nVersion: 0.24-4\nInstalled-Size: 106\nMaintainer: A. Maitland Bottoms <bottoms@debian.org>\nArchitecture: amd64\nDepends: libiio0 (>= 0.24-4), libaio1 (>= 0.3.93), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.34)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: avahi-daemon\nDescription: Daemon to share IIO devices on the network\nHomepage: https://github.com/analogdevicesinc/libiio\nDescription-md5: 381c5ac0a614548f6c763749394d601d\nTag: role::shared-lib\nSection: net\nPriority: optional\nFilename: pool/main/libi/libiio/iiod_0.24-4_amd64.deb\nSize: 33132\nMD5sum: 5605205951a94580f4a40bdd1ed2229d\nSHA256: fdbd7081cf8f91e906cc2d05128a3fa0bc0a458ab9e6d91dcd233f65965497ce"
+}

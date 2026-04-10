@@ -1,0 +1,8 @@
+{
+  "package_id": "cupt-dbg@2.10.4+nmu1+b1",
+  "homepage": "https://wiki.debian.org/Cupt",
+  "maintainer": "Eugene V. Lyubimkin <jackyf@debian.org>",
+  "original_maintainer": null,
+  "sha256": "187f8b46c9d9580f35ca41cc7898889719110d0b460be9f16c1f2f361299911f",
+  "raw_entry": "Package: cupt-dbg\nSource: cupt (2.10.4+nmu1)\nVersion: 2.10.4+nmu1+b1\nInstalled-Size: 25771\nMaintainer: Eugene V. Lyubimkin <jackyf@debian.org>\nArchitecture: amd64\nDepends: libcupt4-2 (= 2.10.4+nmu1+b1) | cupt (= 2.10.4+nmu1+b1) | libcupt4-2-downloadmethod-curl (= 2.10.4+nmu1+b1) | libcupt4-2-downloadmethod-wget (= 2.10.4+nmu1+b1)\nDescription: flexible package manager -- debugging symbols\nHomepage: https://wiki.debian.org/Cupt\nBuild-Ids: 386d36c0fc0d390c45bf72ece549e391cd4b9049 489ade81e4bf70d614c57fb0d96489ff093ac203 7e08199084e5a7cda9edcc53a64f4155494b8213 85c6f3858490509af53bdc5dfec1bda46e39eb7f 9e5727531c9052b9b86bb9b4b5a54790a56ab87f fe05bbdc67fe871207c38c6045b37b98050a9c6f\nDescription-md5: c8b5d9c5703a5dfabae200d9129a86d5\nTag: role::debug-symbols\nSection: debug\nPriority: optional\nFilename: pool/main/c/cupt/cupt-dbg_2.10.4+nmu1+b1_amd64.deb\nSize: 24812912\nMD5sum: db18e68e7ba55c40d689fcad741990ed\nSHA256: 187f8b46c9d9580f35ca41cc7898889719110d0b460be9f16c1f2f361299911f"
+}

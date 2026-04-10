@@ -1,0 +1,8 @@
+{
+  "package_id": "tcl@8.6.13",
+  "homepage": null,
+  "maintainer": "Debian Tcl/Tk Packagers <pkg-tcltk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6a55a7404963c27f4690edcd2ae923e26857e77cf5c2f70911ba11666232ce5a",
+  "raw_entry": "Package: tcl\nSource: tcltk-defaults\nVersion: 8.6.13\nInstalled-Size: 20\nMaintainer: Debian Tcl/Tk Packagers <pkg-tcltk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: tclsh\nDepends: tcl8.6 (>= 8.6.13+dfsg-1~)\nBreaks: tcl8.3 (<< 8.3.5-15), tcl8.4 (<< 8.4.20-2), tcl8.5 (<< 8.5.14-3), tcl8.6 (<< 8.6.0-2)\nDescription: Tool Command Language (default version) - shell\nMulti-Arch: foreign\nDescription-md5: dc49b54190858f10215816ea3b0a62d5\nTag: devel::lang:tcl, role::metapackage\nSection: interpreters\nPriority: optional\nFilename: pool/main/t/tcltk-defaults/tcl_8.6.13_amd64.deb\nSize: 4016\nMD5sum: 94ac5154e62b22546fbfea4f614cc3c2\nSHA256: 6a55a7404963c27f4690edcd2ae923e26857e77cf5c2f70911ba11666232ce5a"
+}

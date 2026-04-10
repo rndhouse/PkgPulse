@@ -1,0 +1,8 @@
+{
+  "package_id": "pcb-rnd-core@3.0.6-1",
+  "homepage": "http://repo.hu/projects/pcb-rnd",
+  "maintainer": "Debian Electronics Team <pkg-electronics-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d3cb8aadffeb94a50284c8029a8d16b3daf49d93e7a05ca83b10715ccfadb849",
+  "raw_entry": "Package: pcb-rnd-core\nSource: pcb-rnd\nVersion: 3.0.6-1\nInstalled-Size: 3383\nMaintainer: Debian Electronics Team <pkg-electronics-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: pcb-rnd (<< 2.2.0-2)\nDepends: libc6 (>= 2.34), libfungw1, librnd3 (>= 3.2.0)\nBreaks: pcb-rnd (<< 2.2.0-2)\nDescription: pcb-rnd executable with the core functionality\nHomepage: http://repo.hu/projects/pcb-rnd\nDescription-md5: 279c48d25c357ab1e90b1bc510fea9da\nSection: electronics\nPriority: optional\nFilename: pool/main/p/pcb-rnd/pcb-rnd-core_3.0.6-1_amd64.deb\nSize: 852428\nMD5sum: f32d893a74b7ed4e4379353052f471e2\nSHA256: d3cb8aadffeb94a50284c8029a8d16b3daf49d93e7a05ca83b10715ccfadb849"
+}

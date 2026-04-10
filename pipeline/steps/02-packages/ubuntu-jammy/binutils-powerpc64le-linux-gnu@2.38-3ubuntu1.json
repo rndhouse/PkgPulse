@@ -1,0 +1,8 @@
+{
+  "package_id": "binutils-powerpc64le-linux-gnu@2.38-3ubuntu1",
+  "homepage": "https://www.gnu.org/software/binutils/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Matthias Klose <doko@debian.org>",
+  "sha256": "27139107757231951e95b60618bb44c59e6f0a545e7c54f3d5fba96e99c061ea",
+  "raw_entry": "Package: binutils-powerpc64le-linux-gnu\nArchitecture: amd64\nVersion: 2.38-3ubuntu1\nMulti-Arch: allowed\nPriority: extra\nSection: devel\nSource: binutils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Matthias Klose <doko@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 16184\nDepends: binutils-common (= 2.38-3ubuntu1), libc6 (>= 2.34), libgcc-s1 (>= 4.2), zlib1g (>= 1:1.1.4)\nSuggests: binutils-doc (= 2.38-3ubuntu1)\nBreaks: binutils (<< 2.29-6)\nReplaces: binutils (<< 2.29-6)\nFilename: pool/main/b/binutils/binutils-powerpc64le-linux-gnu_2.38-3ubuntu1_amd64.deb\nSize: 2976356\nMD5sum: b44c5526329ace4e90d556f84256e41e\nSHA1: e851ff18e58503d7f1b55d7b54d365dbe6f3bb20\nSHA256: 27139107757231951e95b60618bb44c59e6f0a545e7c54f3d5fba96e99c061ea\nSHA512: 857eeb85564331a1d9b1cae2675a2d126733c72f2a00ba1d627bfc1fc155d8d93751ec3269c9caee47dad442f1ce1a5fa7f9a55906d164fcb981aaf1d80c1ce6\nHomepage: https://www.gnu.org/software/binutils/\nDescription: GNU binary utilities, for powerpc64le-linux-gnu target\nDescription-md5: c65dba51692dd255ce1abab3809046c4"
+}

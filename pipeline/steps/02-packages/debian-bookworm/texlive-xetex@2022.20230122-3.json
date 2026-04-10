@@ -1,0 +1,8 @@
+{
+  "package_id": "texlive-xetex@2022.20230122-3",
+  "homepage": "http://www.tug.org/texlive/",
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "93523df2721fe81ff3c559e83b5a8be72771ee939cde32ed7da8a130cb515206",
+  "raw_entry": "Package: texlive-xetex\nSource: texlive-base\nVersion: 2022.20230122-3\nInstalled-Size: 16120\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: all\nDepends: tex-common (>= 6.13), teckit, texlive-base (>= 2022.20220405), texlive-binaries (>= 2022.20220321), texlive-latex-base (>= 2022.20220405), texlive-latex-extra (>= 2022.20220405), tipa (>= 2:1.2-2.1)\nRecommends: lmodern\nBreaks: texlive-base (<< 2022.20220405), texlive-lang-arabic (<< 2020.20200519), texlive-lang-cjk (<< 2021.20220204), texlive-lang-german (<< 2020.20200519)\nDescription: TeX Live: XeTeX and packages\nMulti-Arch: foreign\nHomepage: http://www.tug.org/texlive/\nDescription-md5: 2f879e280403e0a685f38638342c11a2\nTag: role::plugin, use::typesetting, works-with-format::tex, works-with::text\nSection: tex\nPriority: optional\nFilename: pool/main/t/texlive-base/texlive-xetex_2022.20230122-3_all.deb\nSize: 11353596\nMD5sum: ec3506aa8ae2e867115a4e8f301a2558\nSHA256: 93523df2721fe81ff3c559e83b5a8be72771ee939cde32ed7da8a130cb515206"
+}

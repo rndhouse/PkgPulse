@@ -1,0 +1,8 @@
+{
+  "package_id": "mysqmail-courier-logger@0.4.9-10.3",
+  "homepage": "http://www.gplhost.com/software-mysqmail.html",
+  "maintainer": "Thomas Goirand <zigo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e8fd707b985957ef6f8d9dc4caec5a8a9341b83e1afbf3bcbcbdc533a16284d9",
+  "raw_entry": "Package: mysqmail-courier-logger\nSource: mysqmail\nVersion: 0.4.9-10.3\nInstalled-Size: 45\nMaintainer: Thomas Goirand <zigo@debian.org>\nArchitecture: amd64\nDepends: courier-imap-ssl | courier-imap | courier-pop | courier-pop-ssl, lsb-base, mysqmail, libc6 (>= 2.14), libdotconf0 (>= 1.0.13), libmariadb3 (>= 3.0.0)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: real-time logging system in MySQL - Courier traffic-logger\nHomepage: http://www.gplhost.com/software-mysqmail.html\nDescription-md5: 79bed7f401ae5231bd54a45f055afab5\nSection: mail\nPriority: optional\nFilename: pool/main/m/mysqmail/mysqmail-courier-logger_0.4.9-10.3_amd64.deb\nSize: 8352\nMD5sum: cde32a470368dd5ece85168f2978740f\nSHA256: e8fd707b985957ef6f8d9dc4caec5a8a9341b83e1afbf3bcbcbdc533a16284d9"
+}

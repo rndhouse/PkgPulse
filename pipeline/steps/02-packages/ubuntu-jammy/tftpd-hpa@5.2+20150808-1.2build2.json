@@ -1,0 +1,8 @@
+{
+  "package_id": "tftpd-hpa@5.2+20150808-1.2build2",
+  "homepage": "http://git.kernel.org/cgit/network/tftp/tftp-hpa.git",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Ron Lee <ron@debian.org>",
+  "sha256": "0763e3d37e7360b67aa708e3675ef76326a6ba745feba38c8ace55adb857c9e6",
+  "raw_entry": "Package: tftpd-hpa\nArchitecture: amd64\nVersion: 5.2+20150808-1.2build2\nPriority: extra\nSection: net\nSource: tftp-hpa\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Ron Lee <ron@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 119\nProvides: tftp-server\nDepends: libc6 (>= 2.34), libwrap0 (>= 7.6-4~), adduser, debconf (>= 0.5) | debconf-2.0\nSuggests: pxelinux\nConflicts: atftpd, tftp-server, tftpd\nReplaces: atftpd, tftp-server, tftpd\nFilename: pool/main/t/tftp-hpa/tftpd-hpa_5.2+20150808-1.2build2_amd64.deb\nSize: 40712\nMD5sum: 0bddecbdbd339091409c63537bf32ef8\nSHA1: a18a418112af871790aeda4af2d077588bb0b35f\nSHA256: 0763e3d37e7360b67aa708e3675ef76326a6ba745feba38c8ace55adb857c9e6\nSHA512: 5e927be2cbc57abe6a0c3190c8dddab82ae766e44c2f48a3fddcf53666b6479fdacd48f9954ea4b89b47575e8c09b47f6fb11be7745ed275623e57a6b7b68f5e\nHomepage: http://git.kernel.org/cgit/network/tftp/tftp-hpa.git\nDescription: HPA's tftp server\nDescription-md5: d73c6815bace5ace463cb884370cdecd"
+}

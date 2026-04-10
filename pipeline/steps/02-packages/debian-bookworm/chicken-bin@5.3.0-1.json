@@ -1,0 +1,8 @@
+{
+  "package_id": "chicken-bin@5.3.0-1",
+  "homepage": "http://www.call-cc.org",
+  "maintainer": "Davide Puricelli (evo) <evo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d24d359526907319cb9baa295a989799c1a2ec24bae6613a1c71c9937682a91b",
+  "raw_entry": "Package: chicken-bin\nSource: chicken\nVersion: 5.3.0-1\nInstalled-Size: 6692\nMaintainer: Davide Puricelli (evo) <evo@debian.org>\nArchitecture: amd64\nReplaces: chicken, chicken-dev\nDepends: libc6 (>= 2.34), libchicken11 (>= 5.3.0), libchicken-dev (= 5.3.0-1)\nConflicts: chicken, chicken-dev\nDescription: Practical and portable Scheme system - compiler\nHomepage: http://www.call-cc.org\nDescription-md5: a2b8f17a423d7f435cd562848391bee4\nTag: devel::compiler, devel::interpreter, devel::lang:scheme,\n implemented-in::scheme, role::program, works-with::software:source\nSection: lisp\nPriority: optional\nFilename: pool/main/c/chicken/chicken-bin_5.3.0-1_amd64.deb\nSize: 1203704\nMD5sum: ee19a5364575e367b366bf23872e6419\nSHA256: d24d359526907319cb9baa295a989799c1a2ec24bae6613a1c71c9937682a91b"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libio-async-perl@0.802-1",
+  "homepage": "https://metacpan.org/release/IO-Async",
+  "maintainer": "Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e6bba4b69107438dd4d0b69d3bbd6de0ba7b4f85f2cc664597930c0c2371ef28",
+  "raw_entry": "Package: libio-async-perl\nVersion: 0.802-1\nInstalled-Size: 704\nMaintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: perl:any, libfuture-perl, libsocket-perl, libstruct-dumb-perl, libtest-metrics-any-perl\nRecommends: libasync-mergepoint-perl, libio-socket-ip-perl, libmetrics-any-perl, libsereal-perl, libtest-fatal-perl, libtest-refcount-perl\nBreaks: libio-async-loop-epoll-perl (<< 0.21), libio-async-loop-glib-perl (<< 0.22), libio-async-loop-mojo-perl (<< 0.07)\nDescription: modules for asynchronous event-driven programming\nHomepage: https://metacpan.org/release/IO-Async\nDescription-md5: 3ba42e4beacc7cd18cec67a82fb204c3\nTag: devel::lang:perl, devel::library, implemented-in::perl, role::shared-lib\nSection: perl\nPriority: optional\nFilename: pool/main/libi/libio-async-perl/libio-async-perl_0.802-1_all.deb\nSize: 278768\nMD5sum: a073cc3c6810d73ff16a7e9bb7c21673\nSHA256: e6bba4b69107438dd4d0b69d3bbd6de0ba7b4f85f2cc664597930c0c2371ef28"
+}

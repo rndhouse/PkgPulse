@@ -1,0 +1,8 @@
+{
+  "package_id": "usb-modeswitch-data@20191128-5",
+  "homepage": "https://www.draisberghof.de/usb_modeswitch/",
+  "maintainer": "Thorsten Alteholz <debian@alteholz.de>",
+  "original_maintainer": null,
+  "sha256": "9bc7ea29b60712a9c847a5dd12b2b0440abcbfd7d057a68c21498b21ca0b31c6",
+  "raw_entry": "Package: usb-modeswitch-data\nVersion: 20191128-5\nInstalled-Size: 102\nMaintainer: Thorsten Alteholz <debian@alteholz.de>\nArchitecture: all\nReplaces: usb-modeswitch-data-packed\nProvides: usb-modeswitch-data-packed\nRecommends: udev, usb-modeswitch (>= 2.4.0)\nConflicts: usb-modeswitch-data-packed\nBreaks: usb-modeswitch (<< 2.4.0)\nDescription: mode switching data for usb-modeswitch\nHomepage: https://www.draisberghof.de/usb_modeswitch/\nDescription-md5: 83f8894d390ffa31e34c89e43fc95bb1\nTag: role::app-data\nSection: comm\nPriority: optional\nFilename: pool/main/u/usb-modeswitch-data/usb-modeswitch-data_20191128-5_all.deb\nSize: 47896\nMD5sum: 6bb45cba6a6150a9752f84dda5a2cbfc\nSHA256: 9bc7ea29b60712a9c847a5dd12b2b0440abcbfd7d057a68c21498b21ca0b31c6"
+}

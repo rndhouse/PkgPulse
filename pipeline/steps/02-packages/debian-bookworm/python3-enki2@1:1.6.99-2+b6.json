@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-enki2@1:1.6.99-2+b6",
+  "homepage": null,
+  "maintainer": "Georges Khaznadar <georgesk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "520d617358db0299984e5c8080c7754b307fde9475d901288a219cdd8227573a",
+  "raw_entry": "Package: python3-enki2\nSource: enki-aseba (1:1.6.99-2)\nVersion: 1:1.6.99-2+b6\nInstalled-Size: 4436\nMaintainer: Georges Khaznadar <georgesk@debian.org>\nArchitecture: amd64\nDepends: python3 (<< 3.12), python3 (>= 3.11~), libboost-python1.74.0 (>= 1.74.0+ds1), libboost-python1.74.0-py311, libc6 (>= 2.32), libenki2 (>= 1:1.6.99), libgcc-s1 (>= 3.0), libgl1, libpython3.11 (>= 3.11.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.2.0) | libqt5gui5-gles (>= 5.2.0), libqt5opengl5 (>= 5.0.2), libqt5widgets5 (>= 5.0.2), libstdc++6 (>= 11)\nDescription: Python3 bindings for the library libenki2\nDescription-md5: baf1666453e241f374b7170016264b19\nTag: implemented-in::python, role::shared-lib\nSection: python\nPriority: optional\nFilename: pool/main/e/enki-aseba/python3-enki2_1.6.99-2+b6_amd64.deb\nSize: 3693152\nMD5sum: 2be4f957db3bcd69db5277861a571110\nSHA256: 520d617358db0299984e5c8080c7754b307fde9475d901288a219cdd8227573a"
+}

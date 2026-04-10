@@ -1,0 +1,8 @@
+{
+  "package_id": "openrazer-driver-dkms@3.5.1+dfsg-2+deb12u1",
+  "homepage": "https://openrazer.github.io/",
+  "maintainer": "Dylan Aïssi <daissi@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a865b6464cdceda18b324ab30799e56ebf8066d8e340decdeee94a0ea6154635",
+  "raw_entry": "Package: openrazer-driver-dkms\nSource: openrazer\nVersion: 3.5.1+dfsg-2+deb12u1\nInstalled-Size: 741\nMaintainer: Dylan Aïssi <daissi@debian.org>\nArchitecture: all\nReplaces: openrazer-kernel-modules-dkms\nProvides: openrazer-kernel-modules-dkms\nDepends: dkms (>= 3.0.3-4~), udev\nConflicts: openrazer-kernel-modules-dkms\nDescription: OpenRazer peripheral drivers (DKMS)\nHomepage: https://openrazer.github.io/\nDescription-md5: 7d405851056343f52bb907a59691d54a\nSection: kernel\nPriority: optional\nFilename: pool/main/o/openrazer/openrazer-driver-dkms_3.5.1+dfsg-2+deb12u1_all.deb\nSize: 62632\nMD5sum: ab4ce5c2c183d3d1cdb02e92bf1ac632\nSHA256: a865b6464cdceda18b324ab30799e56ebf8066d8e340decdeee94a0ea6154635"
+}

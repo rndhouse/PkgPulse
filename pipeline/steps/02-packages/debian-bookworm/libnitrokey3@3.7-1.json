@@ -1,0 +1,8 @@
+{
+  "package_id": "libnitrokey3@3.7-1",
+  "homepage": "https://github.com/Nitrokey/libnitrokey",
+  "maintainer": "Patryk Cisek <patryk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "eed050091d7d1ac8faaebc2b1b085d60cc70fc176e633267cece3bdd731efc71",
+  "raw_entry": "Package: libnitrokey3\nSource: libnitrokey\nVersion: 3.7-1\nInstalled-Size: 1486\nMaintainer: Patryk Cisek <patryk@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.32), libgcc-s1 (>= 3.0), libhidapi-libusb0 (>= 0.8.0~rc1+git20140201.3a66d4e+dfsg), libstdc++6 (>= 11), libnitrokey-common\nDescription: library to communicate with Nitrokey stick devices\nMulti-Arch: same\nHomepage: https://github.com/Nitrokey/libnitrokey\nDescription-md5: d084336ac37663a7da31ecaa4bb80b9a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libn/libnitrokey/libnitrokey3_3.7-1_amd64.deb\nSize: 232892\nMD5sum: 3f2a045a86a880b796c12f7f8fc1a74e\nSHA256: eed050091d7d1ac8faaebc2b1b085d60cc70fc176e633267cece3bdd731efc71"
+}

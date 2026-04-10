@@ -1,0 +1,8 @@
+{
+  "package_id": "libowncloudsync0@2.11.0.8354+dfsg-1+b1",
+  "homepage": "https://owncloud.org/sync-clients/",
+  "maintainer": "ownCloud for Debian maintainers <pkg-owncloud-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "111c1a3466e474913e6d3a875436e2f58abef664973cb21916a509e8e4196127",
+  "raw_entry": "Package: libowncloudsync0\nSource: owncloud-client (2.11.0.8354+dfsg-1)\nVersion: 2.11.0.8354+dfsg-1+b1\nInstalled-Size: 1632\nMaintainer: ownCloud for Debian maintainers <pkg-owncloud-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libocsync0\nDepends: libc6 (>= 2.33), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5keychain1 (>= 0.7.0), libqt5network5 (>= 5.14.1), libqt5widgets5 (>= 5.0.2), libsqlite3-0 (>= 3.12.0), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)\nBreaks: libocsync0\nDescription: ownCloudSync folder synchronization - libraries\nMulti-Arch: same\nHomepage: https://owncloud.org/sync-clients/\nDescription-md5: 1d41f22efce53b8457cadd769fa3013e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/owncloud-client/libowncloudsync0_2.11.0.8354+dfsg-1+b1_amd64.deb\nSize: 494004\nMD5sum: 4e2c8c33927692aab05dfdebb8d621c6\nSHA256: 111c1a3466e474913e6d3a875436e2f58abef664973cb21916a509e8e4196127"
+}

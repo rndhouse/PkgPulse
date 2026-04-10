@@ -1,0 +1,8 @@
+{
+  "package_id": "frotz@2.54+dfsg-3",
+  "homepage": "https://davidgriffith.gitlab.io/frotz/",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "317df99782b074babbf71501690081b5513b9d19ac57fbed62fd2576b90c1bfe",
+  "raw_entry": "Package: frotz\nVersion: 2.54+dfsg-3\nInstalled-Size: 309\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: zcode-support\nProvides: zcode-interpreter\nDepends: libao4 (>= 1.1.0), libc6 (>= 2.34), libmodplug1 (>= 1:0.8.8.5), libncursesw6 (>= 6), libsamplerate0 (>= 0.1.7), libsndfile1 (>= 1.0.20), libtinfo6 (>= 6)\nConflicts: zcode-support\nDescription: interpreter of Z-code story-files\nHomepage: https://davidgriffith.gitlab.io/frotz/\nDescription-md5: 15075d22e4b53f664f23fc2945d343e9\nTag: devel::interpreter, game::adventure, implemented-in::c,\n interface::text-mode, role::program, scope::utility,\n uitoolkit::ncurses, use::gameplaying\nSection: games\nPriority: optional\nFilename: pool/main/f/frotz/frotz_2.54+dfsg-3_amd64.deb\nSize: 111460\nMD5sum: deb1fcacd6cf4370a6bdb59eb759b144\nSHA256: 317df99782b074babbf71501690081b5513b9d19ac57fbed62fd2576b90c1bfe"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libgmp-dev@2:6.2.1+dfsg1-1.1",
+  "homepage": "https://gmplib.org/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a12b9dd1bf84dd3357c2aee2cb9c10092ebccff0c879648566ae87d27ba7ecc0",
+  "raw_entry": "Package: libgmp-dev\nSource: gmp\nVersion: 2:6.2.1+dfsg1-1.1\nInstalled-Size: 1834\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libgmp10-dev, libgmp3-dev\nProvides: libgmp10-dev\nDepends: libgmp10 (= 2:6.2.1+dfsg1-1.1), libgmpxx4ldbl (= 2:6.2.1+dfsg1-1.1)\nSuggests: gmp-doc, libgmp10-doc, libmpfr-dev\nConflicts: libgmp10-dev\nDescription: Multiprecision arithmetic library developers tools\nMulti-Arch: same\nHomepage: https://gmplib.org/\nDescription-md5: db56254d94fec9ce85e93ebf60b032a9\nTag: devel::lang:c, devel::library, implemented-in::TODO, implemented-in::c,\n privacy::no-known-issues, role::devel-lib, suite::gnu\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gmp/libgmp-dev_6.2.1+dfsg1-1.1_amd64.deb\nSize: 640988\nMD5sum: 063f1c2cba5d15f79651c34fda9637a7\nSHA256: a12b9dd1bf84dd3357c2aee2cb9c10092ebccff0c879648566ae87d27ba7ecc0"
+}

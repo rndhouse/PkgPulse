@@ -1,0 +1,8 @@
+{
+  "package_id": "myspell-es@1.11-20",
+  "homepage": "https://www.datsi.fi.upm.es/~coes",
+  "maintainer": "Agustin Martin Domingo <agmartin@debian.org>",
+  "original_maintainer": null,
+  "sha256": "bc70bb9393282a6f049eae1f636210eac256e6fbd3307927f8073ec567630372",
+  "raw_entry": "Package: myspell-es\nSource: espa-nol\nVersion: 1.11-20\nInstalled-Size: 1673\nMaintainer: Agustin Martin Domingo <agmartin@debian.org>\nArchitecture: all\nReplaces: openoffice.org-spellcheck-es\nProvides: hunspell-dictionary, hunspell-dictionary-es, hunspell-es, myspell-dictionary, myspell-dictionary-es, openoffice.org-spellcheck-es\nDepends: dictionaries-common (>= 1.0)\nSuggests: hunspell, libreoffice-core | openoffice.org-hunspell | openoffice.org-core (>= 2.0.2), iceape-browser | iceweasel | icedove\nConflicts: hunspell-es, openoffice.org-spellcheck-es\nBreaks: openoffice.org (<= 1.0.3-2)\nDescription: Spanish dictionary for myspell\nHomepage: https://www.datsi.fi.upm.es/~coes\nDescription-md5: 6eb6c0f4d9c2f3dfa5e0b7f9e120aabe\nTag: culture::spanish, made-of::dictionary, role::app-data, use::checking\nSection: text\nPriority: optional\nFilename: pool/main/e/espa-nol/myspell-es_1.11-20_all.deb\nSize: 415436\nMD5sum: 9aec317d3e99b67fad1a7d1bdd36438e\nSHA256: bc70bb9393282a6f049eae1f636210eac256e6fbd3307927f8073ec567630372"
+}

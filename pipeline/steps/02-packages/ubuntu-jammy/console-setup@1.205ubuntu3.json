@@ -1,0 +1,8 @@
+{
+  "package_id": "console-setup@1.205ubuntu3",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Install System Team <debian-boot@lists.debian.org>",
+  "sha256": "2fa536119ef952980eebf8be302162e6a08ca42719b2a8f4217b7fafab10a004",
+  "raw_entry": "Package: console-setup\nArchitecture: all\nVersion: 1.205ubuntu3\nMulti-Arch: foreign\nPriority: important\nSection: utils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Install System Team <debian-boot@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 426\nPre-Depends: debconf (>= 1.5.34)\nDepends: console-setup-linux | console-setup-freebsd | hurd, xkb-data (>= 0.9), keyboard-configuration (= 1.205ubuntu3)\nSuggests: lsb-base (>= 3.0-6), locales\nConflicts: console-setup-mini\nBreaks: lsb (<< 2.0-6), lsb-base (<< 3.0-6), lsb-core (<< 2.0-6)\nFilename: pool/main/c/console-setup/console-setup_1.205ubuntu3_all.deb\nSize: 110278\nMD5sum: a0742d4b91efc25f555867afd9530da9\nSHA1: 112afc644852a5c68c34a95f10ebcaaed0c77dfb\nSHA256: 2fa536119ef952980eebf8be302162e6a08ca42719b2a8f4217b7fafab10a004\nSHA512: 1a80700fa0edf08a7c00948ee164cb45bd6d630ca274fb28fdccaa4ad3bdf2ea6026d700ad813195e7314a196b5cd5bc3c7396e3c049a61c9addecf20ee84abf\nDescription: console font and keymap setup program\nTask: minimal\nDescription-md5: 68ace576871ee78c34a9c31d6c6d6bf9"
+}

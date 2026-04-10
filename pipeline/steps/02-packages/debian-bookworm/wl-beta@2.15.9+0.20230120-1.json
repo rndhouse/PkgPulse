@@ -1,0 +1,8 @@
+{
+  "package_id": "wl-beta@2.15.9+0.20230120-1",
+  "homepage": "https://github.com/wanderlust/wanderlust",
+  "maintainer": "Tatsuya Kinoshita <tats@debian.org>",
+  "original_maintainer": null,
+  "sha256": "bae810003dcfd1150abdb35404c10930a431c04bd6c6e01f2dc67f5af2f70357",
+  "raw_entry": "Package: wl-beta\nVersion: 2.15.9+0.20230120-1\nInstalled-Size: 3295\nMaintainer: Tatsuya Kinoshita <tats@debian.org>\nArchitecture: all\nReplaces: wanderlust2, wl\nProvides: imap-client, mail-reader, news-reader, wl\nDepends: emacsen-common, semi, flim, apel\nRecommends: emacs-nox | emacs, ca-certificates\nSuggests: gnupg, gnutls-bin, openssl, starttls, x-face-el, w3m-el, bbdb, im, namazu2, maildir-utils, notmuch, bogofilter | bsfilter | spamassassin, mu-cite, mhc\nConflicts: wanderlust2, wl, xbase (<< 3.3.2.3a-2)\nDescription: mail/news reader supporting IMAP for emacsen (development version)\nHomepage: https://github.com/wanderlust/wanderlust\nDescription-md5: d50de4139d2e7141fe9294629d1ce9a3\nTag: implemented-in::lisp, mail::imap, mail::pop, mail::user-agent,\n network::client, protocol::imap, protocol::nntp, protocol::pop3,\n role::plugin, role::program, suite::emacs, use::browsing, use::editing,\n works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/w/wl-beta/wl-beta_2.15.9+0.20230120-1_all.deb\nSize: 605452\nMD5sum: 454199806b72961de4487ba437563501\nSHA256: bae810003dcfd1150abdb35404c10930a431c04bd6c6e01f2dc67f5af2f70357"
+}

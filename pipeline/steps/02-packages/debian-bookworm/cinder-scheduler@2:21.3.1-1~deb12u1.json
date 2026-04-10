@@ -1,0 +1,8 @@
+{
+  "package_id": "cinder-scheduler@2:21.3.1-1~deb12u1",
+  "homepage": "https://github.com/openstack/cinder",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7836b7e61de32d5b72a79c085205be5a9491fa3ee628f13dd4249edc2fc727f4",
+  "raw_entry": "Package: cinder-scheduler\nSource: cinder\nVersion: 2:21.3.1-1~deb12u1\nInstalled-Size: 39\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: cinder-common (= 2:21.3.1-1~deb12u1), lsb-base (>= 3.0-6), python3:any\nDescription: OpenStack block storage system - Scheduler server\nHomepage: https://github.com/openstack/cinder\nDescription-md5: 777175fe703d7f3a75993c335b1fdb9c\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/c/cinder/cinder-scheduler_21.3.1-1~deb12u1_all.deb\nSize: 9572\nMD5sum: 8f882deb8601cf251fe06f443c476193\nSHA256: 7836b7e61de32d5b72a79c085205be5a9491fa3ee628f13dd4249edc2fc727f4"
+}

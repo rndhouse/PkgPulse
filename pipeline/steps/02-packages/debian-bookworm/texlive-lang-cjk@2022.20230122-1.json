@@ -1,0 +1,8 @@
+{
+  "package_id": "texlive-lang-cjk@2022.20230122-1",
+  "homepage": "http://www.tug.org/texlive/",
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5adfa9d8aa926886bceb643f2fc28618610536b64cecad2af0c15c5f992d7d8a",
+  "raw_entry": "Package: texlive-lang-cjk\nSource: texlive-lang\nVersion: 2022.20230122-1\nInstalled-Size: 6598\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: all\nReplaces: texlive-xetex (<< 2021.20220204)\nDepends: tex-common (>= 6.13), poppler-data, texlive-base (>= 2022.20220405), texlive-binaries (>= 2022.20220321), texlive-latex-base (>= 2022.20220405)\nRecommends: latex-cjk-all (>= 4.6.0+cvs20060714-2), ruby, texlive-lang-chinese, texlive-lang-japanese, texlive-lang-korean\nBreaks: texlive-base (<< 2022.20220405), texlive-xetex (<< 2021.20220204)\nDescription: TeX Live: Chinese/Japanese/Korean (base)\nMulti-Arch: foreign\nHomepage: http://www.tug.org/texlive/\nDescription-md5: 8419665c1c76a391565c63dc4f1271f6\nSection: tex\nPriority: optional\nFilename: pool/main/t/texlive-lang/texlive-lang-cjk_2022.20230122-1_all.deb\nSize: 3360424\nMD5sum: 9e352b1ad1966c969b729e073b653cfb\nSHA256: 5adfa9d8aa926886bceb643f2fc28618610536b64cecad2af0c15c5f992d7d8a"
+}

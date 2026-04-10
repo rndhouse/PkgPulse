@@ -1,0 +1,8 @@
+{
+  "package_id": "libavro23@1.11.1-1",
+  "homepage": "https://avro.apache.org",
+  "maintainer": "Robert Edmonds <edmonds@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7e9a72a4077d076c6b94bfd4d3792a39ad17eab466c07f3893c5b23561b76b20",
+  "raw_entry": "Package: libavro23\nSource: avro-c\nVersion: 1.11.1-1\nInstalled-Size: 259\nMaintainer: Robert Edmonds <edmonds@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libjansson4 (>= 2.14), liblzma5 (>= 5.1.1alpha+20120614), libsnappy1v5 (>= 1.1.9), zlib1g (>= 1:1.2.0)\nDescription: Apache Avro C shared library (avro-c)\nMulti-Arch: same\nHomepage: https://avro.apache.org\nDescription-md5: 016e88bf4690d11c7ed1a5b2ffd84fc0\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/a/avro-c/libavro23_1.11.1-1_amd64.deb\nSize: 72468\nMD5sum: 36c3265af3779cedb33ac6f1d0b23412\nSHA256: 7e9a72a4077d076c6b94bfd4d3792a39ad17eab466c07f3893c5b23561b76b20"
+}

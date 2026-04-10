@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-prometheus+push-dev@0.13.3-1",
+  "homepage": "https://github.com/tikv/rust-prometheus",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "fb94af5596184a500ff87b7aa78fcf4e5ab185f98e0de389811efbb29a9b573a",
+  "raw_entry": "Package: librust-prometheus+push-dev\nSource: rust-prometheus\nVersion: 0.13.3-1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-prometheus-0+push-dev (= 0.13.3-1), librust-prometheus-0.13+push-dev (= 0.13.3-1), librust-prometheus-0.13.3+push-dev (= 0.13.3-1)\nDepends: librust-prometheus-dev (= 0.13.3-1), librust-prometheus+reqwest-dev (= 0.13.3-1), librust-prometheus+libc-dev (= 0.13.3-1), librust-prometheus+protobuf-dev (= 0.13.3-1)\nDescription: Prometheus instrumentation library for Rust applications - feature \"push\"\nMulti-Arch: same\nHomepage: https://github.com/tikv/rust-prometheus\nDescription-md5: f43897bebd85476b53bdb277780f982d\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-prometheus/librust-prometheus+push-dev_0.13.3-1_amd64.deb\nSize: 1224\nMD5sum: 2c79c38b54daf61306091ad00d83226f\nSHA256: fb94af5596184a500ff87b7aa78fcf4e5ab185f98e0de389811efbb29a9b573a"
+}

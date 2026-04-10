@@ -1,0 +1,8 @@
+{
+  "package_id": "esmtp-run@1.2-18",
+  "homepage": "http://esmtp.sourceforge.net/",
+  "maintainer": "Salvatore Bonaccorso <carnil@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1253f11d6d461eefb4894f9f431d2c9094b99ad62a3a2a965bcffd50f71e2c13",
+  "raw_entry": "Package: esmtp-run\nSource: esmtp\nVersion: 1.2-18\nInstalled-Size: 32\nMaintainer: Salvatore Bonaccorso <carnil@debian.org>\nArchitecture: all\nReplaces: mail-transport-agent\nProvides: mail-transport-agent\nDepends: esmtp\nConflicts: mail-transport-agent\nDescription: user configurable relay-only MTA - the regular MTA\nHomepage: http://esmtp.sourceforge.net/\nDescription-md5: 054c286b572b7b69a1fe3a8c2277925e\nTag: interface::daemon, mail::transport-agent, network::server,\n protocol::smtp, role::program, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/e/esmtp/esmtp-run_1.2-18_all.deb\nSize: 9884\nMD5sum: a693afa42c526c489a6a3b7882a9dbb3\nSHA256: 1253f11d6d461eefb4894f9f431d2c9094b99ad62a3a2a965bcffd50f71e2c13"
+}

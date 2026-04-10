@@ -1,0 +1,8 @@
+{
+  "package_id": "liblxc-common@1:5.0.2-1+deb12u3+b1",
+  "homepage": "https://linuxcontainers.org/",
+  "maintainer": "pkg-lxc <pkg-lxc-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ea9ac1001eabc464179737df2e7d9d83f3c028ea31339b742d45b2ad647b7ad5",
+  "raw_entry": "Package: liblxc-common\nSource: lxc (1:5.0.2-1+deb12u3)\nVersion: 1:5.0.2-1+deb12u3+b1\nInstalled-Size: 3251\nMaintainer: pkg-lxc <pkg-lxc-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: lxc (<< 1:4.0.11-1~)\nDepends: liblxc1 (= 1:5.0.2-1+deb12u3+b1), libapparmor1 (>= 2.6~devel), libc6 (>= 2.36), libcap2 (>= 1:2.10), libgcc-s1 (>= 3.3.1), libseccomp2 (>= 2.5.0), libselinux1 (>= 3.1~)\nBreaks: lxc (<< 1:4.0.11-1~)\nDescription: Linux Containers userspace tools (library)\nHomepage: https://linuxcontainers.org/\nDescription-md5: 64c1c87f38b94cdcf67f746e6c6223fd\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/lxc/liblxc-common_5.0.2-1+deb12u3+b1_amd64.deb\nSize: 826376\nMD5sum: c7dee9753fb908c1d7572f4db9b498ec\nSHA256: ea9ac1001eabc464179737df2e7d9d83f3c028ea31339b742d45b2ad647b7ad5"
+}

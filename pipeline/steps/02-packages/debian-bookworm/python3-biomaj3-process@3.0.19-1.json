@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-biomaj3-process@3.0.19-1",
+  "homepage": "https://github.com/genouest/biomaj-process",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4dcc8cc9a9b1fc2039bef8532e3f94623ac2a3a0c731dbf62516152f1a0dbf0e",
+  "raw_entry": "Package: python3-biomaj3-process\nSource: biomaj3-process\nVersion: 3.0.19-1\nInstalled-Size: 125\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nDepends: python3-biomaj3-core, python3-biomaj3-zipkin, python3-consul, python3-flask, python3-pika, python3-prometheus-client, python3-protobuf, python3-redis, python3-requests, python3-yaml, python3:any\nSuggests: python3-gunicorn, redis-server\nDescription: BioMAJ process management library\nHomepage: https://github.com/genouest/biomaj-process\nDescription-md5: 85eaea3dd1f8d7f30a46cc5d00145237\nPython-Egg-Name: biomaj-process\nSection: python\nPriority: optional\nFilename: pool/main/b/biomaj3-process/python3-biomaj3-process_3.0.19-1_all.deb\nSize: 26168\nMD5sum: b3a7ce61cb08005c4c0e4cda91203d45\nSHA256: 4dcc8cc9a9b1fc2039bef8532e3f94623ac2a3a0c731dbf62516152f1a0dbf0e"
+}

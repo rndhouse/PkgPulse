@@ -1,0 +1,8 @@
+{
+  "package_id": "kst@2.0.8-5+b3",
+  "homepage": "https://kst-plot.kde.org/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b74c9a815fc1ef3b0558cfb45332e9eb8c0559aa784a529919dc30c34543298c",
+  "raw_entry": "Package: kst\nSource: kst (2.0.8-5)\nVersion: 2.0.8-5+b3\nInstalled-Size: 13368\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: kst-data (<< 2.0.6), libkst2core2 (<< 2.0.6), libkst2math2 (<< 2.0.6), libkst2widgets2 (<< 2.0.6)\nDepends: libc6 (>= 2.34), libcfitsio10 (>= 4.2.0~), libgcc-s1 (>= 3.0), libgetdata++7 (>= 0.11.0), libgsl27 (>= 2.7.1), libmatio11 (>= 1.5.4), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5network5 (>= 5.0.2), libqt5printsupport5 (>= 5.2.0), libqt5widgets5 (>= 5.14.1), libqt5xml5 (>= 5.0.2), libstdc++6 (>= 11)\nRecommends: kst-doc\nBreaks: kst-data (<< 2.0.6), libkst2core2 (<< 2.0.6), libkst2math2 (<< 2.0.6), libkst2widgets2 (<< 2.0.6)\nDescription: scientific data plotting tool\nHomepage: https://kst-plot.kde.org/\nDescription-md5: fa9395f6a5d950a6e17f330bb110a3a2\nTag: field::chemistry, field::physics, implemented-in::c++,\n interface::commandline, interface::graphical, interface::x11,\n role::program, suite::kde, uitoolkit::qt, use::viewing,\n x11::application\nSection: science\nPriority: optional\nFilename: pool/main/k/kst/kst_2.0.8-5+b3_amd64.deb\nSize: 2557720\nMD5sum: 5983c8e7977636f93433659645dc4352\nSHA256: b74c9a815fc1ef3b0558cfb45332e9eb8c0559aa784a529919dc30c34543298c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libusermetricsoutput1@1.3.0-1",
+  "homepage": "https://gitlab.com/ubports/development/core/libusermetrics",
+  "maintainer": "Debian UBports Team <team+ubports@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ba03dc599a7b6c262f40736cc65205d5fa957318fb39e8259f4bcb41567d45e2",
+  "raw_entry": "Package: libusermetricsoutput1\nSource: libusermetrics\nVersion: 1.3.0-1\nInstalled-Size: 258\nMaintainer: Debian UBports Team <team+ubports@tracker.debian.org>\nArchitecture: amd64\nDepends: usermetricsservice (= 1.3.0-1), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libgsettings-qt1 (>= 0.1+14.04.20140408), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.0.2), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5xmlpatterns5 (>= 5.0.2), libstdc++6 (>= 4.1.1)\nDescription: output library for retrieving anonymous metrics about users\nMulti-Arch: same\nHomepage: https://gitlab.com/ubports/development/core/libusermetrics\nDescription-md5: 006cfa64004fcc449477d64032e6e93d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libu/libusermetrics/libusermetricsoutput1_1.3.0-1_amd64.deb\nSize: 80516\nMD5sum: 9ddccd6a657c40355e21922f51813b52\nSHA256: ba03dc599a7b6c262f40736cc65205d5fa957318fb39e8259f4bcb41567d45e2"
+}

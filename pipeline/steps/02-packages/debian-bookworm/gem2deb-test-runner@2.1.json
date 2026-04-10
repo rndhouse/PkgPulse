@@ -1,0 +1,8 @@
+{
+  "package_id": "gem2deb-test-runner@2.1",
+  "homepage": null,
+  "maintainer": "Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "eec50a61ffdb608863062fe35a05c8fadead27237e4a79a55eaf658e210f3d99",
+  "raw_entry": "Package: gem2deb-test-runner\nSource: gem2deb\nVersion: 2.1\nInstalled-Size: 55\nMaintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: gem2deb (<< 1.0.2~)\nDepends: rake, ruby:any, ruby-minitest, ruby-test-unit\nBreaks: gem2deb (<< 1.0.2~), ruby-kaminari (<< 1.0.1-5~), ruby-mime-types (<< 3.3.1-1~), ruby-rails-assets-jquery (<< 3.3.1-2~)\nDescription: Debian Ruby packaging suite - tool to run tests\nDescription-md5: 2d73a89e49a09feafa108fa3c3236787\nSection: ruby\nPriority: optional\nFilename: pool/main/g/gem2deb/gem2deb-test-runner_2.1_amd64.deb\nSize: 16944\nMD5sum: 9f7c91797dd0acb889cceb68c9206b2a\nSHA256: eec50a61ffdb608863062fe35a05c8fadead27237e4a79a55eaf658e210f3d99"
+}

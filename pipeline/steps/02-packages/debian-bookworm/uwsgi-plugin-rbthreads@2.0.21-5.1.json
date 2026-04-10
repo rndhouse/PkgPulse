@@ -1,0 +1,8 @@
+{
+  "package_id": "uwsgi-plugin-rbthreads@2.0.21-5.1",
+  "homepage": "http://projects.unbit.it/uwsgi/",
+  "maintainer": "uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9baa79214fa214524c33b9630dcac1e6255b584639efcae660a4f8da6580fc89",
+  "raw_entry": "Package: uwsgi-plugin-rbthreads\nSource: uwsgi\nVersion: 2.0.21-5.1\nInstalled-Size: 47\nMaintainer: uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: uwsgi-core (= 2.0.21-5.1), uwsgi-plugin-rack-ruby3.1 (= 2.0.21-5.1), libc6 (>= 2.4)\nDescription: Ruby native threads plugin for uWSGI (ruby3.1)\nHomepage: http://projects.unbit.it/uwsgi/\nDescription-md5: a72596fca26941a6f100dfde9eff242e\nSection: web\nPriority: optional\nFilename: pool/main/u/uwsgi/uwsgi-plugin-rbthreads_2.0.21-5.1_amd64.deb\nSize: 22048\nMD5sum: 0177c67d77b22cb60b9f6bb09d0ec4d5\nSHA256: 9baa79214fa214524c33b9630dcac1e6255b584639efcae660a4f8da6580fc89"
+}

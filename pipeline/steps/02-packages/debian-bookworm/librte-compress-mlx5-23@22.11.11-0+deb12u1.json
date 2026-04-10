@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-compress-mlx5-23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/compressdevs/mlx5.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "586a0af2abc9c6da608213b068a92c9e2d76518fbd1ef683b6e0c23930db0fd3",
+  "raw_entry": "Package: librte-compress-mlx5-23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 60\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: ibverbs-providers (>= 23~), libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libibverbs1 (>= 23~), libnuma1 (>= 2.0.11), librte-bus-auxiliary23 (>= 22.11.11), librte-bus-pci23 (>= 20.11), librte-common-mlx5-23 (>= 22.11.11), librte-compressdev23 (>= 19.11), librte-eal23 (>= 22.11), librte-hash23 (>= 18.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 18.05), librte-net23 (>= 22.11~rc2), librte-pci23 (>= 22.11~rc2), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-compress-mlx5 runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/compressdevs/mlx5.html\nDescription-md5: f5e0740b3d20ee5b3123083c29237f7c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-compress-mlx5-23_22.11.11-0+deb12u1_amd64.deb\nSize: 19780\nMD5sum: 3d840324d3ed316f9fe3a89eeb923c5c\nSHA256: 586a0af2abc9c6da608213b068a92c9e2d76518fbd1ef683b6e0c23930db0fd3"
+}

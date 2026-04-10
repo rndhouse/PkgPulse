@@ -1,0 +1,8 @@
+{
+  "package_id": "qgis-server-wfs@3.22.16+dfsg-1",
+  "homepage": "https://qgis.org/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "28e813d718d290242066b117712c1ad282638c3fd68551b26fc8506dbdcddbdc",
+  "raw_entry": "Package: qgis-server-wfs\nSource: qgis\nVersion: 3.22.16+dfsg-1\nInstalled-Size: 3278\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: qgis-server (<< 3.16)\nDepends: qgis-server-bin (= 3.22.16+dfsg-1), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libqgis-core3.22.16 (>= 3.22.4), libqgis-server3.22.16 (>= 3.22.4), libqt5core5a (>= 5.15.1), libqt5xml5 (>= 5.0.2), libstdc++6 (>= 5.2)\nBreaks: qgis-server (<< 3.16)\nDescription: QGIS server providing various OGC services (WFS)\nHomepage: https://qgis.org/\nDescription-md5: 21a5cdc71b889efddc5a896cee27184e\nTag: uitoolkit::qt\nSection: science\nPriority: optional\nFilename: pool/main/q/qgis/qgis-server-wfs_3.22.16+dfsg-1_amd64.deb\nSize: 2941056\nMD5sum: 4ac43012da93683c3c6b69c477b3efc4\nSHA256: 28e813d718d290242066b117712c1ad282638c3fd68551b26fc8506dbdcddbdc"
+}

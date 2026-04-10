@@ -1,0 +1,8 @@
+{
+  "package_id": "uwsgi-plugin-python3@2.0.21-5.1",
+  "homepage": "http://projects.unbit.it/uwsgi/",
+  "maintainer": "uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "96bca5fd87c8ddb736b8a9bef5ef48df120a1bb023ea3e144cc4abaefb64338d",
+  "raw_entry": "Package: uwsgi-plugin-python3\nSource: uwsgi\nVersion: 2.0.21-5.1\nInstalled-Size: 256\nMaintainer: uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: httpd-wsgi3\nDepends: uwsgi-core (= 2.0.21-5.1), libc6 (>= 2.34), libpython3.11 (>= 3.11.0)\nSuggests: python3-uwsgidecorators\nDescription: WSGI plugin for uWSGI (Python 3)\nHomepage: http://projects.unbit.it/uwsgi/\nDescription-md5: 11faa7d448ede3140d20ea26577cfb47\nTag: role::plugin\nSection: web\nPriority: optional\nFilename: pool/main/u/uwsgi/uwsgi-plugin-python3_2.0.21-5.1_amd64.deb\nSize: 92452\nMD5sum: 9923fb83fdb14b906ec203cacee50e4e\nSHA256: 96bca5fd87c8ddb736b8a9bef5ef48df120a1bb023ea3e144cc4abaefb64338d"
+}

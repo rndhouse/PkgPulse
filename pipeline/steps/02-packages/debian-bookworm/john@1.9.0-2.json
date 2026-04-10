@@ -1,0 +1,8 @@
+{
+  "package_id": "john@1.9.0-2",
+  "homepage": "http://www.openwall.com/john/",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dfc88bab0716087bc4a5c3263b3d0e8c470b9f9da8957ff872c3cbd8151412b8",
+  "raw_entry": "Package: john\nVersion: 1.9.0-2\nInstalled-Size: 471\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nDepends: john-data (= 1.9.0-2), libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libgomp1 (>= 4.9)\nSuggests: wordlist\nDescription: active password cracking tool\nHomepage: http://www.openwall.com/john/\nDescription-md5: 2ffcaf0da9fa0a8266bfe4aa906d4742\nTag: implemented-in::c, interface::commandline, role::program,\n scope::utility, security::authentication, use::checking\nSection: admin\nPriority: optional\nFilename: pool/main/j/john/john_1.9.0-2_amd64.deb\nSize: 221384\nMD5sum: d37af9ff12a0a0548da235006a78d789\nSHA256: dfc88bab0716087bc4a5c3263b3d0e8c470b9f9da8957ff872c3cbd8151412b8"
+}

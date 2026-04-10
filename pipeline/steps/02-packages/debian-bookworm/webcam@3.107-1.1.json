@@ -1,0 +1,8 @@
+{
+  "package_id": "webcam@3.107-1.1",
+  "homepage": "https://www.linuxtv.org/wiki/index.php/Xawtv",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fadddc545c5c936de02aecd02a6ad4c8af3be320756f5004413a26a7d1fb78a6",
+  "raw_entry": "Package: webcam\nSource: xawtv\nVersion: 3.107-1.1\nInstalled-Size: 139\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nDepends: xawtv-plugins (= 3.107-1.1), libc6 (>= 2.33), libjpeg62-turbo (>= 1.3.1)\nRecommends: ftp, ssh-client\nDescription: image grabber and uploader\nHomepage: https://www.linuxtv.org/wiki/index.php/Xawtv\nDescription-md5: f48e4f77bafcfb0db0f6a055b027341a\nTag: hardware::camera, protocol::ftp, protocol::ssh, role::program,\n scope::utility, use::downloading, works-with::image,\n works-with::image:raster\nSection: net\nPriority: optional\nFilename: pool/main/x/xawtv/webcam_3.107-1.1_amd64.deb\nSize: 69196\nMD5sum: 4f9406353bcf0deaca04de08a1289537\nSHA256: fadddc545c5c936de02aecd02a6ad4c8af3be320756f5004413a26a7d1fb78a6"
+}

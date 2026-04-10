@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-rados@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4493ddfdd7477e4e26ac5e9a9e979dbf929146c14f3586a0fd770a48761f4f1d",
+  "raw_entry": "Package: python3-rados\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 1085\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: librados2 (= 16.2.15+ds-0+deb12u1), python3 (<< 3.12), python3 (>= 3.11~), libc6 (>= 2.14)\nDescription: Python 3 libraries for the Ceph librados library\nHomepage: http://ceph.com/\nDescription-md5: 43720478205ddceed78c274d7e93065f\nSection: python\nPriority: optional\nFilename: pool/main/c/ceph/python3-rados_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 313828\nMD5sum: 05381f5173646a91b4113b366fd776cc\nSHA256: 4493ddfdd7477e4e26ac5e9a9e979dbf929146c14f3586a0fd770a48761f4f1d"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "llvm-16-dev@1:16.0.6-15~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ae9801ecb40abd78acd1791a68d047e2ee26b1701bddc02c683547a8886d9e88",
+  "raw_entry": "Package: llvm-16-dev\nSource: llvm-toolchain-16\nVersion: 1:16.0.6-15~deb12u1\nInstalled-Size: 312769\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.2.5), libgcc-s1 (>= 3.0), libllvm16 (= 1:16.0.6-15~deb12u1), libstdc++6 (>= 4.1.1), libffi-dev, llvm-16 (= 1:16.0.6-15~deb12u1), libncurses-dev, llvm-16-tools (= 1:16.0.6-15~deb12u1), libclang-cpp16 (= 1:16.0.6-15~deb12u1), libz3-dev, libxml2-dev\nDescription: Modular compiler and toolchain technologies, libraries and headers\nHomepage: https://www.llvm.org/\nDescription-md5: 29f654aa391c01f742a2023c872d7a49\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-16/llvm-16-dev_16.0.6-15~deb12u1_amd64.deb\nSize: 37602828\nMD5sum: 8dd87f01e10c29ddd1ceb57b08befa8e\nSHA256: ae9801ecb40abd78acd1791a68d047e2ee26b1701bddc02c683547a8886d9e88"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-dma-ioat23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/dmadevs/ioat.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ad7599b03c0ea158699ffebe9af64767f30df137182db5e3c00e72bd1e882c80",
+  "raw_entry": "Package: librte-dma-ioat23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 56\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-dmadev23 (>= 21.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-pci23 (>= 22.11), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-dma-ioat runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/dmadevs/ioat.html\nDescription-md5: ff34d3ca023b3f710d39ef8a7a2096b3\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-dma-ioat23_22.11.11-0+deb12u1_amd64.deb\nSize: 18564\nMD5sum: 58f5f5ebfbb9341184e3d2446f654c5f\nSHA256: ad7599b03c0ea158699ffebe9af64767f30df137182db5e3c00e72bd1e882c80"
+}

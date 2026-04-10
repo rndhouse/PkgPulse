@@ -1,0 +1,8 @@
+{
+  "package_id": "tty-share@2.4.0+ds-1+b3",
+  "homepage": "https://tty-share.com",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e6e11f5170b87fd1250768c5795f8cc7fabab25f66185a00783010f9fc4676f8",
+  "raw_entry": "Package: tty-share\nSource: tty-share (2.4.0+ds-1)\nVersion: 2.4.0+ds-1+b3\nInstalled-Size: 7527\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: amd64\nDepends: ca-certificates, libc6 (>= 2.34)\nDescription: Terminal sharing over the Internet\nHomepage: https://tty-share.com\nBuilt-Using: golang-1.19 (= 1.19.8-2), golang-github-creack-pty (= 1.1.18-1), golang-github-gorilla-mux (= 1.8.0-1), golang-github-gorilla-websocket (= 1.5.0-2), golang-github-hashicorp-yamux (= 0.0+git20190923.df201c7-1), golang-github-moby-term (= 0.0~git20221120.abb1982-1), golang-go.crypto (= 1:0.4.0-1), golang-golang-x-sys (= 0.3.0-1), golang-golang-x-term (= 0.3.0-1), golang-logrus (= 1.9.0-1)\nDescription-md5: afd9618aa502efad2f55783a1ef91712\nSection: devel\nPriority: optional\nFilename: pool/main/t/tty-share/tty-share_2.4.0+ds-1+b3_amd64.deb\nSize: 2584404\nMD5sum: 2315402f89a8c05eece7c77ca00003bc\nSHA256: e6e11f5170b87fd1250768c5795f8cc7fabab25f66185a00783010f9fc4676f8"
+}

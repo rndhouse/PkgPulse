@@ -1,0 +1,8 @@
+{
+  "package_id": "ansible-core@2.14.18-0+deb12u2",
+  "homepage": "https://www.ansible.com",
+  "maintainer": "Lee Garrett <debian@rocketjump.eu>",
+  "original_maintainer": null,
+  "sha256": "5f80e76b962daae74535ca5a2b910678acfd9ca2d902d2a94127a59e158f7a77",
+  "raw_entry": "Package: ansible-core\nVersion: 2.14.18-0+deb12u2\nInstalled-Size: 7902\nMaintainer: Lee Garrett <debian@rocketjump.eu>\nArchitecture: all\nReplaces: ansible (<< 4.6.0-1~), ansible-base\nDepends: python3-cryptography, python3-jinja2 (>= 3.0.0~), python3-packaging, python3-resolvelib (<< 1.1.0), python3-yaml (>= 5.1~), python3:any, openssh-client | python3-paramiko (>= 2.6.0), python3-distutils, python3-dnspython, python3-httplib2, python3-netaddr\nRecommends: ansible (>= 7.0.0-1~), python3-argcomplete, python3-jmespath, python3-kerberos, python3-libcloud, python3-passlib, python3-selinux, python3-winrm, python3-xmltodict\nSuggests: cowsay, sshpass\nBreaks: ansible (<< 4.6.0-1~), ansible-base\nDescription: Configuration management, deployment, and task execution system\nHomepage: https://www.ansible.com\nDescription-md5: 39f13fdea0830e3f5b062cdd49f63a59\nSection: admin\nPriority: optional\nFilename: pool/main/a/ansible-core/ansible-core_2.14.18-0+deb12u2_all.deb\nSize: 1290824\nMD5sum: 4c6f82ca8296d5d7b601040c3122b9c0\nSHA256: 5f80e76b962daae74535ca5a2b910678acfd9ca2d902d2a94127a59e158f7a77"
+}

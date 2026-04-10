@@ -1,0 +1,30 @@
+{
+  "requested_repo_slug": "0intro/drawterm",
+  "requested_repo_url": "https://github.com/0intro/drawterm",
+  "resolved_repo_slug": "9fans/drawterm",
+  "resolved_repo_url": "https://github.com/9fans/drawterm",
+  "maintenance_status": "dormant",
+  "package_count": 1,
+  "package_refs": [
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "drawterm@20170818-1"
+    }
+  ],
+  "institution_inference": {
+    "institution_slug": "9fans",
+    "owner_source": "resolved_repo_owner",
+    "requested_owner": "0intro",
+    "resolved_owner": "9fans",
+    "owner_redirected": true,
+    "owner_aliases": [
+      "0intro"
+    ],
+    "homepage_domains": [],
+    "security_contact_domains": [],
+    "evidence_sources": [
+      "resolved_repo_owner",
+      "owner_redirect"
+    ]
+  }
+}

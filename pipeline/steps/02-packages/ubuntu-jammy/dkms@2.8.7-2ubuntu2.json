@@ -1,0 +1,8 @@
+{
+  "package_id": "dkms@2.8.7-2ubuntu2",
+  "homepage": "https://github.com/dell-oss/dkms",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Dynamic Kernel Modules Support Team <dkms@packages.debian.org>",
+  "sha256": "de6eae0b6df237df95595e99ce5b65329acc937c14e20974f3d68f53d814cc94",
+  "raw_entry": "Package: dkms\nArchitecture: all\nVersion: 2.8.7-2ubuntu2\nMulti-Arch: foreign\nPriority: optional\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Dynamic Kernel Modules Support Team <dkms@packages.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 294\nProvides: dh-sequence-dkms\nPre-Depends: lsb-release\nDepends: kmod | kldutils, gcc | c-compiler, dpkg-dev, make | build-essential, coreutils (>= 7.4), patch, dctrl-tools\nRecommends: fakeroot, sudo, linux-headers-686-pae | linux-headers-amd64 | linux-headers-generic | linux-headers\nSuggests: menu, e2fsprogs\nBreaks: shim-signed (<< 1.34~)\nFilename: pool/main/d/dkms/dkms_2.8.7-2ubuntu2_all.deb\nSize: 69648\nMD5sum: c39c4b4e5ca0a8fba0dc38e5549e529d\nSHA1: 70f7de86ad0f0b75353a9c1bcd8267f4928b5a4f\nSHA256: de6eae0b6df237df95595e99ce5b65329acc937c14e20974f3d68f53d814cc94\nSHA512: c390833b2dd4aea7d149737facc0ed3b7997c45197aed201d6ebd6c392c403df9d86e9e1c5642c272f426c6b419f2e71184f1a5e8ec3af385313a4474828ed4d\nHomepage: https://github.com/dell-oss/dkms\nDescription: Dynamic Kernel Module Support Framework\nTask: ubuntustudio-video\nDescription-md5: b7b6bb6a6b083b2245e0648e7752a459"
+}

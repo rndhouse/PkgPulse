@@ -1,0 +1,8 @@
+{
+  "package_id": "libunwind-16@1:16.0.6-15~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "eb8db0ebd48a8e48783da7e9b3e94653a736b66b7619da4bc82571622254a6cb",
+  "raw_entry": "Package: libunwind-16\nSource: llvm-toolchain-16\nVersion: 1:16.0.6-15~deb12u1\nInstalled-Size: 108\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libunwind-x.y\nProvides: libunwind-x.y\nDepends: libc6 (>= 2.34)\nConflicts: libunwind-x.y\nDescription: production-quality unwinder\nMulti-Arch: same\nHomepage: https://www.llvm.org/\nDescription-md5: 70dd0c847cdef69a0ce9c2191d54b77e\nSection: libs\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-16/libunwind-16_16.0.6-15~deb12u1_amd64.deb\nSize: 54680\nMD5sum: 005e363ca70ee67f1f330cd631d4abd3\nSHA256: eb8db0ebd48a8e48783da7e9b3e94653a736b66b7619da4bc82571622254a6cb"
+}

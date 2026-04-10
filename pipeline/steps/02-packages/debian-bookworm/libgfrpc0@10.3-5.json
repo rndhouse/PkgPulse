@@ -1,0 +1,8 @@
+{
+  "package_id": "libgfrpc0@10.3-5",
+  "homepage": "https://www.gluster.org/",
+  "maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "original_maintainer": null,
+  "sha256": "91ee8563e38f22a6c4ad57d92971e9bf884d6f93602e6cc99c37ec6c3c41ca8c",
+  "raw_entry": "Package: libgfrpc0\nSource: glusterfs\nVersion: 10.3-5\nInstalled-Size: 3271\nMaintainer: Patrick Matthäi <pmatthaei@debian.org>\nArchitecture: amd64\nReplaces: glusterfs-common (<< 5.2-2)\nDepends: libc6 (>= 2.34), libgfxdr0 (>= 10.3), libglusterfs0 (>= 10.3), libtirpc3 (>= 1.1.4)\nBreaks: glusterfs-common (<< 5.2-2)\nDescription: GlusterFS libgfrpc shared library\nMulti-Arch: same\nHomepage: https://www.gluster.org/\nDescription-md5: d47fa58e2d0da397c0a3c33911dff007\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/glusterfs/libgfrpc0_10.3-5_amd64.deb\nSize: 3131368\nMD5sum: 9ff4cceef1d334fb718c5b147bbd744f\nSHA256: 91ee8563e38f22a6c4ad57d92971e9bf884d6f93602e6cc99c37ec6c3c41ca8c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libc++-19-dev-wasm32@1:19.1.7-3~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e2c3a1ec97f42ff660688e7a435dab7cb785211d9e9559eef86192a218c24ce8",
+  "raw_entry": "Package: libc++-19-dev-wasm32\nSource: llvm-toolchain-19\nVersion: 1:19.1.7-3~deb12u1\nInstalled-Size: 11020\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libc++-x.y-dev-wasm32\nProvides: libc++-x.y-dev-wasm32\nDepends: wasi-libc, libc++abi-19-dev-wasm32\nConflicts: libc++-x.y-dev-wasm32\nDescription: LLVM C++ Standard library (WASI)\nMulti-Arch: foreign\nHomepage: https://www.llvm.org/\nDescription-md5: 21e20e19acf2a499a9e194408e3990d7\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-19/libc++-19-dev-wasm32_19.1.7-3~deb12u1_all.deb\nSize: 1457508\nMD5sum: aabaefbf39e8fcc04bf65aa964dd2d6d\nSHA256: e2c3a1ec97f42ff660688e7a435dab7cb785211d9e9559eef86192a218c24ce8"
+}

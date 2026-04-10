@@ -1,0 +1,8 @@
+{
+  "package_id": "openjdk-17-jdk@17.0.17+10-1~deb12u1",
+  "homepage": "https://openjdk.java.net/",
+  "maintainer": "OpenJDK Team <openjdk-17@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ba33e3b1ba84c7128df98d9376c8538366219c9f4d9e7c037d28fc3846538887",
+  "raw_entry": "Package: openjdk-17-jdk\nSource: openjdk-17\nVersion: 17.0.17+10-1~deb12u1\nInstalled-Size: 2432\nMaintainer: OpenJDK Team <openjdk-17@packages.debian.org>\nArchitecture: amd64\nProvides: java-compiler, java-sdk (= 17), java10-sdk, java11-sdk, java12-sdk, java13-sdk, java14-sdk, java15-sdk, java16-sdk, java17-sdk, java2-sdk, java5-sdk, java6-sdk, java7-sdk, java8-sdk, java9-sdk\nDepends: openjdk-17-jre (= 17.0.17+10-1~deb12u1), openjdk-17-jdk-headless (= 17.0.17+10-1~deb12u1), libc6 (>= 2.34), zlib1g (>= 1:1.1.4)\nRecommends: libxt-dev\nSuggests: openjdk-17-demo, openjdk-17-source, visualvm\nDescription: OpenJDK Development Kit (JDK)\nMulti-Arch: same\nHomepage: https://openjdk.java.net/\nDescription-md5: b9e7f4837238c34971e4a8b72ab7d045\nSection: java\nPriority: optional\nFilename: pool/main/o/openjdk-17/openjdk-17-jdk_17.0.17+10-1~deb12u1_amd64.deb\nSize: 2409496\nMD5sum: ff47ba68983828583d59df8c62ccb53c\nSHA256: ba33e3b1ba84c7128df98d9376c8538366219c9f4d9e7c037d28fc3846538887"
+}

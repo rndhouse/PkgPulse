@@ -1,0 +1,8 @@
+{
+  "package_id": "discover@2.1.2-10",
+  "homepage": null,
+  "maintainer": "Debian Install System Team <debian-boot@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ba0958e9a94408d7c9f0682f60381b78205acd72c420f02fe42665d53cbf0246",
+  "raw_entry": "Package: discover\nVersion: 2.1.2-10\nInstalled-Size: 98\nMaintainer: Debian Install System Team <debian-boot@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libdiscover2 (= 2.1.2-10), debconf (>= 0.5) | debconf-2.0\nSuggests: lsb-base\nConflicts: discover1 (<< 2.0)\nDescription: hardware identification system\nDescription-md5: a5dea31ea54f4b79eeb359717cce264b\nTag: admin::boot, admin::configuring, admin::hardware, hardware::detection,\n implemented-in::c, interface::commandline, role::program,\n scope::utility, use::viewing\nSection: admin\nPriority: optional\nFilename: pool/main/d/discover/discover_2.1.2-10_amd64.deb\nSize: 43248\nMD5sum: 8bc47e46b230950ee26d17cc11ae6f33\nSHA256: ba0958e9a94408d7c9f0682f60381b78205acd72c420f02fe42665d53cbf0246"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "pango1.0-tools@1.50.6+ds-2",
+  "homepage": "https://www.pango.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "sha256": "e7a57a953e82432df61ee815ff7fe9d044d73c02fe5325d25b983540fba3130d",
+  "raw_entry": "Package: pango1.0-tools\nArchitecture: amd64\nVersion: 1.50.6+ds-2\nMulti-Arch: foreign\nPriority: optional\nSection: libs\nSource: pango1.0\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 191\nDepends: libc6 (>= 2.34), libcairo2 (>= 1.12.10), libfontconfig1 (>= 2.13.0), libglib2.0-0 (>= 2.62.0), libharfbuzz0b (>= 2.6.0), libpango-1.0-0 (= 1.50.6+ds-2), libpangocairo-1.0-0 (= 1.50.6+ds-2), libpangoft2-1.0-0 (= 1.50.6+ds-2), libpangoxft-1.0-0 (= 1.50.6+ds-2), libx11-6, libxft2 (>> 2.1.1)\nSuggests: graphicsmagick\nBreaks: libpango1.0-dev (<< 1.42.4-4)\nReplaces: libpango1.0-dev (<< 1.42.4-4)\nFilename: pool/main/p/pango1.0/pango1.0-tools_1.50.6+ds-2_amd64.deb\nSize: 45828\nMD5sum: b4d9581327e32832be4a2059da78e9b9\nSHA1: c5230a805a6a27d76733dbdea416393d9cdfc218\nSHA256: e7a57a953e82432df61ee815ff7fe9d044d73c02fe5325d25b983540fba3130d\nSHA512: a9be458ade91348a98bea1f8a4ae65ff55f1066dd115463ad0ff02e9930dc119d2d7a756997c670ecb970efdf617f7baaa22d99a32cbe165b0075d90f4ee7adf\nHomepage: https://www.pango.org/\nDescription: Development utilities for Pango\nDescription-md5: 936d5dc4980114c255e8591eaf33a5ce"
+}

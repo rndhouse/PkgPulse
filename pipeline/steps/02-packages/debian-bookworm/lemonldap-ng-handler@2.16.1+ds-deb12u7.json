@@ -1,0 +1,8 @@
+{
+  "package_id": "lemonldap-ng-handler@2.16.1+ds-deb12u7",
+  "homepage": "https://lemonldap-ng.org/",
+  "maintainer": "Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b7ece2fe810276d65631657d015a68b1d8d45e2c2555b2af63f076e5fb67f27a",
+  "raw_entry": "Package: lemonldap-ng-handler\nSource: lemonldap-ng\nVersion: 2.16.1+ds-deb12u7\nInstalled-Size: 208\nMaintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: lemonldap-ng-fastcgi-server (<< 2.0.5~)\nDepends: liblemonldap-ng-handler-perl (= 2.16.1+ds-deb12u7)\nRecommends: lemonldap-ng-fastcgi-server (= 2.16.1+ds-deb12u7) | lemonldap-ng-uwsgi-app (= 2.16.1+ds-deb12u7) | libapache2-mod-perl2\nSuggests: libcache-memcached-perl, libdigest-hmac-perl, libsoap-lite-perl\nBreaks: lemonldap-ng-fastcgi-server (<< 2.0.5~)\nDescription: Lemonldap::NG handler part\nHomepage: https://lemonldap-ng.org/\nDescription-md5: 9581d765c8dbdafc58e31f96283b6764\nSection: perl\nPriority: optional\nFilename: pool/main/l/lemonldap-ng/lemonldap-ng-handler_2.16.1+ds-deb12u7_all.deb\nSize: 84912\nMD5sum: f2289188eb03c8e72963456173d5c855\nSHA256: b7ece2fe810276d65631657d015a68b1d8d45e2c2555b2af63f076e5fb67f27a"
+}

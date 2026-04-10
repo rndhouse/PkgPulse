@@ -1,0 +1,8 @@
+{
+  "package_id": "bmap-tools@3.6-2",
+  "homepage": "https://github.com/intel/bmap-tools",
+  "maintainer": "Simon McVittie <smcv@debian.org>",
+  "original_maintainer": null,
+  "sha256": "78a9cb60a8087f6fd5c12cb9023be4835a118fae46480aa602120ba943ce42ab",
+  "raw_entry": "Package: bmap-tools\nVersion: 3.6-2\nInstalled-Size: 160\nMaintainer: Simon McVittie <smcv@debian.org>\nArchitecture: all\nDepends: python3, python3-six, python3:any\nRecommends: bzip2, lzop, xz-utils\nSuggests: lz4, pbzip2, pigz, python3-gpgme, unzip\nDescription: tool to flash image files to block devices using the block map\nHomepage: https://github.com/intel/bmap-tools\nDescription-md5: f231809af793a5d15d63f4a3a7cbcc3a\nTag: admin::filesystem, admin::install, admin::recovery,\n implemented-in::python, interface::commandline, role::program,\n scope::utility, use::checking, use::compressing, use::storing\nSection: utils\nPriority: optional\nFilename: pool/main/b/bmap-tools/bmap-tools_3.6-2_all.deb\nSize: 39996\nMD5sum: 931ed05230c20b33006c0c7dc625af19\nSHA256: 78a9cb60a8087f6fd5c12cb9023be4835a118fae46480aa602120ba943ce42ab"
+}

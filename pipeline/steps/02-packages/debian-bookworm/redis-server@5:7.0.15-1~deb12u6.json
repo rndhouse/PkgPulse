@@ -1,0 +1,8 @@
+{
+  "package_id": "redis-server@5:7.0.15-1~deb12u6",
+  "homepage": "https://redis.io/",
+  "maintainer": "Chris Lamb <lamby@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7f5378aff1c52964aa5ad276a2bde6fd20d795b66a6eda020f0795486a268edc",
+  "raw_entry": "Package: redis-server\nSource: redis\nVersion: 5:7.0.15-1~deb12u6\nInstalled-Size: 183\nMaintainer: Chris Lamb <lamby@debian.org>\nArchitecture: amd64\nDepends: lsb-base (>= 3.2-14), redis-tools (= 5:7.0.15-1~deb12u6)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: Persistent key-value database with network interface\nHomepage: https://redis.io/\nDescription-md5: 9160ed1405585ab844f8750a9305d33f\nTag: implemented-in::c, role::program\nSection: database\nPriority: optional\nFilename: pool/main/r/redis/redis-server_7.0.15-1~deb12u6_amd64.deb\nSize: 73136\nMD5sum: 943f02caf8efede7da85277d9aa435d1\nSHA256: 7f5378aff1c52964aa5ad276a2bde6fd20d795b66a6eda020f0795486a268edc"
+}

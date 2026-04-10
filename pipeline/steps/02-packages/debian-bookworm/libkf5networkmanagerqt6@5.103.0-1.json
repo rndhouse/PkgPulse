@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5networkmanagerqt6@5.103.0-1",
+  "homepage": "https://invent.kde.org/frameworks/networkmanager-qt",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a388c5bd3bd983ea7fdad06614ea099c14cbcc8ab7549ade070987005abbf1db",
+  "raw_entry": "Package: libkf5networkmanagerqt6\nSource: networkmanager-qt\nVersion: 5.103.0-1\nInstalled-Size: 1781\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: libkf5networkmanagerqt5 (<< 5.1.1+git20141204)\nDepends: libc6 (>= 2.17), libqt5core5a (>= 5.15.2~), libqt5dbus5 (>= 5.15.2~), libqt5network5 (>= 5.15.2~), libstdc++6 (>= 5)\nBreaks: libkf5networkmanagerqt5 (<< 5.1.1+git20141204), plasma-nm (<= 4:5.6~)\nDescription: Qt wrapper for NetworkManager - library\nHomepage: https://invent.kde.org/frameworks/networkmanager-qt\nDescription-md5: e102e38c8b2a8cc78661df1ac3bdf665\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/n/networkmanager-qt/libkf5networkmanagerqt6_5.103.0-1_amd64.deb\nSize: 379840\nMD5sum: fee60048faa511133dfe1f6f91a1185c\nSHA256: a388c5bd3bd983ea7fdad06614ea099c14cbcc8ab7549ade070987005abbf1db"
+}

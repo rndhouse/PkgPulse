@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-gcp@5.15.0.1003.4",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "e6772997dc3b1a10168f3e7d85ab394983e54f95bd6c3fa9eb9370d153cd7d5d",
+  "raw_entry": "Package: linux-image-gcp\nArchitecture: amd64\nVersion: 5.15.0.1003.4\nPriority: optional\nSection: kernel\nSource: linux-meta-gcp\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 14\nProvides: virtualbox-guest-modules (= 5.15.0-1003), wireguard-modules (= 1.0.0), zfs-modules (= 2.1.2-1ubuntu3)\nDepends: linux-image-5.15.0-1003-gcp\nFilename: pool/main/l/linux-meta-gcp/linux-image-gcp_5.15.0.1003.4_amd64.deb\nSize: 2512\nMD5sum: 2bcdd1fe8ec6b6dc1e41376782a87281\nSHA1: 2db3901853e64eabe50567f2b4a5e37ff81da13e\nSHA256: e6772997dc3b1a10168f3e7d85ab394983e54f95bd6c3fa9eb9370d153cd7d5d\nSHA512: c1ffa9868107c64a7fbd3a42a9594af45a88ef384b0ebbd0106ef19f8126161e338641d57955a582cf6303d4712de07d17fda87f68826f814f645b8a63babeed\nDescription: Google Cloud Platform (GCP) Linux kernel image\nDescription-md5: f100d59138809689d7ab845357f64201"
+}

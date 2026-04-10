@@ -1,0 +1,8 @@
+{
+  "package_id": "libhipsparse0@5.3.3+dfsg-2~deb12u1",
+  "homepage": "https://github.com/rocmsoftwareplatform/hipsparse",
+  "maintainer": "ROCm Team <debian-ai@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "33a8ecf0b425eae1a88c47441b6abbaea7f70ddd17fc0c6dc9c103914e87d265",
+  "raw_entry": "Package: libhipsparse0\nSource: hipsparse\nVersion: 5.3.3+dfsg-2~deb12u1\nInstalled-Size: 249\nMaintainer: ROCm Team <debian-ai@lists.debian.org>\nArchitecture: amd64\nDepends: libamdhip64-5 (>= 4.5.2), libc6 (>= 2.4), librocsparse0 (>= 5.3.0), libstdc++6 (>= 5)\nDescription: portable interface for sparse linear algebra on the GPU - library\nHomepage: https://github.com/rocmsoftwareplatform/hipsparse\nDescription-md5: b5b6dd894a555699b72b71d2e243ce4d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/h/hipsparse/libhipsparse0_5.3.3+dfsg-2~deb12u1_amd64.deb\nSize: 45516\nMD5sum: 2a0074f350ecb7575988d220601c705f\nSHA256: 33a8ecf0b425eae1a88c47441b6abbaea7f70ddd17fc0c6dc9c103914e87d265"
+}

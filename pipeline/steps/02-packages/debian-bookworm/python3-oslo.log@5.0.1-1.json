@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-oslo.log@5.0.1-1",
+  "homepage": "https://github.com/openstack/oslo.log.git",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f75a2826b9a3964dd298357b81a184650b5f00d7758fd4b1439c142103fd1a9c",
+  "raw_entry": "Package: python3-oslo.log\nSource: python-oslo.log\nVersion: 5.0.1-1\nInstalled-Size: 255\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: python3-dateutil, python3-debtcollector, python3-oslo.config, python3-oslo.context, python3-oslo.i18n, python3-oslo.serialization, python3-oslo.utils, python3-pbr, python3-pyinotify, python3-six, python3:any\nSuggests: python-oslo.log-doc\nDescription: OpenStack logging configuration library - Python 3.x\nHomepage: https://github.com/openstack/oslo.log.git\nDescription-md5: d1e27d52119e844c10efa3520b500500\nTag: admin::virtualization, implemented-in::python, role::shared-lib,\n suite::openstack, system::cloud, system::virtual\nSection: python\nPriority: optional\nFilename: pool/main/p/python-oslo.log/python3-oslo.log_5.0.1-1_all.deb\nSize: 43612\nMD5sum: 5dde0dd29475f1d3d2076abcb06a7aa1\nSHA256: f75a2826b9a3964dd298357b81a184650b5f00d7758fd4b1439c142103fd1a9c"
+}

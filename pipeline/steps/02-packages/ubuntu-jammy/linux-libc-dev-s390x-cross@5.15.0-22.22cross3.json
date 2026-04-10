@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-libc-dev-s390x-cross@5.15.0-22.22cross3",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Cross Toolchain Base Team <cross-toolchain-base-devs@lists.launchpad.net>",
+  "sha256": "638b18eb1af9dcb240c697d6666a180d01ee6e8acb320eee4eace21cf2ba7431",
+  "raw_entry": "Package: linux-libc-dev-s390x-cross\nArchitecture: all\nVersion: 5.15.0-22.22cross3\nBuilt-Using: linux (= 5.15.0-22.22)\nMulti-Arch: foreign\nPriority: extra\nSection: devel\nSource: cross-toolchain-base (59ubuntu3)\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Cross Toolchain Base Team <cross-toolchain-base-devs@lists.launchpad.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 6234\nProvides: linux-kernel-headers-s390x-cross, linux-libc-dev-s390x-dcv1\nFilename: pool/main/c/cross-toolchain-base/linux-libc-dev-s390x-cross_5.15.0-22.22cross3_all.deb\nSize: 1236266\nMD5sum: a1d2766e9aeda9246f38d5794e9229eb\nSHA1: 27962fc9304d6babd5af0b3e1c9b4bdcf90758ba\nSHA256: 638b18eb1af9dcb240c697d6666a180d01ee6e8acb320eee4eace21cf2ba7431\nSHA512: 7d07c8cdcb7569cccd2e73e990b83dfbf330a8dbaed953df7af1aa35a4a2890371635434c2f8452b5674b53961a77bb56c1ed96c24475e564123631009573828\nDescription: Linux Kernel Headers for development (for cross-compiling)\nDescription-md5: 1451bbb6883623d253eaf0cf7565213a"
+}

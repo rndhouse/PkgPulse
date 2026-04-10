@@ -1,0 +1,8 @@
+{
+  "package_id": "dlm-controld@4.2.0-2",
+  "homepage": "https://pagure.io/dlm",
+  "maintainer": "Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "14f907b860dd4983b94caaa48efca78cdbf7995decfa179d7c1edfd92ecb1c70",
+  "raw_entry": "Package: dlm-controld\nSource: dlm\nVersion: 4.2.0-2\nInstalled-Size: 238\nMaintainer: Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: cman\nDepends: corosync, kmod, libc6 (>= 2.34), libcfg7 (>= 2.99.5), libcmap4 (>= 1.99.9), libcpg4 (>= 1.99), libdlm3 (>= 3.0.2), libdlmcontrol3 (>= 4.1.1), libquorum5 (>= 3.1.0), libsystemd0, libuuid1 (>= 2.16)\nPre-Depends: init-system-helpers (>= 1.54~)\nBreaks: cman\nDescription: Distributed Lock Manager control daemon\nHomepage: https://pagure.io/dlm\nDescription-md5: dd409c7bccaa2f38aca2408fd22c80b3\nSection: admin\nPriority: optional\nFilename: pool/main/d/dlm/dlm-controld_4.2.0-2_amd64.deb\nSize: 82908\nMD5sum: ecf4dfdd014083766793ed6f7c8e3d2c\nSHA256: 14f907b860dd4983b94caaa48efca78cdbf7995decfa179d7c1edfd92ecb1c70"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "electronics-simulation@0.3",
+  "homepage": null,
+  "maintainer": "Debian Electronics Team <pkg-electronics-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "fdff6ece2f2c9f67c6d9d40d79541b66910ac442826bb8dcc8a06001e25a1800",
+  "raw_entry": "Package: electronics-simulation\nSource: debian-electronics\nVersion: 0.3\nInstalled-Size: 21\nMaintainer: Debian Electronics Team <pkg-electronics-devel@alioth-lists.debian.net>\nArchitecture: all\nDepends: electronics-tasks (= 0.3)\nRecommends: ghdl, gnucap, gspiceui, gtkwave, irsim, iverilog, ngspice, oregano, simulide, tkgate, verilator\nSuggests: easyspice, freehdl, gplcver, gwave, python3-gnucap, qucs\nDescription: Debian packages for simulation of electronic circuits\nDescription-md5: e86db1e528e99bdd68e6ec7ba223374c\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-electronics/electronics-simulation_0.3_all.deb\nSize: 4512\nMD5sum: 0651e5693b931b0f020a14e1c8d63cf3\nSHA256: fdff6ece2f2c9f67c6d9d40d79541b66910ac442826bb8dcc8a06001e25a1800"
+}

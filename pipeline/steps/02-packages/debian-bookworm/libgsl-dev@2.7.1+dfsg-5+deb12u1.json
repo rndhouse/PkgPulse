@@ -1,0 +1,8 @@
+{
+  "package_id": "libgsl-dev@2.7.1+dfsg-5+deb12u1",
+  "homepage": "https://www.gnu.org/software/gsl",
+  "maintainer": "Dirk Eddelbuettel <edd@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d29dcc6e0ac0a78506c5e06a7b49d0068eb95012dbf08b81eeea3c3cce1926d9",
+  "raw_entry": "Package: libgsl-dev\nSource: gsl\nVersion: 2.7.1+dfsg-5+deb12u1\nInstalled-Size: 7231\nMaintainer: Dirk Eddelbuettel <edd@debian.org>\nArchitecture: amd64\nReplaces: gsl-dev, libgsl0 (<= 1.9-4), libgsl0-dev (<= 1.16+dfsg-4)\nProvides: libgsl0-dev\nDepends: libgsl27 (= 2.7.1+dfsg-5+deb12u1), libgslcblas0 (= 2.7.1+dfsg-5+deb12u1)\nConflicts: gsl-dev, libgsl0-dev\nDescription: GNU Scientific Library (GSL) -- development package\nHomepage: https://www.gnu.org/software/gsl\nDescription-md5: 9984710152cbbca3caf2c1e4e16ef6db\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gsl/libgsl-dev_2.7.1+dfsg-5+deb12u1_amd64.deb\nSize: 1151696\nMD5sum: fc2c420373953c729fd0542f84b28fd9\nSHA256: d29dcc6e0ac0a78506c5e06a7b49d0068eb95012dbf08b81eeea3c3cce1926d9"
+}

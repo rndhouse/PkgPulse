@@ -1,0 +1,8 @@
+{
+  "package_id": "checksecurity@2.0.16+nmu3ubuntu1",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Javier Fernández-Sanguino Peña <jfs@computer.org>",
+  "sha256": "4fdfd4e9a733954acfcb10cf04c5777b6a816a9beb4ec2c54c1cb38872faca0f",
+  "raw_entry": "Package: checksecurity\nArchitecture: all\nVersion: 2.0.16+nmu3ubuntu1\nPriority: optional\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Javier Fernández-Sanguino Peña <jfs@computer.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 83\nDepends: cron (>= 3.0pl1-74) | anacron | fcron, debconf (>= 0.5) | debconf-2.0, perl (>= 5.8.0), util-linux (>= 2.15~rc1-1)\nRecommends: logcheck\nSuggests: apt-watch | cron-apt, lockfile-progs, tiger, tripwire | integrit | aide | samhain | fcheck, debsecan\nConflicts: lockfile-progs (<< 0.1.7)\nReplaces: cron\nFilename: pool/main/c/checksecurity/checksecurity_2.0.16+nmu3ubuntu1_all.deb\nSize: 22304\nMD5sum: 2cfeee9a3eb8dbbcf3c7a9bde9ee41c9\nSHA1: 6217038f79da572605677348dd2998f613427c13\nSHA256: 4fdfd4e9a733954acfcb10cf04c5777b6a816a9beb4ec2c54c1cb38872faca0f\nSHA512: 0bb863be01bf23f00ab5b24d7384718ed441aaf8cbe0bf14f2cc1218604199d80a6e40ce8c95829ddf1921cf9c6b61eb1be4841f0df24fc900e1740ffcdbeaa5\nDescription: basic system security checks\nDescription-md5: 81ea96b9f33049c4587fcadd8e3ec385"
+}

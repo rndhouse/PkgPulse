@@ -1,0 +1,8 @@
+{
+  "package_id": "libzmq3-dev@4.3.4-6",
+  "homepage": "https://www.zeromq.org/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "08b7252cb31104ca3b466415d39064fb073bc4c9251d0c390bba370bb51612c9",
+  "raw_entry": "Package: libzmq3-dev\nSource: zeromq3\nVersion: 4.3.4-6\nInstalled-Size: 2622\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: libzmq5-dev\nProvides: libzmq5-dev\nDepends: libzmq5 (= 4.3.4-6), libpgm-dev (>= 5.2.122~dfsg), libsodium-dev, libnorm-dev, libkrb5-dev, libbsd-dev\nRecommends: cppzmq-dev\nConflicts: libzmq-dev, libzmq5-dev\nDescription: lightweight messaging kernel (development files)\nMulti-Arch: same\nHomepage: https://www.zeromq.org/\nDescription-md5: 7b2c1e47f6d305566aebc0e65e04f5ee\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/z/zeromq3/libzmq3-dev_4.3.4-6_amd64.deb\nSize: 479028\nMD5sum: 39139a5434340cc3994f28a2a188abd4\nSHA256: 08b7252cb31104ca3b466415d39064fb073bc4c9251d0c390bba370bb51612c9"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "locate@4.9.0-4",
+  "homepage": "https://savannah.gnu.org/projects/findutils/",
+  "maintainer": "Andreas Metzler <ametzler@debian.org>",
+  "original_maintainer": null,
+  "sha256": "edf592d09b408de642511e75f000eb5846dc69bc3553e3e13fa69523cc3a5126",
+  "raw_entry": "Package: locate\nSource: findutils\nVersion: 4.9.0-4\nInstalled-Size: 374\nMaintainer: Andreas Metzler <ametzler@debian.org>\nArchitecture: amd64\nReplaces: findutils (<< 4.2.31-2)\nDepends: findutils (>> 4.2.31-1), libc6 (>= 2.34)\nBreaks: slocate (<= 3.1-1.1)\nDescription: maintain and query an index of a directory tree\nMulti-Arch: foreign\nHomepage: https://savannah.gnu.org/projects/findutils/\nDescription-md5: bff4cb1129be08196a6ed2311b3d1fbc\nTag: implemented-in::c, implemented-in::shell, interface::commandline,\n role::program, use::searching\nSection: utils\nPriority: optional\nFilename: pool/main/f/findutils/locate_4.9.0-4_amd64.deb\nSize: 239672\nMD5sum: eb9894601a7cf7c3ef2d277e89a7a9af\nSHA256: edf592d09b408de642511e75f000eb5846dc69bc3553e3e13fa69523cc3a5126"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libgccjit0@12.2.0-14+deb12u1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c42f0a5f2822a6453e10c1e821cd4136459078f680c726c401dea864448c4a4b",
+  "raw_entry": "Package: libgccjit0\nSource: gcc-12\nVersion: 12.2.0-14+deb12u1\nInstalled-Size: 31859\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-12-base (= 12.2.0-14+deb12u1), libgcc-12-dev, binutils, libc6-dev (>= 2.23-1~), libc6 (>= 2.36), libgmp10 (>= 2:6.2.1+dfsg1), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nBreaks: python-gccjit (<< 0.4-4), python3-gccjit (<< 0.4-4)\nDescription: GCC just-in-time compilation (shared library)\nMulti-Arch: same\nHomepage: http://gcc.gnu.org/\nDescription-md5: 78f861084806b36ce34263514298785e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gcc-12/libgccjit0_12.2.0-14+deb12u1_amd64.deb\nSize: 8786428\nMD5sum: fa11f92ea7ad61689f951592b9127b28\nSHA256: c42f0a5f2822a6453e10c1e821cd4136459078f680c726c401dea864448c4a4b"
+}

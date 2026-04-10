@@ -1,0 +1,8 @@
+{
+  "package_id": "libgpod-dev@0.8.3-17+b1",
+  "homepage": "http://www.gtkpod.org/wiki/Libgpod",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "018b431be8f1aea98db763bd545c0bd0c4f94713e382ee4fe9b6644903ea799d",
+  "raw_entry": "Package: libgpod-dev\nSource: libgpod (0.8.3-17)\nVersion: 0.8.3-17+b1\nInstalled-Size: 837\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: libgpod-nogtk-dev (<< 0.8.3-8.1~)\nDepends: libgpod4 (= 0.8.3-17+b1), libglib2.0-dev, libgdk-pixbuf-2.0-dev | libgdk-pixbuf2.0-dev, libimobiledevice-dev\nSuggests: libgpod-doc\nBreaks: libgpod-nogtk-dev (<< 0.8.3-8.1~)\nDescription: development files for libgpod\nMulti-Arch: same\nHomepage: http://www.gtkpod.org/wiki/Libgpod\nDescription-md5: 344168e89c989d05df365c2e722e3f86\nTag: devel::library, implemented-in::c, interface::graphical, interface::x11,\n role::devel-lib, role::program, uitoolkit::gtk\nSection: libdevel\nPriority: optional\nFilename: pool/main/libg/libgpod/libgpod-dev_0.8.3-17+b1_amd64.deb\nSize: 212268\nMD5sum: 366fffcb29b0d140cf51d17c71f374a5\nSHA256: 018b431be8f1aea98db763bd545c0bd0c4f94713e382ee4fe9b6644903ea799d"
+}

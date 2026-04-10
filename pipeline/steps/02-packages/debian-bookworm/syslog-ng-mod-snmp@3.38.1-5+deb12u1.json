@@ -1,0 +1,8 @@
+{
+  "package_id": "syslog-ng-mod-snmp@3.38.1-5+deb12u1",
+  "homepage": "https://www.syslog-ng.com/",
+  "maintainer": "syslog-ng maintainers <syslog-ng-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "e38ebec19a5e3d2714dc6a05c82b42eec54d086c1db35f9afcba6cb9a7028db8",
+  "raw_entry": "Package: syslog-ng-mod-snmp\nSource: syslog-ng\nVersion: 3.38.1-5+deb12u1\nInstalled-Size: 97\nMaintainer: syslog-ng maintainers <syslog-ng-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: syslog-ng-mod-snmptrapd-parser (<< 3.27.1~)\nDepends: libc6 (>= 2.14), libsnmp40 (>= 5.9.3+dfsg), syslog-ng-core (>= 3.38.1-5+deb12u1), syslog-ng-core (<< 3.38.1-5+deb12u1.1~)\nBreaks: syslog-ng-mod-snmptrapd-parser (<< 3.27.1~)\nDescription: Enhanced system logging daemon (SNMP plugin)\nMulti-Arch: foreign\nHomepage: https://www.syslog-ng.com/\nDescription-md5: 19bfe0b8c8d3a681520760a92c04dc05\nSection: admin\nPriority: optional\nFilename: pool/main/s/syslog-ng/syslog-ng-mod-snmp_3.38.1-5+deb12u1_amd64.deb\nSize: 26628\nMD5sum: d9ef705a126663bc186baa27ab4dde4e\nSHA256: e38ebec19a5e3d2714dc6a05c82b42eec54d086c1db35f9afcba6cb9a7028db8"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libatopology-dev@1.2.6.1-1ubuntu1",
+  "homepage": "https://www.alsa-project.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>",
+  "sha256": "c3d12fa11b52aec4abc324d1d89cfc747c113ffbd315f9558abb9eb94a2b8cd7",
+  "raw_entry": "Package: libatopology-dev\nArchitecture: amd64\nVersion: 1.2.6.1-1ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: alsa-lib\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 72\nProvides: libatopology-dev\nDepends: libatopology2 (= 1.2.6.1-1ubuntu1), libasound2-dev\nBreaks: libasound2-dev (<< 1.2.1.1)\nReplaces: libasound2-dev (<< 1.2.1.1)\nFilename: pool/main/a/alsa-lib/libatopology-dev_1.2.6.1-1ubuntu1_amd64.deb\nSize: 11008\nMD5sum: 5681650c2500aad8da679a3d954f0c56\nSHA1: 477d77b92fbd6de07805dd25a5ce1d84db7ecb49\nSHA256: c3d12fa11b52aec4abc324d1d89cfc747c113ffbd315f9558abb9eb94a2b8cd7\nSHA512: 694f4a8828f94b107803b0e0515b261987a4d76e7ef21eec917ddfcbd6736c86d4680417e9d52546170ff273392f0e34e1f36cf7ddfcef8239369f045b04d370\nHomepage: https://www.alsa-project.org/\nDescription: shared library for handling ALSA topology -- development files\nDescription-md5: 8b563948f0e5c358d56ca81fe9b46396"
+}

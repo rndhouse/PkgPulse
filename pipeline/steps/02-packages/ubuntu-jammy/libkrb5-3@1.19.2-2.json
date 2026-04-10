@@ -1,0 +1,8 @@
+{
+  "package_id": "libkrb5-3@1.19.2-2",
+  "homepage": "http://web.mit.edu/kerberos/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Sam Hartman <hartmans@debian.org>",
+  "sha256": "e0f9cbd7d6e9fccd8559a82a48b1dadbd98889840710546c35067b0269f612ee",
+  "raw_entry": "Package: libkrb5-3\nArchitecture: amd64\nVersion: 1.19.2-2\nMulti-Arch: same\nPriority: required\nSection: libs\nSource: krb5\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Sam Hartman <hartmans@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1052\nDepends: libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libk5crypto3 (>= 1.15~beta1), libkeyutils1 (>= 1.5.9), libkrb5support0 (= 1.19.2-2), libssl3 (>= 3.0.0~~alpha1)\nRecommends: krb5-locales\nSuggests: krb5-doc, krb5-user\nBreaks: libapache2-mod-auth-kerb (<= 5.4-2.4), libsmbclient (<= 2:3.6.1-2), sssd (<= 1.2.1-4.3)\nFilename: pool/main/k/krb5/libkrb5-3_1.19.2-2_amd64.deb\nSize: 356212\nMD5sum: bb6088843350f4f5d95f187ed905e182\nSHA1: 7968c45f0371b4bb00269658e9e1aef6087736e1\nSHA256: e0f9cbd7d6e9fccd8559a82a48b1dadbd98889840710546c35067b0269f612ee\nSHA512: 758fd09c922b127014fccf54d4348b3e5067ce2142d37a6550a4f830d4d0c9e3ae88289d9c1709a2f5ce826da0a46138fc4db002b1298f7415f2c99ddaa519de\nHomepage: http://web.mit.edu/kerberos/\nDescription: MIT Kerberos runtime libraries\nTask: minimal, server-minimal\nDescription-md5: 07bb931a85fb24c6a0ef0f62a94bb26c"
+}

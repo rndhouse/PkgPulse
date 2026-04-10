@@ -1,0 +1,8 @@
+{
+  "package_id": "libcpupower-dev@6.1.159-1",
+  "homepage": "https://www.kernel.org/",
+  "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ec75cda06233cbe3fa9d0cb723d218fea70922bd408fdd8f9e60c446a2a60fdf",
+  "raw_entry": "Package: libcpupower-dev\nSource: linux\nVersion: 6.1.159-1\nInstalled-Size: 1069\nMaintainer: Debian Kernel Team <debian-kernel@lists.debian.org>\nArchitecture: amd64\nReplaces: libcpufreq-dev\nProvides: libcpufreq-dev\nDepends: libcpupower1 (= 6.1.159-1)\nConflicts: libcpufreq-dev\nDescription: CPU frequency and voltage scaling tools for Linux (development files)\nHomepage: https://www.kernel.org/\nDescription-md5: e30068375f2173bf13cff561da6a8b6a\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/linux/libcpupower-dev_6.1.159-1_amd64.deb\nSize: 1070604\nMD5sum: 201b962c9a56e0faee500915fa58eb99\nSHA256: ec75cda06233cbe3fa9d0cb723d218fea70922bd408fdd8f9e60c446a2a60fdf"
+}

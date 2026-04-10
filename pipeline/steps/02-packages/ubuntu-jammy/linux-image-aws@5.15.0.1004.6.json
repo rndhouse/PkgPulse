@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-aws@5.15.0.1004.6",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "379ce4371db3ac82829beb0e7ba7ca86b7f761bda357422fadd8d657a2de686e",
+  "raw_entry": "Package: linux-image-aws\nArchitecture: amd64\nVersion: 5.15.0.1004.6\nPriority: optional\nSection: kernel\nSource: linux-meta-aws\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 12\nProvides: virtualbox-guest-modules (= 5.15.0-1004), wireguard-modules (= 1.0.0), zfs-modules (= 2.1.2-1ubuntu3)\nDepends: linux-image-5.15.0-1004-aws, microcode-initrd\nFilename: pool/main/l/linux-meta-aws/linux-image-aws_5.15.0.1004.6_amd64.deb\nSize: 2400\nMD5sum: 68397408727ca39b8855b2e48b367932\nSHA1: 22fa0c1ccb1ab10a2db3996d64ea54888f40dcdd\nSHA256: 379ce4371db3ac82829beb0e7ba7ca86b7f761bda357422fadd8d657a2de686e\nSHA512: a4dea63193f0e68d929f3e67f62da7fbc0b77af58b1fea4c1aab7ba25605e37a02d65a608ae1f5f5f7b78725248578b13bfc48db7464057578ca2dd1f1250e42\nDescription: Linux kernel image for Amazon Web Services (AWS) systems.\nDescription-md5: d48f8260f8c20a3da56fff707dd8ef26"
+}

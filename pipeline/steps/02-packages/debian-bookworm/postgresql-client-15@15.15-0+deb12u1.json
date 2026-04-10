@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-client-15@15.15-0+deb12u1",
+  "homepage": "http://www.postgresql.org/",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1054bbebd7a0d371d0be4bcd8f265210f2d3b26054027fd39cccdace1ccae20f",
+  "raw_entry": "Package: postgresql-client-15\nSource: postgresql-15\nVersion: 15.15-0+deb12u1\nInstalled-Size: 8241\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nProvides: postgresql-client\nDepends: libpq5 (>= 15.15), postgresql-client-common (>= 182~), sensible-utils, libc6 (>= 2.34), liblz4-1 (>= 0.0~r127), libreadline8 (>= 6.0), libssl3 (>= 3.0.0), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: postgresql-15, postgresql-doc-15\nDescription: front-end programs for PostgreSQL 15\nMulti-Arch: foreign\nHomepage: http://www.postgresql.org/\nDescription-md5: dfa598d2d49fa0efc749db97056d87b3\nSection: database\nPriority: optional\nFilename: pool/main/p/postgresql-15/postgresql-client-15_15.15-0+deb12u1_amd64.deb\nSize: 1743348\nMD5sum: 5126da9a4f1c59a018a8783bebf245ea\nSHA256: 1054bbebd7a0d371d0be4bcd8f265210f2d3b26054027fd39cccdace1ccae20f"
+}

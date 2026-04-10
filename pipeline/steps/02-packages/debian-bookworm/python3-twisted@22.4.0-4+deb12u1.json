@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-twisted@22.4.0-4+deb12u1",
+  "homepage": "https://twistedmatrix.com/",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d8194df7c9b8a524ce7d350fcb4c6a734410a2c701f2bfa8c0d3f01864f51f6a",
+  "raw_entry": "Package: python3-twisted\nSource: twisted\nVersion: 22.4.0-4+deb12u1\nInstalled-Size: 12674\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nReplaces: python3-twisted-experimental\nDepends: python3-bcrypt (>= 3.0.0), python3-cryptography (>= 2.5), python3-hamcrest, python3-idna, python3-openssl, python3-service-identity (>= 18.1.0), python3-attr (>= 19.2.0), python3-automat (>= 0.8.0), python3-constantly, python3-hyperlink, python3-incremental (>= 21.3.0), python3-zope.interface (>= 4.4.2), python3:any\nSuggests: python3-pampy, python3-serial, python3-tk, python3-wxgtk4.0\nConflicts: python3-twisted-experimental\nBreaks: python3-h2 (<< 3.0.0), python3-treq (<< 20.9.0)\nDescription: Event-based framework for internet applications\nHomepage: https://twistedmatrix.com/\nDescription-md5: b043b8fbcb0f933afbb8bed2bd47d163\nSection: python\nPriority: optional\nFilename: pool/main/t/twisted/python3-twisted_22.4.0-4+deb12u1_all.deb\nSize: 1983948\nMD5sum: 44b0bbfa891ace2236f983b7de29868a\nSHA256: d8194df7c9b8a524ce7d350fcb4c6a734410a2c701f2bfa8c0d3f01864f51f6a"
+}

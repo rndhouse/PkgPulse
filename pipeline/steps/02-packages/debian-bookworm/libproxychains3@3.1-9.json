@@ -1,0 +1,8 @@
+{
+  "package_id": "libproxychains3@3.1-9",
+  "homepage": "http://proxychains.sourceforge.net",
+  "maintainer": "Daniel Echeverri <epsilon@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5dca56573403d02d4e05878a18cf63977a805b1117c646812739d12b2d77bb66",
+  "raw_entry": "Package: libproxychains3\nSource: proxychains\nVersion: 3.1-9\nInstalled-Size: 47\nMaintainer: Daniel Echeverri <epsilon@debian.org>\nArchitecture: amd64\nReplaces: proxychains (<< 3.1-1)\nDepends: libc6 (>= 2.7)\nRecommends: dnsutils\nSuggests: proxychains\nBreaks: proxychains (<< 3.1-1)\nDescription: proxy chains -- shared library (runtime)\nMulti-Arch: same\nHomepage: http://proxychains.sourceforge.net\nDescription-md5: fe57e55b13b40fe87add5c5ff5856975\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/proxychains/libproxychains3_3.1-9_amd64.deb\nSize: 15364\nMD5sum: 0c97ff72088261bd2b9943e612a6a7d4\nSHA256: 5dca56573403d02d4e05878a18cf63977a805b1117c646812739d12b2d77bb66"
+}

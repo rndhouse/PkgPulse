@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-xattr@0.10.1-1",
+  "homepage": "https://github.com/xattr/xattr",
+  "maintainer": "Federico Ceratto <federico@debian.org>",
+  "original_maintainer": null,
+  "sha256": "24d162803ee1d86341c2770bdc91719d89580a7c3a068e1477d866a9685f17c3",
+  "raw_entry": "Package: python3-xattr\nSource: python-xattr\nVersion: 0.10.1-1\nInstalled-Size: 70\nMaintainer: Federico Ceratto <federico@debian.org>\nArchitecture: amd64\nProvides: python3-pyxattr\nDepends: python3 (>= 3~), python3-cffi-backend-api-min (<= 9729), python3-cffi-backend-api-max (>= 9729), python3:any, libc6 (>= 2.4)\nConflicts: python3-pyxattr\nDescription: module for manipulating filesystem extended attributes - Python 3\nHomepage: https://github.com/xattr/xattr\nDescription-md5: 58b45fd1f3219493478e8bc53bdc67cc\nSection: python\nPriority: optional\nFilename: pool/main/p/python-xattr/python3-xattr_0.10.1-1_amd64.deb\nSize: 16180\nMD5sum: 9a9fb7e8235db36e34fe656a31209ea6\nSHA256: 24d162803ee1d86341c2770bdc91719d89580a7c3a068e1477d866a9685f17c3"
+}

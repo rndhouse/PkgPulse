@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-multilib-powerpc-linux-gnu@4:12.2.0-5",
+  "homepage": null,
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7ff50cd7061cd5232a23d090bad9d54a66162809e842dd95b1040dae3799b475",
+  "raw_entry": "Package: gcc-multilib-powerpc-linux-gnu\nSource: gcc-defaults-ports (1.204)\nVersion: 4:12.2.0-5\nInstalled-Size: 6\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: cpp-powerpc-linux-gnu (= 4:12.2.0-5), gcc-powerpc-linux-gnu (= 4:12.2.0-5), gcc-12-multilib-powerpc-linux-gnu (>= 12.2.0-1~)\nRecommends: libc6-dev-powerpc-cross | libc-dev-powerpc-cross\nSuggests: make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb-powerpc-linux-gnu, gcc-doc\nDescription: GNU C compiler for the powerpc architecture\nDescription-md5: f04c912445b670b2ab129b21d4a47762\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-defaults-ports/gcc-multilib-powerpc-linux-gnu_12.2.0-5_amd64.deb\nSize: 1080\nMD5sum: 3f5ef3a3766a5cd0c892f16dd80412f8\nSHA256: 7ff50cd7061cd5232a23d090bad9d54a66162809e842dd95b1040dae3799b475"
+}

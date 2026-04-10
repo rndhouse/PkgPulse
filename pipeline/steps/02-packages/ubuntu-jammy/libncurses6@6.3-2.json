@@ -1,0 +1,8 @@
+{
+  "package_id": "libncurses6@6.3-2",
+  "homepage": "https://invisible-island.net/ncurses/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Craig Small <csmall@debian.org>",
+  "sha256": "239fd28cbbda7c69acd680ee2228e3c8726ee811673ec0932951f8ca24de2787",
+  "raw_entry": "Package: libncurses6\nArchitecture: amd64\nVersion: 6.3-2\nMulti-Arch: same\nPriority: required\nSection: libs\nSource: ncurses\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Craig Small <csmall@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 329\nDepends: libtinfo6 (= 6.3-2), libc6 (>= 2.34)\nRecommends: libgpm2\nBreaks: cowdancer (<< 0.89~)\nFilename: pool/main/n/ncurses/libncurses6_6.3-2_amd64.deb\nSize: 111266\nMD5sum: 8ff8f7e39080072753e6a4e7c4f0401f\nSHA1: a36b9eeed874aa3935ce0e7f8dbab50aff4aae16\nSHA256: 239fd28cbbda7c69acd680ee2228e3c8726ee811673ec0932951f8ca24de2787\nSHA512: b6dfe078c3126a4c5acc58025d16ac501afb7b76b5a53de6be4d9412e40e1fde7717d36b57bc27e39311a2ca0c1b45bcea5721db0eeefe58ff01856b8553ed4b\nHomepage: https://invisible-island.net/ncurses/\nDescription: shared libraries for terminal handling\nTask: minimal, server-minimal\nDescription-md5: 599cbbcff16d09b3b4643d84f37643fd"
+}

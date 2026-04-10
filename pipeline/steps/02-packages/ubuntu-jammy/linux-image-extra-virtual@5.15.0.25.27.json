@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-extra-virtual@5.15.0.25.27",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "91adf9c1198203741631f86d30c1a0f03fb3adc87694505877907bf489057335",
+  "raw_entry": "Package: linux-image-extra-virtual\nArchitecture: amd64\nVersion: 5.15.0.25.27\nPriority: optional\nSection: kernel\nSource: linux-meta\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 19\nProvides: kernel-testing--linux--modules-extra--virtual\nDepends: linux-image-generic (= 5.15.0.25.27)\nFilename: pool/main/l/linux-meta/linux-image-extra-virtual_5.15.0.25.27_amd64.deb\nSize: 1684\nMD5sum: b99637d909622defb9ce08955f535cea\nSHA1: 633058c50dcd140cf2f1c4342b990b021ac441cf\nSHA256: 91adf9c1198203741631f86d30c1a0f03fb3adc87694505877907bf489057335\nSHA512: effdd40da58d9c64d6136e7f94c98578cc66cdcb256edbda836ab45dc96e5e641b0c2c12de5f4d4578ab14fd8b48b73e94b7250e9e1224f0e74a7d2fc4e5cc98\nDescription: Extra drivers for Virtual Linux kernel image\nDescription-md5: 9294e4085f6284a282d73159409194a6"
+}

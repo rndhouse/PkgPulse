@@ -1,0 +1,8 @@
+{
+  "package_id": "g++@4:12.2.0-3",
+  "homepage": null,
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "26c451a660728cf7c15548a281e17eef2f36fab28499371e83fc2d3accb499d7",
+  "raw_entry": "Package: g++\nSource: gcc-defaults (1.203)\nVersion: 4:12.2.0-3\nInstalled-Size: 14\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nProvides: c++-compiler, g++-x86-64-linux-gnu (= 4:12.2.0-3)\nDepends: cpp (= 4:12.2.0-3), gcc (= 4:12.2.0-3), g++-12 (>= 12.2.0-1~), gcc-12 (>= 12.2.0-1~)\nSuggests: g++-multilib\nDescription: GNU C++ compiler\nDescription-md5: 4d44b18774ae5123b7c3f70d940cf655\nBuild-Essential: yes\nTag: devel::compiler, devel::lang:c, devel::lang:c++, devel::library,\n implemented-in::c, interface::commandline, role::devel-lib,\n role::dummy, role::metapackage, role::program, suite::gnu,\n works-with::software:source\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-defaults/g++_12.2.0-3_amd64.deb\nSize: 1356\nMD5sum: ee1214564633e8a0ec102e218b4c66ca\nSHA256: 26c451a660728cf7c15548a281e17eef2f36fab28499371e83fc2d3accb499d7"
+}

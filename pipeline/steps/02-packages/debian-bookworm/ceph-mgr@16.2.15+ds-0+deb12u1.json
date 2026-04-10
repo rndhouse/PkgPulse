@@ -1,0 +1,8 @@
+{
+  "package_id": "ceph-mgr@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5e448252f3c98efadaaaeef3123ac0b3ad917b7c231245e47de165901da57ea2",
+  "raw_entry": "Package: ceph-mgr\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 4985\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: ceph-base (= 16.2.15+ds-0+deb12u1), ceph-mgr-modules-core (<< 16.2.15+ds-0+deb12u1.1~), ceph-mgr-modules-core (>= 16.2.15+ds-0+deb12u1), python3-bcrypt, python3-cherrypy3, python3-jwt, python3-openssl, python3-pecan, python3-requests, python3-werkzeug, libboost-python1.74.0 (>= 1.74.0+ds1), libboost-python1.74.0-py311, libc6 (>= 2.34), libfmt9 (>= 9.1.0+ds1), libgcc-s1 (>= 3.0), libpython3.11 (>= 3.11.0), librados2 (>= 16.2.15+ds), libstdc++6 (>= 12)\nSuggests: ceph-mgr-dashboard, ceph-mgr-diskprediction-local, ceph-mgr-rook\nDescription: manager for the ceph distributed file system\nHomepage: http://ceph.com/\nDescription-md5: 749cc8e373d9ddb619b2b98fce8761a4\nSection: admin\nPriority: optional\nFilename: pool/main/c/ceph/ceph-mgr_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 1469640\nMD5sum: a38469dd13c5df751762855b5f2c3c86\nSHA256: 5e448252f3c98efadaaaeef3123ac0b3ad917b7c231245e47de165901da57ea2"
+}

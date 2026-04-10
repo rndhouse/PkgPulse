@@ -1,0 +1,8 @@
+{
+  "package_id": "freezer-scheduler@13.0.0-2",
+  "homepage": "https://wiki.openstack.org/wiki/Freezer",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "04b1ac73d8072c72c052fea3d87bc1cb715984234b5f8a249d4b6632c14335a4",
+  "raw_entry": "Package: freezer-scheduler\nSource: freezer\nVersion: 13.0.0-2\nInstalled-Size: 153\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, debconf, python3-freezer (= 13.0.0-2), python3-keystoneclient, python3-openstackclient, python3-pastescript, q-text-as-data, debconf (>= 0.5) | debconf-2.0, lsb-base (>= 3.0-6)\nDescription: OpenStack backup restore and disaster recovery service\nHomepage: https://wiki.openstack.org/wiki/Freezer\nDescription-md5: ba2c7d00770949e810a50d242e7b274e\nSection: net\nPriority: optional\nFilename: pool/main/f/freezer/freezer-scheduler_13.0.0-2_all.deb\nSize: 22232\nMD5sum: 123b9e7d483c5179d67724975e829635\nSHA256: 04b1ac73d8072c72c052fea3d87bc1cb715984234b5f8a249d4b6632c14335a4"
+}

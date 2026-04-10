@@ -1,0 +1,8 @@
+{
+  "package_id": "libcrypt1@1:4.4.27-1",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Marco d'Itri <md@linux.it>",
+  "sha256": "3fa566e9f861a08736cbc5a97562d9d6e4f0c00450fbeafcb6d7583423b04a98",
+  "raw_entry": "Package: libcrypt1\nArchitecture: amd64\nVersion: 1:4.4.27-1\nMulti-Arch: same\nPriority: required\nSection: libs\nSource: libxcrypt\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Marco d'Itri <md@linux.it>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 225\nDepends: libc6 (>= 2.25)\nConflicts: libpam0g (<< 1.4.0-10)\nReplaces: libc6 (<< 2.29-4)\nFilename: pool/main/libx/libxcrypt/libcrypt1_4.4.27-1_amd64.deb\nSize: 82004\nMD5sum: 2871cc696ea53e2b9fbd7036d3aaf4ff\nSHA1: 19ef82a5230144b9b56e46cd2c912ca5f4078e3b\nSHA256: 3fa566e9f861a08736cbc5a97562d9d6e4f0c00450fbeafcb6d7583423b04a98\nSHA512: fb172883860959908f871bdf641516961faf7a0fa1343bf485b79304ef462e68f98e0da9c0cad0184e90b78333a9b7a7487ba7d7fdb54f6eb1da7fdee59696c0\nDescription: libcrypt shared library\nTask: minimal, server-minimal\nProtected: yes\nImportant: yes\nDescription-md5: deac8c9adc422e925bdaf6bffdd3e875"
+}

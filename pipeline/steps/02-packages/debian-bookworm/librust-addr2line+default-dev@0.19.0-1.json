@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-addr2line+default-dev@0.19.0-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "b64b31fba11e869cd3901b5fe6d2668ab3df3717a078f16b7a42e86e7fdfeb7f",
+  "raw_entry": "Package: librust-addr2line+default-dev\nSource: rust-addr2line\nVersion: 0.19.0-1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-addr2line-0+default-dev (= 0.19.0-1), librust-addr2line-0.19+default-dev (= 0.19.0-1), librust-addr2line-0.19.0+default-dev (= 0.19.0-1)\nDepends: librust-addr2line-dev (= 0.19.0-1), librust-addr2line+rustc-demangle-dev (= 0.19.0-1), librust-addr2line+cpp-demangle-dev (= 0.19.0-1), librust-addr2line+std-object-dev (= 0.19.0-1)\nDescription: Cross-platform symbolication library - feature \"default\"\nMulti-Arch: same\nDescription-md5: 98512ec885c1e43aad9cca9f76248b4b\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-addr2line/librust-addr2line+default-dev_0.19.0-1_amd64.deb\nSize: 1200\nMD5sum: 225594a3da5db1e7aa81ed3d537b1777\nSHA256: b64b31fba11e869cd3901b5fe6d2668ab3df3717a078f16b7a42e86e7fdfeb7f"
+}

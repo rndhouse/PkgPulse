@@ -1,0 +1,28 @@
+{
+  "package_id": "leveldb-doc@1.23-4",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/google/leveldb",
+  "normalized_github_url": "https://github.com/google/leveldb",
+  "canonical_repo_url": "https://github.com/google/leveldb",
+  "canonical_repo_slug": "google/leveldb",
+  "requested_owner": "google",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_responsive_steward_registry"
+  ],
+  "known_responsive_steward": {
+    "responsive_steward_slug": "google",
+    "display_name": "Google",
+    "kind": "corporation",
+    "primary_github_owner": "google",
+    "matched_github_owner": "google",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "google.com"
+    ],
+    "assumptions_applied": [
+      "known_responsive_steward_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

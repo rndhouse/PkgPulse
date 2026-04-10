@@ -1,0 +1,8 @@
+{
+  "package_id": "libsqlite3-tcl@3.40.1-2+deb12u2",
+  "homepage": "https://www.sqlite.org/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "beb8cac71903e3aa3b7cf896b28c1c43db25390079db2e5fda2c44545077fbb3",
+  "raw_entry": "Package: libsqlite3-tcl\nSource: sqlite3\nVersion: 3.40.1-2+deb12u2\nInstalled-Size: 290\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libsqlite3-0 (>= 3.38.0)\nSuggests: sqlite3-doc\nDescription: SQLite 3 Tcl bindings\nHomepage: https://www.sqlite.org/\nDescription-md5: cb33fef2641311d660662ee9d18d437c\nTag: role::shared-lib, works-with::db\nSection: interpreters\nPriority: optional\nFilename: pool/main/s/sqlite3/libsqlite3-tcl_3.40.1-2+deb12u2_amd64.deb\nSize: 244360\nMD5sum: 457b42e677164d4e1d93345a53779a46\nSHA256: beb8cac71903e3aa3b7cf896b28c1c43db25390079db2e5fda2c44545077fbb3"
+}

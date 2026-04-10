@@ -1,0 +1,8 @@
+{
+  "package_id": "mew@1:6.8-17",
+  "homepage": "https://www.mew.org/",
+  "maintainer": "Tatsuya Kinoshita <tats@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a11057a351575328a88026046beff011eba7ca8601859bd2d0a058722633b883",
+  "raw_entry": "Package: mew\nVersion: 1:6.8-17\nInstalled-Size: 2319\nMaintainer: Tatsuya Kinoshita <tats@debian.org>\nArchitecture: all\nReplaces: mew-beta\nProvides: imap-client, mail-reader, news-reader\nDepends: mew-bin, emacsen-common\nRecommends: emacs-nox | emacs\nSuggests: sensible-utils, w3m-el, gnupg | gnupg1, gpgsm, ssh, wv, xlhtml, ppthtml, compface, netpbm, x-face-el, mu-cite, mule-ucs, bogofilter | bsfilter | spamassassin, hyperestraier, namazu2, namazu2-index-tools, mhc\nConflicts: mew-beta\nDescription: mail reader supporting PGP/MIME for Emacs\nHomepage: https://www.mew.org/\nDescription-md5: 8fc697b142090d8f7879bd7c8688fd0f\nTag: interface::commandline, mail::imap, mail::pop, mail::smtp,\n mail::user-agent, network::client, protocol::imap, protocol::nntp,\n protocol::pop3, protocol::smtp, role::program, security::cryptography,\n suite::emacs, use::editing, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/m/mew/mew_6.8-17_all.deb\nSize: 659108\nMD5sum: 3357336a183284fb26ae854d8b017b37\nSHA256: a11057a351575328a88026046beff011eba7ca8601859bd2d0a058722633b883"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-tokio-openssl-dev@0.6.3-1+b1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "4bc02866d51ac4482dfdd54877b62e9e9bf37e629e6b7f7dc2088739654d99e2",
+  "raw_entry": "Package: librust-tokio-openssl-dev\nSource: rust-tokio-openssl (0.6.3-1)\nVersion: 0.6.3-1+b1\nInstalled-Size: 56\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-tokio-openssl+default-dev (= 0.6.3-1+b1), librust-tokio-openssl-0+default-dev (= 0.6.3-1+b1), librust-tokio-openssl-0-dev (= 0.6.3-1+b1), librust-tokio-openssl-0.6+default-dev (= 0.6.3-1+b1), librust-tokio-openssl-0.6-dev (= 0.6.3-1+b1), librust-tokio-openssl-0.6.3+default-dev (= 0.6.3-1+b1), librust-tokio-openssl-0.6.3-dev (= 0.6.3-1+b1)\nDepends: librust-futures-util-0.3-dev, librust-openssl-0.10+default-dev (>= 0.10.32-~~), librust-openssl-sys-0.9+default-dev, librust-tokio-1+default-dev\nDescription: SSL streams for Tokio backed by OpenSSL - Rust source code\nMulti-Arch: same\nDescription-md5: 2e1071a36329c06beef4da844771e03c\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-tokio-openssl/librust-tokio-openssl-dev_0.6.3-1+b1_amd64.deb\nSize: 13656\nMD5sum: 35cd77f5f8f6da926074c88868c5ea2b\nSHA256: 4bc02866d51ac4482dfdd54877b62e9e9bf37e629e6b7f7dc2088739654d99e2"
+}

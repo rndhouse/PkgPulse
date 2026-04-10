@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-trust-dns-server+dns-over-https-rustls-dev@0.22.0-2",
+  "homepage": "http://www.trust-dns.org/index.html",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "31dbd970575633a008466b74931a9dbbebeffe75aa18d05708b89a1b02191479",
+  "raw_entry": "Package: librust-trust-dns-server+dns-over-https-rustls-dev\nSource: rust-trust-dns-server\nVersion: 0.22.0-2\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-trust-dns-server-0+dns-over-https-rustls-dev (= 0.22.0-2), librust-trust-dns-server-0.22+dns-over-https-rustls-dev (= 0.22.0-2), librust-trust-dns-server-0.22.0+dns-over-https-rustls-dev (= 0.22.0-2)\nDepends: librust-trust-dns-server-dev (= 0.22.0-2), librust-trust-dns-server+dns-over-https-dev (= 0.22.0-2), librust-trust-dns-server+dns-over-rustls-dev (= 0.22.0-2), librust-trust-dns-server+tokio-rustls-dev (= 0.22.0-2), librust-trust-dns-client-0.22+dns-over-https-rustls-dev, librust-trust-dns-proto-0.22+dns-over-https-rustls-dev, librust-trust-dns-resolver-0.22+dns-over-https-rustls-dev, librust-trust-dns-resolver-0.22+serde-config-dev\nDescription: Trust-DNS is a safe and secure DNS server with DNSSec support - feature \"dns-over-https-rustls\"\nMulti-Arch: same\nHomepage: http://www.trust-dns.org/index.html\nDescription-md5: fb893a0a6b14dc7d49a3d3b47e36759c\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-trust-dns-server/librust-trust-dns-server+dns-over-https-rustls-dev_0.22.0-2_amd64.deb\nSize: 1508\nMD5sum: 888719e78ac942726195af0e67ed55c9\nSHA256: 31dbd970575633a008466b74931a9dbbebeffe75aa18d05708b89a1b02191479"
+}

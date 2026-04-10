@@ -1,0 +1,8 @@
+{
+  "package_id": "libghc-regex-compat-doc@0.95.2.1-1",
+  "homepage": "https://wiki.haskell.org/Regular_expressions",
+  "maintainer": "Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2715555d839f315dba91a1d9c9cbde473e01c756bcf657bfa8c83067d16b595d",
+  "raw_entry": "Package: libghc-regex-compat-doc\nSource: haskell-regex-compat\nVersion: 0.95.2.1-1\nInstalled-Size: 215\nMaintainer: Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: haskell-regex-compat-doc (<< 0.92-5)\nProvides: haskell-regex-compat-doc\nDepends: haddock-interface-38, sgml-base (>= 1.28)\nRecommends: ghc-doc, libghc-regex-base-doc, libghc-regex-compat-dev, libghc-regex-posix-doc, libjs-mathjax\nSuggests: libghc-regex-compat-prof\nConflicts: haskell-regex-compat-doc (<< 0.92-5)\nDescription: API documentation for regex-compat Haskell library\nHomepage: https://wiki.haskell.org/Regular_expressions\nDescription-md5: 62e5f98515140fc0f0d654d9265a9a71\nTag: devel::doc, devel::lang:haskell, role::documentation\nSection: doc\nPriority: optional\nFilename: pool/main/h/haskell-regex-compat/libghc-regex-compat-doc_0.95.2.1-1_all.deb\nSize: 45480\nMD5sum: 7c62b684fde69b2b282f4a44c3cd9a95\nSHA256: 2715555d839f315dba91a1d9c9cbde473e01c756bcf657bfa8c83067d16b595d"
+}

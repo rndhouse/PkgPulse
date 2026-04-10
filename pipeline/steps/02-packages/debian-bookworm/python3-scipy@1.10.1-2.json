@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-scipy@1.10.1-2",
+  "homepage": "https://www.scipy.org/",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "75175eb18aa9ef6424c69050a751335fe686c24b65bc1773d0769a74a21c869d",
+  "raw_entry": "Package: python3-scipy\nSource: scipy\nVersion: 1.10.1-2\nInstalled-Size: 62518\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: amd64\nDepends: python3-decorator, python3-numpy (>= 1:1.22.0), python3-pythran, python3-numpy-abi9, python3 (<< 3.12), python3 (>= 3.11~), python3:any, libblas3 | libblas.so.3, libc6 (>= 2.35), libgcc-s1 (>= 4.0), libgfortran5 (>= 8), liblapack3 | liblapack.so.3, liblbfgsb0 (>= 3.0+dfsg.4), libstdc++6 (>= 12)\nRecommends: g++ | c++-compiler, python3-pil\nSuggests: python-scipy-doc\nBreaks: python3-skbio (<< 0.5.8-3~)\nDescription: scientific tools for Python 3\nMulti-Arch: foreign\nHomepage: https://www.scipy.org/\nDescription-md5: 10a513a129149372e732d5540d7328d0\nTag: devel::lang:python, devel::library, field::mathematics,\n implemented-in::c, implemented-in::python, role::devel-lib\nSection: python\nPriority: optional\nFilename: pool/main/s/scipy/python3-scipy_1.10.1-2_amd64.deb\nSize: 15210448\nMD5sum: 2792ad8bf37429d5325fbef2ff2593ca\nSHA256: 75175eb18aa9ef6424c69050a751335fe686c24b65bc1773d0769a74a21c869d"
+}

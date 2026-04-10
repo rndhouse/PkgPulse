@@ -1,0 +1,8 @@
+{
+  "package_id": "php8.2-imagick@3.7.0-4",
+  "homepage": "http://pecl.php.net/package/imagick",
+  "maintainer": "Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f7b6826d02abf5e114b5280d734f19d901ec2420baa8137ae5402d7eba9bd8fa",
+  "raw_entry": "Package: php8.2-imagick\nSource: php-imagick\nVersion: 3.7.0-4\nInstalled-Size: 480\nMaintainer: Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>\nArchitecture: amd64\nReplaces: php-imagick (<< 3.7.0-4~)\nProvides: php-imagick\nDepends: php8.2-common, phpapi-20220829, libc6 (>= 2.33), libgomp1 (>= 9), libmagickcore-6.q16-6 (>= 8:6.9.10.2), libmagickwand-6.q16-6 (>= 8:6.9.10.2)\nPre-Depends: php-common (>= 2:69~)\nRecommends: fonts-dejavu-core, ghostscript\nBreaks: php-imagick (<< 3.7.0-4~)\nDescription: Provides a wrapper to the ImageMagick library\nHomepage: http://pecl.php.net/package/imagick\nDescription-md5: 1b0be74175e2a8655593a6b583950eed\nSection: php\nPriority: optional\nFilename: pool/main/p/php-imagick/php8.2-imagick_3.7.0-4_amd64.deb\nSize: 98388\nMD5sum: 1d40ab28a9ca817536feb6f330cfbb36\nSHA256: f7b6826d02abf5e114b5280d734f19d901ec2420baa8137ae5402d7eba9bd8fa"
+}

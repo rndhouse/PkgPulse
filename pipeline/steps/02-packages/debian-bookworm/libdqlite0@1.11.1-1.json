@@ -1,0 +1,8 @@
+{
+  "package_id": "libdqlite0@1.11.1-1",
+  "homepage": "https://github.com/canonical/dqlite",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d7a2afb1e22b6336612e5e64ff8275a81a47718a743f4b062fd48b60014fd1ac",
+  "raw_entry": "Package: libdqlite0\nSource: dqlite\nVersion: 1.11.1-1\nInstalled-Size: 198\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.17), libraft2 (>= 0.14.0), libsqlite3-0 (>= 3.8.7), libuv1 (>= 1.8.0~)\nDescription: Raft Consensus protocol implementation - shared library\nMulti-Arch: same\nHomepage: https://github.com/canonical/dqlite\nDescription-md5: 349b6ffd4b764d541d60dd97010a93f2\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dqlite/libdqlite0_1.11.1-1_amd64.deb\nSize: 63544\nMD5sum: 7def512020ee1bf414b1a7d1a4df6466\nSHA256: d7a2afb1e22b6336612e5e64ff8275a81a47718a743f4b062fd48b60014fd1ac"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "sanlock@3.8.5-1+b1",
+  "homepage": "https://www.pagure.io/sanlock/",
+  "maintainer": "Håvard F. Aasen <havard.f.aasen@pfft.no>",
+  "original_maintainer": null,
+  "sha256": "1ebe8bc76bf13c9278ec34ba437b271e698f1681f8b6a2f896818ed2703aec78",
+  "raw_entry": "Package: sanlock\nSource: sanlock (3.8.5-1)\nVersion: 3.8.5-1+b1\nInstalled-Size: 357\nMaintainer: Håvard F. Aasen <havard.f.aasen@pfft.no>\nArchitecture: amd64\nDepends: libaio1 (>= 0.3.93), libblkid1 (>= 2.17.2), libc6 (>= 2.34), libsanlock1 (>= 3.8.2), libuuid1 (>= 2.16), adduser\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: sanlk-reset, python3-sanlock\nDescription: Shared storage lock manager\nHomepage: https://www.pagure.io/sanlock/\nDescription-md5: bd141da626ec78be3673c3046a692c21\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/sanlock/sanlock_3.8.5-1+b1_amd64.deb\nSize: 138104\nMD5sum: e1210b4604f121d6fa8b2d6257371327\nSHA256: 1ebe8bc76bf13c9278ec34ba437b271e698f1681f8b6a2f896818ed2703aec78"
+}

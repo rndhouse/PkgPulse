@@ -1,0 +1,8 @@
+{
+  "package_id": "apache2-suexec-custom@2.4.66-1~deb12u1",
+  "homepage": "https://httpd.apache.org/",
+  "maintainer": "Debian Apache Maintainers <debian-apache@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "aa8ca7549071820c9059678e08d6602d6e04d0d9e1b80cf56a2f0f43c039edde",
+  "raw_entry": "Package: apache2-suexec-custom\nSource: apache2\nVersion: 2.4.66-1~deb12u1\nInstalled-Size: 199\nMaintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>\nArchitecture: amd64\nProvides: apache2-suexec\nDepends: apache2-bin, libc6 (>= 2.34)\nDescription: Apache HTTP Server configurable suexec program for mod_suexec\nHomepage: https://httpd.apache.org/\nDescription-md5: 116f52596e88b0c7717e1f4973ada661\nTag: suite::apache\nSection: httpd\nPriority: optional\nFilename: pool/main/a/apache2/apache2-suexec-custom_2.4.66-1~deb12u1_amd64.deb\nSize: 149028\nMD5sum: d6afff28e16c062cd58209f29624a7e2\nSHA256: aa8ca7549071820c9059678e08d6602d6e04d0d9e1b80cf56a2f0f43c039edde"
+}

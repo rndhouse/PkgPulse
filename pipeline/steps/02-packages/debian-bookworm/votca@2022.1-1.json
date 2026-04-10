@@ -1,0 +1,8 @@
+{
+  "package_id": "votca@2022.1-1",
+  "homepage": "https://www.votca.org/",
+  "maintainer": "Debichem Team <debichem-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1309a8666fa41df1cd902c241527bec8e42781248ef58d11984e434918dda59c",
+  "raw_entry": "Package: votca\nVersion: 2022.1-1\nInstalled-Size: 3294\nMaintainer: Debichem Team <debichem-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: votca-csg (<< 2022~), votca-tools (<< 2022~), votca-xtp (<< 2022~)\nProvides: votca-csg, votca-tools, votca-xtp\nDepends: votca-data (= 2022.1-1), libboost-program-options1.74.0 (>= 1.74.0), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgomp1 (>= 4.9), libhdf5-103-1, libhdf5-cpp-103-1 (>= 1.10.8), libstdc++6 (>= 11), libvotca-2022 (>= 2022.1)\nRecommends: python3:any\nSuggests: votca-tutorials\nBreaks: votca-csg (<< 2022~), votca-tools (<< 2022~), votca-xtp (<< 2022~)\nDescription: Molecular dynamics analysis - coarse-graining and charge transport\nHomepage: https://www.votca.org/\nDescription-md5: 8ab80a12f7c57898d20a874949567f82\nSection: science\nPriority: optional\nFilename: pool/main/v/votca/votca_2022.1-1_amd64.deb\nSize: 627708\nMD5sum: ced66d86b7f63d5f9a3e805486c42ae7\nSHA256: 1309a8666fa41df1cd902c241527bec8e42781248ef58d11984e434918dda59c"
+}

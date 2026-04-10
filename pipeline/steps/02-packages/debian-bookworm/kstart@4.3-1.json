@@ -1,0 +1,8 @@
+{
+  "package_id": "kstart@4.3-1",
+  "homepage": "https://www.eyrie.org/~eagle/software/kstart/",
+  "maintainer": "Russ Allbery <rra@debian.org>",
+  "original_maintainer": null,
+  "sha256": "22528b1054f30dd6532d04422bd6a4fed769cdb54f900ab10dfb0445aa03ddf5",
+  "raw_entry": "Package: kstart\nVersion: 4.3-1\nInstalled-Size: 145\nMaintainer: Russ Allbery <rra@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.26), libkeyutils1 (>= 1.4), libkrb5-3 (>= 1.10+dfsg~alpha1)\nDescription: Kerberos kinit supporting AFS and ticket refreshing\nHomepage: https://www.eyrie.org/~eagle/software/kstart/\nDescription-md5: b0e0a4c811a8298797976c50aad2caba\nTag: implemented-in::c, interface::commandline, network::client,\n protocol::kerberos, role::program, security::authentication, use::login\nSection: net\nPriority: optional\nFilename: pool/main/k/kstart/kstart_4.3-1_amd64.deb\nSize: 63044\nMD5sum: e5dac0faf181e27f7426dfb30f61353b\nSHA256: 22528b1054f30dd6532d04422bd6a4fed769cdb54f900ab10dfb0445aa03ddf5"
+}

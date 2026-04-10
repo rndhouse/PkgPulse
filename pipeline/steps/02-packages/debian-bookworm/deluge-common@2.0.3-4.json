@@ -1,0 +1,8 @@
+{
+  "package_id": "deluge-common@2.0.3-4",
+  "homepage": "https://www.deluge-torrent.org/",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "5e76b5371a082e8e479a80cebdd50d160e50e3f0065ff2007a3828b7d58a9e47",
+  "raw_entry": "Package: deluge-common\nSource: deluge\nVersion: 2.0.3-4\nInstalled-Size: 3673\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: all\nReplaces: deluge-core (<< 1.2.0~rc1-1), deluge-torrent (<< 1.0.7.dfsg-1), deluge-torrent-common (<< 1.0.7.dfsg-1)\nDepends: python3-chardet, python3-mako, python3-openssl, python3-pil, python3-pyasn1, python3-rencode, python3-setproctitle, python3-six, python3-twisted (>= 11.1), python3-xdg, python3-zope.interface, python3:any, python3-pkg-resources\nRecommends: python3-geoip, geoip-database, python3-dbus\nBreaks: deluge-core (<< 1.2.0~rc1-1), deluge-torrent (<< 1.0.7.dfsg-1), deluge-torrent-common (<< 1.0.7.dfsg-1)\nDescription: bittorrent client written in Python/PyGTK (common files)\nHomepage: https://www.deluge-torrent.org/\nDescription-md5: fda95b1a3c5d8042a9fcefb1948c4537\nTag: protocol::bittorrent, role::app-data, role::program, use::downloading\nSection: net\nPriority: optional\nFilename: pool/main/d/deluge/deluge-common_2.0.3-4_all.deb\nSize: 614836\nMD5sum: 77a1d082887eb3640a408cefa0625178\nSHA256: 5e76b5371a082e8e479a80cebdd50d160e50e3f0065ff2007a3828b7d58a9e47"
+}

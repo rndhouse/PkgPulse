@@ -1,0 +1,8 @@
+{
+  "package_id": "sway@1.7-6",
+  "homepage": "http://swaywm.org",
+  "maintainer": "Sway and related packages team <team+swaywm@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0ea541540d7d6ab1c520ce8f8ace7892d07454c99d62375392f47045d213e8d6",
+  "raw_entry": "Package: sway\nVersion: 1.7-6\nInstalled-Size: 875\nMaintainer: Sway and related packages team <team+swaywm@tracker.debian.org>\nArchitecture: amd64\nDepends: libgl1-mesa-dri, swaybg, polkitd, libc6 (>= 2.34), libcairo2 (>= 1.10.0), libevdev2 (>= 0.9.1), libgdk-pixbuf-2.0-0 (>= 2.31.1), libgles2, libglib2.0-0 (>= 2.12.0), libinput10 (>= 1.6.0), libjson-c5 (>= 0.15), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.22.0), libpcre2-8-0 (>= 10.22), libpixman-1-0 (>= 0.25.2), libsystemd0 (>= 243), libudev1 (>= 183), libwayland-client0 (>= 1.20.0), libwayland-cursor0 (>= 1.20.0), libwayland-server0 (>= 1.20.0), libwlroots10 (>= 0.15.0), libxcb1, libxkbcommon0 (>= 0.7.0)\nRecommends: suckless-tools, sway-backgrounds, foot\nSuggests: swayidle, swaylock, xdg-desktop-portal-wlr\nDescription: i3-compatible Wayland compositor\nHomepage: http://swaywm.org\nDescription-md5: 79878be35b16de04754780f02aa6eb5c\nSection: x11\nPriority: optional\nFilename: pool/main/s/sway/sway_1.7-6_amd64.deb\nSize: 309364\nMD5sum: 27b6866f1835f0ac9abb344a3fb1db56\nSHA256: 0ea541540d7d6ab1c520ce8f8ace7892d07454c99d62375392f47045d213e8d6"
+}

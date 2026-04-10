@@ -1,0 +1,8 @@
+{
+  "package_id": "csync2@2.0-42-g83b3644-2",
+  "homepage": "https://github.com/LINBIT/csync2",
+  "maintainer": "Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "159abfd96584c5665f351c2c6807873fb45437ce9b2cf7b7191399050b651d3d",
+  "raw_entry": "Package: csync2\nVersion: 2.0-42-g83b3644-2\nInstalled-Size: 212\nMaintainer: Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: init-system-helpers (>= 1.51), libc6 (>= 2.34), libgnutls30 (>= 3.7.5), librsync2 (>= 1.0.0), netbase (>= 4.25)\nRecommends: sqlite3, openbsd-inetd | inet-superserver\nSuggests: openssl\nDescription: cluster synchronization tool\nHomepage: https://github.com/LINBIT/csync2\nDescription-md5: d83ba32613c4fc651c0648fec5fda569\nTag: role::program, use::synchronizing\nSection: admin\nPriority: optional\nFilename: pool/main/c/csync2/csync2_2.0-42-g83b3644-2_amd64.deb\nSize: 82448\nMD5sum: 4cdd82b4e1cbd27694042b27384a12f5\nSHA256: 159abfd96584c5665f351c2c6807873fb45437ce9b2cf7b7191399050b651d3d"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libcholmod3@1:5.12.0+dfsg-2",
+  "homepage": "http://suitesparse.com",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1059cc10eba66ec6437e0be640686bf9fd0c28e6b124ddddca6fabcb302991af",
+  "raw_entry": "Package: libcholmod3\nSource: suitesparse\nVersion: 1:5.12.0+dfsg-2\nInstalled-Size: 947\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libamd2 (>= 1:4.5.2), libblas3 | libblas.so.3, libc6 (>= 2.7), libcamd2 (>= 1:4.5.2), libccolamd2 (>= 1:4.5.2), libcolamd2 (>= 1:4.5.2), libgomp1 (>= 4.9), liblapack3 | liblapack.so.3, libmetis5 (>= 5.1.0.dfsg), libsuitesparseconfig5 (>= 1:5.0.0)\nDescription: sparse Cholesky factorization library for sparse matrices\nMulti-Arch: same\nHomepage: http://suitesparse.com\nDescription-md5: 6bc514d42de735d8cd9783bc9eebb69f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/suitesparse/libcholmod3_5.12.0+dfsg-2_amd64.deb\nSize: 334664\nMD5sum: f02c367dc6bbe8a628a7de584677beee\nSHA256: 1059cc10eba66ec6437e0be640686bf9fd0c28e6b124ddddca6fabcb302991af"
+}

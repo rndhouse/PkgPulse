@@ -1,0 +1,8 @@
+{
+  "package_id": "libthrust-dev@1.17.2-2",
+  "homepage": "https://github.com/NVIDIA/thrust",
+  "maintainer": "Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6dfec6791b9e7de6fa556555c9295ccab79efbf02793f78330c818cd84c260ff",
+  "raw_entry": "Package: libthrust-dev\nSource: libthrust\nVersion: 1.17.2-2\nInstalled-Size: 5316\nMaintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: libcub-dev (>= 1.17.2), libcub-dev (<< 1.17.2.)\nRecommends: libtbb-dev\nSuggests: nvidia-cuda-toolkit\nDescription: Thrust - Parallel Algorithms Library\nMulti-Arch: foreign\nHomepage: https://github.com/NVIDIA/thrust\nDescription-md5: 5c04cf9edc908ae75dc0cc67ca840a33\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libt/libthrust/libthrust-dev_1.17.2-2_all.deb\nSize: 445120\nMD5sum: aa07a7542b4f72fb6bb9a3aa9669b6aa\nSHA256: 6dfec6791b9e7de6fa556555c9295ccab79efbf02793f78330c818cd84c260ff"
+}

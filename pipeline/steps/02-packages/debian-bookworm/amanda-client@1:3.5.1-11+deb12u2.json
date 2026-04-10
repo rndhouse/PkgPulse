@@ -1,0 +1,8 @@
+{
+  "package_id": "amanda-client@1:3.5.1-11+deb12u2",
+  "homepage": "http://www.amanda.org/",
+  "maintainer": "Jose M Calhariz <calhariz@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7635b08537b5087b2958d4d24dd54d3c8cf80312612b579037701f833860b16a",
+  "raw_entry": "Package: amanda-client\nSource: amanda\nVersion: 1:3.5.1-11+deb12u2\nInstalled-Size: 1084\nMaintainer: Jose M Calhariz <calhariz@debian.org>\nArchitecture: amd64\nDepends: amanda-common (= 1:3.5.1-11+deb12u2), libxml-simple-perl, perl:any, libc6 (>= 2.34), libglib2.0-0 (>= 2.31.8), libreadline8 (>= 6.0)\nSuggests: dump, gnuplot, smbclient\nConflicts: amanda\nDescription: Advanced Maryland Automatic Network Disk Archiver (Client)\nHomepage: http://www.amanda.org/\nDescription-md5: eb340217bc77fc442e67d6d525d8c0fb\nTag: admin::backup, hardware::storage, implemented-in::c,\n interface::text-mode, network::client, network::service, role::program,\n uitoolkit::ncurses, use::storing, works-with-format::tar,\n works-with::archive\nSection: utils\nPriority: optional\nFilename: pool/main/a/amanda/amanda-client_3.5.1-11+deb12u2_amd64.deb\nSize: 431628\nMD5sum: 756f132b5dafd2a5e8fd69d8256ae8ee\nSHA256: 7635b08537b5087b2958d4d24dd54d3c8cf80312612b579037701f833860b16a"
+}

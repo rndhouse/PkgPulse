@@ -1,0 +1,8 @@
+{
+  "package_id": "gis-statistics@0.0.21",
+  "homepage": "https://debian-gis-team.pages.debian.net/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a9b578db573b52599c1be90f68f4bf066b991287c707c7e4e06df4a50b4b41dc",
+  "raw_entry": "Package: gis-statistics\nSource: debian-gis\nVersion: 0.0.21\nInstalled-Size: 21\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: gis-tasks (= 0.0.21)\nRecommends: r-cran-deldir, r-cran-fields, r-cran-gstat, r-cran-mapdata, r-cran-mapproj, r-cran-maps, r-cran-raster, r-cran-sp, r-cran-spatstat, r-cran-spdep\nSuggests: hyantesite, r-cran-gpclib, r-cran-pbsmapping, r-cran-tripack\nDescription: Statistics with geographical data\nHomepage: https://debian-gis-team.pages.debian.net/\nDescription-md5: b442a3d7e1f777faf0d4efb23148c7f5\nTag: field::geography, field::statistics, role::metapackage\nSection: misc\nPriority: optional\nFilename: pool/main/d/debian-gis/gis-statistics_0.0.21_all.deb\nSize: 5796\nMD5sum: 648463f81264f68083145177cfa7f510\nSHA256: a9b578db573b52599c1be90f68f4bf066b991287c707c7e4e06df4a50b4b41dc"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "texlive-pstricks@2022.20230122-4",
+  "homepage": "http://www.tug.org/texlive/",
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "46be5fe1ab87ea8eb01b59aad0d078f67756b8127ba6610834ca9ba7ec4dc470",
+  "raw_entry": "Package: texlive-pstricks\nSource: texlive-extra\nVersion: 2022.20230122-4\nInstalled-Size: 46009\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: all\nDepends: tex-common (>= 6.13), texlive-base (>= 2022.20220405), texlive-binaries (>= 2022.20220321), texlive-pictures (>= 2022.20220405), texlive-plain-generic (>= 2022.20220405)\nRecommends: ps2eps, texlive-extra-utils, texlive-font-utils\nSuggests: texlive-pstricks-doc\nBreaks: texlive-base (<< 2022.20220405)\nDescription: TeX Live: PSTricks\nMulti-Arch: foreign\nHomepage: http://www.tug.org/texlive/\nDescription-md5: e7c0b2eb603e194eb4c2bcdb08a9ada2\nTag: role::plugin, role::program, use::typesetting,\n works-with-format::postscript, works-with-format::tex, works-with::text\nSection: tex\nPriority: optional\nFilename: pool/main/t/texlive-extra/texlive-pstricks_2022.20230122-4_all.deb\nSize: 27938344\nMD5sum: 9c0456f70368c9d8337dbd9955253f05\nSHA256: 46be5fe1ab87ea8eb01b59aad0d078f67756b8127ba6610834ca9ba7ec4dc470"
+}

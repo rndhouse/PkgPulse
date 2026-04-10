@@ -1,0 +1,8 @@
+{
+  "package_id": "libfindbugs-java@3.1.0~preview2-3",
+  "homepage": "http://findbugs.sourceforge.net",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9e7c51a202b0291ae2008ef4022c84951214511d97d7221c61616df535ccb933",
+  "raw_entry": "Package: libfindbugs-java\nSource: findbugs\nVersion: 3.1.0~preview2-3\nInstalled-Size: 3725\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: findbugs (<< 3.1.0~)\nDepends: libasm-java (>= 5.0), libcommons-lang-java (>= 2.4), libbcel-java (>= 6.0), libdom4j-java (>= 1.6.1), libjaxen-java (>= 1.1.1), libjcip-annotations-java, libjsr305-java, libjformatstring-java (>= 0.10~20131207-2~)\nBreaks: findbugs (<< 3.1.0~)\nDescription: Static java code analyzer to find bugs (Library)\nHomepage: http://findbugs.sourceforge.net\nDescription-md5: 7461bf64c06e6fd437d4b79a648faf24\nSection: java\nPriority: optional\nFilename: pool/main/f/findbugs/libfindbugs-java_3.1.0~preview2-3_all.deb\nSize: 3502436\nMD5sum: 168d0f2e1a920d4033b2ef8200bcd092\nSHA256: 9e7c51a202b0291ae2008ef4022c84951214511d97d7221c61616df535ccb933"
+}

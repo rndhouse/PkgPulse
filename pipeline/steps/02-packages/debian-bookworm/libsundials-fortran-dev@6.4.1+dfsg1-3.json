@@ -1,0 +1,8 @@
+{
+  "package_id": "libsundials-fortran-dev@6.4.1+dfsg1-3",
+  "homepage": "https://www.llnl.gov/CASC/sundials/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "16c43e299feb8fbe3c3aa33bb9e7778391205796d4ed10fd43cb6af2c6b4f66b",
+  "raw_entry": "Package: libsundials-fortran-dev\nSource: sundials\nVersion: 6.4.1+dfsg1-3\nInstalled-Size: 338\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libsundials-arkode5 (= 6.4.1+dfsg1-3), libsundials-cvode6 (= 6.4.1+dfsg1-3), libsundials-cvodes6 (= 6.4.1+dfsg1-3), libsundials-ida6 (= 6.4.1+dfsg1-3), libsundials-idas5 (= 6.4.1+dfsg1-3), libsundials-kinsol6 (= 6.4.1+dfsg1-3), libsundials-nvecserial6 (= 6.4.1+dfsg1-3), libsundials-nvecparallel-mpi6 (= 6.4.1+dfsg1-3), libsundials-nvecparallel-pthread6 (= 6.4.1+dfsg1-3), libsundials-nvecparallel-openmp6 (= 6.4.1+dfsg1-3), libsundials-nvecparallel-hypre6 (= 6.4.1+dfsg1-3), libsundials-nvecparallel-petsc6 (= 6.4.1+dfsg1-3), libsundials-sunlinsol3 (= 6.4.1+dfsg1-3), libsundials-sunmatrix4 (= 6.4.1+dfsg1-3), cmake, mpi-default-dev, libhypre-dev, petsc-dev, gfortran, pkg-config\nDescription: Package providing everything for SUNDIALS dev work. Fortran files\nHomepage: https://www.llnl.gov/CASC/sundials/\nDescription-md5: 96ad0e393b6b3f34deba318f9c346242\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/sundials/libsundials-fortran-dev_6.4.1+dfsg1-3_amd64.deb\nSize: 306100\nMD5sum: 3b68c81ab2e9927596934613dc1a2c0e\nSHA256: 16c43e299feb8fbe3c3aa33bb9e7778391205796d4ed10fd43cb6af2c6b4f66b"
+}

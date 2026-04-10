@@ -1,0 +1,8 @@
+{
+  "package_id": "plater@2.0.0~rc8-2",
+  "homepage": "https://www.pronterface.com",
+  "maintainer": "Debian 3-D Printing Packages <3dprinter-general@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b0db49cb83283a80897669943979ad90eb756a946afc34d365443a6376d43618",
+  "raw_entry": "Package: plater\nSource: printrun\nVersion: 2.0.0~rc8-2\nInstalled-Size: 45\nMaintainer: Debian 3-D Printing Packages <3dprinter-general@lists.alioth.debian.org>\nArchitecture: all\nReplaces: printrun (<< 2)\nDepends: printcore (>= 2.0.0~rc8-2), printrun-common (= 2.0.0~rc8-2), python3-numpy, python3-pyglet, python3-wxgtk4.0, python3:any\nBreaks: printrun (<< 2)\nDescription: Graphical tool to prepare 3D printing plates\nHomepage: https://www.pronterface.com\nDescription-md5: e8141877507fc8c1e6834cf2f6630c00\nSection: misc\nPriority: optional\nFilename: pool/main/p/printrun/plater_2.0.0~rc8-2_all.deb\nSize: 14136\nMD5sum: 82d88c7e8d3718e0dfa93315a2edf09d\nSHA256: b0db49cb83283a80897669943979ad90eb756a946afc34d365443a6376d43618"
+}

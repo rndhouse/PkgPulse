@@ -1,0 +1,8 @@
+{
+  "package_id": "w3c-markup-validator@1.3+dfsg-4",
+  "homepage": "https://validator.w3.org/about.html",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b71b4f7d85af94a6185639105f78ebec365cb48e622064b82a2774c05b96a5d4",
+  "raw_entry": "Package: w3c-markup-validator\nVersion: 1.3+dfsg-4\nInstalled-Size: 4248\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: perl:any, libwww-perl (>= 6), liburi-perl, libhtml-template-perl, libhtml-parser-perl (>= 3.60), libtext-iconv-perl, libset-intspan-perl, libnet-ip-perl, libconfig-general-perl, w3c-sgml-lib (>= 1.3), libencode-hanextra-perl, libhtml-encoding-perl, libjson-perl, libxml-libxml-perl (>= 1.70), libsgml-parser-opensp-perl, liblwp-protocol-https-perl\nRecommends: apache2 | httpd-cgi, libhtml-tidy-perl, libencode-jis2k-perl\nSuggests: libwebservice-validator-html-w3c-perl, libtest-html-w3c-perl, libxml-xpath-perl\nDescription: W3C Markup Validator\nHomepage: https://validator.w3.org/about.html\nDescription-md5: 4af78262802a527f1142883ca70faa1f\nTag: implemented-in::perl, interface::web, protocol::http, role::program,\n use::checking, web::cgi, works-with-format::html,\n works-with-format::sgml, works-with::text\nSection: web\nPriority: optional\nFilename: pool/main/w/w3c-markup-validator/w3c-markup-validator_1.3+dfsg-4_all.deb\nSize: 2222692\nMD5sum: b30ba1552776af5040993f88e3d26aba\nSHA256: b71b4f7d85af94a6185639105f78ebec365cb48e622064b82a2774c05b96a5d4"
+}

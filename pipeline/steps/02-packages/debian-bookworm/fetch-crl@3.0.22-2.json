@@ -1,0 +1,8 @@
+{
+  "package_id": "fetch-crl@3.0.22-2",
+  "homepage": "https://wiki.nikhef.nl/grid/FetchCRL3",
+  "maintainer": "Mattias Ellert <mattias.ellert@physics.uu.se>",
+  "original_maintainer": null,
+  "sha256": "71585158bcce9f5be740057b545816490a61ffb62f7ae994b4dcd11d666e2c73",
+  "raw_entry": "Package: fetch-crl\nVersion: 3.0.22-2\nInstalled-Size: 148\nMaintainer: Mattias Ellert <mattias.ellert@physics.uu.se>\nArchitecture: all\nDepends: perl:any, libwww-perl, openssl\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: Downloads Certificate Revocation Lists\nHomepage: https://wiki.nikhef.nl/grid/FetchCRL3\nDescription-md5: cfbd471333e48658be3ee7ef7d73c73f\nTag: implemented-in::perl, role::program, security::authentication,\n security::cryptography, use::downloading\nSection: net\nPriority: optional\nFilename: pool/main/f/fetch-crl/fetch-crl_3.0.22-2_all.deb\nSize: 45328\nMD5sum: e7cea8682fa3bb7e6dded31c4ed48889\nSHA256: 71585158bcce9f5be740057b545816490a61ffb62f7ae994b4dcd11d666e2c73"
+}

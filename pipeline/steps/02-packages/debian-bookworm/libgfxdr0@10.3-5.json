@@ -1,0 +1,8 @@
+{
+  "package_id": "libgfxdr0@10.3-5",
+  "homepage": "https://www.gluster.org/",
+  "maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "original_maintainer": null,
+  "sha256": "39f9e78fe0e94bd127d45013b9bdf7df7af98b2a8b3581fd286f10d657184fff",
+  "raw_entry": "Package: libgfxdr0\nSource: glusterfs\nVersion: 10.3-5\nInstalled-Size: 3109\nMaintainer: Patrick Matthäi <pmatthaei@debian.org>\nArchitecture: amd64\nReplaces: glusterfs-common (<< 5.2-2)\nDepends: libc6 (>= 2.4), libtirpc3 (>= 1.1.4)\nBreaks: glusterfs-common (<< 5.2-2)\nDescription: GlusterFS libgfxdr shared library\nMulti-Arch: same\nHomepage: https://www.gluster.org/\nDescription-md5: 59ddba6c67b08fc59cb4cedf967b0942\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/glusterfs/libgfxdr0_10.3-5_amd64.deb\nSize: 3105808\nMD5sum: 274e6159ecb52941eb09139ed701fae7\nSHA256: 39f9e78fe0e94bd127d45013b9bdf7df7af98b2a8b3581fd286f10d657184fff"
+}

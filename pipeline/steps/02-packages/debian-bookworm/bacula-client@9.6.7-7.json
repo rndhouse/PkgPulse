@@ -1,0 +1,8 @@
+{
+  "package_id": "bacula-client@9.6.7-7",
+  "homepage": "https://www.bacula.org/",
+  "maintainer": "Debian Bacula Team <pkg-bacula-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cb5fd927816b695dc8692b7130b5c5ac1006d49624a30c34ec0f9e8d5c9dae35",
+  "raw_entry": "Package: bacula-client\nSource: bacula\nVersion: 9.6.7-7\nInstalled-Size: 154\nMaintainer: Debian Bacula Team <pkg-bacula-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: bacula-console (>= 9.6.7-7), bacula-fd (>= 9.6.7-7)\nDescription: network backup service - client metapackage\nHomepage: https://www.bacula.org/\nDescription-md5: c7615bb83ae944dfb220e188d71eb440\nTag: admin::backup, interface::daemon, network::client, network::service,\n role::dummy, role::metapackage, role::program\nSection: admin\nPriority: optional\nFilename: pool/main/b/bacula/bacula-client_9.6.7-7_all.deb\nSize: 105232\nMD5sum: 1858cb1bb38af9f660ab628ef7a4a56b\nSHA256: cb5fd927816b695dc8692b7130b5c5ac1006d49624a30c34ec0f9e8d5c9dae35"
+}

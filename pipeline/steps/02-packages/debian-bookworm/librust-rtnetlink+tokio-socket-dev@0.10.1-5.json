@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-rtnetlink+tokio-socket-dev@0.10.1-5",
+  "homepage": "https://github.com/little-dude/netlink",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "ea1a9ebce156303f33aca8f6af29873f64ec62acab026d7caaaa92dbef970a18",
+  "raw_entry": "Package: librust-rtnetlink+tokio-socket-dev\nSource: rust-rtnetlink\nVersion: 0.10.1-5\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-rtnetlink+default-dev (= 0.10.1-5), librust-rtnetlink-0+default-dev (= 0.10.1-5), librust-rtnetlink-0+tokio-socket-dev (= 0.10.1-5), librust-rtnetlink-0.10+default-dev (= 0.10.1-5), librust-rtnetlink-0.10+tokio-socket-dev (= 0.10.1-5), librust-rtnetlink-0.10.1+default-dev (= 0.10.1-5), librust-rtnetlink-0.10.1+tokio-socket-dev (= 0.10.1-5)\nDepends: librust-rtnetlink-dev (= 0.10.1-5), librust-rtnetlink+tokio-dev (= 0.10.1-5), librust-netlink-proto-0.10+tokio-socket-dev\nDescription: Manipulate linux networking resources via netlink - feature \"tokio_socket\" and 1 more\nMulti-Arch: same\nHomepage: https://github.com/little-dude/netlink\nDescription-md5: a875396f4c19987e871a7efd53648d56\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-rtnetlink/librust-rtnetlink+tokio-socket-dev_0.10.1-5_amd64.deb\nSize: 1296\nMD5sum: e92bb150ca63c4661a158391c3f17375\nSHA256: ea1a9ebce156303f33aca8f6af29873f64ec62acab026d7caaaa92dbef970a18"
+}

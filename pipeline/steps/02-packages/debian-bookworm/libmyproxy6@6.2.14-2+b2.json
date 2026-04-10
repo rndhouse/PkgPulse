@@ -1,0 +1,8 @@
+{
+  "package_id": "libmyproxy6@6.2.14-2+b2",
+  "homepage": "http://grid.ncsa.illinois.edu/myproxy/",
+  "maintainer": "Mattias Ellert <mattias.ellert@physics.uu.se>",
+  "original_maintainer": null,
+  "sha256": "05fd56ba375e3cc2b95078936e048fcefb6032b0ab01ed704ef196fc18858fca",
+  "raw_entry": "Package: libmyproxy6\nSource: myproxy (6.2.14-2)\nVersion: 6.2.14-2+b2\nInstalled-Size: 306\nMaintainer: Mattias Ellert <mattias.ellert@physics.uu.se>\nArchitecture: amd64\nReplaces: libmyproxy-doc (<< 6.2.4-2~)\nDepends: libc6 (>= 2.34), libglobus-common0 (>= 17), libglobus-gsi-callback0 (>= 4), libglobus-gsi-cert-utils0 (>= 8), libglobus-gsi-credential1 (>= 6), libglobus-gsi-proxy-core0 (>= 8), libglobus-gsi-sysconfig1 (>= 8), libglobus-gss-assist3 (>= 11), libglobus-gssapi-gsi4 (>= 13), libldap-2.5-0 (>= 2.5.4), libpam0g (>= 0.99.7.1), libsasl2-2 (>= 2.1.28+dfsg), libssl3 (>= 3.0.0), globus-proxy-utils\nBreaks: libmyproxy-doc (<< 6.2.4-2~)\nDescription: Credential Management Service Library\nMulti-Arch: same\nHomepage: http://grid.ncsa.illinois.edu/myproxy/\nDescription-md5: 91cfb233468452c1468feba783477e4c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/myproxy/libmyproxy6_6.2.14-2+b2_amd64.deb\nSize: 115072\nMD5sum: 6b35467e2d5cb1add22bea4f495c9755\nSHA256: 05fd56ba375e3cc2b95078936e048fcefb6032b0ab01ed704ef196fc18858fca"
+}

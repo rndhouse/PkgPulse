@@ -1,0 +1,8 @@
+{
+  "package_id": "pdns-recursor@4.8.8-1+deb12u1",
+  "homepage": "https://www.powerdns.com/",
+  "maintainer": "pdns-recursor packagers <pdns-recursor@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "623fb1ad7ed0d026710b5f9386d3ede0d103e46475e5a4e888c621eb45eee7a3",
+  "raw_entry": "Package: pdns-recursor\nVersion: 4.8.8-1+deb12u1\nInstalled-Size: 7371\nMaintainer: pdns-recursor packagers <pdns-recursor@packages.debian.org>\nArchitecture: amd64\nDepends: adduser, dns-root-data, publicsuffix, libboost-context1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.36), libcap2 (>= 1:2.10), libcurl4 (>= 7.16.2), libfstrm0 (>= 0.4.0), libgcc-s1 (>= 3.4), libluajit-5.1-2 (>= 2.0.4+dfsg) | libluajit2-5.1-2 (>= 2.1~), libsnmp40 (>= 5.9.3+dfsg), libsodium23 (>= 0.6.1), libssl3 (>= 3.0.0), libstdc++6 (>= 11), libsystemd0\nDescription: PowerDNS Recursor\nHomepage: https://www.powerdns.com/\nDescription-md5: f3a31cef06b361a15135f2262ae08934\nTag: interface::daemon, network::server, network::service, protocol::dns,\n role::program\nSection: net\nPriority: optional\nFilename: pool/main/p/pdns-recursor/pdns-recursor_4.8.8-1+deb12u1_amd64.deb\nSize: 1968872\nMD5sum: 4f848ae350cac9b5fda58103ad4e39b6\nSHA256: 623fb1ad7ed0d026710b5f9386d3ede0d103e46475e5a4e888c621eb45eee7a3"
+}

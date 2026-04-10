@@ -1,0 +1,8 @@
+{
+  "package_id": "smf-utils@1.3-4",
+  "homepage": "http://sourceforge.net/projects/libsmf/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "456c5ef95614c53adf3bbc359774ff899453a3aa4c161464174b9185afff9978",
+  "raw_entry": "Package: smf-utils\nSource: libsmf\nVersion: 1.3-4\nInstalled-Size: 51\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libsmf0 (= 1.3-4), libc6 (>= 2.4), libglib2.0-0 (>= 2.12.0), libreadline8 (>= 6.0)\nConflicts: denemo (<< 0.8.14-1)\nDescription: Utilities to support the smf library\nHomepage: http://sourceforge.net/projects/libsmf/\nDescription-md5: 373b77c80b6eaad77a813f4bc1e08bff\nTag: role::program, uitoolkit::ncurses\nSection: sound\nPriority: optional\nFilename: pool/main/libs/libsmf/smf-utils_1.3-4_amd64.deb\nSize: 14692\nMD5sum: 441a504e092463912d8165a0d30304b5\nSHA256: 456c5ef95614c53adf3bbc359774ff899453a3aa4c161464174b9185afff9978"
+}

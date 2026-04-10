@@ -1,0 +1,8 @@
+{
+  "package_id": "ntpsec-ntpviz@1.2.2+dfsg1-1+deb12u1",
+  "homepage": "https://www.ntpsec.org",
+  "maintainer": "Richard Laager <rlaager@debian.org>",
+  "original_maintainer": null,
+  "sha256": "703d138c4a31beb4f10b9390633dfc2b3ae09935768ec9f3bf9890921d5ec187",
+  "raw_entry": "Package: ntpsec-ntpviz\nSource: ntpsec\nVersion: 1.2.2+dfsg1-1+deb12u1\nInstalled-Size: 226\nMaintainer: Richard Laager <rlaager@debian.org>\nArchitecture: amd64\nDepends: adduser, fonts-liberation, gnuplot-nox | gnuplot, python3, python3-ntp (= 1.2.2+dfsg1-1+deb12u1), systemd | cron | cron-daemon\nRecommends: ntpsec, systemd | python3-psutil, apache2 (>= 2.4.6-4~) | httpd\nSuggests: python3-gps\nDescription: NTP statistics graphing utility\nHomepage: https://www.ntpsec.org\nDescription-md5: 0eaae42373fa30a1293b94825738d9bd\nTag: implemented-in::python, interface::web, role::program, use::timekeeping,\n web::application\nSection: net\nPriority: optional\nFilename: pool/main/n/ntpsec/ntpsec-ntpviz_1.2.2+dfsg1-1+deb12u1_amd64.deb\nSize: 55792\nMD5sum: cbd64dad8de0fc66738462642618f31b\nSHA256: 703d138c4a31beb4f10b9390633dfc2b3ae09935768ec9f3bf9890921d5ec187"
+}

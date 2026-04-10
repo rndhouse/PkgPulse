@@ -1,0 +1,8 @@
+{
+  "package_id": "libayatana-ido3-0.4-0@0.9.3-1",
+  "homepage": "https://github.com/AyatanaIndicators/ayatana-ido",
+  "maintainer": "Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fdaedfc9517fad891cf8e6a3564188adf74d1f29c05ac53560f6eb7a6041aaf1",
+  "raw_entry": "Package: libayatana-ido3-0.4-0\nSource: ayatana-ido\nVersion: 0.9.3-1\nInstalled-Size: 192\nMaintainer: Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.29), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.23.0), libglib2.0-0 (>= 2.67.1), libgtk-3-0 (>= 3.21.4), libpango-1.0-0 (>= 1.20.0), libpangocairo-1.0-0 (>= 1.14.0)\nBreaks: ayatana-indicator-datetime (<< 0.9.0), ayatana-indicator-display (<< 0.9.0), ayatana-indicator-keyboard (<< 0.9.0), ayatana-indicator-messages (<< 0.9.0), ayatana-indicator-notifications (<< 0.9.0), ayatana-indicator-session (<< 0.9.0), ayatana-indicator-sound (<< 0.9.0)\nDescription: Widgets and other objects used for Ayatana Indicators\nMulti-Arch: same\nHomepage: https://github.com/AyatanaIndicators/ayatana-ido\nDescription-md5: ae8f79697c864dc6308d870a23d318bb\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/a/ayatana-ido/libayatana-ido3-0.4-0_0.9.3-1_amd64.deb\nSize: 57572\nMD5sum: 0604617b446da6bde389030a82a7bf3f\nSHA256: fdaedfc9517fad891cf8e6a3564188adf74d1f29c05ac53560f6eb7a6041aaf1"
+}

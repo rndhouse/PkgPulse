@@ -1,0 +1,8 @@
+{
+  "package_id": "jenkins-debian-glue-buildenv@0.22.1",
+  "homepage": "https://github.com/mika/jenkins-debian-glue",
+  "maintainer": "Michael Prokop <mika@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f9ea9edd2f10a8049f9d21d7cee1cec06e0c738b617e0e15c0d1efe38e342bdf",
+  "raw_entry": "Package: jenkins-debian-glue-buildenv\nSource: jenkins-debian-glue\nVersion: 0.22.1\nInstalled-Size: 13\nMaintainer: Michael Prokop <mika@debian.org>\nArchitecture: all\nReplaces: jenkins-debian-glue-buildenv-git, jenkins-debian-glue-buildenv-lintian, jenkins-debian-glue-buildenv-piuparts, jenkins-debian-glue-buildenv-slave, jenkins-debian-glue-buildenv-svn, jenkins-debian-glue-buildenv-taptools\nDepends: build-essential, cowbuilder, devscripts, dpkg-dev, eatmydata, fakeroot, file, git-buildpackage, gnupg, jenkins-debian-glue, lintian, parallel | moreutils, piuparts, pristine-tar, quilt, reprepro | freight, rsync, ruby, subversion-tools (<= 1.6.18dfsg-1) | svn2cl\nRecommends: curl, libperl-critic-perl, pep8, qemu-user-static, shellcheck\nConflicts: jenkins-debian-glue-buildenv-git, jenkins-debian-glue-buildenv-lintian, jenkins-debian-glue-buildenv-piuparts, jenkins-debian-glue-buildenv-slave, jenkins-debian-glue-buildenv-svn, jenkins-debian-glue-buildenv-taptools\nDescription: Jenkins Debian glue scripts - dependency package\nHomepage: https://github.com/mika/jenkins-debian-glue\nDescription-md5: 52268246a2cf4404e99f0227a4db77d1\nSection: admin\nPriority: optional\nFilename: pool/main/j/jenkins-debian-glue/jenkins-debian-glue-buildenv_0.22.1_all.deb\nSize: 5488\nMD5sum: 2194e01cbc7eece1370d5be62d06a843\nSHA256: f9ea9edd2f10a8049f9d21d7cee1cec06e0c738b617e0e15c0d1efe38e342bdf"
+}

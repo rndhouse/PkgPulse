@@ -1,0 +1,8 @@
+{
+  "package_id": "libblasr-dev@5.3.5+dfsg-4+b2",
+  "homepage": "https://github.com/PacificBiosciences/blasr_libcpp",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a83f42d953fbdde921142a59bb27a54087a10b14c5953cb3a1bd801f9c95eaaa",
+  "raw_entry": "Package: libblasr-dev\nSource: pbseqlib (5.3.5+dfsg-4)\nVersion: 5.3.5+dfsg-4+b2\nInstalled-Size: 15562\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libblasr (<< 5.3.3)\nDepends: libblasr5.3.5 (= 5.3.5+dfsg-4+b2), libpbdata-dev (= 5.3.5+dfsg-4+b2)\nBreaks: libblasr (<< 5.3.3)\nDescription: tools for aligning PacBio reads to target sequences (development files)\nMulti-Arch: same\nHomepage: https://github.com/PacificBiosciences/blasr_libcpp\nDescription-md5: d9411a07e32efeaa2b4e01cb1f6de812\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/pbseqlib/libblasr-dev_5.3.5+dfsg-4+b2_amd64.deb\nSize: 2073356\nMD5sum: b27f68e9217c6129fe859170e7233475\nSHA256: a83f42d953fbdde921142a59bb27a54087a10b14c5953cb3a1bd801f9c95eaaa"
+}

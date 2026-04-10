@@ -1,0 +1,8 @@
+{
+  "package_id": "dovecot-imapd@1:2.3.19.1+dfsg1-2.1+deb12u1",
+  "homepage": "https://dovecot.org/",
+  "maintainer": "Dovecot Maintainers <dovecot@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9d4b7401ae37250c991089033469126fa1fcbdf02c6b53a9352c1dadb63e99ee",
+  "raw_entry": "Package: dovecot-imapd\nSource: dovecot\nVersion: 1:2.3.19.1+dfsg1-2.1+deb12u1\nInstalled-Size: 1953\nMaintainer: Dovecot Maintainers <dovecot@packages.debian.org>\nArchitecture: amd64\nProvides: imap-server\nDepends: dovecot-core (= 1:2.3.19.1+dfsg1-2.1+deb12u1), ucf, libbz2-1.0, libc6 (>= 2.34), liblz4-1 (>= 0.0~r130), liblzma5 (>= 5.1.1alpha+20120614), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: ufw\nDescription: secure POP3/IMAP server - IMAP daemon\nHomepage: https://dovecot.org/\nDescription-md5: c160efea9f93533ab3404291018f7556\nTag: implemented-in::c, interface::daemon, mail::imap, network::server,\n protocol::imap, role::program, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/d/dovecot/dovecot-imapd_2.3.19.1+dfsg1-2.1+deb12u1_amd64.deb\nSize: 1528220\nMD5sum: d2b78d05dcaf2922b3b9c2f4086f64a8\nSHA256: 9d4b7401ae37250c991089033469126fa1fcbdf02c6b53a9352c1dadb63e99ee"
+}

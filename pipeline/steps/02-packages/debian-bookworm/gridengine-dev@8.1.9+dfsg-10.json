@@ -1,0 +1,8 @@
+{
+  "package_id": "gridengine-dev@8.1.9+dfsg-10",
+  "homepage": "https://arc.liv.ac.uk/trac/SGE/",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f8c54c0ed379ad32dcce897e31cde9196f574dea4ae0a0a19273108263677c44",
+  "raw_entry": "Package: gridengine-dev\nSource: gridengine\nVersion: 8.1.9+dfsg-10\nInstalled-Size: 4509\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: all\nReplaces: gridengine-common (<= 8.1.8+dfsg-6)\nDepends: gridengine-client, gridengine-common\nSuggests: gridengine-drmaa-dev\nBreaks: gridengine-common (<= 8.1.8+dfsg-6)\nDescription: Distributed resource management - development files\nHomepage: https://arc.liv.ac.uk/trac/SGE/\nDescription-md5: fe6702234296bccedf5fb737e6e0d025\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gridengine/gridengine-dev_8.1.9+dfsg-10_all.deb\nSize: 337244\nMD5sum: 83f3eb568532e3395808b08e9b260ddd\nSHA256: f8c54c0ed379ad32dcce897e31cde9196f574dea4ae0a0a19273108263677c44"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "preload@0.6.4-5+b1",
+  "homepage": "http://sourceforge.net/projects/preload",
+  "maintainer": "Jonathan Carter <jcc@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e74ac032928e6fc37d737ccc023f21c56def51ffb4f312d5b72fc4d459171070",
+  "raw_entry": "Package: preload\nSource: preload (0.6.4-5)\nVersion: 0.6.4-5+b1\nInstalled-Size: 98\nMaintainer: Jonathan Carter <jcc@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libglib2.0-0 (>= 2.16.0), lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: logrotate\nDescription: adaptive readahead daemon\nHomepage: http://sourceforge.net/projects/preload\nDescription-md5: e192f5d7089c86a7332913c20a574513\nTag: implemented-in::c, interface::daemon, role::program, scope::application,\n works-with::software:running\nSection: misc\nPriority: optional\nFilename: pool/main/p/preload/preload_0.6.4-5+b1_amd64.deb\nSize: 34944\nMD5sum: f407f9a7c7a9eded5d296535b9f90c73\nSHA256: e74ac032928e6fc37d737ccc023f21c56def51ffb4f312d5b72fc4d459171070"
+}

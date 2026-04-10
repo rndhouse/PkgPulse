@@ -1,0 +1,8 @@
+{
+  "package_id": "certbot@2.1.0-4",
+  "homepage": "https://certbot.eff.org/",
+  "maintainer": "Debian Let's Encrypt <team+letsencrypt@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c39721449ddbd5c2252e92df92cf4dfcbecc97b0b8a5df0ccf6df2d48265eddc",
+  "raw_entry": "Package: certbot\nSource: python-certbot\nVersion: 2.1.0-4\nInstalled-Size: 159\nMaintainer: Debian Let's Encrypt <team+letsencrypt@tracker.debian.org>\nArchitecture: all\nReplaces: letsencrypt\nProvides: letsencrypt\nDepends: python3-certbot (= 2.1.0-4), debconf (>= 0.5) | debconf-2.0, python3:any\nSuggests: python-certbot-doc, python3-certbot-apache, python3-certbot-nginx\nDescription: automatically configure HTTPS using Let's Encrypt\nHomepage: https://certbot.eff.org/\nDescription-md5: deb7e404ce1b150b59379c3f9a73ac1a\nSection: web\nPriority: optional\nFilename: pool/main/p/python-certbot/certbot_2.1.0-4_all.deb\nSize: 121780\nMD5sum: 7ffab2d3f3fc3e1c6cbfb066781a6ba1\nSHA256: c39721449ddbd5c2252e92df92cf4dfcbecc97b0b8a5df0ccf6df2d48265eddc"
+}

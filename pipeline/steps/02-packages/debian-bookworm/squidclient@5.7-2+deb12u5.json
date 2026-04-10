@@ -1,0 +1,8 @@
+{
+  "package_id": "squidclient@5.7-2+deb12u5",
+  "homepage": "http://www.squid-cache.org",
+  "maintainer": "Luigi Gangitano <luigi@debian.org>",
+  "original_maintainer": null,
+  "sha256": "152eb6d52e0114dc9ef3f5e3051ffb73d8f22c84b20c9537d30a6bc2fade0f9a",
+  "raw_entry": "Package: squidclient\nSource: squid\nVersion: 5.7-2+deb12u5\nInstalled-Size: 306\nMaintainer: Luigi Gangitano <luigi@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgnutls30 (>= 3.7.5), libgssapi-krb5-2 (>= 1.17), libnettle8, libstdc++6 (>= 9)\nRecommends: ssl-cert, ca-certificates\nDescription: Full featured Web Proxy cache (HTTP proxy) - HTTP(S) message utility\nHomepage: http://www.squid-cache.org\nDescription-md5: 50857a05e6c54a91b3123291e8661995\nTag: implemented-in::c, interface::commandline, network::client,\n protocol::ftp, protocol::http, role::program, use::proxying,\n works-with-format::html, works-with::text\nSection: web\nPriority: optional\nFilename: pool/main/s/squid/squidclient_5.7-2+deb12u5_amd64.deb\nSize: 164932\nMD5sum: 222d5a3b750a73828ce009753f87888f\nSHA256: 152eb6d52e0114dc9ef3f5e3051ffb73d8f22c84b20c9537d30a6bc2fade0f9a"
+}

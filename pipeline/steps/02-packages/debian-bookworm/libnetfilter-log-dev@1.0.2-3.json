@@ -1,0 +1,8 @@
+{
+  "package_id": "libnetfilter-log-dev@1.0.2-3",
+  "homepage": "https://www.netfilter.org/projects/libnetfilter_log",
+  "maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "76b6006ec88c3d3fba2b0df2489fd7dbb3bd952d44db4f7dcb19b7ba5b592cc0",
+  "raw_entry": "Package: libnetfilter-log-dev\nSource: libnetfilter-log\nVersion: 1.0.2-3\nInstalled-Size: 33\nMaintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libmnl-dev, libnetfilter-log1 (= 1.0.2-3), libnfnetlink-dev, pkg-config\nSuggests: libnetfilter-log-doc (= 1.0.2-3)\nDescription: Development files for libnetfilter-log1\nMulti-Arch: same\nHomepage: https://www.netfilter.org/projects/libnetfilter_log\nDescription-md5: 978d91328b5a12e4b7f2c6aec2972231\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libn/libnetfilter-log/libnetfilter-log-dev_1.0.2-3_amd64.deb\nSize: 7732\nMD5sum: 4b86ac0d065fd3008dcd6c9f5bba7e0a\nSHA256: 76b6006ec88c3d3fba2b0df2489fd7dbb3bd952d44db4f7dcb19b7ba5b592cc0"
+}

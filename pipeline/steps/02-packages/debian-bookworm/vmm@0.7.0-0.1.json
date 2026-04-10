@@ -1,0 +1,8 @@
+{
+  "package_id": "vmm@0.7.0-0.1",
+  "homepage": "http://vmm.localdomain.org/",
+  "maintainer": "martin f. krafft <madduck@debian.org>",
+  "original_maintainer": null,
+  "sha256": "99d507b742bfe09c8098aabf398ae94fc623ea68d03e0720aca7e455776dd1ed",
+  "raw_entry": "Package: vmm\nVersion: 0.7.0-0.1\nInstalled-Size: 428\nMaintainer: martin f. krafft <madduck@debian.org>\nArchitecture: all\nDepends: python3-psycopg2, python3:any, dovecot-core (>= 2)\nRecommends: postfix, postfix-pgsql, dovecot-lmtpd (>= 2), dovecot-pgsql (>= 2), postgresql-client\nDescription: manage mail domains/accounts/aliases for Dovecot and Postfix\nHomepage: http://vmm.localdomain.org/\nDescription-md5: 4c5ea4120c45e410aeb65373af7a449f\nSection: mail\nPriority: optional\nFilename: pool/main/v/vmm/vmm_0.7.0-0.1_all.deb\nSize: 118716\nMD5sum: 2247b07d169d986f988691667329f302\nSHA256: 99d507b742bfe09c8098aabf398ae94fc623ea68d03e0720aca7e455776dd1ed"
+}

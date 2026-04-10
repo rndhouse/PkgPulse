@@ -1,0 +1,8 @@
+{
+  "package_id": "libgcc-12-dev-sh4-cross@12.2.0-13cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7769ec192190924eb048ab31c41f7d80d578fb006d8c46e65f0b6da660a82816",
+  "raw_entry": "Package: libgcc-12-dev-sh4-cross\nSource: gcc-12-cross-ports (12)\nVersion: 12.2.0-13cross1\nInstalled-Size: 984\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nReplaces: libtsan2-sh4-cross (<< 12-20211113-2~)\nDepends: gcc-12-cross-base-ports (= 12.2.0-13cross1), libgcc-s1-sh4-cross (>= 12.2.0-13cross1), libgomp1-sh4-cross (>= 12.2.0-13cross1), libitm1-sh4-cross (>= 12.2.0-13cross1), libatomic1-sh4-cross (>= 12.2.0-13cross1)\nRecommends: libc6-dev-sh4-cross (>= 2.23-1~)\nBreaks: libtsan2-sh4-cross (<< 12-20211113-2~)\nDescription: GCC support library (development files)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-13)\nDescription-md5: 4ab7cb439b47e1d0796fbaf8447229ac\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-ports/libgcc-12-dev-sh4-cross_12.2.0-13cross1_all.deb\nSize: 246480\nMD5sum: 6077c81927f3ae9ad474ccca5501582c\nSHA256: 7769ec192190924eb048ab31c41f7d80d578fb006d8c46e65f0b6da660a82816"
+}

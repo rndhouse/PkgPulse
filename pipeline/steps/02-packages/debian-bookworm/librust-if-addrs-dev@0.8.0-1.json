@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-if-addrs-dev@0.8.0-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "49d129d8b5ae67ece4984ea0ad38a3c2fbd13beceaaf4d3f409a7daa561879ac",
+  "raw_entry": "Package: librust-if-addrs-dev\nSource: rust-if-addrs\nVersion: 0.8.0-1\nInstalled-Size: 70\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-if-addrs+default-dev (= 0.8.0-1), librust-if-addrs-0+default-dev (= 0.8.0-1), librust-if-addrs-0-dev (= 0.8.0-1), librust-if-addrs-0.8+default-dev (= 0.8.0-1), librust-if-addrs-0.8-dev (= 0.8.0-1), librust-if-addrs-0.8.0+default-dev (= 0.8.0-1), librust-if-addrs-0.8.0-dev (= 0.8.0-1)\nDepends: librust-libc-0.2+default-dev, iproute2\nDescription: Return interface IP addresses on Posix and windows systems - Rust source code\nMulti-Arch: same\nDescription-md5: 6dddbdabae0299c1774320488c62b197\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-if-addrs/librust-if-addrs-dev_0.8.0-1_amd64.deb\nSize: 12052\nMD5sum: 59d4d88e521b6d9ff040bd9d2246a56a\nSHA256: 49d129d8b5ae67ece4984ea0ad38a3c2fbd13beceaaf4d3f409a7daa561879ac"
+}

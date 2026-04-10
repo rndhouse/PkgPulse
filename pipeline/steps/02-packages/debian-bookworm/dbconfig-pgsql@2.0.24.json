@@ -1,0 +1,8 @@
+{
+  "package_id": "dbconfig-pgsql@2.0.24",
+  "homepage": null,
+  "maintainer": "Paul Gevers <elbrus@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7fe966acb59672ba487c38073dfdec537ed22c756b0300196f2f6822eba85d3e",
+  "raw_entry": "Package: dbconfig-pgsql\nSource: dbconfig-common\nVersion: 2.0.24\nInstalled-Size: 9\nMaintainer: Paul Gevers <elbrus@debian.org>\nArchitecture: all\nDepends: dbconfig-common (= 2.0.24), postgresql-client\nSuggests: postgresql\nConflicts: dbconfig-no-thanks\nDescription: dbconfig-common PostgreSQL support\nDescription-md5: 8ab237833cee3357a80a6dbde600134a\nTag: admin::configuring, admin::package-management, protocol::db:psql,\n role::metapackage, role::program, works-with::db\nSection: admin\nPriority: optional\nFilename: pool/main/d/dbconfig-common/dbconfig-pgsql_2.0.24_all.deb\nSize: 1068\nMD5sum: 1783c90fb5b3060fbd3160b2613dffc9\nSHA256: 7fe966acb59672ba487c38073dfdec537ed22c756b0300196f2f6822eba85d3e"
+}

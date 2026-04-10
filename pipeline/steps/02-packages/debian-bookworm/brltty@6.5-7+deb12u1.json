@@ -1,0 +1,8 @@
+{
+  "package_id": "brltty@6.5-7+deb12u1",
+  "homepage": "https://brltty.com",
+  "maintainer": "Debian Accessibility Team <pkg-a11y-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "b71e4b7531f13fbab376fcefa6834a4fbc5191278e673cd14c785c52c7c3848f",
+  "raw_entry": "Package: brltty\nVersion: 6.5-7+deb12u1\nInstalled-Size: 8329\nMaintainer: Debian Accessibility Team <pkg-a11y-devel@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: libbrlapi1 (<< 3.7.2-7.1)\nDepends: libasound2 (>= 1.0.16), libbluetooth3 (>= 4.91), libbrlapi0.8 (>= 6.5), libc6 (>= 2.34), libcap2 (>= 1:2.10), libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.0.1), libglib2.0-0 (>= 2.16.0), libgpm2 (>= 1.20.7), libicu72 (>= 72.1~rc-1~), liblouis20 (>= 3.24.0), libncursesw6 (>= 6), libpcre2-32-0 (>= 10.22), libpolkit-gobject-1-0 (>= 0.101), libsystemd0, libtinfo6 (>= 6), lsb-base, polkitd | policykit-1\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: python3\nSuggests: brltty-speechd, brltty-x11, console-braille, unicode-cldr-core\nDescription: Access software for a blind person using a braille display\nMulti-Arch: foreign\nHomepage: https://brltty.com\nDescription-md5: 7a5f7509a70f80406cf9f9a599ae705e\nTag: accessibility::input, accessibility::screen-reader, implemented-in::c,\n interface::text-mode, role::program, scope::utility,\n uitoolkit::ncurses, use::driver\nSection: admin\nPriority: optional\nFilename: pool/main/b/brltty/brltty_6.5-7+deb12u1_amd64.deb\nSize: 1485796\nMD5sum: 5875592304ee33fb923c65781962403c\nSHA256: b71e4b7531f13fbab376fcefa6834a4fbc5191278e673cd14c785c52c7c3848f"
+}

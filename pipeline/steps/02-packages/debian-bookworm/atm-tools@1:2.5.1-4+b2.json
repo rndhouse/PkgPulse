@@ -1,0 +1,8 @@
+{
+  "package_id": "atm-tools@1:2.5.1-4+b2",
+  "homepage": "http://linux-atm.sourceforge.net/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ec28a5938284d46b0b5906a583a8141281b93704b0d1aeb5935f7dd8d5ca862b",
+  "raw_entry": "Package: atm-tools\nSource: linux-atm (1:2.5.1-4)\nVersion: 1:2.5.1-4+b2\nInstalled-Size: 1198\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: lsb-base, libatm1 (= 1:2.5.1-4+b2), libc6 (>= 2.34), libfl2 (>= 2.5.33)\nDescription: Base programs for ATM in Linux, the net-tools for ATM\nMulti-Arch: foreign\nHomepage: http://linux-atm.sourceforge.net/\nDescription-md5: 5f4797b287ee785c9fbfa5f0ef3323ce\nTag: hardware::modem:dsl, implemented-in::c, interface::commandline,\n interface::daemon, network::configuration, network::routing,\n protocol::atm, protocol::ip, role::program, scope::utility,\n use::configuring\nSection: net\nPriority: optional\nFilename: pool/main/l/linux-atm/atm-tools_2.5.1-4+b2_amd64.deb\nSize: 260132\nMD5sum: 41fda34fc28d962fdf69378bca553187\nSHA256: ec28a5938284d46b0b5906a583a8141281b93704b0d1aeb5935f7dd8d5ca862b"
+}

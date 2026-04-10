@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-github-prometheus-common-dev@0.39.0-2",
+  "homepage": "https://github.com/prometheus/common",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c81192f357cbea8fd647a09d8a6a13412bd0a661030ab931de41936fe407da82",
+  "raw_entry": "Package: golang-github-prometheus-common-dev\nSource: golang-github-prometheus-common\nVersion: 0.39.0-2\nInstalled-Size: 605\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: all\nDepends: golang-github-aws-aws-sdk-go-dev, golang-github-go-kit-log-dev, golang-github-golang-protobuf-1-3-dev | golang-github-golang-protobuf-1-5-dev, golang-github-julienschmidt-httprouter-dev, golang-github-mwitkow-go-conntrack-dev, golang-github-prometheus-client-golang-dev, golang-github-prometheus-client-model-dev (>= 0.2.0), golang-golang-x-net-dev, golang-golang-x-oauth2-dev, golang-google-protobuf-dev, golang-gopkg-alecthomas-kingpin.v2-dev, golang-gopkg-yaml.v2-dev (>= 2.2.1), golang-protobuf-extensions-dev\nBreaks: prometheus-alertmanager (<< 0.22.0~)\nDescription: common libraries for Prometheus components\nMulti-Arch: foreign\nHomepage: https://github.com/prometheus/common\nDescription-md5: efcba4dcd5ac580e9b9997d57503d25a\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-github-prometheus-common/golang-github-prometheus-common-dev_0.39.0-2_all.deb\nSize: 110324\nMD5sum: 1515a752652ab07b03e6cb67603a06bc\nSHA256: c81192f357cbea8fd647a09d8a6a13412bd0a661030ab931de41936fe407da82"
+}

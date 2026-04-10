@@ -1,0 +1,8 @@
+{
+  "package_id": "xmlto@0.0.28-2.1",
+  "homepage": "https://fedorahosted.org/xmlto/",
+  "maintainer": "ChangZhuo Chen (陳昌倬) <czchen@debian.org>",
+  "original_maintainer": null,
+  "sha256": "74502d8eee67e0a5aa33bea6f5b2d4fbc55ce1d67e524138ab342a71517b6c25",
+  "raw_entry": "Package: xmlto\nVersion: 0.0.28-2.1\nInstalled-Size: 130\nMaintainer: ChangZhuo Chen (陳昌倬) <czchen@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.3.4), debianutils (>= 1.16), docbook-xml (>= 4.2-8), docbook-xsl (>= 1.64.1.0), libxml2-utils, sgml-base, xsltproc (>= 1.1.12-8)\nRecommends: dblatex | fop, libpaper-utils, zip\nSuggests: w3m | lynx-cur | links, texlive-htmlxml\nDescription: XML-to-any converter\nMulti-Arch: foreign\nHomepage: https://fedorahosted.org/xmlto/\nDescription-md5: b2240e3783aa2cfe8124aad28dfb519c\nTag: interface::commandline, role::program, scope::utility, use::converting,\n works-with-format::html, works-with-format::man,\n works-with-format::pdf, works-with-format::postscript,\n works-with-format::tex, works-with-format::xml, works-with::text\nSection: text\nPriority: optional\nFilename: pool/main/x/xmlto/xmlto_0.0.28-2.1_amd64.deb\nSize: 33568\nMD5sum: ebf39055e6348ad62df34782c2508dfe\nSHA256: 74502d8eee67e0a5aa33bea6f5b2d4fbc55ce1d67e524138ab342a71517b6c25"
+}

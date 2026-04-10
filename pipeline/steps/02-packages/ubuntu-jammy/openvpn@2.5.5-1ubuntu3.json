@@ -1,0 +1,8 @@
+{
+  "package_id": "openvpn@2.5.5-1ubuntu3",
+  "homepage": "https://openvpn.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Bernhard Schmidt <berni@debian.org>",
+  "sha256": "5040b73098f01b5fbc8da4da78486b2a82bfb041e2b036ccddf89b4cc9d23107",
+  "raw_entry": "Package: openvpn\nArchitecture: amd64\nVersion: 2.5.5-1ubuntu3\nPriority: optional\nSection: net\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Bernhard Schmidt <berni@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1624\nDepends: debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34), liblz4-1 (>= 0.0~r130), liblzo2-2 (>= 2.02), libpam0g (>= 0.99.7.1), libpkcs11-helper1 (>= 1.11), libssl3 (>= 3.0.0~~alpha1), libsystemd0, iproute2, lsb-base (>= 3.0-6)\nSuggests: openssl, resolvconf, openvpn-systemd-resolved, easy-rsa\nFilename: pool/main/o/openvpn/openvpn_2.5.5-1ubuntu3_amd64.deb\nSize: 611330\nMD5sum: f759384ace6cc9cb52d666bad8126aab\nSHA1: d166cdeeba7d0dbb6928d464858fd0424339530c\nSHA256: 5040b73098f01b5fbc8da4da78486b2a82bfb041e2b036ccddf89b4cc9d23107\nSHA512: fd3656dc63a6e2bf179f0b6a6b8bd8157e34728613102fbe8a02172402d18fa26b3aa19ad1abb3f304e2e1f5aa61ebf4c664b165cf0845e07ef5e9fd1f718a6d\nHomepage: https://openvpn.net/\nDescription: virtual private network daemon\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 2ebe91e411d46309a61861db507e5c2f"
+}

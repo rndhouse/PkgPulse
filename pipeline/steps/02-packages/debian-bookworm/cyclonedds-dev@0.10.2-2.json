@@ -1,0 +1,8 @@
+{
+  "package_id": "cyclonedds-dev@0.10.2-2",
+  "homepage": "https://projects.eclipse.org/projects/iot.cyclonedds",
+  "maintainer": "Debian Robotics Team <team+robotics@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cca856be07da2ca6362b637559b3d086ce589a9046493d556439fcf26ca2637b",
+  "raw_entry": "Package: cyclonedds-dev\nSource: cyclonedds\nVersion: 0.10.2-2\nInstalled-Size: 1558\nMaintainer: Debian Robotics Team <team+robotics@tracker.debian.org>\nArchitecture: amd64\nReplaces: libddsc-dev (<< 0.8.1-1)\nDepends: libddsc0debian (= 0.10.2-2), libcycloneddsidl0 (= 0.10.2-2), libiceoryx-binding-c-dev\nRecommends: cyclonedds-tools\nBreaks: libddsc-dev (<< 0.8.1-1)\nDescription: Eclipse Cyclone DDS library - development headers\nMulti-Arch: same\nHomepage: https://projects.eclipse.org/projects/iot.cyclonedds\nDescription-md5: bdeb184afa759ff78612571542cd1fc4\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/cyclonedds/cyclonedds-dev_0.10.2-2_amd64.deb\nSize: 222240\nMD5sum: 356dc3e258b34bf5e725821b9c30862c\nSHA256: cca856be07da2ca6362b637559b3d086ce589a9046493d556439fcf26ca2637b"
+}

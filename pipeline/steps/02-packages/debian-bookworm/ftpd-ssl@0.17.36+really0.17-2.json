@@ -1,0 +1,8 @@
+{
+  "package_id": "ftpd-ssl@0.17.36+really0.17-2",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "169c03763f75d27b056ad69ad6592e7e556cfbafb68cc836e8f086cf03c77873",
+  "raw_entry": "Package: ftpd-ssl\nSource: linux-ftpd-ssl\nVersion: 0.17.36+really0.17-2\nInstalled-Size: 162\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nProvides: ftp-server\nDepends: openbsd-inetd | inet-superserver, libpam-modules, openssl, libc6 (>= 2.34), libpam0g (>= 0.99.7.1), libssl3 (>= 3.0.0)\nConflicts: ftp-server\nDescription: FTP server with SSL encryption support\nDescription-md5: ba2bf4433c602ddae15cc6958f4d117e\nTag: interface::daemon, network::server, protocol::ftp, protocol::ssl,\n role::program, security::authentication, security::cryptography,\n works-with::file\nSection: net\nPriority: optional\nFilename: pool/main/l/linux-ftpd-ssl/ftpd-ssl_0.17.36+really0.17-2_amd64.deb\nSize: 64964\nMD5sum: af85cae72052a5f92f56ab3c036817db\nSHA256: 169c03763f75d27b056ad69ad6592e7e556cfbafb68cc836e8f086cf03c77873"
+}

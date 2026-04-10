@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-selinux@3.4-1+b6",
+  "homepage": "https://selinuxproject.org",
+  "maintainer": "Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bc63d3d041ca56869c912d796b3f5a8967a18cccff3fd520a9fc1b89a17c22ce",
+  "raw_entry": "Package: python3-selinux\nSource: libselinux (3.4-1)\nVersion: 3.4-1+b6\nInstalled-Size: 555\nMaintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: python3 (<< 3.12), python3 (>= 3.11~), python3:any, libc6 (>= 2.26), libselinux1 (>= 3.4)\nDescription: Python3 bindings to SELinux shared libraries\nHomepage: https://selinuxproject.org\nBuilt-Using: libsepol (= 3.4-2.1)\nDescription-md5: 9ba663ede69837730eefa0d1d3aeaa21\nSection: python\nPriority: optional\nFilename: pool/main/libs/libselinux/python3-selinux_3.4-1+b6_amd64.deb\nSize: 151844\nMD5sum: fe02163d1711194b6b9c6263750e369d\nSHA256: bc63d3d041ca56869c912d796b3f5a8967a18cccff3fd520a9fc1b89a17c22ce"
+}

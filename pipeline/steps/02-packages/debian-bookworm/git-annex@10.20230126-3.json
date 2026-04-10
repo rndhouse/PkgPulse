@@ -1,0 +1,8 @@
+{
+  "package_id": "git-annex@10.20230126-3",
+  "homepage": "http://git-annex.branchable.com/",
+  "maintainer": "Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fb0679987027f80c99da63d648370106fc24db9b893818b48d6961a24b7e0795",
+  "raw_entry": "Package: git-annex\nVersion: 10.20230126-3\nInstalled-Size: 76510\nMaintainer: Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libffi8 (>= 3.4), libgmp10 (>= 2:6.2.1+dfsg1), libmagic1 (>= 5.12), libsqlite3-0 (>= 3.7.3), libyaml-0-2, zlib1g (>= 1:1.1.4), git (>= 1:2.22), netbase, rsync, curl, openssh-client (>= 1:5.6p1)\nRecommends: lsof, gnupg, bind9-host, git-remote-gcrypt (>= 0.20130908-6), nocache, aria2\nSuggests: xdot, bup, adb, tor, magic-wormhole, tahoe-lafs, libnss-mdns, uftp, yt-dlp\nBreaks: datalad (<< 0.12.3~)\nDescription: manage files with git, without checking their contents into git\nHomepage: http://git-annex.branchable.com/\nDescription-md5: 88efc7abdf2a743a6caeeb3db7c83733\nTag: devel::rcs, implemented-in::haskell, role::program, works-with::file\nSection: utils\nPriority: optional\nFilename: pool/main/g/git-annex/git-annex_10.20230126-3_amd64.deb\nSize: 13150456\nMD5sum: 4c2fc47be5f1581f521e3bc3294719aa\nSHA256: fb0679987027f80c99da63d648370106fc24db9b893818b48d6961a24b7e0795"
+}

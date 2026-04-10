@@ -1,0 +1,8 @@
+{
+  "package_id": "horizon-tempest-plugin@1.1.0-2",
+  "homepage": "https://github.com/openstack/tempest-horizon",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6d4be6a99ba9f8726dfb2ba2ed4dd674a500e36ebca35ff3ce6180d4cf2dc5f6",
+  "raw_entry": "Package: horizon-tempest-plugin\nSource: tempest-horizon\nVersion: 1.1.0-2\nInstalled-Size: 34\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nReplaces: python3-tempest-horizon (<< 1.0.0-3~)\nProvides: python3-tempest-horizon\nDepends: python3-oslo.config, python3-pbr, python3-tempest, tempest, python3:any\nBreaks: python3-tempest-horizon (<< 1.0.0-3~)\nDescription: OpenStack Integration Test Suite - Horizon plugin\nHomepage: https://github.com/openstack/tempest-horizon\nDescription-md5: eb0173de557bd2478bd769f3eb578b1f\nSection: python\nPriority: optional\nFilename: pool/main/t/tempest-horizon/horizon-tempest-plugin_1.1.0-2_all.deb\nSize: 6208\nMD5sum: 09f6e4c5df135abfcc79d8a458b784b3\nSHA256: 6d4be6a99ba9f8726dfb2ba2ed4dd674a500e36ebca35ff3ce6180d4cf2dc5f6"
+}

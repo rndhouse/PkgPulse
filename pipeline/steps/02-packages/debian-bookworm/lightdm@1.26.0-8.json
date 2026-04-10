@@ -1,0 +1,8 @@
+{
+  "package_id": "lightdm@1.26.0-8",
+  "homepage": "https://launchpad.net/lightdm",
+  "maintainer": "Debian Xfce Maintainers <debian-xfce@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bd3030b5eb3c899486c1cd603f59352d36e30553b36ee696f14d2fc5209ca629",
+  "raw_entry": "Package: lightdm\nVersion: 1.26.0-8\nInstalled-Size: 836\nMaintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>\nArchitecture: amd64\nProvides: x-display-manager\nDepends: adduser, dbus, libpam-systemd | logind, lightdm-gtk-greeter | lightdm-greeter, lsb-base (>= 3.0-6), debconf (>= 0.5) | debconf-2.0, libaudit1 (>= 1:2.2.1), libc6 (>= 2.14), libgcrypt20 (>= 1.9.0), libglib2.0-0 (>= 2.39.4), libpam0g (>= 0.99.7.1), libxcb1, libxdmcp6\nRecommends: xserver-xorg\nSuggests: accountsservice, upower, xserver-xephyr\nDescription: simple display manager\nHomepage: https://launchpad.net/lightdm\nDescription-md5: ae12e7dfa730e4fc1223ec3527168706\nTag: interface::graphical, interface::x11, role::program\nSection: x11\nPriority: optional\nFilename: pool/main/l/lightdm/lightdm_1.26.0-8_amd64.deb\nSize: 174072\nMD5sum: fbc7876540127c0f843daedbabef3ff6\nSHA256: bd3030b5eb3c899486c1cd603f59352d36e30553b36ee696f14d2fc5209ca629"
+}

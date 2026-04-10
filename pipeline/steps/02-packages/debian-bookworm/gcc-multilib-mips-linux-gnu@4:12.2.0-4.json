@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-multilib-mips-linux-gnu@4:12.2.0-4",
+  "homepage": null,
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1b425016ddc6d7acfd326f75bbd111f2d56697606d3fd92574445b0f163c45fa",
+  "raw_entry": "Package: gcc-multilib-mips-linux-gnu\nSource: gcc-defaults-mipsen (1.203)\nVersion: 4:12.2.0-4\nInstalled-Size: 6\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: cpp-mips-linux-gnu (= 4:12.2.0-4), gcc-mips-linux-gnu (= 4:12.2.0-4), gcc-12-multilib-mips-linux-gnu (>= 12.2.0-1~)\nRecommends: libc6-dev-mips-cross | libc-dev-mips-cross\nSuggests: make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb-mips-linux-gnu, gcc-doc\nDescription: GNU C compiler for the mips architecture\nDescription-md5: c1649e66b611f7e490e4187f67900cf1\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-defaults-mipsen/gcc-multilib-mips-linux-gnu_12.2.0-4_amd64.deb\nSize: 1068\nMD5sum: 596c8ced329df5274d0d59dd2a20c2a6\nSHA256: 1b425016ddc6d7acfd326f75bbd111f2d56697606d3fd92574445b0f163c45fa"
+}

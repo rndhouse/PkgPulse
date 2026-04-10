@@ -1,0 +1,8 @@
+{
+  "package_id": "plocate@1.1.15-1ubuntu2",
+  "homepage": "https://plocate.sesse.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Steinar H. Gunderson <sesse@debian.org>",
+  "sha256": "c11c1366715dd6a0ae5182e6b2b403f95d3ecfe145c0eb3f11d51caafc9b5e09",
+  "raw_entry": "Package: plocate\nArchitecture: amd64\nVersion: 1.1.15-1ubuntu2\nPriority: optional\nSection: utils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Steinar H. Gunderson <sesse@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 500\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), liburing2 (>= 2.0), libzstd1 (>= 1.4.0)\nSuggests: systemd-sysv | powermgmt-base, systemd-sysv | nocache\nBreaks: mlocate (<< 1.1.7)\nReplaces: mlocate (<< 1.1.7)\nFilename: pool/main/p/plocate/plocate_1.1.15-1ubuntu2_amd64.deb\nSize: 129204\nMD5sum: bcde862d5f0a50f7c3d975855f17b7d4\nSHA1: f21d663c50d22041a2abed88488940db7ee1f30c\nSHA256: c11c1366715dd6a0ae5182e6b2b403f95d3ecfe145c0eb3f11d51caafc9b5e09\nSHA512: e9febcb39212f0111ecf8b2b93d4278fb3274a0489f3d3c2beea515538e8c4fe4474f240270a2783373400b475f18d4fcd56ba19680a60ec05707e951e8b99d0\nHomepage: https://plocate.sesse.net/\nDescription: much faster locate\nTask: kubuntu-desktop, kubuntu-full, xubuntu-desktop, ubuntustudio-desktop\nDescription-md5: a4c5300ae99585b540de76b958206601"
+}

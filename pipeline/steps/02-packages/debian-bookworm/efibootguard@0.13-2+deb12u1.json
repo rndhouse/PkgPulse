@@ -1,0 +1,8 @@
+{
+  "package_id": "efibootguard@0.13-2+deb12u1",
+  "homepage": "https://github.com/siemens/efibootguard",
+  "maintainer": "Quirin Gylstorff <quirin.gylstorff@siemens.com>",
+  "original_maintainer": null,
+  "sha256": "c6cd8ad38e220f6b7f580b815575d9e30f3978750f934a2715dbe0ec374a711e",
+  "raw_entry": "Package: efibootguard\nVersion: 0.13-2+deb12u1\nInstalled-Size: 242\nMaintainer: Quirin Gylstorff <quirin.gylstorff@siemens.com>\nArchitecture: amd64\nReplaces: libebgenv-dev (<< 0.12-2)\nDepends: libc6 (>= 2.34), zlib1g (>= 1:1.1.4), python3:any\nBreaks: libebgenv-dev (<< 0.12-2)\nDescription: UEFI-based bootloader\nMulti-Arch: foreign\nHomepage: https://github.com/siemens/efibootguard\nDescription-md5: 97c645a994ec071cd111a1b7e9fe4a42\nSection: admin\nPriority: optional\nFilename: pool/main/e/efibootguard/efibootguard_0.13-2+deb12u1_amd64.deb\nSize: 65992\nMD5sum: f01600c7ea3bb006dd9ca01eb9540046\nSHA256: c6cd8ad38e220f6b7f580b815575d9e30f3978750f934a2715dbe0ec374a711e"
+}

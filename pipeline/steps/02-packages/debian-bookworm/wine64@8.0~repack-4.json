@@ -1,0 +1,8 @@
+{
+  "package_id": "wine64@8.0~repack-4",
+  "homepage": "https://www.winehq.org",
+  "maintainer": "Debian Wine Party <debian-wine@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4ff56d97fb84c41dd450775f03ae42208f092e822f9baa742dcde951773ecb42",
+  "raw_entry": "Package: wine64\nSource: wine\nVersion: 8.0~repack-4\nInstalled-Size: 667\nMaintainer: Debian Wine Party <debian-wine@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libwine (= 8.0~repack-4)\nRecommends: wine (= 8.0~repack-4), wine32 (= 8.0~repack-4)\nSuggests: wine64-preloader (= 8.0~repack-4)\nDescription: Windows API implementation - 64-bit binary loader\nMulti-Arch: foreign\nHomepage: https://www.winehq.org\nDescription-md5: 54c9838740378ccb14f94eb5ac802f63\nSection: otherosfs\nPriority: optional\nFilename: pool/main/w/wine/wine64_8.0~repack-4_amd64.deb\nSize: 248020\nMD5sum: dc1893af5673e14a56d29040cd46a476\nSHA256: 4ff56d97fb84c41dd450775f03ae42208f092e822f9baa742dcde951773ecb42"
+}

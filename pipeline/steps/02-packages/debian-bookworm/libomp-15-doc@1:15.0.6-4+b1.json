@@ -1,0 +1,8 @@
+{
+  "package_id": "libomp-15-doc@1:15.0.6-4+b1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "521ca9007a61435f69b5b21c2eb9e2df467ebf1b8d9fd607b5d2bff359bce654",
+  "raw_entry": "Package: libomp-15-doc\nSource: llvm-toolchain-15 (1:15.0.6-4)\nVersion: 1:15.0.6-4+b1\nInstalled-Size: 13838\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libiomp-x.y-doc\nDepends: libjs-jquery\nBreaks: libiomp-x.y-doc\nDescription: LLVM OpenMP runtime - Documentation\nHomepage: https://www.llvm.org/\nDescription-md5: 55ecafb377674896611f496b3a8a1433\nSection: doc\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-15/libomp-15-doc_15.0.6-4+b1_amd64.deb\nSize: 989188\nMD5sum: e23beecb82adaca31aa7208a5b0dda2e\nSHA256: 521ca9007a61435f69b5b21c2eb9e2df467ebf1b8d9fd607b5d2bff359bce654"
+}

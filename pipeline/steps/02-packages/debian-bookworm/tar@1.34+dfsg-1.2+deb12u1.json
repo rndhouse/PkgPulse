@@ -1,0 +1,8 @@
+{
+  "package_id": "tar@1.34+dfsg-1.2+deb12u1",
+  "homepage": "https://www.gnu.org/software/tar/",
+  "maintainer": "Janos Lenart <ocsi@debian.org>",
+  "original_maintainer": null,
+  "sha256": "24fb92e98c2969171f81a8b589263d705f6b1670f95d121cd74c810d4605acc3",
+  "raw_entry": "Package: tar\nVersion: 1.34+dfsg-1.2+deb12u1\nEssential: yes\nInstalled-Size: 3144\nMaintainer: Janos Lenart <ocsi@debian.org>\nArchitecture: amd64\nReplaces: cpio (<< 2.4.2-39)\nPre-Depends: libacl1 (>= 2.2.23), libc6 (>= 2.34), libselinux1 (>= 3.1~)\nSuggests: bzip2, ncompress, xz-utils, tar-scripts, tar-doc\nConflicts: cpio (<= 2.4.2-38)\nBreaks: dpkg-dev (<< 1.14.26)\nDescription: GNU version of the tar archiving utility\nMulti-Arch: foreign\nHomepage: https://www.gnu.org/software/tar/\nDescription-md5: 48033bf96442788d1f697785773ad9bb\nTag: admin::backup, admin::file-distribution, devel::packaging,\n implemented-in::c, interface::commandline, role::program,\n scope::utility, suite::gnu, use::storing, works-with-format::tar,\n works-with::archive, works-with::file\nSection: utils\nPriority: required\nFilename: pool/main/t/tar/tar_1.34+dfsg-1.2+deb12u1_amd64.deb\nSize: 836288\nMD5sum: 2778ee13125dd948e3840af6ee5d9a83\nSHA256: 24fb92e98c2969171f81a8b589263d705f6b1670f95d121cd74c810d4605acc3"
+}

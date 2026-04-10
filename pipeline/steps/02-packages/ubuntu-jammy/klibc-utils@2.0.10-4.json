@@ -1,0 +1,8 @@
+{
+  "package_id": "klibc-utils@2.0.10-4",
+  "homepage": "https://git.kernel.org/cgit/libs/klibc/klibc.git",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+  "sha256": "ce8009c96fa8bc6629386686177575584a9599779dfa037eb6e1120095114db8",
+  "raw_entry": "Package: klibc-utils\nArchitecture: amd64\nVersion: 2.0.10-4\nMulti-Arch: foreign\nPriority: optional\nSection: libs\nSource: klibc\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 547\nDepends: libklibc (= 2.0.10-4)\nBreaks: initramfs-tools (<< 0.123~)\nFilename: pool/main/k/klibc/klibc-utils_2.0.10-4_amd64.deb\nSize: 99926\nMD5sum: c473cbd0146e5fafc7d69b5de8e945c6\nSHA1: 2bd5c45ed1d5fc18b3d8f2533d447c6e09e3150b\nSHA256: ce8009c96fa8bc6629386686177575584a9599779dfa037eb6e1120095114db8\nSHA512: 4582114d0d46ec37cbe5c02af8fab806fbb94ab4ae31ae8175e86210eb6d768aa96a4ecd640376de3ea5a869df9527eecf40c1718a1f8de688642113d4da8ce7\nHomepage: https://git.kernel.org/cgit/libs/klibc/klibc.git\nDescription: small utilities built with klibc for early boot\nTask: server-minimal, ubuntu-desktop-minimal, ubuntu-desktop, cloud-image, ubuntu-live, server, ubuntu-server-raspi, kubuntu-desktop, kubuntu-live, kubuntu-full, xubuntu-desktop, xubuntu-live, lubuntu-live, ubuntustudio-desktop, ubuntustudio-dvd-live, ubuntukylin-desktop, ubuntukylin-live, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-mate-live, ubuntu-budgie-desktop, ubuntu-budgie-live, ubuntu-budgie-desktop-raspi\nDescription-md5: c3467a84f84cfb54cfe339be01214b23"
+}

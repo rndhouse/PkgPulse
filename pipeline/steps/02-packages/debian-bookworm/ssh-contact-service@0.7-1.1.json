@@ -1,0 +1,8 @@
+{
+  "package_id": "ssh-contact-service@0.7-1.1",
+  "homepage": "http://telepathy.freedesktop.org/wiki/SSH-Contact",
+  "maintainer": "Debian Telepathy maintainers <pkg-telepathy-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "36fafe23f962db370094abaf8fda0c683d34842041140fc814332757b5e6b722",
+  "raw_entry": "Package: ssh-contact-service\nSource: ssh-contact\nVersion: 0.7-1.1\nInstalled-Size: 38\nMaintainer: Debian Telepathy maintainers <pkg-telepathy-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.2.5), libglib2.0-0 (>= 2.28.0), libtelepathy-glib0 (>= 0.15.5), openssh-server\nDescription: establish SSH connections to your IM contacts using Telepathy (server)\nHomepage: http://telepathy.freedesktop.org/wiki/SSH-Contact\nDescription-md5: 556e54b811752082ad1e3921caffe06d\nTag: network::server, protocol::ssh, role::program\nSection: net\nPriority: optional\nFilename: pool/main/s/ssh-contact/ssh-contact-service_0.7-1.1_amd64.deb\nSize: 7088\nMD5sum: 449d7221bc612c58f0c69bb2254f4ba0\nSHA256: 36fafe23f962db370094abaf8fda0c683d34842041140fc814332757b5e6b722"
+}

@@ -1,0 +1,74 @@
+{
+  "requested_repo_slug": "0xax/notificator",
+  "requested_repo_url": "https://github.com/0xax/notificator",
+  "package_count": 1,
+  "package_refs": [
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "golang-github-0xax-notificator-dev@0.0~git20210731.c42e3d4-1.1",
+      "homepage": "https://github.com/0xAX/notificator",
+      "normalized_github_url": "https://github.com/0xAX/notificator",
+      "url_kind": "repo"
+    }
+  ],
+  "maintenance_assessment": {
+    "status": "dormant",
+    "reasons": [
+      "no_recent_activity_signals"
+    ]
+  },
+  "repo_metadata": {
+    "resolved_repo_slug": "0xAX/notificator",
+    "resolved_repo_url": "https://github.com/0xAX/notificator",
+    "homepage_url": "",
+    "is_archived": false,
+    "is_fork": false,
+    "is_private": false,
+    "created_at": "2014-07-02T15:15:49Z",
+    "updated_at": "2026-02-12T22:06:23Z",
+    "pushed_at": "2022-02-20T10:16:46Z",
+    "default_branch": "master",
+    "stargazer_count": 451,
+    "fork_count": 48
+  },
+  "recent_activity": {
+    "recent_default_branch_commit_count_90d": 0,
+    "recent_commit_author_logins_90d": [],
+    "recent_merged_pull_request_count_180d": 0,
+    "recent_merge_logins_180d": [],
+    "recent_pull_request_author_logins_180d": [],
+    "recent_release_count_365d": 0,
+    "recent_release_author_logins_365d": [],
+    "latest_merged_pull_request_at": "2022-02-20T10:16:46Z"
+  },
+  "responsiveness_signals": {
+    "open_pull_request_count": 0,
+    "open_issue_count": 9,
+    "oldest_open_issue_created_at": "2014-07-07T12:51:07Z",
+    "sampled_merged_pull_requests_180d": 0,
+    "sampled_open_issues": 9,
+    "issues_with_non_author_response_sampled": 5,
+    "median_time_to_first_non_author_response_hours_open_issues_sampled": 7238,
+    "issues_with_maintainer_response_sampled": 0
+  },
+  "maintainer_signals": {
+    "explicit_maintainer_handles": [],
+    "explicit_maintainer_files": [],
+    "maintainer_candidates": []
+  },
+  "maintainer_concentration_signals": {
+    "authority_actor_count": 0,
+    "authority_actors": [],
+    "activity_actor_count": 0,
+    "activity_actors": [],
+    "effective_maintainer_actor_count": 0,
+    "effective_maintainer_actors": [],
+    "actor_roles": [],
+    "single_active_maintainer_risk": false
+  },
+  "security_signals": {
+    "security_policy_files": [],
+    "security_contact_handles": [],
+    "security_contact_emails": []
+  }
+}

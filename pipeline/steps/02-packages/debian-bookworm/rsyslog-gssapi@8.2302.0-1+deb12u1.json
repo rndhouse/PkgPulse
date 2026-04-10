@@ -1,0 +1,8 @@
+{
+  "package_id": "rsyslog-gssapi@8.2302.0-1+deb12u1",
+  "homepage": "https://www.rsyslog.com/",
+  "maintainer": "Michael Biebl <biebl@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c8e643873880462a1bcb688a8194d8dd8964d1cbafe9a17c20aa85c893e5c48a",
+  "raw_entry": "Package: rsyslog-gssapi\nSource: rsyslog\nVersion: 8.2302.0-1+deb12u1\nInstalled-Size: 338\nMaintainer: Michael Biebl <biebl@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.15), libgssapi-krb5-2 (>= 1.17), rsyslog (= 8.2302.0-1+deb12u1)\nSuggests: krb5-user\nDescription: GSSAPI authentication and encryption support for rsyslog\nHomepage: https://www.rsyslog.com/\nDescription-md5: 79a6e301e123c9629e0c4e9aaa191cae\nSection: admin\nPriority: optional\nFilename: pool/main/r/rsyslog/rsyslog-gssapi_8.2302.0-1+deb12u1_amd64.deb\nSize: 290256\nMD5sum: 95b7f3527564c80f8bccb2f373525978\nSHA256: c8e643873880462a1bcb688a8194d8dd8964d1cbafe9a17c20aa85c893e5c48a"
+}

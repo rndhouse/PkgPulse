@@ -1,0 +1,8 @@
+{
+  "package_id": "printer-driver-fujixerox@1.1.0+ds-4+b1",
+  "homepage": "https://www.fujixerox.co.jp/download/apeosport/download/c4300series/linux_module.html",
+  "maintainer": "Debian Printing Team <debian-printing@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9cab26b3e9c3721e7d364aa329a2de393884e635a28bf172278b268569eaa7ec",
+  "raw_entry": "Package: printer-driver-fujixerox\nSource: fxlinuxprint (1.1.0+ds-4)\nVersion: 1.1.0+ds-4+b1\nInstalled-Size: 103\nMaintainer: Debian Printing Team <debian-printing@lists.debian.org>\nArchitecture: amd64\nReplaces: fxlinuxprint (<< 1.1.0-1)\nDepends: libc6 (>= 2.34), libcups2 (>= 1.4.0), python3:any, xz-utils\nBreaks: fxlinuxprint (<< 1.1.0-1)\nDescription: printer driver for Fuji Xerox printers\nHomepage: https://www.fujixerox.co.jp/download/apeosport/download/c4300series/linux_module.html\nDescription-md5: 9f6aa36510bee268b09227859039e78d\nSection: text\nPriority: optional\nFilename: pool/main/f/fxlinuxprint/printer-driver-fujixerox_1.1.0+ds-4+b1_amd64.deb\nSize: 21120\nMD5sum: b4b858904e5951edeaa156ffa839be26\nSHA256: 9cab26b3e9c3721e7d364aa329a2de393884e635a28bf172278b268569eaa7ec"
+}

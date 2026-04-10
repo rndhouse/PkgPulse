@@ -1,0 +1,8 @@
+{
+  "package_id": "xserver-xorg-video-trident@1:1.4.0-1",
+  "homepage": "https://www.x.org",
+  "maintainer": "Adrian Bunk <bunk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e4dfffdce3d617aaf3f261998e28326f98426188b0229a3982fdedbe7a24a442",
+  "raw_entry": "Package: xserver-xorg-video-trident\nVersion: 1:1.4.0-1\nInstalled-Size: 172\nMaintainer: Adrian Bunk <bunk@debian.org>\nArchitecture: amd64\nProvides: xorg-driver-video\nDepends: libc6 (>= 2.29), xorg-video-abi-25, xserver-xorg-core (>= 2:21.1.1)\nDescription: X.Org X server -- Trident display driver\nHomepage: https://www.x.org\nDescription-md5: 3a3fed3123c18fdf5a3ae23355f72acc\nTag: admin::hardware, hardware::video, implemented-in::c, role::shared-lib,\n use::driver, x11::library\nSection: x11\nPriority: optional\nFilename: pool/main/x/xserver-xorg-video-trident/xserver-xorg-video-trident_1.4.0-1_amd64.deb\nSize: 69620\nMD5sum: a01a19282c95753ed93ff6bd33aa0ad8\nSHA256: e4dfffdce3d617aaf3f261998e28326f98426188b0229a3982fdedbe7a24a442"
+}

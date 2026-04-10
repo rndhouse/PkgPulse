@@ -1,0 +1,8 @@
+{
+  "package_id": "libtrilinos-belos-dev@13.2.0-4",
+  "homepage": "https://trilinos.github.io/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0975c983e556bf6874eecf802ca1d94271ddede09bf83532348639a0ae2814e5",
+  "raw_entry": "Package: libtrilinos-belos-dev\nSource: trilinos\nVersion: 13.2.0-4\nInstalled-Size: 2518\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libtrilinos-muelu-dev (<< 12.14)\nDepends: libtrilinos-belos-13.2 (= 13.2.0-4), trilinos-dev\nSuggests: trilinos-doc\nBreaks: libtrilinos-muelu-dev (<< 12.14)\nDescription: iterative linear solvers - development files\nMulti-Arch: same\nHomepage: https://trilinos.github.io/\nDescription-md5: e0533b482a721888c8c7525207f4a2a8\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/t/trilinos/libtrilinos-belos-dev_13.2.0-4_amd64.deb\nSize: 261244\nMD5sum: 808e5c7ac98354cd1a74a9bfc52028b3\nSHA256: 0975c983e556bf6874eecf802ca1d94271ddede09bf83532348639a0ae2814e5"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "dnssec-trigger@0.17+repack-5.1",
+  "homepage": "https://www.nlnetlabs.nl/projects/dnssec-trigger/",
+  "maintainer": "dnssec-trigger packagers <dnssec-trigger@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f9c43d054f16aba4927331581acecda90ddc03ddc8c1b1cce2a579f004efe053",
+  "raw_entry": "Package: dnssec-trigger\nVersion: 0.17+repack-5.1\nInstalled-Size: 427\nMaintainer: dnssec-trigger packagers <dnssec-trigger@packages.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.31.8), libgtk2.0-0 (>= 2.18.0), libldns3 (>= 1.7.1), libssl3 (>= 3.0.0), python3:any, python3, python3-gi, python3-lockfile, gir1.2-nm-1.0 (>= 1.2), openssl, sensible-utils, unbound\nRecommends: e2fsprogs\nConflicts: resolvconf\nDescription: reconfiguration tool to make DNSSEC work\nHomepage: https://www.nlnetlabs.nl/projects/dnssec-trigger/\nDescription-md5: 2549d17a1e7e105c2edcb50dd3e9466f\nTag: implemented-in::c, interface::commandline, interface::graphical,\n interface::x11, protocol::dns, role::program, security::cryptography,\n uitoolkit::gtk, use::checking, x11::application\nSection: net\nPriority: optional\nFilename: pool/main/d/dnssec-trigger/dnssec-trigger_0.17+repack-5.1_amd64.deb\nSize: 132592\nMD5sum: be240511471e2fd96f919d3219d56b97\nSHA256: f9c43d054f16aba4927331581acecda90ddc03ddc8c1b1cce2a579f004efe053"
+}

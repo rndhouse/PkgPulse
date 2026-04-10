@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-mio-uds-dev@0.6.7-1+b1",
+  "homepage": "https://github.com/alexcrichton/mio-uds",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "cb318bdbe317073e8c44a61deed37aba3cc64b57a14100cb3a47e90b89b2f6d7",
+  "raw_entry": "Package: librust-mio-uds-dev\nSource: rust-mio-uds (0.6.7-1)\nVersion: 0.6.7-1+b1\nInstalled-Size: 74\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-mio-uds+default-dev (= 0.6.7-1+b1), librust-mio-uds-0+default-dev (= 0.6.7-1+b1), librust-mio-uds-0-dev (= 0.6.7-1+b1), librust-mio-uds-0.6+default-dev (= 0.6.7-1+b1), librust-mio-uds-0.6-dev (= 0.6.7-1+b1), librust-mio-uds-0.6.7+default-dev (= 0.6.7-1+b1), librust-mio-uds-0.6.7-dev (= 0.6.7-1+b1)\nDepends: librust-iovec-0.1+default-dev, librust-libc-0.2+default-dev (>= 0.2.42~~), librust-mio-0.6+default-dev (>= 0.6.5~~)\nDescription: Unix domain socket bindings for mio - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/alexcrichton/mio-uds\nDescription-md5: 8739e296a67c0b2fefa399e686b2fea0\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-mio-uds/librust-mio-uds-dev_0.6.7-1+b1_amd64.deb\nSize: 15768\nMD5sum: 7e6616c369eac649daf7fae69c9f2b29\nSHA256: cb318bdbe317073e8c44a61deed37aba3cc64b57a14100cb3a47e90b89b2f6d7"
+}

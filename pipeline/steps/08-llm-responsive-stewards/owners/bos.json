@@ -1,0 +1,70 @@
+{
+  "requested_owner": "bos",
+  "package_count": 33,
+  "canonical_repo_count": 11,
+  "sample_repo_slugs": [
+    "bos/blaze-textual",
+    "bos/bloomfilter",
+    "bos/configurator",
+    "bos/filemanip",
+    "bos/math-functions",
+    "bos/mwc-random",
+    "bos/pcap",
+    "bos/pool",
+    "bos/quickcheck-unicode",
+    "bos/text-icu",
+    "bos/vector-binary-instances"
+  ],
+  "sample_package_ids": [
+    "libghc-blaze-textual-dev@0.2.2.1-1+b1",
+    "libghc-blaze-textual-doc@0.2.2.1-1",
+    "libghc-blaze-textual-prof@0.2.2.1-1+b1",
+    "libghc-bloomfilter-dev@2.0.1.0-8+b1",
+    "libghc-bloomfilter-doc@2.0.1.0-8",
+    "libghc-bloomfilter-prof@2.0.1.0-8+b1",
+    "libghc-configurator-dev@0.3.0.0-10+b1",
+    "libghc-configurator-doc@0.3.0.0-10",
+    "libghc-configurator-prof@0.3.0.0-10+b1",
+    "libghc-filemanip-dev@0.3.6.3-11+b3",
+    "libghc-filemanip-doc@0.3.6.3-11",
+    "libghc-filemanip-prof@0.3.6.3-11+b3",
+    "libghc-math-functions-dev@0.3.4.2-1+b2",
+    "libghc-math-functions-doc@0.3.4.2-1",
+    "libghc-math-functions-prof@0.3.4.2-1+b2",
+    "libghc-mwc-random-dev@0.15.0.2-1+b2",
+    "libghc-mwc-random-doc@0.15.0.2-1",
+    "libghc-mwc-random-prof@0.15.0.2-1+b2",
+    "libghc-pcap-dev@0.4.5.2-15+b2",
+    "libghc-pcap-doc@0.4.5.2-15"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stderr.txt",
+  "batch_elapsed_ms": 283289,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unlikely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "no_registry_change",
+      "responsive_steward_name": "Brian O'Sullivan",
+      "responsive_steward_kind": "other",
+      "suggested_responsive_steward_slug": "bos",
+      "suggested_primary_github_owner": "bos",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Personal maintainer namespace with no separate institutional steward."
+    }
+  }
+}

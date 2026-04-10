@@ -1,0 +1,8 @@
+{
+  "package_id": "gobjc++-11-s390x-linux-gnu@11.3.0-11cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "374573c33946892c97f94f856828224cbb2ec06480e583f1947e06e4a8c1c67e",
+  "raw_entry": "Package: gobjc++-11-s390x-linux-gnu\nSource: gcc-11-cross (17)\nVersion: 11.3.0-11cross1\nInstalled-Size: 22434\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nProvides: objc++-compiler-s390x-linux-gnu\nDepends: gcc-11-s390x-linux-gnu-base (= 11.3.0-11cross1), gobjc-11-s390x-linux-gnu (= 11.3.0-11cross1), g++-11-s390x-linux-gnu (= 11.3.0-11cross1), libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg1), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4), libobjc-11-dev-s390x-cross (>= 11)\nSuggests: gobjc++-11-multilib-s390x-linux-gnu, gcc-11-doc (>= 11)\nDescription: GNU Objective-C++ compiler\nMulti-Arch: foreign\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-11 (= 11.3.0-11)\nDescription-md5: b9baa94c6e3efdfa23b7927008258616\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-11-cross/gobjc++-11-s390x-linux-gnu_11.3.0-11cross1_amd64.deb\nSize: 7706940\nMD5sum: d2d18830a67f4f06c907b38622536473\nSHA256: 374573c33946892c97f94f856828224cbb2ec06480e583f1947e06e4a8c1c67e"
+}

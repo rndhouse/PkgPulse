@@ -1,0 +1,8 @@
+{
+  "package_id": "ckermit@402~beta08-1",
+  "homepage": "https://www.kermitproject.org/ck90.html",
+  "maintainer": "Sébastien Villemot <sebastien@debian.org>",
+  "original_maintainer": null,
+  "sha256": "04fbda2dba918366510cde77ba4d3b38bf27b4c899fc95550b07a218b58551dc",
+  "raw_entry": "Package: ckermit\nVersion: 402~beta08-1\nInstalled-Size: 2958\nMaintainer: Sébastien Villemot <sebastien@debian.org>\nArchitecture: amd64\nDepends: debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34), libncurses6 (>= 6), libpam0g (>= 0.99.7.1), libssl3 (>= 3.0.0), libtinfo6 (>= 6)\nRecommends: openssh-client | ssh-client\nSuggests: openbsd-inetd | inet-superserver\nDescription: serial and network communications package\nHomepage: https://www.kermitproject.org/ck90.html\nDescription-md5: 9281d7f0d597f7492962b9135314d699\nTag: admin::login, hardware::modem, implemented-in::c,\n interface::commandline, interface::daemon, interface::shell,\n network::client, network::server, protocol::ftp, protocol::http,\n protocol::ssh, role::program, scope::application, uitoolkit::ncurses,\n use::dialing, use::downloading, use::login, use::transmission,\n works-with::file\nSection: comm\nPriority: optional\nFilename: pool/main/c/ckermit/ckermit_402~beta08-1_amd64.deb\nSize: 1056244\nMD5sum: 0f1cf7fe383c1bfc41c922367933262e\nSHA256: 04fbda2dba918366510cde77ba4d3b38bf27b4c899fc95550b07a218b58551dc"
+}

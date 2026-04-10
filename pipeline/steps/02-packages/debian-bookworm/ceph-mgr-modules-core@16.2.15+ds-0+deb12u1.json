@@ -1,0 +1,8 @@
+{
+  "package_id": "ceph-mgr-modules-core@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "96700edaa3186a66657174512a5468ab1ed4019e9558ff378922ec4e33daa918",
+  "raw_entry": "Package: ceph-mgr-modules-core\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 1512\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: all\nReplaces: ceph-mgr (<< 15.1.0)\nDepends: python3-dateutil, python3-openssl\nBreaks: ceph-mgr (<< 15.1.0)\nDescription: ceph manager modules which are always enabled\nHomepage: http://ceph.com/\nDescription-md5: 76ec9efc7e6e0d4aa49f8158d74a7c3b\nSection: admin\nPriority: optional\nFilename: pool/main/c/ceph/ceph-mgr-modules-core_16.2.15+ds-0+deb12u1_all.deb\nSize: 226440\nMD5sum: 5ee9858f3f94aeb6a4f6526db5fa8cf8\nSHA256: 96700edaa3186a66657174512a5468ab1ed4019e9558ff378922ec4e33daa918"
+}

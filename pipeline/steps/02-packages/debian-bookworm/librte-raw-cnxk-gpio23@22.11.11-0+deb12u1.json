@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-raw-cnxk-gpio23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/rawdevs/cnxk_gpio.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f1dd299190d4b74866f20ddf7b3618eb01c6726752425446df8d9f83d9dfa2d7",
+  "raw_entry": "Package: librte-raw-cnxk-gpio23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 68\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.33), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 20.11), librte-bus-vdev23 (>= 22.11), librte-common-cnxk23 (>= 21.08), librte-cryptodev23 (>= 18.05), librte-eal23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 18.05), librte-net23 (>= 22.11~rc2), librte-pci23 (>= 22.11~rc2), librte-rawdev23 (>= 22.11), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-security23 (>= 18.11), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-raw-cnxk-gpio runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/rawdevs/cnxk_gpio.html\nDescription-md5: 44e7bc8146163a056b4eb58145e787d4\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-raw-cnxk-gpio23_22.11.11-0+deb12u1_amd64.deb\nSize: 21744\nMD5sum: 49a54dd58bb3132d0ca7702f951c04ef\nSHA256: f1dd299190d4b74866f20ddf7b3618eb01c6726752425446df8d9f83d9dfa2d7"
+}

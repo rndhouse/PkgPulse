@@ -1,0 +1,8 @@
+{
+  "package_id": "binutils-i686-kfreebsd-gnu@2.40-2",
+  "homepage": "https://www.gnu.org/software/binutils/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ee4002ce0692dca87e322140efc6a31138521479b4e512e269f7e54d2ff37ebb",
+  "raw_entry": "Package: binutils-i686-kfreebsd-gnu\nSource: binutils\nVersion: 2.40-2\nInstalled-Size: 13485\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nProvides: binutils-i586-kfreebsd-gnu\nDepends: binutils-common (= 2.40-2), libbinutils (>= 2.39.50), libc6 (>= 2.36), libgcc-s1 (>= 4.2), libjansson4 (>= 2.14), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: binutils-doc (= 2.40-2)\nBreaks: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nDescription: GNU binary utilities, for i686-kfreebsd-gnu target\nMulti-Arch: allowed\nHomepage: https://www.gnu.org/software/binutils/\nDescription-md5: b101ac7fc9931a1a7099bf540f2d31fc\nSection: devel\nPriority: extra\nFilename: pool/main/b/binutils/binutils-i686-kfreebsd-gnu_2.40-2_amd64.deb\nSize: 2562936\nMD5sum: d2a40f056168d1013c633e8b9349a97c\nSHA256: ee4002ce0692dca87e322140efc6a31138521479b4e512e269f7e54d2ff37ebb"
+}

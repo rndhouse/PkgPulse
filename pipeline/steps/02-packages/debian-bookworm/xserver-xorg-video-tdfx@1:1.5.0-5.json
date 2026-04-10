@@ -1,0 +1,8 @@
+{
+  "package_id": "xserver-xorg-video-tdfx@1:1.5.0-5",
+  "homepage": "https://www.x.org",
+  "maintainer": "Adrian Bunk <bunk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "88975bbcd3349616264efa59395c6583c6ac80c30f040dd280295dac80e57f34",
+  "raw_entry": "Package: xserver-xorg-video-tdfx\nVersion: 1:1.5.0-5\nInstalled-Size: 99\nMaintainer: Adrian Bunk <bunk@debian.org>\nArchitecture: amd64\nProvides: xorg-driver-video\nDepends: libc6 (>= 2.14), xorg-video-abi-25, xserver-xorg-core (>= 2:21.1.1)\nDescription: X.Org X server -- tdfx display driver\nHomepage: https://www.x.org\nDescription-md5: 940ba15c634c19977b7ae3bafb5f47f3\nTag: admin::hardware, hardware::video, implemented-in::c, role::plugin,\n use::driver, x11::xserver\nSection: x11\nPriority: optional\nFilename: pool/main/x/xserver-xorg-video-tdfx/xserver-xorg-video-tdfx_1.5.0-5_amd64.deb\nSize: 43320\nMD5sum: 67fcb60cce95fddcf14f652042d7f75e\nSHA256: 88975bbcd3349616264efa59395c6583c6ac80c30f040dd280295dac80e57f34"
+}

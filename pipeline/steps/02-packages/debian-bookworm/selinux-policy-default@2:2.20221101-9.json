@@ -1,0 +1,8 @@
+{
+  "package_id": "selinux-policy-default@2:2.20221101-9",
+  "homepage": "https://github.com/SELinuxProject/refpolicy/releases",
+  "maintainer": "Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0577cfde2c03754bdb32ea1f103b94cd464c53d73c0c8210c85003e1faf88864",
+  "raw_entry": "Package: selinux-policy-default\nSource: refpolicy\nVersion: 2:2.20221101-9\nInstalled-Size: 4161\nMaintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: libselinux1 (>= 3.4), libsemanage2 (>= 3.4), libsepol2 (>= 3.4), policycoreutils (>= 3.4), selinux-utils (>= 3.4)\nRecommends: checkpolicy, setools\nSuggests: logcheck, syslog-summary\nConflicts: mcstrans\nBreaks: selinux-basics (<< 0.5.2~)\nDescription: Strict and Targeted variants of the SELinux policy\nHomepage: https://github.com/SELinuxProject/refpolicy/releases\nDescription-md5: 325e1ecabb3986761a584eae753fa7e7\nSection: admin\nPriority: optional\nFilename: pool/main/r/refpolicy/selinux-policy-default_2.20221101-9_all.deb\nSize: 3052412\nMD5sum: 1478fb8317b1b99bf52722875d6c509d\nSHA256: 0577cfde2c03754bdb32ea1f103b94cd464c53d73c0c8210c85003e1faf88864"
+}

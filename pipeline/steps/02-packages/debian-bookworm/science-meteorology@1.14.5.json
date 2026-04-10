@@ -1,0 +1,8 @@
+{
+  "package_id": "science-meteorology@1.14.5",
+  "homepage": "https://wiki.debian.org/DebianScience/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9bb4309988554c13d9c8970a145cfcd65d274393e9cd90e3a2fed955b8cf4d66",
+  "raw_entry": "Package: science-meteorology\nSource: debian-science\nVersion: 1.14.5\nInstalled-Size: 31\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: science-config (= 1.14.5), science-tasks (= 1.14.5)\nRecommends: cdftools, cdo, cmor-tables, coda, cylc-flow, ferret-vis, flexpart, flextra, fpzip-utils, grads, harp, libaec-tools, libatlas-ecmwf-utils, libdap-bin, libdap-doc, libeccodes-tools, libeckit-utils, libemos-bin, libfckit-utils, libmetkit-utils, magics++, metview, ncl-ncarg, nco, ncview, odc, python3-cdo, python3-cfgrib, python3-cmor, python3-drslib, python3-eccodes, python3-ferret, python3-grib, python3-gsw, python3-iapws, python3-magics++, python3-metaconfig, python3-netcdf4, python3-sphere, xygrib\nSuggests: dballe, geonetwork, gerris, gnudatalanguage, mbdyn, octave-octcdf, paraview, python3-openturns, r-base\nDescription: Debian Science Meteorology packages\nHomepage: https://wiki.debian.org/DebianScience/\nDescription-md5: 47e2050a5f3d2382eaa9138d3bef1a1e\nTag: field::meteorology, role::metapackage, suite::debian\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-science/science-meteorology_1.14.5_all.deb\nSize: 10488\nMD5sum: 9867461868193850ffc7d92bda215616\nSHA256: 9bb4309988554c13d9c8970a145cfcd65d274393e9cd90e3a2fed955b8cf4d66"
+}

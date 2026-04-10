@@ -1,0 +1,8 @@
+{
+  "package_id": "xserver-xorg-video-ati@1:19.1.0-3",
+  "homepage": "https://wiki.freedesktop.org/xorg/RadeonFeature/",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "eb375fe71ce6cc415dc0d152fba81bdc3b88174a6dc00487f15b70e93fb2890e",
+  "raw_entry": "Package: xserver-xorg-video-ati\nVersion: 1:19.1.0-3\nInstalled-Size: 386\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nProvides: xorg-driver-video\nDepends: libc6 (>= 2.4), libpciaccess0, xorg-video-abi-25, xserver-xorg-core (>= 2:21.1.1), xserver-xorg-video-radeon\nSuggests: xserver-xorg-video-r128, xserver-xorg-video-mach64\nDescription: X.Org X server -- AMD/ATI display driver wrapper\nHomepage: https://wiki.freedesktop.org/xorg/RadeonFeature/\nDescription-md5: f033d1f2dd0d21738c7fdc5296ac1d8d\nTag: admin::hardware, hardware::video, implemented-in::c, role::plugin,\n use::driver, x11::xserver\nSection: x11\nPriority: optional\nFilename: pool/main/x/xserver-xorg-video-ati/xserver-xorg-video-ati_19.1.0-3_amd64.deb\nSize: 363124\nMD5sum: ce5272548d5f47d6668d43524b17a00a\nSHA256: eb375fe71ce6cc415dc0d152fba81bdc3b88174a6dc00487f15b70e93fb2890e"
+}

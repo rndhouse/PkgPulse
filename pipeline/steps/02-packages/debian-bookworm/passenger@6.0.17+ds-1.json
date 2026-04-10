@@ -1,0 +1,8 @@
+{
+  "package_id": "passenger@6.0.17+ds-1",
+  "homepage": "https://www.phusionpassenger.com/",
+  "maintainer": "Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ba09206c15c756f30d1a7608b1691d64029632838e6e30367a168ceeed466e41",
+  "raw_entry": "Package: passenger\nVersion: 6.0.17+ds-1\nInstalled-Size: 6280\nMaintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libapache2-mod-passenger (<< 3.0.11debian), ruby-passenger (<< 4.0.53-2~)\nDepends: ruby | ruby-interpreter, ruby-rack, libc6 (>= 2.34), libcurl4 (>= 7.16.2), libev4 (>= 1:4.04), libgcc-s1 (>= 3.0), libssl3 (>= 3.0.0), libstdc++6 (>= 11), libuv1 (>= 1.4.2), libruby3.1 (>= 3.1.2), libruby (>= 1:3.1~0), libruby (<< 1:3.2~)\nSuggests: nodejs, python3, rails\nBreaks: libapache2-mod-passenger (<< 3.0.11debian), ruby-passenger (<< 4.0.53-2~)\nDescription: web application server\nHomepage: https://www.phusionpassenger.com/\nDescription-md5: 265436b41f4cb63fd315ff0e0bc80deb\nSection: ruby\nPriority: optional\nFilename: pool/main/p/passenger/passenger_6.0.17+ds-1_amd64.deb\nSize: 1641736\nMD5sum: 95a9a979b4dfafba8b2c2b15cd7eda9a\nSHA256: ba09206c15c756f30d1a7608b1691d64029632838e6e30367a168ceeed466e41"
+}

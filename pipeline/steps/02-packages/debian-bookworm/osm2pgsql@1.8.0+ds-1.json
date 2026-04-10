@@ -1,0 +1,8 @@
+{
+  "package_id": "osm2pgsql@1.8.0+ds-1",
+  "homepage": "https://osm2pgsql.org/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c002474511a57652e1efebc0b31006ed92fd8593ce32d3996b35bd4db1d24633",
+  "raw_entry": "Package: osm2pgsql\nVersion: 1.8.0+ds-1\nInstalled-Size: 1833\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: python3-psycopg2, python3-pyosmium, python3:any, libboost-filesystem1.74.0 (>= 1.74.0), libbz2-1.0, libc6 (>= 2.34), libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.0), liblua5.3-0, libpq5, libproj25 (>= 6.1.0), libstdc++6 (>= 12), zlib1g (>= 1:1.2.6)\nRecommends: postgis\nDescription: OpenStreetMap data to PostgreSQL converter\nHomepage: https://osm2pgsql.org/\nDescription-md5: 90d71a17cb11022105b2ed19601badf4\nTag: implemented-in::c++, role::program, use::converting\nSection: utils\nPriority: optional\nFilename: pool/main/o/osm2pgsql/osm2pgsql_1.8.0+ds-1_amd64.deb\nSize: 522612\nMD5sum: 2f2f6cf492c95366b65e822d2573b915\nSHA256: c002474511a57652e1efebc0b31006ed92fd8593ce32d3996b35bd4db1d24633"
+}

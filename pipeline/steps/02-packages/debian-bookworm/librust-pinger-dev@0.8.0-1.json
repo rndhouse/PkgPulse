@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-pinger-dev@0.8.0-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "579cdfb5c099c092c78435fa1e7274a8a9e1c1e2ff720aad67c0e4ab4894a819",
+  "raw_entry": "Package: librust-pinger-dev\nSource: rust-pinger\nVersion: 0.8.0-1\nInstalled-Size: 51\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-pinger+default-dev (= 0.8.0-1), librust-pinger-0+default-dev (= 0.8.0-1), librust-pinger-0-dev (= 0.8.0-1), librust-pinger-0.8+default-dev (= 0.8.0-1), librust-pinger-0.8-dev (= 0.8.0-1), librust-pinger-0.8.0+default-dev (= 0.8.0-1), librust-pinger-0.8.0-dev (= 0.8.0-1)\nDepends: librust-anyhow-1+default-dev (>= 1.0.66-~~), librust-lazy-static-1+default-dev (>= 1.4.0-~~), librust-regex-1+default-dev (>= 1.7.0-~~), librust-thiserror-1+default-dev (>= 1.0.37-~~), iputils-ping\nDescription: library to execute the ping command and parse the output - Rust source code\nMulti-Arch: same\nDescription-md5: 528438630e055ed8ea03be3c03c103af\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-pinger/librust-pinger-dev_0.8.0-1_amd64.deb\nSize: 9072\nMD5sum: b0820f40a2da9d61e87df36b9aeb7e35\nSHA256: 579cdfb5c099c092c78435fa1e7274a8a9e1c1e2ff720aad67c0e4ab4894a819"
+}

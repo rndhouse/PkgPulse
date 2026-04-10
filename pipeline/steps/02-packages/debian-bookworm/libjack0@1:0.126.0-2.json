@@ -1,0 +1,8 @@
+{
+  "package_id": "libjack0@1:0.126.0-2",
+  "homepage": "https://jackaudio.org/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f9065db88d7346424c2a6139adaf082035a2396ec981a9bdcc19905fc4caaea1",
+  "raw_entry": "Package: libjack0\nSource: jack-audio-connection-kit\nVersion: 1:0.126.0-2\nInstalled-Size: 329\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nReplaces: libjack-0.116, libjack-0.125\nProvides: libjack-0.116, libjack-0.125\nDepends: libc6 (>= 2.34), libdb5.3\nSuggests: jackd1 (= 1:0.126.0-2)\nConflicts: libjack-0.116, libjack-0.125\nDescription: JACK Audio Connection Kit (libraries)\nMulti-Arch: same\nHomepage: https://jackaudio.org/\nDescription-md5: f4743a9e2f04ed05673483cd1fe0eb38\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/j/jack-audio-connection-kit/libjack0_0.126.0-2_amd64.deb\nSize: 96364\nMD5sum: 0ae5eb9bcd069d7358d559015208d2a7\nSHA256: f9065db88d7346424c2a6139adaf082035a2396ec981a9bdcc19905fc4caaea1"
+}

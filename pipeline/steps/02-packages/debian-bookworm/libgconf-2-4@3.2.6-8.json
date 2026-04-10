@@ -1,0 +1,8 @@
+{
+  "package_id": "libgconf-2-4@3.2.6-8",
+  "homepage": "https://gitlab.gnome.org/Archive/gconf",
+  "maintainer": "Adrian Bunk <bunk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "0fad57869b4074899625e2747afefbf32318224ede8e17c59d0ed2a703d0f095",
+  "raw_entry": "Package: libgconf-2-4\nSource: gconf\nVersion: 3.2.6-8\nInstalled-Size: 561\nMaintainer: Adrian Bunk <bunk@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libdbus-1-3 (>= 1.9.14), libdbus-glib-1-2 (>= 0.78), libglib2.0-0 (>= 2.35.9), gconf2-common (= 3.2.6-8)\nRecommends: gconf-service\nConflicts: libbonobo2-0 (<< 2.24)\nBreaks: gconf2 (<< 3.2.3-2), libgconf2-4 (<< 3.2.3-2), libgconf2.0-cil (<< 2.24.2-3)\nDescription: GNOME configuration database system (shared libraries)\nMulti-Arch: same\nHomepage: https://gitlab.gnome.org/Archive/gconf\nDescription-md5: 1932af19e4e2359e332eb740ebf62289\nTag: role::shared-lib\nSection: oldlibs\nPriority: optional\nFilename: pool/main/g/gconf/libgconf-2-4_3.2.6-8_amd64.deb\nSize: 412940\nMD5sum: 0fb628ddee55bc2432cae11c037c4073\nSHA256: 0fad57869b4074899625e2747afefbf32318224ede8e17c59d0ed2a703d0f095"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "owncloud-client@2.11.0.8354+dfsg-1+b1",
+  "homepage": "https://owncloud.org/sync-clients/",
+  "maintainer": "ownCloud for Debian maintainers <pkg-owncloud-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6950af89234c517431b9823970ed3e18229d55f88a7fcfb4b1e6924765024669",
+  "raw_entry": "Package: owncloud-client\nSource: owncloud-client (2.11.0.8354+dfsg-1)\nVersion: 2.11.0.8354+dfsg-1+b1\nInstalled-Size: 3128\nMaintainer: ownCloud for Debian maintainers <pkg-owncloud-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: owncloud-client-l10n (<= 2.6.3.14058+dfsg-1.1)\nDepends: libowncloudsync0 (= 2.11.0.8354+dfsg-1+b1), libqt5sql5-sqlite, libc6 (>= 2.34), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.0.2), libqt5gui5 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5keychain1 (>= 0.7.0), libqt5network5 (>= 5.14.1), libqt5widgets5 (>= 5.14.1), libqt5xml5 (>= 5.0.2), libstdc++6 (>= 11)\nRecommends: owncloud-client-doc\nBreaks: owncloud-client-l10n (<= 2.6.3.14058+dfsg-1.1)\nDescription: folder synchronization with an ownCloud server - GUI\nHomepage: https://owncloud.org/sync-clients/\nDescription-md5: a754a2b9b06d1c7c880afd05aa24e101\nTag: interface::graphical, interface::x11, role::program, uitoolkit::qt,\n x11::application\nSection: net\nPriority: optional\nFilename: pool/main/o/owncloud-client/owncloud-client_2.11.0.8354+dfsg-1+b1_amd64.deb\nSize: 1474136\nMD5sum: befed841f303fcdc7bb7f87c22794e78\nSHA256: 6950af89234c517431b9823970ed3e18229d55f88a7fcfb4b1e6924765024669"
+}

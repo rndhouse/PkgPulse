@@ -1,0 +1,8 @@
+{
+  "package_id": "libtirpc3@1.3.2-2build1",
+  "homepage": "http://sourceforge.net/projects/libtirpc",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Josue Ortega <josue@debian.org>",
+  "sha256": "e5af8cc79ce2cd14a716922f7936d2a7c26d1e90642aaa7810afe4fcdc1cf2dc",
+  "raw_entry": "Package: libtirpc3\nArchitecture: amd64\nVersion: 1.3.2-2build1\nMulti-Arch: same\nPriority: required\nSection: libs\nSource: libtirpc\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Josue Ortega <josue@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 215\nDepends: libc6 (>= 2.34), libgssapi-krb5-2 (>= 1.17), libtirpc-common (>= 1.3.2-2build1)\nBreaks: nfs-common (<< 1:1.2.8-7), nfs-kernel-server (<< 1:1.2.8-7)\nFilename: pool/main/libt/libtirpc/libtirpc3_1.3.2-2build1_amd64.deb\nSize: 81066\nMD5sum: 652b90b388d6fb431217d25fb668b7e2\nSHA1: f65158abb05a74a1c5822a3dcc19e6c8f2687bfb\nSHA256: e5af8cc79ce2cd14a716922f7936d2a7c26d1e90642aaa7810afe4fcdc1cf2dc\nSHA512: 1671d2f449e1b3e990c22ab1cb2a1098bc1ddcb786ffe5e89faffa09897f5b10d39abfa8fc5983a2522e433d4d051a415b204b2a0d3e0d19f1b2b7ea5da17edd\nHomepage: http://sourceforge.net/projects/libtirpc\nDescription: transport-independent RPC library\nTask: minimal, server-minimal\nDescription-md5: 604bfb6c9b5f2aed27c76dfa111bffcf"
+}

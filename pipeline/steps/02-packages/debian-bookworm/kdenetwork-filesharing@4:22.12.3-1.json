@@ -1,0 +1,8 @@
+{
+  "package_id": "kdenetwork-filesharing@4:22.12.3-1",
+  "homepage": "https://invent.kde.org/network/kdenetwork-filesharing",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6c95e53f5689465463c01a7723e11fbe3915dd7bb1f82cd415025f1030f5baa8",
+  "raw_entry": "Package: kdenetwork-filesharing\nVersion: 4:22.12.3-1\nInstalled-Size: 1002\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: samba-common-bin, kio, libc6 (>= 2.34), libkf5authcore5 (>= 5.92.0~), libkf5coreaddons5 (>= 5.92.0~), libkf5i18n5 (>= 5.92.0~), libkf5kiocore5 (>= 5.92.0~), libkf5kiogui5 (>= 5.92.0~), libkf5kiowidgets5 (>= 5.92.0~), libkf5widgetsaddons5 (>= 5.92.0~), libpackagekitqt5-1 (>= 1.1.0), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.15.0~), libqt5gui5 (>= 5.15.0~) | libqt5gui5-gles (>= 5.15.0~), libqt5qml5 (>= 5.15.0~), libqt5quick5 (>= 5.15.0~) | libqt5quick5-gles (>= 5.15.0~), libqt5quickwidgets5 (>= 5.15.0~), libqt5widgets5 (>= 5.15.0~), libstdc++6 (>= 5)\nSuggests: samba\nEnhances: dolphin\nDescription: network filesharing configuration module\nHomepage: https://invent.kde.org/network/kdenetwork-filesharing\nDescription-md5: 1c2e5b31dd3122e57368c9aa35227510\nTag: implemented-in::c++, interface::graphical, interface::x11,\n network::configuration, protocol::smb, role::plugin, role::program,\n suite::kde, uitoolkit::qt, x11::application\nSection: net\nPriority: optional\nFilename: pool/main/k/kdenetwork-filesharing/kdenetwork-filesharing_22.12.3-1_amd64.deb\nSize: 155432\nMD5sum: 22e617d39b86dd9602d18456c1a79623\nSHA256: 6c95e53f5689465463c01a7723e11fbe3915dd7bb1f82cd415025f1030f5baa8"
+}

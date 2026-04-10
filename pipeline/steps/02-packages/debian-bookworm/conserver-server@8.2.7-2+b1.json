@@ -1,0 +1,8 @@
+{
+  "package_id": "conserver-server@8.2.7-2+b1",
+  "homepage": "https://www.conserver.com/",
+  "maintainer": "Conserver Maintainers <conserver@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "aac9f63fe829364be8a0aaf1e662a38bfcdad7b14c1e5f3cf22a47f5456620f6",
+  "raw_entry": "Package: conserver-server\nSource: conserver (8.2.7-2)\nVersion: 8.2.7-2+b1\nInstalled-Size: 440\nMaintainer: Conserver Maintainers <conserver@packages.debian.org>\nArchitecture: amd64\nDepends: adduser, lsb-base (>= 3.0-6), debconf (>= 0.5) | debconf-2.0, init-system-helpers (>= 1.51), libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libgssapi-krb5-2 (>= 1.17), libpam0g (>= 0.99.7.1), libssl3 (>= 3.0.0), libwrap0 (>= 7.6-4~)\nDescription: connect multiple user to a serial console with logging\nHomepage: https://www.conserver.com/\nDescription-md5: e3162cc0887da73106fabc4b43ea815f\nTag: interface::daemon, network::server, role::program\nSection: comm\nPriority: optional\nFilename: pool/main/c/conserver/conserver-server_8.2.7-2+b1_amd64.deb\nSize: 170272\nMD5sum: 0c52717d9dee6b2db9e34d3b61c95708\nSHA256: aac9f63fe829364be8a0aaf1e662a38bfcdad7b14c1e5f3cf22a47f5456620f6"
+}

@@ -1,0 +1,491 @@
+{
+  "batch_id": "batch-0003",
+  "owner_count": 50,
+  "owners": [
+    {
+      "requested_owner": "cesnet",
+      "package_count": 18,
+      "canonical_repo_count": 4,
+      "sample_repo_slugs": [
+        "CESNET/canl-c",
+        "CESNET/gridsite",
+        "CESNET/libnetconf2"
+      ]
+    },
+    {
+      "requested_owner": "ncbi",
+      "package_count": 18,
+      "canonical_repo_count": 4,
+      "sample_repo_slugs": [
+        "ncbi/SKESA",
+        "ncbi/igblast",
+        "ncbi/ncbi-vdb"
+      ]
+    },
+    {
+      "requested_owner": "khibino",
+      "package_count": 18,
+      "canonical_repo_count": 3,
+      "sample_repo_slugs": [
+        "khibino/haskell-relational-record",
+        "khibino/haskell-th-reify-compat",
+        "khibino/haskell-time-locale-compat"
+      ]
+    },
+    {
+      "requested_owner": "flame",
+      "package_count": 18,
+      "canonical_repo_count": 2,
+      "sample_repo_slugs": [
+        "flame/blis",
+        "flame/libflame"
+      ]
+    },
+    {
+      "requested_owner": "fwupd",
+      "package_count": 18,
+      "canonical_repo_count": 2,
+      "sample_repo_slugs": [
+        "fwupd/fwupd",
+        "fwupd/fwupd-efi"
+      ]
+    },
+    {
+      "requested_owner": "norfairking",
+      "package_count": 18,
+      "canonical_repo_count": 1,
+      "sample_repo_slugs": [
+        "NorfairKing/validity"
+      ]
+    },
+    {
+      "requested_owner": "icinga",
+      "package_count": 17,
+      "canonical_repo_count": 17,
+      "sample_repo_slugs": [
+        "Icinga/icingaweb2-module-audit",
+        "Icinga/icingaweb2-module-businessprocess",
+        "Icinga/icingaweb2-module-cube"
+      ]
+    },
+    {
+      "requested_owner": "pion",
+      "package_count": 17,
+      "canonical_repo_count": 17,
+      "sample_repo_slugs": [
+        "pion/datachannel",
+        "pion/dtls",
+        "pion/ice"
+      ]
+    },
+    {
+      "requested_owner": "socketry",
+      "package_count": 17,
+      "canonical_repo_count": 17,
+      "sample_repo_slugs": [
+        "socketry/async",
+        "socketry/async-http",
+        "socketry/async-io"
+      ]
+    },
+    {
+      "requested_owner": "webpack",
+      "package_count": 17,
+      "canonical_repo_count": 17,
+      "sample_repo_slugs": [
+        "webpack/enhanced-resolve",
+        "webpack/exports-loader",
+        "webpack/file-loader"
+      ]
+    },
+    {
+      "requested_owner": "math-comp",
+      "package_count": 17,
+      "canonical_repo_count": 10,
+      "sample_repo_slugs": [
+        "math-comp/abel",
+        "math-comp/algebra-tactics",
+        "math-comp/analysis"
+      ]
+    },
+    {
+      "requested_owner": "mrkkrp",
+      "package_count": 17,
+      "canonical_repo_count": 9,
+      "sample_repo_slugs": [
+        "mrkkrp/ace-popup-menu",
+        "mrkkrp/avy-menu",
+        "mrkkrp/char-menu"
+      ]
+    },
+    {
+      "requested_owner": "babelouest",
+      "package_count": 17,
+      "canonical_repo_count": 7,
+      "sample_repo_slugs": [
+        "babelouest/glewlwyd",
+        "babelouest/hoel",
+        "babelouest/iddawc"
+      ]
+    },
+    {
+      "requested_owner": "gosa-project",
+      "package_count": 17,
+      "canonical_repo_count": 7,
+      "sample_repo_slugs": [
+        "gosa-project/gosa-core",
+        "gosa-project/gosa-plugin-mailaddress",
+        "gosa-project/gosa-plugins-ldapmanager"
+      ]
+    },
+    {
+      "requested_owner": "pacificbiosciences",
+      "package_count": 17,
+      "canonical_repo_count": 7,
+      "sample_repo_slugs": [
+        "PacificBiosciences/ConsensusCore",
+        "PacificBiosciences/blasr",
+        "PacificBiosciences/blasr_libcpp"
+      ]
+    },
+    {
+      "requested_owner": "pmem",
+      "package_count": 17,
+      "canonical_repo_count": 2,
+      "sample_repo_slugs": [
+        "pmem/ndctl",
+        "pmem/rpma"
+      ]
+    },
+    {
+      "requested_owner": "expressjs",
+      "package_count": 16,
+      "canonical_repo_count": 16,
+      "sample_repo_slugs": [
+        "expressjs/body-parser",
+        "expressjs/compression",
+        "expressjs/cookie-parser"
+      ]
+    },
+    {
+      "requested_owner": "mattn",
+      "package_count": 16,
+      "canonical_repo_count": 16,
+      "sample_repo_slugs": [
+        "mattn/efm-langserver",
+        "mattn/gntp-send",
+        "mattn/go-ciede2000"
+      ]
+    },
+    {
+      "requested_owner": "github",
+      "package_count": 16,
+      "canonical_repo_count": 12,
+      "sample_repo_slugs": [
+        "github/cmark",
+        "github/email_reply_parser",
+        "github/fetch"
+      ]
+    },
+    {
+      "requested_owner": "ekg",
+      "package_count": 16,
+      "canonical_repo_count": 9,
+      "sample_repo_slugs": [
+        "ekg/atomicbitvector",
+        "ekg/fastahack",
+        "ekg/freebayes"
+      ]
+    },
+    {
+      "requested_owner": "ltworf",
+      "package_count": 16,
+      "canonical_repo_count": 7,
+      "sample_repo_slugs": [
+        "ltworf/explosive-c4",
+        "ltworf/localslackirc",
+        "ltworf/parolottero"
+      ]
+    },
+    {
+      "requested_owner": "vmware",
+      "package_count": 16,
+      "canonical_repo_count": 7,
+      "sample_repo_slugs": [
+        "vmware/govmomi",
+        "vmware/open-vm-tools",
+        "vmware/photon-controller-go-sdk"
+      ]
+    },
+    {
+      "requested_owner": "libpinyin",
+      "package_count": 16,
+      "canonical_repo_count": 2,
+      "sample_repo_slugs": [
+        "libpinyin/ibus-libpinyin",
+        "libpinyin/libpinyin"
+      ]
+    },
+    {
+      "requested_owner": "little-dude",
+      "package_count": 16,
+      "canonical_repo_count": 1,
+      "sample_repo_slugs": [
+        "little-dude/netlink"
+      ]
+    },
+    {
+      "requested_owner": "voxpupuli",
+      "package_count": 15,
+      "canonical_repo_count": 15,
+      "sample_repo_slugs": [
+        "voxpupuli/facterdb",
+        "voxpupuli/hiera-eyaml",
+        "voxpupuli/json-schemad"
+      ]
+    },
+    {
+      "requested_owner": "emersion",
+      "package_count": 15,
+      "canonical_repo_count": 14,
+      "sample_repo_slugs": [
+        "emersion/go-imap",
+        "emersion/go-imap-idle",
+        "emersion/go-imap-sortthread"
+      ]
+    },
+    {
+      "requested_owner": "prometheus",
+      "package_count": 15,
+      "canonical_repo_count": 13,
+      "sample_repo_slugs": [
+        "prometheus/blackbox_exporter",
+        "prometheus/client_golang",
+        "prometheus/client_model"
+      ]
+    },
+    {
+      "requested_owner": "ultimaker",
+      "package_count": 15,
+      "canonical_repo_count": 9,
+      "sample_repo_slugs": [
+        "Ultimaker/Cura",
+        "Ultimaker/CuraEngine",
+        "Ultimaker/Uranium"
+      ]
+    },
+    {
+      "requested_owner": "acw",
+      "package_count": 15,
+      "canonical_repo_count": 5,
+      "sample_repo_slugs": [
+        "acw/bytestring-progress",
+        "acw/curve25519",
+        "acw/rate-limit"
+      ]
+    },
+    {
+      "requested_owner": "hspec",
+      "package_count": 15,
+      "canonical_repo_count": 5,
+      "sample_repo_slugs": [
+        "hspec/HUnit",
+        "hspec/hspec-expectations",
+        "hspec/hspec-wai"
+      ]
+    },
+    {
+      "requested_owner": "lspitzner",
+      "package_count": 15,
+      "canonical_repo_count": 5,
+      "sample_repo_slugs": [
+        "lspitzner/butcher",
+        "lspitzner/czipwith",
+        "lspitzner/data-tree-print"
+      ]
+    },
+    {
+      "requested_owner": "open-iscsi",
+      "package_count": 15,
+      "canonical_repo_count": 5,
+      "sample_repo_slugs": [
+        "open-iscsi/configshell-fb",
+        "open-iscsi/open-isns",
+        "open-iscsi/rtslib-fb"
+      ]
+    },
+    {
+      "requested_owner": "rhinstaller",
+      "package_count": 15,
+      "canonical_repo_count": 5,
+      "sample_repo_slugs": [
+        "rhinstaller/dasbus",
+        "rhinstaller/efivar",
+        "rhinstaller/fwupdate"
+      ]
+    },
+    {
+      "requested_owner": "ivanmalison",
+      "package_count": 15,
+      "canonical_repo_count": 4,
+      "sample_repo_slugs": [
+        "IvanMalison/dbus-hslogger",
+        "IvanMalison/gtk-sni-tray",
+        "IvanMalison/gtk-strut"
+      ]
+    },
+    {
+      "requested_owner": "obsidiansystems",
+      "package_count": 15,
+      "canonical_repo_count": 4,
+      "sample_repo_slugs": [
+        "obsidiansystems/constraints-extras",
+        "obsidiansystems/dependent-map",
+        "obsidiansystems/dependent-sum"
+      ]
+    },
+    {
+      "requested_owner": "buddiesofbudgie",
+      "package_count": 15,
+      "canonical_repo_count": 3,
+      "sample_repo_slugs": [
+        "buddiesofbudgie/budgie-control-center",
+        "buddiesofbudgie/budgie-desktop",
+        "buddiesofbudgie/budgie-desktop-view"
+      ]
+    },
+    {
+      "requested_owner": "sbabic",
+      "package_count": 15,
+      "canonical_repo_count": 3,
+      "sample_repo_slugs": [
+        "sbabic/libubootenv",
+        "sbabic/swugenerator",
+        "sbabic/swupdate"
+      ]
+    },
+    {
+      "requested_owner": "espeak-ng",
+      "package_count": 15,
+      "canonical_repo_count": 2,
+      "sample_repo_slugs": [
+        "espeak-ng/espeak-ng",
+        "espeak-ng/pcaudiolib"
+      ]
+    },
+    {
+      "requested_owner": "libguestfs",
+      "package_count": 15,
+      "canonical_repo_count": 2,
+      "sample_repo_slugs": [
+        "libguestfs/libnbd",
+        "libguestfs/nbdkit"
+      ]
+    },
+    {
+      "requested_owner": "snapcore",
+      "package_count": 15,
+      "canonical_repo_count": 2,
+      "sample_repo_slugs": [
+        "snapcore/snapd",
+        "snapcore/snapd-glib"
+      ]
+    },
+    {
+      "requested_owner": "moebiuscurve",
+      "package_count": 15,
+      "canonical_repo_count": 1,
+      "sample_repo_slugs": [
+        "moebiuscurve/ibus-table-others"
+      ]
+    },
+    {
+      "requested_owner": "monadfix",
+      "package_count": 15,
+      "canonical_repo_count": 1,
+      "sample_repo_slugs": [
+        "monadfix/microlens"
+      ]
+    },
+    {
+      "requested_owner": "jshttp",
+      "package_count": 14,
+      "canonical_repo_count": 14,
+      "sample_repo_slugs": [
+        "jshttp/accepts",
+        "jshttp/basic-auth",
+        "jshttp/compressible"
+      ]
+    },
+    {
+      "requested_owner": "smol-rs",
+      "package_count": 14,
+      "canonical_repo_count": 14,
+      "sample_repo_slugs": [
+        "smol-rs/async-channel",
+        "smol-rs/async-executor",
+        "smol-rs/async-fs"
+      ]
+    },
+    {
+      "requested_owner": "openresty",
+      "package_count": 14,
+      "canonical_repo_count": 11,
+      "sample_repo_slugs": [
+        "openresty/headers-more-nginx-module",
+        "openresty/lua-nginx-module",
+        "openresty/lua-resty-core"
+      ]
+    },
+    {
+      "requested_owner": "googlefonts",
+      "package_count": 14,
+      "canonical_repo_count": 10,
+      "sample_repo_slugs": [
+        "googlefonts/carlito",
+        "googlefonts/gflanguages",
+        "googlefonts/gftools"
+      ]
+    },
+    {
+      "requested_owner": "getsentry",
+      "package_count": 14,
+      "canonical_repo_count": 9,
+      "sample_repo_slugs": [
+        "getsentry/milksnake",
+        "getsentry/raven-go",
+        "getsentry/raven-js"
+      ]
+    },
+    {
+      "requested_owner": "jnr",
+      "package_count": 14,
+      "canonical_repo_count": 8,
+      "sample_repo_slugs": [
+        "jnr/jffi",
+        "jnr/jnr-constants",
+        "jnr/jnr-enxio"
+      ]
+    },
+    {
+      "requested_owner": "radeonopencompute",
+      "package_count": 14,
+      "canonical_repo_count": 7,
+      "sample_repo_slugs": [
+        "RadeonOpenCompute/ROCR-Runtime",
+        "RadeonOpenCompute/ROCT-Thunk-Interface",
+        "RadeonOpenCompute/ROCm-Device-Libs"
+      ]
+    },
+    {
+      "requested_owner": "xtrx-sdr",
+      "package_count": 14,
+      "canonical_repo_count": 6,
+      "sample_repo_slugs": [
+        "xtrx-sdr/liblms7002m",
+        "xtrx-sdr/libusb3380",
+        "xtrx-sdr/libxtrx"
+      ]
+    }
+  ]
+}

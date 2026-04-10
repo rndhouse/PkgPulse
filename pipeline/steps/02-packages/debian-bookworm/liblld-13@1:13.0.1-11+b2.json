@@ -1,0 +1,8 @@
+{
+  "package_id": "liblld-13@1:13.0.1-11+b2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "17eddc8082fa978f6b9fd2bd7383f38f568daa8ce2ceed3621e028556e1ae1a4",
+  "raw_entry": "Package: liblld-13\nSource: llvm-toolchain-13 (1:13.0.1-11)\nVersion: 1:13.0.1-11+b2\nInstalled-Size: 16674\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libllvm13 (= 1:13.0.1-11+b2)\nDescription: LLVM-based linker, library\nHomepage: https://www.llvm.org/\nDescription-md5: edabea654ba7a6bd671515adc0fffdd2\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-13/liblld-13_13.0.1-11+b2_amd64.deb\nSize: 1831908\nMD5sum: 31106f1522e8cbacccb7758a2cf75231\nSHA256: 17eddc8082fa978f6b9fd2bd7383f38f568daa8ce2ceed3621e028556e1ae1a4"
+}

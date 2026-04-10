@@ -1,0 +1,8 @@
+{
+  "package_id": "dovecot-imapd@1:2.3.16+dfsg1-3ubuntu2",
+  "homepage": "https://dovecot.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Dovecot Maintainers <dovecot@packages.debian.org>",
+  "sha256": "1f27725f8117f7029782da6ecee662c1d0efa238b64b94b7d9bfc0f61d6cb41b",
+  "raw_entry": "Package: dovecot-imapd\nArchitecture: amd64\nVersion: 1:2.3.16+dfsg1-3ubuntu2\nPriority: optional\nSection: mail\nSource: dovecot\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Dovecot Maintainers <dovecot@packages.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 695\nProvides: imap-server\nDepends: dovecot-core (= 1:2.3.16+dfsg1-3ubuntu2), ucf, libbz2-1.0, libc6 (>= 2.34), liblz4-1 (>= 0.0~r130), liblzma5 (>= 5.1.1alpha+20120614), libzstd1 (>= 1.4.0), zlib1g (>= 1:1.1.4)\nSuggests: ufw\nFilename: pool/main/d/dovecot/dovecot-imapd_2.3.16+dfsg1-3ubuntu2_amd64.deb\nSize: 193150\nMD5sum: a3082e3abb5d430fa7eda7c24bf02c88\nSHA1: f9d07e006cd9fd3ed1660b6c0e2f649690fec45d\nSHA256: 1f27725f8117f7029782da6ecee662c1d0efa238b64b94b7d9bfc0f61d6cb41b\nSHA512: 3b2f450f432f8e0d9d2146da66d82f077f58b1edd9c27963e21980d0e1778a37f6f5795d799db11c4a6a8f153e7c89ca1665dfb7933b41305071cc2b76d5b5ab\nHomepage: https://dovecot.org/\nDescription: secure POP3/IMAP server - IMAP daemon\nTask: mail-server\nDescription-md5: c160efea9f93533ab3404291018f7556"
+}

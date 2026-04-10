@@ -1,0 +1,8 @@
+{
+  "package_id": "xfce4-power-manager@4.18.1-1",
+  "homepage": "https://docs.xfce.org/xfce/xfce4-power-manager/start",
+  "maintainer": "Debian Xfce Maintainers <debian-xfce@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e2421a96e037c7433ef1979efb3335b4842eb407fe883c75af9a3f377f5728ce",
+  "raw_entry": "Package: xfce4-power-manager\nVersion: 4.18.1-1\nInstalled-Size: 498\nMaintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>\nArchitecture: amd64\nDepends: upower, xfce4-power-manager-data (= 4.18.1-1), libc6 (>= 2.34), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.2.4), libglib2.0-0 (>= 2.55.2), libgtk-3-0 (>= 3.21.5), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libupower-glib3 (>= 0.99.8), libx11-6, libxext6, libxfce4ui-2-0 (>= 4.18.2), libxfce4util7 (>= 4.9.0), libxfconf-0-3 (>= 4.6.0), libxrandr2 (>= 2:1.2.99.2)\nRecommends: default-logind | logind, xfce4-power-manager-plugins\nDescription: power manager for Xfce desktop\nHomepage: https://docs.xfce.org/xfce/xfce4-power-manager/start\nDescription-md5: d787e0c690737d22134cb5f3fa1e5b3b\nTag: admin::power-management, hardware::laptop, hardware::power,\n implemented-in::c, interface::graphical, interface::x11, role::program,\n suite::xfce, uitoolkit::gtk\nSection: xfce\nPriority: optional\nFilename: pool/main/x/xfce4-power-manager/xfce4-power-manager_4.18.1-1_amd64.deb\nSize: 128272\nMD5sum: 4a065e527ae690cd916975471e3cf994\nSHA256: e2421a96e037c7433ef1979efb3335b4842eb407fe883c75af9a3f377f5728ce"
+}

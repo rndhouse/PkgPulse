@@ -1,0 +1,8 @@
+{
+  "package_id": "govulncheck@0.0~git20230201.4c848ed-1",
+  "homepage": "https://github.com/golang/vuln",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "27f96b8de8bfccf99cc11dcd67b3589e8cfd82fe92f8d1a551fa5d1f18481798",
+  "raw_entry": "Package: govulncheck\nSource: golang-golang-x-vuln\nVersion: 0.0~git20230201.4c848ed-1\nInstalled-Size: 9292\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34)\nDescription: CLI for detecting vulnerabilities in Go packages\nHomepage: https://github.com/golang/vuln\nDescription-md5: 5dcfe2ff6a2d5eb6e3c251e4e4c10cc0\nStatic-Built-Using: golang-1.19 (= 1.19.5-1), golang-golang-x-exp (= 0.0~git20221028.83b7d23-2), golang-golang-x-mod (= 0.7.0-1), golang-golang-x-sys (= 0.3.0-1), golang-golang-x-tools (= 1:0.2.0+ds-2)\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-golang-x-vuln/govulncheck_0.0~git20230201.4c848ed-1_amd64.deb\nSize: 3093592\nMD5sum: 37c897237c99fd147d0a7b35367c1529\nSHA256: 27f96b8de8bfccf99cc11dcd67b3589e8cfd82fe92f8d1a551fa5d1f18481798"
+}

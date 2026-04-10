@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-mount@2.19-1",
+  "homepage": "http://pam-mount.sourceforge.net/",
+  "maintainer": "Jochen Sprickerhof <jspricke@debian.org>",
+  "original_maintainer": null,
+  "sha256": "157aec798c52261c038a29d4efd036211fef6f21eb80180926303234aed3217f",
+  "raw_entry": "Package: libpam-mount\nVersion: 2.19-1\nInstalled-Size: 204\nMaintainer: Jochen Sprickerhof <jspricke@debian.org>\nArchitecture: amd64\nDepends: libpam-runtime, libc6 (>= 2.33), libcryptsetup12 (>= 2:2.4), libhx32 (>= 3.25), libmount1 (>= 2.19.1), libpam0g (>= 0.99.7.1), libpcre2-8-0 (>= 10.22), libssl3 (>= 3.0.0), libxml2 (>= 2.7.4)\nRecommends: libpam-mount-bin\nSuggests: cifs-utils, davfs2, fuse, lsof, openssl, psmisc, sshfs, xfsprogs, hxtools\nDescription: PAM module that can mount volumes for a user session\nMulti-Arch: same\nHomepage: http://pam-mount.sourceforge.net/\nDescription-md5: 104628c783f5ce09f73179478f9d2431\nTag: admin::filesystem, implemented-in::c, protocol::nfs, protocol::smb,\n role::program, role::shared-lib, security::authentication\nSection: admin\nPriority: optional\nFilename: pool/main/libp/libpam-mount/libpam-mount_2.19-1_amd64.deb\nSize: 79892\nMD5sum: 178506c18f918fd7b4b4719fb253112e\nSHA256: 157aec798c52261c038a29d4efd036211fef6f21eb80180926303234aed3217f"
+}

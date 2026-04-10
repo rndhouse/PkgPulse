@@ -1,0 +1,8 @@
+{
+  "package_id": "libhwasan0-arm64-cross@12-20220222-1ubuntu1cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "c2a5981962b8b8c2bd7d4d422bf1b0c4504b81d1c0319cadcf10e1126242f27f",
+  "raw_entry": "Package: libhwasan0-arm64-cross\nArchitecture: all\nVersion: 12-20220222-1ubuntu1cross1\nBuilt-Using: gcc-12 (= 12-20220222-1ubuntu1)\nPriority: optional\nSection: devel\nSource: gcc-12-cross (5ubuntu2)\nOrigin: Ubuntu\nMaintainer: Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 3135\nDepends: gcc-12-cross-base (>= 12-20220222-1ubuntu1), libc6-arm64-cross (>= 2.35), libgcc-s1-arm64-cross (>= 3.3)\nFilename: pool/main/g/gcc-12-cross/libhwasan0-arm64-cross_12-20220222-1ubuntu1cross1_all.deb\nSize: 1115614\nMD5sum: 41fcad0e06e28ebd2b857abb2b77a413\nSHA1: db2e0cf143b9aa1a1bd15d450dc98f7a9d89f074\nSHA256: c2a5981962b8b8c2bd7d4d422bf1b0c4504b81d1c0319cadcf10e1126242f27f\nSHA512: 849990fac3a167d0ae928f738a8bd581190039f3feca15bcf8fa93c26d58594af0a734a7245b26461fc8243f6bdd84e04857590bd3a6282d5f2c7c6761aead58\nHomepage: http://gcc.gnu.org/\nDescription: AddressSanitizer -- a fast memory error detector\nDescription-md5: 3e86044294569fc681ceeaf4424622e4"
+}

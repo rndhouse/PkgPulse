@@ -1,0 +1,8 @@
+{
+  "package_id": "slurm-wlm-ipmi-plugins@22.05.8-4+deb12u3",
+  "homepage": "http://slurm.schedmd.com",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "37c1c6f738c2c0e61d6a7f2edab88b08c9e51369d207fd26ada2b106415ca409",
+  "raw_entry": "Package: slurm-wlm-ipmi-plugins\nSource: slurm-wlm\nVersion: 22.05.8-4+deb12u3\nInstalled-Size: 135\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nReplaces: slurm-wlm-basic-plugins (<< 22.05.7-1)\nDepends: libc6 (>= 2.34), libfreeipmi17 (>= 1.4.4), libipmimonitoring6 (>= 1.1.5), slurm-wlm-basic-plugins (= 22.05.8-4+deb12u3)\nBreaks: slurm-wlm-basic-plugins (<< 22.05.7-1)\nDescription: Slurm IPMI plugins\nHomepage: http://slurm.schedmd.com\nDescription-md5: 7de77f0497421507e54ec7a07828bdb5\nSection: admin\nPriority: optional\nFilename: pool/main/s/slurm-wlm/slurm-wlm-ipmi-plugins_22.05.8-4+deb12u3_amd64.deb\nSize: 33312\nMD5sum: bfbcdf4fbb2cce9aa1dfa0f9e2d53779\nSHA256: 37c1c6f738c2c0e61d6a7f2edab88b08c9e51369d207fd26ada2b106415ca409"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "med-epi@3.8.1",
+  "homepage": null,
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "334d1153909f15b52f1187d577383875293f4599d73d633a07aeec1e0b3932fa",
+  "raw_entry": "Package: med-epi\nSource: debian-med\nVersion: 3.8.1\nInstalled-Size: 33\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nDepends: med-config (= 3.8.1), med-tasks (= 3.8.1)\nRecommends: python3-seirsplus, python3-torch, python3-treetime, r-cran-covid19us, r-cran-diagnosismed, r-cran-epi, r-cran-epibasix, r-cran-epicalc, r-cran-epiestim, r-cran-epir, r-cran-epitools, r-cran-incidence, r-cran-kernelheaping, r-cran-lexrankr, r-cran-prevalence, r-cran-seroincidence, r-cran-sf, r-cran-sjplot, r-cran-surveillance\nSuggests: chime, epifire, epigrass, netepi-analysis, netepi-collection, python3-epimodels, r-cran-cmprsk, r-cran-covid19, r-cran-msm, repast, shiny-server, ushahidi\nDescription: Debian Med epidemiology related packages\nDescription-md5: 04ed45f07fd126092f83ff15d3053f77\nTag: field::medicine, role::metapackage, suite::debian\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-med/med-epi_3.8.1_all.deb\nSize: 9540\nMD5sum: 5be43de3786b44652241f724b00a2c95\nSHA256: 334d1153909f15b52f1187d577383875293f4599d73d633a07aeec1e0b3932fa"
+}

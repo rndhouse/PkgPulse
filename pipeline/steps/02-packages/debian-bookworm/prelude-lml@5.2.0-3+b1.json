@@ -1,0 +1,8 @@
+{
+  "package_id": "prelude-lml@5.2.0-3+b1",
+  "homepage": "https://www.prelude-siem.org/",
+  "maintainer": "Pierre Chifflier <pollux@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b36e144f033d7df7e4b76c607565fe688dba816ace87d6fb954cc75ffb612152",
+  "raw_entry": "Package: prelude-lml\nSource: prelude-lml (5.2.0-3)\nVersion: 5.2.0-3+b1\nInstalled-Size: 388\nMaintainer: Pierre Chifflier <pollux@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgnutls30 (>= 3.7.5), libpcre2-8-0 (>= 10.22), libprelude28, prelude-lml-rules (>= 5.2.0-1)\nRecommends: system-log-daemon\nDescription: Security Information and Events Management System [ Log Agent ]\nHomepage: https://www.prelude-siem.org/\nDescription-md5: a30027e507e67b4d26987a01f08807cf\nTag: admin::monitoring, interface::commandline, role::program,\n scope::utility, security::ids, security::log-analyzer, use::monitor,\n works-with::logfile\nSection: admin\nPriority: optional\nFilename: pool/main/p/prelude-lml/prelude-lml_5.2.0-3+b1_amd64.deb\nSize: 221228\nMD5sum: f8b2eb0628a7efc91653d9ec7a2ad782\nSHA256: b36e144f033d7df7e4b76c607565fe688dba816ace87d6fb954cc75ffb612152"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-astropy@5.2.1-2",
+  "homepage": "https://astropy.org",
+  "maintainer": "Debian Astronomy Maintainers <debian-astro-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4896bc67c423c201fb572a92c848e7410a0f660c0d9d660b830301e758ad4c2a",
+  "raw_entry": "Package: python3-astropy\nSource: astropy\nVersion: 5.2.1-2\nInstalled-Size: 20806\nMaintainer: Debian Astronomy Maintainers <debian-astro-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: python3-configobj, python3-distutils, python3-pytest, python3-pytest-astropy, python3-ply-lex-3.10, python3-ply-yacc-3.10, python3 (<< 3.12), python3 (>= 3.11~), python3-erfa, python3-numpy (>= 1:1.22.0), python3-numpy-abi9, python3-packaging, python3-yaml, python3:any, libc6 (>= 2.14), libcfitsio10 (>= 4.2.0~), libexpat1 (>= 2.0.1), libwcs7 (>= 7.1)\nRecommends: libjs-jquery, libjs-jquery-datatables, python3-scipy\nSuggests: libxml2-utils, python-astropy-doc, python3-astropy-affiliated, python3-bs4, python3-h5py, python3-matplotlib, python3-pandas, python3-tz\nBreaks: python3-astroquery (<< 0.4.1+dfsg-6~), python3-gammapy (<< 0.18~), python3-gwcs (<< 0.12~), python3-poliastro (<< 0.15~), python3-specutils (<< 1.3~), python3-sunpy (<< 3.0~)\nDescription: Core functionality for performing astrophysics with Python\nHomepage: https://astropy.org\nDescription-md5: d68fca10e089e4294adf8b1b26f541e5\nSection: python\nPriority: optional\nFilename: pool/main/a/astropy/python3-astropy_5.2.1-2_amd64.deb\nSize: 3456668\nMD5sum: 392252746ab444ae3273229cb08d11aa\nSHA256: 4896bc67c423c201fb572a92c848e7410a0f660c0d9d660b830301e758ad4c2a"
+}

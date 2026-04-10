@@ -1,0 +1,8 @@
+{
+  "package_id": "amd64-microcode@3.20191218.1ubuntu2",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Henrique de Moraes Holschuh <hmh@debian.org>",
+  "sha256": "ae2e7aa255e9c95aeaf8513633c9a12e4feac27676cbb0809f311933590dcd61",
+  "raw_entry": "Package: amd64-microcode\nArchitecture: amd64\nVersion: 3.20191218.1ubuntu2\nPriority: extra\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Henrique de Moraes Holschuh <hmh@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 76\nRecommends: initramfs-tools (>= 0.113~) | dracut (>= 044) | tiny-initramfs\nBreaks: intel-microcode (<< 2)\nFilename: pool/main/a/amd64-microcode/amd64-microcode_3.20191218.1ubuntu2_amd64.deb\nSize: 32474\nMD5sum: 752abdef51097494a5c55c1bc20f5d16\nSHA1: fa24aa94e466a594e08c669b65c3d2dea31b7356\nSHA256: ae2e7aa255e9c95aeaf8513633c9a12e4feac27676cbb0809f311933590dcd61\nSHA512: 70540688e585c68e545dc958ecd77d0815b6d89b7fc847d9445d5d2eb8bc93dd2bcf587735a44c6460bdab2460528dda3510c515582b8a7bc5874152b663c821\nDescription: Processor microcode firmware for AMD CPUs\nDescription-md5: 093f190e183c7cfeca05b52ecd2116e3"
+}

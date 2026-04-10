@@ -1,0 +1,8 @@
+{
+  "package_id": "libecm1-dev@7.0.5+ds-1",
+  "homepage": "https://gitlab.inria.fr/zimmerma/ecm",
+  "maintainer": "Debian Math Team <team+math@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4cc076fabf048b084bae48a4d862e4e25ee284cb3c0b5152cbb167744b300f4e",
+  "raw_entry": "Package: libecm1-dev\nSource: gmp-ecm\nVersion: 7.0.5+ds-1\nInstalled-Size: 1049\nMaintainer: Debian Math Team <team+math@tracker.debian.org>\nArchitecture: amd64\nReplaces: libecm0-dev\nDepends: libecm1 (= 7.0.5+ds-1), libecm1-dev-common (= 7.0.5+ds-1), libgmp-dev\nBreaks: libecm0-dev\nDescription: factor integers using the Elliptic Curve Method -- libdev\nMulti-Arch: same\nHomepage: https://gitlab.inria.fr/zimmerma/ecm\nDescription-md5: beb8d89ac8956188f513800bd8eb5fec\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gmp-ecm/libecm1-dev_7.0.5+ds-1_amd64.deb\nSize: 381668\nMD5sum: 64bd9798b31dd06bcaad66dd1489225b\nSHA256: 4cc076fabf048b084bae48a4d862e4e25ee284cb3c0b5152cbb167744b300f4e"
+}

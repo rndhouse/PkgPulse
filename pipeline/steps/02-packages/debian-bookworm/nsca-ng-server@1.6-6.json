@@ -1,0 +1,8 @@
+{
+  "package_id": "nsca-ng-server@1.6-6",
+  "homepage": "https://github.com/weiss/nsca-ng",
+  "maintainer": "Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "729ead94609810e00eedb1a24c75cadc75e3d9da5082f6103972ef552e025d45",
+  "raw_entry": "Package: nsca-ng-server\nSource: nsca-ng\nVersion: 1.6-6\nInstalled-Size: 123\nMaintainer: Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: adduser, lsb-base, libbsd0 (>= 0.4.0), libc6 (>= 2.34), libconfuse2 (>= 3.2.1~), libev4 (>= 1:4.04), libssl3 (>= 3.0.0), libsystemd0\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: icinga2\nDescription: Monitoring command acceptor\nHomepage: https://github.com/weiss/nsca-ng\nDescription-md5: a551c9665c665e339825cd050dd569a2\nTag: admin::monitoring, implemented-in::c, network::server, role::program,\n use::monitor\nSection: net\nPriority: optional\nFilename: pool/main/n/nsca-ng/nsca-ng-server_1.6-6_amd64.deb\nSize: 38932\nMD5sum: b66b7e71b290fd17cd718a327095ca90\nSHA256: 729ead94609810e00eedb1a24c75cadc75e3d9da5082f6103972ef552e025d45"
+}

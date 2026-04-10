@@ -1,0 +1,8 @@
+{
+  "package_id": "lcl-nogui-2.2@2.2.6+dfsg2-2",
+  "homepage": "https://www.lazarus-ide.org/",
+  "maintainer": "Pascal Packaging Team <pkg-pascal-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8f2f4c8a071b342b6b8f33f64f8109969fe5a85d5b949a3ea19f2a8fb7345f9a",
+  "raw_entry": "Package: lcl-nogui-2.2\nSource: lazarus\nVersion: 2.2.6+dfsg2-2\nInstalled-Size: 86932\nMaintainer: Pascal Packaging Team <pkg-pascal-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: lcl-units-1.2 (<= 1.2~rc+dfsg-1)\nProvides: lcl-nogui\nDepends: fp-units-base, fp-units-fcl, fp-units-rtl, fpc-abi-3.2.2\nRecommends: fpc, lazarus-ide-2.2\nSuggests: gdb\nBreaks: lcl-units-1.2 (<= 1.2~rc+dfsg-1)\nDescription: Lazarus Components Library - no GUI backend\nHomepage: https://www.lazarus-ide.org/\nBuilt-Using: fpc (= 3.2.2+dfsg-20)\nDescription-md5: 136aef8bf11add299dc57b015daa3159\nSection: devel\nPriority: optional\nFilename: pool/main/l/lazarus/lcl-nogui-2.2_2.2.6+dfsg2-2_amd64.deb\nSize: 9080448\nMD5sum: f6ee3aff85cc1011d113e7716229cf93\nSHA256: 8f2f4c8a071b342b6b8f33f64f8109969fe5a85d5b949a3ea19f2a8fb7345f9a"
+}

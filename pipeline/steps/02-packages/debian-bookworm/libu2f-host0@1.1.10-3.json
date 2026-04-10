@@ -1,0 +1,8 @@
+{
+  "package_id": "libu2f-host0@1.1.10-3",
+  "homepage": "https://developers.yubico.com/libu2f-host/",
+  "maintainer": "Debian Authentication Maintainers <team+auth@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7814f807563a4e146cfffed9299bddfebe203e22d9f588e0620aa2236d3636bc",
+  "raw_entry": "Package: libu2f-host0\nSource: libu2f-host\nVersion: 1.1.10-3\nInstalled-Size: 62\nMaintainer: Debian Authentication Maintainers <team+auth@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libhidapi-hidraw0 (>= 0.8.0~rc1+git20140201.3a66d4e+dfsg), libjson-c5 (>= 0.15)\nDescription: Universal 2nd Factor (U2F) host communication C Library\nMulti-Arch: same\nHomepage: https://developers.yubico.com/libu2f-host/\nDescription-md5: a5099d581781c2875d127cd241685862\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libu/libu2f-host/libu2f-host0_1.1.10-3_amd64.deb\nSize: 23464\nMD5sum: 7917e5efd840df1c05cd12192d4065dc\nSHA256: 7814f807563a4e146cfffed9299bddfebe203e22d9f588e0620aa2236d3636bc"
+}

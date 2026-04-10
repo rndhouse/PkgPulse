@@ -1,0 +1,8 @@
+{
+  "package_id": "localepurge@0.7.3.10",
+  "homepage": null,
+  "maintainer": "Miguel Figueiredo <elmig@debianpt.org>",
+  "original_maintainer": null,
+  "sha256": "1cfed529595a7855d5d1576b90c14ab6951f8f4ea3a0fe61eb79b6586b08d269",
+  "raw_entry": "Package: localepurge\nVersion: 0.7.3.10\nInstalled-Size: 127\nMaintainer: Miguel Figueiredo <elmig@debianpt.org>\nArchitecture: all\nDepends: debconf (>= 0.5) | debconf-2.0, perl:any, locales, ucf, procps\nSuggests: debfoster, deborphan, bleachbit\nDescription: reclaim disk space by removing unneeded localizations\nDescription-md5: 475992bb2d7939b240f9cd47d5afdf21\nTag: implemented-in::perl, implemented-in::shell, interface::commandline,\n role::program, scope::utility, suite::debian, use::configuring\nSection: admin\nPriority: optional\nFilename: pool/main/l/localepurge/localepurge_0.7.3.10_all.deb\nSize: 48236\nMD5sum: 18b425c26c975d994f253f8a10ff79e0\nSHA256: 1cfed529595a7855d5d1576b90c14ab6951f8f4ea3a0fe61eb79b6586b08d269"
+}

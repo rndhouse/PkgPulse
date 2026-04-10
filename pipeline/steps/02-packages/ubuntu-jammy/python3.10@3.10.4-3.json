@@ -1,0 +1,8 @@
+{
+  "package_id": "python3.10@3.10.4-3",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Matthias Klose <doko@debian.org>",
+  "sha256": "1962234c57e9ea17733b9222068c25926bdc558a2ecbded018eabf980d613d9d",
+  "raw_entry": "Package: python3.10\nArchitecture: amd64\nVersion: 3.10.4-3\nMulti-Arch: allowed\nPriority: important\nSection: python\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Matthias Klose <doko@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 611\nDepends: python3.10-minimal (= 3.10.4-3), libpython3.10-stdlib (= 3.10.4-3), media-types | mime-support\nSuggests: python3.10-venv, python3.10-doc, binutils\nBreaks: python3-all (<< 3.6.5~rc1-1), python3-dev (<< 3.6.5~rc1-1), python3-venv (<< 3.6.5-2)\nFilename: pool/main/p/python3.10/python3.10_3.10.4-3_amd64.deb\nSize: 487814\nMD5sum: ecfd06ed298447c1b6a27885bf5b0d2e\nSHA1: 9c20a7e4480867cd44793a1dc89e53d815ca413d\nSHA256: 1962234c57e9ea17733b9222068c25926bdc558a2ecbded018eabf980d613d9d\nSHA512: 70bff538207af912c9a9fb8d5f739249c12f0c517245f2635b229c087f16ae4c360cfa0cd12cfc08731dc3446d9a0bbef0fbd95dfddfef94ff77d2c21318405b\nDescription: Interactive high-level object-oriented language (version 3.10)\nTask: minimal, server-minimal\nDescription-md5: d140964e5d6dc526967b5a3ca44bfede"
+}

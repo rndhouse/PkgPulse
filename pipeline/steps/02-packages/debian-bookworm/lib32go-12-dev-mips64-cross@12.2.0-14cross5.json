@@ -1,0 +1,8 @@
+{
+  "package_id": "lib32go-12-dev-mips64-cross@12.2.0-14cross5",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d883b9a911cc48fca144d980ca6f5e558879a12c7497b5b22643fa1dd2e413c0",
+  "raw_entry": "Package: lib32go-12-dev-mips64-cross\nSource: gcc-12-cross-mipsen (3+c3)\nVersion: 12.2.0-14cross5\nInstalled-Size: 83860\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nDepends: gcc-12-cross-base-mipsen (= 12.2.0-14cross5), lib32gcc-12-dev-mips64-cross (= 12.2.0-14cross5), lib32go21-mips64-cross (>= 12.2.0-14cross5)\nDescription: Runtime library for GNU Go applications (32bit development files)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: 0d206625198081e48dfdda7b339c3c73\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-mipsen/lib32go-12-dev-mips64-cross_12.2.0-14cross5_all.deb\nSize: 16262684\nMD5sum: 163be1e6031a58924ca05ac5af2a7935\nSHA256: d883b9a911cc48fca144d980ca6f5e558879a12c7497b5b22643fa1dd2e413c0"
+}

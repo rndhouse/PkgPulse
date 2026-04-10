@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-libnbd@1.14.2-1",
+  "homepage": "https://github.com/libguestfs/libnbd",
+  "maintainer": "Hilko Bengen <bengen@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9c68bba9c7bd5c62a6078e91d2f86ae28f436c6cccfbc096e9ea0251df2d146d",
+  "raw_entry": "Package: python3-libnbd\nSource: libnbd\nVersion: 1.14.2-1\nInstalled-Size: 253\nMaintainer: Hilko Bengen <bengen@debian.org>\nArchitecture: amd64\nDepends: python3 (<< 3.12), python3 (>= 3.11~), python3:any, libc6 (>= 2.34), libnbd0 (>= 1.12.0)\nDescription: Network Block Device client library -- Python 3 bindings\nHomepage: https://github.com/libguestfs/libnbd\nDescription-md5: c59bd34986f97f1e7492b1fedcce9bcf\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libn/libnbd/python3-libnbd_1.14.2-1_amd64.deb\nSize: 56468\nMD5sum: 2597d7a18fb9d02505075f6e08392155\nSHA256: 9c68bba9c7bd5c62a6078e91d2f86ae28f436c6cccfbc096e9ea0251df2d146d"
+}

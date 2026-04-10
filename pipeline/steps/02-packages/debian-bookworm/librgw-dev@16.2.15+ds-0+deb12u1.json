@@ -1,0 +1,8 @@
+{
+  "package_id": "librgw-dev@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4bcadda3fa9e0ca9d769cea1dd8dcef8c3f7c08ab1e2fa535076f12fba030230",
+  "raw_entry": "Package: librgw-dev\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 88\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: librados-dev (= 16.2.15+ds-0+deb12u1), librgw2 (= 16.2.15+ds-0+deb12u1)\nDescription: RADOS client library (development files)\nHomepage: http://ceph.com/\nDescription-md5: 8149104396a488a846ee0d3aa3519969\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/ceph/librgw-dev_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 29656\nMD5sum: 84d58b79e65624764707a552e81a9f60\nSHA256: 4bcadda3fa9e0ca9d769cea1dd8dcef8c3f7c08ab1e2fa535076f12fba030230"
+}

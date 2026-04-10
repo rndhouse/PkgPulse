@@ -1,0 +1,8 @@
+{
+  "package_id": "dh-r@20230121",
+  "homepage": null,
+  "maintainer": "Debian R Packages Maintainers <r-pkg-team@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "b2a093363a68be7009c2d9ddafcd5189658f1ed06567e1d35a3a53080813b6bf",
+  "raw_entry": "Package: dh-r\nVersion: 20230121\nInstalled-Size: 140\nMaintainer: Debian R Packages Maintainers <r-pkg-team@alioth-lists.debian.net>\nArchitecture: all\nDepends: r-base-dev, debhelper (>= 9), dctrl-tools, libfile-which-perl, libswitch-perl, libwww-curl-simple-perl\nRecommends: devscripts, cme, git-buildpackage\nSuggests: postgresql-client-common\nDescription: Debian helper tools for packaging R libraries\nDescription-md5: 81bd581531fe5dd7a84becaee2ecb98f\nTag: devel::debian, devel::lang:r, devel::packaging, field::statistics,\n implemented-in::perl, interface::commandline, role::program,\n scope::utility, suite::debian, works-with::software:package,\n works-with::software:source\nSection: science\nPriority: optional\nFilename: pool/main/d/dh-r/dh-r_20230121_all.deb\nSize: 37868\nMD5sum: 0468846b6bfb583b49fb147236bc0f3f\nSHA256: b2a093363a68be7009c2d9ddafcd5189658f1ed06567e1d35a3a53080813b6bf"
+}

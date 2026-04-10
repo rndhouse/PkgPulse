@@ -1,0 +1,8 @@
+{
+  "package_id": "libgdm1@43.0-3",
+  "homepage": "https://wiki.gnome.org/Projects/GDM/",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a769352968073dcfb76a97a80fc70d93becb13dca05497b2176f2469b0b4805e",
+  "raw_entry": "Package: libgdm1\nSource: gdm3\nVersion: 43.0-3\nInstalled-Size: 267\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: gdm3 (<< 3.18.0-3~)\nDepends: dconf-gsettings-backend | gsettings-backend, libc6 (>= 2.34), libglib2.0-0 (>= 2.44.0), libsystemd0\nBreaks: gdm3 (<< 3.18.0-3~)\nDescription: GNOME Display Manager (shared library)\nHomepage: https://wiki.gnome.org/Projects/GDM/\nDescription-md5: fbcf9de06b83ab57fb37bde788d9034b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gdm3/libgdm1_43.0-3_amd64.deb\nSize: 63988\nMD5sum: 085d05abb3d46b168949a7f204753294\nSHA256: a769352968073dcfb76a97a80fc70d93becb13dca05497b2176f2469b0b4805e"
+}

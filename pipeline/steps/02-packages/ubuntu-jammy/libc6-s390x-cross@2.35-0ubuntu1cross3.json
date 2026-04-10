@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-s390x-cross@2.35-0ubuntu1cross3",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "6e7c1de50d0f1a8d346441be646068ec56bf768d39878d03ebb51dc1d816fd73",
+  "raw_entry": "Package: libc6-s390x-cross\nArchitecture: all\nVersion: 2.35-0ubuntu1cross3\nBuilt-Using: binutils (= 2.38-2ubuntu1), linux (= 5.15.0-22.22), gcc-11 (= 11.2.0-16ubuntu1), glibc (= 2.35-0ubuntu1)\nMulti-Arch: foreign\nPriority: extra\nSection: libs\nSource: cross-toolchain-base (59ubuntu3)\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nProvides: libc6-s390x-dcv1\nReplaces: libc6-s390x-s390x-cross\nFilename: pool/main/c/cross-toolchain-base/libc6-s390x-cross_2.35-0ubuntu1cross3_all.deb\nSize: 4946290\nMD5sum: b6b39d6bc8bb39edf0fbe1b734e01dcc\nSHA1: a4e6fb0d57b43ca50a4c494fe8aaf2097a476374\nSHA256: 6e7c1de50d0f1a8d346441be646068ec56bf768d39878d03ebb51dc1d816fd73\nSHA512: 8a0d174412e59c392191d94caa4d8c534db315ce51576c2f5b7de761ab046e962520d754dc0c7c134a0bb0930d652ecd5de3799731c8f3d08052d94c53a03358\nDescription: GNU C Library: Shared libraries (for cross-compiling)\nDescription-md5: b266351f0a5ff19b39a85a1e2ab438d7"
+}

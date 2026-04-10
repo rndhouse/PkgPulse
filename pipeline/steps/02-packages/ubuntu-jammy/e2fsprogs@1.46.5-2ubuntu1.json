@@ -1,0 +1,8 @@
+{
+  "package_id": "e2fsprogs@1.46.5-2ubuntu1",
+  "homepage": "http://e2fsprogs.sourceforge.net",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Theodore Y. Ts'o <tytso@mit.edu>",
+  "sha256": "80531935efab78e62cc48aae75cc3895455066014676790de9a9ca282424868c",
+  "raw_entry": "Package: e2fsprogs\nArchitecture: amd64\nVersion: 1.46.5-2ubuntu1\nMulti-Arch: foreign\nPriority: required\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Theodore Y. Ts'o <tytso@mit.edu>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1516\nPre-Depends: libblkid1 (>= 2.36), libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libext2fs2 (= 1.46.5-2ubuntu1), libss2 (>= 1.38), libuuid1 (>= 2.16)\nDepends: logsave\nRecommends: e2fsprogs-l10n\nSuggests: gpart, parted, fuse2fs, e2fsck-static\nFilename: pool/main/e/e2fsprogs/e2fsprogs_1.46.5-2ubuntu1_amd64.deb\nSize: 590520\nMD5sum: ecd5fa29d9dbcb7c28e720267ddeec7c\nSHA1: 233d196f225ceca6353730bb1de05becdc74fe04\nSHA256: 80531935efab78e62cc48aae75cc3895455066014676790de9a9ca282424868c\nSHA512: 7b85fdaf43a36c59a8c25a48145531237734a25d72521eae03f95a0e89263aa30445329a818941e57a4f0421a8257d0cb76b1210e8483a87a536b33ee1507302\nHomepage: http://e2fsprogs.sourceforge.net\nDescription: ext2/ext3/ext4 file system utilities\nTask: minimal\nImportant: yes\nDescription-md5: 92d0fdf684262bbfa702eaea3f50b97e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "dbus-broker@33-1",
+  "homepage": "https://github.com/bus1/dbus-broker/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8ffb70bd6157644efae0559407da33410802d9626a696bb69451d07144627bc5",
+  "raw_entry": "Package: dbus-broker\nVersion: 33-1\nInstalled-Size: 436\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: dbus-system-bus\nDepends: libapparmor1 (>= 3.0), libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), libexpat1 (>= 2.0.1), libselinux1 (>= 3.1~), libsystemd0 (>= 243), init-system-helpers (>= 1.52), systemd-sysv (>= 230), dbus-system-bus-common\nRecommends: dbus-bin\nDescription: Linux D-Bus Message Broker\nMulti-Arch: foreign\nHomepage: https://github.com/bus1/dbus-broker/\nDescription-md5: dbbff3c3b7d60b63d92ac6782113001e\nSection: admin\nPriority: optional\nFilename: pool/main/d/dbus-broker/dbus-broker_33-1_amd64.deb\nSize: 154172\nMD5sum: c1a80f5a692e40fe1f5aada8721ae947\nSHA256: 8ffb70bd6157644efae0559407da33410802d9626a696bb69451d07144627bc5"
+}

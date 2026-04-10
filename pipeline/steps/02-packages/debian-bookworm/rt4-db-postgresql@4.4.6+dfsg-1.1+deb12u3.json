@@ -1,0 +1,8 @@
+{
+  "package_id": "rt4-db-postgresql@4.4.6+dfsg-1.1+deb12u3",
+  "homepage": "https://bestpractical.com/rt/",
+  "maintainer": "Debian Request Tracker Group <pkg-request-tracker-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "08fe048f2b3a32f5abc95748a8bd7caf9c4bd6a79aa0a0ad42abf53fe4cef88b",
+  "raw_entry": "Package: rt4-db-postgresql\nSource: request-tracker4\nVersion: 4.4.6+dfsg-1.1+deb12u3\nInstalled-Size: 43\nMaintainer: Debian Request Tracker Group <pkg-request-tracker-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: debconf (>= 0.5) | debconf-2.0, dbconfig-pgsql | dbconfig-no-thanks, libdbd-pg-perl, postgresql-client\nSuggests: postgresql\nDescription: PostgreSQL database backend for request-tracker4\nHomepage: https://bestpractical.com/rt/\nDescription-md5: 4ac0578fc7f5c64713ab781bfff12929\nSection: misc\nPriority: optional\nFilename: pool/main/r/request-tracker4/rt4-db-postgresql_4.4.6+dfsg-1.1+deb12u3_all.deb\nSize: 16136\nMD5sum: 138c4f26a4d320b890068ed915155e36\nSHA256: 08fe048f2b3a32f5abc95748a8bd7caf9c4bd6a79aa0a0ad42abf53fe4cef88b"
+}

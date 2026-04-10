@@ -1,0 +1,8 @@
+{
+  "package_id": "libnetfilter-conntrack3@1.0.9-3",
+  "homepage": "https://www.netfilter.org/projects/libnetfilter_conntrack/",
+  "maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "65f1539238f60fcc85d115acd640474f45c77bfddcf402eb7d75965a783c2bc8",
+  "raw_entry": "Package: libnetfilter-conntrack3\nSource: libnetfilter-conntrack\nVersion: 1.0.9-3\nInstalled-Size: 139\nMaintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libmnl0 (>= 1.0.3-4~), libnfnetlink0 (>= 1.0.2)\nDescription: Netfilter netlink-conntrack library\nMulti-Arch: same\nHomepage: https://www.netfilter.org/projects/libnetfilter_conntrack/\nDescription-md5: f1067cc149ff552e440eda0b642c415a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libn/libnetfilter-conntrack/libnetfilter-conntrack3_1.0.9-3_amd64.deb\nSize: 40704\nMD5sum: db48dc0205ba15662649f5685322462c\nSHA256: 65f1539238f60fcc85d115acd640474f45c77bfddcf402eb7d75965a783c2bc8"
+}

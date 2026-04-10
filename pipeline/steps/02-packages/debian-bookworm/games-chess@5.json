@@ -1,0 +1,8 @@
+{
+  "package_id": "games-chess@5",
+  "homepage": "https://blends.debian.org/games/tasks/",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5ca70731906a79cf2925245315576081b17c245367154332d193c956500f662c",
+  "raw_entry": "Package: games-chess\nSource: debian-games\nVersion: 5\nInstalled-Size: 21\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: games-tasks (= 5)\nRecommends: 3dchess, brutalchess, chessx, dreamchess, eboard, ethereal-chess, fairy-stockfish, fairymax, glaurung, gnuchess, gnuchess-book, gnushogi, gpsshogi, gpsshogi-viewer, hachu, hoichess, pgn-extract, pgn2web, phalanx, polyglot, pychess, scid, shogivar, sjaakii, sjeng, stockfish, tagua, toga2, tourney-manager, uci2wb, xboard, xshogi\nSuggests: crazywa, fathom, fruit, gnome-games, kdegames, leela-zero, liblizzie-java, texlive-games\nDescription: Debian's chess games\nHomepage: https://blends.debian.org/games/tasks/\nDescription-md5: 9de0bde832e0a948c57350ace1845a8d\nTag: game::board:chess, role::metapackage, role::program, use::gameplaying\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-games/games-chess_5_all.deb\nSize: 5404\nMD5sum: 070a53ea7db39ae0b84bad4a008d37a6\nSHA256: 5ca70731906a79cf2925245315576081b17c245367154332d193c956500f662c"
+}

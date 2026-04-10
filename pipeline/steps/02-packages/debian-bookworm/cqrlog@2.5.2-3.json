@@ -1,0 +1,8 @@
+{
+  "package_id": "cqrlog@2.5.2-3",
+  "homepage": "https://www.cqrlog.com",
+  "maintainer": "Debian Hamradio Maintainers <debian-hams@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3cb4e62dfcc25765d9a2da281f85d18cd93cf465218498ae394e0ec25348fd35",
+  "raw_entry": "Package: cqrlog\nVersion: 2.5.2-3\nInstalled-Size: 17208\nMaintainer: Debian Hamradio Maintainers <debian-hams@lists.debian.org>\nArchitecture: amd64\nReplaces: cqrlog-data (<< 2.5.2-2)\nDepends: cqrlog-data (= 2.5.2-3), default-mysql-client-core | virtual-mysql-client-core, default-mysql-server-core | virtual-mysql-server-core, libhamlib-utils, libhamlib4, libmariadb-dev-compat, libatk1.0-0 (>= 1.12.4), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.12.0), libgtk2.0-0 (>= 2.24.0), libpango-1.0-0 (>= 1.18.0), libx11-6\nRecommends: default-mysql-server, xplanet\nBreaks: cqrlog-data (<< 2.5.2-2)\nDescription: Advanced logging program for hamradio operators\nHomepage: https://www.cqrlog.com\nDescription-md5: f7b339209c0e83157276c21068727e49\nTag: hardware::hamradio, interface::graphical, interface::x11, role::program,\n uitoolkit::gtk\nSection: hamradio\nPriority: optional\nFilename: pool/main/c/cqrlog/cqrlog_2.5.2-3_amd64.deb\nSize: 4327560\nMD5sum: 90438632d4661c3dded199c72ddd6f38\nSHA256: 3cb4e62dfcc25765d9a2da281f85d18cd93cf465218498ae394e0ec25348fd35"
+}

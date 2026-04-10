@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-grep-cli-dev@0.1.6-2",
+  "homepage": "https://github.com/BurntSushi/ripgrep/tree/master/crates/cli",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "1af2adcea589e3a3ebecb6608b3452bef8c1ec0c44093bee80ce3f2affd883ed",
+  "raw_entry": "Package: librust-grep-cli-dev\nSource: rust-grep-cli\nVersion: 0.1.6-2\nInstalled-Size: 87\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-grep-cli+default-dev (= 0.1.6-2), librust-grep-cli-0+default-dev (= 0.1.6-2), librust-grep-cli-0-dev (= 0.1.6-2), librust-grep-cli-0.1+default-dev (= 0.1.6-2), librust-grep-cli-0.1-dev (= 0.1.6-2), librust-grep-cli-0.1.6+default-dev (= 0.1.6-2), librust-grep-cli-0.1.6-dev (= 0.1.6-2)\nDepends: librust-atty-0.2+default-dev (>= 0.2.11-~~), librust-bstr-0.2+default-dev, librust-globset-0.4+default-dev (>= 0.4.7-~~), librust-lazy-static-1+default-dev (>= 1.1.0-~~), librust-log-0.4+default-dev (>= 0.4.5-~~), librust-regex-1+default-dev (>= 1.1-~~), librust-same-file-1+default-dev (>= 1.0.4-~~), librust-termcolor-1+default-dev (>= 1.0.4-~~), librust-winapi-util-0.1+default-dev (>= 0.1.1-~~)\nDescription: Utilities for search oriented command line applications - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/BurntSushi/ripgrep/tree/master/crates/cli\nDescription-md5: f0236985164622f69b1c04c02bb43102\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-grep-cli/librust-grep-cli-dev_0.1.6-2_amd64.deb\nSize: 19132\nMD5sum: 8c19f61de2f367157b82679cbfccee50\nSHA256: 1af2adcea589e3a3ebecb6608b3452bef8c1ec0c44093bee80ce3f2affd883ed"
+}

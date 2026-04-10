@@ -1,0 +1,8 @@
+{
+  "package_id": "sssd-tools@2.8.2-4+deb12u1",
+  "homepage": "https://github.com/SSSD/sssd",
+  "maintainer": "Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "8d1a2b0be61cad81aabf4f4ad58c05307d90554739f476492b1b175ee6f17e4a",
+  "raw_entry": "Package: sssd-tools\nSource: sssd\nVersion: 2.8.2-4+deb12u1\nInstalled-Size: 348\nMaintainer: Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: python3, python3-sss, python3-systemd, sssd-common (= 2.8.2-4+deb12u1), libc6 (>= 2.34), libdhash1 (>= 0.4.0), libldb2 (>= 0.9.21), libpam0g (>= 0.99.7.1), libpopt0 (>= 1.14), libref-array1 (>= 0.4.0), libsss-certmap0 (>= 2.8.2), libtalloc2 (>= 2.0.4~git20101213)\nRecommends: sssd-dbus\nDescription: System Security Services Daemon -- tools\nHomepage: https://github.com/SSSD/sssd\nDescription-md5: 66903119785d144d9d3cb3400805d908\nSection: utils\nPriority: optional\nFilename: pool/main/s/sssd/sssd-tools_2.8.2-4+deb12u1_amd64.deb\nSize: 94584\nMD5sum: 7554082770eea627175c2a6f96e5aa59\nSHA256: 8d1a2b0be61cad81aabf4f4ad58c05307d90554739f476492b1b175ee6f17e4a"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "oar-server-mysql@2.5.9-1+deb12u1",
+  "homepage": "http://oar.imag.fr/",
+  "maintainer": "Pierre Neyron <pierre.neyron@free.fr>",
+  "original_maintainer": null,
+  "sha256": "b132534fa2ed0ef3932f1ac2474f38df217b7192e286dfce2ece92454e5cac02",
+  "raw_entry": "Package: oar-server-mysql\nSource: oar\nVersion: 2.5.9-1+deb12u1\nInstalled-Size: 26\nMaintainer: Pierre Neyron <pierre.neyron@free.fr>\nArchitecture: amd64\nDepends: libdbi-perl, libdbd-mysql-perl\nRecommends: default-mysql-client | virtual-mysql-client\nSuggests: default-mysql-server | virtual-mysql-server\nDescription: OAR batch scheduler MySQL server backend package\nHomepage: http://oar.imag.fr/\nDescription-md5: 78288406f9ffac353d50dc51f2244039\nSection: science\nPriority: optional\nFilename: pool/main/o/oar/oar-server-mysql_2.5.9-1+deb12u1_amd64.deb\nSize: 19872\nMD5sum: 5ac110dd64d23f7b6e437fd1b5c46174\nSHA256: b132534fa2ed0ef3932f1ac2474f38df217b7192e286dfce2ece92454e5cac02"
+}

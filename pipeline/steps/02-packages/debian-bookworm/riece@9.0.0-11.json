@@ -1,0 +1,8 @@
+{
+  "package_id": "riece@9.0.0-11",
+  "homepage": "https://www.nongnu.org/riece/index.html.en",
+  "maintainer": "Hideki Yamane <henrich@debian.org>",
+  "original_maintainer": null,
+  "sha256": "0d19dec62803c056c4c5b2cef34c8b0304e0db0c9ddad2ed058540c40d409137",
+  "raw_entry": "Package: riece\nVersion: 9.0.0-11\nInstalled-Size: 1090\nMaintainer: Hideki Yamane <henrich@debian.org>\nArchitecture: all\nReplaces: riece-async, riece-google, riece-hangman, riece-kakasi, riece-lsdb, riece-ndcc, riece-rdcc, riece-xface\nDepends: debconf, emacsen-common (>= 2.0.8), emacs | emacsen\nSuggests: dictionaries-common, kakasi, ruby-gettext, lsdb\nConflicts: riece-async, riece-google, riece-hangman, riece-kakasi, riece-lsdb, riece-ndcc, riece-rdcc, riece-xface\nDescription: IRC client for Emacs\nHomepage: https://www.nongnu.org/riece/index.html.en\nDescription-md5: a2cd7ab0ae6c00dc63f46b888692daed\nTag: culture::japanese, implemented-in::lisp, network::client, protocol::irc,\n role::plugin, role::program, suite::emacs, use::chatting\nSection: net\nPriority: optional\nFilename: pool/main/r/riece/riece_9.0.0-11_all.deb\nSize: 199848\nMD5sum: f344ae3c31b2e21a1353b34c989aaed0\nSHA256: 0d19dec62803c056c4c5b2cef34c8b0304e0db0c9ddad2ed058540c40d409137"
+}

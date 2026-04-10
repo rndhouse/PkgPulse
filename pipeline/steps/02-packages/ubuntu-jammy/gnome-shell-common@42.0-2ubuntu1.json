@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-shell-common@42.0-2ubuntu1",
+  "homepage": "https://wiki.gnome.org/Projects/GnomeShell",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "sha256": "eb5876da6295f19ee8deb546e075d6b14125fa96d726a3e7ba337814f3643ea8",
+  "raw_entry": "Package: gnome-shell-common\nArchitecture: all\nVersion: 42.0-2ubuntu1\nPriority: optional\nSection: gnome\nSource: gnome-shell\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2596\nDepends: dconf-gsettings-backend | gsettings-backend\nRecommends: yaru-theme-gnome-shell (>= 22.04.1~)\nBreaks: gnome-shell (<< 3.36.1-6~)\nReplaces: gnome-shell (<< 3.36.1-6~)\nFilename: pool/main/g/gnome-shell/gnome-shell-common_42.0-2ubuntu1_all.deb\nSize: 183790\nMD5sum: 1f031df88f058e2895e5519724ec9cd9\nSHA1: ed96f84efdb25ac1044b2438c9153d8b80609256\nSHA256: eb5876da6295f19ee8deb546e075d6b14125fa96d726a3e7ba337814f3643ea8\nSHA512: 3bd73197620c0106171dc24d952d2a5c10d93182bf29a9e201025cc55e587b905489f330839ca4d13471f14bc75ad5b4fbc7752533c087c0fe7c0e098538436f\nHomepage: https://wiki.gnome.org/Projects/GnomeShell\nDescription: common files for the GNOME graphical shell\nTask: ubuntu-desktop-minimal, ubuntu-desktop\nDescription-md5: 2b326fbe771cf911adfb09b06fd267b5"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "debianutils@5.5-1ubuntu2",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Clint Adams <clint@debian.org>",
+  "sha256": "a285df5a72f6eadd75a042c148f4a26c6bead543e73077f12d8d0069b315082d",
+  "raw_entry": "Package: debianutils\nArchitecture: amd64\nVersion: 5.5-1ubuntu2\nMulti-Arch: foreign\nPriority: required\nEssential: yes\nSection: utils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Clint Adams <clint@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 243\nPre-Depends: libc6 (>= 2.34)\nBreaks: ifupdown (<< 0.8.36+nmu1), printer-driver-pnm2ppa (<< 1.13-12), x11-common (<< 1:7.7+23~)\nFilename: pool/main/d/debianutils/debianutils_5.5-1ubuntu2_amd64.deb\nSize: 106608\nMD5sum: 49cdf2160f81ed0011212db755b5121b\nSHA1: a7fc7823a42b603a5266d487b67e0bc005adff3d\nSHA256: a285df5a72f6eadd75a042c148f4a26c6bead543e73077f12d8d0069b315082d\nSHA512: 64c58ef1c9bd9ffe6ae4b2906f8448c9fee2efb08779be5e9f5dc7b5c40cc25fe5561fbb6bfae03fed69c8e0269a301849a86ebd502490c51c45690efe3f84f3\nDescription: Miscellaneous utilities specific to Debian\nTask: minimal, server-minimal\nDescription-md5: 096a0848c39206a57aa99b73c9bab49c"
+}

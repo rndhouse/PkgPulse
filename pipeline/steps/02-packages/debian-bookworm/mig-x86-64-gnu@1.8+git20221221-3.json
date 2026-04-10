@@ -1,0 +1,8 @@
+{
+  "package_id": "mig-x86-64-gnu@1.8+git20221221-3",
+  "homepage": "http://www.gnu.org/software/hurd/microkernel/mach/mig/gnu_mig.html",
+  "maintainer": "GNU Hurd Maintainers <debian-hurd@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6e0d09b042d85723d5cd345571a48c9efbcce9f760203c1ff8ed549953959abc",
+  "raw_entry": "Package: mig-x86-64-gnu\nSource: mig\nVersion: 1.8+git20221221-3\nInstalled-Size: 149\nMaintainer: GNU Hurd Maintainers <debian-hurd@lists.debian.org>\nArchitecture: amd64\nReplaces: mig (<< 1.8-7)\nDepends: libc6 (>= 2.34)\nBreaks: gnumach-dev (<< 2:1.8+git20211230-6~), hurd-dev (<< 1:0.9.git20180129~), mig (<< 1.8-7)\nDescription: GNU Mach Interface Generator for amd64 GNU/Hurd\nMulti-Arch: foreign\nHomepage: http://www.gnu.org/software/hurd/microkernel/mach/mig/gnu_mig.html\nDescription-md5: 90677c744daa3d8386198b830d46fbc1\nSection: devel\nPriority: optional\nFilename: pool/main/m/mig/mig-x86-64-gnu_1.8+git20221221-3_amd64.deb\nSize: 62748\nMD5sum: 49dbb1838fd533150ad5834d5c8f87b4\nSHA256: 6e0d09b042d85723d5cd345571a48c9efbcce9f760203c1ff8ed549953959abc"
+}

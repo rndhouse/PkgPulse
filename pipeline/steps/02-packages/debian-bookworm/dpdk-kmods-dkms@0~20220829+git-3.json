@@ -1,0 +1,8 @@
+{
+  "package_id": "dpdk-kmods-dkms@0~20220829+git-3",
+  "homepage": "https://www.dpdk.org",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "aa8f6120a9e4aadb2a3fe0a61d9acc91124300da8f0df3f313dc71f32b430c87",
+  "raw_entry": "Package: dpdk-kmods-dkms\nSource: dpdk-kmods\nVersion: 0~20220829+git-3\nInstalled-Size: 37\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: dkms (>= 2.1.0.0), libelf-dev, make\nDescription: Data Plane Development Kit (dkms)\nHomepage: https://www.dpdk.org\nDescription-md5: c8fc929c74db4633d4836a8b0188b1e9\nSection: kernel\nPriority: optional\nFilename: pool/main/d/dpdk-kmods/dpdk-kmods-dkms_0~20220829+git-3_amd64.deb\nSize: 9536\nMD5sum: 7df57d0304e2afbcb885c295a099a36c\nSHA256: aa8f6120a9e4aadb2a3fe0a61d9acc91124300da8f0df3f313dc71f32b430c87"
+}

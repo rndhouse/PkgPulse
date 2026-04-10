@@ -1,0 +1,104 @@
+{
+  "requested_repo_slug": "3breadt/dd-plist",
+  "requested_repo_url": "https://github.com/3breadt/dd-plist",
+  "package_count": 1,
+  "package_refs": [
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "libdd-plist-java@1.20-1.1",
+      "homepage": "https://github.com/3breadt/dd-plist",
+      "normalized_github_url": "https://github.com/3breadt/dd-plist",
+      "url_kind": "repo"
+    }
+  ],
+  "maintenance_assessment": {
+    "status": "active",
+    "reasons": [
+      "recent_push_within_90d",
+      "recent_default_branch_commits",
+      "recent_merged_pull_requests",
+      "recent_releases"
+    ]
+  },
+  "repo_metadata": {
+    "resolved_repo_slug": "3breadt/dd-plist",
+    "resolved_repo_url": "https://github.com/3breadt/dd-plist",
+    "is_archived": false,
+    "is_fork": false,
+    "is_private": false,
+    "created_at": "2015-03-13T10:36:51Z",
+    "updated_at": "2026-04-05T14:49:43Z",
+    "pushed_at": "2026-02-19T13:54:29Z",
+    "default_branch": "master",
+    "stargazer_count": 281,
+    "fork_count": 101
+  },
+  "recent_activity": {
+    "recent_default_branch_commit_count_90d": 3,
+    "recent_commit_author_logins_90d": [
+      "3breadt"
+    ],
+    "recent_merged_pull_request_count_180d": 1,
+    "recent_merge_logins_180d": [
+      "3breadt"
+    ],
+    "recent_pull_request_author_logins_180d": [
+      "3breadt"
+    ],
+    "recent_release_count_365d": 1,
+    "recent_release_author_logins_365d": [
+      "3breadt"
+    ],
+    "latest_merged_pull_request_at": "2026-02-18T13:04:13Z",
+    "latest_release_at": "2026-02-19T13:27:52Z"
+  },
+  "responsiveness_signals": {
+    "open_pull_request_count": 0,
+    "open_issue_count": 2,
+    "oldest_open_issue_created_at": "2022-08-01T09:58:31Z",
+    "sampled_merged_pull_requests_180d": 1,
+    "median_time_to_merge_hours_180d": 0,
+    "sampled_open_issues": 2,
+    "issues_with_non_author_response_sampled": 0,
+    "issues_with_maintainer_response_sampled": 0
+  },
+  "maintainer_signals": {
+    "explicit_maintainer_handles": [],
+    "explicit_maintainer_files": [],
+    "maintainer_candidates": [
+      "3breadt"
+    ]
+  },
+  "maintainer_concentration_signals": {
+    "authority_actor_count": 1,
+    "authority_actors": [
+      "3breadt"
+    ],
+    "activity_actor_count": 1,
+    "activity_actors": [
+      "3breadt"
+    ],
+    "effective_maintainer_actor_count": 1,
+    "effective_maintainer_actors": [
+      "3breadt"
+    ],
+    "actor_roles": [
+      {
+        "actor": "3breadt",
+        "roles": [
+          "recent_committer",
+          "recent_merger",
+          "recent_releaser"
+        ]
+      }
+    ],
+    "single_active_maintainer_risk": true,
+    "single_active_maintainer": "3breadt",
+    "risk_basis": "authority_actors"
+  },
+  "security_signals": {
+    "security_policy_files": [],
+    "security_contact_handles": [],
+    "security_contact_emails": []
+  }
+}

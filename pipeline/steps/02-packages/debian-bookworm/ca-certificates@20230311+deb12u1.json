@@ -1,0 +1,8 @@
+{
+  "package_id": "ca-certificates@20230311+deb12u1",
+  "homepage": null,
+  "maintainer": "Julien Cristau <jcristau@debian.org>",
+  "original_maintainer": null,
+  "sha256": "0d5f444f594e48c1e16a41d8fc628a09b24c658916a1274025c2330f2a802bed",
+  "raw_entry": "Package: ca-certificates\nVersion: 20230311+deb12u1\nInstalled-Size: 387\nMaintainer: Julien Cristau <jcristau@debian.org>\nArchitecture: all\nDepends: openssl (>= 1.1.1), debconf (>= 0.5) | debconf-2.0\nEnhances: openssl\nBreaks: ca-certificates-java (<< 20121112+nmu1)\nDescription: Common CA certificates\nMulti-Arch: foreign\nDescription-md5: e867d2a359bea1800b5bff209fc65bd1\nTag: protocol::ssl, role::app-data, security::authentication\nSection: misc\nPriority: standard\nFilename: pool/main/c/ca-certificates/ca-certificates_20230311+deb12u1_all.deb\nSize: 155260\nMD5sum: 8dc2c61e11c1e40bbbb70884be1392c0\nSHA256: 0d5f444f594e48c1e16a41d8fc628a09b24c658916a1274025c2330f2a802bed"
+}

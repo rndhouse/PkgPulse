@@ -1,0 +1,8 @@
+{
+  "package_id": "mew-bin@1:6.8-17",
+  "homepage": "https://www.mew.org/",
+  "maintainer": "Tatsuya Kinoshita <tats@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b8760e3dfaee70e8608370dd64e0310d6417dc8b2a049b0709a794c57f76cc9f",
+  "raw_entry": "Package: mew-bin\nSource: mew\nVersion: 1:6.8-17\nInstalled-Size: 158\nMaintainer: Tatsuya Kinoshita <tats@debian.org>\nArchitecture: amd64\nReplaces: mew-beta-bin\nProvides: mail-reader, pinentry\nDepends: libc6 (>= 2.34), zlib1g (>= 1:1.1.4)\nRecommends: stunnel4 | stunnel, ca-certificates, ruby, ruby-sqlite3\nSuggests: hyperestraier\nEnhances: gnupg-agent, mew\nConflicts: mew-beta-bin\nDescription: external commands for Mew\nHomepage: https://www.mew.org/\nDescription-md5: 882dfcaf0c13611876946b7e24109c7f\nTag: interface::commandline, mail::user-agent, role::program, suite::emacs,\n use::converting, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/m/mew/mew-bin_6.8-17_amd64.deb\nSize: 42992\nMD5sum: a1bbfd6d7718e19a986a74ce6e37530d\nSHA256: b8760e3dfaee70e8608370dd64e0310d6417dc8b2a049b0709a794c57f76cc9f"
+}

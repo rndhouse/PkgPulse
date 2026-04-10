@@ -1,0 +1,8 @@
+{
+  "package_id": "libosmvendor5@3.3.23-2+b1",
+  "homepage": "https://github.com/linux-rdma/opensm",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3ca8752e26bf5cd134fdf68b9bd689d4487bef62a1f47dc7300356d34bf2409b",
+  "raw_entry": "Package: libosmvendor5\nSource: opensm (3.3.23-2)\nVersion: 3.3.23-2+b1\nInstalled-Size: 56\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nReplaces: libopensm5 (<< 3.3.18-2~)\nDepends: libc6 (>= 2.34), libibumad3 (>= 1.3.9), libopensm9 (>= 3.3.22), libosmcomp5 (>= 3.3.22)\nBreaks: libopensm5 (<< 3.3.18-2~)\nDescription: InfiniBand subnet manager - vendor library\nHomepage: https://github.com/linux-rdma/opensm\nDescription-md5: e23712bce6487fa56657e13b77f7925f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/opensm/libosmvendor5_3.3.23-2+b1_amd64.deb\nSize: 17472\nMD5sum: 0b36f4f67780f9d23f253ea4f266e25f\nSHA256: 3ca8752e26bf5cd134fdf68b9bd689d4487bef62a1f47dc7300356d34bf2409b"
+}

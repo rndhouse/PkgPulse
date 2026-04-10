@@ -1,0 +1,8 @@
+{
+  "package_id": "libssl-ocaml-dev@0.5.13-1",
+  "homepage": "https://github.com/savonet/ocaml-ssl",
+  "maintainer": "Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "43adf170674c0c81f9a964fc494013af9a2dab3250af713691d9808c17e6fd30",
+  "raw_entry": "Package: libssl-ocaml-dev\nSource: ocaml-ssl\nVersion: 0.5.13-1\nInstalled-Size: 535\nMaintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>\nArchitecture: amd64\nProvides: libssl-ocaml-dev-guc30\nDepends: libssl-dev, libssl-ocaml-guc30, ocaml-4.13.1, libc6 (>= 2.14), libssl3 (>= 3.0.0)\nRecommends: ocaml-findlib\nDescription: OCaml bindings for OpenSSL\nHomepage: https://github.com/savonet/ocaml-ssl\nDescription-md5: 350b176ea61c15ea1b7f264b4f2ca2df\nTag: devel::lang:ocaml, devel::library, implemented-in::ocaml, protocol::ssl,\n role::devel-lib\nSection: ocaml\nPriority: optional\nFilename: pool/main/o/ocaml-ssl/libssl-ocaml-dev_0.5.13-1_amd64.deb\nSize: 105700\nMD5sum: 46734690323d827096dbc917d7c76edf\nSHA256: 43adf170674c0c81f9a964fc494013af9a2dab3250af713691d9808c17e6fd30"
+}

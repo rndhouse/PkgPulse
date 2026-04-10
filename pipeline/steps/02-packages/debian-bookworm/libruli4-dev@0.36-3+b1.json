@@ -1,0 +1,8 @@
+{
+  "package_id": "libruli4-dev@0.36-3+b1",
+  "homepage": "https://www.nongnu.org/ruli/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ddd71d9c487b4d9bb2dba5c88d6607188218073a8560ef7d480993da209318d2",
+  "raw_entry": "Package: libruli4-dev\nSource: ruli (0.36-3)\nVersion: 0.36-3+b1\nInstalled-Size: 269\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nProvides: libruli-dev\nDepends: libc6-dev | libc-dev, liboop-dev, libruli4 (= 0.36-3+b1)\nConflicts: libruli-dev\nDescription: Library for easily querying DNS SRV records - development files\nHomepage: https://www.nongnu.org/ruli/\nDescription-md5: e28e375db82b8c9fb059eba83d96dd18\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/r/ruli/libruli4-dev_0.36-3+b1_amd64.deb\nSize: 51576\nMD5sum: 432145189b33e5e37737fddec32679b2\nSHA256: ddd71d9c487b4d9bb2dba5c88d6607188218073a8560ef7d480993da209318d2"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libncurses-dev@6.3-2",
+  "homepage": "https://invisible-island.net/ncurses/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Craig Small <csmall@debian.org>",
+  "sha256": "eb8ddcadb6a66f6291d157dcbcc195f8849f7c1e944d0055acf996693bf802d4",
+  "raw_entry": "Package: libncurses-dev\nArchitecture: amd64\nVersion: 6.3-2\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: ncurses\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Craig Small <csmall@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2350\nProvides: libncurses5-dev (= 6.3-2), libncursesw5-dev (= 6.3-2), libtinfo-dev (= 6.3-2), ncurses-dev\nDepends: libtinfo6 (= 6.3-2), libncurses6 (= 6.3-2), libncursesw6 (= 6.3-2), libc6-dev | libc-dev, ncurses-bin (>= 6.0+20151017)\nSuggests: ncurses-doc\nConflicts: ncurses-dev\nBreaks: libncurses5-dev (<< 6.1+20180210), libncursesw5-dev (<< 6.1+20180210), libtinfo-dev (<< 6.1+20180210)\nReplaces: libncurses5-dev (<< 6.1+20180210), libncursesw5-dev (<< 6.1+20180210), libtinfo-dev (<< 6.1+20180210), ncurses-bin (<< 6.0+20151017), ncurses-dev\nFilename: pool/main/n/ncurses/libncurses-dev_6.3-2_amd64.deb\nSize: 380106\nMD5sum: cdcbf7542d043e5e0e255536e229a322\nSHA1: 405cda4f149dd4b70a3f0255689968d0a3070b89\nSHA256: eb8ddcadb6a66f6291d157dcbcc195f8849f7c1e944d0055acf996693bf802d4\nSHA512: 20397e7f5c005d2aafeaa5169c059c9c0e03b0db90cce6ee08c894aee604c18b1fe864f3d14645f92b913ecb19d65b8b460249b9b36b6328898f67e80f8a7a49\nHomepage: https://invisible-island.net/ncurses/\nDescription: developer's libraries for ncurses\nDescription-md5: 38da502b304ea3ed5ff1e12d072d14a8"
+}

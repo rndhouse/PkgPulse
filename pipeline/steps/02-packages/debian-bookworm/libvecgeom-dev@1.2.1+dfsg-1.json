@@ -1,0 +1,8 @@
+{
+  "package_id": "libvecgeom-dev@1.2.1+dfsg-1",
+  "homepage": "https://gitlab.cern.ch/VecGeom/VecGeom",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1dc163600851c34f944a53e2a94080df6c14afc51351e795409cc0ced8b96954",
+  "raw_entry": "Package: libvecgeom-dev\nSource: vecgeom\nVersion: 1.2.1+dfsg-1\nInstalled-Size: 2496\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libvecgeom1.2 (= 1.2.1+dfsg-1), veccore-dev, vc-dev, libembree-dev\nSuggests: vecgeom-dev (= 1.2.1+dfsg-1)\nBreaks: vecgeom-dev (<< 1.1.19+dfsg-1)\nDescription: geometry library for particle-detector simulation - headers\nHomepage: https://gitlab.cern.ch/VecGeom/VecGeom\nDescription-md5: 19a72a03227bdc14ba33687395eaa4d1\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/v/vecgeom/libvecgeom-dev_1.2.1+dfsg-1_amd64.deb\nSize: 310900\nMD5sum: eaca09dea03fd3946a8d3891801b9be4\nSHA256: 1dc163600851c34f944a53e2a94080df6c14afc51351e795409cc0ced8b96954"
+}

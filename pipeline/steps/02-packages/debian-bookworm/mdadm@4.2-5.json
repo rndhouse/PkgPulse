@@ -1,0 +1,8 @@
+{
+  "package_id": "mdadm@4.2-5",
+  "homepage": "https://raid.wiki.kernel.org/index.php/Linux_Raid",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "93ac76fa9aa5b97256688e067b0a31c11aadf63321d6dbdf486e37de2338d454",
+  "raw_entry": "Package: mdadm\nVersion: 4.2-5\nInstalled-Size: 1236\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: amd64\nDepends: debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34), libudev1 (>= 183), debconf, lsb-base, udev\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: default-mta | mail-transport-agent, kmod | module-init-tools\nSuggests: dracut-core\nDescription: Tool to administer Linux MD arrays (software RAID)\nHomepage: https://raid.wiki.kernel.org/index.php/Linux_Raid\nDescription-md5: 305557c6533da13e64bfadd6a1111b38\nTag: admin::boot, admin::configuring, hardware::storage, implemented-in::c,\n implemented-in::shell, interface::commandline, interface::daemon,\n role::program, scope::utility, use::configuring, use::monitor\nSection: admin\nPriority: optional\nFilename: pool/main/m/mdadm/mdadm_4.2-5_amd64.deb\nSize: 443056\nMD5sum: 46d70af0aef35e2c43537310a92e8073\nSHA256: 93ac76fa9aa5b97256688e067b0a31c11aadf63321d6dbdf486e37de2338d454"
+}

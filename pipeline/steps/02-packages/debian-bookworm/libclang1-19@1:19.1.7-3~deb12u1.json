@@ -1,0 +1,8 @@
+{
+  "package_id": "libclang1-19@1:19.1.7-3~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0e5cf7d98563ef2c74339d608b219a2b113e7c91c2834dabaeee423ce3bf2f96",
+  "raw_entry": "Package: libclang1-19\nSource: llvm-toolchain-19\nVersion: 1:19.1.7-3~deb12u1\nInstalled-Size: 37087\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libllvm19, libstdc++6 (>= 11)\nDescription: C interface to the Clang library\nHomepage: https://www.llvm.org/\nDescription-md5: 6fbabc5fd121a4ff6b254de59627b6de\nSection: libs\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-19/libclang1-19_19.1.7-3~deb12u1_amd64.deb\nSize: 7596508\nMD5sum: 1a0c64fd3c15b2f453561e02bcf25ae2\nSHA256: 0e5cf7d98563ef2c74339d608b219a2b113e7c91c2834dabaeee423ce3bf2f96"
+}

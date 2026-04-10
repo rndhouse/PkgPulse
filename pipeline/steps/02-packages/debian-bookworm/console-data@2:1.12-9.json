@@ -1,0 +1,8 @@
+{
+  "package_id": "console-data@2:1.12-9",
+  "homepage": null,
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3dcbb3d9b8e6659bb02a464e54cb30cf04c736f0be2dc35e07743c5e15de838f",
+  "raw_entry": "Package: console-data\nVersion: 2:1.12-9\nInstalled-Size: 2251\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: all\nReplaces: console-tools-data\nProvides: console-keymaps, console-tools-data\nDepends: debconf (>= 0.5) | debconf-2.0\nRecommends: kbd (>= 0.99-12), console-common (>= 0.7.62)\nSuggests: unicode-data\nConflicts: console-tools-data, kbd (<= 0.96a-1), kbd-data\nDescription: keymaps, fonts, charset maps, fallback tables for 'kbd'.\nBuilt-Using: unicode-data (= 14.0.0-1)\nDescription-md5: e4d7a244a5d35aaee203241f2680f695\nTag: admin::configuring, hardware::input:keyboard, made-of::font,\n role::app-data, role::program, use::configuring\nSection: utils\nPriority: optional\nFilename: pool/main/c/console-data/console-data_1.12-9_all.deb\nSize: 1062856\nMD5sum: 1669c058b67b648b8049f4bd9874ac4a\nSHA256: 3dcbb3d9b8e6659bb02a464e54cb30cf04c736f0be2dc35e07743c5e15de838f"
+}

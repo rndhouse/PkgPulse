@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-stack23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/prog_guide/stack_lib.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dcd4d6770affc0abd677bec05437ff61dd618a5f5ddcf6c5c314d46325bbd2b8",
+  "raw_entry": "Package: librte-stack23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 40\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-stack runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/prog_guide/stack_lib.html\nDescription-md5: 86892477e1beed410f63695db7706d82\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-stack23_22.11.11-0+deb12u1_amd64.deb\nSize: 15096\nMD5sum: 7ce5e7117621f36145084f1fdc9d150c\nSHA256: dcd4d6770affc0abd677bec05437ff61dd618a5f5ddcf6c5c314d46325bbd2b8"
+}

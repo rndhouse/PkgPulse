@@ -1,0 +1,8 @@
+{
+  "package_id": "libapt-pkg6.0@2.4.5",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "APT Development Team <deity@lists.debian.org>",
+  "sha256": "476278f1c5c080b3eb90f8dd1538c6b548a1f73a84bd96233ced354eb76f00ea",
+  "raw_entry": "Package: libapt-pkg6.0\nArchitecture: amd64\nVersion: 2.4.5\nMulti-Arch: same\nPriority: important\nSection: libs\nSource: apt\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: APT Development Team <deity@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 3173\nProvides: libapt-pkg (= 2.4.5)\nDepends: libbz2-1.0, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libgcrypt20 (>= 1.9.0), liblz4-1 (>= 0.0~r127), liblzma5 (>= 5.1.1alpha+20120614), libstdc++6 (>= 11), libsystemd0 (>= 221), libudev1 (>= 183), libxxhash0 (>= 0.7.1), libzstd1 (>= 1.4.0), zlib1g (>= 1:1.2.2.3)\nRecommends: apt (>= 2.4.5)\nBreaks: appstream (<< 0.9.0-3~), apt (<< 1.6~), aptitude (<< 0.8.9), dpkg (<< 1.20.8), libapt-inst1.5 (<< 0.9.9~)\nFilename: pool/main/a/apt/libapt-pkg6.0_2.4.5_amd64.deb\nSize: 903974\nMD5sum: 9ca1f5d7c7dbd2a4080f6224bc3d080d\nSHA1: f65b9dd9378b21a482d8dec222c1433e78cbdd6e\nSHA256: 476278f1c5c080b3eb90f8dd1538c6b548a1f73a84bd96233ced354eb76f00ea\nSHA512: 8dfe3c0522c91ab8314b0510e768261a1604686169769e00d48459b5b83e0c049959f03d3c2b4438619b7194b4eaaed810d781681e6f0bca80729eb328bcbff6\nDescription: package management runtime library\nTask: minimal, server-minimal\nDescription-md5: eaacd63db236f47bdcc19e3bea7026a7\nBuild-Essential: yes"
+}

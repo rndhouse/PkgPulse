@@ -1,0 +1,8 @@
+{
+  "package_id": "libfishsound1-dev@1.0.0-9+b1",
+  "homepage": "https://xiph.org/fishsound/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "860e6b9a36258dc29a518d32951951d4d2b5e69fc8e552510d1e9ef710fd621c",
+  "raw_entry": "Package: libfishsound1-dev\nSource: libfishsound (1.0.0-9)\nVersion: 1.0.0-9+b1\nInstalled-Size: 429\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nProvides: libfishsound-dev\nDepends: libfishsound1 (= 1.0.0-9+b1), libflac-dev, libspeex-dev, libvorbis-dev\nConflicts: libfishsound-dev\nDescription: simple API that wraps Xiph.Org audio codecs (development files)\nMulti-Arch: same\nHomepage: https://xiph.org/fishsound/\nDescription-md5: a65df897d4ff974a579d51aac4f374da\nTag: devel::library, implemented-in::c, role::devel-lib, role::program,\n works-with-format::mp3, works-with-format::oggvorbis, works-with::audio\nSection: libdevel\nPriority: optional\nFilename: pool/main/libf/libfishsound/libfishsound1-dev_1.0.0-9+b1_amd64.deb\nSize: 54864\nMD5sum: 24ef936b9d98f7ee164a6fb63e7040e7\nSHA256: 860e6b9a36258dc29a518d32951951d4d2b5e69fc8e552510d1e9ef710fd621c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "lighttpd-mod-openssl@1.4.69-1",
+  "homepage": "https://www.lighttpd.net/",
+  "maintainer": "Debian lighttpd maintainers <team+lighttpd@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c607388e02feefc9e9cf1990c6269a9ad846998d1e04b3a411d5000b90065e86",
+  "raw_entry": "Package: lighttpd-mod-openssl\nSource: lighttpd\nVersion: 1.4.69-1\nInstalled-Size: 71\nMaintainer: Debian lighttpd maintainers <team+lighttpd@tracker.debian.org>\nArchitecture: amd64\nReplaces: lighttpd (<< 1.4.56~rc7-0+exp2)\nDepends: lighttpd (= 1.4.69-1), libc6 (>= 2.33), libssl3 (>= 3.0.0)\nBreaks: lighttpd (<< 1.4.56~rc7-0+exp2)\nDescription: TLS support using OpenSSL module for lighttpd\nHomepage: https://www.lighttpd.net/\nDescription-md5: c6623bb6ca744ccf80ade19e72baf918\nSection: httpd\nPriority: optional\nFilename: pool/main/l/lighttpd/lighttpd-mod-openssl_1.4.69-1_amd64.deb\nSize: 18612\nMD5sum: f66d8b19b18e66e2704a61d9f1b7a633\nSHA256: c607388e02feefc9e9cf1990c6269a9ad846998d1e04b3a411d5000b90065e86"
+}

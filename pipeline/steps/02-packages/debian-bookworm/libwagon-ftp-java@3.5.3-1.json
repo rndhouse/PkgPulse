@@ -1,0 +1,8 @@
+{
+  "package_id": "libwagon-ftp-java@3.5.3-1",
+  "homepage": "http://maven.apache.org/wagon/",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e592abbaf057327439ddda812ac52abc9101e9e2329e7a683c78bbfd9d89cd89",
+  "raw_entry": "Package: libwagon-ftp-java\nSource: wagon\nVersion: 3.5.3-1\nInstalled-Size: 41\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libwagon-java (<< 3.0.0-2~)\nDepends: libcommons-io-java, libcommons-net-java, libslf4j-java, libwagon-provider-api-java (>= 3.5.3-1)\nBreaks: libwagon-java (<< 3.0.0-2~)\nDescription: Artifact transport abstraction used in Maven (FTP provider)\nHomepage: http://maven.apache.org/wagon/\nDescription-md5: 0d4df24eda3a6e7c1142e8414a2ed662\nSection: java\nPriority: optional\nFilename: pool/main/w/wagon/libwagon-ftp-java_3.5.3-1_all.deb\nSize: 15320\nMD5sum: 753381fd5afba8cefd54a42048de0dfa\nSHA256: e592abbaf057327439ddda812ac52abc9101e9e2329e7a683c78bbfd9d89cd89"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "dpf-plugins-ladspa@1.6+ds-2",
+  "homepage": "https://github.com/falkTX/DPF-Plugins",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e697d930d45198d006facc5a93e2e30a3d42f0962ff0e95741d830154efc0a1f",
+  "raw_entry": "Package: dpf-plugins-ladspa\nSource: dpf-plugins\nVersion: 1.6+ds-2\nInstalled-Size: 483\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nProvides: ladspa-plugin\nDepends: dpf-plugins-common, libc6 (>= 2.29), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 4.1.1)\nDescription: Audio plugin collection from DISTRHO (LADSPA plugins)\nHomepage: https://github.com/falkTX/DPF-Plugins\nDescription-md5: 9e79808e0ef36a8c231d1a2e9114d617\nSection: sound\nPriority: optional\nFilename: pool/main/d/dpf-plugins/dpf-plugins-ladspa_1.6+ds-2_amd64.deb\nSize: 79772\nMD5sum: 4f6716ae2d9caf0964d540c6d6110041\nSHA256: e697d930d45198d006facc5a93e2e30a3d42f0962ff0e95741d830154efc0a1f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "clinfo@3.0.23.01.25-1",
+  "homepage": "https://github.com/Oblomov/clinfo",
+  "maintainer": "Debian OpenCL Maintainers <pkg-opencl-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7932c10964b57598584cc5707e394b89f82977e576fbf37ca9b8a87e4780d31b",
+  "raw_entry": "Package: clinfo\nVersion: 3.0.23.01.25-1\nInstalled-Size: 188\nMaintainer: Debian OpenCL Maintainers <pkg-opencl-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: amd-clinfo, clinfo, fglrx-updates-core\nProvides: clinfo\nDepends: libc6 (>= 2.34), ocl-icd-libopencl1 | libopencl1\nConflicts: amd-clinfo, clinfo, fglrx-updates-core\nDescription: Query OpenCL system information\nHomepage: https://github.com/Oblomov/clinfo\nDescription-md5: 61f518af669d193a0d2dd298ab456672\nSection: admin\nPriority: optional\nFilename: pool/main/c/clinfo/clinfo_3.0.23.01.25-1_amd64.deb\nSize: 56760\nMD5sum: 3aebd62ad1dc248cd1f8ec8a9df43e85\nSHA256: 7932c10964b57598584cc5707e394b89f82977e576fbf37ca9b8a87e4780d31b"
+}

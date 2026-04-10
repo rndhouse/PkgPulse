@@ -1,0 +1,8 @@
+{
+  "package_id": "libshibsp11@3.4.1+dfsg-2+deb12u1",
+  "homepage": "https://shibboleth.net/",
+  "maintainer": "Debian Shib Team <pkg-shibboleth-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "462c57fa865781273100337e2886939cfede874d3b429d8d95c7584e4fa9e951",
+  "raw_entry": "Package: libshibsp11\nSource: shibboleth-sp\nVersion: 3.4.1+dfsg-2+deb12u1\nInstalled-Size: 4538\nMaintainer: Debian Shib Team <pkg-shibboleth-devel@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: opensaml-schemas (>= 3.2~), shibboleth-sp-common (= 3.4.1+dfsg-2+deb12u1), xmltooling-schemas (>= 3.2~), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libgssapi-krb5-2 (>= 1.17), liblog4shib2 (>= 2.0.1), libsaml12 (>= 3.2.1), libstdc++6 (>= 11), libxerces-c3.2, libxml-security-c20 (>= 2.0.4), libxmltooling10 (>= 3.2.3)\nDescription: Federated web single sign-on system (runtime)\nMulti-Arch: same\nHomepage: https://shibboleth.net/\nDescription-md5: 71a15e0a1ae8eed4743cb31280b20e20\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/shibboleth-sp/libshibsp11_3.4.1+dfsg-2+deb12u1_amd64.deb\nSize: 994480\nMD5sum: 59467e744d51994592da00fd6f9f6d59\nSHA256: 462c57fa865781273100337e2886939cfede874d3b429d8d95c7584e4fa9e951"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "cifs-utils@2:7.0-2",
+  "homepage": "https://www.samba.org/~jlayton/cifs-utils/",
+  "maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "54ec40bc2a04419adfc807687cd660b40a7167ac2678a190e7954de668e55fb5",
+  "raw_entry": "Package: cifs-utils\nVersion: 2:7.0-2\nInstalled-Size: 317\nMaintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: smbfs (<< 2:4.0~rc1-1)\nDepends: libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), libgssapi-krb5-2 (>= 1.17), libkeyutils1 (>= 1.4), libkrb5-3 (>= 1.13~alpha1+dfsg), libpam0g (>= 0.99.7.1), libtalloc2 (>= 2.0.4~git20101213), libwbclient0 (>= 2:4.0.3+dfsg1), python3\nRecommends: keyutils\nSuggests: smbclient, winbind, bash-completion\nDescription: Common Internet File System utilities\nHomepage: https://www.samba.org/~jlayton/cifs-utils/\nDescription-md5: 935040b98485786df2e3f301255ff219\nTag: admin::filesystem, admin::kernel, devel::lang:c, devel::library,\n implemented-in::c, interface::commandline, protocol::smb,\n role::devel-lib, role::program, scope::utility, suite::samba\nSection: otherosfs\nPriority: optional\nFilename: pool/main/c/cifs-utils/cifs-utils_7.0-2_amd64.deb\nSize: 94868\nMD5sum: b7aa8ae5e6985271650a9aea08158815\nSHA256: 54ec40bc2a04419adfc807687cd660b40a7167ac2678a190e7954de668e55fb5"
+}

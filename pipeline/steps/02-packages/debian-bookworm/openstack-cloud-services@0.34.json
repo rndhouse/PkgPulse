@@ -1,0 +1,8 @@
+{
+  "package_id": "openstack-cloud-services@0.34",
+  "homepage": "https://salsa.debian.org/openstack-team/debian/openstack-meta-packages",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6356a633f1ffb4221694186dfe0477fcffd9ca3638457c837ca09e90c2d17214",
+  "raw_entry": "Package: openstack-cloud-services\nSource: openstack-meta-packages\nVersion: 0.34\nInstalled-Size: 8\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: dbconfig-common, default-mysql-server | mysql-server, ntp, rabbitmq-server\nRecommends: memcached\nDescription: Metapackage to install all Openstack service dependencies\nHomepage: https://salsa.debian.org/openstack-team/debian/openstack-meta-packages\nDescription-md5: 8cf1f9ff2bfd9e71b84d1201f5d612b9\nSection: net\nPriority: optional\nFilename: pool/main/o/openstack-meta-packages/openstack-cloud-services_0.34_all.deb\nSize: 2608\nMD5sum: 87b2d6e597dc9a42db8fb05474389b58\nSHA256: 6356a633f1ffb4221694186dfe0477fcffd9ca3638457c837ca09e90c2d17214"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5crash5@5.103.0-1",
+  "homepage": "https://invent.kde.org/frameworks/kcrash",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b1c6f6cafb427dcccab4a952e09316a3da836ce49eaaec46cf8884a9fd0e492d",
+  "raw_entry": "Package: libkf5crash5\nSource: kcrash\nVersion: 5.103.0-1\nInstalled-Size: 67\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libkf5coreaddons5 (>= 5.103.0~), libqt5core5a (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~), libqt5x11extras5 (>= 5.15.2~), libstdc++6 (>= 5), libx11-6\nBreaks: baloo-kf5 (<< 5.54), kded5 (<< 5.54), kinit (<< 5.54), libkf5globalaccel-bin (<< 5.54), libkf5kdelibs4support5 (<< 5.54), libkf5kdelibs4support5-bin (<< 5.42), libkf5kiocore5 (<< 5.54), libkf5service-bin (<< 5.54)\nDescription: Support for application crash analysis and bug report from apps\nMulti-Arch: same\nHomepage: https://invent.kde.org/frameworks/kcrash\nDescription-md5: e191e392cbd3ca1a13389c535b14b9f9\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/kcrash/libkf5crash5_5.103.0-1_amd64.deb\nSize: 18056\nMD5sum: bf3cb4511f5ed3851d7932542a36fe06\nSHA256: b1c6f6cafb427dcccab4a952e09316a3da836ce49eaaec46cf8884a9fd0e492d"
+}

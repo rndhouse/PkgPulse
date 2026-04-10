@@ -1,0 +1,8 @@
+{
+  "package_id": "gcrystal@0.14.17-6.1",
+  "homepage": "http://www.nongnu.org/gchemutils/",
+  "maintainer": "Debichem Team <debichem-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9bc68f5ee5e86bf48cbba06ade140cf4c23a1589a887676bed6544d180ce684f",
+  "raw_entry": "Package: gcrystal\nSource: gnome-chemistry-utils\nVersion: 0.14.17-6.1\nInstalled-Size: 763\nMaintainer: Debichem Team <debichem-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: chemical-mime-data, libgcu0v5 (= 0.14.17-6.1), dconf-gsettings-backend | gsettings-backend, libc6 (>= 2.14), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.36.0), libgoffice-0.10-10 (>= 0.10.12), libgtk-3-0 (>= 3.9.10), libstdc++6 (>= 5.2), libxml2 (>= 2.7.4)\nSuggests: gcu-bin\nBreaks: gcu-bin (<< 0.14)\nDescription: lightweight crystal structures visualizer\nHomepage: http://www.nongnu.org/gchemutils/\nDescription-md5: 8c9307f621a93786ff7055f00efca985\nTag: field::chemistry, interface::graphical, interface::x11, role::program,\n uitoolkit::gtk, x11::application\nSection: science\nPriority: optional\nFilename: pool/main/g/gnome-chemistry-utils/gcrystal_0.14.17-6.1_amd64.deb\nSize: 474084\nMD5sum: dc033bf3b354f56f10c2c21f9f126011\nSHA256: 9bc68f5ee5e86bf48cbba06ade140cf4c23a1589a887676bed6544d180ce684f"
+}

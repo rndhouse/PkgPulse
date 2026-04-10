@@ -1,0 +1,8 @@
+{
+  "package_id": "libblis64-dev@0.9.0-1",
+  "homepage": "https://github.com/flame/blis",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "987fb688e39eb7ab2262c4b57fc3c23af65e23f12afb34df16d1d9ca10162928",
+  "raw_entry": "Package: libblis64-dev\nSource: blis\nVersion: 0.9.0-1\nInstalled-Size: 13096\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libblis64-4 (= 0.9.0-1), libblis64-openmp-dev | libblis64-pthread-dev | libblis64-serial-dev\nDescription: BLAS-like Library Instantiation Software Framework (dev,64bit,meta)\nMulti-Arch: same\nHomepage: https://github.com/flame/blis\nDescription-md5: 4611561d04eac9c08cce096f5311ddeb\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/b/blis/libblis64-dev_0.9.0-1_amd64.deb\nSize: 12371580\nMD5sum: 08bfabf216bcd0d48bee6e2c65e8bf08\nSHA256: 987fb688e39eb7ab2262c4b57fc3c23af65e23f12afb34df16d1d9ca10162928"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-google-genproto-dev@0.0~git20200413.b5235f6-3",
+  "homepage": "https://godoc.org/google.golang.org/genproto",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b087b6c3570a5a96f0b0827b66bbf4b4b031e71fe3c703f86686ab3009070e4e",
+  "raw_entry": "Package: golang-google-genproto-dev\nSource: golang-google-genproto\nVersion: 0.0~git20200413.b5235f6-3\nInstalled-Size: 47188\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: all\nDepends: golang-github-golang-protobuf-1-3-dev | golang-github-golang-protobuf-1-5-dev, golang-google-grpc-dev (>= 1.19.0~)\nBreaks: golang-github-grpc-ecosystem-grpc-gateway-dev (<< 1.6.4), golang-google-cloud-compute-metadata-dev (<< 0.9.0-8~), golang-google-cloud-dev (<< 0.9.0-8~)\nDescription: Generated Go packages for common protocol buffer types\nMulti-Arch: foreign\nHomepage: https://godoc.org/google.golang.org/genproto\nDescription-md5: 5b4d28e67824a3308ba99a473eab303c\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-google-genproto/golang-google-genproto-dev_0.0~git20200413.b5235f6-3_all.deb\nSize: 4033380\nMD5sum: e46d8603e81b487e94ce8a94369e0719\nSHA256: b087b6c3570a5a96f0b0827b66bbf4b4b031e71fe3c703f86686ab3009070e4e"
+}

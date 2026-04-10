@@ -1,0 +1,8 @@
+{
+  "package_id": "daemonlogger@1.2.1-8+b1",
+  "homepage": "http://www.snort.org/users/roesch/Site/Daemonlogger/Daemonlogger.html",
+  "maintainer": "Chris Taylor <ctaylor@debian.org>",
+  "original_maintainer": null,
+  "sha256": "35683b5d88bcefaa9fe0bd35410ccfaa8153e5533257c38bd700dffb23ed3a18",
+  "raw_entry": "Package: daemonlogger\nSource: daemonlogger (1.2.1-8)\nVersion: 1.2.1-8+b1\nInstalled-Size: 54\nMaintainer: Chris Taylor <ctaylor@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.7), libdumbnet1 (>= 1.8), libpcap0.8 (>= 0.9.8)\nDescription: simple network packet logger and soft tap daemon\nHomepage: http://www.snort.org/users/roesch/Site/Daemonlogger/Daemonlogger.html\nDescription-md5: ad3ae8c67ca2d73f89729f8e084778d9\nTag: admin::logging, admin::monitoring, implemented-in::c,\n interface::commandline, network::TODO, network::client,\n network::routing, role::program, scope::utility, security::TODO,\n works-with::logfile, works-with::network-traffic\nSection: net\nPriority: optional\nFilename: pool/main/d/daemonlogger/daemonlogger_1.2.1-8+b1_amd64.deb\nSize: 19324\nMD5sum: 5e1dc21ca44bde436d58fe10cd08eed1\nSHA256: 35683b5d88bcefaa9fe0bd35410ccfaa8153e5533257c38bd700dffb23ed3a18"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libstrongswan@5.9.8-5+deb12u2",
+  "homepage": "http://www.strongswan.org",
+  "maintainer": "strongSwan Maintainers <pkg-swan-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e1c815c868b9f0529cfce884fb243052bfd528bb60223c25cf4d8d7c20a09f2c",
+  "raw_entry": "Package: libstrongswan\nSource: strongswan\nVersion: 5.9.8-5+deb12u2\nInstalled-Size: 1450\nMaintainer: strongSwan Maintainers <pkg-swan-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcap2 (>= 1:2.10), libgmp10 (>= 2:6.2.1+dfsg1), libsystemd0 (>= 227)\nRecommends: libstrongswan-standard-plugins\nSuggests: libstrongswan-extra-plugins\nDescription: strongSwan utility and crypto library\nHomepage: http://www.strongswan.org\nDescription-md5: 397c7109a71b78fc4d9cd32308d472df\nTag: network::vpn, role::program, role::shared-lib, security::cryptography\nSection: net\nPriority: optional\nFilename: pool/main/s/strongswan/libstrongswan_5.9.8-5+deb12u2_amd64.deb\nSize: 430604\nMD5sum: 90b69a098b286dbd7cb5c7f09450b0a2\nSHA256: e1c815c868b9f0529cfce884fb243052bfd528bb60223c25cf4d8d7c20a09f2c"
+}

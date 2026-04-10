@@ -1,0 +1,8 @@
+{
+  "package_id": "nslcd@0.9.12-4",
+  "homepage": "https://arthurdejong.org/nss-pam-ldapd/",
+  "maintainer": "Arthur de Jong <adejong@debian.org>",
+  "original_maintainer": null,
+  "sha256": "bb0330f3f450067e6232569bcc2b40f71be8b479f7c36e4b5b4fc22a667fabc8",
+  "raw_entry": "Package: nslcd\nSource: nss-pam-ldapd\nVersion: 0.9.12-4\nInstalled-Size: 412\nMaintainer: Arthur de Jong <adejong@debian.org>\nArchitecture: amd64\nReplaces: libnss-ldapd (<< 0.7.0), nslcd-2\nProvides: nslcd-2\nDepends: libc6 (>= 2.34), libgssapi-krb5-2 (>= 1.6.dfsg.2), libldap-2.5-0 (>= 2.5.4), adduser, ca-certificates\nPre-Depends: init-system-helpers (>= 1.54~), debconf (>= 0.5) | debconf-2.0\nRecommends: nscd, libnss-ldapd | libnss-ldap, libpam-ldapd | libpam-ldap | libpam-krb5 | libpam-heimdal | libpam-sss, nslcd-utils, ldap-utils, bind9-host | host\nSuggests: kstart\nConflicts: nslcd-2\nBreaks: libnss-ldapd (<< 0.9.0), libpam-ldapd (<< 0.9.0)\nDescription: daemon for NSS and PAM lookups using LDAP\nMulti-Arch: foreign\nHomepage: https://arthurdejong.org/nss-pam-ldapd/\nDescription-md5: 9d9eb0997c3878afcc05d90074bb2d97\nTag: admin::login, admin::user-management, implemented-in::c,\n interface::daemon, protocol::ldap, role::program,\n security::authentication, use::configuring\nSection: admin\nPriority: optional\nFilename: pool/main/n/nss-pam-ldapd/nslcd_0.9.12-4_amd64.deb\nSize: 171944\nMD5sum: 7de7fe3c459b518781baec33ea033adf\nSHA256: bb0330f3f450067e6232569bcc2b40f71be8b479f7c36e4b5b4fc22a667fabc8"
+}

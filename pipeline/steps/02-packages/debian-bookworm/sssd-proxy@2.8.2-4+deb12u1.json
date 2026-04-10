@@ -1,0 +1,8 @@
+{
+  "package_id": "sssd-proxy@2.8.2-4+deb12u1",
+  "homepage": "https://github.com/SSSD/sssd",
+  "maintainer": "Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "590c54f352cee9f6683d4f63853691cf1d899550cc21abddd32deefada203233",
+  "raw_entry": "Package: sssd-proxy\nSource: sssd\nVersion: 2.8.2-4+deb12u1\nInstalled-Size: 140\nMaintainer: Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: sssd-common (= 2.8.2-4+deb12u1), libc6 (>= 2.34), libdhash1 (>= 0.4.0), libldb2 (>= 0.9.21), libpam0g (>= 0.99.7.1), libpopt0 (>= 1.14), libtalloc2 (>= 2.0.4~git20101213), libtevent0 (>= 0.9.9)\nDescription: System Security Services Daemon -- proxy back end\nHomepage: https://github.com/SSSD/sssd\nDescription-md5: db53c238b765b652c290236bc0c64fc2\nSection: utils\nPriority: optional\nFilename: pool/main/s/sssd/sssd-proxy_2.8.2-4+deb12u1_amd64.deb\nSize: 43936\nMD5sum: d13102e7235495ab01bf3d4d4aab245a\nSHA256: 590c54f352cee9f6683d4f63853691cf1d899550cc21abddd32deefada203233"
+}

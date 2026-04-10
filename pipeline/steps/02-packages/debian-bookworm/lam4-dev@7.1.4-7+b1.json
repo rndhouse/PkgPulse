@@ -1,0 +1,8 @@
+{
+  "package_id": "lam4-dev@7.1.4-7+b1",
+  "homepage": null,
+  "maintainer": "Camm Maguire <camm@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7c2c7785a9e4a37e709245c735d2582f07926aa85dc7d75e64754a8c9f907f7e",
+  "raw_entry": "Package: lam4-dev\nSource: lam (7.1.4-7)\nVersion: 7.1.4-7+b1\nInstalled-Size: 8847\nMaintainer: Camm Maguire <camm@debian.org>\nArchitecture: amd64\nReplaces: lam, lam-dev, lam-runtime (<= 7.1.2-2), lam1-dev, lam2-dev, lam3-dev\nProvides: lam-dev\nDepends: liblam4 (= 7.1.4-7+b1), libc6-dev\nConflicts: lam, lam-dev, lam-runtime (<= 7.1.2-2), lam1-dev, mpi-doc (<< 1.2.7-4)\nDescription: Development of parallel programs using LAM\nDescription-md5: 2aaae1e16ec82f1827f9cc46a06dfd0f\nTag: devel::library, network::configuration, role::devel-lib, role::program\nSection: devel\nPriority: optional\nFilename: pool/main/l/lam/lam4-dev_7.1.4-7+b1_amd64.deb\nSize: 1325084\nMD5sum: bde6fb2c368e1af64f6393a273bf1bd2\nSHA256: 7c2c7785a9e4a37e709245c735d2582f07926aa85dc7d75e64754a8c9f907f7e"
+}

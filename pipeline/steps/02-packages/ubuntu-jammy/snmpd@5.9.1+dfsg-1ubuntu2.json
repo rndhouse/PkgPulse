@@ -1,0 +1,8 @@
+{
+  "package_id": "snmpd@5.9.1+dfsg-1ubuntu2",
+  "homepage": "http://net-snmp.sourceforge.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian SNMP Team <team+snmp@tracker.debian.org>",
+  "sha256": "74789178aa5e12ec8f3330bd7f6269693769c9ffc98451caff48b4101bed96cb",
+  "raw_entry": "Package: snmpd\nArchitecture: amd64\nVersion: 5.9.1+dfsg-1ubuntu2\nPriority: optional\nSection: net\nSource: net-snmp\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian SNMP Team <team+snmp@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 155\nPre-Depends: init-system-helpers (>= 1.54~)\nDepends: libc6 (>= 2.34), libsnmp40 (= 5.9.1+dfsg-1ubuntu2), debconf (>= 0.5) | debconf-2.0, adduser, debconf, lsb-base (>= 3.2-13), libsnmp-base\nRecommends: procps\nSuggests: snmptrapd\nBreaks: libsnmp-dev (<< 5.8+dfsg-3)\nReplaces: libsnmp-dev (<< 5.8+dfsg-3)\nFilename: pool/main/n/net-snmp/snmpd_5.9.1+dfsg-1ubuntu2_amd64.deb\nSize: 60336\nMD5sum: a87ef79371e113d5b621eb6e12385d25\nSHA1: 70fc975470036abaed3dfeba75f0ee69d65c057d\nSHA256: 74789178aa5e12ec8f3330bd7f6269693769c9ffc98451caff48b4101bed96cb\nSHA512: b9ac0d58b68f3fbe29a56be3dfc9a90fd50560536e10513e24fbdac8d410bd129976e404b8420c288a3ec6bb862c0ce425775498f58fc1a8ca91069a4d051137\nHomepage: http://net-snmp.sourceforge.net/\nDescription: SNMP (Simple Network Management Protocol) agents\nDescription-md5: 9dc6ec703377042ed23b16c47ed5cb6c"
+}

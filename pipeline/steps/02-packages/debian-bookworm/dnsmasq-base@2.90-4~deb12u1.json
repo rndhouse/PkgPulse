@@ -1,0 +1,8 @@
+{
+  "package_id": "dnsmasq-base@2.90-4~deb12u1",
+  "homepage": "https://www.thekelleys.org.uk/dnsmasq/doc.html",
+  "maintainer": "Simon Kelley <simon@thekelleys.org.uk>",
+  "original_maintainer": null,
+  "sha256": "997779e382fc3706daf92b6b8fbf46d3ace62f9889ceae67b7835f2b311ab16e",
+  "raw_entry": "Package: dnsmasq-base\nSource: dnsmasq\nVersion: 2.90-4~deb12u1\nInstalled-Size: 1095\nMaintainer: Simon Kelley <simon@thekelleys.org.uk>\nArchitecture: amd64\nReplaces: dnsmasq (<< 2.63-1~), dnsmasq-base\nProvides: dnsmasq-base\nDepends: passwd, libc6 (>= 2.34), libdbus-1-3 (>= 1.9.14), libgmp10 (>= 2:6.2.1+dfsg1), libhogweed6 (>= 2.4-3), libidn2-0 (>= 2.0.0), libnetfilter-conntrack3 (>= 1.0.1), libnettle8 (>= 2.4-3), libnftables1 (>= 1.0.2)\nRecommends: dns-root-data\nConflicts: dnsmasq-base-lua\nBreaks: dnsmasq (<< 2.63-1~)\nDescription: Small caching DNS proxy and DHCP/TFTP server - executable\nHomepage: https://www.thekelleys.org.uk/dnsmasq/doc.html\nDescription-md5: ddc8fa1338def4dac026d945c9533b88\nTag: admin::boot, admin::configuring, implemented-in::c, interface::daemon,\n network::server, protocol::dhcp, protocol::dns, protocol::tftp,\n role::program, scope::utility, use::proxying\nSection: net\nPriority: optional\nFilename: pool/main/d/dnsmasq/dnsmasq-base_2.90-4~deb12u1_amd64.deb\nSize: 497704\nMD5sum: 036bee4fc0ed18be44b97e2d5043c3c9\nSHA256: 997779e382fc3706daf92b6b8fbf46d3ace62f9889ceae67b7835f2b311ab16e"
+}

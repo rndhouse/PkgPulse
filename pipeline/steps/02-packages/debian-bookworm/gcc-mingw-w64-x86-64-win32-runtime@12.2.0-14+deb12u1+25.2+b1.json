@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-mingw-w64-x86-64-win32-runtime@12.2.0-14+deb12u1+25.2+b1",
+  "homepage": "https://www.gnu.org/software/gcc/",
+  "maintainer": "Stephen Kitt <skitt@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ca9f9450f4882d8afbc5331c8f59cbb2f4209a96c3107bec8efff6525de01fc7",
+  "raw_entry": "Package: gcc-mingw-w64-x86-64-win32-runtime\nSource: gcc-mingw-w64 (25.2)\nVersion: 12.2.0-14+deb12u1+25.2+b1\nInstalled-Size: 55113\nMaintainer: Stephen Kitt <skitt@debian.org>\nArchitecture: amd64\nReplaces: g++-mingw-w64-x86-64 (<< 9.3.0-8+22), gcc-mingw-w64-x86-64 (<< 9.3.0-8+22), gfortran-mingw-w64-x86-64 (<< 9.3.0-8+22), gnat-mingw-w64-x86-64 (<< 9.3.0-8+22), gobjc-mingw-w64-x86-64 (<< 9.3.0-8+22)\nDepends: gcc-mingw-w64-base (= 12.2.0-14+deb12u1+25.2+b1)\nBreaks: g++-mingw-w64-x86-64 (<< 9.3.0-8+22), gcc-mingw-w64-x86-64 (<< 9.3.0-8+22), gfortran-mingw-w64-x86-64 (<< 9.3.0-8+22), gnat-mingw-w64-x86-64 (<< 9.3.0-8+22), gobjc-mingw-w64-x86-64 (<< 9.3.0-8+22)\nDescription: GNU Compiler Collection for MinGW-w64, x86-64/Win32\nHomepage: https://www.gnu.org/software/gcc/\nBuilt-Using: gcc-12 (= 12.2.0-14+deb12u1)\nDescription-md5: 6a92bf4ba77035bbc3f428c93f7fd133\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-mingw-w64/gcc-mingw-w64-x86-64-win32-runtime_12.2.0-14+deb12u1+25.2+b1_amd64.deb\nSize: 12243932\nMD5sum: 1ee6ca46937d84d9aec0c061572f5a26\nSHA256: ca9f9450f4882d8afbc5331c8f59cbb2f4209a96c3107bec8efff6525de01fc7"
+}

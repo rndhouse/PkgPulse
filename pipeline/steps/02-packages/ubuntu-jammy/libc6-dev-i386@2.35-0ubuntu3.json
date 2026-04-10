@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-dev-i386@2.35-0ubuntu3",
+  "homepage": "https://www.gnu.org/software/libc/libc.html",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "sha256": "0f067c4eab1e2d774373df0da8c4f3000a8a3174757d67b1b432bab3a2d8b28b",
+  "raw_entry": "Package: libc6-dev-i386\nArchitecture: amd64\nVersion: 2.35-0ubuntu3\nPriority: optional\nSection: libdevel\nSource: glibc\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 7261\nProvides: lib32c-dev\nDepends: libc6-i386 (= 2.35-0ubuntu3), libc6-dev (= 2.35-0ubuntu3)\nRecommends: gcc-multilib\nFilename: pool/main/g/glibc/libc6-dev-i386_2.35-0ubuntu3_amd64.deb\nSize: 1444124\nMD5sum: 57c8edcb70bb17c96051f05dfabd4514\nSHA1: 60c1657a20ffa8ec0628b3fc7062c4080d5e6ab2\nSHA256: 0f067c4eab1e2d774373df0da8c4f3000a8a3174757d67b1b432bab3a2d8b28b\nSHA512: 298ca50b24e53dd4bf1db068ae66b987526e1c3632d60945661f0eb5d3e74499cd4361084e9f0853b231e210a2dd8246be35bbfb5547124b963444d35a57d7aa\nHomepage: https://www.gnu.org/software/libc/libc.html\nDescription: GNU C Library: 32-bit development libraries for AMD64\nOriginal-Vcs-Browser: https://salsa.debian.org/glibc-team/glibc\nOriginal-Vcs-Git: https://salsa.debian.org/glibc-team/glibc.git\nDescription-md5: 50cf6ae98f9a3cdef9c53b186287325f"
+}

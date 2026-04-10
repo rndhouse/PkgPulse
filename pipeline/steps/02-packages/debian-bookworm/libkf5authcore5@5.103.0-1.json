@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5authcore5@5.103.0-1",
+  "homepage": "https://invent.kde.org/frameworks/kauth",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "12e5df6face573ab4359765eedae16d426be5d8895a241379f850ec854dff1ac",
+  "raw_entry": "Package: libkf5authcore5\nSource: kauth\nVersion: 5.103.0-1\nInstalled-Size: 225\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: libkf5auth5 (<< 5.56~)\nDepends: libkf5auth-data (= 5.103.0-1), libc6 (>= 2.14), libkf5coreaddons5 (>= 5.103.0~), libpolkit-qt5-1-1 (>= 0.113.0), libqt5core5a (>= 5.15.2~), libqt5dbus5 (>= 5.15.2~), libqt5widgets5 (>= 5.15.2~), libstdc++6 (>= 5)\nBreaks: libkf5auth5 (<< 5.56~)\nDescription: Abstraction to system policy and authentication features\nMulti-Arch: same\nHomepage: https://invent.kde.org/frameworks/kauth\nDescription-md5: 124a670ad126e277ca1fe06066b173e3\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/kauth/libkf5authcore5_5.103.0-1_amd64.deb\nSize: 52416\nMD5sum: 0f74253a0c0e38afdb8caead2d73c903\nSHA256: 12e5df6face573ab4359765eedae16d426be5d8895a241379f850ec854dff1ac"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "insserv@1.24.0-1",
+  "homepage": "https://github.com/slicer69/insserv",
+  "maintainer": "Debian sysvinit maintainers <debian-init-diversity@chiark.greenend.org.uk>",
+  "original_maintainer": null,
+  "sha256": "3667c390460ff8f3f7ff4b8aef5ea36869b2fb3d836265421c51a33d2bfb6819",
+  "raw_entry": "Package: insserv\nVersion: 1.24.0-1\nInstalled-Size: 153\nMaintainer: Debian sysvinit maintainers <debian-init-diversity@chiark.greenend.org.uk>\nArchitecture: amd64\nDepends: libc6 (>= 2.33)\nSuggests: bootchart2\nBreaks: sysv-rc (<< 2.87dsf-3)\nDescription: boot sequence organizer using LSB init.d script dependency information\nHomepage: https://github.com/slicer69/insserv\nDescription-md5: 0be88d1805bf68a98b830e9ce52bf123\nTag: admin::boot, admin::configuring, implemented-in::c,\n interface::commandline, role::program, scope::utility, use::configuring\nSection: misc\nPriority: optional\nFilename: pool/main/i/insserv/insserv_1.24.0-1_amd64.deb\nSize: 70068\nMD5sum: ad1cf09c48e668e42ab798f9c79b813d\nSHA256: 3667c390460ff8f3f7ff4b8aef5ea36869b2fb3d836265421c51a33d2bfb6819"
+}

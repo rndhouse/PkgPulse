@@ -1,0 +1,64 @@
+{
+  "requested_owner": "getsentry",
+  "package_count": 14,
+  "canonical_repo_count": 9,
+  "sample_repo_slugs": [
+    "getsentry/milksnake",
+    "getsentry/raven-go",
+    "getsentry/raven-js",
+    "getsentry/raven-ruby",
+    "getsentry/responses",
+    "getsentry/sentry-go",
+    "getsentry/sentry-python",
+    "getsentry/sentry-ruby",
+    "getsentry/symbolic"
+  ],
+  "sample_package_ids": [
+    "golang-github-getsentry-raven-go-dev@0.2.0+ds2-1",
+    "golang-github-getsentry-sentry-go-dev@0.11.0-1",
+    "librust-symbolic-common-dev@9.2.1-1",
+    "librust-symbolic-demangle-dev@9.2.1-1",
+    "node-raven-js@3.22.1+dfsg-7",
+    "python-sentry-sdk-doc@1.9.10-2",
+    "python3-milksnake@0.1.5-3",
+    "python3-responses@0.18.0-1",
+    "python3-sentry-sdk@1.9.10-2",
+    "ruby-sentry-rails@5.3.0-2",
+    "ruby-sentry-raven@3.1.2+ds-3",
+    "ruby-sentry-ruby-core@5.3.0-2",
+    "ruby-sentry-ruby@5.3.0-1",
+    "ruby-sentry-sidekiq@5.3.0-2"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "Sentry",
+      "responsive_steward_kind": "corporation",
+      "suggested_responsive_steward_slug": "sentry",
+      "suggested_primary_github_owner": "getsentry",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [
+        "sentry.io"
+      ],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Company-owned upstream namespace with clear resourcing and reachability."
+    }
+  }
+}

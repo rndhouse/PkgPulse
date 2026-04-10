@@ -1,0 +1,8 @@
+{
+  "package_id": "ifupdown@0.8.41",
+  "homepage": null,
+  "maintainer": "Josué Ortega <josue@debian.org>",
+  "original_maintainer": null,
+  "sha256": "304383c78f31e3fe419d30f3ddc710c120c412d654bafe2754258da6a7f7c059",
+  "raw_entry": "Package: ifupdown\nVersion: 0.8.41\nInstalled-Size: 199\nMaintainer: Josué Ortega <josue@debian.org>\nArchitecture: amd64\nReplaces: systemd (<< 228-3~)\nDepends: libc6 (>= 2.34), adduser, iproute2\nRecommends: isc-dhcp-client | dhcp-client\nSuggests: ppp, rdnssd\nBreaks: systemd (<< 228-3~)\nDescription: high level tools to configure network interfaces\nMulti-Arch: foreign\nDescription-md5: 442edbd184a6e1febc9b203604eb38f4\nTag: devel::lang:perl, devel::library, implemented-in::c,\n implemented-in::perl, interface::commandline, network::configuration,\n protocol::ipv6, role::devel-lib, role::program, scope::utility,\n use::configuring\nSection: admin\nPriority: important\nFilename: pool/main/i/ifupdown/ifupdown_0.8.41_amd64.deb\nSize: 62104\nMD5sum: 12adb9118927a491de65a120ff82b97e\nSHA256: 304383c78f31e3fe419d30f3ddc710c120c412d654bafe2754258da6a7f7c059"
+}

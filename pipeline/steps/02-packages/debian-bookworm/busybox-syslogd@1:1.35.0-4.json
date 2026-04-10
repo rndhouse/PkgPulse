@@ -1,0 +1,8 @@
+{
+  "package_id": "busybox-syslogd@1:1.35.0-4",
+  "homepage": "http://www.busybox.net",
+  "maintainer": "Debian Install System Team <debian-boot@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "406afe1be6a826c6960eefc9209521d5fbfe1d2939e0006bd902f1af14ae55be",
+  "raw_entry": "Package: busybox-syslogd\nSource: busybox\nVersion: 1:1.35.0-4\nInstalled-Size: 44\nMaintainer: Debian Install System Team <debian-boot@lists.debian.org>\nArchitecture: all\nProvides: linux-kernel-log-daemon, system-log-daemon\nDepends: busybox (>> 1:1.35.0) | busybox-static (>> 1:1.35.0), lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nConflicts: linux-kernel-log-daemon, system-log-daemon\nDescription: Provides syslogd and klogd using busybox\nHomepage: http://www.busybox.net\nDescription-md5: 6d204aacbcadc9711030ab99f904ca3b\nTag: admin::logging, implemented-in::c, interface::daemon, role::program\nSection: utils\nPriority: optional\nFilename: pool/main/b/busybox/busybox-syslogd_1.35.0-4_all.deb\nSize: 7928\nMD5sum: 45d76e556ed4837b5bd1c35a2c8419be\nSHA256: 406afe1be6a826c6960eefc9209521d5fbfe1d2939e0006bd902f1af14ae55be"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "avahi-autoipd@0.8-10+deb12u1",
+  "homepage": "https://avahi.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a6271bf23d12a76525be2dc9f8d55371a394859ceede6019ff3b8384aee3d4d9",
+  "raw_entry": "Package: avahi-autoipd\nSource: avahi\nVersion: 0.8-10+deb12u1\nInstalled-Size: 100\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libdaemon0 (>= 0.14), adduser\nRecommends: isc-dhcp-client, iproute2\nDescription: Avahi IPv4LL network address configuration daemon\nHomepage: https://avahi.org/\nDescription-md5: acd046468650e18ecf72b9fbe41992f1\nTag: implemented-in::c, interface::daemon, network::configuration,\n protocol::ip, role::program\nSection: net\nPriority: optional\nFilename: pool/main/a/avahi/avahi-autoipd_0.8-10+deb12u1_amd64.deb\nSize: 41852\nMD5sum: 578ef8141867f7ac212ad987eab40635\nSHA256: a6271bf23d12a76525be2dc9f8d55371a394859ceede6019ff3b8384aee3d4d9"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libquantlib0v5@1.29-1",
+  "homepage": "https://www.quantlib.org",
+  "maintainer": "Dirk Eddelbuettel <edd@debian.org>",
+  "original_maintainer": null,
+  "sha256": "836267efc4aa110d24de9d513e58138792ee09aab4135a9743acac9f33e18ebf",
+  "raw_entry": "Package: libquantlib0v5\nSource: quantlib\nVersion: 1.29-1\nInstalled-Size: 33220\nMaintainer: Dirk Eddelbuettel <edd@debian.org>\nArchitecture: amd64\nReplaces: libquantlib-1.0.0, libquantlib-1.1, libquantlib-1.2, libquantlib0\nProvides: libquantlib-1.0.0, libquantlib-1.1, libquantlib-1.2\nDepends: libc6 (>= 2.32), libgcc-s1 (>= 4.0), libgomp1 (>= 4.9), libstdc++6 (>= 11)\nConflicts: libquantlib0\nBreaks: libquantlib-1.0.0, libquantlib-1.1\nDescription: Quantitative Finance Library -- library package\nHomepage: https://www.quantlib.org\nDescription-md5: 09d28e349b363281814e483fe7b60419\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/q/quantlib/libquantlib0v5_1.29-1_amd64.deb\nSize: 7971524\nMD5sum: ba209192393015fc96876d29b725fd93\nSHA256: 836267efc4aa110d24de9d513e58138792ee09aab4135a9743acac9f33e18ebf"
+}

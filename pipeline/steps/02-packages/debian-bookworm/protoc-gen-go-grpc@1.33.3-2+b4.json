@@ -1,0 +1,8 @@
+{
+  "package_id": "protoc-gen-go-grpc@1.33.3-2+b4",
+  "homepage": "https://godoc.org/google.golang.org/grpc",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "eb3786972d82e59dcb1e497515b7642a72322d466e13d769ccce942cf5ea1668",
+  "raw_entry": "Package: protoc-gen-go-grpc\nSource: golang-google-grpc (1.33.3-2)\nVersion: 1.33.3-2+b4\nInstalled-Size: 5725\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: amd64\nDepends: libprotobuf-dev, protobuf-compiler\nDescription: gRPC plugin for protobuf compiler\nHomepage: https://godoc.org/google.golang.org/grpc\nBuilt-Using: golang-1.19 (= 1.19.8-2), golang-github-golang-protobuf-1-3 (= 1.3.5-4), golang-github-google-go-cmp (= 0.5.9-1), golang-glog (= 0.0~git20160126.23def4e-5), golang-golang-x-net (= 1:0.7.0+dfsg-1), golang-golang-x-oauth2 (= 0.3.0-1), golang-golang-x-sys (= 0.3.0-1), golang-golang-x-text (= 0.7.0-1), golang-google-cloud (= 0.56.0-3), golang-google-genproto (= 0.0~git20200413.b5235f6-3), golang-google-protobuf (= 1.28.1-3)\nDescription-md5: b7151d70e59938cd4fc374cd61f87dec\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-google-grpc/protoc-gen-go-grpc_1.33.3-2+b4_amd64.deb\nSize: 1828484\nMD5sum: ac89d5c865b9a23bc46696c560a0149d\nSHA256: eb3786972d82e59dcb1e497515b7642a72322d466e13d769ccce942cf5ea1668"
+}

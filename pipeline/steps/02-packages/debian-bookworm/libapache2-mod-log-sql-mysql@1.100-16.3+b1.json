@@ -1,0 +1,8 @@
+{
+  "package_id": "libapache2-mod-log-sql-mysql@1.100-16.3+b1",
+  "homepage": "http://www.outoforder.cc/projects/apache/mod_log_sql/",
+  "maintainer": "Thomas Goirand <zigo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "423e342dbe4a1be461b3691dbe6e474c828c31888fd285b1617782ffa6aed3de",
+  "raw_entry": "Package: libapache2-mod-log-sql-mysql\nSource: libapache-mod-log-sql (1.100-16.3)\nVersion: 1.100-16.3+b1\nInstalled-Size: 51\nMaintainer: Thomas Goirand <zigo@debian.org>\nArchitecture: amd64\nDepends: libapache2-mod-log-sql (= 1.100-16.3+b1), apache2-api-20120211, apache2-bin (>= 2.4.16), libc6 (>= 2.2.5), libmariadb3 (>= 3.0.0), zlib1g (>= 1:1.1.4)\nRecommends: libapache2-mod-log-sql-ssl\nDescription: Use SQL to store/write your Apache queries logs - MySQL interface\nHomepage: http://www.outoforder.cc/projects/apache/mod_log_sql/\nDescription-md5: 7023c14befb1c1634f74dfb823363970\nTag: admin::logging, role::shared-lib, suite::apache, works-with::logfile\nSection: httpd\nPriority: optional\nFilename: pool/main/liba/libapache-mod-log-sql/libapache2-mod-log-sql-mysql_1.100-16.3+b1_amd64.deb\nSize: 18940\nMD5sum: 9811b77efeebe4af4d181c04e367757b\nSHA256: 423e342dbe4a1be461b3691dbe6e474c828c31888fd285b1617782ffa6aed3de"
+}

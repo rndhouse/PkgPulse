@@ -1,0 +1,8 @@
+{
+  "package_id": "libsmbclient@2:4.17.12+dfsg-0+deb12u3",
+  "homepage": "https://www.samba.org",
+  "maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a59da97015d5d869bf23c37d1b05da5ea5d9de456f26a1405dc831c969f0250f",
+  "raw_entry": "Package: libsmbclient\nSource: samba\nVersion: 2:4.17.12+dfsg-0+deb12u3\nInstalled-Size: 236\nMaintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: samba-libs (= 2:4.17.12+dfsg-0+deb12u3), libbsd0 (>= 0.0), libc6 (>= 2.25), libtalloc2 (>= 2.3.4~), libtevent0 (>= 0.13.0~)\nDescription: shared library for communication with SMB/CIFS servers\nMulti-Arch: same\nHomepage: https://www.samba.org\nDescription-md5: 483547748179a567c24665e99ab5439e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/samba/libsmbclient_4.17.12+dfsg-0+deb12u3_amd64.deb\nSize: 83256\nMD5sum: 5c69c783a055eb52595c2aa5f3daf583\nSHA256: a59da97015d5d869bf23c37d1b05da5ea5d9de456f26a1405dc831c969f0250f"
+}

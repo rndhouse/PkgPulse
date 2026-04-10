@@ -1,0 +1,8 @@
+{
+  "package_id": "libkchart2@2.8.0-1",
+  "homepage": "https://cgit.kde.org/kdiagram.git",
+  "maintainer": "Debian KDE Extras Team <pkg-kde-extras@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "40f6fa50849c12263783917271b3c3d81ce9726e1968b97b56144d7101e3d06f",
+  "raw_entry": "Package: libkchart2\nSource: kdiagram\nVersion: 2.8.0-1\nInstalled-Size: 1516\nMaintainer: Debian KDE Extras Team <pkg-kde-extras@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.29), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5svg5 (>= 5.6.0~beta), libqt5widgets5 (>= 5.12.0~), libstdc++6 (>= 4.1.1)\nRecommends: libkchart2-l10n (= 2.8.0-1)\nDescription: library for creating business charts (shared library)\nMulti-Arch: same\nHomepage: https://cgit.kde.org/kdiagram.git\nDescription-md5: 0328e560cc613f354b78a9c65673fe06\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/kdiagram/libkchart2_2.8.0-1_amd64.deb\nSize: 377268\nMD5sum: db8e4d99a1670e442e26f72c66990580\nSHA256: 40f6fa50849c12263783917271b3c3d81ce9726e1968b97b56144d7101e3d06f"
+}

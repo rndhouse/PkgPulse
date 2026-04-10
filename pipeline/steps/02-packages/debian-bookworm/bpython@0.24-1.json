@@ -1,0 +1,8 @@
+{
+  "package_id": "bpython@0.24-1",
+  "homepage": "https://bpython-interpreter.org/",
+  "maintainer": "Sebastian Ramacher <sramacher@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d3ad5052c72334896ffada066e41802521443645ce88624a1805a525771c47fe",
+  "raw_entry": "Package: bpython\nVersion: 0.24-1\nInstalled-Size: 770\nMaintainer: Sebastian Ramacher <sramacher@debian.org>\nArchitecture: all\nDepends: less, python3-pkg-resources, python3-curtsies (>= 0.4), python3-cwcwidth, python3-greenlet, python3-pygments, python3-requests, python3-typing-extensions | python3 (>> 3.8), python3-xdg, python3:any\nRecommends: python3-jedi, python3-pyperclip, python3-watchdog\nDescription: fancy interface to the Python 3 interpreter\nHomepage: https://bpython-interpreter.org/\nDescription-md5: 7e8c133162b1fbc846fe4db2c704296d\nTag: devel::ide, devel::interpreter, devel::lang:python,\n implemented-in::python, role::program, uitoolkit::ncurses\nSection: python\nPriority: optional\nFilename: pool/main/b/bpython/bpython_0.24-1_all.deb\nSize: 157616\nMD5sum: 0f5c63fd99c1be5a0432408abfa8ca26\nSHA256: d3ad5052c72334896ffada066e41802521443645ce88624a1805a525771c47fe"
+}

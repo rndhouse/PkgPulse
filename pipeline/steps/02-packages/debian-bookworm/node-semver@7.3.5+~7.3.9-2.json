@@ -1,0 +1,8 @@
+{
+  "package_id": "node-semver@7.3.5+~7.3.9-2",
+  "homepage": "https://github.com/isaacs/node-semver",
+  "maintainer": "Debian Javascript Maintainers <pkg-javascript-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1eeb2fa876308f117432ed87186f68fb5aac254c68eeec9bd9e4e942d40d1566",
+  "raw_entry": "Package: node-semver\nVersion: 7.3.5+~7.3.9-2\nInstalled-Size: 189\nMaintainer: Debian Javascript Maintainers <pkg-javascript-devel@lists.alioth.debian.org>\nArchitecture: all\nProvides: node-types-semver (= 7.3.9)\nDepends: node-lru-cache, nodejs:any\nBreaks: node-gyp (<< 6.0.1-1), node-typescript-types (<< 20201117~)\nDescription: Semantic Versioning for Node.js\nMulti-Arch: foreign\nHomepage: https://github.com/isaacs/node-semver\nDescription-md5: f64d925b561527bc36681dce868400b9\nSection: javascript\nPriority: optional\nFilename: pool/main/n/node-semver/node-semver_7.3.5+~7.3.9-2_all.deb\nSize: 42136\nMD5sum: b7d7539dfdf2917cb5dd065a81f3dbd0\nSHA256: 1eeb2fa876308f117432ed87186f68fb5aac254c68eeec9bd9e4e942d40d1566"
+}

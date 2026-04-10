@@ -1,0 +1,8 @@
+{
+  "package_id": "libpostgis-java@1:2021.1.0-1",
+  "homepage": "https://github.com/postgis/postgis-java",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "49c40a9f4e14ed420c23695bca6be303341a01ede4534488b8805cc0a228629e",
+  "raw_entry": "Package: libpostgis-java\nSource: postgis-java\nVersion: 1:2021.1.0-1\nInstalled-Size: 114\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libpostgis-jdbc, libpostgisjava, postgresql-postgis-java\nDepends: libpostgresql-jdbc-java (>= 42.4.1), libslf4j-java (>= 1.7.32)\nSuggests: postgresql-postgis\nBreaks: libpostgis-jdbc, libpostgisjava, postgresql-postgis-java\nDescription: Geographic objects support for PostgreSQL -- JDBC support\nHomepage: https://github.com/postgis/postgis-java\nDescription-md5: 9a0091420d5a2bf380ec2f5dff0a1246\nTag: devel::lang:java, devel::library, implemented-in::java, role::devel-lib,\n role::plugin, works-with::db\nSection: java\nPriority: optional\nFilename: pool/main/p/postgis-java/libpostgis-java_2021.1.0-1_all.deb\nSize: 60596\nMD5sum: 2673be2310b5396a258aafa904e56750\nSHA256: 49c40a9f4e14ed420c23695bca6be303341a01ede4534488b8805cc0a228629e"
+}

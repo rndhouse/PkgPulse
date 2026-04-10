@@ -1,0 +1,8 @@
+{
+  "package_id": "pipewire-audio@0.3.65-3+deb12u1",
+  "homepage": "https://pipewire.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "b860c60de35ab0692ed7e617dabd4b7250b37be12eb742206d6bbdddf8829639",
+  "raw_entry": "Package: pipewire-audio\nSource: pipewire\nVersion: 0.3.65-3+deb12u1\nInstalled-Size: 26\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>\nArchitecture: all\nReplaces: pulseaudio, pulseaudio-module-bluetooth\nDepends: libspa-0.2-bluetooth, pipewire-alsa, pipewire-pulse, wireplumber\nConflicts: pulseaudio, pulseaudio-module-bluetooth\nDescription: recommended set of PipeWire packages for a standard audio desktop use\nHomepage: https://pipewire.org/\nDescription-md5: 50fd9fb90668f2bb81eb672bd0b1bccc\nSection: sound\nPriority: optional\nFilename: pool/main/p/pipewire/pipewire-audio_0.3.65-3+deb12u1_all.deb\nSize: 15344\nMD5sum: 62deb943fc1f860f5ca14ac730c998a8\nSHA256: b860c60de35ab0692ed7e617dabd4b7250b37be12eb742206d6bbdddf8829639"
+}

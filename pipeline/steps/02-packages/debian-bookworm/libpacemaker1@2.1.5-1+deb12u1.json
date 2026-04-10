@@ -1,0 +1,8 @@
+{
+  "package_id": "libpacemaker1@2.1.5-1+deb12u1",
+  "homepage": "https://www.clusterlabs.org/",
+  "maintainer": "Debian HA Maintainers <debian-ha-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "049e10b8bc9132fb3eba10ce15bd9bd59422178d8b394bf44d2d60fdc5e49af7",
+  "raw_entry": "Package: libpacemaker1\nSource: pacemaker\nVersion: 2.1.5-1+deb12u1\nInstalled-Size: 587\nMaintainer: Debian HA Maintainers <debian-ha-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libcib27 (>= 2.1.4), libcrmcommon34 (>= 2.1.5), libglib2.0-0 (>= 2.28.0), liblrmd28 (>= 2.1.2), libpe-status28 (>= 2.1.5), libqb100 (>= 2.0.3), libstonithd26 (>= 2.1.4), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25)\nDescription: cluster resource manager utility library\nMulti-Arch: same\nHomepage: https://www.clusterlabs.org/\nDescription-md5: f4ab2bb5095d9a8564086b72da88318c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/pacemaker/libpacemaker1_2.1.5-1+deb12u1_amd64.deb\nSize: 259940\nMD5sum: 9a2d25ab636ea029678217d9a5ed2e5f\nSHA256: 049e10b8bc9132fb3eba10ce15bd9bd59422178d8b394bf44d2d60fdc5e49af7"
+}

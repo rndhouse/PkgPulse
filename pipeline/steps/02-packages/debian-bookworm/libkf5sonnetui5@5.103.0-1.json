@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5sonnetui5@5.103.0-1",
+  "homepage": "https://invent.kde.org/frameworks/sonnet",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e484e325463d715bc9e6964d1896addb5a463efa4dc48face21a9dfb11b20862",
+  "raw_entry": "Package: libkf5sonnetui5\nSource: sonnet\nVersion: 5.103.0-1\nInstalled-Size: 207\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libkf5sonnetcore5 (>= 5.69.0), libqt5core5a (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~), libqt5widgets5 (>= 5.15.2~), libstdc++6 (>= 5)\nRecommends: sonnet-plugins (= 5.103.0-1)\nBreaks: kdesignerplugin (<< 5.54), kio (<< 5.42), kross (<< 5.42), ktexteditor-katepart (<< 5.42), libkf5kdelibs4support5 (<< 5.42), libkf5kdelibs4support5-bin (<< 5.42), libkf5khtml-bin (<< 5.42), libkf5khtml5 (<< 5.54), libkf5krossui5 (<< 5.42), libkf5mediaplayer5 (<< 5.42), libkf5newstuff5 (<< 5.42), libkf5parts-plugins (<< 5.42), libkf5parts5 (<< 5.42), libkf5texteditor5 (<< 5.54), libkf5textwidgets5 (<< 5.54), libkf5webkit5 (<< 5.42), libkf5xmlgui5 (<< 5.42)\nDescription: spell checking library for Qt, ui lib\nMulti-Arch: same\nHomepage: https://invent.kde.org/frameworks/sonnet\nDescription-md5: a027a2a6abd990cd2d9901c5ab22a3cb\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/sonnet/libkf5sonnetui5_5.103.0-1_amd64.deb\nSize: 51756\nMD5sum: 549f696140ef458b1cf18b9ed15e3909\nSHA256: e484e325463d715bc9e6964d1896addb5a463efa4dc48face21a9dfb11b20862"
+}

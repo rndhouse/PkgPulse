@@ -1,0 +1,8 @@
+{
+  "package_id": "libusb-ocaml@1.3.1-4+b11",
+  "homepage": "https://github.com/letoh/ocaml-usb",
+  "maintainer": "Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f65b92d2a3b8f897ab2f82701bb993176b63c963c3bc7ce6b9a86f2119028795",
+  "raw_entry": "Package: libusb-ocaml\nSource: ocaml-usb (1.3.1-4)\nVersion: 1.3.1-4+b11\nInstalled-Size: 255\nMaintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>\nArchitecture: amd64\nReplaces: libusb-ocaml-dev (<< 1.0)\nProvides: libusb-ocaml-nxvh6\nDepends: liblwt-ocaml-py3u4, ocaml-base-4.13.1, libc6 (>= 2.14), libusb-1.0-0 (>= 2:1.0.22)\nBreaks: libusb-ocaml-dev (<< 1.0)\nDescription: OCaml bindings to libusb-1.0 (runtime)\nHomepage: https://github.com/letoh/ocaml-usb\nDescription-md5: 21b44918e271ba69391cf36d8bc77883\nTag: role::shared-lib\nSection: ocaml\nPriority: optional\nFilename: pool/main/o/ocaml-usb/libusb-ocaml_1.3.1-4+b11_amd64.deb\nSize: 63360\nMD5sum: dc1f86dcad3b649b7859838347b82616\nSHA256: f65b92d2a3b8f897ab2f82701bb993176b63c963c3bc7ce6b9a86f2119028795"
+}

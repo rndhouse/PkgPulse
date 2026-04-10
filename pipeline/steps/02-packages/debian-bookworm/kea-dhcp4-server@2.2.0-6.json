@@ -1,0 +1,8 @@
+{
+  "package_id": "kea-dhcp4-server@2.2.0-6",
+  "homepage": "http://kea.isc.org/",
+  "maintainer": "Kea <isc-kea@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2951a28672927e3bbb22299e9d1842aeb756866c6fcec5597f3789945c131a85",
+  "raw_entry": "Package: kea-dhcp4-server\nSource: isc-kea\nVersion: 2.2.0-6\nInstalled-Size: 1392\nMaintainer: Kea <isc-kea@packages.debian.org>\nArchitecture: amd64\nDepends: kea-common (= 2.2.0-6), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 12)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: kea-doc\nDescription: IPv4 DHCP server\nHomepage: http://kea.isc.org/\nDescription-md5: 303fd4026c5100314d5d9c733e74134b\nSection: net\nPriority: optional\nFilename: pool/main/i/isc-kea/kea-dhcp4-server_2.2.0-6_amd64.deb\nSize: 542096\nMD5sum: 6c40865dad377e5bf6deccc57430c386\nSHA256: 2951a28672927e3bbb22299e9d1842aeb756866c6fcec5597f3789945c131a85"
+}

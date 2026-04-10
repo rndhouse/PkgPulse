@@ -1,0 +1,8 @@
+{
+  "package_id": "freeciv-server@3.0.6-1",
+  "homepage": "https://www.freeciv.org/",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a2b194c58bd44c9c0b872bdf25a306b9ed1221658fe85cb801f91ceb3820d541",
+  "raw_entry": "Package: freeciv-server\nSource: freeciv\nVersion: 3.0.6-1\nInstalled-Size: 2942\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: freeciv-data (= 3.0.6-1), libbz2-1.0, libc6 (>= 2.34), libcurl3-gnutls (>= 7.56.1), libicu72 (>= 72.1~rc-1~), liblua5.3-0, liblzma5 (>= 5.1.1alpha+20120614), libreadline8 (>= 6.0), libsqlite3-0 (>= 3.5.9), zlib1g (>= 1:1.1.4)\nSuggests: freeciv\nDescription: Civilization turn based strategy game (server files)\nHomepage: https://www.freeciv.org/\nDescription-md5: 05034be0e9f586e565ca1fa01f7dd762\nTag: game::strategy, implemented-in::c, interface::daemon, network::server,\n role::program, use::gameplaying\nSection: games\nPriority: optional\nFilename: pool/main/f/freeciv/freeciv-server_3.0.6-1_amd64.deb\nSize: 1044276\nMD5sum: 8d5b179ed755f70eb40847aa180c691c\nSHA256: a2b194c58bd44c9c0b872bdf25a306b9ed1221658fe85cb801f91ceb3820d541"
+}

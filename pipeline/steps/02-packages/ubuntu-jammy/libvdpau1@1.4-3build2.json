@@ -1,0 +1,8 @@
+{
+  "package_id": "libvdpau1@1.4-3build2",
+  "homepage": "https://gitlab.freedesktop.org/vdpau/libvdpau",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>",
+  "sha256": "babb1a8e6eec4190d9125f1bf88d5e2e9a6cc0af1f98573cd726d95c982b70b9",
+  "raw_entry": "Package: libvdpau1\nArchitecture: amd64\nVersion: 1.4-3build2\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: libvdpau\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 107\nDepends: libc6 (>= 2.34), libx11-6 (>= 2:1.4.99.1), libxext6\nRecommends: vdpau-driver-all | vdpau-driver\nFilename: pool/main/libv/libvdpau/libvdpau1_1.4-3build2_amd64.deb\nSize: 27046\nMD5sum: 38c83b83b91e4607902ee7711094df74\nSHA1: aa26708c3004440ac4b9d9ac9f9d7f9478e6faf9\nSHA256: babb1a8e6eec4190d9125f1bf88d5e2e9a6cc0af1f98573cd726d95c982b70b9\nSHA512: 9be2e7ccfee07ee1dea820052c55eb302fb4516fb9f750c0ef788b59fe74be15f42093a562d731d3583ad09a42c52adb76ac4bce28103a461dade1710af2ea9c\nHomepage: https://gitlab.freedesktop.org/vdpau/libvdpau\nDescription: Video Decode and Presentation API for Unix (libraries)\nTask: kubuntu-desktop, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 4db054f80a1c742472d24fb11ef7f221"
+}

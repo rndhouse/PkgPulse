@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-pcapy@0.11.5-3+b2",
+  "homepage": "https://www.coresecurity.com/corelabs-research/open-source-tools/pcapy",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e6228cb6778b5f500ba2366dd71885036b36f13fc555d6e63a8cc896934fc623",
+  "raw_entry": "Package: python3-pcapy\nSource: pcapy (0.11.5-3)\nVersion: 0.11.5-3+b2\nInstalled-Size: 130\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: amd64\nReplaces: python-pcapy (<< 0.11.4)\nDepends: python3 (<< 3.12), python3 (>= 3.11~), libc6 (>= 2.4), libgcc-s1 (>= 3.0), libpcap0.8 (>= 1.0.0), libstdc++6 (>= 4.1.1)\nRecommends: python3-impacket\nBreaks: python-pcapy (<< 0.11.4)\nDescription: Python interface to the libpcap packet capture library (Python 3)\nHomepage: https://www.coresecurity.com/corelabs-research/open-source-tools/pcapy\nDescription-md5: ab4e5babd9708d9ef18c26e53144237a\nSection: python\nPriority: optional\nFilename: pool/main/p/pcapy/python3-pcapy_0.11.5-3+b2_amd64.deb\nSize: 24484\nMD5sum: 7cb109ef1523f1c1525e76a6bf28d5e4\nSHA256: e6228cb6778b5f500ba2366dd71885036b36f13fc555d6e63a8cc896934fc623"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "rss-bridge@2022-01-20+dfsg1-1",
+  "homepage": "https://github.com/RSS-Bridge/rss-bridge",
+  "maintainer": "Johannes Schauer Marin Rodrigues <josch@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d104de8ed6517fed07005b8251dc2101803c7b45f6ebde186e3a0d740e44849c",
+  "raw_entry": "Package: rss-bridge\nVersion: 2022-01-20+dfsg1-1\nInstalled-Size: 2131\nMaintainer: Johannes Schauer Marin Rodrigues <josch@debian.org>\nArchitecture: all\nDepends: php-common, php-mbstring, php-curl, php-xml, php-json, php-parsedown\nRecommends: apache2 | nginx | httpd, libapache2-mod-php | php-fpm | php-cgi\nSuggests: php-memcached, php-sqlite3\nDescription: web service generating ATOM feeds for websites that don't have them\nHomepage: https://github.com/RSS-Bridge/rss-bridge\nDescription-md5: 0c84b90a90ca3642497d5f8ca3dd5469\nSection: web\nPriority: extra\nFilename: pool/main/r/rss-bridge/rss-bridge_2022-01-20+dfsg1-1_all.deb\nSize: 443472\nMD5sum: 4bb4e412ed70cb232e467b147f20ce04\nSHA256: d104de8ed6517fed07005b8251dc2101803c7b45f6ebde186e3a0d740e44849c"
+}

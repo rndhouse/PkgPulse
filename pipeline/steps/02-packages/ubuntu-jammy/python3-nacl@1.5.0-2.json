@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-nacl@1.5.0-2",
+  "homepage": "https://github.com/pyca/pynacl/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "sha256": "39e3b67ed370c8d22b9bfbc49e9938c749d9a0dfeb2e13694e162c712a308fb5",
+  "raw_entry": "Package: python3-nacl\nArchitecture: amd64\nVersion: 1.5.0-2\nPriority: optional\nSection: python\nSource: python-nacl\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Python Team <team+python@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 415\nDepends: python3 (>= 3~), python3-cffi-backend-api-min (<= 9729), python3-cffi-backend-api-max (>= 9729), python3:any, libc6 (>= 2.4), libsodium23 (>= 1.0.18)\nSuggests: python-nacl-doc\nFilename: pool/main/p/python-nacl/python3-nacl_1.5.0-2_amd64.deb\nSize: 63056\nMD5sum: 37e5282b1efff1da9ca45b6b51d52d8b\nSHA1: 8eed43415cb0a4ec4d030c2cb68f230611219261\nSHA256: 39e3b67ed370c8d22b9bfbc49e9938c749d9a0dfeb2e13694e162c712a308fb5\nSHA512: 51f2416ff06628b4d0f126e7ce0ca4b311cf7da38dc7551de4b555084ca4a533d7fc36f721076a55ada162e502af6cfdf6d0a716ca4587d71124c14458cca917\nHomepage: https://github.com/pyca/pynacl/\nDescription: Python bindings to libsodium (Python 3)\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntukylin-desktop, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 902c57e7d699d2895f897100335462fe"
+}

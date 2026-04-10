@@ -1,0 +1,8 @@
+{
+  "package_id": "fbreader@0.12.10dfsg2-6",
+  "homepage": "http://www.fbreader.org/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7d9ffb3c73319f771cfec579f927cb5738ee7a15b491012894ce9236f7a317e9",
+  "raw_entry": "Package: fbreader\nVersion: 0.12.10dfsg2-6\nInstalled-Size: 2631\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: fbreader-gtk, fbreader-qt, fbreader-qt4\nDepends: libc6 (>= 2.14), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 11), libzlcore0.13, libzltext0.13, libzlui-gtk (>= 0.12.10dfsg2-6)\nRecommends: sensible-utils\nBreaks: libzlui-gtk (<< 0.12), libzlui-maemo (<< 0.12), libzlui-qt (<< 0.12), libzlui-qt4 (<< 0.12)\nDescription: e-book reader\nHomepage: http://www.fbreader.org/\nDescription-md5: d5d9fd4160efb84c515b7fdc83408d1c\nTag: implemented-in::c++, interface::graphical, interface::x11,\n role::program, scope::application, uitoolkit::gtk, uitoolkit::qt,\n use::viewing, works-with-format::chm, works-with-format::epub,\n works-with-format::html, works-with-format::plaintext,\n works-with::text, x11::application\nSection: text\nPriority: optional\nFilename: pool/main/f/fbreader/fbreader_0.12.10dfsg2-6_amd64.deb\nSize: 673852\nMD5sum: 4c399d32f5361d343f93f1ba944d872a\nSHA256: 7d9ffb3c73319f771cfec579f927cb5738ee7a15b491012894ce9236f7a317e9"
+}

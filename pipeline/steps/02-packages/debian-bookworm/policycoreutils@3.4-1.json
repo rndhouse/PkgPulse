@@ -1,0 +1,8 @@
+{
+  "package_id": "policycoreutils@3.4-1",
+  "homepage": "https://selinuxproject.org",
+  "maintainer": "Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2194e7dff8dee65fa1f568f7f862fb2dcbe8adfc79ba8759c999386ccb6bcc9d",
+  "raw_entry": "Package: policycoreutils\nVersion: 3.4-1\nInstalled-Size: 973\nMaintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: lsb-base (>= 3.0-6), selinux-utils, libaudit1 (>= 1:2.2.1), libc6 (>= 2.33), libselinux1 (>= 3.4), libsemanage2 (>= 3.4), libsepol2 (>= 3.4)\nDescription: SELinux core policy utilities\nHomepage: https://selinuxproject.org\nDescription-md5: 31208c85fff1e3518bcca4a5d2dfbdb2\nTag: admin::kernel, devel::lang:c, devel::library, implemented-in::c,\n interface::commandline, role::devel-lib, role::program, scope::utility,\n works-with::software:running\nSection: utils\nPriority: optional\nFilename: pool/main/p/policycoreutils/policycoreutils_3.4-1_amd64.deb\nSize: 161028\nMD5sum: 41454696ed31a8f37d979462c50ed360\nSHA256: 2194e7dff8dee65fa1f568f7f862fb2dcbe8adfc79ba8759c999386ccb6bcc9d"
+}

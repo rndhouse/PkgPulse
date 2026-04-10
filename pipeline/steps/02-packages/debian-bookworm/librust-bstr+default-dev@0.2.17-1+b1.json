@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-bstr+default-dev@0.2.17-1+b1",
+  "homepage": "https://github.com/BurntSushi/bstr",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "d1d50398adb74d772566f757e5b835342a3ab4113c36e98c177578df254208b6",
+  "raw_entry": "Package: librust-bstr+default-dev\nSource: rust-bstr (0.2.17-1)\nVersion: 0.2.17-1+b1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-bstr-0+default-dev (= 0.2.17-1+b1), librust-bstr-0.2+default-dev (= 0.2.17-1+b1), librust-bstr-0.2.17+default-dev (= 0.2.17-1+b1)\nDepends: librust-bstr-dev (= 0.2.17-1+b1), librust-bstr+std-dev (= 0.2.17-1+b1), librust-bstr+unicode-dev (= 0.2.17-1+b1)\nDescription: String type that is not required to be valid UTF-8 - feature \"default\"\nMulti-Arch: same\nHomepage: https://github.com/BurntSushi/bstr\nDescription-md5: d5bcfdd0d71b8cb6a53aa4839983d270\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-bstr/librust-bstr+default-dev_0.2.17-1+b1_amd64.deb\nSize: 1240\nMD5sum: e49e08aefdbf99be859ad9393bec1e24\nSHA256: d1d50398adb74d772566f757e5b835342a3ab4113c36e98c177578df254208b6"
+}

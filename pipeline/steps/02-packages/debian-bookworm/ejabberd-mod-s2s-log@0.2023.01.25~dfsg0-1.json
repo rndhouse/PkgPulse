@@ -1,0 +1,8 @@
+{
+  "package_id": "ejabberd-mod-s2s-log@0.2023.01.25~dfsg0-1",
+  "homepage": "https://github.com/processone/ejabberd-contrib",
+  "maintainer": "Ejabberd Packaging Team <ejabberd@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f605b921cb4c49a23caf2ba02dbec3d538556a91768b2399bb9c4779d517f242",
+  "raw_entry": "Package: ejabberd-mod-s2s-log\nSource: ejabberd-contrib\nVersion: 0.2023.01.25~dfsg0-1\nInstalled-Size: 25\nMaintainer: Ejabberd Packaging Team <ejabberd@packages.debian.org>\nArchitecture: amd64\nDepends: erlang-base (>= 1:25.2.2+dfsg), erlang-abi (= 17.0), ejabberd (= 23.01-1)\nDescription: ejabberd module to log XMPP s2s connections\nMulti-Arch: allowed\nHomepage: https://github.com/processone/ejabberd-contrib\nDescription-md5: 40f6624d7ca491cc049aef3a900ff739\nSection: net\nPriority: optional\nFilename: pool/main/e/ejabberd-contrib/ejabberd-mod-s2s-log_0.2023.01.25~dfsg0-1_amd64.deb\nSize: 6988\nMD5sum: 4aaf037f782ad5ff1bfa51930bcc7dfc\nSHA256: f605b921cb4c49a23caf2ba02dbec3d538556a91768b2399bb9c4779d517f242"
+}

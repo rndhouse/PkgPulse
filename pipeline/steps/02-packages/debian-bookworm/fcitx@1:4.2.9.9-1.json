@@ -1,0 +1,8 @@
+{
+  "package_id": "fcitx@1:4.2.9.9-1",
+  "homepage": "https://github.com/fcitx/fcitx",
+  "maintainer": "Debian Input Method Team <debian-input-method@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5be872bb59e777a2a0a41c529759acde3c34a015bf2ac26e680dfd0e54903cd8",
+  "raw_entry": "Package: fcitx\nVersion: 1:4.2.9.9-1\nInstalled-Size: 52\nMaintainer: Debian Input Method Team <debian-input-method@lists.debian.org>\nArchitecture: all\nDepends: fcitx-bin, fcitx-data, fcitx-modules\nRecommends: fcitx-config-gtk | kde-config-fcitx, fcitx-frontend-all | fcitx-frontend-fbterm, fcitx-ui-classic | fcitx-ui-light, im-config (>= 0.5)\nSuggests: fcitx-m17n, fcitx-tools\nConflicts: fcitx5\nDescription: Flexible Input Method Framework\nHomepage: https://github.com/fcitx/fcitx\nDescription-md5: eb148ca7ce16b2d84d02264d801fd140\nTag: accessibility::input, culture::chinese, implemented-in::c,\n interface::graphical, interface::x11, role::metapackage, role::program,\n uitoolkit::xlib, use::typesetting, x11::application\nSection: utils\nPriority: optional\nFilename: pool/main/f/fcitx/fcitx_4.2.9.9-1_all.deb\nSize: 29120\nMD5sum: b40b2a7ca413a61784715a4e89de81ed\nSHA256: 5be872bb59e777a2a0a41c529759acde3c34a015bf2ac26e680dfd0e54903cd8"
+}

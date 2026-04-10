@@ -1,0 +1,60 @@
+{
+  "requested_owner": "gridcf",
+  "package_count": 147,
+  "canonical_repo_count": 1,
+  "sample_repo_slugs": [
+    "gridcf/gct"
+  ],
+  "sample_package_ids": [
+    "globus-common-progs@18.13-2",
+    "globus-gass-cache-program@7.0-4",
+    "globus-gass-copy-progs@10.12-2",
+    "globus-gass-server-ez-progs@6.2-2",
+    "globus-gatekeeper@11.4-2+b2",
+    "globus-gfork-progs@5.0-4",
+    "globus-gram-audit@5.1-2",
+    "globus-gram-client-tools@12.2-2",
+    "globus-gram-job-manager-condor@3.0-3",
+    "globus-gram-job-manager-fork-setup-poll@3.3-2",
+    "globus-gram-job-manager-fork-setup-seg@3.3-2",
+    "globus-gram-job-manager-fork@3.3-2",
+    "globus-gram-job-manager-lsf-setup-poll@3.0-4",
+    "globus-gram-job-manager-lsf-setup-seg@3.0-4",
+    "globus-gram-job-manager-lsf@3.0-4",
+    "globus-gram-job-manager-pbs-setup-poll@3.1-3",
+    "globus-gram-job-manager-pbs-setup-seg@3.1-3",
+    "globus-gram-job-manager-pbs@3.1-3",
+    "globus-gram-job-manager-scripts-doc@7.3-1",
+    "globus-gram-job-manager-scripts@7.3-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stderr.txt",
+  "batch_elapsed_ms": 283289,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "Grid Community Forum",
+      "responsive_steward_kind": "consortium",
+      "suggested_responsive_steward_slug": "grid-community-forum",
+      "suggested_primary_github_owner": "gridcf",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Named community consortium with a clear upstream identity and governance-oriented project home."
+    }
+  }
+}

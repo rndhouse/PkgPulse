@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-bus-pci22@21.11-1build1",
+  "homepage": "https://www.dpdk.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "sha256": "fc9f142002467fe4d98a2f4d19dade0c24068450fe59728925d4ac8f87a1d699",
+  "raw_entry": "Package: librte-bus-pci22\nArchitecture: amd64\nVersion: 21.11-1build1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: dpdk\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 107\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.33), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal22 (>= 21.11), librte-kvargs22 (>= 21.11), librte-pci22 (>= 21.11), librte-telemetry22 (>= 21.08)\nFilename: pool/main/d/dpdk/librte-bus-pci22_21.11-1build1_amd64.deb\nSize: 23782\nMD5sum: b2a26e2a6b593e10271924327418c372\nSHA1: b5a42c88d16ea28a4c2b8f2c529e414fd2f1338a\nSHA256: fc9f142002467fe4d98a2f4d19dade0c24068450fe59728925d4ac8f87a1d699\nSHA512: e5511628a4d429000433530330e94f23fa1cb67fe8d845829674db0ba74ad999607f0587f983cf7f82262260727908bc11ea1d87b8cf65ead547d1c756fea610\nHomepage: https://www.dpdk.org\nDescription: Data Plane Development Kit (librte-bus-pci runtime library)\nDescription-md5: 6931b7a81b237ea02356e45945cb370b"
+}

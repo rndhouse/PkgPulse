@@ -1,0 +1,8 @@
+{
+  "package_id": "heroes@0.21-18",
+  "homepage": "http://heroes.sourceforge.net",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f020981d69feed7b7345d9f0da04fa38d4ecc884eac86de3b0c14721f34c9c98",
+  "raw_entry": "Package: heroes\nVersion: 0.21-18\nInstalled-Size: 637\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: heroes-common, heroes-sdl\nProvides: heroes-common, heroes-sdl\nDepends: heroes-data, libc6 (>= 2.15), libsdl-mixer1.2, libsdl1.2debian (>= 1.2.11)\nRecommends: heroes-sound-effects, heroes-sound-tracks\nBreaks: heroes-common (<< 0.21-11~), heroes-sdl (<< 0.21-11~)\nDescription: Collect powerups and avoid your opponents' trails\nHomepage: http://heroes.sourceforge.net\nDescription-md5: 6acee3293d99f22cc69084aab068c7b2\nTag: game::arcade, interface::graphical, interface::x11, role::program,\n uitoolkit::sdl, use::gameplaying, x11::application\nSection: games\nPriority: optional\nFilename: pool/main/h/heroes/heroes_0.21-18_amd64.deb\nSize: 233980\nMD5sum: ef25d3e80c40b71e746f7ac9371c97a6\nSHA256: f020981d69feed7b7345d9f0da04fa38d4ecc884eac86de3b0c14721f34c9c98"
+}

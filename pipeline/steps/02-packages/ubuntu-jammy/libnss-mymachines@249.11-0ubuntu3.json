@@ -1,0 +1,8 @@
+{
+  "package_id": "libnss-mymachines@249.11-0ubuntu3",
+  "homepage": "https://www.freedesktop.org/wiki/Software/systemd",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "sha256": "7f87e509362b0135ae45bcaaf4c9281ed1fabfa2c8160757c81ccbd996ad277d",
+  "raw_entry": "Package: libnss-mymachines\nArchitecture: amd64\nVersion: 249.11-0ubuntu3\nMulti-Arch: same\nPriority: extra\nSection: admin\nSource: systemd\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 509\nDepends: libc6 (>= 2.34), libcap2 (>= 1:2.24-9~), systemd-container (= 249.11-0ubuntu3)\nFilename: pool/main/s/systemd/libnss-mymachines_249.11-0ubuntu3_amd64.deb\nSize: 146434\nMD5sum: 1db1518ee1d16581071742127036ab29\nSHA1: 5511c55d77e7e09fe18a738f2e980fbeece1c7f5\nSHA256: 7f87e509362b0135ae45bcaaf4c9281ed1fabfa2c8160757c81ccbd996ad277d\nSHA512: 150dab1725b7fb8556d65bb4c76073fec07a8dc56af4d1bc113cb1fda4457dc2b332450511b1afc4e8babdbca65fe3edf94364a06abe548ce65c303703bc317b\nHomepage: https://www.freedesktop.org/wiki/Software/systemd\nDescription: nss module to resolve hostnames for local container instances\nDescription-md5: 588342105e1fdd6ff74c093651cb80cc"
+}

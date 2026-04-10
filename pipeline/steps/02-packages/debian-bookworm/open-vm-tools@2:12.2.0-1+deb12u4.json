@@ -1,0 +1,8 @@
+{
+  "package_id": "open-vm-tools@2:12.2.0-1+deb12u4",
+  "homepage": "https://github.com/vmware/open-vm-tools",
+  "maintainer": "Bernd Zeimetz <bzed@debian.org>",
+  "original_maintainer": null,
+  "sha256": "cb36338da067798cc8653940cb87851aa93303d03e3a1e98cb3c92cd8230c33c",
+  "raw_entry": "Package: open-vm-tools\nVersion: 2:12.2.0-1+deb12u4\nInstalled-Size: 3221\nMaintainer: Bernd Zeimetz <bzed@debian.org>\nArchitecture: amd64\nReplaces: open-vm-tools-sdmp (<< 2:12.1.0-2~)\nDepends: libc6 (>= 2.34), libdrm2 (>= 2.4.3), libfuse3-3 (>= 3.2.3), libgcc-s1 (>= 3.3), libglib2.0-0 (>= 2.31.8), libmspack0 (>= 0.4), libssl3 (>= 3.0.0), libtirpc3 (>= 1.0.2), libudev1 (>= 183), libxml2 (>= 2.7.4), libxmlsec1 (>= 1.2.31), libxmlsec1-openssl (>= 1.2.31), pciutils, iproute2, lsb-release\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: ethtool, zerofree, fuse3\nSuggests: open-vm-tools-desktop, cloud-init, open-vm-tools-containerinfo, open-vm-tools-salt-minion\nBreaks: open-vm-tools-sdmp (<< 2:12.1.0-2~)\nDescription: Open VMware Tools for virtual machines hosted on VMware (CLI)\nHomepage: https://github.com/vmware/open-vm-tools\nDescription-md5: a6ea22fad449711c4296720ce1ebe6b4\nTag: admin::virtualization, implemented-in::python, interface::graphical,\n interface::x11, role::program, suite::openstack, system::cloud,\n system::virtual, uitoolkit::gtk, x11::application\nSection: admin\nPriority: optional\nFilename: pool/main/o/open-vm-tools/open-vm-tools_12.2.0-1+deb12u4_amd64.deb\nSize: 687192\nMD5sum: 113584ace101867d21c46e8c695813e2\nSHA256: cb36338da067798cc8653940cb87851aa93303d03e3a1e98cb3c92cd8230c33c"
+}

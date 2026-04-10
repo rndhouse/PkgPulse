@@ -1,0 +1,8 @@
+{
+  "package_id": "libguestfs-rescue@1:1.48.6-2",
+  "homepage": "http://libguestfs.org",
+  "maintainer": "Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d8b8045a2079761c8a5319b3fddd6b29bf58dd3691ae7b43f156fe0526401fd4",
+  "raw_entry": "Package: libguestfs-rescue\nSource: libguestfs\nVersion: 1:1.48.6-2\nInstalled-Size: 15\nMaintainer: Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libguestfs0 (= 1:1.48.6-2), iputils-arping, iputils-ping, iputils-tracepath, lsof, strace, vim-tiny\nDescription: guest disk image management system - virt-rescue enhancements\nMulti-Arch: same\nHomepage: http://libguestfs.org\nDescription-md5: 0564f26c826835a8e12a9c593d42c856\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libg/libguestfs/libguestfs-rescue_1.48.6-2_amd64.deb\nSize: 4936\nMD5sum: df05af089457ab28a47401f02449202d\nSHA256: d8b8045a2079761c8a5319b3fddd6b29bf58dd3691ae7b43f156fe0526401fd4"
+}

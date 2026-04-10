@@ -1,0 +1,55 @@
+{
+  "requested_owner": "monadfix",
+  "package_count": 15,
+  "canonical_repo_count": 1,
+  "sample_repo_slugs": [
+    "monadfix/microlens"
+  ],
+  "sample_package_ids": [
+    "libghc-microlens-dev@0.4.12.0-1+b3",
+    "libghc-microlens-doc@0.4.12.0-1",
+    "libghc-microlens-ghc-dev@0.4.13.2-1+b2",
+    "libghc-microlens-ghc-doc@0.4.13.2-1",
+    "libghc-microlens-ghc-prof@0.4.13.2-1+b2",
+    "libghc-microlens-mtl-dev@0.2.0.2-1+b3",
+    "libghc-microlens-mtl-doc@0.2.0.2-1",
+    "libghc-microlens-mtl-prof@0.2.0.2-1+b3",
+    "libghc-microlens-platform-dev@0.4.2.1-1+b2",
+    "libghc-microlens-platform-doc@0.4.2.1-1",
+    "libghc-microlens-platform-prof@0.4.2.1-1+b2",
+    "libghc-microlens-prof@0.4.12.0-1+b3",
+    "libghc-microlens-th-dev@0.4.3.10-1+b4",
+    "libghc-microlens-th-doc@0.4.3.10-1",
+    "libghc-microlens-th-prof@0.4.3.10-1+b4"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unlikely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "no_registry_change",
+      "responsive_steward_name": "monadfix",
+      "responsive_steward_kind": "other",
+      "suggested_responsive_steward_slug": "monadfix",
+      "suggested_primary_github_owner": "monadfix",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Personal namespace; no durable organization is evident."
+    }
+  }
+}

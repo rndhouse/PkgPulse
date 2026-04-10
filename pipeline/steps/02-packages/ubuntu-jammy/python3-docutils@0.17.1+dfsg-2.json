@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-docutils@0.17.1+dfsg-2",
+  "homepage": "https://docutils.sourceforge.io/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "sha256": "b4d063e2b4eb1c8a399552a4372c677aa45a0d5a254b39ac3c7d53cbd94b7a4d",
+  "raw_entry": "Package: python3-docutils\nArchitecture: all\nVersion: 0.17.1+dfsg-2\nMulti-Arch: foreign\nPriority: optional\nSection: python\nSource: python-docutils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Python Team <team+python@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1810\nProvides: docutils\nDepends: docutils-common (= 0.17.1+dfsg-2), python3-roman, python3:any\nRecommends: libpaper-utils, python3-pil, python3-pygments\nSuggests: docutils-doc, fonts-linuxlibertine | ttf-linux-libertine, texlive-lang-french, texlive-latex-base, texlive-latex-recommended\nBreaks: python-docutils (<< 0.16+dfsg-3), python3-sphinx (<< 4.0)\nFilename: pool/main/p/python-docutils/python3-docutils_0.17.1+dfsg-2_all.deb\nSize: 386516\nMD5sum: 42452fc8700b9703a24751433291a1d3\nSHA1: 6d019888f0d0dd1deefd86a89c01af6147d8fee2\nSHA256: b4d063e2b4eb1c8a399552a4372c677aa45a0d5a254b39ac3c7d53cbd94b7a4d\nSHA512: c8a5a4fe2087ee8cafe726afbd37b6e3639c152469ad3bebeb9ee3603cde023eacc2c6850537c0e64cfeda83c55976bcc034a2e05ba42b9a3869140cc4019747\nHomepage: https://docutils.sourceforge.io/\nDescription: text processing system for reStructuredText (implemented in Python 3)\nDescription-md5: 01bddb85f9679cb9c0960674ca84d929"
+}

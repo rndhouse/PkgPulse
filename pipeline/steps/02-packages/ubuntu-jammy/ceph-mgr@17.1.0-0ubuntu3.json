@@ -1,0 +1,8 @@
+{
+  "package_id": "ceph-mgr@17.1.0-0ubuntu3",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "sha256": "03623998530d37241422620b3403ccfe6e6fac616d537d514cc5b8461fba64e8",
+  "raw_entry": "Package: ceph-mgr\nArchitecture: amd64\nVersion: 17.1.0-0ubuntu3\nPriority: optional\nSection: admin\nSource: ceph\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 4897\nDepends: ceph-base (= 17.1.0-0ubuntu3), ceph-mgr-modules-core (= 17.1.0-0ubuntu3), libsqlite3-mod-ceph (= 17.1.0-0ubuntu3), python3-bcrypt, python3-cherrypy3, python3-jwt, python3-pecan, python3-werkzeug, libboost-python1.74.0 (>= 1.74.0), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpython3.10 (>= 3.10.0), librados2 (>= 16.0.0), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 12)\nSuggests: ceph-mgr-cephadm, ceph-mgr-dashboard, ceph-mgr-diskprediction-local, ceph-mgr-k8sevents\nBreaks: ceph (<< 0.93-417)\nReplaces: ceph (<< 0.93-417)\nFilename: pool/main/c/ceph/ceph-mgr_17.1.0-0ubuntu3_amd64.deb\nSize: 1533064\nMD5sum: 2adba2604ec30572a065aa10af8af2ba\nSHA1: f5c5fa10ad6708e8e41cf31d04fd28b8a7b73873\nSHA256: 03623998530d37241422620b3403ccfe6e6fac616d537d514cc5b8461fba64e8\nSHA512: 0bf8f75bda84c7c4398032baad2d1164f6763cb6dadde6f5c11511316c068d0e727a0e67dcbe6b738240d9f2d8ffdf77527a1a458d431c58709bc883b4d810b1\nHomepage: http://ceph.com/\nDescription: manager for the ceph distributed file system\nDescription-md5: 749cc8e373d9ddb619b2b98fce8761a4"
+}

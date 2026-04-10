@@ -1,0 +1,8 @@
+{
+  "package_id": "codelite-plugins@17.0.0+dfsg-1",
+  "homepage": "https://codelite.org",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "90c4b5215d9358de9ce96027e02ae78474c3f4f3d59c6348cfbf7c878d61f538",
+  "raw_entry": "Package: codelite-plugins\nSource: codelite\nVersion: 17.0.0+dfsg-1\nInstalled-Size: 38717\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: codelite (= 17.0.0+dfsg-1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libhunspell-1.7-0, libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 12), libwxbase3.2-1 (>= 3.2.1+dfsg), libwxgtk3.2-1 (>= 3.2.1+dfsg-2), libwxsqlite3-3.2-0 (>= 3.4.1~dfsg)\nRecommends: clangd, clang-format, cppcheck, libunittest++-dev, nodejs, qt5-qmake, valgrind, libasio-dev, universal-ctags\nDescription: Powerful and lightweight IDE - plugins\nHomepage: https://codelite.org\nDescription-md5: 9e5b542f06da063db4f766227d417aba\nTag: role::plugin, uitoolkit::gtk, uitoolkit::wxwidgets\nSection: devel\nPriority: optional\nFilename: pool/main/c/codelite/codelite-plugins_17.0.0+dfsg-1_amd64.deb\nSize: 7456576\nMD5sum: 957ba53afa905168d7cf0f093354afc0\nSHA256: 90c4b5215d9358de9ce96027e02ae78474c3f4f3d59c6348cfbf7c878d61f538"
+}

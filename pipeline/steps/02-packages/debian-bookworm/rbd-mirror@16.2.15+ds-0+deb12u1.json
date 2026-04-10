@@ -1,0 +1,8 @@
+{
+  "package_id": "rbd-mirror@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "198262d917dd2f0773d475e3295fcc24287fcf04c85e1b1830c46e96f7d0f165",
+  "raw_entry": "Package: rbd-mirror\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 14839\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: ceph-common (= 16.2.15+ds-0+deb12u1), librados2 (= 16.2.15+ds-0+deb12u1), libc6 (>= 2.34), libcryptsetup12 (>= 2:2.4), libfmt9 (>= 9.1.0+ds1), libgcc-s1 (>= 3.0), libgoogle-perftools4 (>= 2.10), libssl3 (>= 3.0.0), libstdc++6 (>= 12)\nDescription: Ceph daemon for mirroring RBD images\nHomepage: http://ceph.com/\nDescription-md5: 1d710ddd4d105de6cfd76d4ca18a79b3\nSection: admin\nPriority: optional\nFilename: pool/main/c/ceph/rbd-mirror_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 3360620\nMD5sum: f7643bf2e943c7ceabf9a212838a11ed\nSHA256: 198262d917dd2f0773d475e3295fcc24287fcf04c85e1b1830c46e96f7d0f165"
+}

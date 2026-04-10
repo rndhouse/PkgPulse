@@ -1,0 +1,8 @@
+{
+  "package_id": "libsgutils2-2@1.46-1build1",
+  "homepage": "http://sg.danny.cz/sg/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Ritesh Raj Sarraf <rrs@debian.org>",
+  "sha256": "8635dc9d1c1acdf88a2d08def0cedb8b4c17aec798bafe33bf5ff9796f6e5246",
+  "raw_entry": "Package: libsgutils2-2\nArchitecture: amd64\nVersion: 1.46-1build1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: sg3-utils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Ritesh Raj Sarraf <rrs@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 294\nDepends: libc6 (>= 2.33)\nSuggests: sg3-utils\nConflicts: libsgutils2\nReplaces: libsgutils2\nFilename: pool/main/s/sg3-utils/libsgutils2-2_1.46-1build1_amd64.deb\nSize: 99510\nMD5sum: 85207dd4eee11cb626567b56222381d5\nSHA1: 045d14866f41e1c275936b761454c449f128b58d\nSHA256: 8635dc9d1c1acdf88a2d08def0cedb8b4c17aec798bafe33bf5ff9796f6e5246\nSHA512: a93914ad95adb36a02c277e7cfa68cf866b5b63cd782262c23cddf38db697182a89255c2bad15db2c7a52a1a892989888cdf0c328ca101d8c4ede08ad8ef9d1a\nHomepage: http://sg.danny.cz/sg/\nDescription: utilities for devices using the SCSI command set (shared libraries)\nTask: server-minimal, ubuntu-desktop, cloud-image, ubuntu-desktop-raspi, server, ubuntu-server-raspi, xubuntu-desktop, ubuntukylin-desktop, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 19a4d1a8d1a08f4c55a55c351a158287"
+}

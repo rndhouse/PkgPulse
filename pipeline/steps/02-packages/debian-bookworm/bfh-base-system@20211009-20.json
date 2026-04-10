@@ -1,0 +1,8 @@
+{
+  "package_id": "bfh-base-system@20211009-20",
+  "homepage": "https://bfh.science",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "e671e9d142bc58d29cb0c6b5516540697d2780aadb40d6e1bbe8d38a6fea94c7",
+  "raw_entry": "Package: bfh-base-system\nSource: bfh-metapackages\nVersion: 20211009-20\nInstalled-Size: 30\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: amd64\nDepends: task-ssh-server, bash-completion, powerline, powerline-gitstatus, apt-utils, debconf-utils, needrestart, knot-dnsutils, knot-dnssecutils, knot-host, sssd, sssd-tools, libnss-sss, libpam-sss, plzip, tarlz, zutils, libpam-systemd, systemd-oomd, acl, bc, ca-certificates, gawk, git, gnupg, htop, jq, less, lnav, lsb-release, lynx, man-db, mc, mtr-tiny, openssl, psmisc, python3, ptpython, rsync, screen, sudo, tcpdump, traceroute, vim, wget, whois, zstd\nRecommends: knot-resolver, socat\nConflicts: resolvconf\nDescription: BFH - Base System Metapackage\nHomepage: https://bfh.science\nDescription-md5: 0d6985213e1a39d51c818c2449f2285b\nSection: metapackages\nPriority: optional\nFilename: pool/main/b/bfh-metapackages/bfh-base-system_20211009-20_amd64.deb\nSize: 18480\nMD5sum: 6a2b29cc17acf87c4f3dfc25ad618d65\nSHA256: e671e9d142bc58d29cb0c6b5516540697d2780aadb40d6e1bbe8d38a6fea94c7"
+}

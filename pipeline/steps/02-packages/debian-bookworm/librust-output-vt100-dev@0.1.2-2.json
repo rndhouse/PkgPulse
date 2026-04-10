@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-output-vt100-dev@0.1.2-2",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "0e93853bdd2f79534b0879d69329af36ed8f932f8c80ae5a3f9b13e2c5eec2e4",
+  "raw_entry": "Package: librust-output-vt100-dev\nSource: rust-output-vt100\nVersion: 0.1.2-2\nInstalled-Size: 29\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-output-vt100+default-dev (= 0.1.2-2), librust-output-vt100-0+default-dev (= 0.1.2-2), librust-output-vt100-0-dev (= 0.1.2-2), librust-output-vt100-0.1+default-dev (= 0.1.2-2), librust-output-vt100-0.1-dev (= 0.1.2-2), librust-output-vt100-0.1.2+default-dev (= 0.1.2-2), librust-output-vt100-0.1.2-dev (= 0.1.2-2)\nDepends: librust-winapi-0.3+consoleapi-dev (>= 0.3.6-~~), librust-winapi-0.3+default-dev (>= 0.3.6-~~), librust-winapi-0.3+processenv-dev (>= 0.3.6-~~), librust-winapi-0.3+winbase-dev (>= 0.3.6-~~), librust-winapi-0.3+winuser-dev (>= 0.3.6-~~)\nDescription: activate escape codes in Windows' CMD and PowerShell - Rust source code\nMulti-Arch: same\nDescription-md5: 01b8664289bc57ccd009338a38d2b14a\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-output-vt100/librust-output-vt100-dev_0.1.2-2_amd64.deb\nSize: 5944\nMD5sum: 9307d1babcbab5ecb3876815b3e77a2f\nSHA256: 0e93853bdd2f79534b0879d69329af36ed8f932f8c80ae5a3f9b13e2c5eec2e4"
+}

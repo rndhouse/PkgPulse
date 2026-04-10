@@ -1,0 +1,8 @@
+{
+  "package_id": "gnarwl@3.6.dfsg-13+b1",
+  "homepage": "https://github.com/fln/gnarwl",
+  "maintainer": "Bernhard Schmidt <berni@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b6313fb560f79f64481ee5210e948e80be885eb1b59eb47aca40975ca392107c",
+  "raw_entry": "Package: gnarwl\nSource: gnarwl (3.6.dfsg-13)\nVersion: 3.6.dfsg-13+b1\nInstalled-Size: 159\nMaintainer: Bernhard Schmidt <berni@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libgdbm6 (>= 1.16), libldap-2.5-0 (>= 2.5.4), debconf (>= 0.5) | debconf-2.0, adduser, ucf\nSuggests: phamm-ldap-vacation\nDescription: Email autoresponder based on LDAP\nHomepage: https://github.com/fln/gnarwl\nDescription-md5: 47575bcbaf01d49fa49a934634cd93bd\nTag: mail::delivery-agent, network::client, protocol::ldap, protocol::smtp,\n role::program, works-with::db, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/g/gnarwl/gnarwl_3.6.dfsg-13+b1_amd64.deb\nSize: 42768\nMD5sum: b2d0015125845daeb89810daf163cefd\nSHA256: b6313fb560f79f64481ee5210e948e80be885eb1b59eb47aca40975ca392107c"
+}

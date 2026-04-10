@@ -1,0 +1,8 @@
+{
+  "package_id": "bochs-term@2.7+dfsg-4+deb12u1",
+  "homepage": "http://bochs.sourceforge.net/",
+  "maintainer": "Stephen Kitt <skitt@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d77dae3fc1fa12e829f73d1fb757832df89991fe1956e921c790299e007dc07a",
+  "raw_entry": "Package: bochs-term\nSource: bochs\nVersion: 2.7+dfsg-4+deb12u1\nInstalled-Size: 141\nMaintainer: Stephen Kitt <skitt@debian.org>\nArchitecture: amd64\nProvides: bochs-gui\nDepends: bochs (= 2.7+dfsg-4+deb12u1), libc6 (>= 2.4), libgcc-s1 (>= 3.0), libncurses6 (>= 6), libstdc++6 (>= 5), libtinfo6 (>= 6)\nDescription: Terminal (ncurses-based) plugin for Bochs\nHomepage: http://bochs.sourceforge.net/\nDescription-md5: 6e4769512394248d4595633871dc05ef\nTag: hardware::emulation, implemented-in::c++, interface::text-mode,\n role::plugin, role::program, uitoolkit::ncurses\nSection: otherosfs\nPriority: optional\nFilename: pool/main/b/bochs/bochs-term_2.7+dfsg-4+deb12u1_amd64.deb\nSize: 94064\nMD5sum: b564e10f0e00dedd684ad6a7a9a76bc1\nSHA256: d77dae3fc1fa12e829f73d1fb757832df89991fe1956e921c790299e007dc07a"
+}

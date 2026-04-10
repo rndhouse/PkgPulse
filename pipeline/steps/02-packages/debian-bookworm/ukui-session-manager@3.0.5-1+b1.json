@@ -1,0 +1,8 @@
+{
+  "package_id": "ukui-session-manager@3.0.5-1+b1",
+  "homepage": "https://github.com/ukui/ukui-session-manager",
+  "maintainer": "Kylin Team <team+kylin@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f1a4e736dde4ab7414dd1c52e6c3752ab7a423a093f4a797bfa061e7bdad2955",
+  "raw_entry": "Package: ukui-session-manager\nSource: ukui-session-manager (3.0.5-1)\nVersion: 3.0.5-1+b1\nInstalled-Size: 2973\nMaintainer: Kylin Team <team+kylin@tracker.debian.org>\nArchitecture: amd64\nProvides: x-session-manager\nDepends: ukui-themes | ubuntukylin-theme, dconf-gsettings-backend | gsettings-backend, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgsettings-qt1 (>= 0.1+14.04.20140408), libkf5idletime5 (>= 4.96.0), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.14.1), libqt5gui5 (>= 5.2.0) | libqt5gui5-gles (>= 5.2.0), libqt5multimedia5 (>= 5.6.0~beta), libqt5widgets5 (>= 5.2.0), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 4.1.1), libx11-6, libxcb1, libxtst6, libglib2.0-bin, libqt5multimedia5-plugins\nRecommends: peony, ukui-kwin | ukwm, ukui-panel, ukui-polkit, ukui-screensaver, ukui-settings-daemon\nDescription: Session manager of the UKUI desktop environment\nHomepage: https://github.com/ukui/ukui-session-manager\nDescription-md5: 14c6caee0255ecffce4f22bd0c7f34dd\nTag: uitoolkit::gtk, uitoolkit::qt\nSection: x11\nPriority: optional\nFilename: pool/main/u/ukui-session-manager/ukui-session-manager_3.0.5-1+b1_amd64.deb\nSize: 2078340\nMD5sum: af6c0bb0942378ab03002bf454c1c6c0\nSHA256: f1a4e736dde4ab7414dd1c52e6c3752ab7a423a093f4a797bfa061e7bdad2955"
+}

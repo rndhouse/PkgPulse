@@ -1,0 +1,8 @@
+{
+  "package_id": "libvtk-dicom-dev@0.8.14-3.1",
+  "homepage": "http://github.com/dgobbi/vtk-dicom/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3494594bebaed098b486f65dd255a31054505f8b71d15f9f8f5918ee59b97261",
+  "raw_entry": "Package: libvtk-dicom-dev\nSource: vtk-dicom\nVersion: 0.8.14-3.1\nInstalled-Size: 779\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libvtk-dicom0.7-dev, libvtkdicom0.7\nDepends: libvtkdicom0.8 (= 0.8.14-3.1)\nBreaks: libvtk-dicom0.7-dev, libvtkdicom0.7\nDescription: DICOM for VTK - dev\nMulti-Arch: same\nHomepage: http://github.com/dgobbi/vtk-dicom/\nDescription-md5: 1e65cf009fa665d643cd7eb9e8f3a816\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/v/vtk-dicom/libvtk-dicom-dev_0.8.14-3.1_amd64.deb\nSize: 109200\nMD5sum: 7a6bdf14d845d033a4cc27e6a21966c9\nSHA256: 3494594bebaed098b486f65dd255a31054505f8b71d15f9f8f5918ee59b97261"
+}

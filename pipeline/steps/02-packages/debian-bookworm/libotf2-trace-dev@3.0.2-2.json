@@ -1,0 +1,8 @@
+{
+  "package_id": "libotf2-trace-dev@3.0.2-2",
+  "homepage": "https://www.vi-hps.org/projects/score-p",
+  "maintainer": "Samuel Thibault <sthibault@debian.org>",
+  "original_maintainer": null,
+  "sha256": "129b6a4b56c1754a2b9652ac641f7a4aaaf2bcb3d5f71e0901a5f7d2396fb483",
+  "raw_entry": "Package: libotf2-trace-dev\nSource: otf2\nVersion: 3.0.2-2\nInstalled-Size: 107\nMaintainer: Samuel Thibault <sthibault@debian.org>\nArchitecture: amd64\nReplaces: libopen-trace-format2-dev (<< 3.0-4)\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11), libopen-trace-format2-dev\nConflicts: libotf2-dev\nBreaks: libopen-trace-format2-dev (<< 3.0-4)\nDescription: Open Trace Format support library - compatibility symlinks\nHomepage: https://www.vi-hps.org/projects/score-p\nDescription-md5: a757bd7847f954411942e28dcd5138b2\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/o/otf2/libotf2-trace-dev_3.0.2-2_amd64.deb\nSize: 42352\nMD5sum: beaab7807252c5b2d229131cedb54314\nSHA256: 129b6a4b56c1754a2b9652ac641f7a4aaaf2bcb3d5f71e0901a5f7d2396fb483"
+}

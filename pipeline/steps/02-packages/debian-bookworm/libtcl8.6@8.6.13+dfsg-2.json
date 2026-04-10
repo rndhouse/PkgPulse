@@ -1,0 +1,8 @@
+{
+  "package_id": "libtcl8.6@8.6.13+dfsg-2",
+  "homepage": "http://www.tcl.tk/",
+  "maintainer": "Debian Tcl/Tk Packagers <pkg-tcltk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "976c4235b816635e1756016f3adbabb634e8b97a9f6b97cf901be099e4fd2487",
+  "raw_entry": "Package: libtcl8.6\nSource: tcl8.6\nVersion: 8.6.13+dfsg-2\nInstalled-Size: 4282\nMaintainer: Debian Tcl/Tk Packagers <pkg-tcltk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: tcl8.6 (<< 8.6.0-2)\nProvides: libtcl\nDepends: tzdata, libc6 (>= 2.35), zlib1g (>= 1:1.2.2)\nSuggests: tcl8.6\nConflicts: tcl74 (<= 7.4p3-2), tcl8.6 (<< 8.6.0-2)\nBreaks: nsf (<< 2.2.0)\nDescription: Tcl (the Tool Command Language) v8.6 - run-time library files\nMulti-Arch: same\nHomepage: http://www.tcl.tk/\nDescription-md5: 0900ad020fbf5b0aca4aa49a8044d863\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/t/tcl8.6/libtcl8.6_8.6.13+dfsg-2_amd64.deb\nSize: 1034548\nMD5sum: 017076f7f43bc9eee3355b21ec42cd16\nSHA256: 976c4235b816635e1756016f3adbabb634e8b97a9f6b97cf901be099e4fd2487"
+}

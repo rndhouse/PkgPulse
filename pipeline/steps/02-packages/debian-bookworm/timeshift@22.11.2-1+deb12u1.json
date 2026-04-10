@@ -1,0 +1,8 @@
+{
+  "package_id": "timeshift@22.11.2-1+deb12u1",
+  "homepage": "https://github.com/linuxmint/timeshift",
+  "maintainer": "Yanhao Mo <yanhaocs@gmail.com>",
+  "original_maintainer": null,
+  "sha256": "23f974794aef0e7ee3e355e7c3a224160736ae11b7db0940c9240ea87bf99646",
+  "raw_entry": "Package: timeshift\nVersion: 22.11.2-1+deb12u1\nInstalled-Size: 3155\nMaintainer: Yanhao Mo <yanhaocs@gmail.com>\nArchitecture: amd64\nReplaces: timeshift-btrfs\nDepends: cron-daemon | cron, pkexec, psmisc, rsync, libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libgee-0.8-2 (>= 0.8.3), libglib2.0-0 (>= 2.39.4), libgtk-3-0 (>= 3.16.2), libjson-glib-1.0-0 (>= 1.5.2), libvte-2.91-0, libxapp1 (>= 1.0.4)\nBreaks: util-linux (<< 2.37.2~)\nDescription: System restore utility\nHomepage: https://github.com/linuxmint/timeshift\nDescription-md5: 111bc23f71315a6e4f214d083796ab9c\nTag: uitoolkit::gtk\nSection: utils\nPriority: optional\nFilename: pool/main/t/timeshift/timeshift_22.11.2-1+deb12u1_amd64.deb\nSize: 616644\nMD5sum: b65e77e01880d4bc1e46c5ea520dc977\nSHA256: 23f974794aef0e7ee3e355e7c3a224160736ae11b7db0940c9240ea87bf99646"
+}

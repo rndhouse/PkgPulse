@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-mipsn32-mipsel-cross@2.36-8cross2",
+  "homepage": null,
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d080db7f5e6c58a62c7dd71697fdfaba63a9799ca8f27be8a8406e70bc696f47",
+  "raw_entry": "Package: libc6-mipsn32-mipsel-cross\nSource: cross-toolchain-base-mipsen (24)\nVersion: 2.36-8cross2\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: all\nProvides: libc6-mipsn32-mipsel-dcv1\nDepends: libc6-mipsel-cross (= 2.36-8cross2)\nDescription: GNU C Library: n32 Shared libraries for MIPS64 (for cross-compiling)\nMulti-Arch: foreign\nBuilt-Using: binutils (= 2.40-2), linux (= 6.1.8-1), gcc-12 (= 12.2.0-14), glibc (= 2.36-8)\nDescription-md5: 08ff9be02984292473357e8bfeca1f43\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/cross-toolchain-base-mipsen/libc6-mipsn32-mipsel-cross_2.36-8cross2_all.deb\nSize: 1060540\nMD5sum: 985df7bd0a1879c0e1e5c40cb39321a5\nSHA256: d080db7f5e6c58a62c7dd71697fdfaba63a9799ca8f27be8a8406e70bc696f47"
+}

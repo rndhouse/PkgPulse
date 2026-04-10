@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-mempool-cnxk23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/guides/nics/cnxk.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "209bae2204d9effb00a8acf8b3f6ad2645d05791b5e9f02c5d020a44d0056c11",
+  "raw_entry": "Package: librte-mempool-cnxk23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 60\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-common-cnxk23 (>= 21.11), librte-cryptodev23 (>= 18.05), librte-eal23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 22.11), librte-mempool23 (>= 22.11), librte-net23 (>= 22.11~rc2), librte-pci23 (>= 22.11~rc2), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-security23 (>= 18.11), librte-telemetry23 (>= 22.11)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-mempool-cnxk runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/guides/nics/cnxk.html\nDescription-md5: 9c4362780a5f86efca113646b65c73a7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-mempool-cnxk23_22.11.11-0+deb12u1_amd64.deb\nSize: 19384\nMD5sum: 6258b4af347fb73581022daa5094b508\nSHA256: 209bae2204d9effb00a8acf8b3f6ad2645d05791b5e9f02c5d020a44d0056c11"
+}

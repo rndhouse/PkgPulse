@@ -1,0 +1,8 @@
+{
+  "package_id": "libncurses6@6.4-4",
+  "homepage": "https://invisible-island.net/ncurses/",
+  "maintainer": "Craig Small <csmall@debian.org>",
+  "original_maintainer": null,
+  "sha256": "72300f09f02669c06c99b641ea795d52300ec7eb65eaccddf7bc3b72934f0ef5",
+  "raw_entry": "Package: libncurses6\nSource: ncurses\nVersion: 6.4-4\nInstalled-Size: 335\nMaintainer: Craig Small <csmall@debian.org>\nArchitecture: amd64\nDepends: libtinfo6 (= 6.4-4), libc6 (>= 2.34)\nRecommends: libgpm2\nBreaks: cowdancer (<< 0.89~)\nDescription: shared libraries for terminal handling\nMulti-Arch: same\nHomepage: https://invisible-island.net/ncurses/\nDescription-md5: 599cbbcff16d09b3b4643d84f37643fd\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/n/ncurses/libncurses6_6.4-4_amd64.deb\nSize: 103136\nMD5sum: 5194afc9f6611b16b323f9372b2d8c96\nSHA256: 72300f09f02669c06c99b641ea795d52300ec7eb65eaccddf7bc3b72934f0ef5"
+}

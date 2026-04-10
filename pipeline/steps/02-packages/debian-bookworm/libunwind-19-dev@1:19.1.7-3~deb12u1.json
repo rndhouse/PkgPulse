@@ -1,0 +1,8 @@
+{
+  "package_id": "libunwind-19-dev@1:19.1.7-3~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8537cf14e3191619117a2d0b47809a24660f6cb2cada050f54fd957f8559c1a6",
+  "raw_entry": "Package: libunwind-19-dev\nSource: llvm-toolchain-19\nVersion: 1:19.1.7-3~deb12u1\nInstalled-Size: 360\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libunwind-dev, libunwind-x.y-dev\nProvides: libunwind-dev, libunwind-x.y-dev\nDepends: libunwind-19 (= 1:19.1.7-3~deb12u1)\nConflicts: libunwind-dev, libunwind-x.y-dev\nDescription: production-quality unwinder\nMulti-Arch: same\nHomepage: https://www.llvm.org/\nDescription-md5: 70dd0c847cdef69a0ce9c2191d54b77e\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-19/libunwind-19-dev_19.1.7-3~deb12u1_amd64.deb\nSize: 81688\nMD5sum: 2060e852c27e8c123324e925acc294ef\nSHA256: 8537cf14e3191619117a2d0b47809a24660f6cb2cada050f54fd957f8559c1a6"
+}

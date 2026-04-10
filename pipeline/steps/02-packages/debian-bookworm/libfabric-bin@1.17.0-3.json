@@ -1,0 +1,8 @@
+{
+  "package_id": "libfabric-bin@1.17.0-3",
+  "homepage": "https://ofiwg.github.io/libfabric/",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2e9c8c33ca900f5f49c80c43a1b4a8149ff809f74ccba9b25cdb2fa2a0973163",
+  "raw_entry": "Package: libfabric-bin\nSource: libfabric\nVersion: 1.17.0-3\nInstalled-Size: 116\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nReplaces: libfabric1 (<< 1.6)\nDepends: libc6 (>= 2.34), libfabric1 (>= 1.17.0)\nBreaks: libfabric1 (<< 1.6)\nDescription: Diagnosis programs for the libfabric communication library\nHomepage: https://ofiwg.github.io/libfabric/\nDescription-md5: 48478daa4ff17d333fa3ce2b380603fe\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libf/libfabric/libfabric-bin_1.17.0-3_amd64.deb\nSize: 32108\nMD5sum: 235ce106b347945f2b24ec8632262dce\nSHA256: 2e9c8c33ca900f5f49c80c43a1b4a8149ff809f74ccba9b25cdb2fa2a0973163"
+}

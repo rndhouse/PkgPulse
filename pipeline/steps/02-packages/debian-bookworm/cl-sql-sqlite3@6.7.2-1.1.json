@@ -1,0 +1,8 @@
+{
+  "package_id": "cl-sql-sqlite3@6.7.2-1.1",
+  "homepage": "http://clsql.kpe.io/",
+  "maintainer": "Kevin M. Rosenberg <kmr@debian.org>",
+  "original_maintainer": null,
+  "sha256": "990131f70986b3058f17ba852fba5847f877350b618afedcbfeee5e8f4f34a15",
+  "raw_entry": "Package: cl-sql-sqlite3\nSource: cl-sql\nVersion: 6.7.2-1.1\nInstalled-Size: 88\nMaintainer: Kevin M. Rosenberg <kmr@debian.org>\nArchitecture: all\nProvides: cl-sql-backend\nDepends: cl-sql (= 6.7.2-1.1), libsqlite3-dev, cl-sql-uffi (>= 6.7.2-1.1)\nDescription: CLSQL database backend, SQLite3\nHomepage: http://clsql.kpe.io/\nDescription-md5: 123e8e300dcf9add9f2da0225590b6b1\nTag: devel::lang:lisp, devel::lang:sql, implemented-in::lisp, works-with::db\nSection: lisp\nPriority: optional\nFilename: pool/main/c/cl-sql/cl-sql-sqlite3_6.7.2-1.1_all.deb\nSize: 50344\nMD5sum: 7c36f0c40575969cdf131a03ef590768\nSHA256: 990131f70986b3058f17ba852fba5847f877350b618afedcbfeee5e8f4f34a15"
+}

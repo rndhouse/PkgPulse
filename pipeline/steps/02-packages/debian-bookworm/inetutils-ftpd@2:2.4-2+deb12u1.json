@@ -1,0 +1,8 @@
+{
+  "package_id": "inetutils-ftpd@2:2.4-2+deb12u1",
+  "homepage": "https://www.gnu.org/software/inetutils/",
+  "maintainer": "Guillem Jover <guillem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c94a04b6526318024d25604d97d359843f64583c95bd77b202cd734b8f9fdcd9",
+  "raw_entry": "Package: inetutils-ftpd\nSource: inetutils\nVersion: 2:2.4-2+deb12u1\nInstalled-Size: 217\nMaintainer: Guillem Jover <guillem@debian.org>\nArchitecture: amd64\nProvides: ftp-server\nDepends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libpam0g (>= 0.99.7.1), libwrap0 (>= 7.6-4~), inetutils-syslogd | system-log-daemon, netbase\nConflicts: ftp-server\nDescription: File Transfer Protocol server\nHomepage: https://www.gnu.org/software/inetutils/\nDescription-md5: ab797b9be2c2043f3a1cccfcbbd951f0\nTag: implemented-in::c, interface::daemon, network::server, protocol::ftp,\n role::program, suite::gnu, works-with::file\nSection: net\nPriority: optional\nFilename: pool/main/i/inetutils/inetutils-ftpd_2.4-2+deb12u1_amd64.deb\nSize: 108384\nMD5sum: e3dc2a2506169b4011ae2c1d2d09a00d\nSHA256: c94a04b6526318024d25604d97d359843f64583c95bd77b202cd734b8f9fdcd9"
+}

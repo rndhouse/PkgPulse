@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-firmware@20220329.git681281e4-0ubuntu1",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "d831a8bbc30d639fe3ba8c89d85e8f83cdbbfa496122264150bcfcd22754346a",
+  "raw_entry": "Package: linux-firmware\nArchitecture: all\nVersion: 20220329.git681281e4-0ubuntu1\nMulti-Arch: foreign\nPriority: optional\nSection: misc\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 845498\nProvides: atmel-firmware\nRecommends: firmware-sof-signed\nConflicts: atmel-firmware\nBreaks: linux-firmware-raspi2 (<= 1.20190819-0ubuntu2), linux-firmware-snapdragon (<= 1.2-0ubuntu1)\nReplaces: atmel-firmware, linux-firmware-snapdragon (<= 1.2-0ubuntu1), linux-restricted-common\nFilename: pool/main/l/linux-firmware/linux-firmware_20220329.git681281e4-0ubuntu1_all.deb\nSize: 237686226\nMD5sum: 91b7c5744095a93494f9a40750f3da83\nSHA1: acbb79a65e5193f8d17b3793c5596eb47ef13c6c\nSHA256: d831a8bbc30d639fe3ba8c89d85e8f83cdbbfa496122264150bcfcd22754346a\nSHA512: d5f61198427b88d1ffcb0c9fdbf18509e303d3923d16003baef3218b79fe332d88496b087724fae357a4492ea34d142261b11328d40636d3e018e1c3b36b6494\nDescription: Firmware for Linux kernel drivers\nDescription-md5: 7a047bff9e44dce458a300976c12f9da"
+}

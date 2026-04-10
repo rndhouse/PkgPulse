@@ -1,0 +1,8 @@
+{
+  "package_id": "libjack-jackd2-dev@1.9.21~dfsg-3",
+  "homepage": "https://jackaudio.org/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cee4cfb654199c91e116d22b11f2a5946436339d29b835d2b5e8f0f9fe4285da",
+  "raw_entry": "Package: libjack-jackd2-dev\nSource: jackd2\nVersion: 1.9.21~dfsg-3\nInstalled-Size: 245\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nProvides: libjack-dev, libjack-dev-session, libjack0.100.0-dev\nDepends: libjack-jackd2-0 (= 1.9.21~dfsg-3), pkg-config\nConflicts: libjack-dev\nBreaks: libjack0.100.0-dev (<< 0.102.20-2)\nDescription: JACK Audio Connection Kit (development files)\nMulti-Arch: same\nHomepage: https://jackaudio.org/\nDescription-md5: 5769772c9db90298e719eeef115bed03\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/j/jackd2/libjack-jackd2-dev_1.9.21~dfsg-3_amd64.deb\nSize: 59680\nMD5sum: 3e3498a150be579742faa8c007475487\nSHA256: cee4cfb654199c91e116d22b11f2a5946436339d29b835d2b5e8f0f9fe4285da"
+}

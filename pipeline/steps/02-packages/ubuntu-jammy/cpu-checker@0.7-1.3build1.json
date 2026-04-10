@@ -1,0 +1,8 @@
+{
+  "package_id": "cpu-checker@0.7-1.3build1",
+  "homepage": "https://launchpad.net/cpu-checker",
+  "maintainer": "Kees Cook <kees@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "5dcc48b26650cf5c9a227a63b25431f61dd63ae2fffacfa470cc5e255dae7139",
+  "raw_entry": "Package: cpu-checker\nArchitecture: amd64\nVersion: 0.7-1.3build1\nPriority: optional\nSection: utils\nOrigin: Ubuntu\nMaintainer: Kees Cook <kees@ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 21\nDepends: msr-tools\nConflicts: qemu-kvm (<< 0.12.3-0ubuntu13)\nReplaces: qemu-kvm (<< 0.12.3-0ubuntu13)\nFilename: pool/main/c/cpu-checker/cpu-checker_0.7-1.3build1_amd64.deb\nSize: 6800\nMD5sum: 09ec8691d3c0d27bc4111efc64fde7ba\nSHA1: 4a4f2d5ea2f7eec7c5d4109f4109266e7ef37266\nSHA256: 5dcc48b26650cf5c9a227a63b25431f61dd63ae2fffacfa470cc5e255dae7139\nSHA512: b1354d6d8b90ec01605cbea729f55e5c42c8ea05c81771d26c8b3453cbec0c66026f111168de88b6145e3e6d2bfeda9d994adb7a5ba365444d8bfb716f06f108\nHomepage: https://launchpad.net/cpu-checker\nDescription: tools to help evaluate certain CPU (or BIOS) features\nDescription-md5: c2cf9eeaa26a61213dc6270934083431"
+}

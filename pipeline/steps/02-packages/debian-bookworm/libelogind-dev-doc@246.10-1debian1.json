@@ -1,0 +1,8 @@
+{
+  "package_id": "libelogind-dev-doc@246.10-1debian1",
+  "homepage": "https://github.com/elogind/elogind",
+  "maintainer": "Debian Ecosystem Init Diversity Team <debian-init-diversity@chiark.greenend.org.uk>",
+  "original_maintainer": null,
+  "sha256": "f1dc075adfe4473cbc27176a6f6b461fede22b397e4960c210dd35db16c79b1c",
+  "raw_entry": "Package: libelogind-dev-doc\nSource: elogind\nVersion: 246.10-1debian1\nInstalled-Size: 759\nMaintainer: Debian Ecosystem Init Diversity Team <debian-init-diversity@chiark.greenend.org.uk>\nArchitecture: all\nReplaces: libelogind-dev (<< 239.1+20181115-1)\nRecommends: libelogind-dev (= 246.10-1debian1)\nConflicts: libsystemd-dev\nBreaks: libelogind-dev (<< 239.1+20181115-1)\nDescription: user, seat and session management library (development documentation files)\nMulti-Arch: foreign\nHomepage: https://github.com/elogind/elogind\nDescription-md5: 6e27b1cd3734a488b7c6b4d56e8f1192\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/e/elogind/libelogind-dev-doc_246.10-1debian1_all.deb\nSize: 269324\nMD5sum: 8d242e4aa1355013bbda259646698067\nSHA256: f1dc075adfe4473cbc27176a6f6b461fede22b397e4960c210dd35db16c79b1c"
+}

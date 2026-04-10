@@ -1,0 +1,8 @@
+{
+  "package_id": "tuxcmd-modules@0.6.70+ds-6+b1",
+  "homepage": "http://tuxcmd.sourceforge.net",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0692066c843e09b5767d2bc39fad0e04b9d6dfbf547eb4feea8be50e0807079f",
+  "raw_entry": "Package: tuxcmd-modules\nSource: tuxcmd-modules (0.6.70+ds-6)\nVersion: 0.6.70+ds-6+b1\nInstalled-Size: 414\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libarchive13 (>= 3.0.4), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.16.0), libstdc++6 (>= 11), tuxcmd (>= 0.6.69)\nRecommends: gvfs-backends\nDescription: VFS modules for tuxcmd file manager\nHomepage: http://tuxcmd.sourceforge.net\nDescription-md5: 6597dea93b6277922431449aefb0a559\nTag: implemented-in::c, interface::commandline, interface::graphical,\n interface::x11, role::plugin, role::program, scope::utility,\n uitoolkit::gtk, use::browsing, use::organizing, works-with-format::tar,\n works-with-format::zip, works-with::archive, works-with::file,\n x11::application, x11::library\nSection: utils\nPriority: optional\nFilename: pool/main/t/tuxcmd-modules/tuxcmd-modules_0.6.70+ds-6+b1_amd64.deb\nSize: 139004\nMD5sum: f8fe8e7b991dc9b4a1047bc90b212da5\nSHA256: 0692066c843e09b5767d2bc39fad0e04b9d6dfbf547eb4feea8be50e0807079f"
+}

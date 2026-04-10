@@ -1,0 +1,8 @@
+{
+  "package_id": "util-linux@2.37.2-4ubuntu3",
+  "homepage": "https://www.kernel.org/pub/linux/utils/util-linux/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "util-linux packagers <util-linux@packages.debian.org>",
+  "sha256": "df52c8d589844aaf98b24fb22a9ce1be677eb30c70d8311c1a10c8c2d8b988d2",
+  "raw_entry": "Package: util-linux\nArchitecture: amd64\nVersion: 2.37.2-4ubuntu3\nMulti-Arch: foreign\nPriority: required\nEssential: yes\nSection: utils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: util-linux packagers <util-linux@packages.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 3399\nProvides: hardlink\nPre-Depends: libaudit1 (>= 1:2.2.1), libblkid1 (>= 2.37.2), libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), libcrypt1 (>= 1:4.1.0), libmount1 (>= 2.37.2), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), libsmartcols1 (>= 2.34), libsystemd0, libtinfo6 (>= 6), libudev1 (>= 183), libuuid1 (>= 2.16), zlib1g (>= 1:1.1.4)\nSuggests: dosfstools, kbd, util-linux-locales\nConflicts: hardlink\nReplaces: hardlink\nFilename: pool/main/u/util-linux/util-linux_2.37.2-4ubuntu3_amd64.deb\nSize: 1064042\nMD5sum: b03c0fd3bd569167fd3abc90b0ce38a0\nSHA1: e0743e51da69ef727f45ace4c56c318840a5b191\nSHA256: df52c8d589844aaf98b24fb22a9ce1be677eb30c70d8311c1a10c8c2d8b988d2\nSHA512: 9388c0a924304bc634190c30d108f12cfe1505095c304e9ab3eec48a28e3e578ee3f62be925397ac7d346910466aa6f3a496c416a058e3bc8dede52d5f661263\nHomepage: https://www.kernel.org/pub/linux/utils/util-linux/\nDescription: miscellaneous system utilities\nTask: minimal, server-minimal\nDescription-md5: 33d0291a69ffd307cfba295915df602a"
+}

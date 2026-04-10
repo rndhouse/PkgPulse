@@ -1,0 +1,8 @@
+{
+  "package_id": "libcinnamon-desktop4@5.6.1-1",
+  "homepage": "http://cinnamon.linuxmint.com/",
+  "maintainer": "Debian Cinnamon Team <debian-cinnamon@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "255271c135c1f8ba99c8c5f9279e747cbbed2156df1c1313951fa269e4aec100",
+  "raw_entry": "Package: libcinnamon-desktop4\nSource: cinnamon-desktop\nVersion: 5.6.1-1\nInstalled-Size: 310\nMaintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>\nArchitecture: amd64\nDepends: cinnamon-desktop-data (>= 5.6.1-1), dconf-gsettings-backend | gsettings-backend, libc6 (>= 2.33), libcairo2 (>= 1.10.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.37.3), libgtk-3-0 (>= 3.21.4), libx11-6, libxext6, libxkbfile1 (>= 1:1.1.0), libxrandr2 (>= 2:1.2.99.3)\nRecommends: hwdata\nBreaks: cinnamon-control-center (<< 5.6), cinnamon-settings-daemon (<< 5.4), libcinnamon-control-center1 (<< 5.6), nemo (<< 5.6)\nDescription: Cinnamon library for loading .desktop files\nMulti-Arch: same\nHomepage: http://cinnamon.linuxmint.com/\nDescription-md5: eb4367c8b19a6315688e6a6072e5fd02\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/cinnamon-desktop/libcinnamon-desktop4_5.6.1-1_amd64.deb\nSize: 145536\nMD5sum: ea9c90a6aa1bf0a804266e20f1a03538\nSHA256: 255271c135c1f8ba99c8c5f9279e747cbbed2156df1c1313951fa269e4aec100"
+}

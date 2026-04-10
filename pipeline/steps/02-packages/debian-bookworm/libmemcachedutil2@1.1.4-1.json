@@ -1,0 +1,8 @@
+{
+  "package_id": "libmemcachedutil2@1.1.4-1",
+  "homepage": "https://awesomized.github.io/libmemcached/",
+  "maintainer": "Ondřej Surý <ondrej@debian.org>",
+  "original_maintainer": null,
+  "sha256": "dba35497ff2c7652ed6cab8c74f23252e9704b3cc4fab346d64cbb9a4f349b6d",
+  "raw_entry": "Package: libmemcachedutil2\nSource: libmemcached\nVersion: 1.1.4-1\nInstalled-Size: 51\nMaintainer: Ondřej Surý <ondrej@debian.org>\nArchitecture: amd64\nDepends: libmemcached11 (= 1.1.4-1), libc6 (>= 2.34), libstdc++6 (>= 4.1.1)\nDescription: library implementing connection pooling for libmemcached\nMulti-Arch: same\nHomepage: https://awesomized.github.io/libmemcached/\nDescription-md5: 32cdf0c564bc73569ee13e19a7b567d1\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libm/libmemcached/libmemcachedutil2_1.1.4-1_amd64.deb\nSize: 14608\nMD5sum: 3eb3c848e3dcf0d0120e80ca0f5a4b9b\nSHA256: dba35497ff2c7652ed6cab8c74f23252e9704b3cc4fab346d64cbb9a4f349b6d"
+}

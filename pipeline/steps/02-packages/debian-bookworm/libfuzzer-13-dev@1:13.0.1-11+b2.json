@@ -1,0 +1,8 @@
+{
+  "package_id": "libfuzzer-13-dev@1:13.0.1-11+b2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dd321e01a6c0c49061c0a61d93ef1d0a46c36154cb0940c3e6e67fffb0a45ebb",
+  "raw_entry": "Package: libfuzzer-13-dev\nSource: llvm-toolchain-13 (1:13.0.1-11)\nVersion: 1:13.0.1-11+b2\nInstalled-Size: 862\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: clang-13 (= 1:13.0.1-11+b2)\nDescription: Library for coverage-guided fuzz testing\nHomepage: https://www.llvm.org/\nDescription-md5: bc55cd127b8dab148b78e61e5e475b8e\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-13/libfuzzer-13-dev_13.0.1-11+b2_amd64.deb\nSize: 173288\nMD5sum: 0af89a4071448fd1d3b613e8aa7900f8\nSHA256: dd321e01a6c0c49061c0a61d93ef1d0a46c36154cb0940c3e6e67fffb0a45ebb"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "accountsservice@22.08.8-6",
+  "homepage": "https://www.freedesktop.org/wiki/Software/AccountsService/",
+  "maintainer": "Debian freedesktop.org maintainers <pkg-freedesktop-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a55a12824965cecef93c3cf77f465511b06b0277567edd059761bbde971c91fc",
+  "raw_entry": "Package: accountsservice\nVersion: 22.08.8-6\nInstalled-Size: 645\nMaintainer: Debian freedesktop.org maintainers <pkg-freedesktop-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: default-dbus-system-bus | dbus-system-bus, libaccountsservice0 (= 22.08.8-6), libc6 (>= 2.34), libglib2.0-0 (>= 2.63.5), libpolkit-gobject-1-0 (>= 0.99)\nRecommends: default-logind | logind, polkitd\nSuggests: gnome-control-center\nDescription: query and manipulate user account information\nHomepage: https://www.freedesktop.org/wiki/Software/AccountsService/\nDescription-md5: 8aeed0a03c7cd494f0c4b8d977483d7e\nTag: admin::configuring, admin::user-management, implemented-in::c,\n interface::daemon, protocol::TODO, role::program\nSection: admin\nPriority: optional\nFilename: pool/main/a/accountsservice/accountsservice_22.08.8-6_amd64.deb\nSize: 85460\nMD5sum: 68e2efc112371a52c91bbfea8d80aeed\nSHA256: a55a12824965cecef93c3cf77f465511b06b0277567edd059761bbde971c91fc"
+}

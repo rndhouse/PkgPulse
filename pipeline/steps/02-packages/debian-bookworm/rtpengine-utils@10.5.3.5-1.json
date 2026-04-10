@@ -1,0 +1,8 @@
+{
+  "package_id": "rtpengine-utils@10.5.3.5-1",
+  "homepage": "https://github.com/sipwise/rtpengine/",
+  "maintainer": "Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e6b31f43c6347be56a1d8e9097b8e771c78b6db6ca1ef7bec9542b13c1db0e29",
+  "raw_entry": "Package: rtpengine-utils\nSource: rtpengine\nVersion: 10.5.3.5-1\nInstalled-Size: 125\nMaintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: libbencode-perl, libconfig-tiny-perl, libcrypt-rijndael-perl, libdigest-hmac-perl, libio-socket-inet6-perl, libio-socket-ip-perl, libsocket6-perl, netcat-openbsd | netcat, perl:any\nConflicts: ngcp-rtpengine-utils\nDescription: scripts and Perl modules for NGCP rtpengine\nMulti-Arch: foreign\nHomepage: https://github.com/sipwise/rtpengine/\nDescription-md5: b1c7c4d801ccd26dc6ee9025d31f5a9a\nSection: net\nPriority: optional\nFilename: pool/main/r/rtpengine/rtpengine-utils_10.5.3.5-1_all.deb\nSize: 27408\nMD5sum: a3d1a62cf46d42819eb7233201a2813d\nSHA256: e6b31f43c6347be56a1d8e9097b8e771c78b6db6ca1ef7bec9542b13c1db0e29"
+}

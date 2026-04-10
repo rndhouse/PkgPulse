@@ -1,0 +1,8 @@
+{
+  "package_id": "lxqt-openssh-askpass@1.2.0-1",
+  "homepage": "https://github.com/lxqt/lxqt-openssh-askpass",
+  "maintainer": "LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c88ed2731dfb81b865b89a5a6aff043dea2b627e2296e5fbb99b71ed760c6b2d",
+  "raw_entry": "Package: lxqt-openssh-askpass\nVersion: 1.2.0-1\nInstalled-Size: 54\nMaintainer: LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: ssh-askpass\nDepends: libc6 (>= 2.34), liblxqt1 (>= 1.2.0~), libqt5core5a (>= 5.15.1), libqt5widgets5 (>= 5.0.2), libstdc++6 (>= 5)\nRecommends: lxqt-openssh-askpass-l10n, lxqt-qtplugin, lxqt-session\nSuggests: lxqt | lxqt-core\nDescription: OpenSSH user/password GUI dialog for LXQt\nHomepage: https://github.com/lxqt/lxqt-openssh-askpass\nDescription-md5: aa95ee72e243051804fbbcb98e1b1b83\nTag: uitoolkit::qt\nSection: x11\nPriority: optional\nFilename: pool/main/l/lxqt-openssh-askpass/lxqt-openssh-askpass_1.2.0-1_amd64.deb\nSize: 14808\nMD5sum: df96d837d6e6ae87fba59b66b88e733e\nSHA256: c88ed2731dfb81b865b89a5a6aff043dea2b627e2296e5fbb99b71ed760c6b2d"
+}

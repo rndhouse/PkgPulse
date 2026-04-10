@@ -1,0 +1,8 @@
+{
+  "package_id": "boxbackup-server@0.13~~git20221201.g166b3fa-1",
+  "homepage": "http://boxbackup.org",
+  "maintainer": "Ileana Dumitrescu <ileanadumitrescu95@gmail.com>",
+  "original_maintainer": null,
+  "sha256": "0dc23155f9688764064f30b7ec025beb47ab26954565688dfecf038b591b6d65",
+  "raw_entry": "Package: boxbackup-server\nSource: boxbackup\nVersion: 0.13~~git20221201.g166b3fa-1\nInstalled-Size: 3658\nMaintainer: Ileana Dumitrescu <ileanadumitrescu95@gmail.com>\nArchitecture: amd64\nDepends: adduser, debconf (>= 0.5) | debconf-2.0, gawk, lsb-base (>= 3.0-6), openssl, perl, ucf, perl:any, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libssl3 (>= 3.0.0), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: e2fsprogs\nDescription: server for the BoxBackup remote backup system\nHomepage: http://boxbackup.org\nDescription-md5: b9b50cc0e8d500de40612b3327aadf15\nTag: admin::backup, network::server, role::program\nSection: utils\nPriority: optional\nFilename: pool/main/b/boxbackup/boxbackup-server_0.13~~git20221201.g166b3fa-1_amd64.deb\nSize: 842744\nMD5sum: b0e99bfd840340b0a6e21aa5ea4948ee\nSHA256: 0dc23155f9688764064f30b7ec025beb47ab26954565688dfecf038b591b6d65"
+}

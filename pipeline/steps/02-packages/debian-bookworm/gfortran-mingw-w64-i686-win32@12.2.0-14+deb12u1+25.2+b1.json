@@ -1,0 +1,8 @@
+{
+  "package_id": "gfortran-mingw-w64-i686-win32@12.2.0-14+deb12u1+25.2+b1",
+  "homepage": "https://www.gnu.org/software/gcc/",
+  "maintainer": "Stephen Kitt <skitt@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4cad5071924a5463703be46d641827091fea5ff3443d490525a0752fe34a3157",
+  "raw_entry": "Package: gfortran-mingw-w64-i686-win32\nSource: gcc-mingw-w64 (25.2)\nVersion: 12.2.0-14+deb12u1+25.2+b1\nInstalled-Size: 38785\nMaintainer: Stephen Kitt <skitt@debian.org>\nArchitecture: amd64\nReplaces: gcc-mingw-w64 (<< 4.6.3-3+4), gcc-mingw-w64-i686 (<< 5.3.1-8+17), gfortran-mingw-w64-i686 (<< 9.3.0-8+22)\nDepends: gcc-mingw-w64-i686-win32 (= 12.2.0-14+deb12u1+25.2+b1), gcc-mingw-w64-i686-win32-runtime (= 12.2.0-14+deb12u1+25.2+b1), gcc-mingw-w64-base (= 12.2.0-14+deb12u1+25.2+b1), libc6 (>= 2.35), libgcc-s1 (>= 4.2), libgmp10 (>= 2:6.2.1+dfsg1), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libstdc++6 (>= 5.2), zlib1g (>= 1:1.1.4)\nSuggests: gcc-12-locales (>= 12.2.0)\nBreaks: gcc-mingw-w64 (<< 4.6.3-3+4), gcc-mingw-w64-i686 (<< 5.3.1-8+17), gfortran-mingw-w64-i686 (<< 9.3.0-8+22)\nDescription: GNU Fortran compiler for MinGW-w64, Win32/Win32\nHomepage: https://www.gnu.org/software/gcc/\nBuilt-Using: gcc-12 (= 12.2.0-14+deb12u1)\nDescription-md5: 189f58f8edc956cf8be003dc5d75ed39\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-mingw-w64/gfortran-mingw-w64-i686-win32_12.2.0-14+deb12u1+25.2+b1_amd64.deb\nSize: 10781996\nMD5sum: 3487587fb14a3bc8fa463ce9ca6dd30b\nSHA256: 4cad5071924a5463703be46d641827091fea5ff3443d490525a0752fe34a3157"
+}

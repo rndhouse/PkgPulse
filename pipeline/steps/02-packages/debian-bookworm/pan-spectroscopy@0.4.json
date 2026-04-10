@@ -1,0 +1,8 @@
+{
+  "package_id": "pan-spectroscopy@0.4",
+  "homepage": "https://wiki.debian.org/DebianPAN",
+  "maintainer": "Debian Pan Team <debian-pan-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "0f6b2290dba0161a400f9dafc125271dda6422808e1cfad494436034342648aa",
+  "raw_entry": "Package: pan-spectroscopy\nSource: debian-pan\nVersion: 0.4\nInstalled-Size: 25\nMaintainer: Debian Pan Team <debian-pan-maintainers@alioth-lists.debian.net>\nArchitecture: all\nDepends: pan-config (= 0.4), pan-tasks (= 0.4)\nRecommends: etsf-io, mantis-xray, pymca, python3-arpys, python3-igor, python3-phonopy, python3-pyimagetool, python3-pymatgen, python3-spectral, spview\nSuggests: arpys, dmrgpp, navarp, python3-xrstools\nDescription: X-Rays and Neutron spectroscopy\nHomepage: https://wiki.debian.org/DebianPAN\nDescription-md5: 999de9b53855165bbad84690cc0c2d1b\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-pan/pan-spectroscopy_0.4_all.deb\nSize: 5496\nMD5sum: 45d64c3339b2b1d65ea5420f865cf41f\nSHA256: 0f6b2290dba0161a400f9dafc125271dda6422808e1cfad494436034342648aa"
+}

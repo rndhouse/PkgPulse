@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-raw-cnxk-bphy23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/guides/nics/cnxk.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c31018c8b980b0d46bd2efb035506aaab7a229b8fc7f3e38229300c8fa4cefaf",
+  "raw_entry": "Package: librte-raw-cnxk-bphy23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 60\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-common-cnxk23 (>= 22.11), librte-cryptodev23 (>= 18.05), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 18.05), librte-net23 (>= 22.11~rc2), librte-pci23 (>= 22.11~rc2), librte-rawdev23 (>= 22.11), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-security23 (>= 18.11), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-raw-cnxk-bphy runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/guides/nics/cnxk.html\nDescription-md5: 9535e3ee8d25f2396f2a3f0ad9b840d4\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-raw-cnxk-bphy23_22.11.11-0+deb12u1_amd64.deb\nSize: 19532\nMD5sum: 4f416d4811cf5529c194bc44abb5956e\nSHA256: c31018c8b980b0d46bd2efb035506aaab7a229b8fc7f3e38229300c8fa4cefaf"
+}

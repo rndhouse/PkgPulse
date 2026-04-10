@@ -1,0 +1,8 @@
+{
+  "package_id": "erlang-yapp@2.1.1+dfsg-2",
+  "homepage": "http://yaws.hyber.org/",
+  "maintainer": "Debian Erlang Packagers <pkg-erlang-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3ed795737af266572eea28e900425a75f06fd8c6c7ce40d51af0638d05965e0b",
+  "raw_entry": "Package: erlang-yapp\nSource: yaws\nVersion: 2.1.1+dfsg-2\nInstalled-Size: 124\nMaintainer: Debian Erlang Packagers <pkg-erlang-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: yaws-yapp (<< 1.99)\nDepends: erlang-base (>= 1:25.2.2+dfsg), erlang-mnesia (>= 1:25.2.2+dfsg), erlang-yaws (= 2.1.1+dfsg-2)\nSuggests: yaws-yapp\nDescription: Erlang application for deploying Yaws webserver applications\nHomepage: http://yaws.hyber.org/\nDescription-md5: 0317ed11120545bd2da99b5404aea656\nSection: httpd\nPriority: optional\nFilename: pool/main/y/yaws/erlang-yapp_2.1.1+dfsg-2_amd64.deb\nSize: 77220\nMD5sum: c4061b0714414cdb511cd98bb24de3aa\nSHA256: 3ed795737af266572eea28e900425a75f06fd8c6c7ce40d51af0638d05965e0b"
+}

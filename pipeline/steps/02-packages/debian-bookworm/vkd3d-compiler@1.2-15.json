@@ -1,0 +1,8 @@
+{
+  "package_id": "vkd3d-compiler@1.2-15",
+  "homepage": "http://www.winehq.org",
+  "maintainer": "Debian Wine Party <debian-wine@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3484844aaa1df8d28b935b107011074954e04e21a7de9ebd95f09824c18e51e5",
+  "raw_entry": "Package: vkd3d-compiler\nSource: vkd3d\nVersion: 1.2-15\nInstalled-Size: 41\nMaintainer: Debian Wine Party <debian-wine@lists.debian.org>\nArchitecture: amd64\nReplaces: libvkd3d-dev (<< 1.2-4)\nDepends: libc6 (>= 2.34), libvkd3d-shader1 (>= 1.2)\nBreaks: libvkd3d-dev (<< 1.2-4)\nDescription: Direct3D 12 to Vulkan translation - shader compiler\nHomepage: http://www.winehq.org\nDescription-md5: ef44eb978466184ae67197e6ade45c16\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/v/vkd3d/vkd3d-compiler_1.2-15_amd64.deb\nSize: 14500\nMD5sum: 2676372b07103b4ad193b82ac8755976\nSHA256: 3484844aaa1df8d28b935b107011074954e04e21a7de9ebd95f09824c18e51e5"
+}

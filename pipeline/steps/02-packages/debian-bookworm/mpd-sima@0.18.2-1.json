@@ -1,0 +1,8 @@
+{
+  "package_id": "mpd-sima@0.18.2-1",
+  "homepage": "https://kaliko.me/mpd-sima/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e047bfa1b186a16f9143a7c85e26c4b06cd2e07e108e26f16ef22ad1eb4cd60e",
+  "raw_entry": "Package: mpd-sima\nVersion: 0.18.2-1\nInstalled-Size: 311\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: all\nProvides: mpd-client\nDepends: python3-musicpd (>= 0.7.0), python3-requests, python3:any, adduser, lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: mpd (>= 0.21)\nEnhances: mpd\nDescription: Automagically add titles to MPD playlist\nHomepage: https://kaliko.me/mpd-sima/\nDescription-md5: cdd936e9a04ce177d78b581823bdfbc1\nTag: implemented-in::python, interface::commandline, interface::daemon,\n network::client, role::program, scope::utility, use::playing,\n works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/m/mpd-sima/mpd-sima_0.18.2-1_all.deb\nSize: 67492\nMD5sum: 319566f2012586a24ddb0d25d3384da0\nSHA256: e047bfa1b186a16f9143a7c85e26c4b06cd2e07e108e26f16ef22ad1eb4cd60e"
+}

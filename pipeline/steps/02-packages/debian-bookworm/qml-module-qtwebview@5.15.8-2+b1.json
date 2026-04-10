@@ -1,0 +1,8 @@
+{
+  "package_id": "qml-module-qtwebview@5.15.8-2+b1",
+  "homepage": "https://doc.qt.io/qt-5/qtwebview-index.html",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e3621535a5795999065ffe9841cd0052ad2999e8ca1325b13d8b69fd0ace2701",
+  "raw_entry": "Package: qml-module-qtwebview\nSource: qtwebview-opensource-src (5.15.8-2)\nVersion: 5.15.8-2+b1\nInstalled-Size: 55\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: qml-module-qtwebengine, libc6 (>= 2.14), libqt5core5a (>= 5.15.8+dfsg~), libqt5qml5 (>= 5.15.8~), libqt5quick5 (>= 5.15.8~) | libqt5quick5-gles (>= 5.15.8~), libqt5webview5, libstdc++6 (>= 5)\nDescription: display web content in a QML application\nMulti-Arch: same\nHomepage: https://doc.qt.io/qt-5/qtwebview-index.html\nDescription-md5: 389e72c5d84f29ca3be73722cdd3f74b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/q/qtwebview-opensource-src/qml-module-qtwebview_5.15.8-2+b1_amd64.deb\nSize: 12416\nMD5sum: 5a027f046c997281c6f8b256f96b5a73\nSHA256: e3621535a5795999065ffe9841cd0052ad2999e8ca1325b13d8b69fd0ace2701"
+}

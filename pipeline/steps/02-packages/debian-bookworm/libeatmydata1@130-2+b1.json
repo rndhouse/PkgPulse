@@ -1,0 +1,8 @@
+{
+  "package_id": "libeatmydata1@130-2+b1",
+  "homepage": "https://www.flamingspork.com/projects/libeatmydata/",
+  "maintainer": "Mattia Rizzolo <mattia@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d6dd1dce44f4e0a81d30a2018f061b39067521fefde31408c3241a5948991499",
+  "raw_entry": "Package: libeatmydata1\nSource: libeatmydata (130-2)\nVersion: 130-2+b1\nInstalled-Size: 39\nMaintainer: Mattia Rizzolo <mattia@debian.org>\nArchitecture: amd64\nReplaces: eatmydata (<< 82-1)\nDepends: libc6 (>= 2.34)\nBreaks: eatmydata (<< 82-1)\nDescription: Library and utilities to disable fsync and friends - shared library\nMulti-Arch: same\nHomepage: https://www.flamingspork.com/projects/libeatmydata/\nDescription-md5: 4f1a5e88dc1da5668b3648e66d311c1d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libe/libeatmydata/libeatmydata1_130-2+b1_amd64.deb\nSize: 10676\nMD5sum: 6bf4e74646acd9a25a606764be61b85f\nSHA256: d6dd1dce44f4e0a81d30a2018f061b39067521fefde31408c3241a5948991499"
+}

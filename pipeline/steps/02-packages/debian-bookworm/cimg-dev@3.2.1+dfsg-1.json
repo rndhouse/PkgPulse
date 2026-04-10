@@ -1,0 +1,8 @@
+{
+  "package_id": "cimg-dev@3.2.1+dfsg-1",
+  "homepage": "http://cimg.sourceforge.net/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a37dc2c9a700ef7270f67e91cc1a531249017455e6e9c618cb277eae035fa2df",
+  "raw_entry": "Package: cimg-dev\nSource: cimg\nVersion: 3.2.1+dfsg-1\nInstalled-Size: 5414\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: libx11-dev, libxrandr-dev, libopencv-dev, libimath-dev\nRecommends: libheif-dev, libcurl4-gnutls-dev | libcurl4-dev, libgraphicsmagick++1-dev | libmagick++-dev, libfftw3-dev | fftw3-dev\nSuggests: xmedcon, lapack3-dev, cimg-doc, cimg-examples, libgimp2.0-dev, libtiff-dev\nDescription: powerful image processing library\nHomepage: http://cimg.sourceforge.net/\nDescription-md5: 56992994760615db1ad7152d046d81ae\nTag: devel::library, implemented-in::c++, interface::graphical,\n interface::x11, role::devel-lib, role::program, works-with::image,\n works-with::image:raster, x11::application, x11::library\nSection: math\nPriority: optional\nFilename: pool/main/c/cimg/cimg-dev_3.2.1+dfsg-1_all.deb\nSize: 497612\nMD5sum: c3b2a1dc5daffe7e59ec7d7a0c5b1099\nSHA256: a37dc2c9a700ef7270f67e91cc1a531249017455e6e9c618cb277eae035fa2df"
+}

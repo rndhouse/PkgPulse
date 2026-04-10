@@ -1,0 +1,8 @@
+{
+  "package_id": "libgstreamer1.0-dev@1.22.0-2+deb12u1",
+  "homepage": "https://gstreamer.freedesktop.org",
+  "maintainer": "Maintainers of GStreamer packages <gstreamer1.0@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "708338b63a672e2ba699cc0074e51c80c9d554073f33c0ef008437e4e8526305",
+  "raw_entry": "Package: libgstreamer1.0-dev\nSource: gstreamer1.0\nVersion: 1.22.0-2+deb12u1\nInstalled-Size: 6120\nMaintainer: Maintainers of GStreamer packages <gstreamer1.0@packages.debian.org>\nArchitecture: amd64\nReplaces: libgstreamer-plugins-bad1.0-dev (<< 1.13.1)\nDepends: libgstreamer1.0-0 (= 1.22.0-2+deb12u1), libc6-dev | libc-dev, pkg-config, libglib2.0-dev, libunwind-dev, libdw-dev, libc6 (>= 2.34), libglib2.0-0 (>= 2.62.0), gir1.2-gstreamer-1.0 (= 1.22.0-2+deb12u1)\nSuggests: gstreamer1.0-doc\nConflicts: libgstreamer-plugins-bad1.0-dev (<< 1.13.1)\nDescription: GStreamer core development files\nMulti-Arch: same\nHomepage: https://gstreamer.freedesktop.org\nDescription-md5: de1692260510350a48f76ec91eae40a9\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gstreamer1.0/libgstreamer1.0-dev_1.22.0-2+deb12u1_amd64.deb\nSize: 549148\nMD5sum: f55dda552f4386fcd9c874eae532b74e\nSHA256: 708338b63a672e2ba699cc0074e51c80c9d554073f33c0ef008437e4e8526305"
+}

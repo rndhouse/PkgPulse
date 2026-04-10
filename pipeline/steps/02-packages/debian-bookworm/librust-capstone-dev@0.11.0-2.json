@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-capstone-dev@0.11.0-2",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "9e71a19ba8c1164186833e0f0ea9b8cd49ec7ed001957fcf84430e89e680e067",
+  "raw_entry": "Package: librust-capstone-dev\nSource: rust-capstone\nVersion: 0.11.0-2\nInstalled-Size: 405\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-capstone+default-dev (= 0.11.0-2), librust-capstone+use-bindgen-dev (= 0.11.0-2), librust-capstone-0+default-dev (= 0.11.0-2), librust-capstone-0+use-bindgen-dev (= 0.11.0-2), librust-capstone-0-dev (= 0.11.0-2), librust-capstone-0.11+default-dev (= 0.11.0-2), librust-capstone-0.11+use-bindgen-dev (= 0.11.0-2), librust-capstone-0.11-dev (= 0.11.0-2), librust-capstone-0.11.0+default-dev (= 0.11.0-2), librust-capstone-0.11.0+use-bindgen-dev (= 0.11.0-2), librust-capstone-0.11.0-dev (= 0.11.0-2)\nDepends: librust-capstone-sys-0.15+default-dev, librust-capstone-sys-0.15+use-bindgen-dev, librust-libc-0.2-dev\nDescription: Bindings to capstone disassembly engine - rust source code\nMulti-Arch: same\nDescription-md5: a37f21705ed80721e747a331812108f3\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-capstone/librust-capstone-dev_0.11.0-2_amd64.deb\nSize: 90484\nMD5sum: 77f505a693f35b6eb1fa3747cb09694b\nSHA256: 9e71a19ba8c1164186833e0f0ea9b8cd49ec7ed001957fcf84430e89e680e067"
+}

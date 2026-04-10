@@ -1,0 +1,8 @@
+{
+  "package_id": "go-mtpfs@1.0.0+git20200111.42254b1-1+b4",
+  "homepage": "https://github.com/hanwen/go-mtpfs",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7ac933b0219ff75692d37f128ca2cdec81f343c378eb199cc0c7a3dcf92bc5a8",
+  "raw_entry": "Package: go-mtpfs\nSource: go-mtpfs (1.0.0+git20200111.42254b1-1)\nVersion: 1.0.0+git20200111.42254b1-1+b4\nInstalled-Size: 2418\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libusb-1.0-0 (>= 2:1.0.9)\nDescription: Mount MTP devices over FUSE\nHomepage: https://github.com/hanwen/go-mtpfs\nBuilt-Using: golang-1.19 (= 1.19.8-2), golang-github-hanwen-go-fuse (= 2.1.0+git20220822.58a7e14-1), golang-github-hanwen-usb (= 0.0~git20141217.69aee45-3), golang-golang-x-sys (= 0.3.0-1)\nDescription-md5: cc3e99acc12e8347f7b218086c57651f\nSection: devel\nPriority: optional\nFilename: pool/main/g/go-mtpfs/go-mtpfs_1.0.0+git20200111.42254b1-1+b4_amd64.deb\nSize: 860992\nMD5sum: 4ad83f8bf165d6aabb3e4eb57697c3fc\nSHA256: 7ac933b0219ff75692d37f128ca2cdec81f343c378eb199cc0c7a3dcf92bc5a8"
+}

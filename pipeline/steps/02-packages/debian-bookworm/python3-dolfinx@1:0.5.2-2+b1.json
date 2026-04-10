@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-dolfinx@1:0.5.2-2+b1",
+  "homepage": "http://fenicsproject.org",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "df2fd2320ed048f17122a91517d6bdcc192dec61ff4b7c4e55c197cf7799ad75",
+  "raw_entry": "Package: python3-dolfinx\nSource: fenics-dolfinx (1:0.5.2-2)\nVersion: 1:0.5.2-2+b1\nInstalled-Size: 63\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: python3-dolfinx-real | python3-dolfinx-complex, python3:any, python3-numpy (>= 1:1.22.0), python3-numpy-abi9\nSuggests: dolfinx-doc\nDescription: Python interface for DOLFIN (Python 3)\nMulti-Arch: same\nHomepage: http://fenicsproject.org\nDescription-md5: 8b0d7e543b0a54225af077d16acadf2a\nSection: python\nPriority: optional\nFilename: pool/main/f/fenics-dolfinx/python3-dolfinx_0.5.2-2+b1_amd64.deb\nSize: 43068\nMD5sum: 3b2f7988a305c7d81ba3848bb77b2da5\nSHA256: df2fd2320ed048f17122a91517d6bdcc192dec61ff4b7c4e55c197cf7799ad75"
+}

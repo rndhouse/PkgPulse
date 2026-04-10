@@ -1,0 +1,8 @@
+{
+  "package_id": "mapserver-bin@8.0.0-3+b8",
+  "homepage": "https://mapserver.org",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cedd86f07983e6581379abba4a9171687d1c2c0d4c87caa4880fdcb9047dc084",
+  "raw_entry": "Package: mapserver-bin\nSource: mapserver (8.0.0-3)\nVersion: 8.0.0-3+b8\nInstalled-Size: 312\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libmapserver-dev (<< 8.0.0-2~)\nDepends: libc6 (>= 2.34), libfcgi0ldbl (>= 2.4.2), libmapserver2 (>= 8.0.0)\nSuggests: cgi-mapserver, mapserver-doc, shapelib, libmapscript-perl, php-mapscript-ng, python3-mapscript\nBreaks: libmapserver-dev (<< 8.0.0-2~)\nDescription: MapServer utilities\nHomepage: https://mapserver.org\nDescription-md5: bf4ecb739dece0bece0844d415b0e77a\nTag: field::geography, implemented-in::c, role::program\nSection: misc\nPriority: optional\nFilename: pool/main/m/mapserver/mapserver-bin_8.0.0-3+b8_amd64.deb\nSize: 103180\nMD5sum: 42703c95def459338c1af3054b03161e\nSHA256: cedd86f07983e6581379abba4a9171687d1c2c0d4c87caa4880fdcb9047dc084"
+}

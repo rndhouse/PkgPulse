@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-kvm@5.15.0.1004.4",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "006baad7791941b5975350846bbc702aa3eec8deb46a9a95bfaae6e9600b424b",
+  "raw_entry": "Package: linux-image-kvm\nArchitecture: amd64\nVersion: 5.15.0.1004.4\nPriority: optional\nSection: metapackages\nSource: linux-meta-kvm\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 12\nProvides: virtualbox-guest-modules (= 5.15.0-1004), wireguard-modules (= 1.0.0), zfs-modules (= 2.1.2-1ubuntu3)\nDepends: linux-image-5.15.0-1004-kvm\nFilename: pool/main/l/linux-meta-kvm/linux-image-kvm_5.15.0.1004.4_amd64.deb\nSize: 2372\nMD5sum: 4a75f32278f6083f0fba02bb1574ebcf\nSHA1: 80b5c8c1438fc1bf6c1afa90e349d9c812fe08fb\nSHA256: 006baad7791941b5975350846bbc702aa3eec8deb46a9a95bfaae6e9600b424b\nSHA512: 54cb6e49760150672045192238ae38c4295d9807bad02efa43358f4458815e4e3c3de9298bfa034dd7dbc784e596cd53c50eb58aaab5e169ebcfc1e9388fc199\nDescription: Linux kernel image for virtual systems.\nDescription-md5: 7d945f6f00763871c0863ed74e08dd5c"
+}

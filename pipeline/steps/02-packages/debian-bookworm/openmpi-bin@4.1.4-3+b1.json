@@ -1,0 +1,8 @@
+{
+  "package_id": "openmpi-bin@4.1.4-3+b1",
+  "homepage": "https://www.open-mpi.org/",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "555300f03e3c3b02d13dc1c44ece592728b790b71a0d138ebe695d4e267bf8bb",
+  "raw_entry": "Package: openmpi-bin\nSource: openmpi (4.1.4-3)\nVersion: 4.1.4-3+b1\nInstalled-Size: 542\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nReplaces: libopenmpi-dev (<< 4.0.5-3)\nDepends: libc6 (>= 2.34), libevent-core-2.1-7 (>= 2.1.8-stable), libopenmpi3 (>= 4.1.4), openmpi-common (>= 4.1.4-3), openssh-client | ssh-client\nSuggests: gfortran | fortran-compiler\nConflicts: openmpi-bin\nBreaks: lam4-dev (<< 7.1.4-4), libmpich-dev (<< 3.3~b1-5), libopenmpi-dev (<< 4.0.5-3), mpich (<< 3.3~b1-5)\nDescription: high performance message passing library -- binaries\nMulti-Arch: foreign\nHomepage: https://www.open-mpi.org/\nDescription-md5: 1a00d4dd7be41a0a9fd2a922b4135736\nTag: admin::cluster, field::biology, field::chemistry, field::mathematics,\n field::physics, implemented-in::c, interface::commandline,\n protocol::ssh, role::program, scope::utility\nSection: net\nPriority: optional\nFilename: pool/main/o/openmpi/openmpi-bin_4.1.4-3+b1_amd64.deb\nSize: 226072\nMD5sum: 7dbc11e356be71e0d83736fc0a4f45db\nSHA256: 555300f03e3c3b02d13dc1c44ece592728b790b71a0d138ebe695d4e267bf8bb"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gir1.2-polkit-1.0@122-3",
+  "homepage": "https://www.freedesktop.org/wiki/Software/polkit/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "16d9744b58150da6b2da5fd817fa368a657c6874f4967ea21698973809b3a57b",
+  "raw_entry": "Package: gir1.2-polkit-1.0\nSource: policykit-1\nVersion: 122-3\nInstalled-Size: 45\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: gir1.2-polkitagent-1.0 (= 122-3)\nDepends: gir1.2-glib-2.0, libpolkit-agent-1-0 (= 122-3), libpolkit-gobject-1-0 (= 122-3)\nDescription: GObject introspection data for polkit\nHomepage: https://www.freedesktop.org/wiki/Software/polkit/\nDescription-md5: 514aa380c1dd4af29167559895a5dc02\nTag: role::shared-lib\nSection: introspection\nPriority: optional\nFilename: pool/main/p/policykit-1/gir1.2-polkit-1.0_122-3_amd64.deb\nSize: 16332\nMD5sum: 66e131871a19610d1984176188bcc9e6\nSHA256: 16d9744b58150da6b2da5fd817fa368a657c6874f4967ea21698973809b3a57b"
+}

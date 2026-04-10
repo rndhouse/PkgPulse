@@ -1,0 +1,8 @@
+{
+  "package_id": "genisoimage@9:1.1.11-3.2ubuntu1",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Joerg Jaspert <joerg@debian.org>",
+  "sha256": "c962d270839618f4484a986c7b8dfaa12fab6b72f8968d12fa88127b299d15fa",
+  "raw_entry": "Package: genisoimage\nArchitecture: amd64\nVersion: 9:1.1.11-3.2ubuntu1\nPriority: optional\nSection: otherosfs\nSource: cdrkit\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Joerg Jaspert <joerg@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1714\nProvides: mkisofs\nDepends: libbz2-1.0, libc6 (>= 2.34), libmagic1 (>= 5.12), zlib1g (>= 1:1.1.4)\nSuggests: wodim, cdrkit-doc\nConflicts: mkhybrid, mkisofs\nReplaces: mkisofs\nFilename: pool/main/c/cdrkit/genisoimage_1.1.11-3.2ubuntu1_amd64.deb\nSize: 369506\nMD5sum: deb1152c4d3b340d05f4d4e51f94f23c\nSHA1: 66253dbffcd7f83279bb8765e14c16ed4e16b44f\nSHA256: c962d270839618f4484a986c7b8dfaa12fab6b72f8968d12fa88127b299d15fa\nSHA512: 3979ea54f0efef9fc0222466281f61436b5561df3d32d685deb72078afc60f57994313662cd620cc88294a0b143de8c1cc2f5c6302199feca91e6b70c06056d1\nDescription: Creates ISO-9660 CD-ROM filesystem images\nTask: ubuntu-desktop, ubuntu-desktop-raspi, kubuntu-desktop, kubuntu-full, lubuntu-desktop, ubuntustudio-desktop, ubuntukylin-desktop\nDescription-md5: f771a046498c00cf831887fc4da45a69"
+}

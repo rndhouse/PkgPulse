@@ -1,0 +1,8 @@
+{
+  "package_id": "qml-module-ofono@0.120-1",
+  "homepage": "https://github.com/sailfishos/libqofono",
+  "maintainer": "Debian UBports Team <team+ubports@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f96f87eb4203a75bde402f4736046a4a4e8ff6608bd62fc059f2c2af4e2b8e1e",
+  "raw_entry": "Package: qml-module-ofono\nSource: libqofono\nVersion: 0.120-1\nInstalled-Size: 332\nMaintainer: Debian UBports Team <team+ubports@tracker.debian.org>\nArchitecture: amd64\nReplaces: qtdeclarative5-ofono0.2\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libqofono-qt5-0 (>= 0.111), libqt5core5a (>= 5.15.1), libqt5qml5 (>= 5.0.2), libstdc++6 (>= 5)\nBreaks: qtdeclarative5-ofono0.2, ubuntu-system-settings (<< 0.3+15.04.20150114)\nDescription: QML bindings for libqofono\nMulti-Arch: same\nHomepage: https://github.com/sailfishos/libqofono\nDescription-md5: e12fa596d1d1071f3c679188c8a31b63\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libq/libqofono/qml-module-ofono_0.120-1_amd64.deb\nSize: 49448\nMD5sum: af47e7513efc538477f982998c83f715\nSHA256: f96f87eb4203a75bde402f4736046a4a4e8ff6608bd62fc059f2c2af4e2b8e1e"
+}

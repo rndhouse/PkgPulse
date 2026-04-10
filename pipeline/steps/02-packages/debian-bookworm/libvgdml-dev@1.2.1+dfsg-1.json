@@ -1,0 +1,8 @@
+{
+  "package_id": "libvgdml-dev@1.2.1+dfsg-1",
+  "homepage": "https://gitlab.cern.ch/VecGeom/VecGeom",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "50bc49a4f7f6666f0ed13e16d9561c7099d21af78d6391a6ff668ed6399bc377",
+  "raw_entry": "Package: libvgdml-dev\nSource: vecgeom\nVersion: 1.2.1+dfsg-1\nInstalled-Size: 42\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libvgdml1.2 (= 1.2.1+dfsg-1), libvecgeom-dev (= 1.2.1+dfsg-1), libxerces-c-dev\nSuggests: vecgeom-dev (= 1.2.1+dfsg-1)\nBreaks: vecgeom-dev (<< 1.1.19+dfsg-1)\nDescription: GDML interoperability library for VecGeom - headers\nHomepage: https://gitlab.cern.ch/VecGeom/VecGeom\nDescription-md5: ce5f1469555e983d1d103cf718709c83\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/v/vecgeom/libvgdml-dev_1.2.1+dfsg-1_amd64.deb\nSize: 9120\nMD5sum: 556278646789f5145f7b753784be2ced\nSHA256: 50bc49a4f7f6666f0ed13e16d9561c7099d21af78d6391a6ff668ed6399bc377"
+}

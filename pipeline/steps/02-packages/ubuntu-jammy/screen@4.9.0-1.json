@@ -1,0 +1,8 @@
+{
+  "package_id": "screen@4.9.0-1",
+  "homepage": "https://savannah.gnu.org/projects/screen",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Axel Beckert <abe@debian.org>",
+  "sha256": "db1cd4057f964893305f8860c7bbf47fd5aa6965f9df16733d2d6fac70b6def0",
+  "raw_entry": "Package: screen\nArchitecture: amd64\nVersion: 4.9.0-1\nPriority: optional\nSection: misc\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Axel Beckert <abe@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1005\nDepends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libpam0g (>= 0.99.7.1), libtinfo6 (>= 6), libutempter0 (>= 1.1.5)\nSuggests: byobu | screenie | iselect (>= 1.4.0-1), ncurses-term\nFilename: pool/main/s/screen/screen_4.9.0-1_amd64.deb\nSize: 671524\nMD5sum: 6a1b36afb80c9bb2e3b2e6eb9bf203ed\nSHA1: 08d0754bba388677aaf258b4e597b793e95c6c98\nSHA256: db1cd4057f964893305f8860c7bbf47fd5aa6965f9df16733d2d6fac70b6def0\nSHA512: ad08f469c476b82b955a79af7b46e1b66e8ddbd00c897af348cb260d9ae7f786a392f3e16b86a18668e85a9acfe8a6e9a02727726019fef8ad1846fbb02ecf64\nHomepage: https://savannah.gnu.org/projects/screen\nDescription: terminal multiplexer with VT100/ANSI terminal emulation\nTask: cloud-image, ubuntu-wsl, server, ubuntu-server-raspi\nDescription-md5: 2d86b86ed6058a04c540802e49312f40"
+}

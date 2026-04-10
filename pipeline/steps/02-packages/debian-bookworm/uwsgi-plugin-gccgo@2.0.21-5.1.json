@@ -1,0 +1,8 @@
+{
+  "package_id": "uwsgi-plugin-gccgo@2.0.21-5.1",
+  "homepage": "http://projects.unbit.it/uwsgi/",
+  "maintainer": "uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d559e919ff365eb771a786f3be0de15e22f8b5ef0141ae8ffc932a86a01e48ac",
+  "raw_entry": "Package: uwsgi-plugin-gccgo\nSource: uwsgi\nVersion: 2.0.21-5.1\nInstalled-Size: 174\nMaintainer: uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: uwsgi-core (= 2.0.21-5.1), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libgo21\nDescription: GNU Go plugin for uWSGI\nHomepage: http://projects.unbit.it/uwsgi/\nDescription-md5: 41db975384db959caa33744aab9bc7fa\nSection: web\nPriority: optional\nFilename: pool/main/u/uwsgi/uwsgi-plugin-gccgo_2.0.21-5.1_amd64.deb\nSize: 61004\nMD5sum: 5be48e0b4e8c99a5ad09c918d05e6aec\nSHA256: d559e919ff365eb771a786f3be0de15e22f8b5ef0141ae8ffc932a86a01e48ac"
+}

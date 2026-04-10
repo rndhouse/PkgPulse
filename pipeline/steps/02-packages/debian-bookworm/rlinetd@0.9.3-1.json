@@ -1,0 +1,8 @@
+{
+  "package_id": "rlinetd@0.9.3-1",
+  "homepage": "https://salsa.debian.org/debian/rlinetd",
+  "maintainer": "Robert Luberda <robert@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1c8072c9eebe5731e085dd8ec1a7bb0f434bb79b7eeba1062611b31d81d6119c",
+  "raw_entry": "Package: rlinetd\nVersion: 0.9.3-1\nInstalled-Size: 260\nMaintainer: Robert Luberda <robert@debian.org>\nArchitecture: amd64\nProvides: inet-superserver\nDepends: lsb-base, netbase, psmisc, ucf, debconf (>= 0.5) | debconf-2.0, perl:any, libc6 (>= 2.15), libcap2 (>= 1:2.10), libwrap0 (>= 7.6-4~)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: rsyslog | system-log-daemon\nSuggests: portmap\nConflicts: inet-superserver, netkit-inetd, xinetd\nDescription: gruesomely over-featured inetd replacement\nHomepage: https://salsa.debian.org/debian/rlinetd\nDescription-md5: 0726ce3c088a129c62f12b99d7282689\nTag: implemented-in::c, interface::daemon, network::server, network::service,\n protocol::ipv6, role::program\nSection: net\nPriority: optional\nFilename: pool/main/r/rlinetd/rlinetd_0.9.3-1_amd64.deb\nSize: 104412\nMD5sum: 3555b36905cde2e9824b1e3ed601a75e\nSHA256: 1c8072c9eebe5731e085dd8ec1a7bb0f434bb79b7eeba1062611b31d81d6119c"
+}

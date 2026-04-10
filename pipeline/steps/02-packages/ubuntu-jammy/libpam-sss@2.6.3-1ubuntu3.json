@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-sss@2.6.3-1ubuntu3",
+  "homepage": "https://github.com/SSSD/sssd",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>",
+  "sha256": "c91c5cd82be6b1ad2f9f6062f09df8e45943db08b7d57278f68f185677adfee8",
+  "raw_entry": "Package: libpam-sss\nArchitecture: amd64\nVersion: 2.6.3-1ubuntu3\nMulti-Arch: same\nPriority: extra\nSection: utils\nSource: sssd\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 129\nDepends: libpam-pwquality (>= 1.2.2-1), libpam-runtime (>= 1.0.1-6), libc6 (>= 2.33), libgssapi-krb5-2 (>= 1.17), libpam0g (>= 0.99.7.1)\nRecommends: sssd\nFilename: pool/main/s/sssd/libpam-sss_2.6.3-1ubuntu3_amd64.deb\nSize: 40244\nMD5sum: ae956c835bacf442ef527e1084aa099d\nSHA1: 050912daa88bd5effe8405333d358ded815c5548\nSHA256: c91c5cd82be6b1ad2f9f6062f09df8e45943db08b7d57278f68f185677adfee8\nSHA512: 060881eee2ecdbdb2983e41bf702f7aff40a125cfafcbcb29fc25a2d7e2fe27284d03b4d04177efed0d3778cf0a17600f4732119032518038bd818224cd870b1\nHomepage: https://github.com/SSSD/sssd\nDescription: Pam module for the System Security Services Daemon\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-mate-core, ubuntu-mate-desktop\nDescription-md5: 917151896ca3a8e201cc53bf9cde21fc"
+}

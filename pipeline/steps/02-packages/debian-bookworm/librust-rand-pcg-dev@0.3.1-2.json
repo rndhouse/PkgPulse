@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-rand-pcg-dev@0.3.1-2",
+  "homepage": "https://rust-random.github.io/book",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "dbe09bc4a3fa70e45b30afd5478e305850debd45c2e091ffba5c746372b6d8e3",
+  "raw_entry": "Package: librust-rand-pcg-dev\nSource: rust-rand-pcg\nVersion: 0.3.1-2\nInstalled-Size: 64\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-rand-pcg+default-dev (= 0.3.1-2), librust-rand-pcg+serde-dev (= 0.3.1-2), librust-rand-pcg+serde1-dev (= 0.3.1-2), librust-rand-pcg-0+default-dev (= 0.3.1-2), librust-rand-pcg-0+serde-dev (= 0.3.1-2), librust-rand-pcg-0+serde1-dev (= 0.3.1-2), librust-rand-pcg-0-dev (= 0.3.1-2), librust-rand-pcg-0.3+default-dev (= 0.3.1-2), librust-rand-pcg-0.3+serde-dev (= 0.3.1-2), librust-rand-pcg-0.3+serde1-dev (= 0.3.1-2), librust-rand-pcg-0.3-dev (= 0.3.1-2), librust-rand-pcg-0.3.1+default-dev (= 0.3.1-2), librust-rand-pcg-0.3.1+serde-dev (= 0.3.1-2), librust-rand-pcg-0.3.1+serde1-dev (= 0.3.1-2), librust-rand-pcg-0.3.1-dev (= 0.3.1-2)\nDepends: librust-rand-core-0.6+default-dev, librust-serde-1+default-dev, librust-serde-1+derive-dev\nDescription: Selected PCG random number generators - Rust source code\nMulti-Arch: same\nHomepage: https://rust-random.github.io/book\nDescription-md5: ad38dd9dd59a7668cbe98582d03366cc\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-rand-pcg/librust-rand-pcg-dev_0.3.1-2_amd64.deb\nSize: 14120\nMD5sum: ffcb71158b657676fa95aee3a21fdc31\nSHA256: dbe09bc4a3fa70e45b30afd5478e305850debd45c2e091ffba5c746372b6d8e3"
+}

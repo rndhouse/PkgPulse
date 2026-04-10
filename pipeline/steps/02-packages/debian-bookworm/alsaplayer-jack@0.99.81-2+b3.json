@@ -1,0 +1,8 @@
+{
+  "package_id": "alsaplayer-jack@0.99.81-2+b3",
+  "homepage": "http://alsaplayer.sourceforge.net/",
+  "maintainer": "Paul Brossier <piem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3f527bd62c815c81cb3c59ee84a0ffa0ebf34be9e76878e517c1617aeac235a3",
+  "raw_entry": "Package: alsaplayer-jack\nSource: alsaplayer (0.99.81-2)\nVersion: 0.99.81-2+b3\nInstalled-Size: 52\nMaintainer: Paul Brossier <piem@debian.org>\nArchitecture: amd64\nProvides: alsaplayer-output\nDepends: libc6 (>= 2.34), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125\nRecommends: alsaplayer-common\nDescription: alsaplayer output module for JACK\nHomepage: http://alsaplayer.sourceforge.net/\nDescription-md5: 1d16b9d68fd8b0f5fac2c90fdc216ac8\nTag: admin::hardware, interface::graphical, interface::x11, role::plugin,\n role::program, sound::player, use::playing, works-with-format::mp3,\n works-with-format::oggvorbis, works-with-format::wav,\n works-with::audio, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/a/alsaplayer/alsaplayer-jack_0.99.81-2+b3_amd64.deb\nSize: 26764\nMD5sum: ef0313733b57dc8eb82c3e7b59f5dc0d\nSHA256: 3f527bd62c815c81cb3c59ee84a0ffa0ebf34be9e76878e517c1617aeac235a3"
+}

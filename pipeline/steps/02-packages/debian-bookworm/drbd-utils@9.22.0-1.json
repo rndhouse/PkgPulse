@@ -1,0 +1,8 @@
+{
+  "package_id": "drbd-utils@9.22.0-1",
+  "homepage": "https://www.drbd.org/",
+  "maintainer": "Debian DRBD Maintainers <debian-ha-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c0071c7c31f5ce1a0a966460a434d43f8db875aeaa260cf9767ee11da825b10b",
+  "raw_entry": "Package: drbd-utils\nVersion: 9.22.0-1\nInstalled-Size: 2136\nMaintainer: Debian DRBD Maintainers <debian-ha-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: drbd8-utils (<< 2:8.9.0)\nDepends: lsb-base (>= 3.0-6), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2), init-system-helpers (>= 1.51)\nRecommends: bsd-mailx | mailx\nSuggests: heartbeat\nBreaks: drbd8-utils (<< 2:8.9.0)\nDescription: RAID 1 over TCP/IP for Linux (user utilities)\nHomepage: https://www.drbd.org/\nDescription-md5: 7da3dade742b03d1a9c08b339123f93b\nSection: admin\nPriority: optional\nFilename: pool/main/d/drbd-utils/drbd-utils_9.22.0-1_amd64.deb\nSize: 730652\nMD5sum: 8fbf44b653e7b4310167d00e81b089e0\nSHA256: c0071c7c31f5ce1a0a966460a434d43f8db875aeaa260cf9767ee11da825b10b"
+}

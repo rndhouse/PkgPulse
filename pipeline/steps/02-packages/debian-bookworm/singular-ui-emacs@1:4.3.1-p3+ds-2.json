@@ -1,0 +1,8 @@
+{
+  "package_id": "singular-ui-emacs@1:4.3.1-p3+ds-2",
+  "homepage": "https://www.singular.uni-kl.de/",
+  "maintainer": "Debian Math Team <team+math@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ecdcd2021ee403560925b783658f6ef583b3aba8b36420e2cd9c39f01e44ed33",
+  "raw_entry": "Package: singular-ui-emacs\nSource: singular\nVersion: 1:4.3.1-p3+ds-2\nInstalled-Size: 514\nMaintainer: Debian Math Team <team+math@tracker.debian.org>\nArchitecture: amd64\nReplaces: singular (<< 4)\nDepends: singular-ui (= 1:4.3.1-p3+ds-2), emacs, libc6 (>= 2.34), libsingular4m3n0 (>= 1:4.3.1-p3+ds)\nRecommends: singular-doc (= 1:4.3.1-p3+ds-2)\nBreaks: singular (<< 4)\nDescription: Computer Algebra System for Polynomial Computations -- emacs user interface\nMulti-Arch: foreign\nHomepage: https://www.singular.uni-kl.de/\nDescription-md5: d092d1fef4ad68f89931846f01270b0e\nTag: uitoolkit::ncurses\nSection: math\nPriority: optional\nFilename: pool/main/s/singular/singular-ui-emacs_4.3.1-p3+ds-2_amd64.deb\nSize: 96788\nMD5sum: b8151eefbf9679f606dfcc004bcc4a75\nSHA256: ecdcd2021ee403560925b783658f6ef583b3aba8b36420e2cd9c39f01e44ed33"
+}

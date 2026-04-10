@@ -1,0 +1,8 @@
+{
+  "package_id": "dh-cmake@0.6.2",
+  "homepage": "https://gitlab.kitware.com/debian/dh-cmake",
+  "maintainer": "Kitware Debian Maintainers <debian@kitware.com>",
+  "original_maintainer": null,
+  "sha256": "3a039142955557f0ce0133daa749cdaf3320bcae1a361c4c54c19b05e8c549fc",
+  "raw_entry": "Package: dh-cmake\nVersion: 0.6.2\nInstalled-Size: 81\nMaintainer: Kitware Debian Maintainers <debian@kitware.com>\nArchitecture: all\nProvides: dh-cmake-compat (= 1), dh-sequence-cmake, dh-sequence-cpack, dh-sequence-ctest\nDepends: python3-debian, python3:any, perl:any, debhelper, dpkg-dev\nRecommends: cmake (>= 3.15)\nDescription: Debhelper programs for CMake projects\nMulti-Arch: foreign\nHomepage: https://gitlab.kitware.com/debian/dh-cmake\nDescription-md5: 0c18e1a368df5d3779590e9d6c5dbcda\nSection: devel\nPriority: optional\nFilename: pool/main/d/dh-cmake/dh-cmake_0.6.2_all.deb\nSize: 17508\nMD5sum: 27b3d427c4ae772cf8290b13130c3fff\nSHA256: 3a039142955557f0ce0133daa749cdaf3320bcae1a361c4c54c19b05e8c549fc"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "po-debconf@1.0.21+nmu1",
+  "homepage": null,
+  "maintainer": "Herbert Parentes Fortes Neto <hpfn@debian.org>",
+  "original_maintainer": null,
+  "sha256": "613e31942c17b582e8c76db1077240f177f2f67bad22e5f4f8e5bee523d6f54b",
+  "raw_entry": "Package: po-debconf\nVersion: 1.0.21+nmu1\nInstalled-Size: 414\nMaintainer: Herbert Parentes Fortes Neto <hpfn@debian.org>\nArchitecture: all\nDepends: gettext (>= 0.16), intltool-debian (>= 0.34.2+20060512), perl, sensible-utils\nRecommends: libcompress-zlib-perl, libmail-sendmail-perl\nSuggests: libmail-box-perl\nDescription: tool for managing templates file translations with gettext\nMulti-Arch: foreign\nDescription-md5: 9b8d8c3d86385b50bed63dfff0c588b1\nTag: devel::i18n, implemented-in::perl, interface::commandline,\n role::program, scope::utility, suite::debian, works-with-format::po\nSection: devel\nPriority: optional\nFilename: pool/main/p/po-debconf/po-debconf_1.0.21+nmu1_all.deb\nSize: 247668\nMD5sum: 01b5728773ad7b560faf44929a8a0e77\nSHA256: 613e31942c17b582e8c76db1077240f177f2f67bad22e5f4f8e5bee523d6f54b"
+}

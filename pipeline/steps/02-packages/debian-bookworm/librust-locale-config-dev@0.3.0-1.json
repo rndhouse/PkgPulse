@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-locale-config-dev@0.3.0-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "461df868ded6c38e1ed2e97e1f578df2f26049d409994e79e3133734d40ea8b3",
+  "raw_entry": "Package: librust-locale-config-dev\nSource: rust-locale-config\nVersion: 0.3.0-1\nInstalled-Size: 97\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-locale-config+default-dev (= 0.3.0-1), librust-locale-config-0+default-dev (= 0.3.0-1), librust-locale-config-0-dev (= 0.3.0-1), librust-locale-config-0.3+default-dev (= 0.3.0-1), librust-locale-config-0.3-dev (= 0.3.0-1), librust-locale-config-0.3.0+default-dev (= 0.3.0-1), librust-locale-config-0.3.0-dev (= 0.3.0-1)\nDepends: librust-lazy-static-1+default-dev, librust-regex-1+default-dev\nDescription: Maintains locale preferences for process and thread and initialises them by inspecting the system for user preference - Rust source code\nMulti-Arch: same\nDescription-md5: 3672f592f2de614172f0ca262a5a1c3b\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-locale-config/librust-locale-config-dev_0.3.0-1_amd64.deb\nSize: 20484\nMD5sum: 2fab78d55686e8da92abaa791a149434\nSHA256: 461df868ded6c38e1ed2e97e1f578df2f26049d409994e79e3133734d40ea8b3"
+}

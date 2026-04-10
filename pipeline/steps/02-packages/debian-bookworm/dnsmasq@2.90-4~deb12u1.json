@@ -1,0 +1,8 @@
+{
+  "package_id": "dnsmasq@2.90-4~deb12u1",
+  "homepage": "https://www.thekelleys.org.uk/dnsmasq/doc.html",
+  "maintainer": "Simon Kelley <simon@thekelleys.org.uk>",
+  "original_maintainer": null,
+  "sha256": "adb6d7d074ccb442722ba70611d4c867305319baa21f7c26959c95386e9961fe",
+  "raw_entry": "Package: dnsmasq\nVersion: 2.90-4~deb12u1\nInstalled-Size: 152\nMaintainer: Simon Kelley <simon@thekelleys.org.uk>\nArchitecture: all\nDepends: netbase, dnsmasq-base, runit-helper (>= 2.14.0~)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: resolvconf\nConflicts: resolvconf (<< 1.15), runit (<< 2.1.2-51~)\nBreaks: runit (<< 2.1.2-51~)\nDescription: Small caching DNS proxy and DHCP/TFTP server - system daemon\nHomepage: https://www.thekelleys.org.uk/dnsmasq/doc.html\nDescription-md5: 7b36911676b04203658c6857a166934f\nTag: admin::boot, admin::file-distribution, implemented-in::c,\n interface::daemon, network::server, protocol::dhcp, protocol::dns,\n protocol::tftp, role::program, scope::utility, use::configuring,\n use::proxying, works-with::file\nSection: net\nPriority: optional\nFilename: pool/main/d/dnsmasq/dnsmasq_2.90-4~deb12u1_all.deb\nSize: 66128\nMD5sum: ca89bdd64390b47240b914f1ca3d152c\nSHA256: adb6d7d074ccb442722ba70611d4c867305319baa21f7c26959c95386e9961fe"
+}

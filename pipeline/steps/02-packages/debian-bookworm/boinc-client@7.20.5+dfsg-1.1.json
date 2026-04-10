@@ -1,0 +1,8 @@
+{
+  "package_id": "boinc-client@7.20.5+dfsg-1.1",
+  "homepage": "https://boinc.berkeley.edu/",
+  "maintainer": "Debian BOINC Maintainers <pkg-boinc-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2b0778a472a88efe575372216d010fd163fbf5548fa2880d2b0b5e902080096b",
+  "raw_entry": "Package: boinc-client\nSource: boinc\nVersion: 7.20.5+dfsg-1.1\nInstalled-Size: 1441\nMaintainer: Debian BOINC Maintainers <pkg-boinc-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: debconf (>= 0.5) | debconf-2.0, python3:any, libboinc7 (= 7.20.5+dfsg-1.1), libc6 (>= 2.34), libcurl4 (>= 7.16.2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), libx11-6, libxss1, zlib1g (>= 1:1.1.4), adduser, ca-certificates, lsb-base (>= 3.0-6)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: boinc-manager, boinc-client-opencl, boinc-client-nvidia-cuda, x11-xserver-utils\nDescription: core client for the BOINC distributed computing infrastructure\nHomepage: https://boinc.berkeley.edu/\nDescription-md5: 9bd4f63a5f0f805b9edce1e36fefff24\nTag: field::astronomy, field::biology, field::chemistry, field::mathematics,\n field::physics, field::statistics, implemented-in::c++,\n interface::commandline, network::client, protocol::http, role::program,\n use::TODO\nSection: net\nPriority: optional\nFilename: pool/main/b/boinc/boinc-client_7.20.5+dfsg-1.1_amd64.deb\nSize: 477724\nMD5sum: 89d729e7774e03bdabeb3c8c65be178c\nSHA256: 2b0778a472a88efe575372216d010fd163fbf5548fa2880d2b0b5e902080096b"
+}

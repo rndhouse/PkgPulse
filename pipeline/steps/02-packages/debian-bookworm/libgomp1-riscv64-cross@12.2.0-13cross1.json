@@ -1,0 +1,8 @@
+{
+  "package_id": "libgomp1-riscv64-cross@12.2.0-13cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0c2160b396ab941ba6bdf8a002c379dcafd8a4931f6964bd275ea610bad28b7b",
+  "raw_entry": "Package: libgomp1-riscv64-cross\nSource: gcc-12-cross-ports (12)\nVersion: 12.2.0-13cross1\nInstalled-Size: 202\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nDepends: gcc-12-cross-base-ports (= 12.2.0-13cross1), libc6-riscv64-cross (>= 2.36)\nDescription: GCC OpenMP (GOMP) support library\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-13)\nDescription-md5: 9651123458dd1bf3c162dfb6a6292ff4\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-ports/libgomp1-riscv64-cross_12.2.0-13cross1_all.deb\nSize: 97640\nMD5sum: b4b7dce1a5a9c400602d93a22cf2e393\nSHA256: 0c2160b396ab941ba6bdf8a002c379dcafd8a4931f6964bd275ea610bad28b7b"
+}

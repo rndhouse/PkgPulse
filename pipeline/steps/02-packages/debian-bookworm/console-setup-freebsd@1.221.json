@@ -1,0 +1,8 @@
+{
+  "package_id": "console-setup-freebsd@1.221",
+  "homepage": null,
+  "maintainer": "Debian Install System Team <debian-boot@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f607238f5ee6cf1e5f2cb7b7a94ec437f7973788f715164fcd143efc047d9906",
+  "raw_entry": "Package: console-setup-freebsd\nSource: console-setup\nVersion: 1.221\nInstalled-Size: 1386\nMaintainer: Debian Install System Team <debian-boot@lists.debian.org>\nArchitecture: all\nReplaces: console-setup (<< 1.71)\nDepends: vidcontrol, kbdcontrol, keyboard-configuration (= 1.221), init-system-helpers (>= 1.29~) | initscripts\nSuggests: console-setup\nConflicts: console-setup-linux\nBreaks: console-setup (<< 1.71)\nDescription: FreeBSD specific part of console-setup\nMulti-Arch: foreign\nDescription-md5: cd542f45d64a83113e5c37b3bd674c5a\nSection: utils\nPriority: optional\nFilename: pool/main/c/console-setup/console-setup-freebsd_1.221_all.deb\nSize: 124348\nMD5sum: 6376af886d4f61d92ebfff52137428d1\nSHA256: f607238f5ee6cf1e5f2cb7b7a94ec437f7973788f715164fcd143efc047d9906"
+}

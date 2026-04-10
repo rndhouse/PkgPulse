@@ -1,0 +1,8 @@
+{
+  "package_id": "busybox-syslogd@1:1.30.1-7ubuntu3",
+  "homepage": "http://www.busybox.net",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Install System Team <debian-boot@lists.debian.org>",
+  "sha256": "f34272352dfbadd4eab3e316e38a91c9eacbe114fd01747b2386520fd1757b06",
+  "raw_entry": "Package: busybox-syslogd\nArchitecture: all\nVersion: 1:1.30.1-7ubuntu3\nPriority: optional\nSection: utils\nSource: busybox\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Install System Team <debian-boot@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 72\nProvides: linux-kernel-log-daemon, system-log-daemon\nDepends: busybox (>> 1:1.30.1) | busybox-static (>> 1:1.30.1), lsb-base\nConflicts: linux-kernel-log-daemon, system-log-daemon\nFilename: pool/main/b/busybox/busybox-syslogd_1.30.1-7ubuntu3_all.deb\nSize: 4556\nMD5sum: 982ba8a504e953039310116806ad470a\nSHA1: c09b18e0eef539977647fbfe106725bdefeb61ca\nSHA256: f34272352dfbadd4eab3e316e38a91c9eacbe114fd01747b2386520fd1757b06\nSHA512: bea6e3d23fbd50dc40ed5664b13926826966e28526d707cf2d6566bc3fa41e2fb9f13be831aa7f88f8b3794f57d1ba0fcb81a3416e27dc780d02d805d7f33252\nHomepage: http://www.busybox.net\nDescription: Provides syslogd and klogd using busybox\nDescription-md5: 6d204aacbcadc9711030ab99f904ca3b"
+}

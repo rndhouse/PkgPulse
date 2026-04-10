@@ -1,0 +1,8 @@
+{
+  "package_id": "libfcgi0ldbl@2.4.2-2+deb12u1",
+  "homepage": "https://github.com/FastCGI-Archives",
+  "maintainer": "Boris Pek <tehnick@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9b287f5f0bdf558e2c81db7976a09b5ae35bf83a1c95dfd14f562cca26e5373d",
+  "raw_entry": "Package: libfcgi0ldbl\nSource: libfcgi\nVersion: 2.4.2-2+deb12u1\nInstalled-Size: 85\nMaintainer: Boris Pek <tehnick@debian.org>\nArchitecture: amd64\nReplaces: libfcgi0, libfcgi0c2\nProvides: libfcgi\nDepends: libc6 (>= 2.15), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)\nRecommends: libfcgi-bin (= 2.4.2-2+deb12u1)\nConflicts: libfcgi0, libfcgi0c2\nDescription: shared library of FastCGI\nMulti-Arch: same\nHomepage: https://github.com/FastCGI-Archives\nDescription-md5: 83e2f540578ce9b2f10a1eff6015c34a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libf/libfcgi/libfcgi0ldbl_2.4.2-2+deb12u1_amd64.deb\nSize: 24572\nMD5sum: eb21ffd1268b43ddea8e01dfbea8c868\nSHA256: 9b287f5f0bdf558e2c81db7976a09b5ae35bf83a1c95dfd14f562cca26e5373d"
+}

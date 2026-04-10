@@ -1,0 +1,8 @@
+{
+  "package_id": "pppoeconf@1.21+nmu3",
+  "homepage": null,
+  "maintainer": "Gregory Colpart <reg@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d8e9ed7c4c5773594f09ebc02dc87794cde5d52d98dbf1f845883e1078b5c59a",
+  "raw_entry": "Package: pppoeconf\nVersion: 1.21+nmu3\nInstalled-Size: 186\nMaintainer: Gregory Colpart <reg@debian.org>\nArchitecture: all\nDepends: whiptail-provider | whiptail, ppp (>= 2.4.2+20040428-2) | pppoe (>= 3.0), ppp (>= 2.4.1.uus2-4), gettext-base (>= 0.13), sed (>= 3.95), ifupdown (>= 0.7.44~), iproute2\nRecommends: locales\nSuggests: xdialog\nDescription: configures PPPoE/ADSL connections\nDescription-md5: b2f6333ac88113a7e9b6a150f4f3dc49\nTag: admin::configuring, hardware::modem, hardware::modem:dsl,\n implemented-in::shell, interface::text-mode, network::configuration,\n protocol::ethernet, role::program, scope::utility, use::configuring,\n use::dialing\nSection: net\nPriority: optional\nFilename: pool/main/p/pppoeconf/pppoeconf_1.21+nmu3_all.deb\nSize: 34500\nMD5sum: 177e4f754a57f4df8680353fd581a3e2\nSHA256: d8e9ed7c4c5773594f09ebc02dc87794cde5d52d98dbf1f845883e1078b5c59a"
+}

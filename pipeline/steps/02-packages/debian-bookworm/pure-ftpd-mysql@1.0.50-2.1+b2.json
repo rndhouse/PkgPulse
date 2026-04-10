@@ -1,0 +1,8 @@
+{
+  "package_id": "pure-ftpd-mysql@1.0.50-2.1+b2",
+  "homepage": "https://www.pureftpd.org/project/pure-ftpd/",
+  "maintainer": "Stefan Hornburg (Racke) <racke@linuxia.de>",
+  "original_maintainer": null,
+  "sha256": "f7f154d396bbad23cd903fc7f6fc60e7eafc14b42d248e72c51bb5efee1fbb6e",
+  "raw_entry": "Package: pure-ftpd-mysql\nSource: pure-ftpd (1.0.50-2.1)\nVersion: 1.0.50-2.1+b2\nInstalled-Size: 689\nMaintainer: Stefan Hornburg (Racke) <racke@linuxia.de>\nArchitecture: amd64\nReplaces: ftp-server, pure-ftpd\nProvides: ftp-server, pure-ftpd\nDepends: lsb-base (>= 3.2-14), pure-ftpd-common (= 1.0.50-2.1), libc6 (>= 2.33), libcap2 (>= 1:2.10), libcrypt1 (>= 1:4.1.0), libmariadb3 (>= 3.0.0), libpam0g (>= 0.99.7.1), libsodium23 (>= 1.0.10), libssl3 (>= 3.0.0), openbsd-inetd | inet-superserver\nConflicts: ftp-server, pure-ftpd\nDescription: Secure and efficient FTP server with MySQL user authentication\nHomepage: https://www.pureftpd.org/project/pure-ftpd/\nDescription-md5: d0b28646386ab85cff7e54614bef04c1\nTag: devel::lang:sql, interface::daemon, network::server, protocol::ftp,\n protocol::ssl, role::program, security::authentication, works-with::db,\n works-with::file\nSection: net\nPriority: optional\nFilename: pool/main/p/pure-ftpd/pure-ftpd-mysql_1.0.50-2.1+b2_amd64.deb\nSize: 178080\nMD5sum: 557a6f5acf3fe78113ec22ee7bfc4cc8\nSHA256: f7f154d396bbad23cd903fc7f6fc60e7eafc14b42d248e72c51bb5efee1fbb6e"
+}

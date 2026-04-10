@@ -1,0 +1,8 @@
+{
+  "package_id": "med-data@3.8.1",
+  "homepage": null,
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "317eb913253e8fff110b2c75296ea57c6cae2eb03c128089d9247b28f78673e3",
+  "raw_entry": "Package: med-data\nSource: debian-med\nVersion: 3.8.1\nInstalled-Size: 30\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nDepends: med-config (= 3.8.1), med-tasks (= 3.8.1)\nRecommends: python3-hl7\nSuggests: drugref.org, freediams, freemedforms-freedata, oscar\nDescription: Debian Med drug databases\nDescription-md5: f2586eac64a8f64d673b27e0520d06c9\nTag: field::medicine, role::metapackage\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-med/med-data_3.8.1_all.deb\nSize: 9012\nMD5sum: 6954d59e94bdfeb8c8df3bb74490d257\nSHA256: 317eb913253e8fff110b2c75296ea57c6cae2eb03c128089d9247b28f78673e3"
+}

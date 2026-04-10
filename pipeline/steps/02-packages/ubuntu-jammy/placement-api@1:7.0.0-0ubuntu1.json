@@ -1,0 +1,8 @@
+{
+  "package_id": "placement-api@1:7.0.0-0ubuntu1",
+  "homepage": "https://opendev.org/openstack/placement",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Openstack Maintainers <openstack@lists.launchpad.net>",
+  "sha256": "0bddd8ae0f9138e3e53db4495134709331dbab5d4873e7c32da56519e8a516a8",
+  "raw_entry": "Package: placement-api\nArchitecture: all\nVersion: 1:7.0.0-0ubuntu1\nPriority: optional\nSection: net\nSource: placement\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Openstack Maintainers <openstack@lists.launchpad.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 19\nDepends: apache2 | httpd, libapache2-mod-wsgi-py3, python3-placement (= 1:7.0.0-0ubuntu1)\nFilename: pool/main/p/placement/placement-api_7.0.0-0ubuntu1_all.deb\nSize: 2638\nMD5sum: cccbe85e0798c244a80351977b9c4cda\nSHA1: ed6194feb7299452cd53fa60c693d8862acc6383\nSHA256: 0bddd8ae0f9138e3e53db4495134709331dbab5d4873e7c32da56519e8a516a8\nSHA512: 7d16bcec3b184ffe071592c8a1551f7f206971fdf217afb90837590fd4c34e433ce173c4eff1104c67b317b48b7fb867d24299afd5b5dab7db1166bcbf9d21b7\nHomepage: https://opendev.org/openstack/placement\nDescription: OpenStack Placement - API\nDescription-md5: fe052d958adcf7177445c0e5013c5332"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "yaws@2.1.1+dfsg-2",
+  "homepage": "http://yaws.hyber.org/",
+  "maintainer": "Debian Erlang Packagers <pkg-erlang-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bc326c4fefc78563b39906b1d26d680938922b07b5687d1595cb6ef8e271d1b1",
+  "raw_entry": "Package: yaws\nVersion: 2.1.1+dfsg-2\nInstalled-Size: 164\nMaintainer: Debian Erlang Packagers <pkg-erlang-devel@lists.alioth.debian.org>\nArchitecture: all\nProvides: httpd, httpd-cgi\nDepends: erlang-yaws (>= 2.1.1+dfsg-2), adduser, ssl-cert\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: yaws-doc, yaws-chat, yaws-mail, yaws-wiki, yaws-yapp, erlang-yapp, logrotate\nDescription: High performance HTTP 1.1 webserver written in Erlang\nHomepage: http://yaws.hyber.org/\nDescription-md5: 4a42180ab7f74c5b48d3710d8bb249a1\nTag: implemented-in::TODO, interface::daemon, network::server,\n protocol::http, role::program, web::server\nSection: httpd\nPriority: optional\nFilename: pool/main/y/yaws/yaws_2.1.1+dfsg-2_all.deb\nSize: 84524\nMD5sum: fecb8969d2f4f00a51b67b2658d30cb3\nSHA256: bc326c4fefc78563b39906b1d26d680938922b07b5687d1595cb6ef8e271d1b1"
+}

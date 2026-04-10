@@ -1,0 +1,8 @@
+{
+  "package_id": "smitools@0.4.8+dfsg2-16",
+  "homepage": "http://www.ibr.cs.tu-bs.de/projects/libsmi/",
+  "maintainer": "Vincent Bernat <bernat@debian.org>",
+  "original_maintainer": null,
+  "sha256": "65ad02cf86818ff9c478ae93a735a8af243052377735e6fbcf6af99936fc3630",
+  "raw_entry": "Package: smitools\nSource: libsmi\nVersion: 0.4.8+dfsg2-16\nInstalled-Size: 617\nMaintainer: Vincent Bernat <bernat@debian.org>\nArchitecture: amd64\nReplaces: libsmi2ldbl (<= 0.4.8+dfsg2-4)\nDepends: libc6 (>= 2.4), libsmi2ldbl (>= 0.4.7)\nConflicts: libsmi2ldbl (<= 0.4.8+dfsg2-4)\nDescription: various tools operating on MIB module files\nHomepage: http://www.ibr.cs.tu-bs.de/projects/libsmi/\nDescription-md5: 5614c44e511affa0271218f6e95cba3e\nTag: role::shared-lib\nSection: net\nPriority: optional\nFilename: pool/main/libs/libsmi/smitools_0.4.8+dfsg2-16_amd64.deb\nSize: 213176\nMD5sum: 663f0fe8ec10cfca06d43fda1346e6d2\nSHA256: 65ad02cf86818ff9c478ae93a735a8af243052377735e6fbcf6af99936fc3630"
+}

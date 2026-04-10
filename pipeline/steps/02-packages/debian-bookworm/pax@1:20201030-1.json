@@ -1,0 +1,8 @@
+{
+  "package_id": "pax@1:20201030-1",
+  "homepage": "http://www.mirbsd.org/pax.htm",
+  "maintainer": "Thorsten Glaser <tg@mirbsd.de>",
+  "original_maintainer": null,
+  "sha256": "40a76bd38542f3fb0999285cf3bc2558302918547d5f7092d534057ea5833b66",
+  "raw_entry": "Package: pax\nVersion: 1:20201030-1\nInstalled-Size: 170\nMaintainer: Thorsten Glaser <tg@mirbsd.de>\nArchitecture: amd64\nDepends: libc6 (>= 2.26)\nEnhances: arj, binutils, cpio, dpkg, gzip, lha, libarchive-tools, p7zip, rar, star, tar, unrar, unzip, zip\nDescription: Portable Archive Interchange (cpio, pax, tar)\nMulti-Arch: foreign\nHomepage: http://www.mirbsd.org/pax.htm\nDescription-md5: 6a13dcd72d0208af12f4a865635b9dac\nTag: admin::backup, admin::file-distribution, admin::filesystem,\n devel::lang:c, devel::library, devel::packaging, implemented-in::c,\n interface::commandline, made-of::man, role::devel-lib,\n role::documentation, role::program, scope::utility, suite::bsd,\n use::compressing, use::converting, use::storing,\n works-with-format::TODO, works-with-format::tar, works-with::archive,\n works-with::file\nSection: utils\nPriority: optional\nFilename: pool/main/p/pax/pax_20201030-1_amd64.deb\nSize: 84268\nMD5sum: bdb06dd9e95a31df879a3f3c55709922\nSHA256: 40a76bd38542f3fb0999285cf3bc2558302918547d5f7092d534057ea5833b66"
+}

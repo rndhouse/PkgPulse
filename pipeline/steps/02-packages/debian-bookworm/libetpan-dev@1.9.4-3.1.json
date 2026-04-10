@@ -1,0 +1,8 @@
+{
+  "package_id": "libetpan-dev@1.9.4-3.1",
+  "homepage": "https://www.etpan.org/libetpan.html",
+  "maintainer": "Ricardo Mones <mones@debian.org>",
+  "original_maintainer": null,
+  "sha256": "267f3a10f5659356e9e599213ea95b3e192b6ffd8accbb20ca7a4a90f26fa746",
+  "raw_entry": "Package: libetpan-dev\nSource: libetpan\nVersion: 1.9.4-3.1\nInstalled-Size: 2465\nMaintainer: Ricardo Mones <mones@debian.org>\nArchitecture: amd64\nDepends: libetpan20 (= 1.9.4-3.1), libgnutls28-dev, liblockfile-dev, libsasl2-dev, libexpat1-dev, libcurl4-gnutls-dev (>= 7.16.4-5)\nSuggests: libetpan-doc\nDescription: mail handling library - development files\nHomepage: https://www.etpan.org/libetpan.html\nDescription-md5: c81bfd7d79260b0be60d87d2ddb4192c\nTag: devel::lang:c, devel::lang:c++, devel::library, implemented-in::c,\n mail::imap, protocol::imap, protocol::pop3, protocol::smtp,\n protocol::ssl, role::devel-lib, role::program, works-with::mail\nSection: libdevel\nPriority: optional\nFilename: pool/main/libe/libetpan/libetpan-dev_1.9.4-3.1_amd64.deb\nSize: 387748\nMD5sum: cd9252b5cb275e452072f3944e76c106\nSHA256: 267f3a10f5659356e9e599213ea95b3e192b6ffd8accbb20ca7a4a90f26fa746"
+}

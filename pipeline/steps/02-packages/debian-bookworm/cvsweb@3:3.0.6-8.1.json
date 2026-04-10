@@ -1,0 +1,8 @@
+{
+  "package_id": "cvsweb@3:3.0.6-8.1",
+  "homepage": "http://www.freebsd.org/projects/cvsweb.html",
+  "maintainer": "Daniel Leidert <dleidert@debian.org>",
+  "original_maintainer": null,
+  "sha256": "02f8ff70f00723758aaee6628327a140837a2a23f6694f42801bd2e2cf2d58c3",
+  "raw_entry": "Package: cvsweb\nVersion: 3:3.0.6-8.1\nInstalled-Size: 207\nMaintainer: Daniel Leidert <dleidert@debian.org>\nArchitecture: all\nDepends: apache2 | httpd, cvs, rcs, libipc-run-perl, libmime-tools-perl, liburi-perl\nSuggests: cvsgraph, enscript, libmime-types-perl, libcompress-zlib-perl, zip\nDescription: CGI interface to your CVS repository\nHomepage: http://www.freebsd.org/projects/cvsweb.html\nDescription-md5: a1de50af23045f23fe567826179544e7\nTag: devel::rcs, interface::commandline, interface::web, protocol::http,\n role::program, scope::utility, use::browsing, use::synchronizing,\n web::cgi\nSection: vcs\nPriority: optional\nFilename: pool/main/c/cvsweb/cvsweb_3.0.6-8.1_all.deb\nSize: 60700\nMD5sum: 137d4cabcdb9167b704394628e661e07\nSHA256: 02f8ff70f00723758aaee6628327a140837a2a23f6694f42801bd2e2cf2d58c3"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-sequoia-openpgp+flate2-dev@1.12.0-2",
+  "homepage": "https://sequoia-pgp.org/",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "d81e124a4cd27f78f4a710c6fc0af79dcd559c7ca0e8a84f197489b92772c53d",
+  "raw_entry": "Package: librust-sequoia-openpgp+flate2-dev\nSource: rust-sequoia-openpgp\nVersion: 1.12.0-2\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-sequoia-openpgp-1+flate2-dev (= 1.12.0-2), librust-sequoia-openpgp-1.12+flate2-dev (= 1.12.0-2), librust-sequoia-openpgp-1.12.0+flate2-dev (= 1.12.0-2)\nDepends: librust-sequoia-openpgp-dev (= 1.12.0-2), librust-flate2-1+default-dev (>= 1.0.1-~~)\nDescription: OpenPGP data types and associated machinery - feature \"flate2\"\nMulti-Arch: same\nHomepage: https://sequoia-pgp.org/\nDescription-md5: 9996f3f96c4ed052c45e3db1adcac78a\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-sequoia-openpgp/librust-sequoia-openpgp+flate2-dev_1.12.0-2_amd64.deb\nSize: 1228\nMD5sum: 3b7808efd3c496ce4e15966b955787c7\nSHA256: d81e124a4cd27f78f4a710c6fc0af79dcd559c7ca0e8a84f197489b92772c53d"
+}

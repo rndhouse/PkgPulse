@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-meter23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/api/rte__meter_8h.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a11dab50ea8546049e2cc66666387ac704c94abb18fafc7929824085e2c2a46c",
+  "raw_entry": "Package: librte-meter23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 40\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.2.5), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-meter runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/api/rte__meter_8h.html\nDescription-md5: 222ad5d49e5c7d9b624e70324c5993a6\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-meter23_22.11.11-0+deb12u1_amd64.deb\nSize: 14548\nMD5sum: 6e5ffaa72bee41c711a8311a93b324df\nSHA256: a11dab50ea8546049e2cc66666387ac704c94abb18fafc7929824085e2c2a46c"
+}

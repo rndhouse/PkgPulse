@@ -1,0 +1,8 @@
+{
+  "package_id": "libimobiledevice6@1.3.0-6+b3",
+  "homepage": "https://www.libimobiledevice.org/",
+  "maintainer": "gtkpod Maintainers <pkg-gtkpod-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "4c589fe058a85d0c680310ef35970dc12d73bcc4930be698400b01fa8c24bd99",
+  "raw_entry": "Package: libimobiledevice6\nSource: libimobiledevice (1.3.0-6)\nVersion: 1.3.0-6+b3\nInstalled-Size: 216\nMaintainer: gtkpod Maintainers <pkg-gtkpod-devel@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: libimobiledevice0, libimobiledevice1, libiphone0\nDepends: libc6 (>= 2.34), libplist3 (>= 2.2.0), libssl3 (>= 3.0.0), libusbmuxd6 (>= 2.0.2)\nRecommends: usbmuxd\nSuggests: libusbmuxd-tools\nConflicts: libiphone0\nDescription: Library for communicating with iPhone and other Apple devices\nMulti-Arch: same\nHomepage: https://www.libimobiledevice.org/\nDescription-md5: be0a750ab7829c97c09771c79a37b041\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libi/libimobiledevice/libimobiledevice6_1.3.0-6+b3_amd64.deb\nSize: 71736\nMD5sum: d16b6732d30d1add2c5521fb7b39a94b\nSHA256: 4c589fe058a85d0c680310ef35970dc12d73bcc4930be698400b01fa8c24bd99"
+}

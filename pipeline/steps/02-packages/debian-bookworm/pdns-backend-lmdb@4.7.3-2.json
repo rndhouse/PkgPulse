@@ -1,0 +1,8 @@
+{
+  "package_id": "pdns-backend-lmdb@4.7.3-2",
+  "homepage": "https://www.powerdns.com/",
+  "maintainer": "pdns packagers <pdns@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7dc1ebbd3cec5798519c1529f4ad84ac63d95863760ecd801a7ee0bba1c28c2b",
+  "raw_entry": "Package: pdns-backend-lmdb\nSource: pdns\nVersion: 4.7.3-2\nInstalled-Size: 520\nMaintainer: pdns packagers <pdns@packages.debian.org>\nArchitecture: amd64\nProvides: pdns-backend\nDepends: pdns-server (= 4.7.3-2), libboost-serialization1.74.0 (>= 1.74.0), libc6 (>= 2.33), libgcc-s1 (>= 3.0), liblmdb0 (>= 0.9.7), libstdc++6 (>= 11)\nDescription: LMDB backend for PowerDNS\nHomepage: https://www.powerdns.com/\nDescription-md5: b0f7cd9abdd3211559ee3cbffc9c4808\nSection: net\nPriority: optional\nFilename: pool/main/p/pdns/pdns-backend-lmdb_4.7.3-2_amd64.deb\nSize: 130872\nMD5sum: 3b38a7dafe923dd2f541bb2bd89fb828\nSHA256: 7dc1ebbd3cec5798519c1529f4ad84ac63d95863760ecd801a7ee0bba1c28c2b"
+}

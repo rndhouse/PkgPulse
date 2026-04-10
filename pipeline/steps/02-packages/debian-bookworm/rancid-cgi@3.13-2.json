@@ -1,0 +1,8 @@
+{
+  "package_id": "rancid-cgi@3.13-2",
+  "homepage": "https://www.shrubbery.net/rancid/",
+  "maintainer": "Roland Rosenfeld <roland@debian.org>",
+  "original_maintainer": null,
+  "sha256": "216e7944555247bc1881cf2cf6773aac3b6df0eeea3fadb561f232adf97b7b46",
+  "raw_entry": "Package: rancid-cgi\nSource: rancid\nVersion: 3.13-2\nInstalled-Size: 152\nMaintainer: Roland Rosenfeld <roland@debian.org>\nArchitecture: all\nDepends: liblockfile-simple-perl, rancid, perl:any\nSuggests: apache2 | httpd-cgi\nDescription: looking glass CGI based on rancid tools\nHomepage: https://www.shrubbery.net/rancid/\nDescription-md5: 1051f9fac0c291ac95e14e747073ebd2\nTag: implemented-in::perl, interface::web, role::program, scope::utility,\n use::monitor, web::cgi\nSection: net\nPriority: optional\nFilename: pool/main/r/rancid/rancid-cgi_3.13-2_all.deb\nSize: 80020\nMD5sum: 71f3966f481e6e47f3d87966cc6e1f62\nSHA256: 216e7944555247bc1881cf2cf6773aac3b6df0eeea3fadb561f232adf97b7b46"
+}

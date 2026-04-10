@@ -1,0 +1,8 @@
+{
+  "package_id": "kcat@1.7.1-2",
+  "homepage": "https://github.com/edenhill/kcat",
+  "maintainer": "Vincent Bernat <bernat@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c7634113d7db8e9ca840f7f865afd1d13b43014f2dcf591ed3b5744de80030d3",
+  "raw_entry": "Package: kcat\nSource: kafkacat\nVersion: 1.7.1-2\nInstalled-Size: 89\nMaintainer: Vincent Bernat <bernat@debian.org>\nArchitecture: amd64\nReplaces: kafkacat (<< 1.7.1-1~)\nDepends: libc6 (>= 2.34), librdkafka1 (>= 1.6.0), libyajl2 (>= 2.0.4)\nBreaks: kafkacat (<< 1.7.1-1~)\nDescription: producer and consumer for Apache Kafka\nHomepage: https://github.com/edenhill/kcat\nDescription-md5: 17587d0a1b21c8f3e1287f4979165812\nSection: net\nPriority: optional\nFilename: pool/main/k/kafkacat/kcat_1.7.1-2_amd64.deb\nSize: 33792\nMD5sum: 49e1425a3bd5a935b21a9a3ca9bd69dc\nSHA256: c7634113d7db8e9ca840f7f865afd1d13b43014f2dcf591ed3b5744de80030d3"
+}

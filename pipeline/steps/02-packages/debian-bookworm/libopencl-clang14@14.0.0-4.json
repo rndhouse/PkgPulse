@@ -1,0 +1,8 @@
+{
+  "package_id": "libopencl-clang14@14.0.0-4",
+  "homepage": "https://github.com/intel/opencl-clang",
+  "maintainer": "Debian OpenCL team <pkg-opencl-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cda693c0b761dd12a5e8019c2d8b965542b1deb457ae9f2522f329b5a2e70c4b",
+  "raw_entry": "Package: libopencl-clang14\nSource: opencl-clang-14\nVersion: 14.0.0-4\nInstalled-Size: 1113\nMaintainer: Debian OpenCL team <pkg-opencl-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libclang-cpp14 (>= 1:14.0.6), libgcc-s1 (>= 3.0), libllvm14, libllvmspirvlib14, libstdc++6 (>= 5.2)\nDescription: thin wrapper for clang\nMulti-Arch: same\nHomepage: https://github.com/intel/opencl-clang\nDescription-md5: 99773d47de61dea15893c5e8d11f91fe\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/opencl-clang-14/libopencl-clang14_14.0.0-4_amd64.deb\nSize: 96088\nMD5sum: 58b7a96ca1b4e649beed16c396536889\nSHA256: cda693c0b761dd12a5e8019c2d8b965542b1deb457ae9f2522f329b5a2e70c4b"
+}

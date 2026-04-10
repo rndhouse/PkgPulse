@@ -1,0 +1,8 @@
+{
+  "package_id": "login-duo@1.11.3-1+b1",
+  "homepage": "https://github.com/duosecurity/duo_unix",
+  "maintainer": "Kees Cook <kees@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7c5f907f82fc0e819d3fc2789f64d5278ea97824add39d03f3f57be8a52564b9",
+  "raw_entry": "Package: login-duo\nSource: duo-unix (1.11.3-1)\nVersion: 1.11.3-1+b1\nInstalled-Size: 67\nMaintainer: Kees Cook <kees@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libduo3 (= 1.11.3-1+b1), openssh-server\nDescription: login wrapper for Duo Security two-factor authentication\nHomepage: https://github.com/duosecurity/duo_unix\nDescription-md5: 28c159f9965c22a38a3e5576f42451ff\nSection: admin\nPriority: optional\nFilename: pool/main/d/duo-unix/login-duo_1.11.3-1+b1_amd64.deb\nSize: 21424\nMD5sum: ca0e4e282eb620558d7c786f8b80d6b7\nSHA256: 7c5f907f82fc0e819d3fc2789f64d5278ea97824add39d03f3f57be8a52564b9"
+}

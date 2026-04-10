@@ -1,0 +1,8 @@
+{
+  "package_id": "augur@20.0.0-1",
+  "homepage": "https://github.com/nextstrain/augur",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "af76cecb21ea71f78e4fbce03feac9056af9cfde8b4f9d20aeaf229fe38d000f",
+  "raw_entry": "Package: augur\nVersion: 20.0.0-1\nInstalled-Size: 829\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nDepends: python3-bcbio-gff, python3-biopython, python3-cvxopt, python3-isodate, python3-jsonschema, python3-networkx, python3-numpy, python3-packaging, python3-pandas, python3-pyfastx, python3-scipy, python3-treetime (>= 0.9.4), python3-xopen (>= 1.7.0-1~), python3:any (>= 3.11~), python3-boto3, python3-dendropy, python3-matplotlib, python3-schedule, python3-seaborn, python3-zstandard, seqmagick, python3-ipdb, mafft, raxml, fasttree, vcftools\nRecommends: iqtree\nDescription: pipeline components for real-time virus analysis\nHomepage: https://github.com/nextstrain/augur\nDescription-md5: e2aaa44840d7b632d0e95700bc100196\nSection: science\nPriority: optional\nFilename: pool/main/a/augur/augur_20.0.0-1_all.deb\nSize: 187288\nMD5sum: e3fe15acc709cc259fd3c65e7ae307be\nSHA256: af76cecb21ea71f78e4fbce03feac9056af9cfde8b4f9d20aeaf229fe38d000f"
+}

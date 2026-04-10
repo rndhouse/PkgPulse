@@ -1,0 +1,8 @@
+{
+  "package_id": "xfsprogs@6.1.0-1",
+  "homepage": "https://xfs.wiki.kernel.org/",
+  "maintainer": "XFS Development Team <linux-xfs@vger.kernel.org>",
+  "original_maintainer": null,
+  "sha256": "e2d2a60dd29d568b5724b66d9ff864305cec61a15e6ba842079398524e1c5718",
+  "raw_entry": "Package: xfsprogs\nVersion: 6.1.0-1\nInstalled-Size: 3444\nMaintainer: XFS Development Team <linux-xfs@vger.kernel.org>\nArchitecture: amd64\nReplaces: xfsdump (<< 3.0.0)\nProvides: fsck-backend\nDepends: libblkid1 (>= 2.17.2), libc6 (>= 2.34), libdevmapper1.02.1 (>= 2:1.02.20), libedit2 (>= 2.11-20080614-0), libicu72 (>= 72.1~rc-1~), libinih1 (>= 53), liburcu8 (>= 0.13.0), libuuid1 (>= 2.16), python3:any\nSuggests: xfsdump, acl, attr, quota\nBreaks: xfsdump (<< 3.0.0)\nDescription: Utilities for managing the XFS filesystem\nHomepage: https://xfs.wiki.kernel.org/\nDescription-md5: 11edfc24e752c0542cb7648c8934181f\nTag: admin::filesystem, interface::commandline, role::program,\n scope::utility, uitoolkit::ncurses\nSection: admin\nPriority: optional\nFilename: pool/main/x/xfsprogs/xfsprogs_6.1.0-1_amd64.deb\nSize: 992260\nMD5sum: e181912df9f6343c10eb635db5469747\nSHA256: e2d2a60dd29d568b5724b66d9ff864305cec61a15e6ba842079398524e1c5718"
+}

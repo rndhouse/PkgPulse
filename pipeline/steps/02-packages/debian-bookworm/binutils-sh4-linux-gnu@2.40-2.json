@@ -1,0 +1,8 @@
+{
+  "package_id": "binutils-sh4-linux-gnu@2.40-2",
+  "homepage": "https://www.gnu.org/software/binutils/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8489b313488bce6734403ba148d58a81e09cbb74c9c6fbc1940a3f052439c677",
+  "raw_entry": "Package: binutils-sh4-linux-gnu\nSource: binutils\nVersion: 2.40-2\nInstalled-Size: 5077\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nDepends: binutils-common (= 2.40-2), libbinutils (>= 2.39.50), libc6 (>= 2.34), libjansson4 (>= 2.14), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: binutils-doc (= 2.40-2)\nBreaks: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nDescription: GNU binary utilities, for sh4-linux-gnu target\nMulti-Arch: allowed\nHomepage: https://www.gnu.org/software/binutils/\nDescription-md5: e61f3b77cc63b27f48701208c29346bc\nSection: devel\nPriority: optional\nFilename: pool/main/b/binutils/binutils-sh4-linux-gnu_2.40-2_amd64.deb\nSize: 1263492\nMD5sum: 3955220af6c844f2abe3f174d4c5af6b\nSHA256: 8489b313488bce6734403ba148d58a81e09cbb74c9c6fbc1940a3f052439c677"
+}

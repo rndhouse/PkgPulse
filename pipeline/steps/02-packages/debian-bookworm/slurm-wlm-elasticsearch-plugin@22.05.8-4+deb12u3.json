@@ -1,0 +1,8 @@
+{
+  "package_id": "slurm-wlm-elasticsearch-plugin@22.05.8-4+deb12u3",
+  "homepage": "http://slurm.schedmd.com",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6988f34f19b5b7255999346e7595aa71060eaa8a7d8af7c4d6bf9877c93083f0",
+  "raw_entry": "Package: slurm-wlm-elasticsearch-plugin\nSource: slurm-wlm\nVersion: 22.05.8-4+deb12u3\nInstalled-Size: 92\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nReplaces: slurm-wlm-basic-plugins (<< 22.05.7-1)\nDepends: libc6 (>= 2.34), libcurl4 (>= 7.16.2), slurm-wlm-basic-plugins (= 22.05.8-4+deb12u3)\nBreaks: slurm-wlm-basic-plugins (<< 22.05.7-1)\nDescription: Slurm Elasticsearch job-completion plugin\nHomepage: http://slurm.schedmd.com\nDescription-md5: 45fa7419e0b8a561d11ea762d312aeff\nSection: admin\nPriority: optional\nFilename: pool/main/s/slurm-wlm/slurm-wlm-elasticsearch-plugin_22.05.8-4+deb12u3_amd64.deb\nSize: 23808\nMD5sum: 56af9e012da7d492c9ec495eb6f74df0\nSHA256: 6988f34f19b5b7255999346e7595aa71060eaa8a7d8af7c4d6bf9877c93083f0"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libsysprof-4-dev@3.46.0-4",
+  "homepage": "https://wiki.gnome.org/Apps/Sysprof",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f4be3742ca1d72390e02178e1a2c3ac008eb15fc19eb164a896b9fd8e582054f",
+  "raw_entry": "Package: libsysprof-4-dev\nSource: sysprof\nVersion: 3.46.0-4\nInstalled-Size: 395\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: sysprof (<< 3.42.1-2~)\nProvides: libsysprof-capture-4-dev (= 3.46.0-4), libsysprof-ui-5-dev (= 3.46.0-4)\nDepends: libsysprof-4 (= 3.46.0-4), libsysprof-ui-5 (= 3.46.0-4), libadwaita-1-dev, libglib2.0-dev (>= 2.73.0), libgtk-4-dev (>= 4.6), libjson-glib-dev, libpolkit-gobject-1-dev (>= 0.105)\nBreaks: sysprof (<< 3.42.1-2~)\nDescription: development files for system-wide Linux profiler\nMulti-Arch: same\nHomepage: https://wiki.gnome.org/Apps/Sysprof\nDescription-md5: d88ef8dd65f8322b08d2178647b58a02\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/sysprof/libsysprof-4-dev_3.46.0-4_amd64.deb\nSize: 53884\nMD5sum: 967f076cae17f2e385a1d4bbe1a5c5c9\nSHA256: f4be3742ca1d72390e02178e1a2c3ac008eb15fc19eb164a896b9fd8e582054f"
+}

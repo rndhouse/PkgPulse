@@ -1,0 +1,8 @@
+{
+  "package_id": "firefox@1:1snap1-0ubuntu2",
+  "homepage": null,
+  "maintainer": "Ubuntu Mozilla Team <ubuntu-mozillateam@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "ddccd2ef5cc7291364ab4998e57d684aac993488ae561bb67ed31ddb617659cc",
+  "raw_entry": "Package: firefox\nArchitecture: amd64\nVersion: 1:1snap1-0ubuntu2\nPriority: optional\nSection: web\nOrigin: Ubuntu\nMaintainer: Ubuntu Mozilla Team <ubuntu-mozillateam@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 255\nProvides: gnome-www-browser, iceweasel, www-browser, x-www-browser\nPre-Depends: debconf, snapd\nDepends: debconf (>= 0.5) | debconf-2.0\nBreaks: firefox-dbg (<< 1:1snap1), firefox-dev (<< 1:1snap1), firefox-geckodriver (<< 1:1snap1), firefox-mozsymbols (<< 1:1snap1)\nReplaces: firefox-dbg (<< 1:1snap1), firefox-dev (<< 1:1snap1), firefox-geckodriver (<< 1:1snap1), firefox-mozsymbols (<< 1:1snap1)\nFilename: pool/main/f/firefox/firefox_1snap1-0ubuntu2_amd64.deb\nSize: 72292\nMD5sum: 4cfb8522595425213edbd3440dfaab6c\nSHA1: ec27ebd8fca2d918add69c94f1163b593fd4fb66\nSHA256: ddccd2ef5cc7291364ab4998e57d684aac993488ae561bb67ed31ddb617659cc\nSHA512: 35cb18af47666668b77357132f7786946fe2f90abba2fc5abd55f73124de672645a07ac97a6e12ca66b77d892f07356f3a69d8c321b5b657b39419b146681f2a\nDescription: Transitional package - firefox -> firefox snap\nTask: xubuntu-live, ubuntukylin-desktop\nDescription-md5: 28593f0f24b1284477e30b88c6717ba4"
+}

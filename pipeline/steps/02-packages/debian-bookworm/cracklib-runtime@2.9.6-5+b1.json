@@ -1,0 +1,8 @@
+{
+  "package_id": "cracklib-runtime@2.9.6-5+b1",
+  "homepage": "https://github.com/cracklib/cracklib",
+  "maintainer": "Jan Dittberner <jandd@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4bd0155302ac3885c4b30085eac3ffd9a81fe5a90f45b5fefee4f83cca9c0f57",
+  "raw_entry": "Package: cracklib-runtime\nSource: cracklib2 (2.9.6-5)\nVersion: 2.9.6-5+b1\nInstalled-Size: 585\nMaintainer: Jan Dittberner <jandd@debian.org>\nArchitecture: amd64\nDepends: file, libcrack2 (>= 2.9.6-5+b1), libc6 (>= 2.34)\nRecommends: wamerican | wordlist\nDescription: runtime support for password checker library cracklib2\nMulti-Arch: foreign\nHomepage: https://github.com/cracklib/cracklib\nDescription-md5: 735547e1edb1c58c3775b3a199b66896\nTag: implemented-in::c, implemented-in::shell, interface::commandline,\n role::program, scope::utility, security::authentication, use::checking,\n works-with::dictionary\nSection: admin\nPriority: optional\nFilename: pool/main/c/cracklib2/cracklib-runtime_2.9.6-5+b1_amd64.deb\nSize: 143160\nMD5sum: 495dae4e80a24e8530f8392b7c6edd2b\nSHA256: 4bd0155302ac3885c4b30085eac3ffd9a81fe5a90f45b5fefee4f83cca9c0f57"
+}

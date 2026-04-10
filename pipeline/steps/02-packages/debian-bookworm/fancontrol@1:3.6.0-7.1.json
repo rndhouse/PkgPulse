@@ -1,0 +1,8 @@
+{
+  "package_id": "fancontrol@1:3.6.0-7.1",
+  "homepage": "https://hwmon.wiki.kernel.org/lm_sensors",
+  "maintainer": "Aurelien Jarno <aurel32@debian.org>",
+  "original_maintainer": null,
+  "sha256": "660ebda3cd6bba3dab34cb864b8af2990d4a49bd39ce616be7b673c37b9271b4",
+  "raw_entry": "Package: fancontrol\nSource: lm-sensors\nVersion: 1:3.6.0-7.1\nInstalled-Size: 88\nMaintainer: Aurelien Jarno <aurel32@debian.org>\nArchitecture: all\nDepends: lsb-base (>= 3.2-13)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: utility to control the fan speed\nHomepage: https://hwmon.wiki.kernel.org/lm_sensors\nDescription-md5: 40bbe60666b413905e3697f812762e1c\nTag: admin::hardware, hardware::TODO, implemented-in::shell,\n interface::daemon, role::program, scope::utility, use::driver\nSection: utils\nPriority: optional\nFilename: pool/main/l/lm-sensors/fancontrol_3.6.0-7.1_all.deb\nSize: 30484\nMD5sum: 31780e6904ab15b765997124e56aee64\nSHA256: 660ebda3cd6bba3dab34cb864b8af2990d4a49bd39ce616be7b673c37b9271b4"
+}

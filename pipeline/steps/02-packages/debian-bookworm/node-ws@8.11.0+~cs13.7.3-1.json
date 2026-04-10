@@ -1,0 +1,8 @@
+{
+  "package_id": "node-ws@8.11.0+~cs13.7.3-1",
+  "homepage": "https://github.com/websockets/ws",
+  "maintainer": "Debian Javascript Maintainers <pkg-javascript-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e4881ce114146dbea21233b53ae41cff5d300698a3dd760e6ff84cd70deda92e",
+  "raw_entry": "Package: node-ws\nVersion: 8.11.0+~cs13.7.3-1\nInstalled-Size: 214\nMaintainer: Debian Javascript Maintainers <pkg-javascript-devel@lists.alioth.debian.org>\nArchitecture: all\nProvides: node-types-ws (= 8.5.3), node-wscat (= 5.2.0)\nDepends: node-commander, node-https-proxy-agent, node-read, nodejs:any\nBreaks: node-websocket-stream (<< 5.4.0-5~)\nDescription: RFC-6455 WebSocket implementation module for Node.js\nHomepage: https://github.com/websockets/ws\nDescription-md5: 5a19837e0b9c362ba5687c4cf1eb0560\nSection: javascript\nPriority: optional\nFilename: pool/main/n/node-ws/node-ws_8.11.0+~cs13.7.3-1_all.deb\nSize: 51064\nMD5sum: 343b37a975ba97c2ad2caabfff63572f\nSHA256: e4881ce114146dbea21233b53ae41cff5d300698a3dd760e6ff84cd70deda92e"
+}

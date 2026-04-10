@@ -1,0 +1,8 @@
+{
+  "package_id": "mistral-executor@15.0.0-1",
+  "homepage": "https://github.com/openstack/mistral",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ebeff583c14eecee60f934d4ea48f6ae25e98d9a643cbb82e6a7e614d7204cbc",
+  "raw_entry": "Package: mistral-executor\nSource: mistral\nVersion: 15.0.0-1\nInstalled-Size: 30\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, mistral-common (= 15.0.0-1), lsb-base (>= 3.0.6)\nDescription: OpenStack Workflow service - Executor\nHomepage: https://github.com/openstack/mistral\nDescription-md5: c4132be56beb4823d6aabf5d45be74d5\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/m/mistral/mistral-executor_15.0.0-1_all.deb\nSize: 8712\nMD5sum: f89bfae347b2cec7d1ce0b83fa6e0128\nSHA256: ebeff583c14eecee60f934d4ea48f6ae25e98d9a643cbb82e6a7e614d7204cbc"
+}

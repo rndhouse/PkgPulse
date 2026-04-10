@@ -1,0 +1,8 @@
+{
+  "package_id": "default-jre@2:1.11-72build2",
+  "homepage": "https://wiki.debian.org/Java/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "sha256": "cf9e079452824e8ccb331a6d301c08e782c2ddb6bffec9ad31ce50003980a7ce",
+  "raw_entry": "Package: default-jre\nArchitecture: amd64\nVersion: 2:1.11-72build2\nPriority: optional\nSection: interpreters\nSource: java-common (0.72build2)\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 6\nProvides: java-runtime, java10-runtime, java11-runtime, java2-runtime, java5-runtime, java6-runtime, java7-runtime, java8-runtime, java9-runtime\nDepends: default-jre-headless (= 2:1.11-72build2), openjdk-11-jre\nFilename: pool/main/j/java-common/default-jre_1.11-72build2_amd64.deb\nSize: 896\nMD5sum: 52db584df8499fc6020c3edd13a25475\nSHA1: 41b0e1d5a29a28c92ee48e925041cce5dd0547a6\nSHA256: cf9e079452824e8ccb331a6d301c08e782c2ddb6bffec9ad31ce50003980a7ce\nSHA512: 0798da0a3274791d920307d3715d7a8c5e5e38fa5575bbdd4a4d7ae6cdc6f15f7f02d56e2f929f20f79fb1fc95d0ee7b2de8afe63b44e73623922ad6298a7906\nHomepage: https://wiki.debian.org/Java/\nDescription: Standard Java or Java compatible Runtime\nCnf-Extra-Commands: java,jexec\nDescription-md5: 071b7a2f9baf048d89c849c14bcafb9e"
+}

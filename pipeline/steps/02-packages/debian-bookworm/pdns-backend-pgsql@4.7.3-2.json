@@ -1,0 +1,8 @@
+{
+  "package_id": "pdns-backend-pgsql@4.7.3-2",
+  "homepage": "https://www.powerdns.com/",
+  "maintainer": "pdns packagers <pdns@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6aea02c29e943e99b6c9d7f87b54f12c3409b19f0634241f57ba9606b4c12cdb",
+  "raw_entry": "Package: pdns-backend-pgsql\nSource: pdns\nVersion: 4.7.3-2\nInstalled-Size: 196\nMaintainer: pdns packagers <pdns@packages.debian.org>\nArchitecture: amd64\nProvides: pdns-backend\nDepends: pdns-server (= 4.7.3-2), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libpq5, libstdc++6 (>= 11)\nSuggests: postgresql\nDescription: PostgreSQL backend for PowerDNS\nHomepage: https://www.powerdns.com/\nDescription-md5: 501ecb3681ef432ff021a62b9e943751\nTag: devel::lang:sql, network::server, network::service, protocol::dns,\n role::program, role::shared-lib, works-with::db\nSection: net\nPriority: optional\nFilename: pool/main/p/pdns/pdns-backend-pgsql_4.7.3-2_amd64.deb\nSize: 51384\nMD5sum: 6e1f9275eb40cb8d7031894eb8fee9c5\nSHA256: 6aea02c29e943e99b6c9d7f87b54f12c3409b19f0634241f57ba9606b4c12cdb"
+}

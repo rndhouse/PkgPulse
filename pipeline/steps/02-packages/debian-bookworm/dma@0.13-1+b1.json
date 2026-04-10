@@ -1,0 +1,8 @@
+{
+  "package_id": "dma@0.13-1+b1",
+  "homepage": "https://github.com/corecode/dma",
+  "maintainer": "Arno Töll <arno@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a52af4f108058ba76a3c3188c685239051f2f5f3a15538efee97a795fbbeda57",
+  "raw_entry": "Package: dma\nSource: dma (0.13-1)\nVersion: 0.13-1+b1\nInstalled-Size: 161\nMaintainer: Arno Töll <arno@debian.org>\nArchitecture: amd64\nReplaces: mail-transport-agent\nProvides: mail-transport-agent\nDepends: ucf (>= 0.28), debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.33), libssl3 (>= 3.0.0)\nConflicts: mail-transport-agent\nDescription: lightweight mail transport agent\nMulti-Arch: foreign\nHomepage: https://github.com/corecode/dma\nDescription-md5: cf12c1952090646f2131dbbee7733f30\nTag: implemented-in::c, interface::daemon, mail::smtp, mail::transport-agent,\n protocol::smtp, protocol::ssl, role::program, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/d/dma/dma_0.13-1+b1_amd64.deb\nSize: 52128\nMD5sum: ccffad9ea6f04f1b10b551363b1b18b9\nSHA256: a52af4f108058ba76a3c3188c685239051f2f5f3a15538efee97a795fbbeda57"
+}

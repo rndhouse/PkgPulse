@@ -1,0 +1,8 @@
+{
+  "package_id": "slurmdbd@22.05.8-4+deb12u3",
+  "homepage": "http://slurm.schedmd.com",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3b7d6e0181d797debe97dc15aeac0cfea053a7a9d38550161a2022e19e74f397",
+  "raw_entry": "Package: slurmdbd\nSource: slurm-wlm\nVersion: 22.05.8-4+deb12u3\nInstalled-Size: 225\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), slurm-wlm-basic-plugins (= 22.05.8-4+deb12u3), slurm-wlm-mysql-plugin (= 22.05.8-4+deb12u3), munge, ucf\nDescription: Secure enterprise-wide interface to a database for Slurm\nHomepage: http://slurm.schedmd.com\nDescription-md5: 12414cec2d4629f45386e342015ae60c\nSection: admin\nPriority: optional\nFilename: pool/main/s/slurm-wlm/slurmdbd_22.05.8-4+deb12u3_amd64.deb\nSize: 76972\nMD5sum: 3b3d5536f8bc674eff2d0f7db6295a52\nSHA256: 3b7d6e0181d797debe97dc15aeac0cfea053a7a9d38550161a2022e19e74f397"
+}

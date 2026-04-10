@@ -1,0 +1,8 @@
+{
+  "package_id": "libpcre2-dev@10.42-1",
+  "homepage": "https://pcre.org/",
+  "maintainer": "Matthew Vernon <matthew@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f0ff485a26daae8f742a1566426f0d98f06cdaf19ee0cc24764e09eff1c99257",
+  "raw_entry": "Package: libpcre2-dev\nSource: pcre2\nVersion: 10.42-1\nInstalled-Size: 2588\nMaintainer: Matthew Vernon <matthew@debian.org>\nArchitecture: amd64\nDepends: libc-dev, libpcre2-8-0 (= 10.42-1), libpcre2-16-0 (= 10.42-1), libpcre2-32-0 (= 10.42-1), libpcre2-posix3 (= 10.42-1)\nConflicts: libpcre3-dev (<< 2:8.35-8)\nDescription: New Perl Compatible Regular Expression Library - development files\nMulti-Arch: same\nHomepage: https://pcre.org/\nDescription-md5: 83cd6126abdeb5c5410938130ac41e86\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/pcre2/libpcre2-dev_10.42-1_amd64.deb\nSize: 753232\nMD5sum: 25dca01b4ad6ac7ccebe3ad8355c8883\nSHA256: f0ff485a26daae8f742a1566426f0d98f06cdaf19ee0cc24764e09eff1c99257"
+}

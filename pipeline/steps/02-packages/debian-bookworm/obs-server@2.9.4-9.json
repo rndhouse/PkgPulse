@@ -1,0 +1,8 @@
+{
+  "package_id": "obs-server@2.9.4-9",
+  "homepage": "http://en.opensuse.org/Build_Service",
+  "maintainer": "Debian Ruby Extras Maintainers <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fed13fdb890c94dd817e220a5870c8789617ce1d75b5ac0ceba0ca144c214801",
+  "raw_entry": "Package: obs-server\nSource: open-build-service\nVersion: 2.9.4-9\nInstalled-Size: 2167\nMaintainer: Debian Ruby Extras Maintainers <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: apt-utils, adduser, diffutils, git, libbssolv-perl, libcompress-raw-zlib-perl, libfile-sync-perl, libjson-xs-perl, libnet-ssleay-perl, libsocket-msghdr-perl, libxml-parser-perl, libxml-simple-perl, obs-build, obs-productconverter (>= 2.9.4-9), patch, reprepro, sysvinit-utils (>= 2.88dsf-59)\nRecommends: createrepo, dpkg-dev, gnupg2, lvm2, obs-signd, slpd, yum\nDescription: Open Build Service (server component)\nHomepage: http://en.opensuse.org/Build_Service\nDescription-md5: dcd435a6677e0616154345368fe98de9\nSection: devel\nPriority: optional\nFilename: pool/main/o/open-build-service/obs-server_2.9.4-9_all.deb\nSize: 388920\nMD5sum: 0bdf57db5fe51ba639edbaae61a29e92\nSHA256: fed13fdb890c94dd817e220a5870c8789617ce1d75b5ac0ceba0ca144c214801"
+}

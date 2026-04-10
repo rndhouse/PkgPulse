@@ -1,0 +1,8 @@
+{
+  "package_id": "printer-driver-min12xxw@0.0.9-11build2",
+  "homepage": "http://www.hinterbergen.de/mala/min12xxw/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Printing Team <debian-printing@lists.debian.org>",
+  "sha256": "b12b285488e05efc316a2dc8dc70a54611358101cdcc503ff3051d2dc0d4fa19",
+  "raw_entry": "Package: printer-driver-min12xxw\nArchitecture: amd64\nVersion: 0.0.9-11build2\nPriority: optional\nSection: text\nSource: min12xxw\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Printing Team <debian-printing@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 102\nDepends: libc6 (>= 2.34)\nRecommends: cups, ghostscript, foomatic-db-compressed-ppds | foomatic-db\nBreaks: min12xxw (<< 0.0.9-6~)\nReplaces: min12xxw (<< 0.0.9-6~)\nFilename: pool/main/m/min12xxw/printer-driver-min12xxw_0.0.9-11build2_amd64.deb\nSize: 47738\nMD5sum: 010e78fae9d2bf869e76ca7223efee65\nSHA1: 5f745c062e788f441491c570fa53f0e07bd140a1\nSHA256: b12b285488e05efc316a2dc8dc70a54611358101cdcc503ff3051d2dc0d4fa19\nSHA512: 7d2383bf20c8f14e64d052ef781b2b43f6541a4766b081211d6a3d72e8da4de35038f94fdb5138ca33abe75022710adf97e593cf7b6c4d67a8927feb2cb6c9fa\nHomepage: http://www.hinterbergen.de/mala/min12xxw/\nDescription: printer driver for KonicaMinolta PagePro 1[234]xxW\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-desktop-raspi, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 5ec688dce306d6ec828b6ad200918b13"
+}

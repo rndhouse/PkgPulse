@@ -1,0 +1,8 @@
+{
+  "package_id": "lib32z1@1:1.2.11.dfsg-2ubuntu9",
+  "homepage": "http://zlib.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Mark Brown <broonie@debian.org>",
+  "sha256": "77bca400f17249c6659fef577b935254d4b26637b3e365d2a15afa13babf3f6a",
+  "raw_entry": "Package: lib32z1\nArchitecture: amd64\nVersion: 1:1.2.11.dfsg-2ubuntu9\nPriority: optional\nSection: libs\nSource: zlib\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Mark Brown <broonie@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 169\nDepends: libc6-i386 (>= 2.4)\nConflicts: libc6-i386 (<= 2.9-18)\nReplaces: ia32-libs (<< 1.5)\nFilename: pool/main/z/zlib/lib32z1_1.2.11.dfsg-2ubuntu9_amd64.deb\nSize: 59622\nMD5sum: a5e5ffeadc1b5ef072bc6ff3910db1ba\nSHA1: c8206d1369ca5013c428b4ac683f305e639a1603\nSHA256: 77bca400f17249c6659fef577b935254d4b26637b3e365d2a15afa13babf3f6a\nSHA512: 28355068c66bfa21e256721741d9faae52a1c8f0b6ffe74f1f4ed7cc0778b20c059d7020da541e3159cfb5174a8b8e1941b28626f7609cef8ffaa0ff0e825384\nHomepage: http://zlib.net/\nDescription: compression library - 32 bit runtime\nDescription-md5: 8844cb824b8b6f7b621a350ef76f732a"
+}

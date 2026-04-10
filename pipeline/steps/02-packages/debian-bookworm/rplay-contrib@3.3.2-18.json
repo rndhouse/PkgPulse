@@ -1,0 +1,8 @@
+{
+  "package_id": "rplay-contrib@3.3.2-18",
+  "homepage": "http://rplay.doit.org/",
+  "maintainer": "Thorsten Alteholz <debian@alteholz.de>",
+  "original_maintainer": null,
+  "sha256": "0502e041503cc337a1a0961c041f2f67c8fb870a2aa42358772477a3f25a9021",
+  "raw_entry": "Package: rplay-contrib\nSource: rplay\nVersion: 3.3.2-18\nInstalled-Size: 62\nMaintainer: Thorsten Alteholz <debian@alteholz.de>\nArchitecture: amd64\nReplaces: rplay (<< 3.3.2-9)\nDepends: libc6 (>= 2.7), librplay3 (>= 3.3.2-2), librplay-perl, perl:any\nBreaks: rplay (<< 3.3.2-9)\nDescription: rplay network audio system - contributed binaries\nHomepage: http://rplay.doit.org/\nDescription-md5: e208080f5881c3e1317c1b6db4b8f117\nTag: interface::daemon, mail::notification, network::client, role::program,\n sound::player, use::playing, use::proxying, works-with::audio,\n works-with::mail\nSection: sound\nPriority: optional\nFilename: pool/main/r/rplay/rplay-contrib_3.3.2-18_amd64.deb\nSize: 35264\nMD5sum: af4a021aaa80cb05fb9c2b06d7ec3836\nSHA256: 0502e041503cc337a1a0961c041f2f67c8fb870a2aa42358772477a3f25a9021"
+}

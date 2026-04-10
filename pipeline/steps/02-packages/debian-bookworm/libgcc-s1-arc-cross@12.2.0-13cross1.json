@@ -1,0 +1,8 @@
+{
+  "package_id": "libgcc-s1-arc-cross@12.2.0-13cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2d3b5db0a4c5be866ee37bb3355c99cdd443724f45571c2912a48d39b64891bd",
+  "raw_entry": "Package: libgcc-s1-arc-cross\nSource: gcc-12-cross-ports (12)\nVersion: 12.2.0-13cross1\nInstalled-Size: 66\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nReplaces: libgcc1-arc-cross (<< 1:10)\nProvides: libgcc-s1-arc-dcv1, libgcc1-arc-cross (= 1:12.2.0-13)\nDepends: gcc-12-cross-base-ports (= 12.2.0-13cross1)\nBreaks: libgcc1-arc-cross (<< 1:10)\nDescription: GCC support library (arc)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-13)\nDescription-md5: f1dd02eb9c82acc89587dafda7b5f644\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-ports/libgcc-s1-arc-cross_12.2.0-13cross1_all.deb\nSize: 25656\nMD5sum: baf09c0927e0b6d3d203fb94a9ae47eb\nSHA256: 2d3b5db0a4c5be866ee37bb3355c99cdd443724f45571c2912a48d39b64891bd"
+}

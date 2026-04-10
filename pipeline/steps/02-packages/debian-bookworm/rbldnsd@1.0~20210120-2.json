@@ -1,0 +1,8 @@
+{
+  "package_id": "rbldnsd@1.0~20210120-2",
+  "homepage": null,
+  "maintainer": "Marco d'Itri <md@linux.it>",
+  "original_maintainer": null,
+  "sha256": "4b3d929aa243c9ebfd043ca0491db7c453115764f2acaef9cc14075ffe0b5a44",
+  "raw_entry": "Package: rbldnsd\nVersion: 1.0~20210120-2\nInstalled-Size: 204\nMaintainer: Marco d'Itri <md@linux.it>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libsystemd0, zlib1g (>= 1:1.1.4), systemd | systemd-standalone-sysusers | systemd-sysusers, adduser\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: small nameserver daemon designed for DNSBLs\nMulti-Arch: foreign\nDescription-md5: 5851b01780ba19218d00417a244c5312\nTag: implemented-in::c, interface::daemon, network::server, protocol::dns,\n role::program\nSection: net\nPriority: optional\nFilename: pool/main/r/rbldnsd/rbldnsd_1.0~20210120-2_amd64.deb\nSize: 95512\nMD5sum: 074f2b1fd0dfbfd7d2f2dbaf70644159\nSHA256: 4b3d929aa243c9ebfd043ca0491db7c453115764f2acaef9cc14075ffe0b5a44"
+}

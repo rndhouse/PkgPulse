@@ -1,0 +1,8 @@
+{
+  "package_id": "bilibop-rules@0.6.3",
+  "homepage": "https://un.poivron.org/~quidame/wiki/bilibop",
+  "maintainer": "Yann Amar <quidame@poivron.org>",
+  "original_maintainer": null,
+  "sha256": "282eb930b5788fa0a84647eaa3711bb606e0d1c3e1ed90b22919f44134db6562",
+  "raw_entry": "Package: bilibop-rules\nSource: bilibop\nVersion: 0.6.3\nInstalled-Size: 206\nMaintainer: Yann Amar <quidame@poivron.org>\nArchitecture: amd64\nProvides: bilibop-device-policy\nDepends: bilibop-common (= 0.6.3), udev (>= 242-6), debconf (>= 0.5) | debconf-2.0\nRecommends: initramfs-tools, lvm2 (>= 2.02.98)\nSuggests: bilibop-lockfs, cryptsetup, policykit-1, udisks2\nConflicts: bilibop-udev\nDescription: device management rules for OS running from external media\nHomepage: https://un.poivron.org/~quidame/wiki/bilibop\nDescription-md5: cfe08d416c4c1b4f05f9b5152a6086c2\nTag: admin::configuring, implemented-in::shell, role::plugin, role::program,\n suite::debian, use::configuring\nSection: admin\nPriority: optional\nFilename: pool/main/b/bilibop/bilibop-rules_0.6.3_amd64.deb\nSize: 65584\nMD5sum: 9de8045a87efc7c8f0671e04723988c5\nSHA256: 282eb930b5788fa0a84647eaa3711bb606e0d1c3e1ed90b22919f44134db6562"
+}

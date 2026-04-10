@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-keyring-pkcs11@40.0-3ubuntu2",
+  "homepage": "https://wiki.gnome.org/GnomeKeyring",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "sha256": "c1cc395c350db3391ecafc8b85c0da431ac2a77654d5e19dc5dc49c66bd9b0ba",
+  "raw_entry": "Package: gnome-keyring-pkcs11\nArchitecture: amd64\nVersion: 40.0-3ubuntu2\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: gnome-keyring\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 114\nDepends: libc6 (>= 2.14)\nBreaks: gnome-keyring (<< 3.27.4-2~)\nReplaces: gnome-keyring (<< 3.20.1-3)\nFilename: pool/main/g/gnome-keyring/gnome-keyring-pkcs11_40.0-3ubuntu2_amd64.deb\nSize: 28286\nMD5sum: 1aca934efd365f577077f6f754bfaf4c\nSHA1: b5d62650bfc0ecea0bd727dfe171cd9321b5f781\nSHA256: c1cc395c350db3391ecafc8b85c0da431ac2a77654d5e19dc5dc49c66bd9b0ba\nSHA512: f60e59f35d149b70bc588150cc40d592c9ea87841fe1607afc9212ac4f6d02a25a3d79db09d43ae2c3ad332d3dd6d62c619f632d7185484d5c4064a0f2355fe7\nHomepage: https://wiki.gnome.org/GnomeKeyring\nDescription: GNOME keyring module for the PKCS#11 module loading library\nTask: ubuntu-desktop-minimal, ubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-audio, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 152920d93477b7997fe4b21917dba91f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "backupninja@1.2.2-1",
+  "homepage": "https://0xacab.org/liberate/backupninja",
+  "maintainer": "Debian backupninja maintainers <pkg-backupninja@lists.riseup.net>",
+  "original_maintainer": null,
+  "sha256": "b69bf2bfd4a5744d133f679c60a78516a934801b08e978a28cdead90f1bea28b",
+  "raw_entry": "Package: backupninja\nVersion: 1.2.2-1\nInstalled-Size: 360\nMaintainer: Debian backupninja maintainers <pkg-backupninja@lists.riseup.net>\nArchitecture: all\nDepends: bash (>= 2.05b-26), dialog, gawk | mawk\nRecommends: bsd-mailx | mailx | mailutils\nSuggests: borgbackup, bzip2, debconf-utils, duplicity, fdisk | util-linux (<< 2.29.2-3~), genisoimage, hwinfo, mdadm, rdiff-backup, restic, rsync, subversion, trickle, wodim\nDescription: lightweight, extensible meta-backup system\nHomepage: https://0xacab.org/liberate/backupninja\nDescription-md5: 7850f72f7362557ccb29fc025cd58f05\nTag: admin::backup, implemented-in::shell, interface::commandline,\n role::program, scope::utility, use::storing, works-with::archive,\n works-with::file\nSection: admin\nPriority: optional\nFilename: pool/main/b/backupninja/backupninja_1.2.2-1_all.deb\nSize: 92104\nMD5sum: fa05c85755d7a977c87cf50307ebf495\nSHA256: b69bf2bfd4a5744d133f679c60a78516a934801b08e978a28cdead90f1bea28b"
+}

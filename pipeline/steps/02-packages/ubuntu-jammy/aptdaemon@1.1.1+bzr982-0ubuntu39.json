@@ -1,0 +1,8 @@
+{
+  "package_id": "aptdaemon@1.1.1+bzr982-0ubuntu39",
+  "homepage": "https://launchpad.net/aptdaemon",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Julian Andres Klode <jak@debian.org>",
+  "sha256": "45822f8a91e12a2d2f29c3b6595b6f8389b7bc3e8bdad47cf12eab0011e53298",
+  "raw_entry": "Package: aptdaemon\nArchitecture: all\nVersion: 1.1.1+bzr982-0ubuntu39\nPriority: extra\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Julian Andres Klode <jak@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 176\nDepends: python3:any (>= 3.2~), gir1.2-glib-2.0, python3-aptdaemon (= 1.1.1+bzr982-0ubuntu39), python3-gi, policykit-1\nBreaks: python3-aptdaemon.pkcompat, software-center (<< 1.1.21)\nReplaces: python3-aptdaemon.pkcompat\nFilename: pool/main/a/aptdaemon/aptdaemon_1.1.1+bzr982-0ubuntu39_all.deb\nSize: 12868\nMD5sum: 243fa092e36f8f90c7d29229b0522787\nSHA1: 7f6c5dad4a1328d5190b79c328181d48cfe40973\nSHA256: 45822f8a91e12a2d2f29c3b6595b6f8389b7bc3e8bdad47cf12eab0011e53298\nSHA512: de8775e61b832f183b515366ff077cac5f7984235d13fc1702fcc4adb8567ddeede6943d8c515729e7454566d498a392de9d82bb685cc6310c33907846e7e340\nHomepage: https://launchpad.net/aptdaemon\nDescription: transaction based package management service\nTask: ubuntu-desktop-minimal, ubuntu-desktop, xubuntu-desktop, lubuntu-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 5ed476246aefb12d0c1b0deb4818778b"
+}

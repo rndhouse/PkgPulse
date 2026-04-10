@@ -1,0 +1,8 @@
+{
+  "package_id": "xboard@4.9.1-2+b1",
+  "homepage": "https://savannah.gnu.org/projects/xboard/",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7bebc444fb6d8fe08c2ff82971209dbcdc61eaa6e358e9675e9fd11edac70d2e",
+  "raw_entry": "Package: xboard\nSource: xboard (4.9.1-2)\nVersion: 4.9.1-2+b1\nInstalled-Size: 3771\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.29), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.12.0), libgtk2.0-0 (>= 2.20.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), librsvg2-2 (>= 2.14.4)\nRecommends: fairymax, alsa-utils, xfonts-100dpi | xfonts-75dpi\nSuggests: x-terminal-emulator\nDescription: X Window System Chess Board\nHomepage: https://savannah.gnu.org/projects/xboard/\nDescription-md5: 21c31c49b973c741ce593433a81e4671\nTag: game::board, game::board:chess, implemented-in::c, interface::graphical,\n interface::x11, role::program, suite::gnu, uitoolkit::athena,\n uitoolkit::gtk, use::gameplaying, x11::application\nSection: games\nPriority: optional\nFilename: pool/main/x/xboard/xboard_4.9.1-2+b1_amd64.deb\nSize: 1400624\nMD5sum: f8bc01fb092dfd0d4498273a5a553ddb\nSHA256: 7bebc444fb6d8fe08c2ff82971209dbcdc61eaa6e358e9675e9fd11edac70d2e"
+}

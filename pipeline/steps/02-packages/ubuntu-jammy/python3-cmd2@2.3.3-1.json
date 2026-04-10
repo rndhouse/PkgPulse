@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-cmd2@2.3.3-1",
+  "homepage": "https://github.com/python-cmd2/cmd2",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Federico Ceratto <federico@debian.org>",
+  "sha256": "84383c01b295e170a7716e4d4614a55dad7d27485a8a0ae1d5f8b3f34a040e4e",
+  "raw_entry": "Package: python3-cmd2\nArchitecture: all\nVersion: 2.3.3-1\nPriority: optional\nSection: python\nSource: cmd2\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Federico Ceratto <federico@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 639\nPre-Depends: dpkg (>= 1.15.6~)\nDepends: python3-attr, python3-importlib-metadata | python3 (>> 3.8), python3-pyperclip, python3-typing-extensions | python3 (>> 3.8), python3-wcwidth, python3:any\nBreaks: python3-pyperclip (<< 1.6.0-1)\nFilename: pool/main/c/cmd2/python3-cmd2_2.3.3-1_all.deb\nSize: 124188\nMD5sum: 191e05cab965f76a08cbd9efd82d3641\nSHA1: 101c3caf71b26b15846e664826eeda9254b6ef7d\nSHA256: 84383c01b295e170a7716e4d4614a55dad7d27485a8a0ae1d5f8b3f34a040e4e\nSHA512: aeaa68e24e0c266334edf6f549be3192be1543da5b3849ccd7f9f81dd7e4dd04fd7e0e917bde33d28ff7a410a3e6dfbb9a99e54b9e1e8e8de3d9b0c26017ec05\nHomepage: https://github.com/python-cmd2/cmd2\nDescription: enhanced Python cmd module - Python 3.x\nDescription-md5: 12cecd9ac0c6d4ec43fb9a6b10f56b88"
+}

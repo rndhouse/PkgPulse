@@ -1,0 +1,8 @@
+{
+  "package_id": "smrtanalysis-dev@0~20210112",
+  "homepage": "https://www.pacb.com/products-and-services/analytical-software/smrt-analysis/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dc98760b6dc35c4d7fbfd90c77e7050e0acb4be569bf843d969e354d49a95e0c",
+  "raw_entry": "Package: smrtanalysis-dev\nSource: smrtanalysis\nVersion: 0~20210112\nInstalled-Size: 9\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: python3-pbcore, python3-pbcommand, python3-pbconsensuscore, libpbseq-dev, libpbbam-dev\nSuggests: python-pbgenomicconsensus, python-pbh5tools, python-pbalign, python-kineticstools\nDescription: develepment libraries for smrtanalysis\nHomepage: https://www.pacb.com/products-and-services/analytical-software/smrt-analysis/\nDescription-md5: 1a10b42e923f01861162fa9b4749811c\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/smrtanalysis/smrtanalysis-dev_0~20210112_amd64.deb\nSize: 3164\nMD5sum: 18f65ca6f6f50917a62b9885a731e3f8\nSHA256: dc98760b6dc35c4d7fbfd90c77e7050e0acb4be569bf843d969e354d49a95e0c"
+}

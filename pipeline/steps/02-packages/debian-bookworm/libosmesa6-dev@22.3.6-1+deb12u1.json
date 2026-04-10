@@ -1,0 +1,8 @@
+{
+  "package_id": "libosmesa6-dev@22.3.6-1+deb12u1",
+  "homepage": "https://mesa3d.org/",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3d748683b7f7f6c0acfd334e267abee800a4231a96a3df582b31c7f3d415ef95",
+  "raw_entry": "Package: libosmesa6-dev\nSource: mesa\nVersion: 22.3.6-1+deb12u1\nInstalled-Size: 51\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nReplaces: libosmesa-dev\nProvides: libosmesa-dev\nDepends: libosmesa6 (= 22.3.6-1+deb12u1), mesa-common-dev (= 22.3.6-1+deb12u1) | libgl-dev\nConflicts: libosmesa-dev\nDescription: Mesa Off-screen rendering extension -- development files\nMulti-Arch: same\nHomepage: https://mesa3d.org/\nDescription-md5: 9b1d7a0b3e6a2ea021f4443f42dcff4f\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/m/mesa/libosmesa6-dev_22.3.6-1+deb12u1_amd64.deb\nSize: 17880\nMD5sum: dbce3d2be721e4e116ca1efe01465f76\nSHA256: 3d748683b7f7f6c0acfd334e267abee800a4231a96a3df582b31c7f3d415ef95"
+}

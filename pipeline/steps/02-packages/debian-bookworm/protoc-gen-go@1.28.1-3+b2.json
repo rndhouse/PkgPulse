@@ -1,0 +1,8 @@
+{
+  "package_id": "protoc-gen-go@1.28.1-3+b2",
+  "homepage": "https://github.com/protocolbuffers/protobuf-go",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7525aa3f32d1c6b8af1252c40e015ea4dea481649d25b8df8e8ac401b2556776",
+  "raw_entry": "Package: protoc-gen-go\nSource: golang-google-protobuf (1.28.1-3)\nVersion: 1.28.1-3+b2\nInstalled-Size: 5877\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: amd64\nDepends: libprotobuf-dev, protobuf-compiler\nConflicts: golang-goprotobuf-dev, protoc-gen-go-1-3, protoc-gen-go-1-5\nDescription: Go plugin for protobuf compiler (APIv2)\nHomepage: https://github.com/protocolbuffers/protobuf-go\nBuilt-Using: golang-1.19 (= 1.19.8-2), golang-github-google-go-cmp (= 0.5.9-1)\nDescription-md5: de89c175b2d408de1772318ee6de510c\nSection: devel\nPriority: optional\nFilename: pool/main/g/golang-google-protobuf/protoc-gen-go_1.28.1-3+b2_amd64.deb\nSize: 1867000\nMD5sum: f393b59d5e36e102fc1be1d9901305b3\nSHA256: 7525aa3f32d1c6b8af1252c40e015ea4dea481649d25b8df8e8ac401b2556776"
+}

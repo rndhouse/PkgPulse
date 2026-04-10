@@ -1,0 +1,16 @@
+[
+  {
+    "input_name": "ubuntu-jammy",
+    "url": "https://archive.ubuntu.com/ubuntu/dists/jammy/main/binary-amd64/Packages.gz",
+    "archive_file": "ubuntu-jammy-packages.gz",
+    "extracted_file": "ubuntu-jammy-packages",
+    "archive_sha256": "712ee19b50fa5a5963b82b8dd00438f59ef1f088db8e3e042f4306d2b7c89c69"
+  },
+  {
+    "input_name": "debian-bookworm",
+    "url": "https://deb.debian.org/debian/dists/bookworm/main/binary-amd64/Packages.gz",
+    "archive_file": "debian-bookworm-packages.gz",
+    "extracted_file": "debian-bookworm-packages",
+    "archive_sha256": "7e408c3ccb488e4a3aa7bb6bfd895bdf530e9a2d6d7cfe22f04eb43d63280324"
+  }
+]

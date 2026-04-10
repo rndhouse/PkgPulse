@@ -1,0 +1,8 @@
+{
+  "package_id": "libopm-simulators@2022.10+ds-2",
+  "homepage": "http://opm-project.org",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c9ff1958b2b8082bf3ead0ac95727ec040416a5c7c0d3a5e3e6e4795fb54a880",
+  "raw_entry": "Package: libopm-simulators\nSource: opm-simulators\nVersion: 2022.10+ds-2\nInstalled-Size: 47123\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libopm-simulators1\nProvides: libopm-simulators-2022.10+ds\nDepends: libc6 (>= 2.32), libdune-common-2.9.0, libdune-geometry-2.9.0, libfmt9 (>= 9.1.0+ds1), libgcc-s1 (>= 3.0), libopenmpi3 (>= 4.1.4), libopm-common-2022.10+ds, libopm-grid-2022.10+ds, libptscotch-7.0 (>= 7.0.3), libstdc++6 (>= 12), libumfpack5 (>= 1:4.5.2)\nDescription: Open porous media / reservoir simulators -- library\nMulti-Arch: same\nHomepage: http://opm-project.org\nDescription-md5: 56e1acedd6234c496183c4235f53d8b5\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/opm-simulators/libopm-simulators_2022.10+ds-2_amd64.deb\nSize: 4993584\nMD5sum: f980852f75c16f80e8dd914d00992892\nSHA256: c9ff1958b2b8082bf3ead0ac95727ec040416a5c7c0d3a5e3e6e4795fb54a880"
+}

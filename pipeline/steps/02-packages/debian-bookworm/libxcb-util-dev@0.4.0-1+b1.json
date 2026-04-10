@@ -1,0 +1,8 @@
+{
+  "package_id": "libxcb-util-dev@0.4.0-1+b1",
+  "homepage": "http://xcb.freedesktop.org",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0ba0b4d7618982b81169772f50776477785a0d154b80e607f79226ab8f2550f1",
+  "raw_entry": "Package: libxcb-util-dev\nSource: xcb-util (0.4.0-1)\nVersion: 0.4.0-1+b1\nInstalled-Size: 68\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nReplaces: libxcb-atom1-dev, libxcb-aux0-dev, libxcb-event1-dev, libxcb-property1-dev, libxcb-reply1-dev, libxcb-util0-dev (<< 0.4.0-1)\nDepends: libxcb-util1 (= 0.4.0-1+b1), libxcb1-dev\nConflicts: libxcb-atom1-dev, libxcb-aux0-dev, libxcb-event1-dev, libxcb-property1-dev, libxcb-reply1-dev\nBreaks: libxcb-util0-dev (<< 0.4.0-1)\nDescription: utility libraries for X C Binding -- atom, aux and event\nMulti-Arch: same\nHomepage: http://xcb.freedesktop.org\nDescription-md5: a308699121fcd55e41ed04caba796f61\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/x/xcb-util/libxcb-util-dev_0.4.0-1+b1_amd64.deb\nSize: 24560\nMD5sum: ee4b4463ffb7e949422b2c7db5bc01fe\nSHA256: 0ba0b4d7618982b81169772f50776477785a0d154b80e607f79226ab8f2550f1"
+}

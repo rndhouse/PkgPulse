@@ -1,0 +1,8 @@
+{
+  "package_id": "libodc-dev@1.4.6-2",
+  "homepage": "https://github.com/ecmwf/odc",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "26945843913eb998d6e1bb1a4f3a0d5bf8b35ac7483bc2a5ddc6a657595200aa",
+  "raw_entry": "Package: libodc-dev\nSource: odc\nVersion: 1.4.6-2\nInstalled-Size: 396\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nDepends: libodc-0d (= 1.4.6-2), odc (= 1.4.6-2), gfortran-12 | gfortran-mod-15, mpi-default-dev, libeckit-dev\nRecommends: pkg-config, fortran-compiler\nConflicts: libodb-dev\nDescription: Observational Data processing for meteorology\nMulti-Arch: same\nHomepage: https://github.com/ecmwf/odc\nDescription-md5: 93580a508d21bfb574f7dd5dd0c3de47\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/o/odc/libodc-dev_1.4.6-2_amd64.deb\nSize: 67784\nMD5sum: c35ccc890de4633708378c93309d1f40\nSHA256: 26945843913eb998d6e1bb1a4f3a0d5bf8b35ac7483bc2a5ddc6a657595200aa"
+}

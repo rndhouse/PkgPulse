@@ -1,0 +1,8 @@
+{
+  "package_id": "rhino@1.7.14-2.1",
+  "homepage": "https://github.com/mozilla/rhino",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b5d191998038fc3215ada6c6d1818d70832caa62910b81f23e0a17bdcc152674",
+  "raw_entry": "Package: rhino\nVersion: 1.7.14-2.1\nInstalled-Size: 61\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: default-jre-headless | java9-runtime-headless, libjline-java, librhino-java (= 1.7.14-2.1)\nDescription: JavaScript engine written in Java\nHomepage: https://github.com/mozilla/rhino\nDescription-md5: c0634d81edf27589098e6ab9ae84198f\nTag: devel::interpreter, devel::lang:ecmascript, devel::lang:java,\n implemented-in::java, interface::commandline, role::program,\n scope::utility\nSection: interpreters\nPriority: optional\nFilename: pool/main/r/rhino/rhino_1.7.14-2.1_all.deb\nSize: 32860\nMD5sum: 456440fefdbbbd541319b8e221ec776d\nSHA256: b5d191998038fc3215ada6c6d1818d70832caa62910b81f23e0a17bdcc152674"
+}

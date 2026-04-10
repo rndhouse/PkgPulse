@@ -1,0 +1,8 @@
+{
+  "package_id": "courier-ldap@1.0.16-3+b6",
+  "homepage": "http://www.courier-mta.org/",
+  "maintainer": "Markus Wanner <markus@bluegap.ch>",
+  "original_maintainer": null,
+  "sha256": "07dfd541dc0fffc29ffec9d4583fc778b215cd15993ccff7d92c104ca914ab58",
+  "raw_entry": "Package: courier-ldap\nSource: courier (1.0.16-3)\nVersion: 1.0.16-3+b6\nInstalled-Size: 160\nMaintainer: Markus Wanner <markus@bluegap.ch>\nArchitecture: amd64\nReplaces: courier-imap-authldap\nDepends: courier-authlib-ldap, courier-base (= 1.0.16-3+b6), debconf | debconf-2.0, sysvinit-utils (>= 2.88dsf-50) | init-d-script, courier-authlib (>= 0.71), libc6 (>= 2.34), libldap-2.5-0 (>= 2.5.4)\nSuggests: courier-doc\nConflicts: courier-imap-authldap\nDescription: Courier mail server - LDAP support\nHomepage: http://www.courier-mta.org/\nDescription-md5: 59e644146a903a5cf765b1a1794c77bc\nTag: interface::daemon, network::server, protocol::ldap, role::program,\n security::authentication, works-with::db, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/c/courier/courier-ldap_1.0.16-3+b6_amd64.deb\nSize: 93996\nMD5sum: 36a1d777d3bc64e8d723f646122fee94\nSHA256: 07dfd541dc0fffc29ffec9d4583fc778b215cd15993ccff7d92c104ca914ab58"
+}

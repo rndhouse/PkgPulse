@@ -1,0 +1,8 @@
+{
+  "package_id": "sfftw2@2.1.5-6",
+  "homepage": "https://fftw.org",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dd664cff4eac983afb51e6990f145cbbd4c47ec7adca3b63b7c219a027694874",
+  "raw_entry": "Package: sfftw2\nSource: fftw\nVersion: 2.1.5-6\nInstalled-Size: 612\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: fftw2-single\nDepends: libc6 (>= 2.14), libopenmpi3 (>= 4.1.2)\nSuggests: mpi-defaults-bin, sfftw-dev\nConflicts: fftw2-single\nDescription: library for computing Fast Fourier Transforms\nHomepage: https://fftw.org\nDescription-md5: 6658deaf0ac7f822634b0fd0b08e0e31\nTag: role::shared-lib\nSection: oldlibs\nPriority: optional\nFilename: pool/main/f/fftw/sfftw2_2.1.5-6_amd64.deb\nSize: 247448\nMD5sum: ec545dc5e69f2161a88b6c5fb0aad140\nSHA256: dd664cff4eac983afb51e6990f145cbbd4c47ec7adca3b63b7c219a027694874"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libinventor1@2.1.5-10+dfsg-2",
+  "homepage": "http://oss.sgi.com/projects/inventor/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4ac4cca06e213482efdf4d69603b32b3ae3734b64ae75d05a3d384f7fb942dd6",
+  "raw_entry": "Package: libinventor1\nSource: inventor\nVersion: 2.1.5-10+dfsg-2\nInstalled-Size: 4805\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libinventor0\nDepends: libc6 (>= 2.34), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 3.0), libgl1, libglu1-mesa | libglu1, libjpeg62-turbo (>= 1.3.1), libstdc++6 (>= 5), libx11-6, libxi6, libxm4 (>= 2.3.4), libxt6, xfonts-scalable, fonts-urw-base35\nRecommends: xdg-utils, xpdf | pdf-viewer\nConflicts: libinventor0\nDescription: Open Inventor runtime environment\nHomepage: http://oss.sgi.com/projects/inventor/\nDescription-md5: 4fd2abbcbfd472ba54ef656cfe9a7ab3\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/i/inventor/libinventor1_2.1.5-10+dfsg-2_amd64.deb\nSize: 1337560\nMD5sum: cbade457ac798c3399794f773a216351\nSHA256: 4ac4cca06e213482efdf4d69603b32b3ae3734b64ae75d05a3d384f7fb942dd6"
+}

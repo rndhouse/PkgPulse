@@ -1,0 +1,8 @@
+{
+  "package_id": "ganeti-instance-debootstrap@0.16-8",
+  "homepage": "http://git.ganeti.org/?p=instance-debootstrap.git",
+  "maintainer": "Debian Ganeti Team <team+debianganetiteam@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a27f686227541dc0e83c58254f25d45f2b75fc5bbdf5493b6a8f75484e584a68",
+  "raw_entry": "Package: ganeti-instance-debootstrap\nVersion: 0.16-8\nInstalled-Size: 72\nMaintainer: Debian Ganeti Team <team+debianganetiteam@tracker.debian.org>\nArchitecture: all\nDepends: debootstrap, dump, e2fsprogs, fdisk | util-linux (<< 2.29.2-3~), kpartx, mount\nEnhances: ganeti\nDescription: debootstrap-based instance OS definition for ganeti\nHomepage: http://git.ganeti.org/?p=instance-debootstrap.git\nDescription-md5: 4151b928fa185ae4b3808e5a7dc7119e\nTag: admin::virtualization, implemented-in::python, implemented-in::shell,\n role::plugin, role::program, suite::openstack, system::cloud,\n system::virtual\nSection: admin\nPriority: optional\nFilename: pool/main/g/ganeti-instance-debootstrap/ganeti-instance-debootstrap_0.16-8_all.deb\nSize: 18264\nMD5sum: cb76165b8936bc898e154d0e413124ef\nSHA256: a27f686227541dc0e83c58254f25d45f2b75fc5bbdf5493b6a8f75484e584a68"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libpgtcl@1:3.0.0-1+deb12u1",
+  "homepage": "http://github.com/flightaware/pgtcl/",
+  "maintainer": "Mark Hindley <mark@hindley.org.uk>",
+  "original_maintainer": null,
+  "sha256": "0ddaf2d4cb700ca41d8175639c4cba45e69f0e93e12c6c1fa737f923395b3003",
+  "raw_entry": "Package: libpgtcl\nSource: pgtcl\nVersion: 1:3.0.0-1+deb12u1\nInstalled-Size: 122\nMaintainer: Mark Hindley <mark@hindley.org.uk>\nArchitecture: amd64\nReplaces: libpgtcl1.5\nDepends: libc6 (>= 2.14), libpq5 (>= 9.2~beta3)\nConflicts: libpgtcl1.5, tcl8.5 (<< 8.5.15-3)\nDescription: Tcl client library binding for PostgreSQL\nMulti-Arch: same\nHomepage: http://github.com/flightaware/pgtcl/\nDescription-md5: 0a071edc2fb4b55293485317e8770d65\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/pgtcl/libpgtcl_3.0.0-1+deb12u1_amd64.deb\nSize: 43784\nMD5sum: c16e1d92cfdf5f94f0b08ced9378aac6\nSHA256: 0ddaf2d4cb700ca41d8175639c4cba45e69f0e93e12c6c1fa737f923395b3003"
+}

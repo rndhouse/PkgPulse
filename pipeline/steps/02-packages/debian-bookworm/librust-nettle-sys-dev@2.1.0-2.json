@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-nettle-sys-dev@2.1.0-2",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "22525d644cead29a412babb7dec61558e43aaaf5d57ca93f11b028d00975e111",
+  "raw_entry": "Package: librust-nettle-sys-dev\nSource: rust-nettle-sys\nVersion: 2.1.0-2\nInstalled-Size: 112\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-nettle-sys+default-dev (= 2.1.0-2), librust-nettle-sys-2+default-dev (= 2.1.0-2), librust-nettle-sys-2-dev (= 2.1.0-2), librust-nettle-sys-2.1+default-dev (= 2.1.0-2), librust-nettle-sys-2.1-dev (= 2.1.0-2), librust-nettle-sys-2.1.0+default-dev (= 2.1.0-2), librust-nettle-sys-2.1.0-dev (= 2.1.0-2)\nDepends: librust-bindgen-0.60+runtime-dev | librust-bindgen-0.59+runtime-dev | librust-bindgen-0.58+runtime-dev | librust-bindgen-0.57+runtime-dev | librust-bindgen-0.56+runtime-dev | librust-bindgen-0.55+runtime-dev | librust-bindgen-0.54+runtime-dev | librust-bindgen-0.53+runtime-dev (>= 0.53.1-~~), librust-cc-1+default-dev, librust-libc-0.2+default-dev, librust-pkg-config-0.3+default-dev, librust-tempfile-3+default-dev, nettle-dev (>= 3.5.1~~)\nDescription: Low-level Rust bindings for the Nettle cryptographic library - Rust source code\nMulti-Arch: same\nDescription-md5: b2d49122f8f4720e953fca329ed3e471\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-nettle-sys/librust-nettle-sys-dev_2.1.0-2_amd64.deb\nSize: 27044\nMD5sum: 8aad56466d1cf3ea01f1a71224cc7128\nSHA256: 22525d644cead29a412babb7dec61558e43aaaf5d57ca93f11b028d00975e111"
+}

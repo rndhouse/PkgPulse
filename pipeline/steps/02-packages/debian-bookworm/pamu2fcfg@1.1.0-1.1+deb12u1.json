@@ -1,0 +1,8 @@
+{
+  "package_id": "pamu2fcfg@1.1.0-1.1+deb12u1",
+  "homepage": "https://developers.yubico.com/pam-u2f/",
+  "maintainer": "Debian Authentication Maintainers <team+auth@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0e51d432dc78fc114a2e95b581dba4eb463211d0e6c780b71b32c33770acf4c5",
+  "raw_entry": "Package: pamu2fcfg\nSource: pam-u2f\nVersion: 1.1.0-1.1+deb12u1\nInstalled-Size: 65\nMaintainer: Debian Authentication Maintainers <team+auth@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libfido2-1 (>= 1.2.0), libpam0g (>= 0.99.7.1), libssl3 (>= 3.0.0)\nBreaks: libpam-u2f (<< 1.0.4-0.2)\nDescription: universal 2nd factor (U2F) PAM module command-line helper tool\nHomepage: https://developers.yubico.com/pam-u2f/\nDescription-md5: 576150b27d240bfbfc2f80d126363a17\nSection: admin\nPriority: optional\nFilename: pool/main/p/pam-u2f/pamu2fcfg_1.1.0-1.1+deb12u1_amd64.deb\nSize: 21436\nMD5sum: 42aa482ea2c4f3ff82e5046b2b9d5651\nSHA256: 0e51d432dc78fc114a2e95b581dba4eb463211d0e6c780b71b32c33770acf4c5"
+}

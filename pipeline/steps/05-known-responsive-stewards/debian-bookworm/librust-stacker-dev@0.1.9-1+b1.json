@@ -1,0 +1,29 @@
+{
+  "package_id": "librust-stacker-dev@0.1.9-1+b1",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/rust-lang/stacker",
+  "normalized_github_url": "https://github.com/rust-lang/stacker",
+  "canonical_repo_url": "https://github.com/rust-lang/stacker",
+  "canonical_repo_slug": "rust-lang/stacker",
+  "requested_owner": "rust-lang",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_responsive_steward_registry"
+  ],
+  "known_responsive_steward": {
+    "responsive_steward_slug": "rust-project",
+    "display_name": "Rust Project",
+    "kind": "foundation",
+    "primary_github_owner": "rust-lang",
+    "matched_github_owner": "rust-lang",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "rust-lang.org",
+      "rustfoundation.org"
+    ],
+    "assumptions_applied": [
+      "known_responsive_steward_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

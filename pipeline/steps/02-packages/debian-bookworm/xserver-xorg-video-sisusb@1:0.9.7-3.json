@@ -1,0 +1,8 @@
+{
+  "package_id": "xserver-xorg-video-sisusb@1:0.9.7-3",
+  "homepage": "https://www.x.org",
+  "maintainer": "Adrian Bunk <bunk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b17aaef595ccb3012e4b84473c4888a64682c1198bdf9df491674a1e00c7654c",
+  "raw_entry": "Package: xserver-xorg-video-sisusb\nVersion: 1:0.9.7-3\nInstalled-Size: 116\nMaintainer: Adrian Bunk <bunk@debian.org>\nArchitecture: amd64\nProvides: xorg-driver-video\nDepends: libc6 (>= 2.14), xorg-video-abi-25, xserver-xorg-core (>= 2:21.1.1)\nDescription: X.Org X server -- SiS USB display driver\nHomepage: https://www.x.org\nDescription-md5: 48e39be013ff79859408fbcaf9b8033e\nTag: admin::hardware, hardware::video, implemented-in::c, role::shared-lib,\n use::driver, x11::library\nSection: x11\nPriority: optional\nFilename: pool/main/x/xserver-xorg-video-sisusb/xserver-xorg-video-sisusb_0.9.7-3_amd64.deb\nSize: 49308\nMD5sum: 7f87b029be79a658ba8d2a404602f39c\nSHA256: b17aaef595ccb3012e4b84473c4888a64682c1198bdf9df491674a1e00c7654c"
+}

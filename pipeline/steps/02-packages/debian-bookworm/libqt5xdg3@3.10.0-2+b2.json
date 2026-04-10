@@ -1,0 +1,8 @@
+{
+  "package_id": "libqt5xdg3@3.10.0-2+b2",
+  "homepage": "https://github.com/lxqt/libqtxdg",
+  "maintainer": "LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "29b17cc1f35dc1a58571c3300f7b5801dacfb86e6dd77a9aca5f487b7204bd58",
+  "raw_entry": "Package: libqt5xdg3\nSource: libqtxdg (3.10.0-2)\nVersion: 3.10.0-2+b2\nInstalled-Size: 280\nMaintainer: LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libqt5xdg\nDepends: file, libfile-mimeinfo-perl, libglib2.0-bin, shared-mime-info, libc6 (>= 2.14), libglib2.0-0 (>= 2.39.4), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.0.2), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5widgets5 (>= 5.1.0), libqt5xdgiconloader3 (>= 3.10.0~), libqt5xml5 (>= 5.0.2), libstdc++6 (>= 5), qtbase-abi-5-15-8\nRecommends: qttranslations5-l10n\nDescription: Implementation of the XDG Specifications for Qt (shared lib)\nMulti-Arch: same\nHomepage: https://github.com/lxqt/libqtxdg\nDescription-md5: 682beb74b0058e6395eb1a9511e2158e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libq/libqtxdg/libqt5xdg3_3.10.0-2+b2_amd64.deb\nSize: 91764\nMD5sum: 98c0c5507a74f7ab41e82d387aa56cc8\nSHA256: 29b17cc1f35dc1a58571c3300f7b5801dacfb86e6dd77a9aca5f487b7204bd58"
+}

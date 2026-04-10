@@ -1,0 +1,8 @@
+{
+  "package_id": "libismrmrd1.8@1.8.0-2+b1",
+  "homepage": "https://ismrmrd.github.io/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b10ea189fc53d2d8cde0928034804c8b37d510120729dfe5a31f1d69011331a0",
+  "raw_entry": "Package: libismrmrd1.8\nSource: ismrmrd (1.8.0-2)\nVersion: 1.8.0-2+b1\nInstalled-Size: 362\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libismrmrd1.3, libismrmrd1.4, libismrmrd1.7\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libhdf5-103-1, libpugixml1v5 (>= 1.4), libstdc++6 (>= 11)\nBreaks: libismrmrd1.3, libismrmrd1.4, libismrmrd1.7\nDescription: ISMRM Raw Data format (ISMRMRD)\nMulti-Arch: same\nHomepage: https://ismrmrd.github.io/\nDescription-md5: 541e40b53e0f3863da96ab3f6d59ec9b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/i/ismrmrd/libismrmrd1.8_1.8.0-2+b1_amd64.deb\nSize: 84716\nMD5sum: af06b0862ae3835d631ec00bae30bf6a\nSHA256: b10ea189fc53d2d8cde0928034804c8b37d510120729dfe5a31f1d69011331a0"
+}

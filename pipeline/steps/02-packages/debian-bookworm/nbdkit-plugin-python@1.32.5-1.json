@@ -1,0 +1,8 @@
+{
+  "package_id": "nbdkit-plugin-python@1.32.5-1",
+  "homepage": "https://github.com/libguestfs/nbdkit",
+  "maintainer": "Hilko Bengen <bengen@debian.org>",
+  "original_maintainer": null,
+  "sha256": "21a5cb097f1585bcf475a85dcf4a1828c8bd6da7aba4e0a6502c06ffcb1e3965",
+  "raw_entry": "Package: nbdkit-plugin-python\nSource: nbdkit\nVersion: 1.32.5-1\nInstalled-Size: 97\nMaintainer: Hilko Bengen <bengen@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libpython3.11 (>= 3.11.0), nbdkit, python3-boto3\nConflicts: nbdkit (<< 1.1.5-2~)\nDescription: Python plugin for nbdkit\nMulti-Arch: same\nHomepage: https://github.com/libguestfs/nbdkit\nDescription-md5: a4818c0d469df34a31deb518bc0b4af9\nSection: admin\nPriority: optional\nFilename: pool/main/n/nbdkit/nbdkit-plugin-python_1.32.5-1_amd64.deb\nSize: 34572\nMD5sum: a353b44780843c050f95b573fa9fa4e8\nSHA256: 21a5cb097f1585bcf475a85dcf4a1828c8bd6da7aba4e0a6502c06ffcb1e3965"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libstopt-dev@5.5+dfsg-1",
+  "homepage": "https://gitlab.com/stochastic-control/StOpt/",
+  "maintainer": "Debian Math Team <team+math@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b0d9f901b5f82db20f8ae70f9d1d20d5ee19bc208a6425e51e2cb7758b00332c",
+  "raw_entry": "Package: libstopt-dev\nSource: stopt\nVersion: 5.5+dfsg-1\nInstalled-Size: 31768\nMaintainer: Debian Math Team <team+math@tracker.debian.org>\nArchitecture: amd64\nDepends: libstopt5 (= 5.5+dfsg-1), coinor-libcoinutils-dev, coinor-libosi-dev, coinor-libclp-dev, libboost-chrono-dev, libboost-log-dev, libboost-mpi-dev, libboost-random-dev, libboost-serialization-dev, libboost-system-dev, libboost-test-dev, libboost-thread-dev, libboost-timer-dev, libeigen3-dev, libgeners-dev, libopenmpi-dev\nSuggests: stopt-doc (= 5.5+dfsg-1)\nDescription: library for stochastic optimization problems (development package)\nHomepage: https://gitlab.com/stochastic-control/StOpt/\nDescription-md5: 26ca0a727d0f54dfe96b6094984e478c\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/stopt/libstopt-dev_5.5+dfsg-1_amd64.deb\nSize: 3138096\nMD5sum: 858c87da7a72145b5cf34c843c51800a\nSHA256: b0d9f901b5f82db20f8ae70f9d1d20d5ee19bc208a6425e51e2cb7758b00332c"
+}

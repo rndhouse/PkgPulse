@@ -1,0 +1,8 @@
+{
+  "package_id": "gfortran-11-mips64el-linux-gnuabi64@11.3.0-8cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "87b8f69d84ae2054004a2c589a994a166125af976dd4a980df250f47b9b8f506",
+  "raw_entry": "Package: gfortran-11-mips64el-linux-gnuabi64\nSource: gcc-11-cross-mipsen (5+c3)\nVersion: 11.3.0-8cross1\nInstalled-Size: 23285\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-11-mips64el-linux-gnuabi64-base (= 11.3.0-8cross1), gcc-11-mips64el-linux-gnuabi64 (= 11.3.0-8cross1), libgfortran-11-dev-mips64el-cross (>= 11), libc6-dev-mips64el-cross (>= 2.23-1~), libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg1), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: gfortran-11-multilib-mips64el-linux-gnuabi64, gfortran-11-doc, libcoarrays-dev\nDescription: GNU Fortran compiler\nMulti-Arch: foreign\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-11 (= 11.3.0-8)\nDescription-md5: 5dd93c5d21d0717205bc5a3b538b0ca2\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-11-cross-mipsen/gfortran-11-mips64el-linux-gnuabi64_11.3.0-8cross1_amd64.deb\nSize: 7945616\nMD5sum: ebe714a468a1fbd1a1baa641439fb74b\nSHA256: 87b8f69d84ae2054004a2c589a994a166125af976dd4a980df250f47b9b8f506"
+}

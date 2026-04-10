@@ -1,0 +1,58 @@
+{
+  "requested_owner": "corosync",
+  "package_count": 36,
+  "canonical_repo_count": 2,
+  "sample_repo_slugs": [
+    "corosync/corosync",
+    "corosync/corosync-qdevice"
+  ],
+  "sample_package_ids": [
+    "corosync-doc@3.1.6-1ubuntu1",
+    "corosync-doc@3.1.7-1+deb12u1",
+    "corosync-notifyd@3.1.7-1+deb12u1",
+    "corosync-qdevice@3.0.3-1",
+    "corosync-qnetd@3.0.3-1",
+    "corosync-vqsim@3.1.7-1+deb12u1",
+    "corosync@3.1.6-1ubuntu1",
+    "corosync@3.1.7-1+deb12u1",
+    "libcfg-dev@3.1.6-1ubuntu1",
+    "libcfg-dev@3.1.7-1+deb12u1",
+    "libcfg7@3.1.6-1ubuntu1",
+    "libcfg7@3.1.7-1+deb12u1",
+    "libcmap-dev@3.1.6-1ubuntu1",
+    "libcmap-dev@3.1.7-1+deb12u1",
+    "libcmap4@3.1.6-1ubuntu1",
+    "libcmap4@3.1.7-1+deb12u1",
+    "libcorosync-common-dev@3.1.6-1ubuntu1",
+    "libcorosync-common-dev@3.1.7-1+deb12u1",
+    "libcorosync-common4@3.1.6-1ubuntu1",
+    "libcorosync-common4@3.1.7-1+deb12u1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-prompt.txt",
+  "registry_path": "pipeline/institutions.json",
+  "result_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-result.json",
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "likely_institutional_owner": false,
+      "confidence": "medium",
+      "recommended_registry_action": "no_registry_change",
+      "institution_name": "Corosync",
+      "institution_kind": "unknown",
+      "suggested_institution_slug": "",
+      "suggested_primary_github_owner": "corosync",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_institution_slug": "",
+      "rationale": "`corosync` is a durable software project, but the owner is best treated as a project namespace rather than a separate institution."
+    }
+  }
+}

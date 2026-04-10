@@ -1,0 +1,8 @@
+{
+  "package_id": "libeio1@1.26.3-1+b1",
+  "homepage": "https://www.enlightenment.org",
+  "maintainer": "Debian Pkg-e Team <pkg-e-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "de3c8ec7fda34bf2ae8c245e6c06d906089e78ff712138fe4bd49e5d0250f33c",
+  "raw_entry": "Package: libeio1\nSource: efl (1.26.3-1)\nVersion: 1.26.3-1+b1\nInstalled-Size: 243\nMaintainer: Debian Pkg-e Team <pkg-e-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libecore-file1 (>= 1.26.3-0~eo), libecore1 (>= 1.26.3-0~eo), libeet1 (>= 1.26.3-0~eo), libefreet-bin, libefreet1a (>= 1.26.3-0~eo), libeina1a (>= 1.26.3-0~eo)\nBreaks: libeina1a (<< 1.26.3)\nDescription: EFL non-blocking, threaded I/O\nMulti-Arch: same\nHomepage: https://www.enlightenment.org\nDescription-md5: bdbcddbfd31cee03b4018d048fdce18e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/efl/libeio1_1.26.3-1+b1_amd64.deb\nSize: 79732\nMD5sum: 2d32a20e7dc2d99396777707b3c729b5\nSHA256: de3c8ec7fda34bf2ae8c245e6c06d906089e78ff712138fe4bd49e5d0250f33c"
+}

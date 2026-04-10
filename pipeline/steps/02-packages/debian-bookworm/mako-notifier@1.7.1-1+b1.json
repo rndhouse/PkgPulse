@@ -1,0 +1,8 @@
+{
+  "package_id": "mako-notifier@1.7.1-1+b1",
+  "homepage": "https://wayland.emersion.fr/mako/",
+  "maintainer": "Sway and related packages team <team+swaywm@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2f73f1eabad006afd0d864e752b941aa91e441db2e9ee0628d16897e9bda897c",
+  "raw_entry": "Package: mako-notifier\nSource: mako-notifier (1.7.1-1)\nVersion: 1.7.1-1+b1\nInstalled-Size: 159\nMaintainer: Sway and related packages team <team+swaywm@tracker.debian.org>\nArchitecture: amd64\nProvides: notification-daemon\nDepends: init-system-helpers (>= 1.52), libc6 (>= 2.34), libcairo2 (>= 1.6.0), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0 (>= 2.12.0), libpango-1.0-0 (>= 1.29.4), libpangocairo-1.0-0 (>= 1.22.0), libsystemd0 (>= 243), libwayland-client0 (>= 1.20.0), libwayland-cursor0 (>= 1.0.2)\nDescription: lightweight notification daemon for Wayland compositors\nMulti-Arch: foreign\nHomepage: https://wayland.emersion.fr/mako/\nDescription-md5: 64917dbcfc2811359c7319ff7d3abd43\nSection: x11\nPriority: optional\nFilename: pool/main/m/mako-notifier/mako-notifier_1.7.1-1+b1_amd64.deb\nSize: 49552\nMD5sum: 6d07b22bf9eb35bb4a5c03137b19342c\nSHA256: 2f73f1eabad006afd0d864e752b941aa91e441db2e9ee0628d16897e9bda897c"
+}

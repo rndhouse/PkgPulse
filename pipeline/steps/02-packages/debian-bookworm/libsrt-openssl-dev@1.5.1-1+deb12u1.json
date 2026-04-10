@@ -1,0 +1,8 @@
+{
+  "package_id": "libsrt-openssl-dev@1.5.1-1+deb12u1",
+  "homepage": "https://github.com/Haivision/srt",
+  "maintainer": "Florian Ernst <florian@debian.org>",
+  "original_maintainer": null,
+  "sha256": "66566eb6b541767f43bbbc2df5f6af0bba78b9e2f780cefed8e11887692364c0",
+  "raw_entry": "Package: libsrt-openssl-dev\nSource: srt\nVersion: 1.5.1-1+deb12u1\nInstalled-Size: 1832\nMaintainer: Florian Ernst <florian@debian.org>\nArchitecture: amd64\nReplaces: libsrt-dev (<< 1.4.1-2)\nDepends: libsrt1.5-openssl (= 1.5.1-1+deb12u1), libssl-dev (>= 1.1)\nSuggests: libsrt-doc (= 1.5.1-1+deb12u1)\nConflicts: libsrt-dev, libsrt-gnutls-dev\nBreaks: libsrt-dev (<< 1.4.1-2)\nDescription: Secure Reliable Transport UDP streaming library (OpenSSL flavour development)\nMulti-Arch: same\nHomepage: https://github.com/Haivision/srt\nDescription-md5: 318202a598bd566a130d9672ed2b14d1\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/srt/libsrt-openssl-dev_1.5.1-1+deb12u1_amd64.deb\nSize: 352844\nMD5sum: 5b08ad32f617e62bc3bce74442470583\nSHA256: 66566eb6b541767f43bbbc2df5f6af0bba78b9e2f780cefed8e11887692364c0"
+}

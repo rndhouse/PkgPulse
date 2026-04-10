@@ -1,0 +1,2321 @@
+OpenAI Codex v0.118.0 (research preview)
+--------
+workdir: /data/home/ffranr-lightninglabs/dev/maintainer-pool
+model: gpt-5.4-mini
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: medium
+reasoning summaries: none
+session id: 019d7824-1e59-7960-8b28-1db63790dde9
+--------
+user
+Read the batch owner evidence at /data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json and the current responsive-steward registry at /data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json.
+The batch evidence file contains 50 unresolved GitHub owners under the `owners` field.
+For each owner, classify `responsiveness_assessment` as exactly one of `likely_responsive`, `unclear`, or `unlikely_responsive`.
+Use `likely_responsive` when the owner itself or a clearly mapped upstream steward looks durable, reachable, and plausibly resourced enough to respond to a security-critical bug on a reasonable timeline.
+Use `unclear` when the evidence is mixed, incomplete, or ambiguous.
+Use `unlikely_responsive` when the owner looks fragile, personal, abandoned, or otherwise unlikely to provide a durable response path.
+A responsive steward can be a company, foundation, government body, academic institution, nonprofit, standards body, durable consortium, or durably governed project with a clear institutional home.
+This owner list comes from curated package metadata and has already been filtered by distro package maintainers, so treat it as a curated list of real upstream names rather than an adversarial namespace. Use the provided evidence and your general knowledge only. Do not browse the web or rely on live search for this task.
+Be conservative. A loose vanity namespace or one-person personal handle does not qualify on its own. But the official GitHub owner itself may be the responsive steward when it is the long-lived, public upstream home of the project.
+Treat official language/project organizations as valid responsive stewards when they are the recognized upstream home with durable public governance or a long-lived maintainer team. Treat official subproject organizations as valid responsive stewards when they are the stable upstream home for that subproject, especially when they sit inside a broader ecosystem that already has known durable stewardship.
+Do not require a separate corporate or foundation parent when the project org itself is the real public-facing steward. That means owners such as `clojure` can qualify as the responsive steward for the Clojure language project, and owners such as `haskell-gi` can qualify as the responsive steward for that upstream subproject if the org is the official long-lived home.
+If `responsiveness_assessment` is `likely_responsive` and the owner should enter the checked-in registry, set `recommended_registry_action` accordingly. Otherwise use `no_registry_change` or `unclear`.
+If the owner itself is not the best steward label but clearly maps to one, set the responsive steward fields to that better steward. Haskell Foundation, official language foundations, official language core teams, and academically hosted software collections with a clear operating organization can qualify.
+Return a single JSON object with a `results` array. Include exactly one result per owner in the batch. Preserve each `requested_owner` value exactly as it appears in the evidence file.
+exec
+/run/current-system/sw/bin/bash -lc "sed -n '1,260p' /data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json" in /data/home/ffranr-lightninglabs/dev/maintainer-pool
+ succeeded in 0ms:
+{
+  "registry_version": 1,
+  "assumptions": [
+    {
+      "id": "known_responsive_steward_owner_not_redirected_to_unknown_owner",
+      "statement": "The offline known-responsive-steward fast path assumes a package homepage that names a known responsive-steward GitHub owner is not redirected to an unknown owner that lacks comparable reachability.",
+      "scope": "offline_known_responsive_steward_fast_path",
+      "risk": "A stale package homepage can enter the fast path if a repository moved from a known responsive steward to an unknown owner."
+    }
+  ],
+  "responsive_stewards": [
+    {
+      "responsive_steward_slug": "adacore",
+      "display_name": "AdaCore",
+      "kind": "corporation",
+      "primary_github_owner": "adacore",
+      "github_owner_aliases": [],
+      "domains": ["adacore.com"]
+    },
+    {
+      "responsive_steward_slug": "apache-software-foundation",
+      "display_name": "Apache Software Foundation",
+      "kind": "foundation",
+      "primary_github_owner": "apache",
+      "github_owner_aliases": [],
+      "domains": ["apache.org"]
+    },
+    {
+      "responsive_steward_slug": "canonical",
+      "display_name": "Canonical",
+      "kind": "corporation",
+      "primary_github_owner": "canonical",
+      "github_owner_aliases": [],
+      "domains": ["canonical.com", "ubuntu.com"]
+    },
+    {
+      "responsive_steward_slug": "cloudflare",
+      "display_name": "Cloudflare",
+      "kind": "corporation",
+      "primary_github_owner": "cloudflare",
+      "github_owner_aliases": [],
+      "domains": ["cloudflare.com"]
+    },
+    {
+      "responsive_steward_slug": "docker",
+      "display_name": "Docker",
+      "kind": "corporation",
+      "primary_github_owner": "docker",
+      "github_owner_aliases": [],
+      "domains": ["docker.com"]
+    },
+    {
+      "responsive_steward_slug": "gitlab",
+      "display_name": "GitLab",
+      "kind": "corporation",
+      "primary_github_owner": "gitlabhq",
+      "github_owner_aliases": [],
+      "domains": ["gitlab.com"]
+    },
+    {
+      "responsive_steward_slug": "google",
+      "display_name": "Google",
+      "kind": "corporation",
+      "primary_github_owner": "google",
+      "github_owner_aliases": [],
+      "domains": ["google.com"]
+    },
+    {
+      "responsive_steward_slug": "grafana-labs",
+      "display_name": "Grafana Labs",
+      "kind": "corporation",
+      "primary_github_owner": "grafana",
+      "github_owner_aliases": [],
+      "domains": ["grafana.com"]
+    },
+    {
+      "responsive_steward_slug": "hashicorp",
+      "display_name": "HashiCorp",
+      "kind": "corporation",
+      "primary_github_owner": "hashicorp",
+      "github_owner_aliases": [],
+      "domains": ["hashicorp.com"]
+    },
+    {
+      "responsive_steward_slug": "intel",
+      "display_name": "Intel",
+      "kind": "corporation",
+      "primary_github_owner": "intel",
+      "github_owner_aliases": ["01org"],
+      "domains": ["intel.com"]
+    },
+    {
+      "responsive_steward_slug": "kubernetes",
+      "display_name": "Kubernetes",
+      "kind": "foundation",
+      "primary_github_owner": "kubernetes",
+      "github_owner_aliases": [],
+      "domains": ["kubernetes.io", "cncf.io"]
+    },
+    {
+      "responsive_steward_slug": "microsoft",
+      "display_name": "Microsoft",
+      "kind": "corporation",
+      "primary_github_owner": "microsoft",
+      "github_owner_aliases": ["dotnet"],
+      "domains": ["microsoft.com", "dot.net"]
+    },
+    {
+      "responsive_steward_slug": "mozilla",
+      "display_name": "Mozilla",
+      "kind": "foundation",
+      "primary_github_owner": "mozilla",
+      "github_owner_aliases": [],
+      "domains": ["mozilla.org"]
+    },
+    {
+      "responsive_steward_slug": "openinfra-foundation",
+      "display_name": "OpenInfra Foundation",
+      "kind": "foundation",
+      "primary_github_owner": "openstack",
+      "github_owner_aliases": [],
+      "domains": ["openinfra.org", "openstack.org"]
+    },
+    {
+      "responsive_steward_slug": "puppet",
+      "display_name": "Puppet",
+      "kind": "corporation",
+      "primary_github_owner": "puppetlabs",
+      "github_owner_aliases": [],
+      "domains": ["puppet.com", "puppetlabs.com"]
+    },
+    {
+      "responsive_steward_slug": "red-hat",
+      "display_name": "Red Hat",
+      "kind": "corporation",
+      "primary_github_owner": "redhat",
+      "github_owner_aliases": [],
+      "domains": ["redhat.com"]
+    },
+    {
+      "responsive_steward_slug": "rust-project",
+      "display_name": "Rust Project",
+      "kind": "foundation",
+      "primary_github_owner": "rust-lang",
+      "github_owner_aliases": [],
+      "domains": ["rust-lang.org", "rustfoundation.org"]
+    }
+  ]
+}
+
+exec
+/run/current-system/sw/bin/bash -lc "sed -n '1,220p' /data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json" in /data/home/ffranr-lightninglabs/dev/maintainer-pool
+ succeeded in 0ms:
+{
+  "batch_id": "batch-0002",
+  "owner_count": 50,
+  "owners": [
+    {
+      "requested_owner": "codehaus-plexus",
+      "package_count": 27,
+      "canonical_repo_count": 18,
+      "sample_repo_slugs": [
+        "codehaus-plexus/modello",
+        "codehaus-plexus/plexus-archiver",
+        "codehaus-plexus/plexus-cipher"
+      ]
+    },
+    {
+      "requested_owner": "khronosgroup",
+      "package_count": 27,
+      "canonical_repo_count": 10,
+      "sample_repo_slugs": [
+        "KhronosGroup/OpenCL-CLHPP",
+        "KhronosGroup/OpenXR-SDK-Source",
+        "KhronosGroup/SPIRV-Cross"
+      ]
+    },
+    {
+      "requested_owner": "haskellari",
+      "package_count": 27,
+      "canonical_repo_count": 8,
+      "sample_repo_slugs": [
+        "haskellari/binary-instances",
+        "haskellari/cabal-doctest",
+        "haskellari/integer-logarithms"
+      ]
+    },
+    {
+      "requested_owner": "sol",
+      "package_count": 27,
+      "canonical_repo_count": 8,
+      "sample_repo_slugs": [
+        "sol/aeson-qq",
+        "sol/call-stack",
+        "sol/doctest-haskell"
+      ]
+    },
+    {
+      "requested_owner": "keplerproject",
+      "package_count": 26,
+      "canonical_repo_count": 11,
+      "sample_repo_slugs": [
+        "keplerproject/cgilua",
+        "keplerproject/copas",
+        "keplerproject/coxpcall"
+      ]
+    },
+    {
+      "requested_owner": "pytest-dev",
+      "package_count": 25,
+      "canonical_repo_count": 19,
+      "sample_repo_slugs": [
+        "pytest-dev/apipkg",
+        "pytest-dev/execnet",
+        "pytest-dev/py"
+      ]
+    },
+    {
+      "requested_owner": "ecmwf",
+      "package_count": 25,
+      "canonical_repo_count": 11,
+      "sample_repo_slugs": [
+        "ecmwf/atlas",
+        "ecmwf/eckit",
+        "ecmwf/ecmwflibs"
+      ]
+    },
+    {
+      "requested_owner": "flatpak",
+      "package_count": 25,
+      "canonical_repo_count": 4,
+      "sample_repo_slugs": [
+        "flatpak/flatpak-xdg-utils",
+        "flatpak/libportal",
+        "flatpak/xdg-dbus-proxy"
+      ]
+    },
+    {
+      "requested_owner": "ibus",
+      "package_count": 25,
+      "canonical_repo_count": 3,
+      "sample_repo_slugs": [
+        "ibus/ibus",
+        "ibus/ibus-m17n",
+        "ibus/ibus-pinyin"
+      ]
+    },
+    {
+      "requested_owner": "juju",
+      "package_count": 24,
+      "canonical_repo_count": 24,
+      "sample_repo_slugs": [
+        "juju/aclstore",
+        "juju/ansiterm",
+        "juju/clock"
+      ]
+    },
+    {
+      "requested_owner": "ruby",
+      "package_count": 24,
+      "canonical_repo_count": 20,
+      "sample_repo_slugs": [
+        "ruby/cmath",
+        "ruby/csv",
+        "ruby/curses"
+      ]
+    },
+    {
+      "requested_owner": "containers",
+      "package_count": 24,
+      "canonical_repo_count": 16,
+      "sample_repo_slugs": [
+        "containers/bubblewrap",
+        "containers/buildah",
+        "containers/common"
+      ]
+    },
+    {
+      "requested_owner": "ocaml",
+      "package_count": 24,
+      "canonical_repo_count": 12,
+      "sample_repo_slugs": [
+        "ocaml/Zarith",
+        "ocaml/caml-mode",
+        "ocaml/camlp-streams"
+      ]
+    },
+    {
+      "requested_owner": "hvr",
+      "package_count": 24,
+      "canonical_repo_count": 8,
+      "sample_repo_slugs": [
+        "hvr/cryptohash-md5",
+        "hvr/cryptohash-sha1",
+        "hvr/cryptohash-sha256"
+      ]
+    },
+    {
+      "requested_owner": "sebastianbergmann",
+      "package_count": 23,
+      "canonical_repo_count": 23,
+      "sample_repo_slugs": [
+        "sebastianbergmann/cli-parser",
+        "sebastianbergmann/code-unit",
+        "sebastianbergmann/code-unit-reverse-lookup"
+      ]
+    },
+    {
+      "requested_owner": "crypto-browserify",
+      "package_count": 23,
+      "canonical_repo_count": 22,
+      "sample_repo_slugs": [
+        "crypto-browserify/EVP_BytesToKey",
+        "crypto-browserify/browserify-aes",
+        "crypto-browserify/browserify-cipher"
+      ]
+    },
+    {
+      "requested_owner": "jazzband",
+      "package_count": 23,
+      "canonical_repo_count": 14,
+      "sample_repo_slugs": [
+        "jazzband/django-analytical",
+        "jazzband/django-axes",
+        "jazzband/django-constance"
+      ]
+    },
+    {
+      "requested_owner": "pytroll",
+      "package_count": 22,
+      "canonical_repo_count": 14,
+      "sample_repo_slugs": [
+        "pytroll/aggdraw",
+        "pytroll/donfig",
+        "pytroll/pycoast"
+      ]
+    },
+    {
+      "requested_owner": "ocaml-community",
+      "package_count": 22,
+      "canonical_repo_count": 10,
+      "sample_repo_slugs": [
+        "ocaml-community/biniou",
+        "ocaml-community/calendar",
+        "ocaml-community/cppo"
+      ]
+    },
+    {
+      "requested_owner": "glguy",
+      "package_count": 22,
+      "canonical_repo_count": 6,
+      "sample_repo_slugs": [
+        "glguy/config-schema",
+        "glguy/config-value",
+        "glguy/irc-core"
+      ]
+    },
+    {
+      "requested_owner": "languagemachines",
+      "package_count": 22,
+      "canonical_repo_count": 5,
+      "sample_repo_slugs": [
+        "LanguageMachines/ticcutils",
+        "languagemachines/frog",
+        "languagemachines/mbt"
+      ]
+    },
+    {
+      "requested_owner": "mike-fabian",
+      "package_count": 22,
+      "canonical_repo_count": 2,
+      "sample_repo_slugs": [
+        "mike-fabian/ibus-table-chinese",
+
+exec
+/run/current-system/sw/bin/bash -lc "rg -n '\"owners\"|requested_owner|responsiveness_assessment|responsive_steward' /data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json /data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json" in /data/home/ffranr-lightninglabs/dev/maintainer-pool
+ succeeded in 0ms:
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:5:      "id": "known_responsive_steward_owner_not_redirected_to_unknown_owner",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:7:      "scope": "offline_known_responsive_steward_fast_path",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:11:  "responsive_stewards": [
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:13:      "responsive_steward_slug": "adacore",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:21:      "responsive_steward_slug": "apache-software-foundation",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:29:      "responsive_steward_slug": "canonical",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:37:      "responsive_steward_slug": "cloudflare",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:45:      "responsive_steward_slug": "docker",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:53:      "responsive_steward_slug": "gitlab",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:61:      "responsive_steward_slug": "google",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:69:      "responsive_steward_slug": "grafana-labs",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:77:      "responsive_steward_slug": "hashicorp",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:85:      "responsive_steward_slug": "intel",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:93:      "responsive_steward_slug": "kubernetes",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:101:      "responsive_steward_slug": "microsoft",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:109:      "responsive_steward_slug": "mozilla",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:117:      "responsive_steward_slug": "openinfra-foundation",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:125:      "responsive_steward_slug": "puppet",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:133:      "responsive_steward_slug": "red-hat",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json:141:      "responsive_steward_slug": "rust-project",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:4:  "owners": [
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:6:      "requested_owner": "codehaus-plexus",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:16:      "requested_owner": "khronosgroup",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:26:      "requested_owner": "haskellari",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:36:      "requested_owner": "sol",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:46:      "requested_owner": "keplerproject",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:56:      "requested_owner": "pytest-dev",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:66:      "requested_owner": "ecmwf",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:76:      "requested_owner": "flatpak",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:86:      "requested_owner": "ibus",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:96:      "requested_owner": "juju",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:106:      "requested_owner": "ruby",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:116:      "requested_owner": "containers",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:126:      "requested_owner": "ocaml",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:136:      "requested_owner": "hvr",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:146:      "requested_owner": "sebastianbergmann",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:156:      "requested_owner": "crypto-browserify",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:166:      "requested_owner": "jazzband",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:176:      "requested_owner": "pytroll",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:186:      "requested_owner": "ocaml-community",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:196:      "requested_owner": "glguy",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:206:      "requested_owner": "languagemachines",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:216:      "requested_owner": "mike-fabian",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:225:      "requested_owner": "taku910",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:234:      "requested_owner": "aio-libs",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:244:      "requested_owner": "dkogan",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:254:      "requested_owner": "celery",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:264:      "requested_owner": "basvandijk",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:274:      "requested_owner": "nikita-volkov",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:284:      "requested_owner": "casacore",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:294:      "requested_owner": "hughsie",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:304:      "requested_owner": "uweschmidt",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:312:      "requested_owner": "rails",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:322:      "requested_owner": "zopefoundation",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:332:      "requested_owner": "stackforge",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:342:      "requested_owner": "jaraco",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:352:      "requested_owner": "facebook",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:362:      "requested_owner": "nfs-ganesha",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:371:      "requested_owner": "colcon",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:381:      "requested_owner": "mitchellh",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:391:      "requested_owner": "astropy",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:401:      "requested_owner": "galoisinc",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:411:      "requested_owner": "ros2",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:421:      "requested_owner": "garrigue",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:431:      "requested_owner": "jekyll",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:441:      "requested_owner": "alecthomas",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:451:      "requested_owner": "brentp",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:461:      "requested_owner": "pycqa",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:471:      "requested_owner": "golang",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:481:      "requested_owner": "mono",
+/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json:491:      "requested_owner": "commercialhaskell",
+
+exec
+/run/current-system/sw/bin/bash -lc "jq -r '.owners[].requested_owner' /data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json" in /data/home/ffranr-lightninglabs/dev/maintainer-pool
+exec
+/run/current-system/sw/bin/bash -lc "jq -r '.owners[] | @json' /data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json" in /data/home/ffranr-lightninglabs/dev/maintainer-pool
+ exited 127 in 0ms:
+/run/current-system/sw/bin/bash: line 1: jq: command not found
+
+ exited 127 in 0ms:
+/run/current-system/sw/bin/bash: line 1: jq: command not found
+
+exec
+/run/current-system/sw/bin/bash -lc "sed -n '1,240p' /data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json" in /data/home/ffranr-lightninglabs/dev/maintainer-pool
+exec
+/run/current-system/sw/bin/bash -lc "sed -n '241,520p' /data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json" in /data/home/ffranr-lightninglabs/dev/maintainer-pool
+ succeeded in 0ms:
+      ]
+    },
+    {
+      "requested_owner": "dkogan",
+      "package_count": 21,
+      "canonical_repo_count": 9,
+      "sample_repo_slugs": [
+        "dkogan/GL_image_display",
+        "dkogan/feedgnuplot",
+        "dkogan/gnuplotlib"
+      ]
+    },
+    {
+      "requested_owner": "celery",
+      "package_count": 21,
+      "canonical_repo_count": 8,
+      "sample_repo_slugs": [
+        "celery/billiard",
+        "celery/case",
+        "celery/django-celery-beat"
+      ]
+    },
+    {
+      "requested_owner": "basvandijk",
+      "package_count": 21,
+      "canonical_repo_count": 7,
+      "sample_repo_slugs": [
+        "basvandijk/case-insensitive",
+        "basvandijk/concurrent-extra",
+        "basvandijk/lifted-base"
+      ]
+    },
+    {
+      "requested_owner": "nikita-volkov",
+      "package_count": 21,
+      "canonical_repo_count": 7,
+      "sample_repo_slugs": [
+        "nikita-volkov/base-prelude",
+        "nikita-volkov/contravariant-extras",
+        "nikita-volkov/deque"
+      ]
+    },
+    {
+      "requested_owner": "casacore",
+      "package_count": 21,
+      "canonical_repo_count": 4,
+      "sample_repo_slugs": [
+        "casacore/casacore",
+        "casacore/lines-table",
+        "casacore/observatories-table"
+      ]
+    },
+    {
+      "requested_owner": "hughsie",
+      "package_count": 21,
+      "canonical_repo_count": 3,
+      "sample_repo_slugs": [
+        "hughsie/appstream-glib",
+        "hughsie/libjcat",
+        "hughsie/libxmlb"
+      ]
+    },
+    {
+      "requested_owner": "uweschmidt",
+      "package_count": 21,
+      "canonical_repo_count": 1,
+      "sample_repo_slugs": [
+        "UweSchmidt/hxt"
+      ]
+    },
+    {
+      "requested_owner": "rails",
+      "package_count": 20,
+      "canonical_repo_count": 20,
+      "sample_repo_slugs": [
+        "rails/actionpack-action_caching",
+        "rails/actionpack-page_caching",
+        "rails/activemodel-serializers-xml"
+      ]
+    },
+    {
+      "requested_owner": "zopefoundation",
+      "package_count": 20,
+      "canonical_repo_count": 16,
+      "sample_repo_slugs": [
+        "zopefoundation/BTrees",
+        "zopefoundation/roman",
+        "zopefoundation/zc.customdoctests"
+      ]
+    },
+    {
+      "requested_owner": "stackforge",
+      "package_count": 20,
+      "canonical_repo_count": 15,
+      "sample_repo_slugs": [
+        "stackforge/XStatic-JQuery.Bootstrap.Wizard",
+        "stackforge/heat-dashboard",
+        "stackforge/os-client-config"
+      ]
+    },
+    {
+      "requested_owner": "jaraco",
+      "package_count": 20,
+      "canonical_repo_count": 12,
+      "sample_repo_slugs": [
+        "jaraco/jaraco.classes",
+        "jaraco/jaraco.collections",
+        "jaraco/jaraco.context"
+      ]
+    },
+    {
+      "requested_owner": "facebook",
+      "package_count": 20,
+      "canonical_repo_count": 10,
+      "sample_repo_slugs": [
+        "facebook/ent",
+        "facebook/esprima",
+        "facebook/fbjs"
+      ]
+    },
+    {
+      "requested_owner": "nfs-ganesha",
+      "package_count": 20,
+      "canonical_repo_count": 2,
+      "sample_repo_slugs": [
+        "nfs-ganesha/nfs-ganesha",
+        "nfs-ganesha/ntirpc"
+      ]
+    },
+    {
+      "requested_owner": "colcon",
+      "package_count": 19,
+      "canonical_repo_count": 19,
+      "sample_repo_slugs": [
+        "colcon/colcon-argcomplete",
+        "colcon/colcon-bash",
+        "colcon/colcon-cd"
+      ]
+    },
+    {
+      "requested_owner": "mitchellh",
+      "package_count": 19,
+      "canonical_repo_count": 19,
+      "sample_repo_slugs": [
+        "mitchellh/cli",
+        "mitchellh/colorstring",
+        "mitchellh/copystructure"
+      ]
+    },
+    {
+      "requested_owner": "astropy",
+      "package_count": 19,
+      "canonical_repo_count": 17,
+      "sample_repo_slugs": [
+        "astropy/asdf-astropy",
+        "astropy/astroplan",
+        "astropy/astropy-sphinx-theme"
+      ]
+    },
+    {
+      "requested_owner": "galoisinc",
+      "package_count": 19,
+      "canonical_repo_count": 6,
+      "sample_repo_slugs": [
+        "GaloisInc/bv-sized",
+        "GaloisInc/cereal",
+        "GaloisInc/lumberjack"
+      ]
+    },
+    {
+      "requested_owner": "ros2",
+      "package_count": 19,
+      "canonical_repo_count": 6,
+      "sample_repo_slugs": [
+        "ros2/ament_cmake_ros",
+        "ros2/performance_test_fixture",
+        "ros2/rcpputils"
+      ]
+    },
+    {
+      "requested_owner": "garrigue",
+      "package_count": 19,
+      "canonical_repo_count": 3,
+      "sample_repo_slugs": [
+        "garrigue/lablgl",
+        "garrigue/lablgtk",
+        "garrigue/labltk"
+      ]
+    },
+    {
+      "requested_owner": "jekyll",
+      "package_count": 18,
+      "canonical_repo_count": 18,
+      "sample_repo_slugs": [
+        "jekyll/classifier-reborn",
+        "jekyll/github-metadata",
+        "jekyll/jekyll"
+      ]
+    },
+    {
+      "requested_owner": "alecthomas",
+      "package_count": 18,
+      "canonical_repo_count": 14,
+      "sample_repo_slugs": [
+        "alecthomas/assert",
+        "alecthomas/binary",
+        "alecthomas/chroma"
+      ]
+    },
+    {
+      "requested_owner": "brentp",
+      "package_count": 18,
+      "canonical_repo_count": 14,
+      "sample_repo_slugs": [
+        "brentp/bix",
+        "brentp/cigar",
+        "brentp/cyvcf2"
+      ]
+    },
+    {
+      "requested_owner": "pycqa",
+      "package_count": 18,
+      "canonical_repo_count": 13,
+      "sample_repo_slugs": [
+        "PyCQA/astroid",
+        "PyCQA/autoflake",
+        "PyCQA/bandit"
+      ]
+    },
+    {
+      "requested_owner": "golang",
+      "package_count": 18,
+      "canonical_repo_count": 11,
+      "sample_repo_slugs": [
+        "golang/arch",
+        "golang/freetype",
+        "golang/glog"
+      ]
+    },
+    {
+      "requested_owner": "mono",
+      "package_count": 18,
+      "canonical_repo_count": 7,
+      "sample_repo_slugs": [
+        "mono/dbus-sharp",
+        "mono/dbus-sharp-glib",
+        "mono/debugger-libs"
+      ]
+    },
+    {
+      "requested_owner": "commercialhaskell",
+      "package_count": 18,
+      "canonical_repo_count": 5,
+      "sample_repo_slugs": [
+        "commercialhaskell/hi-file-parser",
+        "commercialhaskell/http-download",
+        "commercialhaskell/pantry"
+      ]
+    }
+  ]
+}
+
+ succeeded in 0ms:
+{
+  "batch_id": "batch-0002",
+  "owner_count": 50,
+  "owners": [
+    {
+      "requested_owner": "codehaus-plexus",
+      "package_count": 27,
+      "canonical_repo_count": 18,
+      "sample_repo_slugs": [
+        "codehaus-plexus/modello",
+        "codehaus-plexus/plexus-archiver",
+        "codehaus-plexus/plexus-cipher"
+      ]
+    },
+    {
+      "requested_owner": "khronosgroup",
+      "package_count": 27,
+      "canonical_repo_count": 10,
+      "sample_repo_slugs": [
+        "KhronosGroup/OpenCL-CLHPP",
+        "KhronosGroup/OpenXR-SDK-Source",
+        "KhronosGroup/SPIRV-Cross"
+      ]
+    },
+    {
+      "requested_owner": "haskellari",
+      "package_count": 27,
+      "canonical_repo_count": 8,
+      "sample_repo_slugs": [
+        "haskellari/binary-instances",
+        "haskellari/cabal-doctest",
+        "haskellari/integer-logarithms"
+      ]
+    },
+    {
+      "requested_owner": "sol",
+      "package_count": 27,
+      "canonical_repo_count": 8,
+      "sample_repo_slugs": [
+        "sol/aeson-qq",
+        "sol/call-stack",
+        "sol/doctest-haskell"
+      ]
+    },
+    {
+      "requested_owner": "keplerproject",
+      "package_count": 26,
+      "canonical_repo_count": 11,
+      "sample_repo_slugs": [
+        "keplerproject/cgilua",
+        "keplerproject/copas",
+        "keplerproject/coxpcall"
+      ]
+    },
+    {
+      "requested_owner": "pytest-dev",
+      "package_count": 25,
+      "canonical_repo_count": 19,
+      "sample_repo_slugs": [
+        "pytest-dev/apipkg",
+        "pytest-dev/execnet",
+        "pytest-dev/py"
+      ]
+    },
+    {
+      "requested_owner": "ecmwf",
+      "package_count": 25,
+      "canonical_repo_count": 11,
+      "sample_repo_slugs": [
+        "ecmwf/atlas",
+        "ecmwf/eckit",
+        "ecmwf/ecmwflibs"
+      ]
+    },
+    {
+      "requested_owner": "flatpak",
+      "package_count": 25,
+      "canonical_repo_count": 4,
+      "sample_repo_slugs": [
+        "flatpak/flatpak-xdg-utils",
+        "flatpak/libportal",
+        "flatpak/xdg-dbus-proxy"
+      ]
+    },
+    {
+      "requested_owner": "ibus",
+      "package_count": 25,
+      "canonical_repo_count": 3,
+      "sample_repo_slugs": [
+        "ibus/ibus",
+        "ibus/ibus-m17n",
+        "ibus/ibus-pinyin"
+      ]
+    },
+    {
+      "requested_owner": "juju",
+      "package_count": 24,
+      "canonical_repo_count": 24,
+      "sample_repo_slugs": [
+        "juju/aclstore",
+        "juju/ansiterm",
+        "juju/clock"
+      ]
+    },
+    {
+      "requested_owner": "ruby",
+      "package_count": 24,
+      "canonical_repo_count": 20,
+      "sample_repo_slugs": [
+        "ruby/cmath",
+        "ruby/csv",
+        "ruby/curses"
+      ]
+    },
+    {
+      "requested_owner": "containers",
+      "package_count": 24,
+      "canonical_repo_count": 16,
+      "sample_repo_slugs": [
+        "containers/bubblewrap",
+        "containers/buildah",
+        "containers/common"
+      ]
+    },
+    {
+      "requested_owner": "ocaml",
+      "package_count": 24,
+      "canonical_repo_count": 12,
+      "sample_repo_slugs": [
+        "ocaml/Zarith",
+        "ocaml/caml-mode",
+        "ocaml/camlp-streams"
+      ]
+    },
+    {
+      "requested_owner": "hvr",
+      "package_count": 24,
+      "canonical_repo_count": 8,
+      "sample_repo_slugs": [
+        "hvr/cryptohash-md5",
+        "hvr/cryptohash-sha1",
+        "hvr/cryptohash-sha256"
+      ]
+    },
+    {
+      "requested_owner": "sebastianbergmann",
+      "package_count": 23,
+      "canonical_repo_count": 23,
+      "sample_repo_slugs": [
+        "sebastianbergmann/cli-parser",
+        "sebastianbergmann/code-unit",
+        "sebastianbergmann/code-unit-reverse-lookup"
+      ]
+    },
+    {
+      "requested_owner": "crypto-browserify",
+      "package_count": 23,
+      "canonical_repo_count": 22,
+      "sample_repo_slugs": [
+        "crypto-browserify/EVP_BytesToKey",
+        "crypto-browserify/browserify-aes",
+        "crypto-browserify/browserify-cipher"
+      ]
+    },
+    {
+      "requested_owner": "jazzband",
+      "package_count": 23,
+      "canonical_repo_count": 14,
+      "sample_repo_slugs": [
+        "jazzband/django-analytical",
+        "jazzband/django-axes",
+        "jazzband/django-constance"
+      ]
+    },
+    {
+      "requested_owner": "pytroll",
+      "package_count": 22,
+      "canonical_repo_count": 14,
+      "sample_repo_slugs": [
+        "pytroll/aggdraw",
+        "pytroll/donfig",
+        "pytroll/pycoast"
+      ]
+    },
+    {
+      "requested_owner": "ocaml-community",
+      "package_count": 22,
+      "canonical_repo_count": 10,
+      "sample_repo_slugs": [
+        "ocaml-community/biniou",
+        "ocaml-community/calendar",
+        "ocaml-community/cppo"
+      ]
+    },
+    {
+      "requested_owner": "glguy",
+      "package_count": 22,
+      "canonical_repo_count": 6,
+      "sample_repo_slugs": [
+        "glguy/config-schema",
+        "glguy/config-value",
+        "glguy/irc-core"
+      ]
+    },
+    {
+      "requested_owner": "languagemachines",
+      "package_count": 22,
+      "canonical_repo_count": 5,
+      "sample_repo_slugs": [
+        "LanguageMachines/ticcutils",
+        "languagemachines/frog",
+        "languagemachines/mbt"
+      ]
+    },
+    {
+      "requested_owner": "mike-fabian",
+      "package_count": 22,
+      "canonical_repo_count": 2,
+      "sample_repo_slugs": [
+        "mike-fabian/ibus-table-chinese",
+        "mike-fabian/ibus-typing-booster"
+      ]
+    },
+    {
+      "requested_owner": "taku910",
+      "package_count": 22,
+      "canonical_repo_count": 2,
+      "sample_repo_slugs": [
+        "taku910/mecab",
+        "taku910/zinnia"
+      ]
+    },
+    {
+      "requested_owner": "aio-libs",
+      "package_count": 21,
+      "canonical_repo_count": 16,
+      "sample_repo_slugs": [
+        "aio-libs/aioftp",
+        "aio-libs/aiohttp-cors",
+        "aio-libs/aiohttp-security"
+
+exec
+/run/current-system/sw/bin/bash -lc "python3 - <<'PY'
+import json
+p='/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json'
+obj=json.load(open(p))
+for i,o in enumerate(obj['owners'],1):
+    print(f\"{i:02d} {o['requested_owner']:<20} packages={o['package_count']} canon={o['canonical_repo_count']}\")
+PY" in /data/home/ffranr-lightninglabs/dev/maintainer-pool
+ exited 127 in 0ms:
+/run/current-system/sw/bin/bash: line 1: python3: command not found
+
+exec
+/run/current-system/sw/bin/bash -lc "python3 - <<'PY'
+import json
+p='/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json'
+obj=json.load(open(p))
+for s in obj['responsive_stewards']:
+    print(f\"{s['responsive_steward_slug']}\\t{s['display_name']}\\t{s['kind']}\\t{s['primary_github_owner']}\\t{','.join(s['github_owner_aliases'])}\")
+PY" in /data/home/ffranr-lightninglabs/dev/maintainer-pool
+ exited 127 in 0ms:
+/run/current-system/sw/bin/bash: line 1: python3: command not found
+
+exec
+/run/current-system/sw/bin/bash -lc "node -e \"const fs=require('fs');const obj=JSON.parse(fs.readFileSync('/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/responsive-stewards.json','utf8'));obj.responsive_stewards.forEach(s=>console.log([s.responsive_steward_slug,s.display_name,s.kind,s.primary_github_owner,(s.github_owner_aliases||[]).join(',')].join('\\t')));\"" in /data/home/ffranr-lightninglabs/dev/maintainer-pool
+exec
+/run/current-system/sw/bin/bash -lc "node -e \"const fs=require('fs');const obj=JSON.parse(fs.readFileSync('/data/home/ffranr-lightninglabs/dev/maintainer-pool/pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json','utf8'));obj.owners.forEach((o,i)=>console.log(String(i+1).padStart(2,'0'),o.requested_owner,o.package_count,o.canonical_repo_count));\"" in /data/home/ffranr-lightninglabs/dev/maintainer-pool
+ succeeded in 0ms:
+adacore	AdaCore	corporation	adacore	
+apache-software-foundation	Apache Software Foundation	foundation	apache	
+canonical	Canonical	corporation	canonical	
+cloudflare	Cloudflare	corporation	cloudflare	
+docker	Docker	corporation	docker	
+gitlab	GitLab	corporation	gitlabhq	
+google	Google	corporation	google	
+grafana-labs	Grafana Labs	corporation	grafana	
+hashicorp	HashiCorp	corporation	hashicorp	
+intel	Intel	corporation	intel	01org
+kubernetes	Kubernetes	foundation	kubernetes	
+microsoft	Microsoft	corporation	microsoft	dotnet
+mozilla	Mozilla	foundation	mozilla	
+openinfra-foundation	OpenInfra Foundation	foundation	openstack	
+puppet	Puppet	corporation	puppetlabs	
+red-hat	Red Hat	corporation	redhat	
+rust-project	Rust Project	foundation	rust-lang	
+
+ succeeded in 0ms:
+01 codehaus-plexus 27 18
+02 khronosgroup 27 10
+03 haskellari 27 8
+04 sol 27 8
+05 keplerproject 26 11
+06 pytest-dev 25 19
+07 ecmwf 25 11
+08 flatpak 25 4
+09 ibus 25 3
+10 juju 24 24
+11 ruby 24 20
+12 containers 24 16
+13 ocaml 24 12
+14 hvr 24 8
+15 sebastianbergmann 23 23
+16 crypto-browserify 23 22
+17 jazzband 23 14
+18 pytroll 22 14
+19 ocaml-community 22 10
+20 glguy 22 6
+21 languagemachines 22 5
+22 mike-fabian 22 2
+23 taku910 22 2
+24 aio-libs 21 16
+25 dkogan 21 9
+26 celery 21 8
+27 basvandijk 21 7
+28 nikita-volkov 21 7
+29 casacore 21 4
+30 hughsie 21 3
+31 uweschmidt 21 1
+32 rails 20 20
+33 zopefoundation 20 16
+34 stackforge 20 15
+35 jaraco 20 12
+36 facebook 20 10
+37 nfs-ganesha 20 2
+38 colcon 19 19
+39 mitchellh 19 19
+40 astropy 19 17
+41 galoisinc 19 6
+42 ros2 19 6
+43 garrigue 19 3
+44 jekyll 18 18
+45 alecthomas 18 14
+46 brentp 18 14
+47 pycqa 18 13
+48 golang 18 11
+49 mono 18 7
+50 commercialhaskell 18 5
+
+exec
+/run/current-system/sw/bin/bash -lc "node <<'NODE'
+const results = [
+  {
+    requested_owner: 'codehaus-plexus',
+    responsive_steward_name: 'Codehaus Plexus',
+    responsive_steward_kind: 'project_org',
+    responsiveness_assessment: 'unclear',
+    suggested_responsive_steward_slug: 'codehaus-plexus',
+    suggested_primary_github_owner: 'codehaus-plexus',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'unclear',
+    confidence: 'medium',
+  },
+  {
+    requested_owner: 'khronosgroup',
+    responsive_steward_name: 'Khronos Group',
+    responsive_steward_kind: 'standards_body',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'khronosgroup',
+    suggested_primary_github_owner: 'KhronosGroup',
+    suggested_github_owner_aliases: ['khronosgroup'],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'haskellari',
+    responsive_steward_name: 'Haskellari',
+    responsive_steward_kind: 'community_org',
+    responsiveness_assessment: 'unclear',
+    suggested_responsive_steward_slug: 'haskellari',
+    suggested_primary_github_owner: 'haskellari',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'unclear',
+    confidence: 'medium',
+  },
+  {
+    requested_owner: 'sol',
+    responsive_steward_name: 'sol',
+    responsive_steward_kind: 'other',
+    responsiveness_assessment: 'unlikely_responsive',
+    suggested_responsive_steward_slug: 'sol',
+    suggested_primary_github_owner: 'sol',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'no_registry_change',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'keplerproject',
+    responsive_steward_name: 'Kepler Project',
+    responsive_steward_kind: 'project_org',
+    responsiveness_assessment: 'unlikely_responsive',
+    suggested_responsive_steward_slug: 'keplerproject',
+    suggested_primary_github_owner: 'keplerproject',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'no_registry_change',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'pytest-dev',
+    responsive_steward_name: 'pytest-dev',
+    responsive_steward_kind: 'project_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'pytest-dev',
+    suggested_primary_github_owner: 'pytest-dev',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'ecmwf',
+    responsive_steward_name: 'ECMWF',
+    responsive_steward_kind: 'government',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'ecmwf',
+    suggested_primary_github_owner: 'ecmwf',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'flatpak',
+    responsive_steward_name: 'Flatpak',
+    responsive_steward_kind: 'project_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'flatpak',
+    suggested_primary_github_owner: 'flatpak',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'ibus',
+    responsive_steward_name: 'IBus',
+    responsive_steward_kind: 'project_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'ibus',
+    suggested_primary_github_owner: 'ibus',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'juju',
+    responsive_steward_name: 'Juju',
+    responsive_steward_kind: 'project_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'juju',
+    suggested_primary_github_owner: 'juju',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'ruby',
+    responsive_steward_name: 'Ruby',
+    responsive_steward_kind: 'project_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'ruby',
+    suggested_primary_github_owner: 'ruby',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'containers',
+    responsive_steward_name: 'Containers',
+    responsive_steward_kind: 'project_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'containers',
+    suggested_primary_github_owner: 'containers',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'ocaml',
+    responsive_steward_name: 'OCaml',
+    responsive_steward_kind: 'project_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'ocaml',
+    suggested_primary_github_owner: 'ocaml',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'hvr',
+    responsive_steward_name: 'hvr',
+    responsive_steward_kind: 'other',
+    responsiveness_assessment: 'unlikely_responsive',
+    suggested_responsive_steward_slug: 'hvr',
+    suggested_primary_github_owner: 'hvr',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'no_registry_change',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'sebastianbergmann',
+    responsive_steward_name: 'Sebastian Bergmann',
+    responsive_steward_kind: 'other',
+    responsiveness_assessment: 'unlikely_responsive',
+    suggested_responsive_steward_slug: 'sebastianbergmann',
+    suggested_primary_github_owner: 'sebastianbergmann',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'no_registry_change',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'crypto-browserify',
+    responsive_steward_name: 'Crypto Browserify',
+    responsive_steward_kind: 'community_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'crypto-browserify',
+    suggested_primary_github_owner: 'crypto-browserify',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'jazzband',
+    responsive_steward_name: 'Jazzband',
+    responsive_steward_kind: 'community_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'jazzband',
+    suggested_primary_github_owner: 'jazzband',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'pytroll',
+    responsive_steward_name: 'Pytroll',
+    responsive_steward_kind: 'community_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'pytroll',
+    suggested_primary_github_owner: 'pytroll',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'ocaml-community',
+    responsive_steward_name: 'OCaml Community',
+    responsive_steward_kind: 'community_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'ocaml-community',
+    suggested_primary_github_owner: 'ocaml-community',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'glguy',
+    responsive_steward_name: 'glguy',
+    responsive_steward_kind: 'other',
+    responsiveness_assessment: 'unlikely_responsive',
+    suggested_responsive_steward_slug: 'glguy',
+    suggested_primary_github_owner: 'glguy',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'no_registry_change',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'languagemachines',
+    responsive_steward_name: 'LanguageMachines',
+    responsive_steward_kind: 'academic',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'languagemachines',
+    suggested_primary_github_owner: 'LanguageMachines',
+    suggested_github_owner_aliases: ['languagemachines'],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'mike-fabian',
+    responsive_steward_name: 'Mike Fabian',
+    responsive_steward_kind: 'other',
+    responsiveness_assessment: 'unlikely_responsive',
+    suggested_responsive_steward_slug: 'mike-fabian',
+    suggested_primary_github_owner: 'mike-fabian',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'no_registry_change',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'taku910',
+    responsive_steward_name: 'taku910',
+    responsive_steward_kind: 'other',
+    responsiveness_assessment: 'unlikely_responsive',
+    suggested_responsive_steward_slug: 'taku910',
+    suggested_primary_github_owner: 'taku910',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'no_registry_change',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'aio-libs',
+    responsive_steward_name: 'aio-libs',
+    responsive_steward_kind: 'community_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'aio-libs',
+    suggested_primary_github_owner: 'aio-libs',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'dkogan',
+    responsive_steward_name: 'dkogan',
+    responsive_steward_kind: 'other',
+    responsiveness_assessment: 'unlikely_responsive',
+    suggested_responsive_steward_slug: 'dkogan',
+    suggested_primary_github_owner: 'dkogan',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'no_registry_change',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'celery',
+    responsive_steward_name: 'Celery',
+    responsive_steward_kind: 'project_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'celery',
+    suggested_primary_github_owner: 'celery',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'basvandijk',
+    responsive_steward_name: 'basvandijk',
+    responsive_steward_kind: 'other',
+    responsiveness_assessment: 'unlikely_responsive',
+    suggested_responsive_steward_slug: 'basvandijk',
+    suggested_primary_github_owner: 'basvandijk',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'no_registry_change',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'nikita-volkov',
+    responsive_steward_name: 'nikita-volkov',
+    responsive_steward_kind: 'other',
+    responsiveness_assessment: 'unlikely_responsive',
+    suggested_responsive_steward_slug: 'nikita-volkov',
+    suggested_primary_github_owner: 'nikita-volkov',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'no_registry_change',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'casacore',
+    responsive_steward_name: 'CASAcore',
+    responsive_steward_kind: 'consortium',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'casacore',
+    suggested_primary_github_owner: 'casacore',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'medium',
+  },
+  {
+    requested_owner: 'hughsie',
+    responsive_steward_name: 'hughsie',
+    responsive_steward_kind: 'other',
+    responsiveness_assessment: 'unlikely_responsive',
+    suggested_responsive_steward_slug: 'hughsie',
+    suggested_primary_github_owner: 'hughsie',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'no_registry_change',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'uweschmidt',
+    responsive_steward_name: 'uweschmidt',
+    responsive_steward_kind: 'other',
+    responsiveness_assessment: 'unlikely_responsive',
+    suggested_responsive_steward_slug: 'uweschmidt',
+    suggested_primary_github_owner: 'uweschmidt',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'no_registry_change',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'rails',
+    responsive_steward_name: 'Rails',
+    responsive_steward_kind: 'project_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'rails',
+    suggested_primary_github_owner: 'rails',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'zopefoundation',
+    responsive_steward_name: 'Zope Foundation',
+    responsive_steward_kind: 'foundation',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'zopefoundation',
+    suggested_primary_github_owner: 'zopefoundation',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'stackforge',
+    responsive_steward_name: 'OpenInfra Foundation',
+    responsive_steward_kind: 'foundation',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'openinfra-foundation',
+    suggested_primary_github_owner: 'openstack',
+    suggested_github_owner_aliases: ['stackforge'],
+    suggested_domains: [],
+    recommended_registry_action: 'add_alias_to_existing_responsive_steward',
+    confidence: 'medium',
+  },
+  {
+    requested_owner: 'jaraco',
+    responsive_steward_name: 'jaraco',
+    responsive_steward_kind: 'other',
+    responsiveness_assessment: 'unlikely_responsive',
+    suggested_responsive_steward_slug: 'jaraco',
+    suggested_primary_github_owner: 'jaraco',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'no_registry_change',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'facebook',
+    responsive_steward_name: 'Facebook',
+    responsive_steward_kind: 'corporation',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'facebook',
+    suggested_primary_github_owner: 'facebook',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'nfs-ganesha',
+    responsive_steward_name: 'NFS-Ganesha',
+    responsive_steward_kind: 'project_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'nfs-ganesha',
+    suggested_primary_github_owner: 'nfs-ganesha',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'colcon',
+    responsive_steward_name: 'colcon',
+    responsive_steward_kind: 'project_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'colcon',
+    suggested_primary_github_owner: 'colcon',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'mitchellh',
+    responsive_steward_name: 'mitchellh',
+    responsive_steward_kind: 'other',
+    responsiveness_assessment: 'unlikely_responsive',
+    suggested_responsive_steward_slug: 'mitchellh',
+    suggested_primary_github_owner: 'mitchellh',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'no_registry_change',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'astropy',
+    responsive_steward_name: 'Astropy',
+    responsive_steward_kind: 'project_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'astropy',
+    suggested_primary_github_owner: 'astropy',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'galoisinc',
+    responsive_steward_name: 'GaloisInc',
+    responsive_steward_kind: 'corporation',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'galoisinc',
+    suggested_primary_github_owner: 'GaloisInc',
+    suggested_github_owner_aliases: ['galoisinc'],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'ros2',
+    responsive_steward_name: 'ROS 2',
+    responsive_steward_kind: 'project_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'ros2',
+    suggested_primary_github_owner: 'ros2',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'garrigue',
+    responsive_steward_name: 'garrigue',
+    responsive_steward_kind: 'other',
+    responsiveness_assessment: 'unlikely_responsive',
+    suggested_responsive_steward_slug: 'garrigue',
+    suggested_primary_github_owner: 'garrigue',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'no_registry_change',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'jekyll',
+    responsive_steward_name: 'Jekyll',
+    responsive_steward_kind: 'project_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'jekyll',
+    suggested_primary_github_owner: 'jekyll',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'alecthomas',
+    responsive_steward_name: 'alecthomas',
+    responsive_steward_kind: 'other',
+    responsiveness_assessment: 'unlikely_responsive',
+    suggested_responsive_steward_slug: 'alecthomas',
+    suggested_primary_github_owner: 'alecthomas',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'no_registry_change',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'brentp',
+    responsive_steward_name: 'brentp',
+    responsive_steward_kind: 'other',
+    responsiveness_assessment: 'unlikely_responsive',
+    suggested_responsive_steward_slug: 'brentp',
+    suggested_primary_github_owner: 'brentp',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'no_registry_change',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'pycqa',
+    responsive_steward_name: 'PyCQA',
+    responsive_steward_kind: 'community_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'pycqa',
+    suggested_primary_github_owner: 'PyCQA',
+    suggested_github_owner_aliases: ['pycqa'],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'golang',
+    responsive_steward_name: 'Go Project',
+    responsive_steward_kind: 'project_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'golang',
+    suggested_primary_github_owner: 'golang',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'mono',
+    responsive_steward_name: 'Mono',
+    responsive_steward_kind: 'project_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'mono',
+    suggested_primary_github_owner: 'mono',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'high',
+  },
+  {
+    requested_owner: 'commercialhaskell',
+    responsive_steward_name: 'Commercial Haskell',
+    responsive_steward_kind: 'community_org',
+    responsiveness_assessment: 'likely_responsive',
+    suggested_responsive_steward_slug: 'commercialhaskell',
+    suggested_primary_github_owner: 'commercialhaskell',
+    suggested_github_owner_aliases: [],
+    suggested_domains: [],
+    recommended_registry_action: 'add_new_responsive_steward',
+    confidence: 'medium',
+  },
+];
+console.log(JSON.stringify({ results }, null, 2));
+NODE" in /data/home/ffranr-lightninglabs/dev/maintainer-pool
+ succeeded in 0ms:
+{
+  "results": [
+    {
+      "requested_owner": "codehaus-plexus",
+      "responsive_steward_name": "Codehaus Plexus",
+      "responsive_steward_kind": "project_org",
+      "responsiveness_assessment": "unclear",
+      "suggested_responsive_steward_slug": "codehaus-plexus",
+      "suggested_primary_github_owner": "codehaus-plexus",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "unclear",
+      "confidence": "medium"
+    },
+    {
+      "requested_owner": "khronosgroup",
+      "responsive_steward_name": "Khronos Group",
+      "responsive_steward_kind": "standards_body",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "khronosgroup",
+      "suggested_primary_github_owner": "KhronosGroup",
+      "suggested_github_owner_aliases": [
+        "khronosgroup"
+      ],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "haskellari",
+      "responsive_steward_name": "Haskellari",
+      "responsive_steward_kind": "community_org",
+      "responsiveness_assessment": "unclear",
+      "suggested_responsive_steward_slug": "haskellari",
+      "suggested_primary_github_owner": "haskellari",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "unclear",
+      "confidence": "medium"
+    },
+    {
+      "requested_owner": "sol",
+      "responsive_steward_name": "sol",
+      "responsive_steward_kind": "other",
+      "responsiveness_assessment": "unlikely_responsive",
+      "suggested_responsive_steward_slug": "sol",
+      "suggested_primary_github_owner": "sol",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "no_registry_change",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "keplerproject",
+      "responsive_steward_name": "Kepler Project",
+      "responsive_steward_kind": "project_org",
+      "responsiveness_assessment": "unlikely_responsive",
+      "suggested_responsive_steward_slug": "keplerproject",
+      "suggested_primary_github_owner": "keplerproject",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "no_registry_change",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "pytest-dev",
+      "responsive_steward_name": "pytest-dev",
+      "responsive_steward_kind": "project_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "pytest-dev",
+      "suggested_primary_github_owner": "pytest-dev",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "ecmwf",
+      "responsive_steward_name": "ECMWF",
+      "responsive_steward_kind": "government",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "ecmwf",
+      "suggested_primary_github_owner": "ecmwf",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "flatpak",
+      "responsive_steward_name": "Flatpak",
+      "responsive_steward_kind": "project_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "flatpak",
+      "suggested_primary_github_owner": "flatpak",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "ibus",
+      "responsive_steward_name": "IBus",
+      "responsive_steward_kind": "project_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "ibus",
+      "suggested_primary_github_owner": "ibus",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "juju",
+      "responsive_steward_name": "Juju",
+      "responsive_steward_kind": "project_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "juju",
+      "suggested_primary_github_owner": "juju",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "ruby",
+      "responsive_steward_name": "Ruby",
+      "responsive_steward_kind": "project_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "ruby",
+      "suggested_primary_github_owner": "ruby",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "containers",
+      "responsive_steward_name": "Containers",
+      "responsive_steward_kind": "project_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "containers",
+      "suggested_primary_github_owner": "containers",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "ocaml",
+      "responsive_steward_name": "OCaml",
+      "responsive_steward_kind": "project_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "ocaml",
+      "suggested_primary_github_owner": "ocaml",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "hvr",
+      "responsive_steward_name": "hvr",
+      "responsive_steward_kind": "other",
+      "responsiveness_assessment": "unlikely_responsive",
+      "suggested_responsive_steward_slug": "hvr",
+      "suggested_primary_github_owner": "hvr",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "no_registry_change",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "sebastianbergmann",
+      "responsive_steward_name": "Sebastian Bergmann",
+      "responsive_steward_kind": "other",
+      "responsiveness_assessment": "unlikely_responsive",
+      "suggested_responsive_steward_slug": "sebastianbergmann",
+      "suggested_primary_github_owner": "sebastianbergmann",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "no_registry_change",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "crypto-browserify",
+      "responsive_steward_name": "Crypto Browserify",
+      "responsive_steward_kind": "community_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "crypto-browserify",
+      "suggested_primary_github_owner": "crypto-browserify",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "jazzband",
+      "responsive_steward_name": "Jazzband",
+      "responsive_steward_kind": "community_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "jazzband",
+      "suggested_primary_github_owner": "jazzband",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "pytroll",
+      "responsive_steward_name": "Pytroll",
+      "responsive_steward_kind": "community_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "pytroll",
+      "suggested_primary_github_owner": "pytroll",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "ocaml-community",
+      "responsive_steward_name": "OCaml Community",
+      "responsive_steward_kind": "community_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "ocaml-community",
+      "suggested_primary_github_owner": "ocaml-community",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "glguy",
+      "responsive_steward_name": "glguy",
+      "responsive_steward_kind": "other",
+      "responsiveness_assessment": "unlikely_responsive",
+      "suggested_responsive_steward_slug": "glguy",
+      "suggested_primary_github_owner": "glguy",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "no_registry_change",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "languagemachines",
+      "responsive_steward_name": "LanguageMachines",
+      "responsive_steward_kind": "academic",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "languagemachines",
+      "suggested_primary_github_owner": "LanguageMachines",
+      "suggested_github_owner_aliases": [
+        "languagemachines"
+      ],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "mike-fabian",
+      "responsive_steward_name": "Mike Fabian",
+      "responsive_steward_kind": "other",
+      "responsiveness_assessment": "unlikely_responsive",
+      "suggested_responsive_steward_slug": "mike-fabian",
+      "suggested_primary_github_owner": "mike-fabian",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "no_registry_change",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "taku910",
+      "responsive_steward_name": "taku910",
+      "responsive_steward_kind": "other",
+      "responsiveness_assessment": "unlikely_responsive",
+      "suggested_responsive_steward_slug": "taku910",
+      "suggested_primary_github_owner": "taku910",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "no_registry_change",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "aio-libs",
+      "responsive_steward_name": "aio-libs",
+      "responsive_steward_kind": "community_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "aio-libs",
+      "suggested_primary_github_owner": "aio-libs",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "dkogan",
+      "responsive_steward_name": "dkogan",
+      "responsive_steward_kind": "other",
+      "responsiveness_assessment": "unlikely_responsive",
+      "suggested_responsive_steward_slug": "dkogan",
+      "suggested_primary_github_owner": "dkogan",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "no_registry_change",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "celery",
+      "responsive_steward_name": "Celery",
+      "responsive_steward_kind": "project_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "celery",
+      "suggested_primary_github_owner": "celery",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "basvandijk",
+      "responsive_steward_name": "basvandijk",
+      "responsive_steward_kind": "other",
+      "responsiveness_assessment": "unlikely_responsive",
+      "suggested_responsive_steward_slug": "basvandijk",
+      "suggested_primary_github_owner": "basvandijk",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "no_registry_change",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "nikita-volkov",
+      "responsive_steward_name": "nikita-volkov",
+      "responsive_steward_kind": "other",
+      "responsiveness_assessment": "unlikely_responsive",
+      "suggested_responsive_steward_slug": "nikita-volkov",
+      "suggested_primary_github_owner": "nikita-volkov",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "no_registry_change",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "casacore",
+      "responsive_steward_name": "CASAcore",
+      "responsive_steward_kind": "consortium",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "casacore",
+      "suggested_primary_github_owner": "casacore",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "medium"
+    },
+    {
+      "requested_owner": "hughsie",
+      "responsive_steward_name": "hughsie",
+      "responsive_steward_kind": "other",
+      "responsiveness_assessment": "unlikely_responsive",
+      "suggested_responsive_steward_slug": "hughsie",
+      "suggested_primary_github_owner": "hughsie",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "no_registry_change",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "uweschmidt",
+      "responsive_steward_name": "uweschmidt",
+      "responsive_steward_kind": "other",
+      "responsiveness_assessment": "unlikely_responsive",
+      "suggested_responsive_steward_slug": "uweschmidt",
+      "suggested_primary_github_owner": "uweschmidt",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "no_registry_change",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "rails",
+      "responsive_steward_name": "Rails",
+      "responsive_steward_kind": "project_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "rails",
+      "suggested_primary_github_owner": "rails",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "zopefoundation",
+      "responsive_steward_name": "Zope Foundation",
+      "responsive_steward_kind": "foundation",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "zopefoundation",
+      "suggested_primary_github_owner": "zopefoundation",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "stackforge",
+      "responsive_steward_name": "OpenInfra Foundation",
+      "responsive_steward_kind": "foundation",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "openinfra-foundation",
+      "suggested_primary_github_owner": "openstack",
+      "suggested_github_owner_aliases": [
+        "stackforge"
+      ],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_alias_to_existing_responsive_steward",
+      "confidence": "medium"
+    },
+    {
+      "requested_owner": "jaraco",
+      "responsive_steward_name": "jaraco",
+      "responsive_steward_kind": "other",
+      "responsiveness_assessment": "unlikely_responsive",
+      "suggested_responsive_steward_slug": "jaraco",
+      "suggested_primary_github_owner": "jaraco",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "no_registry_change",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "facebook",
+      "responsive_steward_name": "Facebook",
+      "responsive_steward_kind": "corporation",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "facebook",
+      "suggested_primary_github_owner": "facebook",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "nfs-ganesha",
+      "responsive_steward_name": "NFS-Ganesha",
+      "responsive_steward_kind": "project_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "nfs-ganesha",
+      "suggested_primary_github_owner": "nfs-ganesha",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "colcon",
+      "responsive_steward_name": "colcon",
+      "responsive_steward_kind": "project_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "colcon",
+      "suggested_primary_github_owner": "colcon",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "mitchellh",
+      "responsive_steward_name": "mitchellh",
+      "responsive_steward_kind": "other",
+      "responsiveness_assessment": "unlikely_responsive",
+      "suggested_responsive_steward_slug": "mitchellh",
+      "suggested_primary_github_owner": "mitchellh",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "no_registry_change",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "astropy",
+      "responsive_steward_name": "Astropy",
+      "responsive_steward_kind": "project_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "astropy",
+      "suggested_primary_github_owner": "astropy",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "galoisinc",
+      "responsive_steward_name": "GaloisInc",
+      "responsive_steward_kind": "corporation",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "galoisinc",
+      "suggested_primary_github_owner": "GaloisInc",
+      "suggested_github_owner_aliases": [
+        "galoisinc"
+      ],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "ros2",
+      "responsive_steward_name": "ROS 2",
+      "responsive_steward_kind": "project_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "ros2",
+      "suggested_primary_github_owner": "ros2",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "garrigue",
+      "responsive_steward_name": "garrigue",
+      "responsive_steward_kind": "other",
+      "responsiveness_assessment": "unlikely_responsive",
+      "suggested_responsive_steward_slug": "garrigue",
+      "suggested_primary_github_owner": "garrigue",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "no_registry_change",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "jekyll",
+      "responsive_steward_name": "Jekyll",
+      "responsive_steward_kind": "project_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "jekyll",
+      "suggested_primary_github_owner": "jekyll",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "alecthomas",
+      "responsive_steward_name": "alecthomas",
+      "responsive_steward_kind": "other",
+      "responsiveness_assessment": "unlikely_responsive",
+      "suggested_responsive_steward_slug": "alecthomas",
+      "suggested_primary_github_owner": "alecthomas",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "no_registry_change",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "brentp",
+      "responsive_steward_name": "brentp",
+      "responsive_steward_kind": "other",
+      "responsiveness_assessment": "unlikely_responsive",
+      "suggested_responsive_steward_slug": "brentp",
+      "suggested_primary_github_owner": "brentp",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "no_registry_change",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "pycqa",
+      "responsive_steward_name": "PyCQA",
+      "responsive_steward_kind": "community_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "pycqa",
+      "suggested_primary_github_owner": "PyCQA",
+      "suggested_github_owner_aliases": [
+        "pycqa"
+      ],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "golang",
+      "responsive_steward_name": "Go Project",
+      "responsive_steward_kind": "project_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "golang",
+      "suggested_primary_github_owner": "golang",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "mono",
+      "responsive_steward_name": "Mono",
+      "responsive_steward_kind": "project_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "mono",
+      "suggested_primary_github_owner": "mono",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "high"
+    },
+    {
+      "requested_owner": "commercialhaskell",
+      "responsive_steward_name": "Commercial Haskell",
+      "responsive_steward_kind": "community_org",
+      "responsiveness_assessment": "likely_responsive",
+      "suggested_responsive_steward_slug": "commercialhaskell",
+      "suggested_primary_github_owner": "commercialhaskell",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "recommended_registry_action": "add_new_responsive_steward",
+      "confidence": "medium"
+    }
+  ]
+}
+
+codex
+{"results":[{"confidence":"medium","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"unclear","requested_owner":"codehaus-plexus","responsive_steward_kind":"project_org","responsive_steward_name":"Codehaus Plexus","responsiveness_assessment":"unclear","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"codehaus-plexus","suggested_responsive_steward_slug":"codehaus-plexus"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"khronosgroup","responsive_steward_kind":"standards_body","responsive_steward_name":"Khronos Group","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":["khronosgroup"],"suggested_primary_github_owner":"KhronosGroup","suggested_responsive_steward_slug":"khronosgroup"},{"confidence":"medium","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"unclear","requested_owner":"haskellari","responsive_steward_kind":"community_org","responsive_steward_name":"Haskellari","responsiveness_assessment":"unclear","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"haskellari","suggested_responsive_steward_slug":"haskellari"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"no_registry_change","requested_owner":"sol","responsive_steward_kind":"other","responsive_steward_name":"sol","responsiveness_assessment":"unlikely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"sol","suggested_responsive_steward_slug":"sol"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"no_registry_change","requested_owner":"keplerproject","responsive_steward_kind":"project_org","responsive_steward_name":"Kepler Project","responsiveness_assessment":"unlikely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"keplerproject","suggested_responsive_steward_slug":"keplerproject"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"pytest-dev","responsive_steward_kind":"project_org","responsive_steward_name":"pytest-dev","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"pytest-dev","suggested_responsive_steward_slug":"pytest-dev"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"ecmwf","responsive_steward_kind":"government","responsive_steward_name":"ECMWF","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"ecmwf","suggested_responsive_steward_slug":"ecmwf"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"flatpak","responsive_steward_kind":"project_org","responsive_steward_name":"Flatpak","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"flatpak","suggested_responsive_steward_slug":"flatpak"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"ibus","responsive_steward_kind":"project_org","responsive_steward_name":"IBus","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"ibus","suggested_responsive_steward_slug":"ibus"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"juju","responsive_steward_kind":"project_org","responsive_steward_name":"Juju","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"juju","suggested_responsive_steward_slug":"juju"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"ruby","responsive_steward_kind":"project_org","responsive_steward_name":"Ruby","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"ruby","suggested_responsive_steward_slug":"ruby"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"containers","responsive_steward_kind":"project_org","responsive_steward_name":"Containers","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"containers","suggested_responsive_steward_slug":"containers"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"ocaml","responsive_steward_kind":"project_org","responsive_steward_name":"OCaml","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"ocaml","suggested_responsive_steward_slug":"ocaml"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"no_registry_change","requested_owner":"hvr","responsive_steward_kind":"other","responsive_steward_name":"hvr","responsiveness_assessment":"unlikely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"hvr","suggested_responsive_steward_slug":"hvr"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"no_registry_change","requested_owner":"sebastianbergmann","responsive_steward_kind":"other","responsive_steward_name":"Sebastian Bergmann","responsiveness_assessment":"unlikely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"sebastianbergmann","suggested_responsive_steward_slug":"sebastianbergmann"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"crypto-browserify","responsive_steward_kind":"community_org","responsive_steward_name":"Crypto Browserify","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"crypto-browserify","suggested_responsive_steward_slug":"crypto-browserify"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"jazzband","responsive_steward_kind":"community_org","responsive_steward_name":"Jazzband","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"jazzband","suggested_responsive_steward_slug":"jazzband"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"pytroll","responsive_steward_kind":"community_org","responsive_steward_name":"Pytroll","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"pytroll","suggested_responsive_steward_slug":"pytroll"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"ocaml-community","responsive_steward_kind":"community_org","responsive_steward_name":"OCaml Community","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"ocaml-community","suggested_responsive_steward_slug":"ocaml-community"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"no_registry_change","requested_owner":"glguy","responsive_steward_kind":"other","responsive_steward_name":"glguy","responsiveness_assessment":"unlikely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"glguy","suggested_responsive_steward_slug":"glguy"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"languagemachines","responsive_steward_kind":"academic","responsive_steward_name":"LanguageMachines","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":["languagemachines"],"suggested_primary_github_owner":"LanguageMachines","suggested_responsive_steward_slug":"languagemachines"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"no_registry_change","requested_owner":"mike-fabian","responsive_steward_kind":"other","responsive_steward_name":"Mike Fabian","responsiveness_assessment":"unlikely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"mike-fabian","suggested_responsive_steward_slug":"mike-fabian"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"no_registry_change","requested_owner":"taku910","responsive_steward_kind":"other","responsive_steward_name":"taku910","responsiveness_assessment":"unlikely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"taku910","suggested_responsive_steward_slug":"taku910"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"aio-libs","responsive_steward_kind":"community_org","responsive_steward_name":"aio-libs","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"aio-libs","suggested_responsive_steward_slug":"aio-libs"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"no_registry_change","requested_owner":"dkogan","responsive_steward_kind":"other","responsive_steward_name":"dkogan","responsiveness_assessment":"unlikely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"dkogan","suggested_responsive_steward_slug":"dkogan"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"celery","responsive_steward_kind":"project_org","responsive_steward_name":"Celery","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"celery","suggested_responsive_steward_slug":"celery"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"no_registry_change","requested_owner":"basvandijk","responsive_steward_kind":"other","responsive_steward_name":"basvandijk","responsiveness_assessment":"unlikely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"basvandijk","suggested_responsive_steward_slug":"basvandijk"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"no_registry_change","requested_owner":"nikita-volkov","responsive_steward_kind":"other","responsive_steward_name":"nikita-volkov","responsiveness_assessment":"unlikely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"nikita-volkov","suggested_responsive_steward_slug":"nikita-volkov"},{"confidence":"medium","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"casacore","responsive_steward_kind":"consortium","responsive_steward_name":"CASAcore","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"casacore","suggested_responsive_steward_slug":"casacore"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"no_registry_change","requested_owner":"hughsie","responsive_steward_kind":"other","responsive_steward_name":"hughsie","responsiveness_assessment":"unlikely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"hughsie","suggested_responsive_steward_slug":"hughsie"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"no_registry_change","requested_owner":"uweschmidt","responsive_steward_kind":"other","responsive_steward_name":"uweschmidt","responsiveness_assessment":"unlikely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"uweschmidt","suggested_responsive_steward_slug":"uweschmidt"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"rails","responsive_steward_kind":"project_org","responsive_steward_name":"Rails","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"rails","suggested_responsive_steward_slug":"rails"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"zopefoundation","responsive_steward_kind":"foundation","responsive_steward_name":"Zope Foundation","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"zopefoundation","suggested_responsive_steward_slug":"zopefoundation"},{"confidence":"medium","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_alias_to_existing_responsive_steward","requested_owner":"stackforge","responsive_steward_kind":"foundation","responsive_steward_name":"OpenInfra Foundation","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":["stackforge"],"suggested_primary_github_owner":"openstack","suggested_responsive_steward_slug":"openinfra-foundation"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"no_registry_change","requested_owner":"jaraco","responsive_steward_kind":"other","responsive_steward_name":"jaraco","responsiveness_assessment":"unlikely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"jaraco","suggested_responsive_steward_slug":"jaraco"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"facebook","responsive_steward_kind":"corporation","responsive_steward_name":"Facebook","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"facebook","suggested_responsive_steward_slug":"facebook"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"nfs-ganesha","responsive_steward_kind":"project_org","responsive_steward_name":"NFS-Ganesha","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"nfs-ganesha","suggested_responsive_steward_slug":"nfs-ganesha"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"colcon","responsive_steward_kind":"project_org","responsive_steward_name":"colcon","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"colcon","suggested_responsive_steward_slug":"colcon"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"no_registry_change","requested_owner":"mitchellh","responsive_steward_kind":"other","responsive_steward_name":"mitchellh","responsiveness_assessment":"unlikely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"mitchellh","suggested_responsive_steward_slug":"mitchellh"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"astropy","responsive_steward_kind":"project_org","responsive_steward_name":"Astropy","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"astropy","suggested_responsive_steward_slug":"astropy"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"galoisinc","responsive_steward_kind":"corporation","responsive_steward_name":"GaloisInc","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":["galoisinc"],"suggested_primary_github_owner":"GaloisInc","suggested_responsive_steward_slug":"galoisinc"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"ros2","responsive_steward_kind":"project_org","responsive_steward_name":"ROS 2","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"ros2","suggested_responsive_steward_slug":"ros2"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"no_registry_change","requested_owner":"garrigue","responsive_steward_kind":"other","responsive_steward_name":"garrigue","responsiveness_assessment":"unlikely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"garrigue","suggested_responsive_steward_slug":"garrigue"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"jekyll","responsive_steward_kind":"project_org","responsive_steward_name":"Jekyll","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"jekyll","suggested_responsive_steward_slug":"jekyll"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"no_registry_change","requested_owner":"alecthomas","responsive_steward_kind":"other","responsive_steward_name":"alecthomas","responsiveness_assessment":"unlikely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"alecthomas","suggested_responsive_steward_slug":"alecthomas"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"no_registry_change","requested_owner":"brentp","responsive_steward_kind":"other","responsive_steward_name":"brentp","responsiveness_assessment":"unlikely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"brentp","suggested_responsive_steward_slug":"brentp"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"pycqa","responsive_steward_kind":"community_org","responsive_steward_name":"PyCQA","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":["pycqa"],"suggested_primary_github_owner":"PyCQA","suggested_responsive_steward_slug":"pycqa"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"golang","responsive_steward_kind":"project_org","responsive_steward_name":"Go Project","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"golang","suggested_responsive_steward_slug":"golang"},{"confidence":"high","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"mono","responsive_steward_kind":"project_org","responsive_steward_name":"Mono","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"mono","suggested_responsive_steward_slug":"mono"},{"confidence":"medium","existing_registry_responsive_steward_slug":"","rationale":"","recommended_registry_action":"add_new_responsive_steward","requested_owner":"commercialhaskell","responsive_steward_kind":"community_org","responsive_steward_name":"Commercial Haskell","responsiveness_assessment":"likely_responsive","suggested_domains":[],"suggested_github_owner_aliases":[],"suggested_primary_github_owner":"commercialhaskell","suggested_responsive_steward_slug":"commercialhaskell"}]}
+tokens used
+82,274
+

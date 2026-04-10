@@ -1,0 +1,8 @@
+{
+  "package_id": "libclang-common-16-dev@1:16.0.6-15~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "da759ba63b691f8a0ce1b4b61136effc9d60386e8cc29cbf0bb0e8d1d691080d",
+  "raw_entry": "Package: libclang-common-16-dev\nSource: llvm-toolchain-16\nVersion: 1:16.0.6-15~deb12u1\nInstalled-Size: 11962\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: all\nDepends: libllvm16 (>= 1:16.0.6-15~deb12u1), libllvm16 (<< 1:16.0.6-15~deb12u1.1~)\nRecommends: libclang-rt-16-dev (>= 1:16~++20230115053056+df5fc4504b86-1~exp1)\nDescription: Clang library - Common development package\nHomepage: https://www.llvm.org/\nDescription-md5: c70051d53e23270c29353f55183e81aa\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-16/libclang-common-16-dev_16.0.6-15~deb12u1_all.deb\nSize: 655312\nMD5sum: 8e0def290d10ffc7f76d937c1bab8c6e\nSHA256: da759ba63b691f8a0ce1b4b61136effc9d60386e8cc29cbf0bb0e8d1d691080d"
+}

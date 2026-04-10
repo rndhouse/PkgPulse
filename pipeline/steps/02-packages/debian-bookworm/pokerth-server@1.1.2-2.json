@@ -1,0 +1,8 @@
+{
+  "package_id": "pokerth-server@1.1.2-2",
+  "homepage": "https://www.pokerth.net/",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6f10bb2059cb435bd220c8a1d145238e6f5b0fef2bada397532a7c8d05171181",
+  "raw_entry": "Package: pokerth-server\nSource: pokerth\nVersion: 1.1.2-2\nInstalled-Size: 3092\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: adduser, pokerth-data (= 1.1.2-2), libboost-filesystem1.74.0 (>= 1.74.0+ds1), libboost-iostreams1.74.0 (>= 1.74.0+ds1), libboost-program-options1.74.0 (>= 1.74.0+ds1), libboost-random1.74.0 (>= 1.74.0+ds1), libboost-regex1.74.0-icu72, libboost-thread1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libcurl3-gnutls (>= 7.16.2), libgcc-s1 (>= 3.0), libgcrypt20 (>= 1.10.0), libgsasl18 (>= 1.1), libircclient1 (>= 1.8), libprotobuf32 (>= 3.21.12), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 11), libtinyxml2.6.2v5 (>= 2.6.2)\nDescription: Texas hold'em game - server\nHomepage: https://www.pokerth.net/\nDescription-md5: a108584468dc6296850ef0a2bf4b2e25\nTag: game::card, implemented-in::c++, interface::commandline,\n interface::graphical, interface::x11, network::server, protocol::ip,\n protocol::ipv6, role::program, scope::utility, use::gameplaying,\n x11::application\nSection: games\nPriority: optional\nFilename: pool/main/p/pokerth/pokerth-server_1.1.2-2_amd64.deb\nSize: 852396\nMD5sum: 911962812c222d6b7857c67955be6510\nSHA256: 6f10bb2059cb435bd220c8a1d145238e6f5b0fef2bada397532a7c8d05171181"
+}

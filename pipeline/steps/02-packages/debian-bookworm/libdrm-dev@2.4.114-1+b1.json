@@ -1,0 +1,8 @@
+{
+  "package_id": "libdrm-dev@2.4.114-1+b1",
+  "homepage": "https://cgit.freedesktop.org/mesa/drm/",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "073e7ac28672c7fb55141cf39ba1daa25667bd578c76dc43eb4f911b8d3a259a",
+  "raw_entry": "Package: libdrm-dev\nSource: libdrm (2.4.114-1)\nVersion: 2.4.114-1+b1\nInstalled-Size: 1326\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nDepends: libdrm2 (= 2.4.114-1+b1), libdrm-intel1 (= 2.4.114-1+b1), libdrm-radeon1 (= 2.4.114-1+b1), libdrm-nouveau2 (= 2.4.114-1+b1), libdrm-amdgpu1 (= 2.4.114-1+b1), libpciaccess-dev\nDescription: Userspace interface to kernel DRM services -- development files\nMulti-Arch: same\nHomepage: https://cgit.freedesktop.org/mesa/drm/\nDescription-md5: 26367cfc3b23b21ad8b59e1f0974ff45\nTag: devel::library, hardware::opengl, interface::graphical, interface::x11,\n role::devel-lib, role::program, x11::application\nSection: libdevel\nPriority: optional\nFilename: pool/main/libd/libdrm/libdrm-dev_2.4.114-1+b1_amd64.deb\nSize: 286852\nMD5sum: 679170495e795d3dd0863346a6ceacee\nSHA256: 073e7ac28672c7fb55141cf39ba1daa25667bd578c76dc43eb4f911b8d3a259a"
+}

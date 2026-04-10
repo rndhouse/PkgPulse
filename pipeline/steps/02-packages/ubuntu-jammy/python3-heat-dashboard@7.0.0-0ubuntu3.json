@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-heat-dashboard@7.0.0-0ubuntu3",
+  "homepage": "https://github.com/stackforge/heat-dashboard",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "fda682140b05ab42c662b50db3ba28048567ea89e2803c30bd309ac176d7a31e",
+  "raw_entry": "Package: python3-heat-dashboard\nArchitecture: all\nVersion: 7.0.0-0ubuntu3\nPriority: extra\nSection: python\nSource: heat-dashboard\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 5312\nDepends: heat-dashboard-common (= 7.0.0-0ubuntu3), openstack-dashboard (>= 4:18.6.0~), python3-django (>= 2:2.2), python3-django-horizon (>= 4:18.6.0~), python3-heatclient (>= 1.17.0), python3-pbr (>= 2.0.0), python3:any\nBreaks: openstack-dashboard (<< 3:13.0.0-0ubuntu1~)\nReplaces: openstack-dashboard (<< 3:13.0.0-0ubuntu1~)\nFilename: pool/main/h/heat-dashboard/python3-heat-dashboard_7.0.0-0ubuntu3_all.deb\nSize: 774562\nMD5sum: 0f634e75c0ffe0d5b0946928e9030647\nSHA1: 609356664d8b5a528ad8ba59c7ca6a399b16e980\nSHA256: fda682140b05ab42c662b50db3ba28048567ea89e2803c30bd309ac176d7a31e\nSHA512: ee544d9f719aabbf50149425dd0b61abb2b6604f0df9efa2d774657c863935ec20d178ffe62cab621998eb32e536a2efbfd8ad5b181572ee26026bb244a19a85\nHomepage: https://github.com/stackforge/heat-dashboard\nDescription: OpenStack orchestration service - Python 3 dashboard plugin\nDescription-md5: d96cef6d6a50f56e3fa01755b948c6f1"
+}

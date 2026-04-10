@@ -1,0 +1,8 @@
+{
+  "package_id": "freedom-maker@0.32",
+  "homepage": "https://freedombox.org",
+  "maintainer": "FreedomBox Packaging Team <team+freedombox@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1a1505a4d341afd6c149e994d48687c41ead403360d8ba94e00505b5e2241b24",
+  "raw_entry": "Package: freedom-maker\nVersion: 0.32\nInstalled-Size: 183\nMaintainer: FreedomBox Packaging Team <team+freedombox@tracker.debian.org>\nArchitecture: all\nDepends: python3:any, binfmt-support | systemd, btrfs-progs, debootstrap, dmsetup, dosfstools, fdisk, git, kpartx, parted, psmisc, python3-cliapp, qemu-user-static, qemu-utils, sshpass, sudo, u-boot-tools, xz-utils\nSuggests: virtualbox\nDescription: FreedomBox image builder\nHomepage: https://freedombox.org\nDescription-md5: f50a45a80368bfd371fcf05cdf43742c\nSection: utils\nPriority: extra\nFilename: pool/main/f/freedom-maker/freedom-maker_0.32_all.deb\nSize: 38796\nMD5sum: 6bdc549d4cf9a7685c10652f7666d6c8\nSHA256: 1a1505a4d341afd6c149e994d48687c41ead403360d8ba94e00505b5e2241b24"
+}

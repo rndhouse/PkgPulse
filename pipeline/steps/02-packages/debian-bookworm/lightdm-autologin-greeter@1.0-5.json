@@ -1,0 +1,8 @@
+{
+  "package_id": "lightdm-autologin-greeter@1.0-5",
+  "homepage": "https://github.com/spanezz/lightdm-autologin-greeter",
+  "maintainer": "Debian Edu Packaging Team <debian-edu-pkg-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d9c0d9430ee1dd9e9f3aa3f9b72470ce42f0edc66286f07cd950e3d3b1106330",
+  "raw_entry": "Package: lightdm-autologin-greeter\nVersion: 1.0-5\nInstalled-Size: 26\nMaintainer: Debian Edu Packaging Team <debian-edu-pkg-team@lists.alioth.debian.org>\nArchitecture: all\nProvides: lightdm-greeter\nDepends: python3, lightdm, python3-gi, liblightdm-gobject-1-0, gir1.2-lightdm-1\nDescription: Autologin greeter for LightDM\nHomepage: https://github.com/spanezz/lightdm-autologin-greeter\nDescription-md5: 686f325f20032cff6f6c652c3af10ab0\nSection: x11\nPriority: optional\nFilename: pool/main/l/lightdm-autologin-greeter/lightdm-autologin-greeter_1.0-5_all.deb\nSize: 5448\nMD5sum: b2d49e1fe0bde9ec6295e3f0b7b11c59\nSHA256: d9c0d9430ee1dd9e9f3aa3f9b72470ce42f0edc66286f07cd950e3d3b1106330"
+}

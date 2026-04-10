@@ -1,0 +1,8 @@
+{
+  "package_id": "dbconfig-common@2.0.24",
+  "homepage": null,
+  "maintainer": "Paul Gevers <elbrus@debian.org>",
+  "original_maintainer": null,
+  "sha256": "23433c2fff2b7684c9355a49e11ffa59435fe54fc935762eada830ed8dfecabe",
+  "raw_entry": "Package: dbconfig-common\nVersion: 2.0.24\nInstalled-Size: 1506\nMaintainer: Paul Gevers <elbrus@debian.org>\nArchitecture: all\nDepends: ucf, debconf (>= 0.5) | debconf-2.0\nSuggests: dbconfig-mysql | dbconfig-pgsql | dbconfig-sqlite3 | dbconfig-no-thanks\nDescription: framework that helps packages to manage databases\nDescription-md5: 1f923d9d202431c9f4d622e7119b6981\nTag: admin::configuring, admin::package-management, devel::packaging,\n implemented-in::shell, protocol::db:mysql, protocol::db:psql,\n role::TODO, role::program, suite::debian, use::configuring,\n works-with::db, works-with::software:package\nSection: admin\nPriority: optional\nFilename: pool/main/d/dbconfig-common/dbconfig-common_2.0.24_all.deb\nSize: 592340\nMD5sum: 4f1a058f2e2997b6175b89822d2a849d\nSHA256: 23433c2fff2b7684c9355a49e11ffa59435fe54fc935762eada830ed8dfecabe"
+}

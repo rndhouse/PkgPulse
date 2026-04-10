@@ -1,0 +1,8 @@
+{
+  "package_id": "libniftiio2@3.0.1-9",
+  "homepage": "https://github.com/NIFTI-Imaging/nifti_clib",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9d0ef9d0612d10385066a6f0b8389fdca4b4e89ad21cf22480bc567212f33075",
+  "raw_entry": "Package: libniftiio2\nSource: nifticlib\nVersion: 3.0.1-9\nInstalled-Size: 162\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libnifti2 (<= 3.0)\nDepends: libc6 (>= 2.33), libznz3 (>= 3.0.1)\nBreaks: libnifti2 (<= 3.0)\nDescription: low-level IO libraries for the NIfTI-1 data format (niftiio)\nMulti-Arch: same\nHomepage: https://github.com/NIFTI-Imaging/nifti_clib\nDescription-md5: 9e57c34e3d737257f8578f65b169a407\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/n/nifticlib/libniftiio2_3.0.1-9_amd64.deb\nSize: 61992\nMD5sum: 1940703636731c946fd46d88cf6569e4\nSHA256: 9d0ef9d0612d10385066a6f0b8389fdca4b4e89ad21cf22480bc567212f33075"
+}

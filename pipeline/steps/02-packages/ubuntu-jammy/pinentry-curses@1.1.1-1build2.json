@@ -1,0 +1,8 @@
+{
+  "package_id": "pinentry-curses@1.1.1-1build2",
+  "homepage": "https://www.gnupg.org/related_software/pinentry/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>",
+  "sha256": "d748bd33bee1f689d9fa98eb1896cdf358cf6758aee985c4609263406383cbfb",
+  "raw_entry": "Package: pinentry-curses\nArchitecture: amd64\nVersion: 1.1.1-1build2\nMulti-Arch: foreign\nPriority: optional\nSection: utils\nSource: pinentry\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 92\nProvides: pinentry\nDepends: libassuan0 (>= 2.1.0), libc6 (>= 2.34), libgpg-error0 (>= 1.16), libncursesw6 (>= 6), libtinfo6 (>= 6)\nSuggests: pinentry-doc\nEnhances: gnupg-agent\nFilename: pool/main/p/pinentry/pinentry-curses_1.1.1-1build2_amd64.deb\nSize: 34418\nMD5sum: baca67ecf31df85ee98c1b472c8bdd90\nSHA1: 1f915f1bc070b18c31f1f755b20aca28feaa1340\nSHA256: d748bd33bee1f689d9fa98eb1896cdf358cf6758aee985c4609263406383cbfb\nSHA512: cb04be5097e610321a8968c91498923d0bde18e3c7fb408008777a0c6535bef4ab274f23bac740dbfb39a438174566710ef67cbf442463599080f22289e6f87d\nHomepage: https://www.gnupg.org/related_software/pinentry/\nDescription: curses-based PIN or pass-phrase entry dialog for GnuPG\nTask: ubuntu-desktop-minimal, samba-server, ubuntu-desktop, cloud-image, ubuntu-desktop-raspi, ubuntu-wsl, mail-server, server, ubuntu-server-raspi, ubuntukylin-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 40c3b46e5e326523fcd237c6508519bf"
+}

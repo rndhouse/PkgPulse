@@ -1,0 +1,8 @@
+{
+  "package_id": "libkyotocabinet16v5@1.2.79-2+b1",
+  "homepage": "https://dbmx.net/kyotocabinet/",
+  "maintainer": "Boyuan Yang <byang@debian.org>",
+  "original_maintainer": null,
+  "sha256": "afaf5bddb4f690af18040c356800cdc30145581eb9cfef1f30895c7ddaf730bf",
+  "raw_entry": "Package: libkyotocabinet16v5\nSource: kyotocabinet (1.2.79-2)\nVersion: 1.2.79-2+b1\nInstalled-Size: 1053\nMaintainer: Boyuan Yang <byang@debian.org>\nArchitecture: amd64\nReplaces: libkyotocabinet16\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), liblzma5 (>= 5.1.1alpha+20120614), liblzo2-2 (>= 2.02), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)\nConflicts: libkyotocabinet16\nDescription: Straightforward implementation of DBM - shared library\nMulti-Arch: same\nHomepage: https://dbmx.net/kyotocabinet/\nDescription-md5: 4ecfd98bdb4e15c82c1b0b272077ff49\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/kyotocabinet/libkyotocabinet16v5_1.2.79-2+b1_amd64.deb\nSize: 305444\nMD5sum: ebeb79cfc4f6a58ca52619925c5c92ce\nSHA256: afaf5bddb4f690af18040c356800cdc30145581eb9cfef1f30895c7ddaf730bf"
+}

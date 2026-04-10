@@ -1,0 +1,8 @@
+{
+  "package_id": "libpkcs11-helper1-dev@1.29.0-1",
+  "homepage": "https://github.com/OpenSC/pkcs11-helper",
+  "maintainer": "Debian OpenSC Maintainers <pkg-opensc-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b086e5ceb02364fde384ec1a6456649bd0bdd70a6097d0d4a6c75e77b430f5f0",
+  "raw_entry": "Package: libpkcs11-helper1-dev\nSource: pkcs11-helper\nVersion: 1.29.0-1\nInstalled-Size: 1865\nMaintainer: Debian OpenSC Maintainers <pkg-opensc-maint@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libpkcs11-helper-dev\nDepends: libjs-jquery, libpkcs11-helper1 (= 1.29.0-1), libssl-dev\nConflicts: libpkcs11-helper-dev\nDescription: library that simplifies the interaction with PKCS#11\nMulti-Arch: same\nHomepage: https://github.com/OpenSC/pkcs11-helper\nDescription-md5: 884da81648ff96b4214f90a93ca61a83\nTag: devel::library, role::devel-lib, security::authentication,\n security::cryptography\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/pkcs11-helper/libpkcs11-helper1-dev_1.29.0-1_amd64.deb\nSize: 155868\nMD5sum: 3a410fdeed834edfde7c863c7c4ff0e4\nSHA256: b086e5ceb02364fde384ec1a6456649bd0bdd70a6097d0d4a6c75e77b430f5f0"
+}

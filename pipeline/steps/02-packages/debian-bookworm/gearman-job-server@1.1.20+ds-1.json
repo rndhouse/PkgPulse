@@ -1,0 +1,8 @@
+{
+  "package_id": "gearman-job-server@1.1.20+ds-1",
+  "homepage": "http://launchpad.net/gearmand",
+  "maintainer": "Alexandre Mestiashvili <mestia@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1cd555b3aceb914f43f2b041d7d6c14f641ac8b152866e280804cd836f628624",
+  "raw_entry": "Package: gearman-job-server\nSource: gearmand\nVersion: 1.1.20+ds-1\nInstalled-Size: 403\nMaintainer: Alexandre Mestiashvili <mestia@debian.org>\nArchitecture: amd64\nDepends: libboost-program-options1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libevent-2.1-7 (>= 2.1.8-stable), libevent-pthreads-2.1-7 (>= 2.1.8-stable), libgcc-s1 (>= 3.0), libhiredis0.14 (>= 0.14.0), libmariadb3 (>= 3.0.0), libmemcached11 (>= 1.1.4), libpq5, libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 11)\nPre-Depends: adduser\nRecommends: memcached\nDescription: Job server for the Gearman distributed job queue\nHomepage: http://launchpad.net/gearmand\nDescription-md5: f1497cc9463c528ddc67462ff143594d\nTag: implemented-in::c, interface::daemon, protocol::tcp, role::program\nSection: misc\nPriority: optional\nFilename: pool/main/g/gearmand/gearman-job-server_1.1.20+ds-1_amd64.deb\nSize: 134956\nMD5sum: 37321bd39f9fcafb6cd3e6b05d4c2c76\nSHA256: 1cd555b3aceb914f43f2b041d7d6c14f641ac8b152866e280804cd836f628624"
+}

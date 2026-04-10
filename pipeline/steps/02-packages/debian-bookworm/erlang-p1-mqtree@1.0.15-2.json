@@ -1,0 +1,8 @@
+{
+  "package_id": "erlang-p1-mqtree@1.0.15-2",
+  "homepage": "https://github.com/processone/mqtree",
+  "maintainer": "Ejabberd Packaging Team <ejabberd@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4f61869cc456cef5615d22b993a8e2bd79a9ddd96c6c578f9679eb570d1dbc48",
+  "raw_entry": "Package: erlang-p1-mqtree\nVersion: 1.0.15-2\nInstalled-Size: 62\nMaintainer: Ejabberd Packaging Team <ejabberd@packages.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), erlang-base (>= 1:25.2.2+dfsg), erlang-abi (= 17.0), erlang-p1-utils (>= 1.0.25)\nDescription: index tree for MQTT topic filters\nMulti-Arch: allowed\nHomepage: https://github.com/processone/mqtree\nDescription-md5: deb21e2a94829d9a96d8d15da1f2713b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/erlang-p1-mqtree/erlang-p1-mqtree_1.0.15-2_amd64.deb\nSize: 19172\nMD5sum: 4aa488645fc2976166ca63b2ac00744b\nSHA256: 4f61869cc456cef5615d22b993a8e2bd79a9ddd96c6c578f9679eb570d1dbc48"
+}

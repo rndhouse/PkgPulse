@@ -1,0 +1,8 @@
+{
+  "package_id": "ibritish@3.4.05-1",
+  "homepage": "https://www.cs.hmc.edu/~geoff/ispell.html",
+  "maintainer": "Robert Luberda <robert@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e5b5d44185204aec4e0f4ba5a8b34be1ce2cbbacc7b5dba25ae131b9e9e9acb6",
+  "raw_entry": "Package: ibritish\nSource: ispell\nVersion: 3.4.05-1\nInstalled-Size: 209\nMaintainer: Robert Luberda <robert@debian.org>\nArchitecture: all\nProvides: ispell-dictionary\nDepends: ienglish-common (= 3.4.05-1), dictionaries-common (>= 1.23~), ispell, debconf (>= 0.5) | debconf-2.0\nSuggests: wbritish\nDescription: British English dictionary for ispell (standard version)\nHomepage: https://www.cs.hmc.edu/~geoff/ispell.html\nDescription-md5: ef129c09c67f68f104bceb23bd194b45\nTag: culture::british, made-of::dictionary, role::app-data, use::checking\nSection: text\nPriority: optional\nFilename: pool/main/i/ispell/ibritish_3.4.05-1_all.deb\nSize: 194160\nMD5sum: a2ec2d6ea49c8b41b913235c2f032991\nSHA256: e5b5d44185204aec4e0f4ba5a8b34be1ce2cbbacc7b5dba25ae131b9e9e9acb6"
+}

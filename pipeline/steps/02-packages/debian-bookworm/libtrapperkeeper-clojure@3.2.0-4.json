@@ -1,0 +1,8 @@
+{
+  "package_id": "libtrapperkeeper-clojure@3.2.0-4",
+  "homepage": "https://github.com/puppetlabs/trapperkeeper",
+  "maintainer": "Debian Clojure Maintainers <team+clojure@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0c9900189d4e2b581915be594f99749a9c2b5ca705109537b402b3e1122bd1e0",
+  "raw_entry": "Package: libtrapperkeeper-clojure\nSource: trapperkeeper-clojure\nVersion: 3.2.0-4\nInstalled-Size: 158\nMaintainer: Debian Clojure Maintainers <team+clojure@tracker.debian.org>\nArchitecture: all\nDepends: libbeckon-clojure, libclj-time-clojure (>= 0.15.2), libclj-yaml-clojure, libclojure-java, libcore-async-clojure (>= 1.3.610-4), libjanino-java, libkitchensink-clojure (>= 3.1.1-2), liblogback-java, libprismatic-plumbing-clojure (>= 0.5.5-2), libprismatic-schema-clojure (>= 1.1.12), libpuppetlabs-i18n-clojure (>= 0.9.0), libraynes-fs-clojure (>= 1.5.2), libslf4j-java, libtools-logging-clojure, libtools-macro-clojure, libtypesafe-config-clojure\nSuggests: libnrepl-clojure\nBreaks: puppetdb (<= 7.12.1-2), puppetserver (<= 7.9.4-2)\nDescription: framework for configuring, composing and running Clojure services\nHomepage: https://github.com/puppetlabs/trapperkeeper\nDescription-md5: c5bec8675cc9b89e08c2cf9b95f993da\nSection: java\nPriority: optional\nFilename: pool/main/t/trapperkeeper-clojure/libtrapperkeeper-clojure_3.2.0-4_all.deb\nSize: 89572\nMD5sum: ec638e7532d4eec45819f213a52cb390\nSHA256: 0c9900189d4e2b581915be594f99749a9c2b5ca705109537b402b3e1122bd1e0"
+}

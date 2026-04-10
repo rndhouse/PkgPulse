@@ -1,0 +1,8 @@
+{
+  "package_id": "probert-storage@0.0.20build5",
+  "homepage": "https://github.com/CanonicalLtd/probert",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "1d5e3f4a24b8201954052217bef95a46fbc384fa862531d7c6b45117288c4cb4",
+  "raw_entry": "Package: probert-storage\nArchitecture: amd64\nVersion: 0.0.20build5\nPriority: optional\nSection: admin\nSource: probert\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 65\nDepends: bcache-tools, lvm2, mdadm, multipath-tools, probert-common (= 0.0.20build5), zfsutils-linux, python3:any\nBreaks: probert (<< 0.0.16)\nReplaces: probert (<< 0.0.16)\nFilename: pool/main/p/probert/probert-storage_0.0.20build5_amd64.deb\nSize: 14342\nMD5sum: 9e6d50c5b015557e3fa2d9b7b88c0a35\nSHA1: c1b60c6a296a174a0436c3c4dc557b62c01ed54d\nSHA256: 1d5e3f4a24b8201954052217bef95a46fbc384fa862531d7c6b45117288c4cb4\nSHA512: 4153db8024a9fcdc1c00a3a13bb08b474cdb037661336a35ceab86dec09930851988971508386598e8740435d0b55b31e30ec905863cb78dc24de2554ec7456b\nHomepage: https://github.com/CanonicalLtd/probert\nDescription: Hardware probing tool - storage probing\nDescription-md5: 198a5d47c96bb4c04a3b559b288a0d34"
+}

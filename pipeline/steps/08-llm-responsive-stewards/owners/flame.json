@@ -1,0 +1,59 @@
+{
+  "requested_owner": "flame",
+  "package_count": 18,
+  "canonical_repo_count": 2,
+  "sample_repo_slugs": [
+    "flame/blis",
+    "flame/libflame"
+  ],
+  "sample_package_ids": [
+    "libblis-dev@0.9.0-1",
+    "libblis-openmp-dev@0.9.0-1",
+    "libblis-pthread-dev@0.9.0-1",
+    "libblis-serial-dev@0.9.0-1",
+    "libblis4-openmp@0.9.0-1",
+    "libblis4-pthread@0.9.0-1",
+    "libblis4-serial@0.9.0-1",
+    "libblis4@0.9.0-1",
+    "libblis64-4-openmp@0.9.0-1",
+    "libblis64-4-pthread@0.9.0-1",
+    "libblis64-4-serial@0.9.0-1",
+    "libblis64-4@0.9.0-1",
+    "libblis64-dev@0.9.0-1",
+    "libblis64-openmp-dev@0.9.0-1",
+    "libblis64-pthread-dev@0.9.0-1",
+    "libblis64-serial-dev@0.9.0-1",
+    "libflame-dev@5.2.0-4",
+    "libflame1@5.2.0-4"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unclear",
+      "confidence": "medium",
+      "recommended_registry_action": "unclear",
+      "responsive_steward_name": "FLAME",
+      "responsive_steward_kind": "academic",
+      "suggested_responsive_steward_slug": "flame",
+      "suggested_primary_github_owner": "flame",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Looks like an academic project namespace, but the institutional home is not explicit here."
+    }
+  }
+}

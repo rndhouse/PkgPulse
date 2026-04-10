@@ -1,0 +1,8 @@
+{
+  "package_id": "libgmp10@2:6.2.1+dfsg-3ubuntu1",
+  "homepage": "https://gmplib.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "sha256": "d199a77e11701d4d620dd4f62e05740e3072dce893856ea3bbaa6ae9fa19fef1",
+  "raw_entry": "Package: libgmp10\nArchitecture: amd64\nVersion: 2:6.2.1+dfsg-3ubuntu1\nMulti-Arch: same\nPriority: required\nSection: libs\nSource: gmp\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 544\nDepends: libc6 (>= 2.14)\nBreaks: libmath-gmp-perl (<< 2.20-1), libmath-prime-util-gmp-perl (<< 0.51-2), postgresql-pgmp (<< 1.0.3-1)\nFilename: pool/main/g/gmp/libgmp10_6.2.1+dfsg-3ubuntu1_amd64.deb\nSize: 250148\nMD5sum: becdaadf88dbf40b05bc70dd6608bc3b\nSHA1: 46bc1645f7c04c925b4ea5b00fb27d8d7ae07cdf\nSHA256: d199a77e11701d4d620dd4f62e05740e3072dce893856ea3bbaa6ae9fa19fef1\nSHA512: 58a2245cd1417bfc109ea531ad379f4c7ecff2d715d335dc0a438594f2cc92cd52058611903a75618190f07f072e790c96ed98e48c4151c372518a9d43fdc2d1\nHomepage: https://gmplib.org/\nDescription: Multiprecision arithmetic library\nTask: minimal, server-minimal\nDescription-md5: cf6b3a218331a8f680398794acac47a0"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "lib32ncurses-dev@6.3-2",
+  "homepage": "https://invisible-island.net/ncurses/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Craig Small <csmall@debian.org>",
+  "sha256": "6f33e585c6b57a8c8f4d7dfb6dd983429fd2656c15060e29090133d02e1b2b8d",
+  "raw_entry": "Package: lib32ncurses-dev\nArchitecture: amd64\nVersion: 6.3-2\nPriority: optional\nSection: libdevel\nSource: ncurses\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Craig Small <csmall@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1721\nProvides: lib32ncurses5-dev, lib32ncursesw5-dev, lib32tinfo-dev\nDepends: lib32ncurses6 (= 6.3-2), lib32ncursesw6 (= 6.3-2), lib32tinfo6 (= 6.3-2), libncurses-dev (= 6.3-2), lib32c-dev\nSuggests: ncurses-doc\nConflicts: lib32ncurses5-dev, lib32ncursesw5-dev, lib32tinfo-dev\nReplaces: lib32ncurses5-dev, lib32ncursesw5-dev, lib32tinfo-dev\nFilename: pool/main/n/ncurses/lib32ncurses-dev_6.3-2_amd64.deb\nSize: 349186\nMD5sum: ba8ec931dec78e881fe76c31bb4520f5\nSHA1: a5b04794ec615b889c50047d1ebd571eb7cd149d\nSHA256: 6f33e585c6b57a8c8f4d7dfb6dd983429fd2656c15060e29090133d02e1b2b8d\nSHA512: e128416dc39d436e27d5daf9e4fed12ac8e794ac0c3ccbffa1c22407d289da3dd1210dec3e817810af87ea2ad3096cebf67449409f63f5b2c89b3c378216f1ef\nHomepage: https://invisible-island.net/ncurses/\nDescription: developer's libraries for ncurses (32-bit)\nDescription-md5: bac3e7f3ca63651fa01fb109ba48a2bd"
+}

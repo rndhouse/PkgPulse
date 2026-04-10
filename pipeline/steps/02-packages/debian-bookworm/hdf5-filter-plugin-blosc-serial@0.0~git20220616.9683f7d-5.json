@@ -1,0 +1,8 @@
+{
+  "package_id": "hdf5-filter-plugin-blosc-serial@0.0~git20220616.9683f7d-5",
+  "homepage": "https://github.com/Blosc/hdf5-blosc",
+  "maintainer": "Freexian Packaging Team <team+freexian@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "909a90d2d2dfb19a37e9f5d0e3e05d03e07532d11ee6a1551c04d802e33461fd",
+  "raw_entry": "Package: hdf5-filter-plugin-blosc-serial\nSource: hdf5-blosc\nVersion: 0.0~git20220616.9683f7d-5\nInstalled-Size: 46\nMaintainer: Freexian Packaging Team <team+freexian@tracker.debian.org>\nArchitecture: amd64\nReplaces: hdf5-filter-plugin-blosc\nProvides: hdf5-filter-plugin-blosc\nDepends: libblosc1 (>= 1.7.0), libc6 (>= 2.4), libhdf5-103-1\nConflicts: hdf5-filter-plugin-blosc\nDescription: blocking, shuffling and lossless compression library\nMulti-Arch: foreign\nHomepage: https://github.com/Blosc/hdf5-blosc\nDescription-md5: 580580e6c3a2903fa4aa800508f6112e\nSection: science\nPriority: optional\nFilename: pool/main/h/hdf5-blosc/hdf5-filter-plugin-blosc-serial_0.0~git20220616.9683f7d-5_amd64.deb\nSize: 6996\nMD5sum: f98623304c1715dc974d9d0446346d22\nSHA256: 909a90d2d2dfb19a37e9f5d0e3e05d03e07532d11ee6a1551c04d802e33461fd"
+}

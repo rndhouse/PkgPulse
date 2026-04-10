@@ -1,0 +1,8 @@
+{
+  "package_id": "crossbuild-essential-i386@12.9",
+  "homepage": null,
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "92e690072671827e13bc9c7a4d1faa78d9c38693eb55a2c7f9550a9ee240d6be",
+  "raw_entry": "Package: crossbuild-essential-i386\nSource: build-essential\nVersion: 12.9\nInstalled-Size: 15\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: all\nDepends: gcc-i686-linux-gnu (>= 4:10.2) | gcc:i386, g++-i686-linux-gnu (>= 4:10.2) | g++:i386, dpkg-cross\nDescription: Informational list of cross-build-essential packages\nDescription-md5: 9b2629bcd07961cfcb27934f1371078a\nSection: devel\nPriority: optional\nFilename: pool/main/b/build-essential/crossbuild-essential-i386_12.9_all.deb\nSize: 6704\nMD5sum: 236a518d28f0a9c1ebc94d1c73ef9d33\nSHA256: 92e690072671827e13bc9c7a4d1faa78d9c38693eb55a2c7f9550a9ee240d6be"
+}

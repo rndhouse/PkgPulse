@@ -1,0 +1,8 @@
+{
+  "package_id": "debian-cd@3.2.1",
+  "homepage": null,
+  "maintainer": "Debian CD Group <debian-cd@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "593a6af1dfe271e55c218c66804fa0c2fc7e0dc48ca73394feb832eeb70a4fd2",
+  "raw_entry": "Package: debian-cd\nVersion: 3.2.1\nInstalled-Size: 8218\nMaintainer: Debian CD Group <debian-cd@lists.debian.org>\nArchitecture: all\nDepends: curl, perl, dpkg-dev, cpp, libdigest-md5-perl, libdigest-sha-perl, tofrodos, apt, make, xorriso | genisoimage, lynx, grep-dctrl, bc, libcompress-zlib-perl, bzip2, libdpkg-perl, wget, libfile-slurp-perl, libyaml-libyaml-perl, uuid-runtime, pigz\nRecommends: hfsutils, isolinux, syslinux-common, mtools, dosfstools\nDescription: Tools for building (Official) Debian CD set\nDescription-md5: b59e667c433931c5a543938040ae0cb0\nTag: devel::debian, hardware::storage, hardware::storage:cd,\n hardware::storage:dvd, implemented-in::perl, implemented-in::shell,\n interface::commandline, role::program, scope::utility, suite::debian,\n use::storing, works-with-format::iso9660, works-with::archive,\n works-with::software:package\nSection: admin\nPriority: optional\nFilename: pool/main/d/debian-cd/debian-cd_3.2.1_all.deb\nSize: 1202412\nMD5sum: 950d18d386a25b2fe082fcc82cf67fcc\nSHA256: 593a6af1dfe271e55c218c66804fa0c2fc7e0dc48ca73394feb832eeb70a4fd2"
+}

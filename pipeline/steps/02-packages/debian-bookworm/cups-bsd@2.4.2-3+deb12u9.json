@@ -1,0 +1,8 @@
+{
+  "package_id": "cups-bsd@2.4.2-3+deb12u9",
+  "homepage": "https://github.com/OpenPrinting/cups/",
+  "maintainer": "Debian Printing Team <debian-printing@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6fe924912a6ccdbea01d76938e06d324614aa962c9dabcca38f751acca3501be",
+  "raw_entry": "Package: cups-bsd\nSource: cups\nVersion: 2.4.2-3+deb12u9\nInstalled-Size: 131\nMaintainer: Debian Printing Team <debian-printing@lists.debian.org>\nArchitecture: amd64\nReplaces: lpr\nProvides: lpr\nDepends: cups-client (= 2.4.2-3+deb12u9), cups-common (>= 2.4.2-3+deb12u9), debconf (>= 0.5) | debconf-2.0, libcups2 (= 2.4.2-3+deb12u9), libc6 (>= 2.34)\nSuggests: cups, inetutils-inetd | inet-superserver, update-inetd\nConflicts: lpr, lprng\nDescription: Common UNIX Printing System(tm) - BSD commands\nMulti-Arch: foreign\nHomepage: https://github.com/OpenPrinting/cups/\nDescription-md5: 8ca999eda442e2096dafa2745e4db8de\nTag: hardware::printer, implemented-in::c, interface::commandline,\n network::server, role::program, suite::bsd, use::printing,\n works-with-format::pdf\nSection: net\nPriority: optional\nFilename: pool/main/c/cups/cups-bsd_2.4.2-3+deb12u9_amd64.deb\nSize: 40876\nMD5sum: e9d2f25820eb9ed951c9fc7e309c7e65\nSHA256: 6fe924912a6ccdbea01d76938e06d324614aa962c9dabcca38f751acca3501be"
+}

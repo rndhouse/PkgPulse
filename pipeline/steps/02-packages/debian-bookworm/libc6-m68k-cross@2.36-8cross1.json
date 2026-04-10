@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-m68k-cross@2.36-8cross1",
+  "homepage": null,
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b3f1f40017082dc59c1a363c0a103e5126367d44ee96bbfa84b4426c27824a3c",
+  "raw_entry": "Package: libc6-m68k-cross\nSource: cross-toolchain-base-ports (62)\nVersion: 2.36-8cross1\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: all\nProvides: libc6-m68k-dcv1\nDescription: GNU C Library: Shared libraries (for cross-compiling)\nMulti-Arch: foreign\nBuilt-Using: binutils (= 2.40-2), linux (= 6.1.4-1), gcc-12 (= 12.2.0-14), glibc (= 2.36-8)\nDescription-md5: b266351f0a5ff19b39a85a1e2ab438d7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/cross-toolchain-base-ports/libc6-m68k-cross_2.36-8cross1_all.deb\nSize: 863776\nMD5sum: c397df97c1fad3cf127f275ef5904b20\nSHA256: b3f1f40017082dc59c1a363c0a103e5126367d44ee96bbfa84b4426c27824a3c"
+}

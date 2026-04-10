@@ -1,0 +1,8 @@
+{
+  "package_id": "openvpn@2.6.3-1+deb12u4",
+  "homepage": "https://openvpn.net/",
+  "maintainer": "Bernhard Schmidt <berni@debian.org>",
+  "original_maintainer": null,
+  "sha256": "32ff96be0604a348b309d728de79e41896318367722e489efa36dbc3e63d127f",
+  "raw_entry": "Package: openvpn\nVersion: 2.6.3-1+deb12u4\nInstalled-Size: 1761\nMaintainer: Bernhard Schmidt <berni@debian.org>\nArchitecture: amd64\nDepends: debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), liblz4-1 (>= 0.0~r130), liblzo2-2 (>= 2.02), libnl-3-200 (>= 3.2.7), libnl-genl-3-200 (>= 3.2.7), libpam0g (>= 0.99.7.1), libpkcs11-helper1 (>= 1.28), libssl3 (>= 3.0.0), libsystemd0\nRecommends: easy-rsa\nSuggests: openssl, resolvconf, openvpn-dco-dkms, openvpn-systemd-resolved\nDescription: virtual private network daemon\nHomepage: https://openvpn.net/\nDescription-md5: 2ebe91e411d46309a61861db507e5c2f\nTag: interface::commandline, interface::daemon, network::server,\n network::vpn, role::program, security::cryptography, use::routing\nSection: net\nPriority: optional\nFilename: pool/main/o/openvpn/openvpn_2.6.3-1+deb12u4_amd64.deb\nSize: 651944\nMD5sum: 1c88d41fa00d31e543bc3eeced46428c\nSHA256: 32ff96be0604a348b309d728de79e41896318367722e489efa36dbc3e63d127f"
+}

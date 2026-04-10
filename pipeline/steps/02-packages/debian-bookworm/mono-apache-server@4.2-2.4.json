@@ -1,0 +1,8 @@
+{
+  "package_id": "mono-apache-server@4.2-2.4",
+  "homepage": "http://www.mono-project.com/ASP.NET",
+  "maintainer": "Debian Mono Group <pkg-mono-group@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ec9509dfcc73c3565fd588554344e81055c3667714acf20106804c3342f5cdee",
+  "raw_entry": "Package: mono-apache-server\nSource: xsp\nVersion: 4.2-2.4\nInstalled-Size: 46\nMaintainer: Debian Mono Group <pkg-mono-group@lists.alioth.debian.org>\nArchitecture: all\nReplaces: mono-apache-server1, mono-server\nDepends: mono-apache-server4 (= 4.2-2.4)\nConflicts: mono-apache-server1, mono-server\nDescription: ASP.NET backend for mod_mono Apache module - default version\nHomepage: http://www.mono-project.com/ASP.NET\nDescription-md5: 62e988bd65be2390b3ec860ba8124188\nTag: suite::apache\nSection: httpd\nPriority: optional\nFilename: pool/main/x/xsp/mono-apache-server_4.2-2.4_all.deb\nSize: 31600\nMD5sum: 90c63f8b56822e6a2f121146d9f3de73\nSHA256: ec9509dfcc73c3565fd588554344e81055c3667714acf20106804c3342f5cdee"
+}

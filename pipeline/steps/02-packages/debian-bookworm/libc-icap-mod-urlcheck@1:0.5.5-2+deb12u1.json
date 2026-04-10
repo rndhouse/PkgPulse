@@ -1,0 +1,8 @@
+{
+  "package_id": "libc-icap-mod-urlcheck@1:0.5.5-2+deb12u1",
+  "homepage": "http://c-icap.sourceforge.net/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9e8192f9f1cbf1643c151a5f9acbcb678a4046b4b2f4c896bc9241cf81aa2904",
+  "raw_entry": "Package: libc-icap-mod-urlcheck\nSource: c-icap-modules\nVersion: 1:0.5.5-2+deb12u1\nInstalled-Size: 112\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: c-icap\nProvides: libc-icap-module\nDepends: c-icap, libc6 (>= 2.34), libdb5.3, libicapapi5 (>= 0.1.4)\nDescription: URL Check Service for c-icap\nHomepage: http://c-icap.sourceforge.net/\nDescription-md5: 8200a081f38385b61d3569124b1e21cb\nTag: implemented-in::c, role::program, role::shared-lib, use::filtering\nSection: net\nPriority: optional\nFilename: pool/main/c/c-icap-modules/libc-icap-mod-urlcheck_0.5.5-2+deb12u1_amd64.deb\nSize: 30696\nMD5sum: f46c06e38866accf84d8a7c68fc75d9f\nSHA256: 9e8192f9f1cbf1643c151a5f9acbcb678a4046b4b2f4c896bc9241cf81aa2904"
+}

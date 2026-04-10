@@ -1,0 +1,8 @@
+{
+  "package_id": "popularity-contest@1.76",
+  "homepage": "https://popcon.debian.org/",
+  "maintainer": "Popularity Contest Developers <debian-popcon@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b19a6af29a52831c621bf00bbabb88227e7914afcdd074290a825846266731a5",
+  "raw_entry": "Package: popularity-contest\nVersion: 1.76\nInstalled-Size: 174\nMaintainer: Popularity Contest Developers <debian-popcon@lists.debian.org>\nArchitecture: all\nProvides: popcon\nDepends: debconf (>= 0.5) | debconf-2.0, dpkg (>= 1.10)\nPre-Depends: debconf (>= 1.5.34) | cdebconf (>= 0.106)\nRecommends: gpg, cron | cron-daemon, default-mta | mail-transport-agent\nSuggests: anacron, tor, torsocks\nDescription: Vote for your favourite packages automatically\nHomepage: https://popcon.debian.org/\nDescription-md5: 3407fe356e3873de5113a1159b62ae48\nTag: implemented-in::perl, interface::commandline, role::program,\n scope::utility, suite::debian, use::transmission,\n works-with::software:package\nSection: misc\nPriority: optional\nFilename: pool/main/p/popularity-contest/popularity-contest_1.76_all.deb\nSize: 53836\nMD5sum: eb39a6812bd5361452b3d7452f2eb130\nSHA256: b19a6af29a52831c621bf00bbabb88227e7914afcdd074290a825846266731a5"
+}

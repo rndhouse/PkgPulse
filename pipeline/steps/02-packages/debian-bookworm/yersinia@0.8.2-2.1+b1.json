@@ -1,0 +1,8 @@
+{
+  "package_id": "yersinia@0.8.2-2.1+b1",
+  "homepage": "http://www.yersinia.net/",
+  "maintainer": "Noël Köthe <noel@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7edabb60c6f05b8a0eacde01ed3040d8e975156ea831ed1f2ad2005b56374713",
+  "raw_entry": "Package: yersinia\nSource: yersinia (0.8.2-2.1)\nVersion: 0.8.2-2.1+b1\nInstalled-Size: 437\nMaintainer: Noël Köthe <noel@debian.org>\nArchitecture: amd64\nDepends: libatk1.0-0 (>= 1.12.4), libc6 (>= 2.15), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.24.0), libgtk2.0-0 (>= 2.8.0), libncurses6 (>= 6), libnet1 (>= 1.1.2.1), libpango-1.0-0 (>= 1.14.0), libpcap0.8 (>= 0.9.8), libtinfo6 (>= 6)\nDescription: Network vulnerabilities check software\nHomepage: http://www.yersinia.net/\nDescription-md5: 742c6ac12f3a7ac91b0222d814c51020\nTag: interface::graphical, interface::x11, role::program, uitoolkit::gtk,\n uitoolkit::ncurses, use::analysing, works-with::network-traffic,\n x11::application\nSection: admin\nPriority: optional\nFilename: pool/main/y/yersinia/yersinia_0.8.2-2.1+b1_amd64.deb\nSize: 160168\nMD5sum: 25f4225704c46c81e1816da4d928451b\nSHA256: 7edabb60c6f05b8a0eacde01ed3040d8e975156ea831ed1f2ad2005b56374713"
+}

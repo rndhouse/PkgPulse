@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-serial-unix-dev@0.4.0-1+b2",
+  "homepage": "https://github.com/dcuddeback/serial-rs",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "c714dbf0e3c8ad65ce75c1d6f2c71d1622a2f041d59bd60edbb88cc7da5bd575",
+  "raw_entry": "Package: librust-serial-unix-dev\nSource: rust-serial-unix (0.4.0-1)\nVersion: 0.4.0-1+b2\nInstalled-Size: 57\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-serial-unix+default-dev (= 0.4.0-1+b2), librust-serial-unix-0+default-dev (= 0.4.0-1+b2), librust-serial-unix-0-dev (= 0.4.0-1+b2), librust-serial-unix-0.4+default-dev (= 0.4.0-1+b2), librust-serial-unix-0.4-dev (= 0.4.0-1+b2), librust-serial-unix-0.4.0+default-dev (= 0.4.0-1+b2), librust-serial-unix-0.4.0-dev (= 0.4.0-1+b2)\nDepends: librust-ioctl-rs-0.2+default-dev, librust-libc-0.2+default-dev (>= 0.2.1-~~), librust-serial-core-0.4+default-dev, librust-termios-0.3+default-dev (>= 0.3.3-~~)\nDescription: Serial port implementation for Unix - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/dcuddeback/serial-rs\nDescription-md5: 8505157028672c7ad0765a65dd074198\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-serial-unix/librust-serial-unix-dev_0.4.0-1+b2_amd64.deb\nSize: 9912\nMD5sum: 4741331c574edbe2cba245eb8e97f020\nSHA256: c714dbf0e3c8ad65ce75c1d6f2c71d1622a2f041d59bd60edbb88cc7da5bd575"
+}

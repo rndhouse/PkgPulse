@@ -1,0 +1,8 @@
+{
+  "package_id": "lazarus-ide-2.2@2.2.6+dfsg2-2",
+  "homepage": "https://www.lazarus-ide.org/",
+  "maintainer": "Pascal Packaging Team <pkg-pascal-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "724945e645ab2115855bcaef1a72b6daab4680f89aa2183643dbe5478b7fa902",
+  "raw_entry": "Package: lazarus-ide-2.2\nSource: lazarus\nVersion: 2.2.6+dfsg2-2\nInstalled-Size: 40785\nMaintainer: Pascal Packaging Team <pkg-pascal-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: lazarus-ide\nDepends: fp-compiler, libatk1.0-0 (>= 1.12.4), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.12.0), libgtk2.0-0 (>= 2.24.0), libpango-1.0-0 (>= 1.18.0), libx11-6\nRecommends: fpc, gdb\nSuggests: fp-utils\nDescription: IDE for Free Pascal - common IDE files\nHomepage: https://www.lazarus-ide.org/\nBuilt-Using: fpc (= 3.2.2+dfsg-20)\nDescription-md5: 04866f25221b59cf05889cb6ac0bee5f\nTag: uitoolkit::gtk\nSection: devel\nPriority: optional\nFilename: pool/main/l/lazarus/lazarus-ide-2.2_2.2.6+dfsg2-2_amd64.deb\nSize: 6239016\nMD5sum: 6e423a5cd71e647405fe5b59600916d3\nSHA256: 724945e645ab2115855bcaef1a72b6daab4680f89aa2183643dbe5478b7fa902"
+}

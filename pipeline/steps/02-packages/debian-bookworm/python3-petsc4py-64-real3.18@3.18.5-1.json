@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-petsc4py-64-real3.18@3.18.5-1",
+  "homepage": "https://pypi.python.org/packages/source/p/petsc4py/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "45a34c2767ae80c249ed140cae4350670dbe99c716a306afcd50a00f61ec6bba",
+  "raw_entry": "Package: python3-petsc4py-64-real3.18\nSource: petsc4py\nVersion: 3.18.5-1\nInstalled-Size: 4070\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: swig, python3 (<< 3.12), python3 (>= 3.11~), python3-numpy (>= 1:1.22.0), python3-numpy-abi9, python3:any, libc6 (>= 2.14), libopenmpi3 (>= 4.1.4), libpetsc64-real3.18 (>= 3.18.5+dfsg1)\nRecommends: python3-petsc4py (>= 3.12.0-5~), python-petsc4py-doc\nConflicts: python3-petsc4py (<< 3.10), python3-petsc4py-real (<< 3.12.0-7~)\nDescription: Python 3 bindings for 64-bit PETSc 3.18 libraries (real numbers)\nHomepage: https://pypi.python.org/packages/source/p/petsc4py/\nDescription-md5: 01633bef5f7084db0dc1e69159f43ced\nSection: python\nPriority: optional\nFilename: pool/main/p/petsc4py/python3-petsc4py-64-real3.18_3.18.5-1_amd64.deb\nSize: 961828\nMD5sum: 51d3fdb95ad48cf07b8f7db8a38094ca\nSHA256: 45a34c2767ae80c249ed140cae4350670dbe99c716a306afcd50a00f61ec6bba"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "xapp-sn-watcher@2.4.2-3",
+  "homepage": "http://cinnamon.linuxmint.com/",
+  "maintainer": "Debian Cinnamon Team <debian-cinnamon@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "089d47c369c39bc13950debd2d747e7ddf582e0a3694b5d13c7fcb914934b4b3",
+  "raw_entry": "Package: xapp-sn-watcher\nSource: xapp\nVersion: 2.4.2-3\nInstalled-Size: 131\nMaintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>\nArchitecture: amd64\nReplaces: libxapp1 (<< 2.2.6-1~), xapp (<< 2.4.2-1~), xapps-common (<< 2.4.2-1~)\nDepends: default-dbus-session-bus | dbus-session-bus, xapps-common (>= 2.4.2-3), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libdbusmenu-gtk3-4 (>= 0.4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.57.2), libgtk-3-0 (>= 3.9.10), libxapp1 (>= 2.4.0)\nSuggests: mate-xapp-status-applet\nBreaks: libxapp1 (<< 2.2.6-1~), xapp (<< 2.4.2-1~), xapps-common (<< 2.4.2-1~)\nDescription: D-Bus session bus service to support the XApp library\nHomepage: http://cinnamon.linuxmint.com/\nDescription-md5: 8013ad701e46f82eb1d1572f47eb32c6\nTag: uitoolkit::gtk\nSection: x11\nPriority: optional\nFilename: pool/main/x/xapp/xapp-sn-watcher_2.4.2-3_amd64.deb\nSize: 32040\nMD5sum: 5b94d3e492d6a64f3a059852cc0b6676\nSHA256: 089d47c369c39bc13950debd2d747e7ddf582e0a3694b5d13c7fcb914934b4b3"
+}

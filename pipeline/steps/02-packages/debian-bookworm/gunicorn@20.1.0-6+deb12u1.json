@@ -1,0 +1,8 @@
+{
+  "package_id": "gunicorn@20.1.0-6+deb12u1",
+  "homepage": "https://gunicorn.org/",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "86429184e5da6e4e7925f7097558cce1902d831608a6338d5ba7b8b0c922994b",
+  "raw_entry": "Package: gunicorn\nVersion: 20.1.0-6+deb12u1\nInstalled-Size: 29\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nReplaces: gunicorn3\nProvides: gunicorn3, httpd-wsgi3\nDepends: python3-gunicorn (= 20.1.0-6+deb12u1), python3:any\nSuggests: python3-pastedeploy, python3-setproctitle, python3-tornado\nConflicts: gunicorn3\nDescription: Event-based HTTP/WSGI server\nHomepage: https://gunicorn.org/\nDescription-md5: 2ff72d8c5c219c7f7f89448c09a76c6c\nSection: httpd\nPriority: optional\nFilename: pool/main/g/gunicorn/gunicorn_20.1.0-6+deb12u1_all.deb\nSize: 13820\nMD5sum: e71f3872740b97fdb6d2c2e618fa6748\nSHA256: 86429184e5da6e4e7925f7097558cce1902d831608a6338d5ba7b8b0c922994b"
+}

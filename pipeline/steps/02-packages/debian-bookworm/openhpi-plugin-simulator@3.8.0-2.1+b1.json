@@ -1,0 +1,8 @@
+{
+  "package_id": "openhpi-plugin-simulator@3.8.0-2.1+b1",
+  "homepage": "http://openhpi.org",
+  "maintainer": "Mohan Devarajulu <mohan.devarajulu@hpe.com>",
+  "original_maintainer": null,
+  "sha256": "d128ede511f07b273e304f150cf28879bfedce245ffa00eede94bcdc968a6196",
+  "raw_entry": "Package: openhpi-plugin-simulator\nSource: openhpi (3.8.0-2.1)\nVersion: 3.8.0-2.1+b1\nInstalled-Size: 288\nMaintainer: Mohan Devarajulu <mohan.devarajulu@hpe.com>\nArchitecture: amd64\nReplaces: libopenhpi, libopenhpi2, libopenhpi3 (<< 3.8.0-2~)\nDepends: libc6 (>= 2.14), libglib2.0-0 (>= 2.12.0), libopenhpi3 (= 3.8.0-2.1+b1)\nConflicts: libopenhpi, libopenhpi2\nBreaks: libopenhpi3 (<< 3.8.0-2~)\nDescription: OpenHPI plugin module for a simulator that works without hardware\nHomepage: http://openhpi.org\nDescription-md5: df62ff600e57f62588281e300fc4a3e3\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/openhpi/openhpi-plugin-simulator_3.8.0-2.1+b1_amd64.deb\nSize: 49252\nMD5sum: 78f97b1e7802c8ff3a43735d772f0704\nSHA256: d128ede511f07b273e304f150cf28879bfedce245ffa00eede94bcdc968a6196"
+}

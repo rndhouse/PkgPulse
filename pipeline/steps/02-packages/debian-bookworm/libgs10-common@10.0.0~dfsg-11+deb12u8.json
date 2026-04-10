@@ -1,0 +1,8 @@
+{
+  "package_id": "libgs10-common@10.0.0~dfsg-11+deb12u8",
+  "homepage": "https://www.ghostscript.com/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9117502e04a1e028f7cedc238e8cb2a7e1787a3436faa9a77054ee9e30b9b100",
+  "raw_entry": "Package: libgs10-common\nSource: ghostscript\nVersion: 10.0.0~dfsg-11+deb12u8\nInstalled-Size: 2844\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nReplaces: libgs-common (<< 10.0.0~dfsg-5)\nDepends: fonts-urw-base35 (>= 20200910), libgs-common\nRecommends: fonts-droid-fallback\nBreaks: libgs-common (<< 10.0.0~dfsg-5)\nDescription: interpreter for the PostScript language and for PDF - common files\nMulti-Arch: foreign\nHomepage: https://www.ghostscript.com/\nDescription-md5: 03b0a316c78970cfdbe325103ae4bbe5\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/ghostscript/libgs10-common_10.0.0~dfsg-11+deb12u8_all.deb\nSize: 586708\nMD5sum: 589afe9da39230e9e47d7798c22a891e\nSHA256: 9117502e04a1e028f7cedc238e8cb2a7e1787a3436faa9a77054ee9e30b9b100"
+}

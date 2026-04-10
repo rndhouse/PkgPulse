@@ -1,0 +1,8 @@
+{
+  "package_id": "pfqueue@0.5.6-9.2",
+  "homepage": "http://pfqueue.sourceforge.net/",
+  "maintainer": "Martin Zobel-Helas <zobel@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e7b1cb1d16be6c2ea08e00f8024a969ea46a271f5be86157e109bdd8a229ad02",
+  "raw_entry": "Package: pfqueue\nVersion: 0.5.6-9.2\nInstalled-Size: 96\nMaintainer: Martin Zobel-Helas <zobel@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libncurses6 (>= 6), libpfqueue0 (>= 0.5.6), libtinfo6 (>= 6), postfix | exim4-base\nDescription: interactive console-based tool to control MTA queues\nHomepage: http://pfqueue.sourceforge.net/\nDescription-md5: 4b2dd76b1631ca7de5e24334008b3ade\nTag: implemented-in::c, interface::text-mode, role::program,\n uitoolkit::ncurses, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/p/pfqueue/pfqueue_0.5.6-9.2_amd64.deb\nSize: 32260\nMD5sum: be686d8c5b1880faeb6d3a0698a22c1a\nSHA256: e7b1cb1d16be6c2ea08e00f8024a969ea46a271f5be86157e109bdd8a229ad02"
+}

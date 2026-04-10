@@ -1,0 +1,8 @@
+{
+  "package_id": "librnp-dev@0.16.3-1",
+  "homepage": "https://www.rnpgp.com/software/rnp/",
+  "maintainer": "Daniel Kahn Gillmor <dkg@fifthhorseman.net>",
+  "original_maintainer": null,
+  "sha256": "2b4ab59638f2668e854c08ccb7677ad0498182e398fd464d66fcb9ac1c2cb865",
+  "raw_entry": "Package: librnp-dev\nSource: rnp\nVersion: 0.16.3-1\nInstalled-Size: 237\nMaintainer: Daniel Kahn Gillmor <dkg@fifthhorseman.net>\nArchitecture: amd64\nReplaces: librnp-0-dev (<< 0.15.0)\nDepends: librnp0 (= 0.16.3-1)\nBreaks: librnp-0-dev (<< 0.15.0)\nDescription: Cross-platform OpenPGP (RFC4880) tools (development files)\nHomepage: https://www.rnpgp.com/software/rnp/\nDescription-md5: 3393f4e9138987184491c2c43ba46d61\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/r/rnp/librnp-dev_0.16.3-1_amd64.deb\nSize: 46580\nMD5sum: 0617b60a8f935bf87931c717353bdb1b\nSHA256: 2b4ab59638f2668e854c08ccb7677ad0498182e398fd464d66fcb9ac1c2cb865"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libnormaliz3@3.9.4+ds-2",
+  "homepage": "https://www.normaliz.uni-osnabrueck.de/",
+  "maintainer": "Debian Math Team <team+math@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "681116ff79e60fb98ec13e11b7f4e93535fafe2488aea10d0790cd4cff405c6b",
+  "raw_entry": "Package: libnormaliz3\nSource: normaliz\nVersion: 3.9.4+ds-2\nInstalled-Size: 6007\nMaintainer: Debian Math Team <team+math@tracker.debian.org>\nArchitecture: amd64\nProvides: libnormaliz\nDepends: libc6 (>= 2.14), libeantic1 (>= 1.1.0), libflint17, libgcc-s1 (>= 3.4), libgmp10 (>= 2:6.2.1+dfsg1), libgmpxx4ldbl (>= 2:6.2.1+dfsg1), libgomp1 (>= 6), libnauty2 (>= 2.6r2), libstdc++6 (>= 11)\nConflicts: libnormaliz\nDescription: math computing tools for affine monoids, rational polytopes and cones - libs\nMulti-Arch: same\nHomepage: https://www.normaliz.uni-osnabrueck.de/\nDescription-md5: 3bfb348a011a8b2266dd66d58a40ae35\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/n/normaliz/libnormaliz3_3.9.4+ds-2_amd64.deb\nSize: 1500220\nMD5sum: f827a2e7679d963211f1c741e6abea3a\nSHA256: 681116ff79e60fb98ec13e11b7f4e93535fafe2488aea10d0790cd4cff405c6b"
+}

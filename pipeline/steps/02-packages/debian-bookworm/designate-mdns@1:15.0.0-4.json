@@ -1,0 +1,8 @@
+{
+  "package_id": "designate-mdns@1:15.0.0-4",
+  "homepage": "https://github.com/openstack/designate",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4f25a673f406c64bf1383f0bbdaaf63793a680e534f1f6ca759bad4768ab51dc",
+  "raw_entry": "Package: designate-mdns\nSource: designate\nVersion: 1:15.0.0-4\nInstalled-Size: 31\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: designate-common (= 1:15.0.0-4), python3-designate (= 1:15.0.0-4), lsb-base (>= 3.0.6)\nDescription: OpenStack DNS as a Service - mdns\nHomepage: https://github.com/openstack/designate\nDescription-md5: b29d17ddf8ad058b52c2bad4c24397ff\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/d/designate/designate-mdns_15.0.0-4_all.deb\nSize: 8092\nMD5sum: d96ec59ef7044f31faca02f55d3e3e1f\nSHA256: 4f25a673f406c64bf1383f0bbdaaf63793a680e534f1f6ca759bad4768ab51dc"
+}

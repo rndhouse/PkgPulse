@@ -1,0 +1,8 @@
+{
+  "package_id": "transmission-qt@3.00-2.1+deb12u1",
+  "homepage": "https://transmissionbt.com/",
+  "maintainer": "Sandro Tosi <morph@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f15e1ad4284753ac731abae2267e44e2dbbd2a16430650a152f16c8cd6386143",
+  "raw_entry": "Package: transmission-qt\nSource: transmission\nVersion: 3.00-2.1+deb12u1\nInstalled-Size: 2563\nMaintainer: Sandro Tosi <morph@debian.org>\nArchitecture: amd64\nDepends: transmission-common (= 3.00-2.1+deb12u1), libc6 (>= 2.34), libcurl4 (>= 7.18.0), libevent-2.1-7 (>= 2.1.8-stable), libgcc-s1 (>= 3.0), libminiupnpc17 (>= 1.9.20140610), libnatpmp1 (>= 20150609), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.0.2), libqt5gui5 (>= 5.8.0) | libqt5gui5-gles (>= 5.8.0), libqt5network5 (>= 5.14.1), libqt5widgets5 (>= 5.11.0~rc1), libssl3 (>= 3.0.0), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)\nRecommends: xdg-utils\nDescription: lightweight BitTorrent client (Qt interface)\nHomepage: https://transmissionbt.com/\nDescription-md5: 55875b4734dfba52b8c3483949c1215e\nTag: implemented-in::c, interface::graphical, interface::x11,\n network::client, protocol::bittorrent, role::program, uitoolkit::qt,\n use::downloading, x11::application\nSection: net\nPriority: optional\nFilename: pool/main/t/transmission/transmission-qt_3.00-2.1+deb12u1_amd64.deb\nSize: 719084\nMD5sum: 4da6bdb5402e91b5b519f866008ede8e\nSHA256: f15e1ad4284753ac731abae2267e44e2dbbd2a16430650a152f16c8cd6386143"
+}

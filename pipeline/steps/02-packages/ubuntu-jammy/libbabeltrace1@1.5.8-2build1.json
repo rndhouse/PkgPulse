@@ -1,0 +1,8 @@
+{
+  "package_id": "libbabeltrace1@1.5.8-2build1",
+  "homepage": "https://www.efficios.com/babeltrace",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Jon Bernard <jbernard@debian.org>",
+  "sha256": "19184150f6557facff5c9311efeed674b6b2f1908b18764ff21da30cd4b99d55",
+  "raw_entry": "Package: libbabeltrace1\nArchitecture: amd64\nVersion: 1.5.8-2build1\nMulti-Arch: same\nPriority: extra\nSection: libs\nSource: babeltrace\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Jon Bernard <jbernard@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 502\nProvides: libbabeltrace-ctf1 (= 1.5.8-2build1)\nDepends: libc6 (>= 2.33), libdw1 (>= 0.126), libelf1 (>= 0.131), libglib2.0-0 (>= 2.30.0), libuuid1 (>= 2.16)\nBreaks: libbabeltrace-ctf1 (<< 1.5.3-2~)\nReplaces: libbabeltrace-ctf1 (<< 1.5.3-2~)\nFilename: pool/main/b/babeltrace/libbabeltrace1_1.5.8-2build1_amd64.deb\nSize: 160172\nMD5sum: 1d0f0e84d2e11fad7da241e3209a57e4\nSHA1: ad8b5257df4081cdf490abdf91c54b82cf5a87e3\nSHA256: 19184150f6557facff5c9311efeed674b6b2f1908b18764ff21da30cd4b99d55\nSHA512: 80ec5ae5512b77fc722c63bd36fe6bd7c7ed27d37a5327bac4c580e850dadc039044fe31dc1a5189895a8c3f7d445c0159b3f4fe8f4fdf470acb896148342eec\nHomepage: https://www.efficios.com/babeltrace\nDescription: Babeltrace conversion libraries\nTask: ubuntu-desktop-minimal, ubuntu-desktop, kubuntu-desktop, xubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 422a6c421290d39831a22eacf4b25760"
+}

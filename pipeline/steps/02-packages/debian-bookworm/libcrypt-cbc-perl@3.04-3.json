@@ -1,0 +1,8 @@
+{
+  "package_id": "libcrypt-cbc-perl@3.04-3",
+  "homepage": "https://metacpan.org/release/Crypt-CBC",
+  "maintainer": "Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f15aa9cfc52bbf943ef4cc152f751ec1385ff77f27887f1701674c14fb1750fe",
+  "raw_entry": "Package: libcrypt-cbc-perl\nVersion: 3.04-3\nInstalled-Size: 101\nMaintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: perl:any, libcrypt-pbkdf2-perl, libcrypt-rijndael-perl | libcrypt-blowfish-perl | libcrypt-des-perl | libcrypt-des-ede3-perl | libcrypt-cast5-perl, libcryptx-perl\nRecommends: libmath-int128-perl\nBreaks: libdancer-session-cookie-perl (<< 0.30-3~), libsession-storage-secure-perl (<< 1.000)\nDescription: implementation of cipher block chaining (CBC) mode\nHomepage: https://metacpan.org/release/Crypt-CBC\nDescription-md5: 68a81a5da23746b3b6ee87d5ff707047\nTag: devel::lang:perl, devel::library, implemented-in::perl, role::devel-lib,\n security::cryptography\nSection: perl\nPriority: optional\nFilename: pool/main/libc/libcrypt-cbc-perl/libcrypt-cbc-perl_3.04-3_all.deb\nSize: 37380\nMD5sum: 05f3073493158c0d58d7411a942ea7eb\nSHA256: f15aa9cfc52bbf943ef4cc152f751ec1385ff77f27887f1701674c14fb1750fe"
+}

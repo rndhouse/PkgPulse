@@ -1,0 +1,8 @@
+{
+  "package_id": "patroni@3.0.2-1",
+  "homepage": "https://github.com/zalando/patroni",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d2d7058f8edd732053901dcaf04636e4b4cbda12967e53afd452ade1a2099f90",
+  "raw_entry": "Package: patroni\nVersion: 3.0.2-1\nInstalled-Size: 903\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: all\nDepends: python3-cdiff, python3-click (>= 4.1), python3-dateutil, python3-pkg-resources, python3-prettytable (>= 0.7), python3-psutil, python3-urllib3, python3-yaml, python3:any (>= 3.5~), python3-psycopg2, python3-etcd (>= 0.4.3) | python3-consul (>= 0.7.0) | python3-kazoo | python3-kubernetes | python3-pysyncobj\nRecommends: iproute2\nSuggests: postgresql, etcd-server | consul | zookeeperd, vip-manager, haproxy, patroni-doc\nDescription: PostgreSQL High Availability with ZooKeeper, etcd, Consul, or Kubernetes\nHomepage: https://github.com/zalando/patroni\nDescription-md5: 500d92dec4fc214fc4d04ff56b7d221b\nSection: database\nPriority: optional\nFilename: pool/main/p/patroni/patroni_3.0.2-1_all.deb\nSize: 178700\nMD5sum: 8ca5c5730a394ba264b552eca056fb65\nSHA256: d2d7058f8edd732053901dcaf04636e4b4cbda12967e53afd452ade1a2099f90"
+}

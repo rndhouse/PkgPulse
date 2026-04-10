@@ -1,0 +1,8 @@
+{
+  "package_id": "inn@1:1.7.2q-47",
+  "homepage": null,
+  "maintainer": "Marco d'Itri <md@linux.it>",
+  "original_maintainer": null,
+  "sha256": "3bae2ca8eb1a16026e2489c95a4dd371f7a13d5c27100b7d92b40bf3bc34cdfe",
+  "raw_entry": "Package: inn\nVersion: 1:1.7.2q-47\nInstalled-Size: 2131\nMaintainer: Marco d'Itri <md@linux.it>\nArchitecture: amd64\nReplaces: inewsinn\nProvides: inews, news-transport-system\nDepends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libperl5.36 (>= 5.36.0), libsystemd0, cron, default-mta | mail-transport-agent, bsd-mailx | mailx, lsb-base, time, perl, perlapi-5.36.0\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: gnupg1\nConflicts: inewsinn, inn2, inn2-dev, inn2-inews, news-transport-system\nDescription: News transport system `InterNetNews' by the ISC and Rich Salz\nDescription-md5: 94d47a86936a5f450692741671bbbed2\nTag: implemented-in::c, interface::daemon, network::server, protocol::nntp,\n role::program\nSection: news\nPriority: optional\nFilename: pool/main/i/inn/inn_1.7.2q-47_amd64.deb\nSize: 689364\nMD5sum: be719cf1f601fc11e44b1454445ad6ce\nSHA256: 3bae2ca8eb1a16026e2489c95a4dd371f7a13d5c27100b7d92b40bf3bc34cdfe"
+}

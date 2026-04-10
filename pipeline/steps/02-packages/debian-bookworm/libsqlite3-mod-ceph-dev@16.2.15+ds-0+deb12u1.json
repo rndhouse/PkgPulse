@@ -1,0 +1,8 @@
+{
+  "package_id": "libsqlite3-mod-ceph-dev@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "563826434d6ed02d840ee43a649cd5c8956028c331fac8a7d895f147f916f8f8",
+  "raw_entry": "Package: libsqlite3-mod-ceph-dev\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 75\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: libsqlite3-dev, libsqlite3-mod-ceph (= 16.2.15+ds-0+deb12u1)\nDescription: SQLite3 VFS for Ceph (development files)\nHomepage: http://ceph.com/\nDescription-md5: 3e50681a5f6b0394e44543926bc840a7\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/ceph/libsqlite3-mod-ceph-dev_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 27952\nMD5sum: ed413f58bcae63387e9415e2978b5423\nSHA256: 563826434d6ed02d840ee43a649cd5c8956028c331fac8a7d895f147f916f8f8"
+}

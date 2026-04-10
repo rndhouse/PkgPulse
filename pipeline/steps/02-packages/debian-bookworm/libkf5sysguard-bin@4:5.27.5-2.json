@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5sysguard-bin@4:5.27.5-2",
+  "homepage": "https://invent.kde.org/plasma/libksysguard",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3fa3b37d24f2913bd36f53f2938a347130ab9fbfebac0b9f469ed0d5e5bca0ad",
+  "raw_entry": "Package: libkf5sysguard-bin\nSource: libksysguard\nVersion: 4:5.27.5-2\nInstalled-Size: 221\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: ksysguard (<< 4:5.21.80)\nDepends: libkf5sysguard-data (= 4:5.27.5-2), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf5authcore5 (>= 5.102.0~), libkf5coreaddons5 (>= 5.102.0~), libkf5i18n5 (>= 5.102.0~), libnl-3-200 (>= 3.2.7), libpcap0.8 (>= 1.0.0), libprocesscore9 (= 4:5.27.5-2), libqt5core5a (>= 5.15.2~), libstdc++6 (>= 12)\nBreaks: ksysguard (<< 4:5.21.80)\nDescription: library for system monitoring - utilities\nHomepage: https://invent.kde.org/plasma/libksysguard\nDescription-md5: f984ad69cccd51224e3b543236de212f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libk/libksysguard/libkf5sysguard-bin_5.27.5-2_amd64.deb\nSize: 57136\nMD5sum: 77cc66a44bbdb18bf3986ac8118cd0be\nSHA256: 3fa3b37d24f2913bd36f53f2938a347130ab9fbfebac0b9f469ed0d5e5bca0ad"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-p11@0.3.1-1.2",
+  "homepage": "https://github.com/OpenSC/pam_p11",
+  "maintainer": "Debian OpenSC Maintainers <pkg-opensc-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e20585c9c66d1a02f31341e88c369a272614b502eef41b92fbec145e136a0b4c",
+  "raw_entry": "Package: libpam-p11\nSource: pam-p11\nVersion: 0.3.1-1.2\nInstalled-Size: 55\nMaintainer: Debian OpenSC Maintainers <pkg-opensc-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libpam-opensc\nProvides: libpam-opensc\nDepends: libc6 (>= 2.4), libp11-3 (>= 0.4.4), libpam0g (>= 0.99.7.1), libssl3 (>= 3.0.0)\nConflicts: libpam-opensc\nDescription: PAM module for using PKCS#11 smart cards\nMulti-Arch: same\nHomepage: https://github.com/OpenSC/pam_p11\nDescription-md5: e786ad7783aa69643c0ff5dc4425cabb\nTag: role::shared-lib, security::authentication\nSection: admin\nPriority: optional\nFilename: pool/main/p/pam-p11/libpam-p11_0.3.1-1.2_amd64.deb\nSize: 16104\nMD5sum: 326418b3d661e3eb3a4b98a28026f2d6\nSHA256: e20585c9c66d1a02f31341e88c369a272614b502eef41b92fbec145e136a0b4c"
+}

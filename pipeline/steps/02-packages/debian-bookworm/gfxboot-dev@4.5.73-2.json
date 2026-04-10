@@ -1,0 +1,8 @@
+{
+  "package_id": "gfxboot-dev@4.5.73-2",
+  "homepage": "https://en.opensuse.org/SDB:Gfxboot",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5f3c77f54aa14fe8e86d7a486c553afc1eb731d70cfbfbd6e5bd967628fcfbd8",
+  "raw_entry": "Package: gfxboot-dev\nSource: gfxboot\nVersion: 4.5.73-2\nInstalled-Size: 1476\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: gfxboot-examples\nDepends: perl:any, libc6 (>= 2.14), libfreetype6 (>= 2.2.1), gfxboot (= 4.5.73-2), cpio, libfribidi0, libhtml-parser-perl\nRecommends: fonts-dejavu-core | ttf-dejavu-core\nSuggests: gfxboot-themes\nConflicts: gfxboot-examples\nDescription: tool to test and create graphical boot logos (development)\nHomepage: https://en.opensuse.org/SDB:Gfxboot\nDescription-md5: 368555be148adde019e0c934a1aedcd9\nTag: role::program\nSection: misc\nPriority: optional\nFilename: pool/main/g/gfxboot/gfxboot-dev_4.5.73-2_amd64.deb\nSize: 234248\nMD5sum: 407460b24cbc5745121190a618e21aa4\nSHA256: 5f3c77f54aa14fe8e86d7a486c553afc1eb731d70cfbfbd6e5bd967628fcfbd8"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "qt5dxcb-plugin@5.0.65-1+b3",
+  "homepage": "https://github.com/linuxdeepin/qt5platform-plugins",
+  "maintainer": "Debian Deepin Packaging Team <pkg-deepin-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "02a25c7fbedb4933aeb45dadba82e56cddb4ecfbde60f9e4d653ebfffe0a8f54",
+  "raw_entry": "Package: qt5dxcb-plugin\nSource: deepin-qt5dxcb-plugin (5.0.65-1)\nVersion: 5.0.65-1+b3\nInstalled-Size: 739\nMaintainer: Debian Deepin Packaging Team <pkg-deepin-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libqt5dxcb-plugin\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.0.2), libqt5gui5 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5widgets5 (>= 5.2.0), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 11), libx11-6, libxcb-composite0, libxcb-damage0, libxcb-icccm4 (>= 0.4.1), libxcb-shape0, libxcb-xfixes0, libxcb1 (>= 1.6), libxi6 (>= 2:1.2.99.4), qtbase-abi-5-15-8\nConflicts: libqt5dxcb-plugin\nBreaks: dde-qt5integration (<< 0.2.8.1)\nDescription: Qt platform theme integration plugin for DDE\nMulti-Arch: same\nHomepage: https://github.com/linuxdeepin/qt5platform-plugins\nDescription-md5: e756c20c86645a9b9ba3b2d1dfa20bab\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/deepin-qt5dxcb-plugin/qt5dxcb-plugin_5.0.65-1+b3_amd64.deb\nSize: 234780\nMD5sum: ad3aeab9576d8e9839f0774a99cef59f\nSHA256: 02a25c7fbedb4933aeb45dadba82e56cddb4ecfbde60f9e4d653ebfffe0a8f54"
+}

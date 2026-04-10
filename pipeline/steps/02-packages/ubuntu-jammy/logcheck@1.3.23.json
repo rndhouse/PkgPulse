@@ -1,0 +1,8 @@
+{
+  "package_id": "logcheck@1.3.23",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian logcheck Team <logcheck@packages.debian.org>",
+  "sha256": "b41d9df18ec9e1b41bc5baa70ddae1d444744bbfb8aab75dbee4a1d7dd8454df",
+  "raw_entry": "Package: logcheck\nArchitecture: all\nVersion: 1.3.23\nPriority: optional\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian logcheck Team <logcheck@packages.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 155\nDepends: adduser, default-mta | mail-transport-agent, cron | cron-daemon, rsyslog | system-log-daemon, mime-construct, logtail (>= 1.2.59), lockfile-progs\nRecommends: logcheck-database (>= 1.3.23)\nSuggests: syslog-summary\nFilename: pool/main/l/logcheck/logcheck_1.3.23_all.deb\nSize: 23024\nMD5sum: b828e697dd291e70d8ff8c9c22798e8c\nSHA1: eb70744766551af4bfe4382236a395632ac7d916\nSHA256: b41d9df18ec9e1b41bc5baa70ddae1d444744bbfb8aab75dbee4a1d7dd8454df\nSHA512: afdbf19b397abf6670314561e1a120e9052f6fc275683badd47ad06d8efc2cfcacbb3059042bb89d869bc336bf82730869664fe3e2f3d37256b37e90194429a4\nDescription: mails anomalies in the system logfiles to the administrator\nDescription-md5: 204144e4246b58634f497c2685d94433"
+}

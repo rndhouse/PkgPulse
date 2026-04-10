@@ -1,0 +1,8 @@
+{
+  "package_id": "openbox@3.6.1-10",
+  "homepage": "http://www.openbox.org",
+  "maintainer": "Mateusz Łukasik <mati75@linuxmint.pl>",
+  "original_maintainer": null,
+  "sha256": "ce0f2b4e6743334a2df4b6a87172c86a3c56139bf9dfadd04e32635041eb56dd",
+  "raw_entry": "Package: openbox\nVersion: 3.6.1-10\nInstalled-Size: 1277\nMaintainer: Mateusz Łukasik <mati75@linuxmint.pl>\nArchitecture: amd64\nProvides: x-session-manager, x-window-manager\nDepends: libc6 (>= 2.14), libglib2.0-0 (>= 2.35.9), libice6 (>= 1:1.0.0), libobrender32v5 (>= 3.6.0), libobt2v5 (>= 3.6.0), libsm6, libstartup-notification0 (>= 0.7), libx11-6, libxau6 (>= 1:1.0.9), libxcursor1 (>> 1.1.2), libxext6, libxi6 (>= 2:1.2.99.4), libxinerama1, libxrandr2, python3\nRecommends: obconf | obconf-qt, scrot\nSuggests: fonts-dejavu, libxml2-dev, tint2, openbox-gnome-session (= 3.6.1-10), openbox-kde-session (= 3.6.1-10)\nBreaks: openbox-theme-breeze (<< 1.0)\nDescription: standards-compliant, fast, light-weight and extensible window manager\nHomepage: http://www.openbox.org\nDescription-md5: a149da1397ca2f3f11e63c95dce5ef4d\nTag: implemented-in::c, interface::graphical, interface::x11, role::program,\n scope::utility, uitoolkit::xlib, x11::window-manager\nSection: x11\nPriority: optional\nFilename: pool/main/o/openbox/openbox_3.6.1-10_amd64.deb\nSize: 315528\nMD5sum: 5ef56316147049736a8d1bdd091ffebf\nSHA256: ce0f2b4e6743334a2df4b6a87172c86a3c56139bf9dfadd04e32635041eb56dd"
+}

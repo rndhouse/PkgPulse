@@ -1,0 +1,8 @@
+{
+  "package_id": "libomp-19-dev@1:19.1.7-3~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4a31389f57b97d3eb38f1731d0f044696c63cc2a62d48e3edef6d7290014715b",
+  "raw_entry": "Package: libomp-19-dev\nSource: llvm-toolchain-19\nVersion: 1:19.1.7-3~deb12u1\nInstalled-Size: 34539\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libomp-x.y-dev\nProvides: libomp-x.y-dev\nDepends: libomp5-19 (= 1:19.1.7-3~deb12u1), libc6 (>= 2.36), libgcc-s1 (>= 3.3), libllvm19, libpython3.11 (>= 3.11.0), libstdc++6 (>= 11), libz3-4 (>= 4.8.12), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: libomp-19-doc\nConflicts: libomp-x.y-dev\nBreaks: libiomp-dev (<< 3.7-1)\nDescription: LLVM OpenMP runtime - dev package\nHomepage: https://www.llvm.org/\nDescription-md5: 6f692a0e089a2d4587b533b4f246db62\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-19/libomp-19-dev_19.1.7-3~deb12u1_amd64.deb\nSize: 1194020\nMD5sum: fb938d3f97c771d344ad3de554684b6f\nSHA256: 4a31389f57b97d3eb38f1731d0f044696c63cc2a62d48e3edef6d7290014715b"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-plperl-14@14.2-1ubuntu1",
+  "homepage": "http://www.postgresql.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "sha256": "09f15cefa7063bf6a17fcaf9843e4f117ac5b9a03f478366226a823127477c93",
+  "raw_entry": "Package: postgresql-plperl-14\nArchitecture: amd64\nVersion: 14.2-1ubuntu1\nPriority: optional\nSection: database\nSource: postgresql-14\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 376\nProvides: postgresql-plperl\nDepends: perl, postgresql-14 (= 14.2-1ubuntu1), libc6 (>= 2.34), libperl5.34 (>= 5.34.0)\nFilename: pool/main/p/postgresql-14/postgresql-plperl-14_14.2-1ubuntu1_amd64.deb\nSize: 69556\nMD5sum: 0583813bd6ffca6b2c4800e75a47c50d\nSHA1: 874caf4b8bb3a9ef27632b025c546208b593f902\nSHA256: 09f15cefa7063bf6a17fcaf9843e4f117ac5b9a03f478366226a823127477c93\nSHA512: 48b372f7c538f0d3930f0d2e6b9196edefe33ef27b67478ad66e90e90fb78f05baf519022c321de5542abd516c85c7b7d96fb4a5b802d4a03502170a1101712a\nHomepage: http://www.postgresql.org/\nDescription: PL/Perl procedural language for PostgreSQL 14\nDescription-md5: 1a5bedfb79a6eb9fad7ea637eefed872"
+}

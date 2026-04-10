@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-clang@1:14.0-55.7~deb12u1",
+  "homepage": null,
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0503d983287dbd9bce6842c283f248e1ef90f7a8ffe0e0dea72570a5987b5ae2",
+  "raw_entry": "Package: python3-clang\nSource: llvm-defaults (0.55.7~deb12u1)\nVersion: 1:14.0-55.7~deb12u1\nInstalled-Size: 14\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: python-clang (<< 0.49~exp2)\nDepends: python3-clang-14 (>= 14~)\nBreaks: python-clang (<< 0.49~exp2)\nDescription: Clang Python Bindings\nMulti-Arch: same\nDescription-md5: 65d7021a62acc58d735a19b3c4eb78b7\nSection: python\nPriority: optional\nFilename: pool/main/l/llvm-defaults/python3-clang_14.0-55.7~deb12u1_amd64.deb\nSize: 4948\nMD5sum: e588eb11ab643388fe639c046fd2228c\nSHA256: 0503d983287dbd9bce6842c283f248e1ef90f7a8ffe0e0dea72570a5987b5ae2"
+}

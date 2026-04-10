@@ -1,0 +1,8 @@
+{
+  "package_id": "dconf-gsettings-backend@0.40.0-4",
+  "homepage": "https://wiki.gnome.org/Projects/dconf",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "790a8ad2a229b378bbda7a0f32d9d8a522c986b08c556210c0514978ad88e356",
+  "raw_entry": "Package: dconf-gsettings-backend\nSource: dconf\nVersion: 0.40.0-4\nInstalled-Size: 84\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: gsettings-backend\nDepends: dconf-service (<< 0.40.0-4.1~), dconf-service (>= 0.40.0-4), libdconf1 (= 0.40.0-4), libc6 (>= 2.14), libglib2.0-0 (>= 2.55.2)\nDescription: simple configuration storage system - GSettings back-end\nMulti-Arch: same\nHomepage: https://wiki.gnome.org/Projects/dconf\nDescription-md5: 6b19a0652a2cca6e9bf8daa15cc3026b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dconf/dconf-gsettings-backend_0.40.0-4_amd64.deb\nSize: 27756\nMD5sum: 9512a2fd44fcb1bc31c443ba6f7bd2e2\nSHA256: 790a8ad2a229b378bbda7a0f32d9d8a522c986b08c556210c0514978ad88e356"
+}

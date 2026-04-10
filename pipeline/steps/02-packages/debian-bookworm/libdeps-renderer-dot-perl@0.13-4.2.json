@@ -1,0 +1,8 @@
+{
+  "package_id": "libdeps-renderer-dot-perl@0.13-4.2",
+  "homepage": null,
+  "maintainer": "Yann Dirson <dirson@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f9b4a1e34d1467357ea97495846723bd223575588f750774506f369b0a65bc12",
+  "raw_entry": "Package: libdeps-renderer-dot-perl\nSource: deps\nVersion: 0.13-4.2\nInstalled-Size: 15\nMaintainer: Yann Dirson <dirson@debian.org>\nArchitecture: all\nReplaces: graph-includes (<< 0.12)\nProvides: libdeps-renderer\nDepends: libdeps-perl, graphviz, perl:any\nEnhances: libdeps-perl\nConflicts: graph-includes (<< 0.12)\nDescription: DEPS renderer plugin using GraphViz/dot\nDescription-md5: 21a6e47c00ec7eb486456f00bba1138c\nTag: role::shared-lib\nSection: perl\nPriority: optional\nFilename: pool/main/d/deps/libdeps-renderer-dot-perl_0.13-4.2_all.deb\nSize: 3456\nMD5sum: 3c1d4ddec4dcc64028cbe2033b076bdb\nSHA256: f9b4a1e34d1467357ea97495846723bd223575588f750774506f369b0a65bc12"
+}

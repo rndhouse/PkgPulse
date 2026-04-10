@@ -1,0 +1,8 @@
+{
+  "package_id": "rsh-client@0.17-24",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "777e9ae0d51a74879fcba7798444b63653ee2e4ff685434e30333155763b198e",
+  "raw_entry": "Package: rsh-client\nSource: netkit-rsh\nVersion: 0.17-24\nInstalled-Size: 100\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: netstd\nDepends: libc6 (>= 2.34)\nConflicts: suidmanager (<< 0.50)\nDescription: client programs for remote shell connections\nDescription-md5: 0e567d8dad97373a23bdade592b87a3b\nTag: interface::shell, network::client, role::program, use::login\nSection: net\nPriority: optional\nFilename: pool/main/n/netkit-rsh/rsh-client_0.17-24_amd64.deb\nSize: 29356\nMD5sum: 11704fc634bf2e801041cc5c0d88a218\nSHA256: 777e9ae0d51a74879fcba7798444b63653ee2e4ff685434e30333155763b198e"
+}

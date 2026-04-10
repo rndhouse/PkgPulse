@@ -1,0 +1,28 @@
+{
+  "package_id": "golang-github-docker-distribution-dev@2.8.2+ds1-1",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/docker/distribution",
+  "normalized_github_url": "https://github.com/docker/distribution",
+  "canonical_repo_url": "https://github.com/docker/distribution",
+  "canonical_repo_slug": "docker/distribution",
+  "requested_owner": "docker",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_institution_registry"
+  ],
+  "known_institution": {
+    "institution_slug": "docker",
+    "display_name": "Docker",
+    "kind": "corporation",
+    "primary_github_owner": "docker",
+    "matched_github_owner": "docker",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "docker.com"
+    ],
+    "assumptions_applied": [
+      "known_institution_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

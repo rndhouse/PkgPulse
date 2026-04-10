@@ -1,0 +1,8 @@
+{
+  "package_id": "uwsgi-plugin-psgi@2.0.21-5.1",
+  "homepage": "http://projects.unbit.it/uwsgi/",
+  "maintainer": "uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "eedba9e8d4f8a3efd9074c433e53c39095096f1849412feaac18ac279b85e6f4",
+  "raw_entry": "Package: uwsgi-plugin-psgi\nSource: uwsgi\nVersion: 2.0.21-5.1\nInstalled-Size: 154\nMaintainer: uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: uwsgi-core (= 2.0.21-5.1), libc6 (>= 2.34), libperl5.36 (>= 5.36.0)\nDescription: Perl PSGI plugin for uWSGI\nHomepage: http://projects.unbit.it/uwsgi/\nDescription-md5: 828d6498efae772fa540e29787676fbe\nTag: role::plugin\nSection: web\nPriority: optional\nFilename: pool/main/u/uwsgi/uwsgi-plugin-psgi_2.0.21-5.1_amd64.deb\nSize: 65252\nMD5sum: 4fcb2121b1d6836d58e713b557614da1\nSHA256: eedba9e8d4f8a3efd9074c433e53c39095096f1849412feaac18ac279b85e6f4"
+}

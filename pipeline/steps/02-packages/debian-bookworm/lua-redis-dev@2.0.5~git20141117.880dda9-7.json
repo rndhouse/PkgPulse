@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-redis-dev@2.0.5~git20141117.880dda9-7",
+  "homepage": "https://github.com/nrk/redis-lua",
+  "maintainer": "Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2436dade9a3a4a737f5791a3c39cba06b4a9936a81c94e9c053829d6ebbf67c4",
+  "raw_entry": "Package: lua-redis-dev\nSource: lua-redis\nVersion: 2.0.5~git20141117.880dda9-7\nInstalled-Size: 115\nMaintainer: Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>\nArchitecture: all\nProvides: lua5.1-redis-dev, lua5.2-redis-dev, lua5.3-redis-dev\nDepends: lua-redis (= 2.0.5~git20141117.880dda9-7)\nDescription: Redis client library for the Lua language, examples and tests\nHomepage: https://github.com/nrk/redis-lua\nDescription-md5: 07f5b5d083937815150bd51b2c470c48\nLua-Versions: 5.1 5.2 5.3\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/lua-redis/lua-redis-dev_2.0.5~git20141117.880dda9-7_all.deb\nSize: 17268\nMD5sum: 2fe3caa217ce60afe5aaf8886a222616\nSHA256: 2436dade9a3a4a737f5791a3c39cba06b4a9936a81c94e9c053829d6ebbf67c4"
+}

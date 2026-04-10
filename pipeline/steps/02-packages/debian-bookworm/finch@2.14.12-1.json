@@ -1,0 +1,8 @@
+{
+  "package_id": "finch@2.14.12-1",
+  "homepage": "https://www.pidgin.im",
+  "maintainer": "Richard Laager <rlaager@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d4a704de2df9f7cd7507158c94478a07e31f7707823122ccf70ae22b52cae38f",
+  "raw_entry": "Package: finch\nSource: pidgin\nVersion: 2.14.12-1\nInstalled-Size: 536\nMaintainer: Richard Laager <rlaager@debian.org>\nArchitecture: amd64\nDepends: pidgin-data (<< 2.14.12-z), pidgin-data (>= 2.14.12), libc6 (>= 2.34), libglib2.0-0 (>= 2.16.0), libgnt0 (>= 2.14.0), libgstreamer1.0-0 (>= 1.0.0), libncursesw6 (>= 6), libpurple0 (>= 2.8.0), libtinfo6 (>= 6)\nSuggests: libx11-6\nDescription: text-based multi-protocol instant messaging client\nHomepage: https://www.pidgin.im\nDescription-md5: 540371cd58e628029990a6002ba2caac\nTag: interface::text-mode, network::client, protocol::gadu-gadu,\n protocol::irc, protocol::jabber, protocol::msn-messenger,\n protocol::oscar, protocol::yahoo-messenger, role::program,\n scope::application, uitoolkit::ncurses, use::chatting\nSection: net\nPriority: optional\nFilename: pool/main/p/pidgin/finch_2.14.12-1_amd64.deb\nSize: 205336\nMD5sum: d844af700e88408fc62b8cd4a507e9c0\nSHA256: d4a704de2df9f7cd7507158c94478a07e31f7707823122ccf70ae22b52cae38f"
+}

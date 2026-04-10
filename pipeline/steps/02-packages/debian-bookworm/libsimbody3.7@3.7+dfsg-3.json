@@ -1,0 +1,8 @@
+{
+  "package_id": "libsimbody3.7@3.7+dfsg-3",
+  "homepage": "https://simtk.org/home/simbody",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "15af47321ef1f4206b1b75d48bf9a418a4f3006f814ce1fb83d221f97b64288e",
+  "raw_entry": "Package: libsimbody3.7\nSource: simbody\nVersion: 3.7+dfsg-3\nInstalled-Size: 14516\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libsimbody3.6\nDepends: libblas3 | libblas.so.3, libc6 (>= 2.34), libgcc-s1 (>= 4.0), libgl1, libglu1-mesa | libglu1, libglut3.12 (>= 3.4.0), liblapack3 | liblapack.so.3, libstdc++6 (>= 12)\nBreaks: libsimbody3.6\nDescription: SimTK multibody dynamics API - shared library\nMulti-Arch: same\nHomepage: https://simtk.org/home/simbody\nDescription-md5: 889c4cc1200849ec2c2809e5c701f260\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/simbody/libsimbody3.7_3.7+dfsg-3_amd64.deb\nSize: 3230340\nMD5sum: f65dcb9ce50a2df0536ae49cd6dbebae\nSHA256: 15af47321ef1f4206b1b75d48bf9a418a4f3006f814ce1fb83d221f97b64288e"
+}

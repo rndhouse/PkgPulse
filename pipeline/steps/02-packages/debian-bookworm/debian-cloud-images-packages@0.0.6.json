@@ -1,0 +1,8 @@
+{
+  "package_id": "debian-cloud-images-packages@0.0.6",
+  "homepage": "https://salsa.debian.org/cloud-team/debian-cloud-images",
+  "maintainer": "Debian Cloud Team <team+cloud@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a4c10591f56d73d8ee675840c8a437078509b6fd18b8600c4ca673be4d857f99",
+  "raw_entry": "Package: debian-cloud-images-packages\nSource: debian-cloud-images\nVersion: 0.0.6\nInstalled-Size: 10\nMaintainer: Debian Cloud Team <team+cloud@tracker.debian.org>\nArchitecture: amd64\nDepends: amazon-ec2-utils, apparmor, apt-listchanges, apt-utils, awscli, bash-completion, bind9-host, ca-certificates, chrony, cloud-guest-utils, cloud-init, cloud-initramfs-growroot, curl, ethtool, google-compute-engine-oslogin, google-guest-agent, grub-cloud-amd64, hyperv-daemons, iptables, iputils-ping, less, libnss-resolve, libpam-systemd, linux-image-amd64, linux-image-cloud-amd64, logrotate, man-db, manpages, nano, netbase, netplan.io, openssh-server, pciutils, psmisc, python3-boto, reportbug, rsyslog, screen, socat, sudo, tcpdump, traceroute, unattended-upgrades, uuid-runtime, vim, vim-tiny, waagent, whiptail, xz-utils\nDescription: List of packages the Debian cloud images needs\nHomepage: https://salsa.debian.org/cloud-team/debian-cloud-images\nDescription-md5: 7c12cab77cf916785f1530e541934694\nSection: web\nPriority: optional\nFilename: pool/main/d/debian-cloud-images/debian-cloud-images-packages_0.0.6_amd64.deb\nSize: 4040\nMD5sum: 647e80f0ea82723b905c9a9cec33861b\nSHA256: a4c10591f56d73d8ee675840c8a437078509b6fd18b8600c4ca673be4d857f99"
+}

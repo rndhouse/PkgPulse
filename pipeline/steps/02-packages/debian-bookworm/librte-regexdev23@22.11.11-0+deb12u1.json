@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-regexdev23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/regexdevs/index.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0791525eb61499c8c5ee939be1662ffc02e96f67b4425ae0ba13bb276f0336b2",
+  "raw_entry": "Package: librte-regexdev23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 45\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 18.05), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nDescription: Data Plane Development Kit (librte-regexdev runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/regexdevs/index.html\nDescription-md5: 4c9246d1cad930e23615b9b5f9eb2215\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-regexdev23_22.11.11-0+deb12u1_amd64.deb\nSize: 17036\nMD5sum: 32c481ee0b4920c2c174a2f0a96c69af\nSHA256: 0791525eb61499c8c5ee939be1662ffc02e96f67b4425ae0ba13bb276f0336b2"
+}

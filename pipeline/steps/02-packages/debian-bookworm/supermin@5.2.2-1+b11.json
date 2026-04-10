@@ -1,0 +1,8 @@
+{
+  "package_id": "supermin@5.2.2-1+b11",
+  "homepage": "http://people.redhat.com/~rjones/supermin/",
+  "maintainer": "Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a65f0a672f82e1db949361b0519daa12e67f7f5b7ed9e9a30fd7a364afa87a2b",
+  "raw_entry": "Package: supermin\nSource: supermin (5.2.2-1)\nVersion: 5.2.2-1+b11\nInstalled-Size: 1618\nMaintainer: Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.35), libcom-err2 (>= 1.43.9), libext2fs2 (>= 1.42.7), apt, cpio, e2fsprogs\nRecommends: linux-image-amd64\nBreaks: libguestfs-tools (<< 1.25.38)\nDescription: tool for building supermin appliances.\nHomepage: http://people.redhat.com/~rjones/supermin/\nBuilt-Using: musl (= 1.2.3-1)\nDescription-md5: 7a753797205b1a99f348c8d6e26648de\nTag: uitoolkit::ncurses\nSection: admin\nPriority: optional\nFilename: pool/main/s/supermin/supermin_5.2.2-1+b11_amd64.deb\nSize: 458688\nMD5sum: 24f465b4cd5d072596bccb615ab71040\nSHA256: a65f0a672f82e1db949361b0519daa12e67f7f5b7ed9e9a30fd7a364afa87a2b"
+}

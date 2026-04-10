@@ -1,0 +1,8 @@
+{
+  "package_id": "sshguard@2.4.2-1+b2",
+  "homepage": "http://sshguard.sourceforge.net",
+  "maintainer": "Julián Moreno Patiño <julian@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b0e9a39a5f75da5534f197095dfc3b75ae9c4ff2a3c394c737daafcdcce70f78",
+  "raw_entry": "Package: sshguard\nSource: sshguard (2.4.2-1)\nVersion: 2.4.2-1+b2\nInstalled-Size: 1734\nMaintainer: Julián Moreno Patiño <julian@debian.org>\nArchitecture: amd64\nDepends: lsb-base (>= 3.0-6), libc6 (>= 2.34)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: nftables\nDescription: Protects from brute force attacks against ssh\nHomepage: http://sshguard.sourceforge.net\nDescription-md5: 3d17c43db76da983ea8c43bbdf677074\nTag: implemented-in::c, role::program, security::firewall, security::ids\nSection: net\nPriority: optional\nFilename: pool/main/s/sshguard/sshguard_2.4.2-1+b2_amd64.deb\nSize: 318000\nMD5sum: 5a221c3d1e787f6f5fdca9ec246c515c\nSHA256: b0e9a39a5f75da5534f197095dfc3b75ae9c4ff2a3c394c737daafcdcce70f78"
+}

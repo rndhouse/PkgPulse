@@ -1,0 +1,8 @@
+{
+  "package_id": "mesa-vulkan-drivers@22.3.6-1+deb12u1",
+  "homepage": "https://mesa3d.org/",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0125dc2607378f2c4f039027435bc7fc508debc6bd45b4ef9e99975dc20a540a",
+  "raw_entry": "Package: mesa-vulkan-drivers\nSource: mesa\nVersion: 22.3.6-1+deb12u1\nInstalled-Size: 35599\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nProvides: vulkan-icd\nDepends: libvulkan1, python3:any | python3-minimal:any, libc6 (>= 2.34), libdrm-amdgpu1 (>= 2.4.110), libdrm2 (>= 2.4.99), libelf1 (>= 0.142), libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.4), libllvm15, libstdc++6 (>= 11), libwayland-client0 (>= 1.20.0), libx11-xcb1 (>= 2:1.8.4), libxcb-dri3-0 (>= 1.13), libxcb-present0, libxcb-randr0 (>= 1.13), libxcb-shm0, libxcb-sync1, libxcb-xfixes0, libxcb1 (>= 1.9.2), libxshmfence1, libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nDescription: Mesa Vulkan graphics drivers\nMulti-Arch: same\nHomepage: https://mesa3d.org/\nDescription-md5: de68f7559174261711b175701783338c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/mesa/mesa-vulkan-drivers_22.3.6-1+deb12u1_amd64.deb\nSize: 7999848\nMD5sum: 8add196f7939f0af7647b25d37348861\nSHA256: 0125dc2607378f2c4f039027435bc7fc508debc6bd45b4ef9e99975dc20a540a"
+}

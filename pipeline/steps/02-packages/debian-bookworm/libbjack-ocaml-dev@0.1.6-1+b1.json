@@ -1,0 +1,8 @@
+{
+  "package_id": "libbjack-ocaml-dev@0.1.6-1+b1",
+  "homepage": "https://github.com/savonet/ocaml-bjack",
+  "maintainer": "Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4871a8999b5f61996fe04c8483317b4bdddc9257d6c6f2c962b7fb5cd587680a",
+  "raw_entry": "Package: libbjack-ocaml-dev\nSource: ocaml-bjack (0.1.6-1)\nVersion: 0.1.6-1+b1\nInstalled-Size: 370\nMaintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>\nArchitecture: amd64\nProvides: libbjack-ocaml-dev-rm9o5\nDepends: libbjack-ocaml-rm9o5, ocaml-4.13.1, libc6 (>= 2.14), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, libsamplerate0 (>= 0.1.7), libjack-dev, libsamplerate0-dev, libbjack-ocaml (= 0.1.6-1+b1), ocaml-findlib\nDescription: OCaml blocking interface to jack audio connection kit\nHomepage: https://github.com/savonet/ocaml-bjack\nDescription-md5: e68d2fd6f9ee4b67e3576a0a3d6a59f2\nTag: devel::lang:ocaml, devel::library, implemented-in::ocaml,\n role::devel-lib, works-with::audio\nSection: ocaml\nPriority: optional\nFilename: pool/main/o/ocaml-bjack/libbjack-ocaml-dev_0.1.6-1+b1_amd64.deb\nSize: 71064\nMD5sum: e46160ba120d9ae20158ab3ae0486f21\nSHA256: 4871a8999b5f61996fe04c8483317b4bdddc9257d6c6f2c962b7fb5cd587680a"
+}

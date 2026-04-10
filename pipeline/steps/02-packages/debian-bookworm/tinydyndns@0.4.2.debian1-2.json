@@ -1,0 +1,8 @@
+{
+  "package_id": "tinydyndns@0.4.2.debian1-2",
+  "homepage": "http://smarden.org/tinydyndns/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "69336d406e1efdddd8b2b530bc99ca9818eed663d01e128bd370441299d5da43",
+  "raw_entry": "Package: tinydyndns\nVersion: 0.4.2.debian1-2\nInstalled-Size: 113\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4)\nRecommends: djbdns, mailfront, daemontools, ucspi-tcp, runit | daemontools-run, cvm, make\nDescription: pop-before-dyndns service using djbdns\nHomepage: http://smarden.org/tinydyndns/\nDescription-md5: d7b19a6c487e12940c9e6ec8c3763e93\nTag: interface::daemon, network::server, network::service, protocol::dns,\n role::program\nSection: net\nPriority: optional\nFilename: pool/main/t/tinydyndns/tinydyndns_0.4.2.debian1-2_amd64.deb\nSize: 29344\nMD5sum: 7431c5cf467be0a95b84b280da83a39b\nSHA256: 69336d406e1efdddd8b2b530bc99ca9818eed663d01e128bd370441299d5da43"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libnginx-mod-http-geoip2@1.18.0-6ubuntu14",
+  "homepage": "https://nginx.net",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>",
+  "sha256": "a1484980da7055347f372c71d4ef283c7d570e84f45f060d2b52b04770834340",
+  "raw_entry": "Package: libnginx-mod-http-geoip2\nArchitecture: amd64\nVersion: 1.18.0-6ubuntu14\nPriority: optional\nSection: httpd\nSource: nginx\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 76\nDepends: nginx-common (= 1.18.0-6ubuntu14), libc6 (>= 2.33), libmaxminddb0 (>= 1.0.2)\nRecommends: nginx\nFilename: pool/main/n/nginx/libnginx-mod-http-geoip2_1.18.0-6ubuntu14_amd64.deb\nSize: 12312\nMD5sum: f9924d5769741aa7c7e9b3b9b311637c\nSHA1: d8469fa768e6a3842dc26754a9d2626a4f0a5225\nSHA256: a1484980da7055347f372c71d4ef283c7d570e84f45f060d2b52b04770834340\nSHA512: 5cfcf8acb7b2f63681325b4b37913d7b6ed1a2fc12b7775aa56b8180053ee0fda20b71d865cb4078ce0d292f0940a44c1fcfbfa7f77a748ebaf78c995e1e01d1\nHomepage: https://nginx.net\nDescription: GeoIP2 HTTP module for Nginx\nDescription-md5: 4aa061472a244a74d11cb0a4fd296c36"
+}

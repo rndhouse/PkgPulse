@@ -1,0 +1,8 @@
+{
+  "package_id": "busybox-initramfs@1:1.30.1-7ubuntu3",
+  "homepage": "http://www.busybox.net",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Install System Team <debian-boot@lists.debian.org>",
+  "sha256": "f42cd7408d37f8bc7f9143d334b5f127ccc0141883b2e58fb29095bc0a20e23f",
+  "raw_entry": "Package: busybox-initramfs\nArchitecture: amd64\nVersion: 1:1.30.1-7ubuntu3\nPriority: optional\nSection: shells\nSource: busybox\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Install System Team <debian-boot@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 361\nDepends: libc6 (>= 2.34)\nFilename: pool/main/b/busybox/busybox-initramfs_1.30.1-7ubuntu3_amd64.deb\nSize: 176814\nMD5sum: 7bf06b97029c7dedb7280cdd2c15c454\nSHA1: 13be58c0a100a8213c2d115d8b8e5db480f5d94d\nSHA256: f42cd7408d37f8bc7f9143d334b5f127ccc0141883b2e58fb29095bc0a20e23f\nSHA512: 0984f32a24b9d41498a0e1e021251c8f8aeb21fb0d3582125e12c0d16584b8e067a93700f247f5b556ce4f6b64468b5ddece2e48d94d4df110df48d27ffa46cf\nHomepage: http://www.busybox.net\nDescription: Standalone shell setup for initramfs\nTask: server-minimal, ubuntu-desktop-minimal, ubuntu-desktop, cloud-image, ubuntu-live, server, ubuntu-server-raspi, kubuntu-desktop, kubuntu-live, kubuntu-full, xubuntu-desktop, xubuntu-live, lubuntu-live, ubuntustudio-desktop, ubuntustudio-dvd-live, ubuntukylin-desktop, ubuntukylin-live, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-mate-live, ubuntu-budgie-desktop, ubuntu-budgie-live, ubuntu-budgie-desktop-raspi\nDescription-md5: 07bc91bcf5e1da8f300c48c3d990ca10"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "ejabberd-mod-logxml@0.2023.01.25~dfsg0-1",
+  "homepage": "https://github.com/processone/ejabberd-contrib",
+  "maintainer": "Ejabberd Packaging Team <ejabberd@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a2b409e153c3fc7ad9849491c963db98a14b95f8192c51097a416acaa088459d",
+  "raw_entry": "Package: ejabberd-mod-logxml\nSource: ejabberd-contrib\nVersion: 0.2023.01.25~dfsg0-1\nInstalled-Size: 30\nMaintainer: Ejabberd Packaging Team <ejabberd@packages.debian.org>\nArchitecture: amd64\nDepends: erlang-base (>= 1:25.2.2+dfsg), erlang-abi (= 17.0), ejabberd (= 23.01-1)\nDescription: ejabberd module to log XMPP packets to an XML file\nMulti-Arch: allowed\nHomepage: https://github.com/processone/ejabberd-contrib\nDescription-md5: f9d2ab3e306411501b2868cb56bf3588\nSection: net\nPriority: optional\nFilename: pool/main/e/ejabberd-contrib/ejabberd-mod-logxml_0.2023.01.25~dfsg0-1_amd64.deb\nSize: 9888\nMD5sum: 0c86bcb972ab72cd3907274559ecc6fe\nSHA256: a2b409e153c3fc7ad9849491c963db98a14b95f8192c51097a416acaa088459d"
+}

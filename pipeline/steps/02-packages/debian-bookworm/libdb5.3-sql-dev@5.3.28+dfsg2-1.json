@@ -1,0 +1,8 @@
+{
+  "package_id": "libdb5.3-sql-dev@5.3.28+dfsg2-1",
+  "homepage": "http://www.oracle.com/technetwork/database/database-technologies/berkeleydb/overview/index.html",
+  "maintainer": "Bastian Germann <bage@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a5e6efed20b46a5fe5255a4adc420f2b68be74748c4f628415225b67a3fdbf63",
+  "raw_entry": "Package: libdb5.3-sql-dev\nSource: db5.3\nVersion: 5.3.28+dfsg2-1\nInstalled-Size: 4064\nMaintainer: Bastian Germann <bage@debian.org>\nArchitecture: amd64\nDepends: libdb5.3-sql (= 5.3.28+dfsg2-1), libdb5.3 (= 5.3.28+dfsg2-1)\nSuggests: db5.3-doc\nConflicts: libdb5.1-sql-dev, libdb5.2-sql-dev\nDescription: Berkeley v5.3 Database Libraries [SQL development]\nHomepage: http://www.oracle.com/technetwork/database/database-technologies/berkeleydb/overview/index.html\nDescription-md5: 75785db09c2db2de461c5e9b1296e888\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/d/db5.3/libdb5.3-sql-dev_5.3.28+dfsg2-1_amd64.deb\nSize: 1103928\nMD5sum: 3e66e3a7b04cbd203e5fa8a3e92656bb\nSHA256: a5e6efed20b46a5fe5255a4adc420f2b68be74748c4f628415225b67a3fdbf63"
+}

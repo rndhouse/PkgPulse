@@ -1,0 +1,8 @@
+{
+  "package_id": "hunspell-de-med@20220425-1",
+  "homepage": "https://github.com/toddy15/medicalterms",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "85ba5a23c4c966bfddf032152cf9f398d4cfa12a21616443d964145a40e19f29",
+  "raw_entry": "Package: hunspell-de-med\nSource: medicalterms\nVersion: 20220425-1\nInstalled-Size: 201\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nDepends: dictionaries-common, hunspell, hunspell-de-de | hunspell-de-at | hunspell-de-ch\nEnhances: hunspell-de-at, hunspell-de-at-frami, hunspell-de-ch, hunspell-de-ch-frami, hunspell-de-de, hunspell-de-de-frami\nDescription: German medical dictionary for hunspell\nHomepage: https://github.com/toddy15/medicalterms\nDescription-md5: 99df8f9fe3c9ec32ff56273ba8ff3640\nTag: culture::german, field::medicine, made-of::dictionary, role::app-data,\n use::checking\nSection: text\nPriority: optional\nFilename: pool/main/m/medicalterms/hunspell-de-med_20220425-1_all.deb\nSize: 54540\nMD5sum: c073845d907500e761259bd33acacbeb\nSHA256: 85ba5a23c4c966bfddf032152cf9f398d4cfa12a21616443d964145a40e19f29"
+}

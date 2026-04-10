@@ -1,0 +1,8 @@
+{
+  "package_id": "rbldns@1:1.05-15+b2",
+  "homepage": "http://cr.yp.to/djbdns.html",
+  "maintainer": "Peter Pentchev <roam@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8d9ccf6355734e40b34ace5c6d9705503781ad089c03d7dc434de9e1b4ee5674",
+  "raw_entry": "Package: rbldns\nSource: djbdns (1:1.05-15)\nVersion: 1:1.05-15+b2\nInstalled-Size: 116\nMaintainer: Peter Pentchev <roam@debian.org>\nArchitecture: amd64\nDepends: init-system-helpers (>= 1.51), runit-helper (>= 2.14.0~), sysuser-helper (<< 2.0), libc6 (>= 2.34)\nRecommends: daemon, runit\nBreaks: runit (<< 2.1.2-46~)\nDescription: real time blackhole list server\nMulti-Arch: foreign\nHomepage: http://cr.yp.to/djbdns.html\nDescription-md5: 55827767e09db5e149bfbcb4ee997932\nSection: net\nPriority: optional\nFilename: pool/main/d/djbdns/rbldns_1.05-15+b2_amd64.deb\nSize: 30568\nMD5sum: 2a55f18f5dbf2cbedb1f770994fa4f07\nSHA256: 8d9ccf6355734e40b34ace5c6d9705503781ad089c03d7dc434de9e1b4ee5674"
+}

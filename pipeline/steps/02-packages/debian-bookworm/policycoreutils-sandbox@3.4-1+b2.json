@@ -1,0 +1,8 @@
+{
+  "package_id": "policycoreutils-sandbox@3.4-1+b2",
+  "homepage": "https://selinuxproject.org",
+  "maintainer": "Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "974d7098cb5570759af4da0398f3648b41ad3e761e7befcbcb2e78c61d81f159",
+  "raw_entry": "Package: policycoreutils-sandbox\nSource: selinux-python (3.4-1)\nVersion: 3.4-1+b2\nInstalled-Size: 53\nMaintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: dbus (>= 1.8), gir1.2-gtk-3.0, libcap2-bin, policycoreutils, python3, python3-gi, x11-xserver-utils, xserver-xephyr, libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), libselinux1 (>= 3.4)\nRecommends: openbox | x-window-manager\nDescription: SELinux core policy utilities (graphical sandboxes)\nHomepage: https://selinuxproject.org\nDescription-md5: d3a55bbb0bfe2e1f6bcca133b53cccd6\nSection: utils\nPriority: optional\nFilename: pool/main/s/selinux-python/policycoreutils-sandbox_3.4-1+b2_amd64.deb\nSize: 15244\nMD5sum: 275f5470d2263e7d894459af54b5abe1\nSHA256: 974d7098cb5570759af4da0398f3648b41ad3e761e7befcbcb2e78c61d81f159"
+}

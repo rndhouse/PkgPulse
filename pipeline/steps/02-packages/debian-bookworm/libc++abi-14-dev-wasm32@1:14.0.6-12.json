@@ -1,0 +1,8 @@
+{
+  "package_id": "libc++abi-14-dev-wasm32@1:14.0.6-12",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "08c0f2f3c90fb5abbdeffb52979a6d9d5b69673a31fd0cd7b7d97459c317228c",
+  "raw_entry": "Package: libc++abi-14-dev-wasm32\nSource: llvm-toolchain-14\nVersion: 1:14.0.6-12\nInstalled-Size: 623\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libc++abi-x.y-dev-wasm32\nProvides: libc++abi-x.y-dev-wasm32\nDepends: wasi-libc\nConflicts: libc++abi-x.y-dev-wasm32\nDescription: LLVM low level support for a standard C++ library (WASI)\nMulti-Arch: foreign\nHomepage: https://www.llvm.org/\nDescription-md5: 9a34398f2ed6518894f52de69f57d517\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-14/libc++abi-14-dev-wasm32_14.0.6-12_all.deb\nSize: 166808\nMD5sum: 5307edf33ef01938fbcfbd3de663fbc5\nSHA256: 08c0f2f3c90fb5abbdeffb52979a6d9d5b69673a31fd0cd7b7d97459c317228c"
+}

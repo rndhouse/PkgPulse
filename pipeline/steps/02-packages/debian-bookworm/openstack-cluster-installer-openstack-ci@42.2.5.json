@@ -1,0 +1,8 @@
+{
+  "package_id": "openstack-cluster-installer-openstack-ci@42.2.5",
+  "homepage": "https://salsa.debian.org/openstack-team/debian/openstack-cluster-installer",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f9eaa883dd77b81d2eeae92791144876f58fe7ed71aac1006c8cd6e5b084306f",
+  "raw_entry": "Package: openstack-cluster-installer-openstack-ci\nSource: openstack-cluster-installer\nVersion: 42.2.5\nInstalled-Size: 84\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: ipxe, jq, openssh-client, python3-openstackclient, q-text-as-data, wget\nDescription: automatic PXE and puppet-master installer for OpenStack - PoC\nHomepage: https://salsa.debian.org/openstack-team/debian/openstack-cluster-installer\nDescription-md5: 7164a422d609d3939b2b11017e18977a\nSection: net\nPriority: optional\nFilename: pool/main/o/openstack-cluster-installer/openstack-cluster-installer-openstack-ci_42.2.5_all.deb\nSize: 26640\nMD5sum: b4c5b57fe4931976fee99223c08a695f\nSHA256: f9eaa883dd77b81d2eeae92791144876f58fe7ed71aac1006c8cd6e5b084306f"
+}

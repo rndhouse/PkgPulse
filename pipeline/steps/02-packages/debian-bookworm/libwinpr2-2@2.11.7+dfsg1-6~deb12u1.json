@@ -1,0 +1,8 @@
+{
+  "package_id": "libwinpr2-2@2.11.7+dfsg1-6~deb12u1",
+  "homepage": "https://www.freerdp.com/",
+  "maintainer": "Debian Remote Maintainers <debian-remote@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9625bea6f96186bdb84aed43dc696d9c5954c9f006f08211ac68729228a17d22",
+  "raw_entry": "Package: libwinpr2-2\nSource: freerdp2\nVersion: 2.11.7+dfsg1-6~deb12u1\nInstalled-Size: 1355\nMaintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>\nArchitecture: amd64\nReplaces: libwinpr2 (<< 2.0.0~git20170725.1.1648deb+dfsg1-1~), libwinpr2-2\nDepends: libc6 (>= 2.34), libicu72 (>= 72.1~rc-1~), libssl3 (>= 3.0.0), libsystemd0\nSuggests: freerdp2-x11\nBreaks: libwinpr2 (<< 2.0.0~git20170725.1.1648deb+dfsg1-1~), libwinpr2-2 (<< 2.11.7+dfsg1-6~deb12u1)\nDescription: Windows Portable Runtime library\nMulti-Arch: same\nHomepage: https://www.freerdp.com/\nDescription-md5: ba24d72be04c6d8ac64c08c50d43caaf\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/f/freerdp2/libwinpr2-2_2.11.7+dfsg1-6~deb12u1_amd64.deb\nSize: 355996\nMD5sum: 93c614b86fa59298b08c8738836b0c4f\nSHA256: 9625bea6f96186bdb84aed43dc696d9c5954c9f006f08211ac68729228a17d22"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "mythtv-status@1.0.1-6.1",
+  "homepage": "http://www.etc.gen.nz/projects/mythtv/mythtv-status.html",
+  "maintainer": "Andrew Ruthven <andrew@etc.gen.nz>",
+  "original_maintainer": null,
+  "sha256": "744da3bad81a81164aa51fb758a6ec3d9fa507b346ffb411fa264038ca40536c",
+  "raw_entry": "Package: mythtv-status\nVersion: 1.0.1-6.1\nInstalled-Size: 132\nMaintainer: Andrew Ruthven <andrew@etc.gen.nz>\nArchitecture: all\nDepends: debconf (>= 0.5) | debconf-2.0, perl:any, libwww-perl, libxml-libxml-perl, libdate-manip-perl, libmime-tools-perl, lsb-base (>= 3.0-6)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: libmythtv-perl, libnet-upnp-perl, libsys-sigaction-perl\nSuggests: molly-guard (>= 0.4), libconfig-auto-perl\nDescription: Show the status of a MythTV backend\nHomepage: http://www.etc.gen.nz/projects/mythtv/mythtv-status.html\nDescription-md5: 866f6509b1119d1b7ceb82ad1aba9319\nTag: implemented-in::perl, interface::commandline, role::program,\n scope::utility, use::monitor\nSection: misc\nPriority: optional\nFilename: pool/main/m/mythtv-status/mythtv-status_1.0.1-6.1_all.deb\nSize: 39280\nMD5sum: 61940807d8f291840f4c369811f1415c\nSHA256: 744da3bad81a81164aa51fb758a6ec3d9fa507b346ffb411fa264038ca40536c"
+}

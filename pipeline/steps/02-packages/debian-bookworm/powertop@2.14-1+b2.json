@@ -1,0 +1,8 @@
+{
+  "package_id": "powertop@2.14-1+b2",
+  "homepage": "https://01.org/powertop/",
+  "maintainer": "Kan-Ru Chen (陳侃如) <koster@debian.org>",
+  "original_maintainer": null,
+  "sha256": "17d62f73915098408473dd2c0e4728f414fc9edb30a87a145985b79a97dcb02e",
+  "raw_entry": "Package: powertop\nSource: powertop (2.14-1)\nVersion: 2.14-1+b2\nInstalled-Size: 650\nMaintainer: Kan-Ru Chen (陳侃如) <koster@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libncursesw6 (>= 6), libnl-3-200 (>= 3.2.7), libnl-genl-3-200 (>= 3.2.7), libpci3 (>= 1:3.5.1), libstdc++6 (>= 5.2), libtinfo6 (>= 6)\nSuggests: cpufrequtils, laptop-mode-tools\nDescription: diagnose issues with power consumption and management\nHomepage: https://01.org/powertop/\nDescription-md5: c3d78e3af7f012dfbca99d03c1d5651c\nTag: admin::configuring, admin::monitoring, admin::power-management,\n hardware::laptop, hardware::power, implemented-in::c++,\n interface::text-mode, role::program, scope::utility,\n uitoolkit::ncurses, use::configuring, use::measuring, use::monitor,\n works-with::software:running\nSection: utils\nPriority: optional\nFilename: pool/main/p/powertop/powertop_2.14-1+b2_amd64.deb\nSize: 203896\nMD5sum: f552d6c43cdc69a7bf3224770348611b\nSHA256: 17d62f73915098408473dd2c0e4728f414fc9edb30a87a145985b79a97dcb02e"
+}

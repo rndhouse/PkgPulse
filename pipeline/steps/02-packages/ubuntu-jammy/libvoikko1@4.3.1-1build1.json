@@ -1,0 +1,8 @@
+{
+  "package_id": "libvoikko1@4.3.1-1build1",
+  "homepage": "http://voikko.puimula.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Timo Jyrinki <timo@debian.org>",
+  "sha256": "2ba97536af87cda1e8513b5fd1ad1d3b6a74759c12980cf5e8a5811e85f5a0f7",
+  "raw_entry": "Package: libvoikko1\nArchitecture: amd64\nVersion: 4.3.1-1build1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: libvoikko\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Timo Jyrinki <timo@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 250\nDepends: libc6 (>= 2.33), libgcc-s1 (>= 3.3.1), libhfstospell11 (>= 0.5.2), libstdc++6 (>= 11)\nSuggests: voikko-fi\nBreaks: voikko-fi (<< 2.0-1)\nFilename: pool/main/libv/libvoikko/libvoikko1_4.3.1-1build1_amd64.deb\nSize: 98778\nMD5sum: b9ba873d2a936587dbdb439e262482f2\nSHA1: e14d1c0138e3164d88fe0d5be7adab66d068990f\nSHA256: 2ba97536af87cda1e8513b5fd1ad1d3b6a74759c12980cf5e8a5811e85f5a0f7\nSHA512: bbbc0f8fe3b14a8f4c2cb2a67a17a85188a8d773910111a3878ed905989e7d6dbeeb344aa586ae2126c2da5e4caac4cdb504bcadc77437a516cee366b3d237c2\nHomepage: http://voikko.puimula.org/\nDescription: Library of free natural language processing tools\nTask: kubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop\nDescription-md5: 37209a2de536667582747112611de7e1"
+}

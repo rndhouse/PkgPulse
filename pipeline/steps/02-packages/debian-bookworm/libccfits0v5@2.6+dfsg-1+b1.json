@@ -1,0 +1,8 @@
+{
+  "package_id": "libccfits0v5@2.6+dfsg-1+b1",
+  "homepage": "http://heasarc.gsfc.nasa.gov/fitsio/CCfits/",
+  "maintainer": "Aurelien Jarno <aurel32@debian.org>",
+  "original_maintainer": null,
+  "sha256": "cc7f6006d9caca0bca5589dd1446804b0f8b0cdd82c98fb5972fd5c6069a062d",
+  "raw_entry": "Package: libccfits0v5\nSource: ccfits (2.6+dfsg-1)\nVersion: 2.6+dfsg-1+b1\nInstalled-Size: 809\nMaintainer: Aurelien Jarno <aurel32@debian.org>\nArchitecture: amd64\nReplaces: libccfits0\nDepends: libc6 (>= 2.14), libcfitsio10 (>= 4.2.0~), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)\nBreaks: libccfits0\nDescription: shared library for I/O with FITS format data files\nMulti-Arch: same\nHomepage: http://heasarc.gsfc.nasa.gov/fitsio/CCfits/\nDescription-md5: 6690632e76e60db5b87023ceb3a182a2\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/ccfits/libccfits0v5_2.6+dfsg-1+b1_amd64.deb\nSize: 207016\nMD5sum: c753fa583422c45c138ef5ceeefb0bc8\nSHA256: cc7f6006d9caca0bca5589dd1446804b0f8b0cdd82c98fb5972fd5c6069a062d"
+}

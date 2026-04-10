@@ -1,0 +1,8 @@
+{
+  "package_id": "ngircd@26.1-1+deb12u1",
+  "homepage": "https://ngircd.barton.de/",
+  "maintainer": "Christoph Biedl <debian.axhn@manchmal.in-ulm.de>",
+  "original_maintainer": null,
+  "sha256": "4ccc22796f40f8a034415096d10841ac043297364ba7ba40de6805bd63aeeda4",
+  "raw_entry": "Package: ngircd\nVersion: 26.1-1+deb12u1\nInstalled-Size: 466\nMaintainer: Christoph Biedl <debian.axhn@manchmal.in-ulm.de>\nArchitecture: amd64\nReplaces: ircd\nDepends: libc6 (>= 2.36), libgnutls30 (>= 3.7.5), libident (>= 0.32), libpam0g (>= 0.99.7.1), zlib1g (>= 1:1.1.4), lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nConflicts: ircd-hybrid, ircd-irc2, ircd-ircu\nDescription: lightweight Internet Relay Chat server\nHomepage: https://ngircd.barton.de/\nDescription-md5: 9557bc98ae745839812f591b703c9730\nTag: implemented-in::c, interface::daemon, network::server, protocol::dcc,\n protocol::irc, role::program, use::chatting\nSection: net\nPriority: optional\nFilename: pool/main/n/ngircd/ngircd_26.1-1+deb12u1_amd64.deb\nSize: 223116\nMD5sum: 3ff4dc89c20a23cb4af3c69352b675c8\nSHA256: 4ccc22796f40f8a034415096d10841ac043297364ba7ba40de6805bd63aeeda4"
+}

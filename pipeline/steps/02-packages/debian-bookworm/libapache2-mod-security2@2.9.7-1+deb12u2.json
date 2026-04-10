@@ -1,0 +1,8 @@
+{
+  "package_id": "libapache2-mod-security2@2.9.7-1+deb12u2",
+  "homepage": "https://github.com/SpiderLapbs/ModSecurity",
+  "maintainer": "Alberto Gonzalez Iniesta <agi@inittab.org>",
+  "original_maintainer": null,
+  "sha256": "a139ddf0cf978b6b4c7ee8205c9ed3ce79dd66ac563b49bf9ad504b2e1469763",
+  "raw_entry": "Package: libapache2-mod-security2\nSource: modsecurity-apache\nVersion: 2.9.7-1+deb12u2\nInstalled-Size: 1086\nMaintainer: Alberto Gonzalez Iniesta <agi@inittab.org>\nArchitecture: amd64\nDepends: libxml2 (>= 2.9.14), libapr1 (>= 1.2.7), libaprutil1 (>= 1.4.0), libc6 (>= 2.34), libcurl3-gnutls (>= 7.16.2), liblua5.1-0, libpcre2-8-0 (>= 10.32), libyajl2 (>= 2.0.4), apache2-api-20120211, apache2-bin (>= 2.4.16)\nRecommends: modsecurity-crs\nDescription: Tighten web applications security for Apache\nHomepage: https://github.com/SpiderLapbs/ModSecurity\nDescription-md5: 198ee1322fd8f21e7b0987f6dfb5edc3\nSection: httpd\nPriority: optional\nFilename: pool/main/m/modsecurity-apache/libapache2-mod-security2_2.9.7-1+deb12u2_amd64.deb\nSize: 257880\nMD5sum: e2d48dbd7f1b9a58018c736685e44bcf\nSHA256: a139ddf0cf978b6b4c7ee8205c9ed3ce79dd66ac563b49bf9ad504b2e1469763"
+}

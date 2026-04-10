@@ -1,0 +1,8 @@
+{
+  "package_id": "libpipewire-0.3-modules-x11@0.3.65-3+deb12u1",
+  "homepage": "https://pipewire.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "f33c01706b162fdd8402b36f279d77233d97d52c14cd95073ac36d1070f91e1b",
+  "raw_entry": "Package: libpipewire-0.3-modules-x11\nSource: pipewire\nVersion: 0.3.65-3+deb12u1\nInstalled-Size: 47\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: libpipewire-0.3-modules (<< 0.3.63-3~)\nDepends: libc6 (>= 2.4), libcanberra0 (>= 0.2), libpipewire-0.3-0 (= 0.3.65-3+deb12u1), libx11-6 (>= 2:1.7.0), libxfixes3 (>= 1:6.0.0)\nBreaks: libpipewire-0.3-modules (<< 0.3.63-3~)\nDescription: libraries for the PipeWire multimedia server - X11 modules\nMulti-Arch: same\nHomepage: https://pipewire.org/\nDescription-md5: 947ec05a4dd6cc7ab3d5c94a2bc2e326\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/pipewire/libpipewire-0.3-modules-x11_0.3.65-3+deb12u1_amd64.deb\nSize: 20140\nMD5sum: 8b02187d43a3d8437bad336ee0ff4373\nSHA256: f33c01706b162fdd8402b36f279d77233d97d52c14cd95073ac36d1070f91e1b"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "iproute2@6.1.0-3",
+  "homepage": "https://wiki.linuxfoundation.org/networking/iproute2",
+  "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1204b29e916e836267096d0b9d778106752f821ebde0d281539008b4386d9070",
+  "raw_entry": "Package: iproute2\nVersion: 6.1.0-3\nInstalled-Size: 3516\nMaintainer: Debian Kernel Team <debian-kernel@lists.debian.org>\nArchitecture: amd64\nReplaces: iproute\nProvides: arpd\nDepends: debconf (>= 0.5) | debconf-2.0, libbpf1 (>= 1:0.6.0), libbsd0 (>= 0.0), libc6 (>= 2.34), libcap2 (>= 1:2.10), libdb5.3, libelf1 (>= 0.131), libmnl0 (>= 1.0.3-4~), libselinux1 (>= 3.1~), libtirpc3 (>= 1.0.2), libxtables12 (>= 1.6.0+snapshot20161117), libcap2-bin\nRecommends: libatm1 (>= 2.4.1-17~)\nSuggests: iproute2-doc, python3:any\nConflicts: arpd, iproute (<< 20130000-1)\nDescription: networking and traffic control tools\nMulti-Arch: foreign\nHomepage: https://wiki.linuxfoundation.org/networking/iproute2\nDescription-md5: d10cc46ca4a9e5489b7d2c879fcfba17\nTag: admin::configuring, implemented-in::c, interface::commandline,\n network::configuration, role::program, scope::utility, use::routing,\n works-with::network-traffic\nSection: net\nPriority: important\nFilename: pool/main/i/iproute2/iproute2_6.1.0-3_amd64.deb\nSize: 1045828\nMD5sum: 760019bc0e5c3728d2b97e98a8e0a025\nSHA256: 1204b29e916e836267096d0b9d778106752f821ebde0d281539008b4386d9070"
+}

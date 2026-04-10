@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-gpg@1.16.0-1.2ubuntu4",
+  "homepage": "https://www.gnupg.org/related_software/gpgme/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>",
+  "sha256": "30d94772ec56fa61a91299c7a6eb9eb7dc8199d49508cca947af259ad063708b",
+  "raw_entry": "Package: python3-gpg\nArchitecture: amd64\nVersion: 1.16.0-1.2ubuntu4\nPriority: optional\nSection: python\nSource: gpgme1.0\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1294\nProvides: python3.10-gpg\nDepends: python3 (<< 3.11), python3 (>= 3.10~), python3:any, libc6 (>= 2.14), libgpgme11 (>= 1.15.0)\nFilename: pool/main/g/gpgme1.0/python3-gpg_1.16.0-1.2ubuntu4_amd64.deb\nSize: 214522\nMD5sum: 702d4da9cc7fbb352f91001cc0b4f3a1\nSHA1: 9d243507e62f939eff0247061a02499061fbbe2a\nSHA256: 30d94772ec56fa61a91299c7a6eb9eb7dc8199d49508cca947af259ad063708b\nSHA512: 3335ad7fafcdcab5b80aa8d779c684b3f6001b30b445fc49f8bd8a68ee54c384f5bd7e36d88404706ea002c2a5a371bcfd368457418a7d0b801b674655a32a1b\nHomepage: https://www.gnupg.org/related_software/gpgme/\nDescription: Python interface to the GPGME GnuPG encryption library (Python 3)\nTask: samba-server, kubuntu-desktop, kubuntu-full, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop\nDescription-md5: fbb5ba3b9bbf707dc1621fe624609243"
+}

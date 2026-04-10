@@ -1,0 +1,8 @@
+{
+  "package_id": "xdm@1:1.1.11-3+b2",
+  "homepage": null,
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c431d1095d6571031f9d3f82beefb186a3bf4d3d054d9197355c616c8a50098e",
+  "raw_entry": "Package: xdm\nSource: xdm (1:1.1.11-3)\nVersion: 1:1.1.11-3+b2\nInstalled-Size: 686\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nProvides: x-display-manager\nDepends: libc6 (>= 2.15), libcrypt1 (>= 1:4.1.0), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), libx11-6, libxau6, libxaw7, libxdmcp6, libxext6, libxft2 (>> 2.1.1), libxinerama1, libxmu6, libxpm4, libxrender1, libxt6, debconf (>= 1.2.9) | debconf-2.0, x11-utils | xbase-clients | xmessage, cpp, lsb-base (>= 3.2-14), x11-xserver-utils, procps\nDescription: X display manager\nDescription-md5: 694e41e6a6a3354a405a31d15199acb2\nTag: admin::login, implemented-in::c, interface::daemon,\n interface::graphical, interface::x11, network::server, role::program,\n scope::application, security::authentication, uitoolkit::athena,\n use::login, x11::application, x11::display-manager\nSection: x11\nPriority: optional\nFilename: pool/main/x/xdm/xdm_1.1.11-3+b2_amd64.deb\nSize: 180888\nMD5sum: a8947b5ced04b6696ffe96f3b215f2e5\nSHA256: c431d1095d6571031f9d3f82beefb186a3bf4d3d054d9197355c616c8a50098e"
+}

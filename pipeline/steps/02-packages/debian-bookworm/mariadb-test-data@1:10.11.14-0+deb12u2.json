@@ -1,0 +1,8 @@
+{
+  "package_id": "mariadb-test-data@1:10.11.14-0+deb12u2",
+  "homepage": "https://mariadb.org/",
+  "maintainer": "Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4cdf0d8f2c09a0f52f4c78c4dd5cb8f587dd9ec25f9ab64c476223bd42faedbd",
+  "raw_entry": "Package: mariadb-test-data\nSource: mariadb\nVersion: 1:10.11.14-0+deb12u2\nInstalled-Size: 228512\nMaintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>\nArchitecture: all\nReplaces: mariadb-test-10.0, mariadb-test-10.1, mariadb-test-5.5, mariadb-test-data-10.0, mysql-testsuite, mysql-testsuite-5.5, mysql-testsuite-5.6, mysql-testsuite-5.7, mysql-testsuite-8.0\nDepends: perl:any\nBreaks: mariadb-test-10.0, mariadb-test-10.1, mariadb-test-5.5, mariadb-test-data-10.0, mysql-testsuite, mysql-testsuite-5.5, mysql-testsuite-5.6, mysql-testsuite-5.7, mysql-testsuite-8.0\nDescription: MariaDB database regression test suite - data files\nMulti-Arch: foreign\nHomepage: https://mariadb.org/\nDescription-md5: 4e2584329df41bfe2241de957d88c44a\nTag: devel::testing-qa, role::data\nSection: database\nPriority: optional\nFilename: pool/main/m/mariadb/mariadb-test-data_10.11.14-0+deb12u2_all.deb\nSize: 19275260\nMD5sum: 0d54172506cfd5e984c9464a15b49f34\nSHA256: 4cdf0d8f2c09a0f52f4c78c4dd5cb8f587dd9ec25f9ab64c476223bd42faedbd"
+}

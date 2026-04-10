@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-terminal@3.46.8-1",
+  "homepage": "https://wiki.gnome.org/Apps/Terminal",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "697f832da9c8bea357289eea13615d57c328a0dbec17e99123f4855fc564a5ea",
+  "raw_entry": "Package: gnome-terminal\nVersion: 3.46.8-1\nInstalled-Size: 951\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: x-terminal-emulator\nDepends: default-dbus-session-bus | dbus-session-bus, gnome-terminal-data (<< 3.48), gnome-terminal-data (>= 3.46), gsettings-desktop-schemas (>= 0.1.0), dconf-gsettings-backend | gsettings-backend, libatk1.0-0 (>= 1.12.4), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.67.1), libgtk-3-0 (>= 3.23.0), libpango-1.0-0 (>= 1.14.0), libstdc++6 (>= 4.1.1), libuuid1 (>= 2.16), libvte-2.91-0 (>= 0.70.0), libx11-6\nRecommends: gvfs, nautilus-extension-gnome-terminal, yelp\nDescription: GNOME terminal emulator application\nMulti-Arch: foreign\nHomepage: https://wiki.gnome.org/Apps/Terminal\nDescription-md5: c385379e72ae70e0ca5a4dee09859951\nTag: implemented-in::c, interface::graphical, interface::x11, role::program,\n scope::application, suite::gnome, uitoolkit::gtk, use::login,\n x11::application, x11::terminal\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gnome-terminal/gnome-terminal_3.46.8-1_amd64.deb\nSize: 229988\nMD5sum: 2a7733d869190719237017a9d66b3493\nSHA256: 697f832da9c8bea357289eea13615d57c328a0dbec17e99123f4855fc564a5ea"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-github-prometheus-procfs-dev@0.8.0-3",
+  "homepage": "https://github.com/prometheus/procfs.git",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a0d1405ea807aaa70ccafa5852c3964c11d73e1590efc52d6f937877c78bc4c3",
+  "raw_entry": "Package: golang-github-prometheus-procfs-dev\nSource: golang-github-prometheus-procfs\nVersion: 0.8.0-3\nInstalled-Size: 1152\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: all\nReplaces: golang-procfs-dev (<< 0.2.0)\nProvides: golang-procfs-dev (= 0.8.0-3)\nDepends: golang-golang-x-sync-dev, golang-golang-x-sys-dev\nBreaks: golang-procfs-dev (<< 0.2.0)\nDescription: Golang library to retrieve metrics from the proc pseudo-filesystem\nMulti-Arch: foreign\nHomepage: https://github.com/prometheus/procfs.git\nDescription-md5: 262730142b283445cb9ca5615c209868\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-github-prometheus-procfs/golang-github-prometheus-procfs-dev_0.8.0-3_all.deb\nSize: 147920\nMD5sum: 093ae209c776d81eb75826bac4c68bc2\nSHA256: a0d1405ea807aaa70ccafa5852c3964c11d73e1590efc52d6f937877c78bc4c3"
+}

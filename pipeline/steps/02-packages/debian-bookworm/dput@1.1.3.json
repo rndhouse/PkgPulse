@@ -1,0 +1,8 @@
+{
+  "package_id": "dput@1.1.3",
+  "homepage": "https://packages.debian.org/source/sid/dput",
+  "maintainer": "Ben Finney <bignose@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4b179fbbd78eb2eb935e857d4e8df98c80cc7ecdf8976db6da8c2e138ddd08b9",
+  "raw_entry": "Package: dput\nVersion: 1.1.3\nInstalled-Size: 199\nMaintainer: Ben Finney <bignose@debian.org>\nArchitecture: all\nDepends: python3-pkg-resources, python3-debian, python3-gpg, python3-xdg, python3:any\nSuggests: openssh-client, lintian, mini-dinstall, rsync\nDescription: Debian package upload tool\nHomepage: https://packages.debian.org/source/sid/dput\nDescription-md5: f0b4509e6ecacad8ad2e5bd0f3a231d0\nTag: admin::file-distribution, devel::packaging, implemented-in::python,\n interface::commandline, protocol::TODO, role::program, scope::utility,\n suite::debian, use::checking, use::synchronizing,\n works-with::software:package\nSection: devel\nPriority: optional\nFilename: pool/main/d/dput/dput_1.1.3_all.deb\nSize: 42736\nMD5sum: ccfcd9188694736e0c6e1e20571b880d\nSHA256: 4b179fbbd78eb2eb935e857d4e8df98c80cc7ecdf8976db6da8c2e138ddd08b9"
+}

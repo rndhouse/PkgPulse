@@ -1,0 +1,8 @@
+{
+  "package_id": "openjdk-11-jdk@11.0.14.1+1-0ubuntu1",
+  "homepage": "https://openjdk.java.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "OpenJDK Team <openjdk@lists.launchpad.net>",
+  "sha256": "89bdaa4fa512eff18ca6ccfb28a2ce9e109338ab860741ee794ed33583485b79",
+  "raw_entry": "Package: openjdk-11-jdk\nArchitecture: amd64\nVersion: 11.0.14.1+1-0ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: java\nSource: openjdk-lts\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: OpenJDK Team <openjdk@lists.launchpad.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1561\nProvides: java-compiler, java-sdk, java10-sdk, java11-sdk, java2-sdk, java5-sdk, java6-sdk, java7-sdk, java8-sdk, java9-sdk\nDepends: openjdk-11-jre (= 11.0.14.1+1-0ubuntu1), openjdk-11-jdk-headless (= 11.0.14.1+1-0ubuntu1), libc6 (>= 2.34)\nRecommends: libxt-dev\nSuggests: openjdk-11-demo, openjdk-11-source, visualvm\nConflicts: openjdk-11-jre-headless (<< 11~19-2)\nReplaces: openjdk-11-jre-headless (<< 11~19-2)\nFilename: pool/main/o/openjdk-lts/openjdk-11-jdk_11.0.14.1+1-0ubuntu1_amd64.deb\nSize: 1536638\nMD5sum: cda55f1b96e5c40c790b9b4399a6fb7e\nSHA1: 10f68a490d2cedd4536069d22fc969ba7ae2bfbb\nSHA256: 89bdaa4fa512eff18ca6ccfb28a2ce9e109338ab860741ee794ed33583485b79\nSHA512: 71fd2701b8b52e8acb8335867fb1b5ae75fcb0f7548fc251ff06b6a50a3453089f0034717602deb8d843828ace6e85b46acb5c1188ddeb11035e430d03776495\nHomepage: https://openjdk.java.net/\nDescription: OpenJDK Development Kit (JDK)\nDescription-md5: b9e7f4837238c34971e4a8b72ab7d045"
+}

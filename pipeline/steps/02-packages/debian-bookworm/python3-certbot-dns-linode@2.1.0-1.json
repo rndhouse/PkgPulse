@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-certbot-dns-linode@2.1.0-1",
+  "homepage": "https://certbot.eff.org/",
+  "maintainer": "Debian Let's Encrypt Team <team+letsencrypt@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1c80295c226709b5e3a3354174ad8fceceb4c4b35ea99b00cd87fb3a03374380",
+  "raw_entry": "Package: python3-certbot-dns-linode\nSource: python-certbot-dns-linode\nVersion: 2.1.0-1\nInstalled-Size: 32\nMaintainer: Debian Let's Encrypt Team <team+letsencrypt@tracker.debian.org>\nArchitecture: all\nDepends: certbot, python3-certbot-abi-2 (>= 2.1), python3-acme, python3-certbot, python3-lexicon (>= 2.2.3~), python3-pkg-resources, python3:any\nEnhances: certbot\nDescription: Linode DNS plugin for Certbot\nHomepage: https://certbot.eff.org/\nDescription-md5: 564508141abf9bd642003c5b2546943b\nSection: python\nPriority: optional\nFilename: pool/main/p/python-certbot-dns-linode/python3-certbot-dns-linode_2.1.0-1_all.deb\nSize: 6520\nMD5sum: 819a44cadcaab1f47c1c2717f020a002\nSHA256: 1c80295c226709b5e3a3354174ad8fceceb4c4b35ea99b00cd87fb3a03374380"
+}

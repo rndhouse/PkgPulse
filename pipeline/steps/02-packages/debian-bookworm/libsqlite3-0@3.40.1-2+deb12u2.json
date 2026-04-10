@@ -1,0 +1,8 @@
+{
+  "package_id": "libsqlite3-0@3.40.1-2+deb12u2",
+  "homepage": "https://www.sqlite.org/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a8d78b40e9b4e422224aeebfe0e4dfc243f6acf3532490b0c05480d4283d41e2",
+  "raw_entry": "Package: libsqlite3-0\nSource: sqlite3\nVersion: 3.40.1-2+deb12u2\nInstalled-Size: 1682\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34)\nBreaks: crowdsec (<< 1.4), python-migrate (<< 0.11.0-4~), python3-migrate (<< 0.11.0-4~)\nDescription: SQLite 3 shared library\nMulti-Arch: same\nHomepage: https://www.sqlite.org/\nDescription-md5: 701b171ca60f3c96227ee4783a35419c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/sqlite3/libsqlite3-0_3.40.1-2+deb12u2_amd64.deb\nSize: 838808\nMD5sum: a7fe687619b6b122ce6272823126169f\nSHA256: a8d78b40e9b4e422224aeebfe0e4dfc243f6acf3532490b0c05480d4283d41e2"
+}

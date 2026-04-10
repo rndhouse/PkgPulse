@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-winreg-dev@0.6.0-1+b1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "d6c6232c4d9dacf3f9f74857c9bdf8132a0474884fa59ea3223f8d2dcce959e9",
+  "raw_entry": "Package: librust-winreg-dev\nSource: rust-winreg (0.6.0-1)\nVersion: 0.6.0-1+b1\nInstalled-Size: 124\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-winreg+default-dev (= 0.6.0-1+b1), librust-winreg-0+default-dev (= 0.6.0-1+b1), librust-winreg-0-dev (= 0.6.0-1+b1), librust-winreg-0.6+default-dev (= 0.6.0-1+b1), librust-winreg-0.6-dev (= 0.6.0-1+b1), librust-winreg-0.6.0+default-dev (= 0.6.0-1+b1), librust-winreg-0.6.0-dev (= 0.6.0-1+b1)\nDepends: librust-winapi-0.3+default-dev, librust-winapi-0.3+handleapi-dev, librust-winapi-0.3+minwindef-dev, librust-winapi-0.3+winerror-dev, librust-winapi-0.3+winnt-dev, librust-winapi-0.3+winreg-dev\nSuggests: librust-winreg+serde-dev (= 0.6.0-1+b1), librust-winreg+serialization-serde-dev (= 0.6.0-1+b1), librust-winreg+transactions-dev (= 0.6.0-1+b1)\nDescription: Rust bindings to MS Windows Registry API - Rust source code\nMulti-Arch: same\nDescription-md5: 3dcfe7a6e7a76d8fd825a42e93aa8847\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-winreg/librust-winreg-dev_0.6.0-1+b1_amd64.deb\nSize: 18648\nMD5sum: 02fc24247f628f0f8c485b7e8f3e548e\nSHA256: d6c6232c4d9dacf3f9f74857c9bdf8132a0474884fa59ea3223f8d2dcce959e9"
+}

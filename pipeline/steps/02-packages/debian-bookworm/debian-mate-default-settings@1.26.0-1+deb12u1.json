@@ -1,0 +1,8 @@
+{
+  "package_id": "debian-mate-default-settings@1.26.0-1+deb12u1",
+  "homepage": "http://www.mate-desktop.org/",
+  "maintainer": "Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c59241ece4a5bf459968af783e5c1f92c64398e0efabfd381b8a2199c2f3e3c1",
+  "raw_entry": "Package: debian-mate-default-settings\nSource: mate-session-manager\nVersion: 1.26.0-1+deb12u1\nInstalled-Size: 48\nMaintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>\nArchitecture: all\nDepends: desktop-file-utils\nSuggests: mate-desktop-environment-core (>= 1.10.0)\nConflicts: mint-mate-default-settings, ubuntu-mate-default-settings\nBreaks: mate-session-manager (<< 1.10.2-4~)\nDescription: Default settings for MATE on Debian\nHomepage: http://www.mate-desktop.org/\nDescription-md5: 152eb0142abbab57029c38b58f82291b\nSection: x11\nPriority: optional\nFilename: pool/main/m/mate-session-manager/debian-mate-default-settings_1.26.0-1+deb12u1_all.deb\nSize: 11092\nMD5sum: e8cef25f4d487dd8fc2580e76d766afb\nSHA256: c59241ece4a5bf459968af783e5c1f92c64398e0efabfd381b8a2199c2f3e3c1"
+}

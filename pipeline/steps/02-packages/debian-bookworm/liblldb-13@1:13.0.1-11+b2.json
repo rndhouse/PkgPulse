@@ -1,0 +1,8 @@
+{
+  "package_id": "liblldb-13@1:13.0.1-11+b2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "992643ede6967ada7ee82b759f3c187f67aaa0045122f2c6f61157e16a448b28",
+  "raw_entry": "Package: liblldb-13\nSource: llvm-toolchain-13 (1:13.0.1-11)\nVersion: 1:13.0.1-11+b2\nInstalled-Size: 17432\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libclang-cpp13 (>= 1:13.0.1), libedit2 (>= 3.1-20140620-0), libgcc-s1 (>= 3.0), libllvm13 (= 1:13.0.1-11+b2), libncurses6 (>= 6), libpython3.11 (>= 3.11.0), libstdc++6 (>= 12), libtinfo6 (>= 6), libxml2 (>= 2.7.4)\nDescription: Next generation, high-performance debugger, library\nHomepage: https://www.llvm.org/\nDescription-md5: 88542bb8337de28344a74df10ce94f4e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-13/liblldb-13_13.0.1-11+b2_amd64.deb\nSize: 3893744\nMD5sum: afa5b4bb7b74d5a24094dbcf851561c3\nSHA256: 992643ede6967ada7ee82b759f3c187f67aaa0045122f2c6f61157e16a448b28"
+}

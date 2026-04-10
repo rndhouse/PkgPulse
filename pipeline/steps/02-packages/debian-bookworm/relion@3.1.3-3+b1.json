@@ -1,0 +1,8 @@
+{
+  "package_id": "relion@3.1.3-3+b1",
+  "homepage": "https://www2.mrc-lmb.cam.ac.uk/relion/index.php/Main_Page",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c9f33d823557f25a126b008dba6c8a630102dd28ca4dc8b570230b5f4c47db9b",
+  "raw_entry": "Package: relion\nSource: relion (3.1.3-3)\nVersion: 3.1.3-3+b1\nInstalled-Size: 96489\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: relion-bin, relion-bin+gui, relion-bin+mpi, relion-bin+mpi+gui\nDepends: openmpi-gcc | openmpi-bin, libc6 (>= 2.34), libfftw3-double3 (>= 3.3.10), libfftw3-single3 (>= 3.3.10), libgcc-s1 (>= 3.0), libgomp1 (>= 4.9), libopenmpi3 (>= 4.1.4), libstdc++6 (>= 11), libtiff6 (>= 4.0.3)\nConflicts: relion-cuda\nBreaks: relion-bin, relion-bin+gui, relion-bin+mpi, relion-bin+mpi+gui\nDescription: toolkit for 3D reconstructions in cryo-electron microscopy\nHomepage: https://www2.mrc-lmb.cam.ac.uk/relion/index.php/Main_Page\nDescription-md5: a54d8123a50edf0f9102f8a3c05de97f\nSection: science\nPriority: optional\nFilename: pool/main/r/relion/relion_3.1.3-3+b1_amd64.deb\nSize: 15050900\nMD5sum: eed61a7c06a7d9eca2921ff6aa2d9aec\nSHA256: c9f33d823557f25a126b008dba6c8a630102dd28ca4dc8b570230b5f4c47db9b"
+}

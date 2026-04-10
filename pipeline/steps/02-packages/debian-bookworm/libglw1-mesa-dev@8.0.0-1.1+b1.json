@@ -1,0 +1,8 @@
+{
+  "package_id": "libglw1-mesa-dev@8.0.0-1.1+b1",
+  "homepage": "http://mesa3d.sourceforge.net/",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b0381c034736e888fb10b01571031bf7a76a06e7d43b684a357ce9aca683b1aa",
+  "raw_entry": "Package: libglw1-mesa-dev\nSource: glw (8.0.0-1.1)\nVersion: 8.0.0-1.1+b1\nInstalled-Size: 60\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nReplaces: libglw-dev\nProvides: libglw-dev, mesag-widgets-dev, mesag3-widgets\nDepends: libglw1-mesa (= 8.0.0-1.1+b1), libx11-dev, libxt-dev, libmotif-dev | lesstif2-dev, mesa-common-dev\nConflicts: libgl1-mesa-swx11-dev (<< 6.5.2-4), libglw-dev\nDescription: GL widget library for Athena and Motif -- development files\nHomepage: http://mesa3d.sourceforge.net/\nDescription-md5: 7d2dcdc89de2f65a6c874ccba63fdbd2\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/glw/libglw1-mesa-dev_8.0.0-1.1+b1_amd64.deb\nSize: 10984\nMD5sum: 4c29440b71b5449c228251ac2bdd9fea\nSHA256: b0381c034736e888fb10b01571031bf7a76a06e7d43b684a357ce9aca683b1aa"
+}

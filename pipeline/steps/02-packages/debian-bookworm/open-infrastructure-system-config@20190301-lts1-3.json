@@ -1,0 +1,8 @@
+{
+  "package_id": "open-infrastructure-system-config@20190301-lts1-3",
+  "homepage": "https://open-infrastructure.net/software/system-tools",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "22452e3eb94df97e25d54c3f32a2d709e38f5ff975f814838f90e1340921cd82",
+  "raw_entry": "Package: open-infrastructure-system-config\nSource: open-infrastructure-system-tools\nVersion: 20190301-lts1-3\nInstalled-Size: 153\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: all\nReplaces: live-config, live-config-doc, live-config-systemd, live-config-sysvinit\nProvides: system-config\nDepends: systemd\nRecommends: dbus, iproute2 | iproute, keyboard-configuration, locales | locales-all, sudo, user-setup\nSuggests: pciutils, wget\nConflicts: live-config, live-config-doc, live-config-systemd, live-config-sysvinit\nDescription: Configure Debian-based system images\nHomepage: https://open-infrastructure.net/software/system-tools\nDescription-md5: b0e6fc1d1ad5a20734c39375f7fd00fa\nSection: admin\nPriority: optional\nFilename: pool/main/o/open-infrastructure-system-tools/open-infrastructure-system-config_20190301-lts1-3_all.deb\nSize: 44580\nMD5sum: 08a6dd0f153d489dcbdc380443cf3772\nSHA256: 22452e3eb94df97e25d54c3f32a2d709e38f5ff975f814838f90e1340921cd82"
+}

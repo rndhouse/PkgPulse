@@ -1,0 +1,8 @@
+{
+  "package_id": "libvirt-daemon-driver-lxc@9.0.0-4+deb12u2",
+  "homepage": "https://libvirt.org/",
+  "maintainer": "Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2e9c141792e5ec6e167998c627ec554634923ed512c3393029225754931af108",
+  "raw_entry": "Package: libvirt-daemon-driver-lxc\nSource: libvirt\nVersion: 9.0.0-4+deb12u2\nInstalled-Size: 495\nMaintainer: Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libvirt-daemon (<< 6.9.0-2~)\nDepends: libvirt-daemon (= 9.0.0-4+deb12u2), libvirt0 (= 9.0.0-4+deb12u2), libblkid1 (>= 2.17.2), libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), libfuse3-3 (>= 3.2.3), libgcc-s1 (>= 3.3.1), libglib2.0-0 (>= 2.43.2), libtirpc3 (>= 1.0.2)\nBreaks: libvirt-daemon (<< 6.9.0-2~)\nDescription: Virtualization daemon LXC connection driver\nHomepage: https://libvirt.org/\nDescription-md5: 2cc07557cd5de83a9972e42c6de8aaa2\nSection: admin\nPriority: optional\nFilename: pool/main/libv/libvirt/libvirt-daemon-driver-lxc_9.0.0-4+deb12u2_amd64.deb\nSize: 202180\nMD5sum: ea6387bd7e2bd9c3a4d61b22141cfbff\nSHA256: 2e9c141792e5ec6e167998c627ec554634923ed512c3393029225754931af108"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "liblttng-ust-dev@2.13.5-1",
+  "homepage": "https://lttng.org/",
+  "maintainer": "Jon Bernard <jbernard@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e60469ea25b80dc273fce31b1cc30424a7c1df26abd3853aa22ecc695754df19",
+  "raw_entry": "Package: liblttng-ust-dev\nSource: ust\nVersion: 2.13.5-1\nInstalled-Size: 503\nMaintainer: Jon Bernard <jbernard@debian.org>\nArchitecture: amd64\nDepends: liblttng-ust1 (= 2.13.5-1), liblttng-ust-ctl5 (= 2.13.5-1), liblttng-ust-python-agent1 (= 2.13.5-1), liburcu-dev (>= 0.12~), uuid-dev\nRecommends: python3\nDescription: LTTng 2.0 Userspace Tracer (development files)\nMulti-Arch: same\nHomepage: https://lttng.org/\nDescription-md5: 8c082ca31fd5ccc4637789709bb35acd\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/u/ust/liblttng-ust-dev_2.13.5-1_amd64.deb\nSize: 127028\nMD5sum: fc7f46791bc4f5ca8a8c4ba1051f9cbe\nSHA256: e60469ea25b80dc273fce31b1cc30424a7c1df26abd3853aa22ecc695754df19"
+}

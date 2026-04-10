@@ -1,0 +1,8 @@
+{
+  "package_id": "libsrt1.5-gnutls@1.5.1-1+deb12u1",
+  "homepage": "https://github.com/Haivision/srt",
+  "maintainer": "Florian Ernst <florian@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7a785222cd985b93b675252c0a3510cfcd920f0d531ab674fd4b4878d6646581",
+  "raw_entry": "Package: libsrt1.5-gnutls\nSource: srt\nVersion: 1.5.1-1+deb12u1\nInstalled-Size: 911\nMaintainer: Florian Ernst <florian@debian.org>\nArchitecture: amd64\nReplaces: libsrt1-gnutls\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgnutls30 (>= 3.7.0), libnettle8, libstdc++6 (>= 11)\nBreaks: libsrt1-gnutls\nDescription: Secure Reliable Transport UDP streaming library (GnuTLS flavour)\nMulti-Arch: same\nHomepage: https://github.com/Haivision/srt\nDescription-md5: 12380b991a07d349f4d0b0272dc434a8\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/srt/libsrt1.5-gnutls_1.5.1-1+deb12u1_amd64.deb\nSize: 313060\nMD5sum: 7dc02b1c621564134f0f49b0c609fb4e\nSHA256: 7a785222cd985b93b675252c0a3510cfcd920f0d531ab674fd4b4878d6646581"
+}

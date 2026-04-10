@@ -1,0 +1,8 @@
+{
+  "package_id": "nfs-ganesha-ceph@4.3-2",
+  "homepage": "https://github.com/nfs-ganesha/nfs-ganesha",
+  "maintainer": "Philippe Deniel <philippe.deniel@cea.fr>",
+  "original_maintainer": null,
+  "sha256": "8c1840e4827944ae53822c1feb796852955608b4b514b9baeea227e15b8f6b7e",
+  "raw_entry": "Package: nfs-ganesha-ceph\nSource: nfs-ganesha\nVersion: 4.3-2\nInstalled-Size: 205\nMaintainer: Philippe Deniel <philippe.deniel@cea.fr>\nArchitecture: amd64\nReplaces: nfs-ganesha (<< 4.0-1)\nDepends: libacl1 (>= 2.2.23), libc6 (>= 2.34), libcephfs2 (>= 16.2.6+ds), librados2 (>= 16.2.11+ds), liburcu8 (>= 0.13.0), nfs-ganesha (= 4.3-2)\nBreaks: nfs-ganesha (<< 4.0-1)\nDescription: nfs-ganesha fsal ceph libraries\nHomepage: https://github.com/nfs-ganesha/nfs-ganesha\nDescription-md5: 92ed98cbbdf8d53a4cca488df28fc285\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/n/nfs-ganesha/nfs-ganesha-ceph_4.3-2_amd64.deb\nSize: 57980\nMD5sum: 065f073f29a0b8fa351cb05f51d87e12\nSHA256: 8c1840e4827944ae53822c1feb796852955608b4b514b9baeea227e15b8f6b7e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libriemann-client0@1.10.4-2+deb12u1",
+  "homepage": "https://git.madhouse-project.org/algernon/riemann-c-client",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bd35ea72d9ad9f75e6089acbb34a7e9debc384d412eda76da947927b501132d5",
+  "raw_entry": "Package: libriemann-client0\nSource: riemann-c-client\nVersion: 1.10.4-2+deb12u1\nInstalled-Size: 72\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libgnutls30 (>= 3.7.5), libprotobuf-c1 (>= 1.0.1)\nDescription: C language client library for the Riemann event stream processor\nMulti-Arch: same\nHomepage: https://git.madhouse-project.org/algernon/riemann-c-client\nDescription-md5: f862699266634bf228710b82bfc96b09\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/r/riemann-c-client/libriemann-client0_1.10.4-2+deb12u1_amd64.deb\nSize: 20820\nMD5sum: 1aef92d7b819b8af78e24a91d9455ac2\nSHA256: bd35ea72d9ad9f75e6089acbb34a7e9debc384d412eda76da947927b501132d5"
+}

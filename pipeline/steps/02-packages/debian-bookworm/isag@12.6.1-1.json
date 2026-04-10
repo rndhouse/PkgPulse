@@ -1,0 +1,8 @@
+{
+  "package_id": "isag@12.6.1-1",
+  "homepage": "http://sebastien.godard.pagesperso-orange.fr/",
+  "maintainer": "Robert Luberda <robert@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ea1c026ce5d911825892bf27e35fd78c6fa85ccca3ba931f6257cdbf03d35e72",
+  "raw_entry": "Package: isag\nSource: sysstat\nVersion: 12.6.1-1\nInstalled-Size: 106\nMaintainer: Robert Luberda <robert@debian.org>\nArchitecture: all\nDepends: gnuplot-x11, sysstat (>= 12.6.1-1), tk | wish\nSuggests: rcs\nDescription: Interactive System Activity Grapher for sysstat\nHomepage: http://sebastien.godard.pagesperso-orange.fr/\nDescription-md5: 10d9efc76195047a9a61b2432a52444d\nTag: admin::accounting, admin::logging, implemented-in::tcl,\n interface::graphical, interface::x11, role::program, uitoolkit::tk,\n use::monitor, works-with::image, works-with::image:vector,\n x11::application\nSection: admin\nPriority: optional\nFilename: pool/main/s/sysstat/isag_12.6.1-1_all.deb\nSize: 59384\nMD5sum: dd097034b81fa1ed830ac6c4eb19002b\nSHA256: ea1c026ce5d911825892bf27e35fd78c6fa85ccca3ba931f6257cdbf03d35e72"
+}

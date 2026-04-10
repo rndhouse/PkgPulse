@@ -1,0 +1,8 @@
+{
+  "package_id": "recollgui@1.34.3-1",
+  "homepage": "https://www.lesbonscomptes.com/recoll",
+  "maintainer": "Kartik Mistry <kartik@debian.org>",
+  "original_maintainer": null,
+  "sha256": "cbbb8cdd53c36abbd848d15e4941c618ed1293227a703b11a81a15f84022766a",
+  "raw_entry": "Package: recollgui\nSource: recoll\nVersion: 1.34.3-1\nInstalled-Size: 4417\nMaintainer: Kartik Mistry <kartik@debian.org>\nArchitecture: amd64\nReplaces: recollcmd (<< 1.28.5-1)\nDepends: recollcmd (= 1.34.3-1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5printsupport5 (>= 5.0.2), libqt5webkit5 (>= 5.212.0~alpha3), libqt5widgets5 (>= 5.14.1), libstdc++6 (>= 11)\nBreaks: recollcmd (<< 1.28.5-1)\nDescription: GUI program and elements for recoll\nHomepage: https://www.lesbonscomptes.com/recoll\nDescription-md5: ab58186618d6df83918beb63bf0e9546\nTag: uitoolkit::qt\nSection: x11\nPriority: optional\nFilename: pool/main/r/recoll/recollgui_1.34.3-1_amd64.deb\nSize: 1023304\nMD5sum: c2c6c016c6967a544d0a6ad0ec06dda7\nSHA256: cbbb8cdd53c36abbd848d15e4941c618ed1293227a703b11a81a15f84022766a"
+}

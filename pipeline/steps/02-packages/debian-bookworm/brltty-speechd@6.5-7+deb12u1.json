@@ -1,0 +1,8 @@
+{
+  "package_id": "brltty-speechd@6.5-7+deb12u1",
+  "homepage": "https://brltty.com",
+  "maintainer": "Debian Accessibility Team <pkg-a11y-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "72f68b8dfdb3874717479343f8ac196a1b208e9e007c82a278e1cfdfde5451c4",
+  "raw_entry": "Package: brltty-speechd\nSource: brltty\nVersion: 6.5-7+deb12u1\nInstalled-Size: 93\nMaintainer: Debian Accessibility Team <pkg-a11y-devel@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libspeechd2 (>= 0.7.1), brltty (= 6.5-7+deb12u1)\nRecommends: speech-dispatcher\nDescription: Access software for a blind person - Speech Dispatcher driver\nHomepage: https://brltty.com\nDescription-md5: b90b3fdef13512fbc1fa9b477812709a\nTag: accessibility::speech, role::shared-lib, use::driver\nSection: admin\nPriority: optional\nFilename: pool/main/b/brltty/brltty-speechd_6.5-7+deb12u1_amd64.deb\nSize: 73604\nMD5sum: d9cbe4b146edbddf28e2fc08128efbe8\nSHA256: 72f68b8dfdb3874717479343f8ac196a1b208e9e007c82a278e1cfdfde5451c4"
+}

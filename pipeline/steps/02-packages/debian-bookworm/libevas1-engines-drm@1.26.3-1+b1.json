@@ -1,0 +1,8 @@
+{
+  "package_id": "libevas1-engines-drm@1.26.3-1+b1",
+  "homepage": "https://www.enlightenment.org",
+  "maintainer": "Debian Pkg-e Team <pkg-e-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b4fb60183621cfb8e16ab56fd7c229d12120d6dd5bfac306ee058a5b577c7f07",
+  "raw_entry": "Package: libevas1-engines-drm\nSource: efl (1.26.3-1)\nVersion: 1.26.3-1+b1\nInstalled-Size: 158\nMaintainer: Debian Pkg-e Team <pkg-e-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libevas-engines, libevas-engines-extras\nProvides: libevas1-engine\nDepends: libc6 (>= 2.34), libecore-drm2-1 (>= 1.26.3-0~eo), libecore1 (>= 1.26.3-0~eo), libegl1, libeina1a (>= 1.26.3-0~eo), libevas1 (>= 1.26.3-0~eo), libgbm1 (>= 8.1~0), libgles2, libwayland-client0 (>= 1.0.2)\nBreaks: libeina1a (<< 1.26.3)\nDescription: Evas module providing the DRM engine\nMulti-Arch: same\nHomepage: https://www.enlightenment.org\nDescription-md5: fc9dec5fd57aef92b05dcc8ef97f61ff\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/efl/libevas1-engines-drm_1.26.3-1+b1_amd64.deb\nSize: 53884\nMD5sum: e65e709182d6ae98d6dac0ed94facc2d\nSHA256: b4fb60183621cfb8e16ab56fd7c229d12120d6dd5bfac306ee058a5b577c7f07"
+}

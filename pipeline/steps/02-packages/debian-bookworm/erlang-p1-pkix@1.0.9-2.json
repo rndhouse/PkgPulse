@@ -1,0 +1,8 @@
+{
+  "package_id": "erlang-p1-pkix@1.0.9-2",
+  "homepage": "https://github.com/processone/pkix",
+  "maintainer": "Ejabberd Packaging Team <ejabberd@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d0873783bda10b9daa62e768d2521a23c9a56b8872db75f42e1d354757fe1540",
+  "raw_entry": "Package: erlang-p1-pkix\nVersion: 1.0.9-2\nInstalled-Size: 302\nMaintainer: Ejabberd Packaging Team <ejabberd@packages.debian.org>\nArchitecture: amd64\nDepends: erlang-base (>= 1:25.2.2+dfsg), erlang-abi (= 17.0), erlang-crypto (>= 1:25.2.2+dfsg), erlang-public-key (>= 1:25.2.2+dfsg), ca-certificates\nDescription: PKIX certificates management library for Erlang\nMulti-Arch: allowed\nHomepage: https://github.com/processone/pkix\nDescription-md5: 17490bcd12287b68f22b6961bdae9b3c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/erlang-p1-pkix/erlang-p1-pkix_1.0.9-2_amd64.deb\nSize: 179148\nMD5sum: 834b04a165b22543721c35a996c42428\nSHA256: d0873783bda10b9daa62e768d2521a23c9a56b8872db75f42e1d354757fe1540"
+}

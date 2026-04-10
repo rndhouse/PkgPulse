@@ -1,0 +1,8 @@
+{
+  "package_id": "smbios-utils@2.4.3-1",
+  "homepage": "https://github.com/dell/libsmbios/",
+  "maintainer": "Debian UEFI Maintainers <debian-efi@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "328d900ef91ed24d6b46cd025828e6a69dca8cabc4797aa43e4302a3b28a7b61",
+  "raw_entry": "Package: smbios-utils\nSource: libsmbios\nVersion: 2.4.3-1\nInstalled-Size: 647\nMaintainer: Debian UEFI Maintainers <debian-efi@lists.debian.org>\nArchitecture: amd64\nReplaces: libsmbios-bin\nProvides: libsmbios-bin\nDepends: libc6 (>= 2.14), libsmbios-c2, python3:any, python3-libsmbios, python3\nSuggests: libsmbios-doc\nConflicts: libsmbios-bin\nDescription: Provide access to (SM)BIOS information -- utility binaries\nHomepage: https://github.com/dell/libsmbios/\nDescription-md5: b8558e772b73b68e742f4a79009baf08\nSection: admin\nPriority: optional\nFilename: pool/main/libs/libsmbios/smbios-utils_2.4.3-1_amd64.deb\nSize: 138800\nMD5sum: d8195567929f899a2939e6ba03671439\nSHA256: 328d900ef91ed24d6b46cd025828e6a69dca8cabc4797aa43e4302a3b28a7b61"
+}

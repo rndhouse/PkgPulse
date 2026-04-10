@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-common-dpaax23@22.11.11-0+deb12u1",
+  "homepage": "https://www.dpdk.org",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "17db5ea4818b8705c6414753632eae21a0ebb5e96ecf8c5cb3458dd916219f51",
+  "raw_entry": "Package: librte-common-dpaax23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 63\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.33), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-common-dpaax runtime library)\nMulti-Arch: same\nHomepage: https://www.dpdk.org\nDescription-md5: 0d101302b964490b9633b281af19d30a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-common-dpaax23_22.11.11-0+deb12u1_amd64.deb\nSize: 20836\nMD5sum: 6da6e03d98d58da4f6562f0121801229\nSHA256: 17db5ea4818b8705c6414753632eae21a0ebb5e96ecf8c5cb3458dd916219f51"
+}

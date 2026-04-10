@@ -1,0 +1,8 @@
+{
+  "package_id": "evolution-plugin-spamassassin@3.46.4-2+deb12u1",
+  "homepage": "https://wiki.gnome.org/Apps/Evolution",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "83c96b488b7e71f91acd4cb556bfcafc7a2eb30357e4853311f164f9f3e6fdb1",
+  "raw_entry": "Package: evolution-plugin-spamassassin\nSource: evolution\nVersion: 3.46.4-2+deb12u1\nInstalled-Size: 57\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: evolution-common (<< 3.25.91), libevolution (<< 3.25.91)\nDepends: libc6 (>= 2.4), libcamel-1.2-64 (>= 3.46.4), libedataserver-1.2-27 (>= 3.46.4), libevolution (>= 3.46.4), libevolution (<< 3.47), libglib2.0-0 (>= 2.66), libgtk-3-0 (>= 3.10.0), evolution (= 3.46.4-2+deb12u1), spamassassin\nBreaks: evolution-common (<< 3.25.91), libevolution (<< 3.25.91)\nDescription: standard plugins for Evolution (spamassassin)\nHomepage: https://wiki.gnome.org/Apps/Evolution\nDescription-md5: 2f0f85442a14a2c0f09e25029136c49d\nTag: uitoolkit::gtk\nSection: gnome\nPriority: optional\nFilename: pool/main/e/evolution/evolution-plugin-spamassassin_3.46.4-2+deb12u1_amd64.deb\nSize: 16616\nMD5sum: edf114d4cf51d88f5f57ecfd122f0a5d\nSHA256: 83c96b488b7e71f91acd4cb556bfcafc7a2eb30357e4853311f164f9f3e6fdb1"
+}

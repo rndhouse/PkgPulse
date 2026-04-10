@@ -1,0 +1,8 @@
+{
+  "package_id": "lib32asan8-ppc64-cross@12.2.0-13cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b944132148d655d52addfde81f836b27cd3365e2dfd174702d0182c1c3d372c8",
+  "raw_entry": "Package: lib32asan8-ppc64-cross\nSource: gcc-12-cross-ports (12)\nVersion: 12.2.0-13cross1\nInstalled-Size: 7666\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nDepends: gcc-12-cross-base-ports (= 12.2.0-13cross1), lib32gcc-s1-ppc64-cross (>= 4.2), libc6-powerpc-ppc64-cross (>= 2.36)\nConflicts: libc6-i386 (<< 2.9-22)\nDescription: AddressSanitizer -- a fast memory error detector (32bit)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-13)\nDescription-md5: 21a3c42c398c2fff43ee9449787256e4\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-ports/lib32asan8-ppc64-cross_12.2.0-13cross1_all.deb\nSize: 1958548\nMD5sum: bc2600e2ffa835e5817339b318356bef\nSHA256: b944132148d655d52addfde81f836b27cd3365e2dfd174702d0182c1c3d372c8"
+}

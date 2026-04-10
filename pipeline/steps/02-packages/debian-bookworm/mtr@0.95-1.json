@@ -1,0 +1,8 @@
+{
+  "package_id": "mtr@0.95-1",
+  "homepage": "https://www.bitwizard.nl/mtr/",
+  "maintainer": "Robert Woodcock <rcw@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e423fca9ae41d026699528469b1ef6b2f8c4f5c860758cf41dac8e069c1f9646",
+  "raw_entry": "Package: mtr\nVersion: 0.95-1\nInstalled-Size: 214\nMaintainer: Robert Woodcock <rcw@debian.org>\nArchitecture: amd64\nReplaces: mtr-tiny\nDepends: libc6 (>= 2.33), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.12.0), libgtk2.0-0 (>= 2.8.0), libjansson4 (>= 2.0.1), libncurses6 (>= 6), libtinfo6 (>= 6)\nBreaks: mtr-tiny, suidmanager (<< 0.50)\nDescription: Full screen ncurses and X11 traceroute tool\nHomepage: https://www.bitwizard.nl/mtr/\nDescription-md5: 54a77efbbccea4575d5a174a6e182d79\nTag: interface::graphical, interface::text-mode, interface::x11,\n network::scanner, protocol::ip, role::program, scope::utility,\n uitoolkit::gtk, uitoolkit::ncurses, use::checking, use::routing,\n x11::application\nSection: net\nPriority: optional\nFilename: pool/main/m/mtr/mtr_0.95-1_amd64.deb\nSize: 88188\nMD5sum: d16e5e1d7ee926d418a977f45d1045fb\nSHA256: e423fca9ae41d026699528469b1ef6b2f8c4f5c860758cf41dac8e069c1f9646"
+}

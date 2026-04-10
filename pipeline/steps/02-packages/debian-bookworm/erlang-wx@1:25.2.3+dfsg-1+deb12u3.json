@@ -1,0 +1,8 @@
+{
+  "package_id": "erlang-wx@1:25.2.3+dfsg-1+deb12u3",
+  "homepage": "http://www.erlang.org/",
+  "maintainer": "Debian Erlang Packagers <pkg-erlang-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ce5fd5c3183fad9189b7f7e77b817cf7e04b5953ed0c4400f9cbffe2093dee77",
+  "raw_entry": "Package: erlang-wx\nSource: erlang\nVersion: 1:25.2.3+dfsg-1+deb12u3\nInstalled-Size: 10279\nMaintainer: Debian Erlang Packagers <pkg-erlang-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: erlang (<< 1:25.2.3+dfsg-1+deb12u3), erlang-base (<< 1:25.2.3+dfsg-1+deb12u3), erlang-base-hipe, erlang-dev (<< 1:25.2.3+dfsg-1+deb12u3), erlang-doc (>> 1:25.2.3+dfsg-999), erlang-doc (<< 1:25.2.3+dfsg), erlang-examples (<< 1:25.2.3+dfsg-1+deb12u3), erlang-manpages (<= 1:11.b.1-2), erlang-mode (<< 1:12.b.1-dfsg-2), erlang-nox (<< 1:25.2.3+dfsg-1+deb12u3), erlang-src (<< 1:25.2.3+dfsg-1+deb12u3), erlang-x11 (<< 1:25.2.3+dfsg-1+deb12u3)\nDepends: erlang-base (= 1:25.2.3+dfsg-1+deb12u3), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglu1-mesa | libglu1, libstdc++6 (>= 11), libwxbase3.2-1 (>= 3.2.2+dfsg), libwxgtk-gl3.2-1 (>= 3.2.2+dfsg), libwxgtk-webview3.2-1 (>= 3.2.2+dfsg), libwxgtk3.2-1 (>= 3.2.1+dfsg-2)\nSuggests: erlang, erlang-manpages, erlang-doc\nDescription: Erlang/OTP bindings to wxWidgets\nMulti-Arch: allowed\nHomepage: http://www.erlang.org/\nDescription-md5: 33737e962cd597aa89c0246f6ed16263\nTag: uitoolkit::wxwidgets\nSection: interpreters\nPriority: optional\nFilename: pool/main/e/erlang/erlang-wx_25.2.3+dfsg-1+deb12u3_amd64.deb\nSize: 4202608\nMD5sum: 10a1209c9a89cda4b27e99e85c78bdbb\nSHA256: ce5fd5c3183fad9189b7f7e77b817cf7e04b5953ed0c4400f9cbffe2093dee77"
+}

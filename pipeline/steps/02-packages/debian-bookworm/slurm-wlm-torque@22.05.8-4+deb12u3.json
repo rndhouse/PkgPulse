@@ -1,0 +1,8 @@
+{
+  "package_id": "slurm-wlm-torque@22.05.8-4+deb12u3",
+  "homepage": "http://slurm.schedmd.com",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2da46fada822445fcb3d88850e85c2c8f87170ceff02806dcc19632962733e4a",
+  "raw_entry": "Package: slurm-wlm-torque\nSource: slurm-wlm\nVersion: 22.05.8-4+deb12u3\nInstalled-Size: 187\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: all\nDepends: libslurm-perl (>= 22.05.8-4+deb12u3), libslurmdb-perl (>= 22.05.8-4+deb12u3), perl:any, libswitch-perl, slurm-client (>= 22.05.8-4+deb12u3)\nConflicts: gridengine-client, torque-client, torque-client-x11\nDescription: Torque compatibility wrappers for Slurm\nHomepage: http://slurm.schedmd.com\nDescription-md5: a2c9009e8d15f1e6e248602bb43281a2\nSection: admin\nPriority: optional\nFilename: pool/main/s/slurm-wlm/slurm-wlm-torque_22.05.8-4+deb12u3_all.deb\nSize: 55652\nMD5sum: 7e9c1686ec67404014a37a50534dedda\nSHA256: 2da46fada822445fcb3d88850e85c2c8f87170ceff02806dcc19632962733e4a"
+}

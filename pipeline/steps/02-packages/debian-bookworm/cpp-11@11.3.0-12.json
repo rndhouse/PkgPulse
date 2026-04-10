@@ -1,0 +1,8 @@
+{
+  "package_id": "cpp-11@11.3.0-12",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2fffa4164a7d4103c410fce5b76fae2cb9508e6f0095c99a6f91f686566a22a1",
+  "raw_entry": "Package: cpp-11\nSource: gcc-11\nVersion: 11.3.0-12\nInstalled-Size: 26027\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-11-base (= 11.3.0-12), libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg1), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: gcc-11-locales (>= 11)\nBreaks: hardening-wrapper (<< 2.8+nmu3), libmagics++-dev (<< 2.28.0-4)\nDescription: GNU C preprocessor\nHomepage: http://gcc.gnu.org/\nDescription-md5: 93a75b5e1f4b43c36eba0239b6fab6a3\nSection: interpreters\nPriority: optional\nFilename: pool/main/g/gcc-11/cpp-11_11.3.0-12_amd64.deb\nSize: 9175632\nMD5sum: 71310cb65a288a86f9b74c7ac43931ac\nSHA256: 2fffa4164a7d4103c410fce5b76fae2cb9508e6f0095c99a6f91f686566a22a1"
+}

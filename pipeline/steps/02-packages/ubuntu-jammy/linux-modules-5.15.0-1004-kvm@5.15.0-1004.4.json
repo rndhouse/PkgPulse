@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-modules-5.15.0-1004-kvm@5.15.0-1004.4",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "1d43f0d0435c3a786b9c56c7d0c71ab9fda73b38d144dbe136261d44afd2fe69",
+  "raw_entry": "Package: linux-modules-5.15.0-1004-kvm\nArchitecture: amd64\nVersion: 5.15.0-1004.4\nPriority: optional\nSection: kernel\nSource: linux-kvm\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 54078\nDepends: linux-image-5.15.0-1004-kvm | linux-image-unsigned-5.15.0-1004-kvm\nFilename: pool/main/l/linux-kvm/linux-modules-5.15.0-1004-kvm_5.15.0-1004.4_amd64.deb\nSize: 14304998\nMD5sum: f0e9e406a3d4273d678263ec16fcbb53\nSHA1: 303edbbfa975ed413834677e14b0088e4287a8f2\nSHA256: 1d43f0d0435c3a786b9c56c7d0c71ab9fda73b38d144dbe136261d44afd2fe69\nSHA512: ca38fc67667cb0229e87d5afbf8d4abb8214f7b28b75035e853e30e3fa4fb8bccba2e33bd220f1fb697582f7a5ba46d5e2a7368dac4fba963d288abc00841951\nDescription: Linux kernel extra modules for version 5.15.0 on 64 bit x86 SMP\nDescription-md5: 630b84912ce38308775abd634d35703b"
+}

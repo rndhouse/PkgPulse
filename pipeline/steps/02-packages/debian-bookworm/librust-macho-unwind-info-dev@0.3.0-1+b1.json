@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-macho-unwind-info-dev@0.3.0-1+b1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "7211bf3b61930c9efccd3ff95f44c7ca74d55774cd84ba6c688d0a3ad629fe46",
+  "raw_entry": "Package: librust-macho-unwind-info-dev\nSource: rust-macho-unwind-info (0.3.0-1)\nVersion: 0.3.0-1+b1\nInstalled-Size: 110\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-macho-unwind-info+default-dev (= 0.3.0-1+b1), librust-macho-unwind-info-0+default-dev (= 0.3.0-1+b1), librust-macho-unwind-info-0-dev (= 0.3.0-1+b1), librust-macho-unwind-info-0.3+default-dev (= 0.3.0-1+b1), librust-macho-unwind-info-0.3-dev (= 0.3.0-1+b1), librust-macho-unwind-info-0.3.0+default-dev (= 0.3.0-1+b1), librust-macho-unwind-info-0.3.0-dev (= 0.3.0-1+b1)\nDepends: librust-thiserror-1+default-dev (>= 1.0.30-~~), librust-zerocopy-0.6+default-dev (>= 0.6.1-~~)\nDescription: Parser for Apple's Compact Unwinding Format, which is used in the __unwind_info section of mach-O binaries - Rust source code\nMulti-Arch: same\nDescription-md5: 4116aeb775f28bb43d79b91950f6827b\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-macho-unwind-info/librust-macho-unwind-info-dev_0.3.0-1+b1_amd64.deb\nSize: 19788\nMD5sum: 92254b4fcb26570d9ddfec40902ae6f4\nSHA256: 7211bf3b61930c9efccd3ff95f44c7ca74d55774cd84ba6c688d0a3ad629fe46"
+}

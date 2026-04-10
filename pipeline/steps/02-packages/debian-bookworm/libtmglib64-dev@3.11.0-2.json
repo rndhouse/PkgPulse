@@ -1,0 +1,8 @@
+{
+  "package_id": "libtmglib64-dev@3.11.0-2",
+  "homepage": "https://www.netlib.org/lapack/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ca9468e45b8940346a761e153e311c8df4cdc8994baf699ab1b339985838f6bb",
+  "raw_entry": "Package: libtmglib64-dev\nSource: lapack\nVersion: 3.11.0-2\nInstalled-Size: 632\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libtmglib64-3 (= 3.11.0-2), libblas64-dev | libblas64.so, liblapack64-dev | liblapack64.so\nDescription: test matrix generators of LAPACK - development files (64bit-index)\nMulti-Arch: same\nHomepage: https://www.netlib.org/lapack/\nDescription-md5: 8330cbbc4a8e6a6e5ab553eadedf17bd\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/lapack/libtmglib64-dev_3.11.0-2_amd64.deb\nSize: 123992\nMD5sum: e7e1ebe695bcb8679b2bf4fb368adfae\nSHA256: ca9468e45b8940346a761e153e311c8df4cdc8994baf699ab1b339985838f6bb"
+}

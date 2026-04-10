@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-unicode-width+compiler-builtins-dev@0.1.10-1",
+  "homepage": "https://github.com/unicode-rs/unicode-width",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "069ee6eb9d98e830bd51d938e88e7285970ef5f855b981dcbdbdf510310504fa",
+  "raw_entry": "Package: librust-unicode-width+compiler-builtins-dev\nSource: rust-unicode-width\nVersion: 0.1.10-1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-unicode-width-0+compiler-builtins-dev (= 0.1.10-1), librust-unicode-width-0.1+compiler-builtins-dev (= 0.1.10-1), librust-unicode-width-0.1.10+compiler-builtins-dev (= 0.1.10-1)\nDepends: librust-unicode-width-dev (= 0.1.10-1), librust-compiler-builtins-0.1+default-dev\nDescription: Determine displayed width of `char` and `str` types according to Unicode Standard Annex #11 rules - feature \"compiler_builtins\"\nMulti-Arch: same\nHomepage: https://github.com/unicode-rs/unicode-width\nDescription-md5: c60a8644a659289fc9612cc8eabebed4\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-unicode-width/librust-unicode-width+compiler-builtins-dev_0.1.10-1_amd64.deb\nSize: 1280\nMD5sum: ebd2d54e117e77885f8165b844fdc9f2\nSHA256: 069ee6eb9d98e830bd51d938e88e7285970ef5f855b981dcbdbdf510310504fa"
+}

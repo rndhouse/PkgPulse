@@ -1,0 +1,8 @@
+{
+  "package_id": "libpseudo@1.9.0+git20220404+2b4b88eb5133-1",
+  "homepage": "https://www.yoctoproject.org/software-item/pseudo/",
+  "maintainer": "Andrej Shadura <andrewsh@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3484c453067fa6e3a0d1d2f4fcd649fe0eb6d255d99802808a81b77876ce719f",
+  "raw_entry": "Package: libpseudo\nSource: pseudo\nVersion: 1.9.0+git20220404+2b4b88eb5133-1\nInstalled-Size: 432\nMaintainer: Andrej Shadura <andrewsh@debian.org>\nArchitecture: amd64\nReplaces: pseudo (<< 1.7.5-3~)\nDepends: libc6 (>= 2.34)\nBreaks: pseudo (<< 1.7.5-3~)\nDescription: advanced tool for simulating superuser privileges\nMulti-Arch: same\nHomepage: https://www.yoctoproject.org/software-item/pseudo/\nDescription-md5: f41b1741419145eeaea38b6e58e00fd6\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/pseudo/libpseudo_1.9.0+git20220404+2b4b88eb5133-1_amd64.deb\nSize: 125348\nMD5sum: cc352363bf7df81e3bd599c4baa83f53\nSHA256: 3484c453067fa6e3a0d1d2f4fcd649fe0eb6d255d99802808a81b77876ce719f"
+}

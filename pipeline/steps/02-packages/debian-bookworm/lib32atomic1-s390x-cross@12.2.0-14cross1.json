@@ -1,0 +1,8 @@
+{
+  "package_id": "lib32atomic1-s390x-cross@12.2.0-14cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e9189c6159b80efc8b2cc96725fc334f7f1c28533af686e4240a0e9dc3b03070",
+  "raw_entry": "Package: lib32atomic1-s390x-cross\nSource: gcc-12-cross (15)\nVersion: 12.2.0-14cross1\nInstalled-Size: 28\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nDepends: gcc-12-cross-base (>= 12.2.0-14), libc6-s390-s390x-cross (>= 2.36)\nConflicts: libc6-i386 (<< 2.9-22)\nDescription: support library providing __atomic built-in functions (32bit)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: 4b9cd7e59833a54167ec848b4c3d9e48\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross/lib32atomic1-s390x-cross_12.2.0-14cross1_all.deb\nSize: 6952\nMD5sum: 8e32d68de4f7f90fc7c83ab4ca6d448a\nSHA256: e9189c6159b80efc8b2cc96725fc334f7f1c28533af686e4240a0e9dc3b03070"
+}

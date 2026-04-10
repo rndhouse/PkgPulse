@@ -1,0 +1,8 @@
+{
+  "package_id": "crawl@2:0.28.0-1.1",
+  "homepage": "http://crawl.develz.org/",
+  "maintainer": "Guus Sliepen <guus@debian.org>",
+  "original_maintainer": null,
+  "sha256": "71d68bfc90443c0b26d60e0448825aa7cf329d18aba9ac76e1ca132b088afc64",
+  "raw_entry": "Package: crawl\nVersion: 2:0.28.0-1.1\nInstalled-Size: 10772\nMaintainer: Guus Sliepen <guus@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.4), liblua5.1-0, libncursesw6 (>= 6), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 11), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4), crawl-common (= 2:0.28.0-1.1)\nDescription: Dungeon Crawl, a text-based roguelike game\nHomepage: http://crawl.develz.org/\nDescription-md5: 4fd14099b03a995474413a2ae642de0f\nTag: game::rpg:rogue, implemented-in::c++, implemented-in::lua,\n interface::graphical, interface::text-mode, interface::x11,\n role::program, uitoolkit::ncurses, use::gameplaying, x11::application\nSection: games\nPriority: optional\nFilename: pool/main/c/crawl/crawl_0.28.0-1.1_amd64.deb\nSize: 3753936\nMD5sum: 1d20bbb91689a8709d304db1fdb23dd2\nSHA256: 71d68bfc90443c0b26d60e0448825aa7cf329d18aba9ac76e1ca132b088afc64"
+}

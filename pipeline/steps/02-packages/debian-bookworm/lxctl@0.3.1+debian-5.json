@@ -1,0 +1,8 @@
+{
+  "package_id": "lxctl@0.3.1+debian-5",
+  "homepage": "https://github.com/lxctl/lxctl",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b3811097346cc1c3307f20faee7c2a2f27cc288e5d370bb96a5ca084ea2d753d",
+  "raw_entry": "Package: lxctl\nVersion: 0.3.1+debian-5\nInstalled-Size: 147\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: libipc-system-simple-perl, liblinux-lvm-perl, libnet-ssh2-perl, libossp-uuid-perl, libyaml-tiny-perl, lxc\nRecommends: bridge-utils, e2fsprogs, lvm2, perl-doc\nSuggests: bash-completion\nDescription: Utility to manage LXC\nHomepage: https://github.com/lxctl/lxctl\nDescription-md5: 87a4bc84b5c8c877aaf7f04b95f4a57b\nTag: role::program\nSection: admin\nPriority: optional\nFilename: pool/main/l/lxctl/lxctl_0.3.1+debian-5_all.deb\nSize: 27912\nMD5sum: b6821fb4ad08f1f09e62610d9a996cc7\nSHA256: b3811097346cc1c3307f20faee7c2a2f27cc288e5d370bb96a5ca084ea2d753d"
+}

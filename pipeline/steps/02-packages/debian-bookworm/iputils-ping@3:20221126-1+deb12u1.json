@@ -1,0 +1,8 @@
+{
+  "package_id": "iputils-ping@3:20221126-1+deb12u1",
+  "homepage": "https://github.com/iputils/iputils/",
+  "maintainer": "Noah Meyerhans <noahm@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5a206d74e2147990e08b89d09a4655e59a17222e0513a309a48e16ed2281589b",
+  "raw_entry": "Package: iputils-ping\nSource: iputils\nVersion: 3:20221126-1+deb12u1\nInstalled-Size: 121\nMaintainer: Noah Meyerhans <noahm@debian.org>\nArchitecture: amd64\nProvides: ping\nDepends: libcap2-bin, libc6 (>= 2.34), libcap2 (>= 1:2.10), libidn2-0 (>= 0.6)\nDescription: Tools to test the reachability of network hosts\nMulti-Arch: foreign\nHomepage: https://github.com/iputils/iputils/\nDescription-md5: d70a0a65fee86f2e5c78f759703e9922\nTag: admin::monitoring, implemented-in::c, interface::commandline,\n network::scanner, protocol::ipv6, role::program, scope::utility\nSection: net\nPriority: important\nFilename: pool/main/i/iputils/iputils-ping_20221126-1+deb12u1_amd64.deb\nSize: 47172\nMD5sum: 5f1a0033bab9adac36e521b4b44adc25\nSHA256: 5a206d74e2147990e08b89d09a4655e59a17222e0513a309a48e16ed2281589b"
+}

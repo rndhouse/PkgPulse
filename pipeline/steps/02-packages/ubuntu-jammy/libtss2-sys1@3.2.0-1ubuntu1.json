@@ -1,0 +1,8 @@
+{
+  "package_id": "libtss2-sys1@3.2.0-1ubuntu1",
+  "homepage": "https://github.com/tpm2-software/tpm2-tss",
+  "maintainer": "Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "de49da1659e73ef47fe170e0b12139f5b6b9aae1bf9de5b47c2679857b4ab786",
+  "raw_entry": "Package: libtss2-sys1\nArchitecture: amd64\nVersion: 3.2.0-1ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: tpm2-tss\nOrigin: Ubuntu\nMaintainer: Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 170\nDepends: tpm-udev, libc6 (>= 2.4), libtss2-mu0 (>= 3.0.1)\nBreaks: libtss2-esys0 (<< 3.0.1-2)\nReplaces: libtss2-esys0 (<< 3.0.1-2)\nFilename: pool/main/t/tpm2-tss/libtss2-sys1_3.2.0-1ubuntu1_amd64.deb\nSize: 40990\nMD5sum: 0c9760a45234245ebd17d13187e2f10b\nSHA1: ae30e913a0cb85bd7629de2054c4941cd1e98e85\nSHA256: de49da1659e73ef47fe170e0b12139f5b6b9aae1bf9de5b47c2679857b4ab786\nSHA512: bf5486cb33d6d2d6ee47cebc11d5bbd5e227e94428c50e20efc3a102ef3cb9f6c93c5422c3572d3353467981f5b684d4db6de9488b8b0f754d69bc42ea8a11d5\nHomepage: https://github.com/tpm2-software/tpm2-tss\nDescription: TPM2 Software stack library - TSS and TCTI libraries\nTask: ubuntu-desktop-minimal, ubuntu-desktop, cloud-image, ubuntu-desktop-raspi, server, ubuntu-server-raspi, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: aef2b620fa0bb0cdc11afe683d1fa6f4"
+}

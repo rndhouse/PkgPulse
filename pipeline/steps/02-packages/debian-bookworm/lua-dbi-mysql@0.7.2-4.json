@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-dbi-mysql@0.7.2-4",
+  "homepage": "https://github.com/mwild1/luadbi",
+  "maintainer": "Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f22da34ea26bb919c64415811207346f2d127e145cfb0075a222039fa1bf6de6",
+  "raw_entry": "Package: lua-dbi-mysql\nSource: lua-dbi\nVersion: 0.7.2-4\nInstalled-Size: 122\nMaintainer: Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: lua5.1-dbi-mysql, lua5.2-dbi-mysql, lua5.3-dbi-mysql, lua5.4-dbi-mysql\nDepends: lua-dbi-common, libc6 (>= 2.4), libmariadb3 (>= 3.0.0)\nDescription: DBI library for the Lua language, MySQL backend\nMulti-Arch: same\nHomepage: https://github.com/mwild1/luadbi\nDescription-md5: 18966a711d55306753ffd6a556b55200\nLua-Versions: 5.1 5.2 5.3 5.4\nSection: interpreters\nPriority: optional\nFilename: pool/main/l/lua-dbi/lua-dbi-mysql_0.7.2-4_amd64.deb\nSize: 11824\nMD5sum: 4c47a72792b3fda4c74cdc07ec75493c\nSHA256: f22da34ea26bb919c64415811207346f2d127e145cfb0075a222039fa1bf6de6"
+}

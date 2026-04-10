@@ -1,0 +1,8 @@
+{
+  "package_id": "libwayland-server0@1.20.0-1",
+  "homepage": "https://wayland.freedesktop.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "sha256": "83616131541e45455a30afe67f65c817e72a20f85ccf36a1d64930d89fa313d3",
+  "raw_entry": "Package: libwayland-server0\nArchitecture: amd64\nVersion: 1.20.0-1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: wayland\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 111\nDepends: libc6 (>= 2.34), libffi8 (>= 3.4)\nConflicts: libwayland0 (<< 1.1.0-1)\nBreaks: weston (<< 1.2.0)\nReplaces: libwayland0 (<< 1.1.0-1)\nFilename: pool/main/w/wayland/libwayland-server0_1.20.0-1_amd64.deb\nSize: 34198\nMD5sum: 5d2f67baafb515c84ed950ef016a7786\nSHA1: d23e49e8e645fde6bc2ef09b1cb90eb296019005\nSHA256: 83616131541e45455a30afe67f65c817e72a20f85ccf36a1d64930d89fa313d3\nSHA512: 2b0632a63c3a9e9eae6b905ff2830b8c9dc2789e04f38b3e9e65e41b69fb3a3943f3b09484a06e107cb4a2907bf3be8cb00ca56ea73211097c4c67021c2786bb\nHomepage: https://wayland.freedesktop.org/\nDescription: wayland compositor infrastructure - server library\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-desktop-raspi, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: d12a42711d448b23b1fb5d101345af87"
+}

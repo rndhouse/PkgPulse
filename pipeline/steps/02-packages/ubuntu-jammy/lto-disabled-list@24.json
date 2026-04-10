@@ -1,0 +1,8 @@
+{
+  "package_id": "lto-disabled-list@24",
+  "homepage": null,
+  "maintainer": "Matthias Klose <doko@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "c7fed2763b58cec1bc2749e696629ea57aac1d2aa2e231f90ccb16a8a61b16a6",
+  "raw_entry": "Package: lto-disabled-list\nArchitecture: all\nVersion: 24\nPriority: optional\nSection: devel\nOrigin: Ubuntu\nMaintainer: Matthias Klose <doko@ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 39\nFilename: pool/main/l/lto-disabled-list/lto-disabled-list_24_all.deb\nSize: 12504\nMD5sum: 00ac46ac818bce8b504ade0df73e953a\nSHA1: 9427f998814d8183669a96de058d016f5e21e8c5\nSHA256: c7fed2763b58cec1bc2749e696629ea57aac1d2aa2e231f90ccb16a8a61b16a6\nSHA512: 4b4c7d03692f98ddfd4acc28cad6e8978326f59eae2d066949c09f617ecc46cee68acc7a828a993de97d09263c60ca540749175cb74dfc62d78b06e2c1451c3e\nDescription: list of packages not to build with LTO\nTask: ubuntustudio-video, ubuntu-mate-core, ubuntu-mate-desktop\nDescription-md5: cd8bc8beb91d4214c8a5865a7a36c14a\nBuild-Essential: yes"
+}

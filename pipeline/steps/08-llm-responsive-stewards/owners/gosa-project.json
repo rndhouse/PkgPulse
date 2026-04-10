@@ -1,0 +1,63 @@
+{
+  "requested_owner": "gosa-project",
+  "package_count": 17,
+  "canonical_repo_count": 7,
+  "sample_repo_slugs": [
+    "gosa-project/gosa-core",
+    "gosa-project/gosa-plugin-mailaddress",
+    "gosa-project/gosa-plugins-ldapmanager",
+    "gosa-project/gosa-plugins-netgroups",
+    "gosa-project/gosa-plugins-pwreset",
+    "gosa-project/gosa-plugins-sudo",
+    "gosa-project/gosa-plugins-systems"
+  ],
+  "sample_package_ids": [
+    "gosa-desktop@2.8~git20230203.10abe45+dfsg-1+deb12u2",
+    "gosa-dev@2.8~git20230203.10abe45+dfsg-1+deb12u2",
+    "gosa-help-de@2.8~git20230203.10abe45+dfsg-1+deb12u2",
+    "gosa-help-en@2.8~git20230203.10abe45+dfsg-1+deb12u2",
+    "gosa-help-fr@2.8~git20230203.10abe45+dfsg-1+deb12u2",
+    "gosa-help-nl@2.8~git20230203.10abe45+dfsg-1+deb12u2",
+    "gosa-plugins-dhcp-schema@2.8~git20211027.5741b8f-4+deb12u2",
+    "gosa-plugins-dns-schema@2.8~git20211027.5741b8f-4+deb12u2",
+    "gosa-plugins-ldapmanager@2.8~git20211022.877a67e-3",
+    "gosa-plugins-mailaddress@2.8~git20211027.08b10a2-2",
+    "gosa-plugins-netgroups@2.8~git20211022.3b6449d-4+deb12u1",
+    "gosa-plugins-pwreset@2.8~git20211021.d93b138-4",
+    "gosa-plugins-sudo-schema@2.8~git20211022.7ff3ed2-2+deb12u1",
+    "gosa-plugins-sudo@2.8~git20211022.7ff3ed2-2+deb12u1",
+    "gosa-plugins-systems@2.8~git20211027.5741b8f-4+deb12u2",
+    "gosa-schema@2.8~git20230203.10abe45+dfsg-1+deb12u2",
+    "gosa@2.8~git20230203.10abe45+dfsg-1+deb12u2"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "GOsa project",
+      "responsive_steward_kind": "project_org",
+      "suggested_responsive_steward_slug": "gosa-project",
+      "suggested_primary_github_owner": "gosa-project",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Recognized upstream project org with multiple maintained repositories."
+    }
+  }
+}

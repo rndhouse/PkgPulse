@@ -1,0 +1,8 @@
+{
+  "package_id": "shorewall@5.2.8-2",
+  "homepage": "https://www.shorewall.org/",
+  "maintainer": "Debian Shorewall Team <team+shorewall@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b3f99e7014a20b3903c7be9112df1598bf8e36dc42e30896e43f670f1e87df9a",
+  "raw_entry": "Package: shorewall\nVersion: 5.2.8-2\nInstalled-Size: 3090\nMaintainer: Debian Shorewall Team <team+shorewall@tracker.debian.org>\nArchitecture: all\nDepends: bc, iproute2, iptables, shorewall-core (= 5.2.8-2), init-system-helpers (>= 1.51), perl:any\nRecommends: libnetfilter-cthelper0\nSuggests: make, shorewall-doc\nDescription: Shoreline Firewall, netfilter configurator\nHomepage: https://www.shorewall.org/\nDescription-md5: 8a35206537054a60152c0c407d9b9c10\nTag: admin::configuring, interface::commandline, network::firewall,\n protocol::ipv6, role::dummy, role::program, scope::utility,\n security::firewall, use::configuring, use::routing\nSection: net\nPriority: optional\nFilename: pool/main/s/shorewall/shorewall_5.2.8-2_all.deb\nSize: 547916\nMD5sum: 6eab12505f10c655048958cd1e59bd94\nSHA256: b3f99e7014a20b3903c7be9112df1598bf8e36dc42e30896e43f670f1e87df9a"
+}

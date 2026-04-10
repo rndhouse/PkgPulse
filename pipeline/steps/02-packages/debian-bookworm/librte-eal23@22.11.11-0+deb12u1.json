@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-eal23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/api/rte__eal_8h.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4082ebce612e759312f51686fa509e43af878de09ef5b054196687d2833e0abe",
+  "raw_entry": "Package: librte-eal23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 410\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.34), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-kvargs23 (>= 22.11), librte-telemetry23 (>= 22.11)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-eal runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/api/rte__eal_8h.html\nDescription-md5: 9ab832d993e237dd749f291de60638f3\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-eal23_22.11.11-0+deb12u1_amd64.deb\nSize: 152392\nMD5sum: 5c64aa0534270086107050b270e5371d\nSHA256: 4082ebce612e759312f51686fa509e43af878de09ef5b054196687d2833e0abe"
+}

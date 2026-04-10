@@ -1,0 +1,28 @@
+{
+  "package_id": "golang-redoctober@0.0~git20161017.0.78e9720-5+b12",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/cloudflare/redoctober",
+  "normalized_github_url": "https://github.com/cloudflare/redoctober",
+  "canonical_repo_url": "https://github.com/cloudflare/redoctober",
+  "canonical_repo_slug": "cloudflare/redoctober",
+  "requested_owner": "cloudflare",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_responsive_steward_registry"
+  ],
+  "known_responsive_steward": {
+    "responsive_steward_slug": "cloudflare",
+    "display_name": "Cloudflare",
+    "kind": "corporation",
+    "primary_github_owner": "cloudflare",
+    "matched_github_owner": "cloudflare",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "cloudflare.com"
+    ],
+    "assumptions_applied": [
+      "known_responsive_steward_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "netdata-core@1.37.1-2",
+  "homepage": "https://github.com/netdata/netdata",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "a793439cd93d0bcd0d9f0d2819c5d9eed4634e47344338c044f186a65d5b5026",
+  "raw_entry": "Package: netdata-core\nSource: netdata\nVersion: 1.37.1-2\nInstalled-Size: 6921\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: amd64\nReplaces: netdata-core-no-sse, netdata-plugins-bash (<< 1.19.0-2~), netdata-plugins-python (<< 1.17.0-1~)\nDepends: libcap2-bin, lsb-base, libc6 (>= 2.34), libcap2 (>= 1:2.10), libjson-c5 (>= 0.15), liblz4-1 (>= 1.8.2), libmnl0 (>= 1.0.3-4~), libnetfilter-acct1 (>= 1.0.3), libssl3 (>= 3.0.0), libuuid1 (>= 2.16), libuv1 (>= 1.4.2), zlib1g (>= 1:1.1.4)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: curl\nSuggests: apcupsd, iproute2, iw, lm-sensors, nc\nConflicts: netdata-core-no-sse\nBreaks: netdata-plugins-bash (<< 1.19.0-2~), netdata-plugins-python (<< 1.17.0-1~)\nDescription: real-time performance monitoring (core)\nHomepage: https://github.com/netdata/netdata\nDescription-md5: 87b39f1a30af62cc8cd399fb0a356478\nSection: net\nPriority: optional\nFilename: pool/main/n/netdata/netdata-core_1.37.1-2_amd64.deb\nSize: 1553212\nMD5sum: 0ed0dd5665d668b4c2fbffabb20e4b30\nSHA256: a793439cd93d0bcd0d9f0d2819c5d9eed4634e47344338c044f186a65d5b5026"
+}

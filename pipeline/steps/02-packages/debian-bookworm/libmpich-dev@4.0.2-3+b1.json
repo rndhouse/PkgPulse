@@ -1,0 +1,8 @@
+{
+  "package_id": "libmpich-dev@4.0.2-3+b1",
+  "homepage": "https://www.mpich.org/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d7fc62d292e0ff3a08a73b5293cb38e8ffdbcc31ff93c1ca12ab448b3d6140dc",
+  "raw_entry": "Package: libmpich-dev\nSource: mpich (4.0.2-3)\nVersion: 4.0.2-3+b1\nInstalled-Size: 58713\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: gfortran | fortran-compiler, g++, libmpich12 (= 4.0.2-3+b1), gfortran-12 | gfortran-mod-15, libhwloc-dev, libucx-dev, mpich (= 4.0.2-3+b1)\nDescription: Development files for MPICH\nMulti-Arch: same\nHomepage: https://www.mpich.org/\nDescription-md5: 205143ab86543f81bee9061da3c41b22\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/m/mpich/libmpich-dev_4.0.2-3+b1_amd64.deb\nSize: 9038248\nMD5sum: 87c46d279ccbdaee3e1d58e21a6349bf\nSHA256: d7fc62d292e0ff3a08a73b5293cb38e8ffdbcc31ff93c1ca12ab448b3d6140dc"
+}

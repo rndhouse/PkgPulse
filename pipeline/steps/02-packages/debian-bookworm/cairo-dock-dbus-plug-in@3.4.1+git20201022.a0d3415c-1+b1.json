@@ -1,0 +1,8 @@
+{
+  "package_id": "cairo-dock-dbus-plug-in@3.4.1+git20201022.a0d3415c-1+b1",
+  "homepage": "http://www.glx-dock.org/",
+  "maintainer": "Debian Cairo-dock Maintainers <team+pkg-cairo-dock-devel@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b8cf0941e789651ff2c8e44d53f04d2d0a9ba14b875f43028823d3d92f54c580",
+  "raw_entry": "Package: cairo-dock-dbus-plug-in\nSource: cairo-dock-plug-ins (3.4.1+git20201022.a0d3415c-1)\nVersion: 3.4.1+git20201022.a0d3415c-1+b1\nInstalled-Size: 210\nMaintainer: Debian Cairo-dock Maintainers <team+pkg-cairo-dock-devel@tracker.debian.org>\nArchitecture: amd64\nReplaces: cairo-dock-dbus-plugin (<< 2.4.0~2-1)\nDepends: libc6 (>= 2.14), libcairo2 (>= 1.8.0), libdbus-glib-1-2 (>= 0.88), libdbusmenu-glib4 (>= 0.4.2), libdbusmenu-gtk3-4 (>= 0.4.2), libglib2.0-0 (>= 2.37.3), libgtk-3-0 (>= 3.0.0), sgml-base (>= 1.28), cairo-dock-plug-in-data (= 3.4.1+git20201022.a0d3415c-1)\nSuggests: cairo-dock-dbus-plug-in-interface-python (>= 3.4.1+git20201022.a0d3415c-1), cairo-dock-dbus-plug-in-interface-ruby (>= 3.4.1+git20201022.a0d3415c-1), cairo-dock-dbus-plug-in-interface-mono (>= 3.4.1+git20201022.a0d3415c-1), cairo-dock-dbus-plug-in-interface-vala (>= 3.4.1+git20201022.a0d3415c-1)\nBreaks: cairo-dock-dbus-plugin (<< 2.4.0~2-1)\nDescription: Dbus plug-in for Cairo-dock\nHomepage: http://www.glx-dock.org/\nDescription-md5: 806ab0a79a2ffa3a819bb273f028595f\nTag: role::plugin, uitoolkit::gtk\nSection: x11\nPriority: optional\nFilename: pool/main/c/cairo-dock-plug-ins/cairo-dock-dbus-plug-in_3.4.1+git20201022.a0d3415c-1+b1_amd64.deb\nSize: 58520\nMD5sum: 3931a364f4ae230ade610118fc7e6f71\nSHA256: b8cf0941e789651ff2c8e44d53f04d2d0a9ba14b875f43028823d3d92f54c580"
+}

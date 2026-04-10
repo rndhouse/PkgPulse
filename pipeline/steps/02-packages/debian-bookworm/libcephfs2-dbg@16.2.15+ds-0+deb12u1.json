@@ -1,0 +1,8 @@
+{
+  "package_id": "libcephfs2-dbg@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7734b434b6b73abc515771fef871126410b97d8adf1f5ae2fb41f7585d91e82e",
+  "raw_entry": "Package: libcephfs2-dbg\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 19371\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nReplaces: libceph1-dbg\nDepends: libcephfs2 (= 16.2.15+ds-0+deb12u1)\nConflicts: libceph1-dbg\nDescription: debugging symbols for libcephfs2\nHomepage: http://ceph.com/\nBuild-Ids: 6f84f917ef15b93b4872e765f15b3c4802f4e117\nDescription-md5: d0f9acd438ca3dcd62f3c2874d900742\nTag: role::debug-symbols\nSection: debug\nPriority: optional\nFilename: pool/main/c/ceph/libcephfs2-dbg_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 19264052\nMD5sum: aa37c1bf8f110df88368183b6856603c\nSHA256: 7734b434b6b73abc515771fef871126410b97d8adf1f5ae2fb41f7585d91e82e"
+}

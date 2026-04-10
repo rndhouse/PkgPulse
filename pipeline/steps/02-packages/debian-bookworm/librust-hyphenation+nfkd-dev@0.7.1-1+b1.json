@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-hyphenation+nfkd-dev@0.7.1-1+b1",
+  "homepage": "https://github.com/tapeinosyne/hyphenation",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "bd1d49cb03d82eef113d73d700db72a26cec90241388af12e39bb3e280cbb0a7",
+  "raw_entry": "Package: librust-hyphenation+nfkd-dev\nSource: rust-hyphenation (0.7.1-1)\nVersion: 0.7.1-1+b1\nInstalled-Size: 6\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-hyphenation-0+nfkd-dev (= 0.7.1-1+b1), librust-hyphenation-0.7+nfkd-dev (= 0.7.1-1+b1), librust-hyphenation-0.7.1+nfkd-dev (= 0.7.1-1+b1)\nDepends: librust-hyphenation-dev (= 0.7.1-1+b1), librust-unicode-normalization-0.1+default-dev\nDescription: Knuth-Liang hyphenation for a variety of languages - feature \"nfkd\"\nMulti-Arch: same\nHomepage: https://github.com/tapeinosyne/hyphenation\nDescription-md5: 3c0bcc897e52387c867ed2c58c3227ea\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-hyphenation/librust-hyphenation+nfkd-dev_0.7.1-1+b1_amd64.deb\nSize: 1092\nMD5sum: fffc13889808c606dd160ce92a6ec2e5\nSHA256: bd1d49cb03d82eef113d73d700db72a26cec90241388af12e39bb3e280cbb0a7"
+}

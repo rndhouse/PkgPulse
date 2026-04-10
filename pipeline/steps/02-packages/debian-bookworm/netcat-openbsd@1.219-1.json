@@ -1,0 +1,8 @@
+{
+  "package_id": "netcat-openbsd@1.219-1",
+  "homepage": null,
+  "maintainer": "Guilhem Moulin <guilhem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "85adebc045f48eb9a91515202a49940a0a57eff790223402333253ff121dfbdd",
+  "raw_entry": "Package: netcat-openbsd\nVersion: 1.219-1\nInstalled-Size: 108\nMaintainer: Guilhem Moulin <guilhem@debian.org>\nArchitecture: amd64\nReplaces: netcat (<< 1.10-35)\nProvides: netcat\nDepends: libbsd0 (>= 0.2.0), libc6 (>= 2.34)\nBreaks: netcat (<< 1.10-35)\nDescription: TCP/IP swiss army knife\nDescription-md5: d6f7da83d4c946b2cb127e466fba1e0e\nTag: implemented-in::c, interface::commandline, network::client,\n protocol::ip, protocol::ipv6, protocol::tcp, protocol::udp,\n role::program, scope::utility, suite::bsd, use::transmission,\n works-with::network-traffic\nSection: net\nPriority: optional\nFilename: pool/main/n/netcat-openbsd/netcat-openbsd_1.219-1_amd64.deb\nSize: 41520\nMD5sum: 09caa4cf2f923972a1ef83878e03f413\nSHA256: 85adebc045f48eb9a91515202a49940a0a57eff790223402333253ff121dfbdd"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "pulseaudio-utils@16.1+dfsg1-2+b1",
+  "homepage": "https://www.pulseaudio.org",
+  "maintainer": "Pulseaudio maintenance team <pkg-pulseaudio-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "37a95bfadbb751bb0193ef131d7b47d7a82407cfd2ea443d549b707f62bf8051",
+  "raw_entry": "Package: pulseaudio-utils\nSource: pulseaudio (16.1+dfsg1-2)\nVersion: 16.1+dfsg1-2+b1\nInstalled-Size: 334\nMaintainer: Pulseaudio maintenance team <pkg-pulseaudio-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: pulseaudio (<< 14.2-3~)\nDepends: libc6 (>= 2.34), libpulse0 (= 16.1+dfsg1-2+b1), libsndfile1 (>= 1.0.20), libx11-6, libx11-xcb1 (>= 2:1.8.1), libxcb1, libpulsedsp\nSuggests: avahi-daemon, pulseaudio\nBreaks: pulseaudio (<< 14.2-3~)\nDescription: Command line tools for the PulseAudio sound server\nHomepage: https://www.pulseaudio.org\nDescription-md5: d8d6ff926bb9214bc0212fd3318ba0e6\nTag: implemented-in::c, network::client, role::program, sound::player,\n use::playing, works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/p/pulseaudio/pulseaudio-utils_16.1+dfsg1-2+b1_amd64.deb\nSize: 88768\nMD5sum: a23357f4e4c4e475bd8f90ab48d684d7\nSHA256: 37a95bfadbb751bb0193ef131d7b47d7a82407cfd2ea443d549b707f62bf8051"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libc++abi-dev@1:14.0-55.7~deb12u1",
+  "homepage": null,
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "be9cb631ae8f9038f800498e5e3cce128a437f79bbebabaa31007853b02b1acc",
+  "raw_entry": "Package: libc++abi-dev\nSource: llvm-defaults (0.55.7~deb12u1)\nVersion: 1:14.0-55.7~deb12u1\nInstalled-Size: 14\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc++abi-14-dev (>= 14~)\nBreaks: libc++abi1-11\nDescription: LLVM low level support for a standard C++ library (development files)\nMulti-Arch: same\nDescription-md5: de74d54ce43a3be3c55da5499dc775e8\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-defaults/libc++abi-dev_14.0-55.7~deb12u1_amd64.deb\nSize: 4924\nMD5sum: 51de27ea6cc0f5c6428beae1176120b3\nSHA256: be9cb631ae8f9038f800498e5e3cce128a437f79bbebabaa31007853b02b1acc"
+}

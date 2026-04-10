@@ -1,0 +1,8 @@
+{
+  "package_id": "libstarpurm-1.3-2@1.3.10+dfsg-2",
+  "homepage": "https://starpu.gitlabpages.inria.fr/",
+  "maintainer": "Samuel Thibault <sthibault@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1dc43a33963e6874b7449075046dc50d7849e02e5f1c8202729128b27cc234e0",
+  "raw_entry": "Package: libstarpurm-1.3-2\nSource: starpu\nVersion: 1.3.10+dfsg-2\nInstalled-Size: 80\nMaintainer: Samuel Thibault <sthibault@debian.org>\nArchitecture: amd64\nProvides: libstarpu-anyrm-1.3-2\nDepends: libc6 (>= 2.34), libhwloc15 (>= 2.8.0), libstarpu-1.3-9 (>= 1.3.3+dfsg~) | libstarpu-any-1.3-9\nConflicts: libstarpu-contribrm-1.3-2\nDescription: Task scheduler for heterogeneous multicore machines\nMulti-Arch: same\nHomepage: https://starpu.gitlabpages.inria.fr/\nDescription-md5: 85559acb0db63a97ea4ac811b666f011\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/starpu/libstarpurm-1.3-2_1.3.10+dfsg-2_amd64.deb\nSize: 37736\nMD5sum: 71d3e25dce9c829ee4e88a2d6ce93a5c\nSHA256: 1dc43a33963e6874b7449075046dc50d7849e02e5f1c8202729128b27cc234e0"
+}

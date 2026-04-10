@@ -1,0 +1,8 @@
+{
+  "package_id": "libsepol-dev@3.4-2.1",
+  "homepage": "https://selinuxproject.org",
+  "maintainer": "Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c3822443d3c829727813f8c84746506944deff1f5f2dd4fb00f90bb5929ffa89",
+  "raw_entry": "Package: libsepol-dev\nSource: libsepol\nVersion: 3.4-2.1\nInstalled-Size: 1669\nMaintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libsepol1-dev (<< 3.2)\nDepends: libsepol2 (= 3.4-2.1)\nBreaks: libsepol1-dev (<< 3.2)\nDescription: SELinux binary policy manipulation library and development files\nMulti-Arch: same\nHomepage: https://selinuxproject.org\nDescription-md5: df6f84858afaf99b7b289c39fa4b8376\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libs/libsepol/libsepol-dev_3.4-2.1_amd64.deb\nSize: 351496\nMD5sum: 085681ea2b224ec4c2e15748222ae629\nSHA256: c3822443d3c829727813f8c84746506944deff1f5f2dd4fb00f90bb5929ffa89"
+}

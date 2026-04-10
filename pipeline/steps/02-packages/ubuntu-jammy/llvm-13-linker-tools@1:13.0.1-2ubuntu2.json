@@ -1,0 +1,8 @@
+{
+  "package_id": "llvm-13-linker-tools@1:13.0.1-2ubuntu2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "sha256": "ca2da85c24f06a4681948ecc552dad646efaf22d31b34b9bcd0056352ee82423",
+  "raw_entry": "Package: llvm-13-linker-tools\nArchitecture: amd64\nVersion: 1:13.0.1-2ubuntu2\nPriority: optional\nSection: devel\nSource: llvm-toolchain-13\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 4021\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libllvm13, libstdc++6 (>= 11)\nBreaks: clang-13 (<< 1:13~++20210129063721), llvm-13-dev (<< 1:13~++20210129063721)\nReplaces: clang-13 (<< 1:13~++20210129063721), llvm-13-dev (<< 1:13~++20210129063721)\nFilename: pool/main/l/llvm-toolchain-13/llvm-13-linker-tools_13.0.1-2ubuntu2_amd64.deb\nSize: 1313900\nMD5sum: aaf3b1563a7e45f468590865749e1d88\nSHA1: 96c4a22aff88100b7f7bddd181acf97b8308fbb5\nSHA256: ca2da85c24f06a4681948ecc552dad646efaf22d31b34b9bcd0056352ee82423\nSHA512: 07bb128882fcd40951392b295633df89eaf27f11ed0a7c3bc48054c74e639268e0f18dc49603b7dfcbb843bc211325a097b5b37ca1f23b9823986181096d990a\nHomepage: https://www.llvm.org/\nDescription: Modular compiler and toolchain technologies - Plugins\nDescription-md5: 34d6480db2d150315f7bca6065772d03"
+}

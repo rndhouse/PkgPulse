@@ -1,0 +1,8 @@
+{
+  "package_id": "icingaweb2@2.11.4-2+deb12u1",
+  "homepage": "https://icinga.com",
+  "maintainer": "Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2b9af333ff4267632393ad3ccbf53dd95a894ddea43e478c702ac321358366c9",
+  "raw_entry": "Package: icingaweb2\nVersion: 2.11.4-2+deb12u1\nInstalled-Size: 12624\nMaintainer: Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: fonts-dejavu-core, fonts-dejavu-extra, icingaweb2-common (= 2.11.4-2+deb12u1), php-xml\nRecommends: apache2 | httpd, php, php-cli, php-curl, php-dom, php-gd, php-mbstring, php-ldap, php-json, php-intl, php-imagick, icingacli, icingaweb2-module-monitoring, icingaweb2-module-doc, nagios-images\nDescription: simple and responsive web interface for Icinga\nHomepage: https://icinga.com\nDescription-md5: ad76bf54e5536f365d3c1bcd65b635a7\nTag: admin::monitoring, implemented-in::php, interface::web, role::program,\n use::monitor, web::application\nSection: admin\nPriority: optional\nFilename: pool/main/i/icingaweb2/icingaweb2_2.11.4-2+deb12u1_all.deb\nSize: 5518088\nMD5sum: 9841e85860fbedff3d312746bda236c5\nSHA256: 2b9af333ff4267632393ad3ccbf53dd95a894ddea43e478c702ac321358366c9"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "cpio@2.13+dfsg-7.1",
+  "homepage": "https://www.gnu.org/software/cpio/",
+  "maintainer": "Anibal Monsalve Salazar <anibal@debian.org>",
+  "original_maintainer": null,
+  "sha256": "73d4a22bdd7eb6be1e480d6884b103eb500cfd539cc20ae0f3e44dd8b0614798",
+  "raw_entry": "Package: cpio\nVersion: 2.13+dfsg-7.1\nInstalled-Size: 1141\nMaintainer: Anibal Monsalve Salazar <anibal@debian.org>\nArchitecture: amd64\nReplaces: cpio-mt\nDepends: libc6 (>= 2.34)\nSuggests: libarchive-dev\nConflicts: cpio-mt, mt-st (<< 0.6)\nDescription: GNU cpio -- a program to manage archives of files\nMulti-Arch: foreign\nHomepage: https://www.gnu.org/software/cpio/\nDescription-md5: 5f492bf139a41f29fd2d6fcadf43606e\nTag: hardware::storage, implemented-in::c, interface::commandline,\n role::program, scope::utility, suite::gnu, use::storing,\n works-with-format::tar, works-with::archive\nSection: utils\nPriority: important\nFilename: pool/main/c/cpio/cpio_2.13+dfsg-7.1_amd64.deb\nSize: 245036\nMD5sum: 3202b0e730eb92019cee3bd47ced792e\nSHA256: 73d4a22bdd7eb6be1e480d6884b103eb500cfd539cc20ae0f3e44dd8b0614798"
+}

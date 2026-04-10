@@ -1,0 +1,8 @@
+{
+  "package_id": "ukui-bluetooth@1.0.2.1-1+b1",
+  "homepage": "https://github.com/ukui",
+  "maintainer": "Kylin Team <team+kylin@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f40ffe601b7eb652e32b35a80b03666040d2f5e53b0bea55daeefe130ab9f082",
+  "raw_entry": "Package: ukui-bluetooth\nSource: ukui-bluetooth (1.0.2.1-1)\nVersion: 1.0.2.1-1+b1\nInstalled-Size: 454\nMaintainer: Kylin Team <team+kylin@tracker.debian.org>\nArchitecture: amd64\nDepends: libnotify-bin, libglib2.0-bin, bluez (>= 5), bluez-obexd, libc6 (>= 2.14), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.30.0), libgsettings-qt1 (>= 0.1+14.04.20140408), libkf5bluezqt6 (>= 5.13.0), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.14.1), libqt5gui5 (>= 5.8.0) | libqt5gui5-gles (>= 5.8.0), libqt5widgets5 (>= 5.6.0~beta), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5.2), libukui-log4qt1 (>= 1.0.1), libx11-6, dconf-gsettings-backend | gsettings-backend\nRecommends: pulseaudio-module-bluetooth\nSuggests: ukui-panel, peony-extensions\nDescription: Bluetooth manager for UKUI desktop environment\nHomepage: https://github.com/ukui\nDescription-md5: ad9f0421413e1759b9f0544e17fdeb99\nTag: uitoolkit::qt\nSection: x11\nPriority: optional\nFilename: pool/main/u/ukui-bluetooth/ukui-bluetooth_1.0.2.1-1+b1_amd64.deb\nSize: 128872\nMD5sum: 6ba85b1126f454b26737315306c6ba12\nSHA256: f40ffe601b7eb652e32b35a80b03666040d2f5e53b0bea55daeefe130ab9f082"
+}

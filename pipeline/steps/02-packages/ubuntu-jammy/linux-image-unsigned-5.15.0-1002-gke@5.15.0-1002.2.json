@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-unsigned-5.15.0-1002-gke@5.15.0-1002.2",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "dea41368d255407cd86918f067823b56543572e39cc4954684ddde3dc3d15bfc",
+  "raw_entry": "Package: linux-image-unsigned-5.15.0-1002-gke\nArchitecture: amd64\nVersion: 5.15.0-1002.2\nPriority: optional\nSection: kernel\nSource: linux-gke\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 11299\nProvides: fuse-module, linux-image, spl-dkms, spl-modules, zfs-dkms, zfs-modules\nDepends: kmod, linux-base (>= 4.5ubuntu1~16.04.1), linux-modules-5.15.0-1002-gke\nRecommends: grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo\nSuggests: fdutils, linux-doc | linux-gke-source-5.15.0, linux-gke-tools, linux-headers-5.15.0-1002-gke, linux-modules-extra-5.15.0-1002-gke\nConflicts: linux-image-5.15.0-1002-gke\nFilename: pool/main/l/linux-gke/linux-image-unsigned-5.15.0-1002-gke_5.15.0-1002.2_amd64.deb\nSize: 11366592\nMD5sum: 0797f1df007d8502d144cced6c762748\nSHA1: 551badd8f4728650690c822bf70b59622de55898\nSHA256: dea41368d255407cd86918f067823b56543572e39cc4954684ddde3dc3d15bfc\nSHA512: 87a618b547e7c4e49b7ac668cc3c49619169c6660aa26e6dc13e27b0212f16e35220fa6ff6358f81c356ede134a6eb442c46de772c046a7773f2c1e2336db726\nDescription: Linux kernel image for version 5.15.0 on 64 bit x86 SMP\nDescription-md5: 7390fe1f836df5b63df3dcbbc7b56dfa"
+}

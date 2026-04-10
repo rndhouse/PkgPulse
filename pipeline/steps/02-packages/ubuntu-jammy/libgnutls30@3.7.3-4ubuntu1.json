@@ -1,0 +1,8 @@
+{
+  "package_id": "libgnutls30@3.7.3-4ubuntu1",
+  "homepage": "https://www.gnutls.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>",
+  "sha256": "8d79d5790deb88b0746d6ba59be782227c1250396879e0095e7bdbb269af7bbb",
+  "raw_entry": "Package: libgnutls30\nArchitecture: amd64\nVersion: 3.7.3-4ubuntu1\nMulti-Arch: same\nPriority: important\nSection: libs\nSource: gnutls28\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2284\nDepends: libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg), libhogweed6 (>= 3.6), libidn2-0 (>= 2.0.0), libnettle8 (>= 3.7~), libp11-kit0 (>= 0.23.18.1), libtasn1-6 (>= 4.14), libunistring2 (>= 0.9.7)\nSuggests: gnutls-bin\nFilename: pool/main/g/gnutls28/libgnutls30_3.7.3-4ubuntu1_amd64.deb\nSize: 968262\nMD5sum: 117d2f39e7287071be22cc059ab4173d\nSHA1: 25f647cdd07426506dfe09f418f37cdb70582fdb\nSHA256: 8d79d5790deb88b0746d6ba59be782227c1250396879e0095e7bdbb269af7bbb\nSHA512: d60d7ba109e150e76ebf8bb1e4aebc46714da1489f53c731560f2edbdebac35d7f96c2fd17067a6136c6e2c1421d3d396ef830b4abca58c3161df00414fd691a\nHomepage: https://www.gnutls.org/\nDescription: GNU TLS library - main runtime library\nTask: minimal, server-minimal\nDescription-md5: 62280ac2a597a21eda709c611a5c0008\nBuild-Essential: yes"
+}

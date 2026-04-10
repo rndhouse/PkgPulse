@@ -1,0 +1,8 @@
+{
+  "package_id": "gnuplot-qt@5.4.4+dfsg1-2+b2",
+  "homepage": "http://gnuplot.sourceforge.net/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "84f934ba93c201805a8456c8cbe6e38459e49b3ee422efa08e44b836c8f342de",
+  "raw_entry": "Package: gnuplot-qt\nSource: gnuplot (5.4.4+dfsg1-2)\nVersion: 5.4.4+dfsg1-2+b2\nInstalled-Size: 3086\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: gnuplot-nox, gnuplot-x11\nProvides: gnuplot, gnuplot-nox, gnuplot-x11\nDepends: gnuplot-data (= 5.4.4+dfsg1-2), libc6 (>= 2.34), libcairo2 (>= 1.6.0), libedit2 (>= 2.11-20080614-0), libgcc-s1 (>= 3.0), libgd3 (>= 2.1.0~alpha~), libglib2.0-0 (>= 2.12.0), liblua5.4-0 (>= 5.4.4), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5network5 (>= 5.0.2), libqt5printsupport5 (>= 5.0.2), libqt5svg5 (>= 5.6.0~beta), libqt5widgets5 (>= 5.2.0), libstdc++6 (>= 5.2), libwxbase3.2-1 (>= 3.2.1+dfsg), libwxgtk3.2-1 (>= 3.2.1+dfsg-2), libx11-6\nSuggests: gnuplot-doc\nConflicts: gnuplot-nox, gnuplot-x11\nDescription: Command-line driven interactive plotting program. QT-package\nHomepage: http://gnuplot.sourceforge.net/\nDescription-md5: 74a235ccaf8809216c9fb5a68f37ee9b\nTag: uitoolkit::qt, uitoolkit::wxwidgets\nSection: math\nPriority: optional\nFilename: pool/main/g/gnuplot/gnuplot-qt_5.4.4+dfsg1-2+b2_amd64.deb\nSize: 1074224\nMD5sum: 5a3fd15ce41f7a154e1639d0b53c7663\nSHA256: 84f934ba93c201805a8456c8cbe6e38459e49b3ee422efa08e44b836c8f342de"
+}

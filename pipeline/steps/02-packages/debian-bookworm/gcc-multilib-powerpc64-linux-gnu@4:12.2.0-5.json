@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-multilib-powerpc64-linux-gnu@4:12.2.0-5",
+  "homepage": null,
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3eed544d5a50ed3aff916d45b26017de2021d6fda0d4df0c3a89f458e535bad1",
+  "raw_entry": "Package: gcc-multilib-powerpc64-linux-gnu\nSource: gcc-defaults-ports (1.204)\nVersion: 4:12.2.0-5\nInstalled-Size: 6\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: cpp-powerpc64-linux-gnu (= 4:12.2.0-5), gcc-powerpc64-linux-gnu (= 4:12.2.0-5), gcc-12-multilib-powerpc64-linux-gnu (>= 12.2.0-1~)\nRecommends: libc6-dev-ppc64-cross | libc-dev-ppc64-cross\nSuggests: make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb-powerpc64-linux-gnu, gcc-doc\nDescription: GNU C compiler for the ppc64 architecture\nDescription-md5: 3f3a4a778f1fff5d21b07b98acde1dd2\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-defaults-ports/gcc-multilib-powerpc64-linux-gnu_12.2.0-5_amd64.deb\nSize: 1084\nMD5sum: 9a17e0f29b0591ea5c78b1db79d7001a\nSHA256: 3eed544d5a50ed3aff916d45b26017de2021d6fda0d4df0c3a89f458e535bad1"
+}

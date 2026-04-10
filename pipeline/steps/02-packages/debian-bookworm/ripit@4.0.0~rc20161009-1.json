@@ -1,0 +1,8 @@
+{
+  "package_id": "ripit@4.0.0~rc20161009-1",
+  "homepage": "http://www.ripit.pl/ripit/news.php",
+  "maintainer": "Elimar Riesebieter <riesebie@lxtec.de>",
+  "original_maintainer": null,
+  "sha256": "b7f15d53631672dc2255b4022dd332f9d2f779938dc88c2366e42e8bce102f07",
+  "raw_entry": "Package: ripit\nVersion: 4.0.0~rc20161009-1\nInstalled-Size: 587\nMaintainer: Elimar Riesebieter <riesebie@lxtec.de>\nArchitecture: all\nDepends: perl:any, libwww-perl, libcddb-get-perl, libxml-simple-perl, libdigest-md5-file-perl, libunicode-utf8-perl, libtext-unidecode-perl, libmime-base64-urlsafe-perl, libwebservice-musicbrainz-perl, libmusicbrainz-discid-perl, libmp3-tag-perl, cdparanoia | cdda2wav | icedax, vorbis-tools | lame | flac | bladeenc | faac | wavpack | ffmpeg, normalize-audio\nRecommends: default-mta | mail-transport-agent\nSuggests: eject, id3, id3v2\nDescription: Textbased audio CD ripper\nHomepage: http://www.ripit.pl/ripit/news.php\nDescription-md5: 97fda908aaec471ab8b638a6294429f3\nTag: implemented-in::perl, interface::commandline, role::program,\n scope::utility, use::converting, works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/r/ripit/ripit_4.0.0~rc20161009-1_all.deb\nSize: 135684\nMD5sum: e94ccf944b0393e4678c0f551fe96bc1\nSHA256: b7f15d53631672dc2255b4022dd332f9d2f779938dc88c2366e42e8bce102f07"
+}

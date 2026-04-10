@@ -1,0 +1,8 @@
+{
+  "package_id": "libtsan0-ppc64el-cross@11.2.0-17ubuntu1cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "49d422690f6ee92706c2f911f077339b00c796e22aebc80b0cff08347bb40c0e",
+  "raw_entry": "Package: libtsan0-ppc64el-cross\nArchitecture: all\nVersion: 11.2.0-17ubuntu1cross1\nBuilt-Using: gcc-11 (= 11.2.0-17ubuntu1)\nPriority: optional\nSection: devel\nSource: gcc-11-cross (11ubuntu1)\nOrigin: Ubuntu\nMaintainer: Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 7671\nDepends: gcc-11-cross-base (>= 11.2.0-17ubuntu1), libc6-ppc64el-cross (>= 2.35), libgcc-s1-ppc64el-cross\nFilename: pool/main/g/gcc-11-cross/libtsan0-ppc64el-cross_11.2.0-17ubuntu1cross1_all.deb\nSize: 2274228\nMD5sum: b3d9bf9589fa25f75b89ea345db08d2f\nSHA1: f78f6ca2e761fb297a253710b9d8515cac2643d6\nSHA256: 49d422690f6ee92706c2f911f077339b00c796e22aebc80b0cff08347bb40c0e\nSHA512: dce7c41a21399f4c35ac29973dd1db74fffa279a9a425fdc831318b97325fc31957cada93f97bd3bbc02c439f71b899d0fe3e8bb4a943f4e68029bbec5d1e48f\nHomepage: http://gcc.gnu.org/\nDescription: ThreadSanitizer -- a Valgrind-based detector of data races (runtime)\nDescription-md5: 750c144e4cc79bcf76c58f43c882ff70"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "aircrack-ng@1:1.7-5",
+  "homepage": "https://www.aircrack-ng.org/",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2c128adb6fef5864952205dab30ca361fdc677ea1d3cfce4424790f7cc69bfc6",
+  "raw_entry": "Package: aircrack-ng\nVersion: 1:1.7-5\nInstalled-Size: 2391\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nDepends: ethtool, hwloc, iw, rfkill, usbutils, wireless-tools, python3:any, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgcrypt20 (>= 1.10.0), libhwloc15 (>= 2.8.0), libnl-3-200 (>= 3.2.7), libnl-genl-3-200 (>= 3.2.7), libpcap0.8 (>= 0.9.8), libpcre3, libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 5), zlib1g (>= 1:1.1.4)\nRecommends: ieee-data, iproute2\nSuggests: gpsd\nDescription: wireless WEP/WPA cracking utilities\nHomepage: https://www.aircrack-ng.org/\nDescription-md5: 9659071ca811e6a5bba38a9345409ece\nTag: implemented-in::c, interface::commandline, interface::text-mode,\n network::scanner, role::program, scope::application, scope::utility,\n security::authentication, security::cryptography, use::scanning\nSection: net\nPriority: optional\nFilename: pool/main/a/aircrack-ng/aircrack-ng_1.7-5_amd64.deb\nSize: 547212\nMD5sum: 79a4c5782d3c0b309d432c625fdd0853\nSHA256: 2c128adb6fef5864952205dab30ca361fdc677ea1d3cfce4424790f7cc69bfc6"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "qml-module-lomiri-thumbnailer@3.0.1-1",
+  "homepage": "https://gitlab.com/ubports/development/core/lomiri-thumbnailer",
+  "maintainer": "Debian UBports Team <team+ubports@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7b6bb28a1533ca73ef18ff805a3102f0178e5ca269c758109554a88002409261",
+  "raw_entry": "Package: qml-module-lomiri-thumbnailer\nSource: lomiri-thumbnailer\nVersion: 3.0.1-1\nInstalled-Size: 123\nMaintainer: Debian UBports Team <team+ubports@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.32), libgcc-s1 (>= 3.0), liblomiri-thumbnailer-qt1.0 (= 3.0.1-1), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.6.0~beta) | libqt5quick5-gles (>= 5.6.0~beta), libstdc++6 (>= 4.1.1)\nRecommends: lomiri-thumbnailer-service (= 3.0.1-1)\nDescription: QML interface for the thumbnailer\nMulti-Arch: same\nHomepage: https://gitlab.com/ubports/development/core/lomiri-thumbnailer\nDescription-md5: 7ee717dbd74c9a75c529f3a1c7ec17a5\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/lomiri-thumbnailer/qml-module-lomiri-thumbnailer_3.0.1-1_amd64.deb\nSize: 71268\nMD5sum: 7669e241376b33b142a1e70bb14865a7\nSHA256: 7b6bb28a1533ca73ef18ff805a3102f0178e5ca269c758109554a88002409261"
+}

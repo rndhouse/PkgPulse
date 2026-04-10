@@ -1,0 +1,8 @@
+{
+  "package_id": "brasero@3.12.3-2",
+  "homepage": "https://wiki.gnome.org/Apps/Brasero",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9fed359e8cef39beb1ca4e6a562feb088f4e7ef80d520395baa988363ac3f4bd",
+  "raw_entry": "Package: brasero\nVersion: 3.12.3-2\nInstalled-Size: 1096\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbrasero-media3-1 (= 3.12.3-2), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.37.3), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.0.0), libgtk-3-0 (>= 3.0.0), libpango-1.0-0 (>= 1.14.0), libtotem-plparser18 (>= 3.26.0), libtracker-sparql-3.0-0 (>= 3.1.1), libxml2 (>= 2.7.4), gstreamer1.0-plugins-base (>= 0.11.92), gvfs, brasero-common (= 3.12.3-2)\nRecommends: yelp, brasero-cdrkit\nSuggests: vcdimager, libdvdcss2, tracker\nDescription: CD/DVD burning application for GNOME\nHomepage: https://wiki.gnome.org/Apps/Brasero\nDescription-md5: f1b90e2793c30b656614688b60907456\nTag: admin::backup, hardware::storage:cd, hardware::storage:dvd,\n interface::graphical, interface::x11, role::program,\n scope::application, suite::gnome, uitoolkit::gtk, use::storing,\n works-with-format::iso9660, works-with-format::mp3,\n works-with-format::oggvorbis, works-with::audio, x11::application\nSection: gnome\nPriority: optional\nFilename: pool/main/b/brasero/brasero_3.12.3-2_amd64.deb\nSize: 736264\nMD5sum: 9c037edded91d0c57fbf701381bfd587\nSHA256: 9fed359e8cef39beb1ca4e6a562feb088f4e7ef80d520395baa988363ac3f4bd"
+}

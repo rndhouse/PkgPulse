@@ -1,0 +1,8 @@
+{
+  "package_id": "keyboard-configuration@1.205ubuntu3",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Install System Team <debian-boot@lists.debian.org>",
+  "sha256": "f94001a223cbd9a6ef57cd3929f567470759ba5f8ccd4ef300dc45bfc3a9ed28",
+  "raw_entry": "Package: keyboard-configuration\nArchitecture: all\nVersion: 1.205ubuntu3\nMulti-Arch: foreign\nPriority: important\nSection: utils\nSource: console-setup\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Install System Team <debian-boot@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 842\nPre-Depends: debconf (>= 1.5.34)\nDepends: liblocale-gettext-perl\nBreaks: console-setup (<< 1.71), console-setup-mini (<< 1.47)\nReplaces: console-setup (<< 1.47), console-setup-mini (<< 1.47)\nFilename: pool/main/c/console-setup/keyboard-configuration_1.205ubuntu3_all.deb\nSize: 205996\nMD5sum: 77a4db33be83cce5c1d4d404dd0f032c\nSHA1: 8f466a3c1f8cb8fc1b448af1cfea2a874db34e42\nSHA256: f94001a223cbd9a6ef57cd3929f567470759ba5f8ccd4ef300dc45bfc3a9ed28\nSHA512: 75d4b0d820c829088e7780a2ca670f9369e1d4fab5c229e25370559d1cd4b9dda33de8f135dbe8a035858adb3960ec4d31e6a06d8739ce286c53b52c06d80f4d\nDescription: system-wide keyboard preferences\nTask: minimal\nDescription-md5: 85ee5b58c8d635ba9041b52f81058494"
+}

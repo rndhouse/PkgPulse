@@ -1,0 +1,8 @@
+{
+  "package_id": "apt-build@0.12.49",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1040dcf4b042ce64a579cbea33eb01ba3c63cac4b067381731d6994773787817",
+  "raw_entry": "Package: apt-build\nVersion: 0.12.49\nInstalled-Size: 150\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: apt (>= 0.8.16~exp3), apt-utils, debconf (>= 0.5) | debconf-2.0, devscripts, dpkg-dev (>= 1.9), g++, gcc, libappconfig-perl (>= 1.5), libapt-pkg-perl (>= 0.1.11), perl:any, libc6 (>= 2.7)\nPre-Depends: dpkg (>= 1.15.7.2~)\nRecommends: build-essential, fakeroot\nSuggests: gfortran\nDescription: frontend to apt to build, optimize and install packages\nDescription-md5: 53f603818fd993e68be0ac08386d29c1\nTag: admin::package-management, devel::debian, devel::packaging,\n implemented-in::perl, interface::commandline, role::program,\n scope::utility, suite::debian, works-with::software:package,\n works-with::software:source\nSection: devel\nPriority: optional\nFilename: pool/main/a/apt-build/apt-build_0.12.49_amd64.deb\nSize: 40064\nMD5sum: cd7092b60707887f73b30d5bac8dbe19\nSHA256: 1040dcf4b042ce64a579cbea33eb01ba3c63cac4b067381731d6994773787817"
+}

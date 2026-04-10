@@ -1,0 +1,8 @@
+{
+  "package_id": "rsyslog@8.2112.0-2ubuntu2",
+  "homepage": "https://www.rsyslog.com/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Michael Biebl <biebl@debian.org>",
+  "sha256": "2dc904d70f5f33c66dc5dc2475edee98d1c706e6e4dc8be1db53a410e66ba172",
+  "raw_entry": "Package: rsyslog\nArchitecture: amd64\nVersion: 8.2112.0-2ubuntu2\nPriority: important\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Michael Biebl <biebl@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1750\nProvides: linux-kernel-log-daemon, system-log-daemon\nDepends: libc6 (>= 2.34), libestr0 (>= 0.1.4), libfastjson4 (>= 0.99.8), libsystemd0 (>= 246), libuuid1 (>= 2.16), zlib1g (>= 1:1.1.4), adduser, ucf\nRecommends: logrotate\nSuggests: rsyslog-mysql | rsyslog-pgsql, rsyslog-mongodb, rsyslog-doc, rsyslog-openssl | rsyslog-gnutls, rsyslog-gssapi, rsyslog-relp, apparmor (>= 2.8.96~2541-0ubuntu4~)\nConflicts: linux-kernel-log-daemon, system-log-daemon\nFilename: pool/main/r/rsyslog/rsyslog_8.2112.0-2ubuntu2_amd64.deb\nSize: 496666\nMD5sum: 3960f9557dcb937a96c7d01fe487a4c9\nSHA1: 3e79a14d63481c6f2d464c0b2a07b23408bcdfe4\nSHA256: 2dc904d70f5f33c66dc5dc2475edee98d1c706e6e4dc8be1db53a410e66ba172\nSHA512: 625b55d242e19edfc8d64386202b08788cce5431d84810cf8f0dcfddb504122ec1d138e25826a1ab0ea199fa5b6a915ef69e21053c053c7720c662d71a4c9c0f\nHomepage: https://www.rsyslog.com/\nDescription: reliable system and kernel logging daemon\nTask: minimal\nDescription-md5: c25fbd9bcc88ab95bcc33eea4228fd42"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "cron-apt@0.13.0.1",
+  "homepage": null,
+  "maintainer": "Ola Lundqvist <opal@debian.org>",
+  "original_maintainer": null,
+  "sha256": "bc3fed9b97c5a2ff9c4608a77bb843974fda4fbba018edb65725f0197d54545e",
+  "raw_entry": "Package: cron-apt\nVersion: 0.13.0.1\nInstalled-Size: 89\nMaintainer: Ola Lundqvist <opal@debian.org>\nArchitecture: all\nDepends: apt\nRecommends: liblockfile1, mail-transport-agent, cron | cron-daemon\nDescription: automatic update of packages using apt-get\nDescription-md5: 2e64c2fc7f0c5ac0fd844be065a8a152\nTag: admin::automation, admin::package-management, implemented-in::shell,\n interface::commandline, interface::daemon, role::program,\n scope::utility, suite::debian, use::downloading,\n works-with::software:package\nSection: admin\nPriority: optional\nFilename: pool/main/c/cron-apt/cron-apt_0.13.0.1_all.deb\nSize: 27292\nMD5sum: c6bd335e009663194c0db6bef40d378c\nSHA256: bc3fed9b97c5a2ff9c4608a77bb843974fda4fbba018edb65725f0197d54545e"
+}

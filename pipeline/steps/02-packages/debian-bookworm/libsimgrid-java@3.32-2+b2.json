@@ -1,0 +1,8 @@
+{
+  "package_id": "libsimgrid-java@3.32-2+b2",
+  "homepage": "https://simgrid.org/",
+  "maintainer": "Martin Quinson <mquinson@debian.org>",
+  "original_maintainer": null,
+  "sha256": "46baa69bea44c715234cfad73f72a362791126033c8825b7a214f98763e08cec",
+  "raw_entry": "Package: libsimgrid-java\nSource: simgrid (3.32-2)\nVersion: 3.32-2+b2\nInstalled-Size: 539\nMaintainer: Martin Quinson <mquinson@debian.org>\nArchitecture: amd64\nReplaces: simgrid (<< 3.11), simgrid-java\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libsimgrid3.32 (>= 3.32-2), libstdc++6 (>= 11)\nBreaks: simgrid (<< 3.11), simgrid-java\nDescription: Java bindings for the SimGrid Toolkit\nHomepage: https://simgrid.org/\nDescription-md5: 866cf43034d581d7b773cb8f40c14794\nSection: java\nPriority: optional\nFilename: pool/main/s/simgrid/libsimgrid-java_3.32-2+b2_amd64.deb\nSize: 407248\nMD5sum: e254d23d840231262c1bb380c72809fd\nSHA256: 46baa69bea44c715234cfad73f72a362791126033c8825b7a214f98763e08cec"
+}

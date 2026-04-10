@@ -1,0 +1,8 @@
+{
+  "package_id": "ettercap-common@1:0.8.3.1-11",
+  "homepage": "https://ettercap.github.io/ettercap/",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bb33fde2720423959fff01457e77d400dfe18984e201bf058627c4fc9d31ee49",
+  "raw_entry": "Package: ettercap-common\nSource: ettercap\nVersion: 1:0.8.3.1-11\nInstalled-Size: 2512\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nDepends: ethtool, geoip-database, libbsd0 (>= 0.0), libc6 (>= 2.34), libcurl4 (>= 7.16.2), libgeoip1 (>= 1.6.12), libluajit-5.1-2 (>= 2.0.4+dfsg) | libluajit2-5.1-2 (>= 2.1~), libnet1 (>= 1.1.6), libpcap0.8 (>= 0.9.8), libpcre2-8-0 (>= 10.22), libssl3 (>= 3.0.0), zlib1g (>= 1:1.1.4)\nRecommends: ettercap-graphical | ettercap-text-only\nDescription: Multipurpose sniffer/interceptor/logger for switched LAN\nHomepage: https://ettercap.github.io/ettercap/\nDescription-md5: f1d894b138f387661d0f40a8940fb185\nTag: interface::text-mode, network::scanner, role::app-data, role::program,\n uitoolkit::ncurses, use::scanning\nSection: net\nPriority: optional\nFilename: pool/main/e/ettercap/ettercap-common_0.8.3.1-11_amd64.deb\nSize: 728428\nMD5sum: 2b2b4ea24cc7867f48272802fc8237bc\nSHA256: bb33fde2720423959fff01457e77d400dfe18984e201bf058627c4fc9d31ee49"
+}

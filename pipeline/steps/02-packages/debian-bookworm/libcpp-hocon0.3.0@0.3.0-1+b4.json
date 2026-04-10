@@ -1,0 +1,8 @@
+{
+  "package_id": "libcpp-hocon0.3.0@0.3.0-1+b4",
+  "homepage": "https://github.com/puppetlabs/cpp-hocon",
+  "maintainer": "Puppet Package Maintainers <pkg-puppet-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "38f9a3dd13678dfe58705862d1c1a3704910df8e591c021e27fb987a458420f3",
+  "raw_entry": "Package: libcpp-hocon0.3.0\nSource: cpp-hocon (0.3.0-1)\nVersion: 0.3.0-1+b4\nInstalled-Size: 1501\nMaintainer: Puppet Package Maintainers <pkg-puppet-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libboost-filesystem1.74.0 (>= 1.74.0), libboost-locale1.74.0 (>= 1.74.0), libboost-regex1.74.0-icu72, libboost-thread1.74.0 (>= 1.74.0), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libleatherman1.12.1 (>= 1.12.1+dfsg), libstdc++6 (>= 11)\nDescription: C++ port of the TypesafeConfig library -- shared libraries\nMulti-Arch: same\nHomepage: https://github.com/puppetlabs/cpp-hocon\nDescription-md5: f6edb9663eb6d95a1fe1de85e4545479\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/cpp-hocon/libcpp-hocon0.3.0_0.3.0-1+b4_amd64.deb\nSize: 407948\nMD5sum: 5454ca20607b8a99d4950dd705db4d42\nSHA256: 38f9a3dd13678dfe58705862d1c1a3704910df8e591c021e27fb987a458420f3"
+}

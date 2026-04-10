@@ -1,0 +1,8 @@
+{
+  "package_id": "libguile-ssh14@0.16.2-1",
+  "homepage": "https://github.com/artyom-poptsov/guile-ssh/",
+  "maintainer": "Vagrant Cascadian <vagrant@debian.org>",
+  "original_maintainer": null,
+  "sha256": "748207ba1b23be4eef3be0b78f304afc06e73358fded3be601ffa825bd2e6233",
+  "raw_entry": "Package: libguile-ssh14\nSource: guile-ssh\nVersion: 0.16.2-1\nInstalled-Size: 124\nMaintainer: Vagrant Cascadian <vagrant@debian.org>\nArchitecture: amd64\nReplaces: libguile-ssh11, libguile-ssh12, libguile-ssh13\nDepends: guile-3.0-libs, libc6 (>= 2.4), libssh-4 (>= 0.8.0)\nBreaks: libguile-ssh11, libguile-ssh12, libguile-ssh13\nDescription: guile bindings for libssh\nHomepage: https://github.com/artyom-poptsov/guile-ssh/\nDescription-md5: 5fb0b75fd26301e0797a87e44a8b051c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/guile-ssh/libguile-ssh14_0.16.2-1_amd64.deb\nSize: 32336\nMD5sum: c9fce8322b4b989af4bf65e58b793664\nSHA256: 748207ba1b23be4eef3be0b78f304afc06e73358fded3be601ffa825bd2e6233"
+}

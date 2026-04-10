@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc@4:11.2.0-1ubuntu1",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "be895c1a9611905254f818c41092f147f5f2a566f87f1817b5c36d977020bea7",
+  "raw_entry": "Package: gcc\nArchitecture: amd64\nVersion: 4:11.2.0-1ubuntu1\nPriority: optional\nSection: devel\nSource: gcc-defaults (1.193ubuntu1)\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 50\nProvides: c-compiler, gcc-x86-64-linux-gnu (= 4:11.2.0-1ubuntu1)\nDepends: cpp (= 4:11.2.0-1ubuntu1), gcc-11 (>= 11.2.0-1~)\nRecommends: libc6-dev | libc-dev\nSuggests: gcc-multilib, make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb, gcc-doc\nConflicts: gcc-doc (<< 1:2.95.3)\nFilename: pool/main/g/gcc-defaults/gcc_11.2.0-1ubuntu1_amd64.deb\nSize: 5112\nMD5sum: 5cc3273b99ad19d1e7029c7411873c6f\nSHA1: def88673d4fd2c7620fdba33e77287ec43cb8305\nSHA256: be895c1a9611905254f818c41092f147f5f2a566f87f1817b5c36d977020bea7\nSHA512: 4f8d51089dc511f0da886fa577299078693f0b9383a5b4f6c96f27a590741a0c4c67c0c0964d6fa89a7aac866632e8f10a95496f0696e5149ec3b469ddda74f5\nDescription: GNU C compiler\nTask: ubuntustudio-video, ubuntustudio-publishing, ubuntu-mate-core, ubuntu-mate-desktop\nDescription-md5: c7efd71c7c651a9ac8b2adf36b137790\nBuild-Essential: yes"
+}

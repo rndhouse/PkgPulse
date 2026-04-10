@@ -1,0 +1,8 @@
+{
+  "package_id": "libboost1.74-tools-dev@1.74.0+ds1-21",
+  "homepage": "https://www.boost.org/",
+  "maintainer": "Debian Boost Team <team+boost@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5114eb4f11d1b5f010818f036e28f9e7f4cbc62bb661f20ea7bc9e30f3d93c01",
+  "raw_entry": "Package: libboost1.74-tools-dev\nSource: boost1.74\nVersion: 1.74.0+ds1-21\nInstalled-Size: 7300\nMaintainer: Debian Boost Team <team+boost@tracker.debian.org>\nArchitecture: amd64\nReplaces: bjam, boost-build, libboost1.49-dev, libboost1.53-dev, libboost1.53-tools-dev\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)\nSuggests: xsltproc, doxygen, docbook-xml (>= 4.2), docbook-xsl (>= 1.73.2), default-jdk (>= 1.4), fop (>= 0.94)\nConflicts: bjam, boost-build, libboost1.49-dev, libboost1.53-tools-dev, libboost1.54-tools-dev, libboost1.55-tools-dev, libboost1.57-tools-dev, libboost1.58-tools-dev, libboost1.60-tools-dev, libboost1.61-tools-dev, libboost1.62-tools-dev, libboost1.63-tools-dev, libboost1.65-tools-dev, libboost1.67-tools-dev, libboost1.70-tools-dev, libboost1.71-tools-dev\nDescription: Boost C++ Libraries development tools\nMulti-Arch: foreign\nHomepage: https://www.boost.org/\nDescription-md5: b20d39e2efe0c14e144ce9d2c5d01d38\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/b/boost1.74/libboost1.74-tools-dev_1.74.0+ds1-21_amd64.deb\nSize: 1428328\nMD5sum: 076bad6b55bd9b611871ac56a8138ace\nSHA256: 5114eb4f11d1b5f010818f036e28f9e7f4cbc62bb661f20ea7bc9e30f3d93c01"
+}

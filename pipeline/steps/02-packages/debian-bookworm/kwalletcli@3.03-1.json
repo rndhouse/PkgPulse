@@ -1,0 +1,8 @@
+{
+  "package_id": "kwalletcli@3.03-1",
+  "homepage": "http://www.mirbsd.org/kwalletcli.htm",
+  "maintainer": "Thorsten Glaser <tg@mirbsd.de>",
+  "original_maintainer": null,
+  "sha256": "484cc61b1d6ff290e2b3ec94c2b81bde025798e8cf521960db9a242a356e260d",
+  "raw_entry": "Package: kwalletcli\nVersion: 3.03-1\nInstalled-Size: 190\nMaintainer: Thorsten Glaser <tg@mirbsd.de>\nArchitecture: amd64\nProvides: ssh-askpass\nDepends: libc6 (>= 2.8), libgcc-s1 (>= 3.0), libkf5coreaddons5 (>= 4.99.0), libkf5i18n5 (>= 4.97.0), libkf5wallet-bin, libkf5wallet5 (>= 4.96.0), libqt5core5a (>= 5.15.1), libqt5widgets5 (>= 5.0.2), libstdc++6 (>= 4.1.1), mksh\nRecommends: gnupg-agent, kwalletmanager, pinentry-curses | pinentry-fltk | pinentry-gnome3 | pinentry-gtk2 | pinentry-qt | pinentry-tty | pinentry-x2go | pinentry, openssh-client\nEnhances: gajim\nDescription: command line interface to the KDE Wallet\nMulti-Arch: foreign\nHomepage: http://www.mirbsd.org/kwalletcli.htm\nDescription-md5: 481b43e5861eaccf1bfa48a20cfc9c3b\nTag: admin::TODO, devel::lang:c, devel::library, implemented-in::c,\n implemented-in::c++, implemented-in::shell, interface::commandline,\n interface::graphical, interface::x11, made-of::icons, made-of::man,\n made-of::svg, role::devel-lib, role::documentation, role::plugin,\n role::program, scope::utility, security::TODO, suite::bsd, suite::kde,\n uitoolkit::qt, use::storing, works-with::TODO, x11::application\nSection: kde\nPriority: optional\nFilename: pool/main/k/kwalletcli/kwalletcli_3.03-1_amd64.deb\nSize: 71260\nMD5sum: b920d02e721dbf04b9a48390338f91cf\nSHA256: 484cc61b1d6ff290e2b3ec94c2b81bde025798e8cf521960db9a242a356e260d"
+}

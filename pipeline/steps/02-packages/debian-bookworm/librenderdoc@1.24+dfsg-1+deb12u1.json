@@ -1,0 +1,8 @@
+{
+  "package_id": "librenderdoc@1.24+dfsg-1+deb12u1",
+  "homepage": "https://renderdoc.org/",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f3784061fd747e308e9e4ca1ff3450dbc7c69b6a2d4f1aefc42d0fbb82e834b5",
+  "raw_entry": "Package: librenderdoc\nSource: renderdoc\nVersion: 1.24+dfsg-1+deb12u1\nInstalled-Size: 25794\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nReplaces: renderdoc (<< 1.11+dfsg-2~)\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.4), libstb0 (>= 0.0~git20180212.15.e6afb9c), libstdc++6 (>= 11), libx11-6, libxcb-keysyms1 (>= 0.4.0), libxcb1, spirv-tools\nBreaks: renderdoc (<< 1.11+dfsg-2~)\nDescription: Stand-alone graphics debugging tool -- library\nHomepage: https://renderdoc.org/\nDescription-md5: 3aaad403cb91ccb197312445d72ffca9\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/r/renderdoc/librenderdoc_1.24+dfsg-1+deb12u1_amd64.deb\nSize: 6946508\nMD5sum: 6bae67cec87e5193d4abb84a4ba52f23\nSHA256: f3784061fd747e308e9e4ca1ff3450dbc7c69b6a2d4f1aefc42d0fbb82e834b5"
+}

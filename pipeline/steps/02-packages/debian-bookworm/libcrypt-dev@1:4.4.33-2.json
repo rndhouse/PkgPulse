@@ -1,0 +1,8 @@
+{
+  "package_id": "libcrypt-dev@1:4.4.33-2",
+  "homepage": null,
+  "maintainer": "Marco d'Itri <md@linux.it>",
+  "original_maintainer": null,
+  "sha256": "81ccd29130f75a9e3adabc80e61921abff42f76761e1f792fa2d1bb69af7f52f",
+  "raw_entry": "Package: libcrypt-dev\nSource: libxcrypt\nVersion: 1:4.4.33-2\nInstalled-Size: 341\nMaintainer: Marco d'Itri <md@linux.it>\nArchitecture: amd64\nReplaces: libc6-dev (<< 2.29-4), libcrypt1-dev, libcrypt2-dev, manpages-dev (<< 5.01-1)\nProvides: libcrypt1-dev\nDepends: libcrypt1 (= 1:4.4.33-2)\nConflicts: libcrypt1-dev, libcrypt2-dev\nBreaks: libc6-dev (<< 2.29-4), manpages-dev (<< 5.01-1)\nDescription: libcrypt development files\nMulti-Arch: same\nDescription-md5: 57b963c0e5a2d004866e4d1cb1b09b78\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libx/libxcrypt/libcrypt-dev_4.4.33-2_amd64.deb\nSize: 118144\nMD5sum: 6aff917e5eff8479be04b8cb1ae6b340\nSHA256: 81ccd29130f75a9e3adabc80e61921abff42f76761e1f792fa2d1bb69af7f52f"
+}

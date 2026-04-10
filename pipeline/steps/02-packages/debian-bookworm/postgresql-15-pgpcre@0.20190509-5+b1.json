@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-pgpcre@0.20190509-5+b1",
+  "homepage": "https://github.com/petere/pgpcre",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0f5429fa471d07bec0c2078774dd67a60a60e0f2fd5258e2cd135cb3e83273b0",
+  "raw_entry": "Package: postgresql-15-pgpcre\nSource: pgpcre (0.20190509-5)\nVersion: 0.20190509-5+b1\nInstalled-Size: 57\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nDepends: postgresql-15, postgresql-15-jit-llvm (>= 14), libc6 (>= 2.14), libpcre3\nDescription: Perl Compatible Regular Expressions (PCRE) extension for PostgreSQL\nHomepage: https://github.com/petere/pgpcre\nDescription-md5: 42e5370b3c7752183cb9e02b2a9ac14c\nSection: database\nPriority: optional\nFilename: pool/main/p/pgpcre/postgresql-15-pgpcre_0.20190509-5+b1_amd64.deb\nSize: 19148\nMD5sum: 2464d5113551dd251bce965d8484c676\nSHA256: 0f5429fa471d07bec0c2078774dd67a60a60e0f2fd5258e2cd135cb3e83273b0"
+}

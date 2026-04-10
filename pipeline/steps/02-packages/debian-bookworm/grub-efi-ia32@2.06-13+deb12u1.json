@@ -1,0 +1,8 @@
+{
+  "package_id": "grub-efi-ia32@2.06-13+deb12u1",
+  "homepage": "https://www.gnu.org/software/grub/",
+  "maintainer": "GRUB Maintainers <pkg-grub-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "8ea584581ac8b6b9d9e3029185b69f6de4737e3ceca4755c16bdb26d3692d3b2",
+  "raw_entry": "Package: grub-efi-ia32\nSource: grub2\nVersion: 2.06-13+deb12u1\nInstalled-Size: 176\nMaintainer: GRUB Maintainers <pkg-grub-devel@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: grub, grub-common (<= 1.97~beta2-1), grub-coreboot, grub-efi, grub-efi-amd64, grub-ieee1275, grub-legacy, grub-pc, grub2 (<< 2.06-13+deb12u1)\nDepends: debconf (>= 0.5) | debconf-2.0, grub-common (= 2.06-13+deb12u1), grub2-common (= 2.06-13+deb12u1), grub-efi-ia32-bin (= 2.06-13+deb12u1), ucf\nConflicts: elilo, grub (<< 0.97-54), grub-coreboot, grub-efi-amd64, grub-ieee1275, grub-legacy, grub-pc, grub-xen\nDescription: GRand Unified Bootloader, version 2 (EFI-IA32 version)\nMulti-Arch: foreign\nHomepage: https://www.gnu.org/software/grub/\nDescription-md5: b87b1ad90490c4debbe551521ed2934e\nSection: admin\nPriority: optional\nFilename: pool/main/g/grub2/grub-efi-ia32_2.06-13+deb12u1_amd64.deb\nSize: 45688\nMD5sum: 9980b5769fbcf61bb82b5f30df2d1e44\nSHA256: 8ea584581ac8b6b9d9e3029185b69f6de4737e3ceca4755c16bdb26d3692d3b2"
+}

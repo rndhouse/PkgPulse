@@ -1,0 +1,8 @@
+{
+  "package_id": "ocaml-base@4.13.1-4",
+  "homepage": "https://ocaml.org/",
+  "maintainer": "Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c0b44b8aa8045dba80d8328241b439aa8ef47429a87867f1ef2de65f27cb59f5",
+  "raw_entry": "Package: ocaml-base\nSource: ocaml\nVersion: 4.13.1-4\nInstalled-Size: 2488\nMaintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>\nArchitecture: amd64\nReplaces: ocaml-base-nox (<< 4.13)\nProvides: libseq-ocaml, libstdlib-shims-ocaml, libuchar-ocaml, ocaml-base-4.13.1\nDepends: libc6 (>= 2.35)\nBreaks: ocaml-base-nox (<< 4.13)\nDescription: Runtime system for OCaml bytecode executables\nHomepage: https://ocaml.org/\nDescription-md5: 1dce932413008d62caaead07f3e76f38\nTag: devel::lang:ocaml, devel::runtime, implemented-in::ocaml,\n interface::graphical, interface::x11, role::program, role::shared-lib,\n uitoolkit::tk, x11::application\nSection: ocaml\nPriority: optional\nFilename: pool/main/o/ocaml/ocaml-base_4.13.1-4_amd64.deb\nSize: 667508\nMD5sum: d94b57e3736e802aea323e396e4f598a\nSHA256: c0b44b8aa8045dba80d8328241b439aa8ef47429a87867f1ef2de65f27cb59f5"
+}

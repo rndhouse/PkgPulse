@@ -1,0 +1,73 @@
+{
+  "requested_owner": "mirage",
+  "package_count": 35,
+  "canonical_repo_count": 14,
+  "sample_repo_slugs": [
+    "mirage/alcotest",
+    "mirage/bigarray-compat",
+    "mirage/ca-certs",
+    "mirage/eqaf",
+    "mirage/mirage-crypto",
+    "mirage/mmap",
+    "mirage/ocaml-base64",
+    "mirage/ocaml-cohttp",
+    "mirage/ocaml-conduit",
+    "mirage/ocaml-cstruct",
+    "mirage/ocaml-hex",
+    "mirage/ocaml-ipaddr",
+    "mirage/ocaml-magic-mime",
+    "mirage/ocaml-uri"
+  ],
+  "sample_package_ids": [
+    "libalcotest-ocaml-dev@1.6.0-1+b1",
+    "libbase64-ocaml-dev@3.5.0-1+b1",
+    "libbase64-ocaml@3.5.0-1+b1",
+    "libbigarray-compat-ocaml-dev@1.1.0-1",
+    "libbigarray-compat-ocaml@1.1.0-1",
+    "libca-certs-ocaml-dev@0.2.3-1+b2",
+    "libca-certs-ocaml@0.2.3-1+b2",
+    "libcohttp-lwt-jsoo-ocaml-dev@4.0.0-3+b5",
+    "libcohttp-lwt-jsoo-ocaml@4.0.0-3+b5",
+    "libcohttp-lwt-ocaml-dev@4.0.0-3+b5",
+    "libcohttp-lwt-ocaml@4.0.0-3+b5",
+    "libcohttp-lwt-unix-ocaml-dev@4.0.0-3+b5",
+    "libcohttp-lwt-unix-ocaml@4.0.0-3+b5",
+    "libcohttp-ocaml-dev@4.0.0-3+b5",
+    "libcohttp-ocaml@4.0.0-3+b5",
+    "libconduit-lwt-ocaml-dev@4.0.2-3+b10",
+    "libconduit-lwt-ocaml@4.0.2-3+b10",
+    "libconduit-ocaml-dev@4.0.2-3+b10",
+    "libconduit-ocaml@4.0.2-3+b10",
+    "libcstruct-ocaml-dev@6.1.1-1+b1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stderr.txt",
+  "batch_elapsed_ms": 283289,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "medium",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "MirageOS",
+      "responsive_steward_kind": "project_org",
+      "suggested_responsive_steward_slug": "mirageos",
+      "suggested_primary_github_owner": "mirage",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Durable project/community identity around MirageOS with a stable upstream home."
+    }
+  }
+}

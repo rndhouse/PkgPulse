@@ -1,0 +1,8 @@
+{
+  "package_id": "science-neuroscience-modeling@1.14.5",
+  "homepage": "https://wiki.debian.org/DebianScience/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7fd66c8ff927bbd35a3f58ae2f016442440a0dc949b2b99ef1c17b00983f7b2e",
+  "raw_entry": "Package: science-neuroscience-modeling\nSource: debian-science\nVersion: 1.14.5\nInstalled-Size: 31\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: science-config (= 1.14.5), science-tasks (= 1.14.5)\nRecommends: neuron, python3-brian\nSuggests: cnrun, invt, moose, nest, pcsim, python3-pynn, xppaut\nDescription: Debian Science packages for modeling of neural systems\nHomepage: https://wiki.debian.org/DebianScience/\nDescription-md5: 073c70932ac5d18a3a8d34aa70d760b5\nTag: role::metapackage, suite::debian\nSection: science\nPriority: optional\nFilename: pool/main/d/debian-science/science-neuroscience-modeling_1.14.5_all.deb\nSize: 10488\nMD5sum: 4bb43de219c97b6fb4d1f938b4e144fc\nSHA256: 7fd66c8ff927bbd35a3f58ae2f016442440a0dc949b2b99ef1c17b00983f7b2e"
+}

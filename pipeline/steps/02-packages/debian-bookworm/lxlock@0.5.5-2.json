@@ -1,0 +1,8 @@
+{
+  "package_id": "lxlock@0.5.5-2",
+  "homepage": "http://www.lxde.org/",
+  "maintainer": "Debian LXDE Maintainers <pkg-lxde-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c40808ab9aa3724a0758558a9ee49595ddc0e7f1fffaefc76b8edcd94034aaf4",
+  "raw_entry": "Package: lxlock\nSource: lxsession\nVersion: 0.5.5-2\nInstalled-Size: 23\nMaintainer: Debian LXDE Maintainers <pkg-lxde-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: lxsession (<< 0.5.3-1)\nDepends: light-locker | xscreensaver | gnome-screensaver | i3lock | suckless-tools | slim\nBreaks: lxsession (<< 0.5.3-1)\nDescription: simple locking utility for LXDE\nMulti-Arch: foreign\nHomepage: http://www.lxde.org/\nDescription-md5: c620dcfc7bafcc2200b56eb982c4eeea\nSection: x11\nPriority: optional\nFilename: pool/main/l/lxsession/lxlock_0.5.5-2_all.deb\nSize: 9588\nMD5sum: 85792fde6a4511d2990eb6fbbc2eadfc\nSHA256: c40808ab9aa3724a0758558a9ee49595ddc0e7f1fffaefc76b8edcd94034aaf4"
+}

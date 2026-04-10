@@ -1,0 +1,8 @@
+{
+  "package_id": "libllvm14@1:14.0.0-1ubuntu1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "sha256": "f22411c833909b3e4fdfd2f182974302d70c114a799499def6f005c7a2d07854",
+  "raw_entry": "Package: libllvm14\nArchitecture: amd64\nVersion: 1:14.0.0-1ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: llvm-toolchain-14\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 106918\nDepends: libc6 (>= 2.34), libedit2 (>= 2.11-20080614-0), libffi8 (>= 3.4), libgcc-s1 (>= 3.3), libstdc++6 (>= 12), libtinfo6 (>= 6), libxml2 (>= 2.7.4), zlib1g (>= 1:1.2.0)\nFilename: pool/main/l/llvm-toolchain-14/libllvm14_14.0.0-1ubuntu1_amd64.deb\nSize: 24009152\nMD5sum: e4b3510371f248e57c1c6e44fcefcb36\nSHA1: cc9fffefcc76c4af648a9634868926e8052388a4\nSHA256: f22411c833909b3e4fdfd2f182974302d70c114a799499def6f005c7a2d07854\nSHA512: 00b890240a896200e098dbb22d1329e7a54b0552729e0ed38afedfcfbc7f541925798f5891c8125abc393fcee038b01968884c80455d293e3010b2fce13b869e\nHomepage: https://www.llvm.org/\nDescription: Modular compiler and toolchain technologies, runtime library\nTask: postgresql-server\nDescription-md5: a8854f4edf76a8c14ce34dc209bd1d11"
+}

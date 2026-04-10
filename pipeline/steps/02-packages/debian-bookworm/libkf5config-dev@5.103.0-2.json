@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5config-dev@5.103.0-2",
+  "homepage": "https://invent.kde.org/frameworks/kconfig",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f92645ecadcc636e70267042a4ede120fc15d6cb6c1c55250a6c191196df1603",
+  "raw_entry": "Package: libkf5config-dev\nSource: kconfig\nVersion: 5.103.0-2\nInstalled-Size: 313\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: libkf5config-bin-dev (<< 5.42)\nDepends: libkf5config-bin (= 5.103.0-2), libkf5config-dev-bin (= 5.103.0-2), libkf5configcore5 (= 5.103.0-2), libkf5configgui5 (= 5.103.0-2), libkf5configqml5 (= 5.103.0-2), qtbase5-dev (>= 5.15.2~)\nRecommends: libkf5config-doc (= 5.103.0-2)\nBreaks: libkf5config-bin-dev (<< 5.42)\nDescription: configuration settings framework for Qt\nMulti-Arch: same\nHomepage: https://invent.kde.org/frameworks/kconfig\nDescription-md5: aa8de003e187a24093cac03ccf62dae4\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/k/kconfig/libkf5config-dev_5.103.0-2_amd64.deb\nSize: 46196\nMD5sum: 1d6bc96bf69102c56ff42f5e74e82649\nSHA256: f92645ecadcc636e70267042a4ede120fc15d6cb6c1c55250a6c191196df1603"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libk5crypto3@1.20.1-2+deb12u4",
+  "homepage": "https://web.mit.edu/kerberos/",
+  "maintainer": "Sam Hartman <hartmans@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b921355ee030582117aadd95a9f08de341867921a277803ae7e520be2ac9786d",
+  "raw_entry": "Package: libk5crypto3\nSource: krb5\nVersion: 1.20.1-2+deb12u4\nInstalled-Size: 261\nMaintainer: Sam Hartman <hartmans@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libkrb5support0 (>= 1.20)\nSuggests: krb5-doc, krb5-user\nBreaks: libgssapi-krb5-2 (<= 1.18~), libkrb5-3 (<= 1.18~)\nDescription: MIT Kerberos runtime libraries - Crypto Library\nMulti-Arch: same\nHomepage: https://web.mit.edu/kerberos/\nDescription-md5: 4b107bcb8481fee0b8b11744a386a6b0\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/krb5/libk5crypto3_1.20.1-2+deb12u4_amd64.deb\nSize: 79808\nMD5sum: 031d19c6f813176850149b10bc6e233e\nSHA256: b921355ee030582117aadd95a9f08de341867921a277803ae7e520be2ac9786d"
+}

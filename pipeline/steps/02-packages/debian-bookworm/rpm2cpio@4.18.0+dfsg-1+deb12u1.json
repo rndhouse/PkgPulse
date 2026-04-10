@@ -1,0 +1,8 @@
+{
+  "package_id": "rpm2cpio@4.18.0+dfsg-1+deb12u1",
+  "homepage": "https://rpm.org/",
+  "maintainer": "RPM packaging team <team+pkg-rpm@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1bb696f7f30a1ae26cae53a90a635cc7d6562860b25ece0b6618c2a03589ced2",
+  "raw_entry": "Package: rpm2cpio\nSource: rpm\nVersion: 4.18.0+dfsg-1+deb12u1\nInstalled-Size: 1549\nMaintainer: RPM packaging team <team+pkg-rpm@tracker.debian.org>\nArchitecture: amd64\nDepends: libarchive13 (>= 3.0.4), libc6 (>= 2.34), libpopt0 (>= 1.14), librpm9 (>= 4.14.0+dfsg1), librpmio9 (>= 4.14.0+dfsg1), rpm-common (= 4.18.0+dfsg-1+deb12u1)\nSuggests: rpm-i18n\nDescription: tool to convert RPM package to CPIO archive\nMulti-Arch: foreign\nHomepage: https://rpm.org/\nDescription-md5: 40ab460ae975fb68939c5b31c0e7dc8e\nTag: admin::file-distribution, admin::forensics, devel::packaging,\n implemented-in::c, interface::commandline, role::program,\n scope::utility, use::storing, works-with::archive, works-with::file,\n works-with::software:package\nSection: admin\nPriority: optional\nFilename: pool/main/r/rpm/rpm2cpio_4.18.0+dfsg-1+deb12u1_amd64.deb\nSize: 1547220\nMD5sum: d48f28a3da3e7320765a82f3f7c847a2\nSHA256: 1bb696f7f30a1ae26cae53a90a635cc7d6562860b25ece0b6618c2a03589ced2"
+}

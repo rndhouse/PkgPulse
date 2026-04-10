@@ -1,0 +1,8 @@
+{
+  "package_id": "libomp-15-dev@1:15.0.6-4+b1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "abef403806d30d16529d4a959515fdff1fc9e8413bdc4f2a8b1358e686696ae3",
+  "raw_entry": "Package: libomp-15-dev\nSource: llvm-toolchain-15 (1:15.0.6-4)\nVersion: 1:15.0.6-4+b1\nInstalled-Size: 12442\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libomp-x.y-dev\nProvides: libomp-x.y-dev\nDepends: libomp5-15 (= 1:15.0.6-4+b1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libllvm15, libstdc++6 (>= 11)\nSuggests: libomp-15-doc\nConflicts: libomp-x.y-dev\nBreaks: libiomp-dev (<< 3.7-1), libomp-dev (<< 44)\nDescription: LLVM OpenMP runtime - dev package\nHomepage: https://www.llvm.org/\nDescription-md5: 6f692a0e089a2d4587b533b4f246db62\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-15/libomp-15-dev_15.0.6-4+b1_amd64.deb\nSize: 396588\nMD5sum: 458e9b2a6275c97cd1db489b9f715473\nSHA256: abef403806d30d16529d4a959515fdff1fc9e8413bdc4f2a8b1358e686696ae3"
+}

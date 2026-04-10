@@ -1,0 +1,8 @@
+{
+  "package_id": "zlib1g@1:1.2.11.dfsg-2ubuntu9",
+  "homepage": "http://zlib.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Mark Brown <broonie@debian.org>",
+  "sha256": "52449467942cc943d651fd16867014e9339f3657935fc09b75b3347aa5a78066",
+  "raw_entry": "Package: zlib1g\nArchitecture: amd64\nVersion: 1:1.2.11.dfsg-2ubuntu9\nMulti-Arch: same\nPriority: required\nSection: libs\nSource: zlib\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Mark Brown <broonie@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 164\nProvides: libz1\nDepends: libc6 (>= 2.14)\nConflicts: zlib1 (<= 1:1.0.4-7)\nBreaks: libxml2 (<< 2.7.6.dfsg-2), texlive-binaries (<< 2009-12)\nFilename: pool/main/z/zlib/zlib1g_1.2.11.dfsg-2ubuntu9_amd64.deb\nSize: 58236\nMD5sum: c0a7cdc224e497bd07f3ae1b2ab51876\nSHA1: 99db3656ba7b60e3cbbe312022769be33d6eaa28\nSHA256: 52449467942cc943d651fd16867014e9339f3657935fc09b75b3347aa5a78066\nSHA512: 87fa672c15f71ffad6780bdfceec684c2ea4fc2220e7554758fabeefa35a64c4ae3ed79a77709e11a7e2f4d7a02a83527334dc3837bf9e62fe882cf4534d676e\nHomepage: http://zlib.net/\nDescription: compression library - runtime\nTask: minimal, server-minimal\nDescription-md5: 567f396aeeb2b2b63295099aed237057"
+}

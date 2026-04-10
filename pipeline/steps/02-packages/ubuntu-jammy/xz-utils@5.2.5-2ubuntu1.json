@@ -1,0 +1,8 @@
+{
+  "package_id": "xz-utils@5.2.5-2ubuntu1",
+  "homepage": "https://tukaani.org/xz/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Jonathan Nieder <jrnieder@gmail.com>",
+  "sha256": "6b5dff988d74cc9b52eaca0c2f843f2330dcdccf981f88d8181009dd3881a7ba",
+  "raw_entry": "Package: xz-utils\nArchitecture: amd64\nVersion: 5.2.5-2ubuntu1\nMulti-Arch: foreign\nPriority: standard\nSection: utils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Jonathan Nieder <jrnieder@gmail.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 372\nProvides: lzma\nDepends: libc6 (>= 2.34), liblzma5 (>= 5.2.2)\nConflicts: lzma (<< 9.22-1), xz-lzma\nBreaks: lzip (<< 1.8~rc2)\nReplaces: lzip (<< 1.8~rc2), xz-lzma\nFilename: pool/main/x/xz-utils/xz-utils_5.2.5-2ubuntu1_amd64.deb\nSize: 84820\nMD5sum: ce61ad8ce695bf50162d0c06a1319ae9\nSHA1: a625d6f5dbdfe5f423a237b4a33c62547e50db48\nSHA256: 6b5dff988d74cc9b52eaca0c2f843f2330dcdccf981f88d8181009dd3881a7ba\nSHA512: fbb66b268ac2854c5da2c7233a746b2b1d2387d070acf4c609ee13c4cedcf2653151119adc44fa9740d2ccb1b0b5807f90fac568aec03f56d41dbb3b9b0f31ac\nHomepage: https://tukaani.org/xz/\nDescription: XZ-format compression utilities\nTask: standard, server-minimal\nDescription-md5: ea97a558c8575aebbed2c11cbd20e0f2\nBuild-Essential: yes"
+}

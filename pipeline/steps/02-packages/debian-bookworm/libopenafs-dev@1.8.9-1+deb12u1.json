@@ -1,0 +1,8 @@
+{
+  "package_id": "libopenafs-dev@1.8.9-1+deb12u1",
+  "homepage": "http://www.openafs.org/",
+  "maintainer": "Benjamin Kaduk <kaduk@mit.edu>",
+  "original_maintainer": null,
+  "sha256": "7c33581f948b354633b2da75b4236ad7d740f512c8117a6e740bb66d3e2996b8",
+  "raw_entry": "Package: libopenafs-dev\nSource: openafs\nVersion: 1.8.9-1+deb12u1\nInstalled-Size: 12148\nMaintainer: Benjamin Kaduk <kaduk@mit.edu>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libafsauthent2 (= 1.8.9-1+deb12u1), libafsrpc2 (= 1.8.9-1+deb12u1), libkopenafs2 (= 1.8.9-1+deb12u1)\nSuggests: openafs-doc\nConflicts: arla-dev, liblwp-dev\nDescription: AFS distributed filesystem development libraries\nHomepage: http://www.openafs.org/\nDescription-md5: b6f316eebfa1cc038bb9afed528de9fc\nTag: devel::lang:c, devel::library, implemented-in::c, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/o/openafs/libopenafs-dev_1.8.9-1+deb12u1_amd64.deb\nSize: 1534688\nMD5sum: 865db58084d58ab5a9a68c35c0f2469a\nSHA256: 7c33581f948b354633b2da75b4236ad7d740f512c8117a6e740bb66d3e2996b8"
+}

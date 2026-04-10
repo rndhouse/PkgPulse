@@ -1,0 +1,8 @@
+{
+  "package_id": "libkrb5-dbg@1.20.1-2+deb12u4",
+  "homepage": "https://web.mit.edu/kerberos/",
+  "maintainer": "Sam Hartman <hartmans@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f0bc8fa47fff26bb2a260d3cc052cd1e4cd0e8d49745bdccab1d4b566468e188",
+  "raw_entry": "Package: libkrb5-dbg\nSource: krb5\nVersion: 1.20.1-2+deb12u4\nInstalled-Size: 2516\nMaintainer: Sam Hartman <hartmans@debian.org>\nArchitecture: amd64\nDepends: libkrb5-3 (= 1.20.1-2+deb12u4) | libk5crypto3 (= 1.20.1-2+deb12u4) | libkrb5support0 (= 1.20.1-2+deb12u4)\nDescription: debugging files for MIT Kerberos\nMulti-Arch: same\nHomepage: https://web.mit.edu/kerberos/\nBuild-Ids: 6c04ab726678d708c16ab40660b7640def51fa2e 7c134838ed355433d087bf858f23bc84e5cb44a8 53a9e0349bf513e840d60bb4f56b6426f6c3f8af 4510fdbb225640c41903ce2d3dc789f48405d24b da4c516fd8acf45bb87369d37ac83b1eeb5885e5 29dd9dc123a38d861893e2870a72f43fc15edff9 71b39dee94f8d3aee467c729d5b136155af10b9f 7c59fe33ba24a5fa298a39fa84b2c47b8304615e d6771bc5128f3968600e5a081c3b9e4e3392856f 2594fb61dabab8ce75079b9a44653e9a3e013a83\nDescription-md5: 943dd1af23ccc316b4f620ded24f9212\nTag: role::debug-symbols\nSection: debug\nPriority: optional\nFilename: pool/main/k/krb5/libkrb5-dbg_1.20.1-2+deb12u4_amd64.deb\nSize: 2181648\nMD5sum: debab3b1d888fc03c6c032c0402967a8\nSHA256: f0bc8fa47fff26bb2a260d3cc052cd1e4cd0e8d49745bdccab1d4b566468e188"
+}

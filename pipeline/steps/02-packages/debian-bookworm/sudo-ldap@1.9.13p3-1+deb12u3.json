@@ -1,0 +1,8 @@
+{
+  "package_id": "sudo-ldap@1.9.13p3-1+deb12u3",
+  "homepage": "https://www.sudo.ws/",
+  "maintainer": "Sudo Maintainers <sudo@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d7d297e413c11aa4e5f8b35d1cbb1f36c24492acc9bec9b8b6b8583bb0ec36b8",
+  "raw_entry": "Package: sudo-ldap\nSource: sudo\nVersion: 1.9.13p3-1+deb12u3\nInstalled-Size: 6128\nMaintainer: Sudo Maintainers <sudo@packages.debian.org>\nArchitecture: amd64\nReplaces: sudo\nProvides: sudo\nDepends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), libldap-2.5-0 (>= 2.5.4), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), zlib1g (>= 1:1.2.0.2), libnss-sudo, libpam-modules\nPre-Depends: init-system-helpers (>= 1.54~)\nConflicts: sudo\nDescription: Provide limited super user privileges (with LDAP support)\nHomepage: https://www.sudo.ws/\nDescription-md5: 3318a37fc501904caeaa4a7201f6206e\nTag: admin::login, admin::user-management, implemented-in::c,\n interface::commandline, protocol::ldap, role::program, scope::utility,\n security::authentication, use::login\nSection: admin\nPriority: optional\nFilename: pool/main/s/sudo/sudo-ldap_1.9.13p3-1+deb12u3_amd64.deb\nSize: 1927412\nMD5sum: 9e73a9e6fc7afdbdb548ca0e174fbe1a\nSHA256: d7d297e413c11aa4e5f8b35d1cbb1f36c24492acc9bec9b8b6b8583bb0ec36b8"
+}

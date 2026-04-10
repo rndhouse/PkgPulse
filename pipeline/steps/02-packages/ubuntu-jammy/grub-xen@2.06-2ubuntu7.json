@@ -1,0 +1,8 @@
+{
+  "package_id": "grub-xen@2.06-2ubuntu7",
+  "homepage": "https://www.gnu.org/software/grub/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "GRUB Maintainers <pkg-grub-devel@alioth-lists.debian.net>",
+  "sha256": "d73fff1fd29b52cc2d7f93e8ed84345637f8d9bf9f584e55d61820e066516d03",
+  "raw_entry": "Package: grub-xen\nArchitecture: amd64\nVersion: 2.06-2ubuntu7\nMulti-Arch: foreign\nPriority: extra\nSection: admin\nSource: grub2\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: GRUB Maintainers <pkg-grub-devel@alioth-lists.debian.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 187\nDepends: debconf (>= 0.5) | debconf-2.0, grub-common (= 2.06-2ubuntu7), grub2-common (= 2.06-2ubuntu7), grub-xen-bin (= 2.06-2ubuntu7), ucf\nConflicts: grub (<< 0.97-54), grub-coreboot, grub-efi-amd64, grub-efi-ia32, grub-ieee1275, grub-legacy, grub-pc\nFilename: pool/main/g/grub2/grub-xen_2.06-2ubuntu7_amd64.deb\nSize: 49976\nMD5sum: 83fc26fa6bcb70b300f59eb80f1efcb6\nSHA1: 95a719cf6aa7c801171b94eba3e2bcf474b066ad\nSHA256: d73fff1fd29b52cc2d7f93e8ed84345637f8d9bf9f584e55d61820e066516d03\nSHA512: 534c4f4a6e2ce99d35d9ebd9e960df8e3984d7cce95c7599fd5fbe9fb27a9a753718f55f1cb7912c74e23ab4e44369f21cc72a06e26ec849b903c840e6ecd9ff\nHomepage: https://www.gnu.org/software/grub/\nDescription: GRand Unified Bootloader, version 2 (Xen version)\nDescription-md5: 2eceba62a74d5d7f9e98f3a6f5d2a1d1"
+}

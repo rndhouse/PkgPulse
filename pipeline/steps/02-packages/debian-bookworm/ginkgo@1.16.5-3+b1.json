@@ -1,0 +1,8 @@
+{
+  "package_id": "ginkgo@1.16.5-3+b1",
+  "homepage": "https://github.com/onsi/ginkgo",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cca5694000505dc748f80868ea5147b73eebd63ec100062c5f09ce1af6707e63",
+  "raw_entry": "Package: ginkgo\nSource: golang-ginkgo (1.16.5-3)\nVersion: 1.16.5-3+b1\nInstalled-Size: 8414\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: amd64\nReplaces: golang-ginkgo-dev (<< 1.12.0-5~)\nDepends: libc6 (>= 2.34)\nBreaks: golang-ginkgo-dev (<< 1.12.0-5~)\nDescription: BDD Testing Framework for Go\nHomepage: https://github.com/onsi/ginkgo\nBuilt-Using: golang-1.19 (= 1.19.8-2), golang-fsnotify (= 1.6.0-2), golang-github-nxadm-tail (= 1.4.5+ds1-5), golang-golang-x-sys (= 0.3.0-1), golang-golang-x-tools (= 1:0.5.0+ds-1), golang-gopkg-tomb.v1 (= 0.0~git20141024.0.dd63297-8)\nDescription-md5: 946f901aa5a106ee3776df7ac04d0bed\nSection: devel\nPriority: optional\nFilename: pool/main/g/golang-ginkgo/ginkgo_1.16.5-3+b1_amd64.deb\nSize: 2865996\nMD5sum: 04d6d4f0c0d93be8893f934005f7855d\nSHA256: cca5694000505dc748f80868ea5147b73eebd63ec100062c5f09ce1af6707e63"
+}

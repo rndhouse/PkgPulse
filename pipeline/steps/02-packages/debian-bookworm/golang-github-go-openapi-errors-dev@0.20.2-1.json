@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-github-go-openapi-errors-dev@0.20.2-1",
+  "homepage": "https://github.com/go-openapi/errors",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c4d24da497151f2d5bf64b47688842ab9edc4aa9f625ea96525ad5db7683242c",
+  "raw_entry": "Package: golang-github-go-openapi-errors-dev\nSource: golang-github-go-openapi-errors\nVersion: 0.20.2-1\nInstalled-Size: 81\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: all\nDepends: golang-github-stretchr-testify-dev\nBreaks: golang-github-go-openapi-runtime-dev (<< 0.19.6~), prometheus-alertmanager (<< 0.22.0~)\nDescription: common error handling code for OpenAPI\nMulti-Arch: foreign\nHomepage: https://github.com/go-openapi/errors\nDescription-md5: a8cff415d837883c4e2b8387e3766fdf\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-github-go-openapi-errors/golang-github-go-openapi-errors-dev_0.20.2-1_all.deb\nSize: 12156\nMD5sum: 18d2e172057405ef47bfa9528b2d1ea7\nSHA256: c4d24da497151f2d5bf64b47688842ab9edc4aa9f625ea96525ad5db7683242c"
+}

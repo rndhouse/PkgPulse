@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-modules-5.15.0-24-lowlatency@5.15.0-24.24",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "e2d3c7aa273c346805ddf3eca2e7d197cba91ba02813d9dd142adf2581dd2abe",
+  "raw_entry": "Package: linux-modules-5.15.0-24-lowlatency\nArchitecture: amd64\nVersion: 5.15.0-24.24\nPriority: optional\nSection: kernel\nSource: linux-lowlatency\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 437424\nDepends: linux-image-5.15.0-24-lowlatency | linux-image-unsigned-5.15.0-24-lowlatency\nFilename: pool/main/l/linux-lowlatency/linux-modules-5.15.0-24-lowlatency_5.15.0-24.24_amd64.deb\nSize: 83678028\nMD5sum: 16958d63abf95e337ea98002f96e2dc2\nSHA1: 5def4eebf1bfac6e9b76eba3de5f962031275daf\nSHA256: e2d3c7aa273c346805ddf3eca2e7d197cba91ba02813d9dd142adf2581dd2abe\nSHA512: d81e1803182b447439b0f09c10585b7de727d19cf8fa73a0f2238a61deeb2d98e8e374a9e2b35a4429b0f99849529facab2b8a8bc503a1fd694c7c6ce59755c6\nDescription: Linux kernel extra modules for version 5.15.0 on 64 bit x86 SMP\nDescription-md5: 8b21108b2b49e3bf3b16ad023059187c"
+}

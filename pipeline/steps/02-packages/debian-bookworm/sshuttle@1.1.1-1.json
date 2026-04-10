@@ -1,0 +1,8 @@
+{
+  "package_id": "sshuttle@1.1.1-1",
+  "homepage": "https://github.com/sshuttle/sshuttle",
+  "maintainer": "Brian May <bam@debian.org>",
+  "original_maintainer": null,
+  "sha256": "6c363efbb5c4e30ad241deb987d82dc9c7f8db802446f406a45ef399e7d86937",
+  "raw_entry": "Package: sshuttle\nVersion: 1.1.1-1\nInstalled-Size: 512\nMaintainer: Brian May <bam@debian.org>\nArchitecture: all\nDepends: iptables, openssh-client | lsh-client | dropbear | ssh-client, python3-pkg-resources, python3-distutils, python3:any, libjs-sphinxdoc (>= 4.3)\nRecommends: sudo\nSuggests: autossh\nDescription: Transparent proxy server for VPN over SSH\nHomepage: https://github.com/sshuttle/sshuttle\nDescription-md5: cd3e6b0de8a03f35f79ec7aa635f7b1c\nTag: interface::daemon, network::server, network::vpn, protocol::ssh,\n role::program, use::proxying\nSection: net\nPriority: optional\nFilename: pool/main/s/sshuttle/sshuttle_1.1.1-1_all.deb\nSize: 95812\nMD5sum: 9f16b6e51d1bfb2562447f38a8cb4c4c\nSHA256: 6c363efbb5c4e30ad241deb987d82dc9c7f8db802446f406a45ef399e7d86937"
+}

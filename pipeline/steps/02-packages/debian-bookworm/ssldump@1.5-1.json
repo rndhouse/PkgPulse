@@ -1,0 +1,8 @@
+{
+  "package_id": "ssldump@1.5-1",
+  "homepage": "https://github.com/adulau/ssldump",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b6fbb472fb29b45e7eecfa1cd13ec804fbf66f00bb93eb562987f3cc1175dc71",
+  "raw_entry": "Package: ssldump\nVersion: 1.5-1\nInstalled-Size: 180\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libjson-c5 (>= 0.15), libnet1 (>= 1.1.2.1), libpcap0.8 (>= 0.9.8), libssl3 (>= 3.0.0)\nSuggests: tcpdump\nDescription: SSLv3/TLS network protocol analyzer\nHomepage: https://github.com/adulau/ssldump\nDescription-md5: 8f392fcfcc9c3b864fe84c25e79b4ade\nTag: interface::commandline, protocol::ssl, role::program, scope::utility,\n use::scanning\nSection: net\nPriority: optional\nFilename: pool/main/s/ssldump/ssldump_1.5-1_amd64.deb\nSize: 62784\nMD5sum: b5abc56b6e44ad38e73010f8991146b6\nSHA256: b6fbb472fb29b45e7eecfa1cd13ec804fbf66f00bb93eb562987f3cc1175dc71"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libsword1.9.0@1.9.0+dfsg-4+b4",
+  "homepage": "https://www.crosswire.org/sword/",
+  "maintainer": "CrossWire Packaging Team <pkg-crosswire-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "07e8e129333230caea3d3a934c564a94a60980905df9488a246140d6241e2063",
+  "raw_entry": "Package: libsword1.9.0\nSource: sword (1.9.0+dfsg-4)\nVersion: 1.9.0+dfsg-4+b4\nInstalled-Size: 2043\nMaintainer: CrossWire Packaging Team <pkg-crosswire-devel@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: libsword-1.8.1, libsword11v5 (>= 1.8)\nDepends: libsword-common, libbz2-1.0, libc6 (>= 2.33), libclucene-core1v5 (>= 2.3.3.4+dfsg), libcurl3-gnutls (>= 7.16.2), libgcc-s1 (>= 3.0), libicu72 (>= 72.1~rc-1~), liblzma5 (>= 5.1.1alpha+20110809), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)\nRecommends: sword-frontend\nBreaks: libsword-1.8.1, libsword11v5 (>= 1.8)\nDescription: API/library for bible software\nMulti-Arch: same\nHomepage: https://www.crosswire.org/sword/\nDescription-md5: 794e93dd6a6b1ae55ae9f6bf0b4a7812\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/sword/libsword1.9.0_1.9.0+dfsg-4+b4_amd64.deb\nSize: 555716\nMD5sum: 75d6ce795bc9cfa328598dd819f35750\nSHA256: 07e8e129333230caea3d3a934c564a94a60980905df9488a246140d6241e2063"
+}

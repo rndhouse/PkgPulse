@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-dlt@2.18.8.3-1",
+  "homepage": "https://github.com/bmwcarit/python-dlt",
+  "maintainer": "Aigars Mahinovs <aigarius@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b53fccd4104e5867d9fb5d4adc58a3f30d41f6f2c5c3462f377d5de47cf1c676",
+  "raw_entry": "Package: python3-dlt\nSource: python-dlt\nVersion: 2.18.8.3-1\nInstalled-Size: 175\nMaintainer: Aigars Mahinovs <aigarius@debian.org>\nArchitecture: all\nReplaces: python-dlt\nDepends: python3:any (>= 3.6~), libdlt2 (>= 2.18.8), libdlt2 (<< 2.18.9)\nConflicts: python-dlt\nDescription: Python wrapper for libdlt to read and process DLT logs from devices\nHomepage: https://github.com/bmwcarit/python-dlt\nDescription-md5: b8d26746ae1023b7262489745c635bf2\nSection: python\nPriority: optional\nFilename: pool/main/p/python-dlt/python3-dlt_2.18.8.3-1_all.deb\nSize: 35084\nMD5sum: b2c96fcd6080d39d724ec50f646a680c\nSHA256: b53fccd4104e5867d9fb5d4adc58a3f30d41f6f2c5c3462f377d5de47cf1c676"
+}

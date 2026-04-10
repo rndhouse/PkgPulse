@@ -1,0 +1,8 @@
+{
+  "package_id": "qt5-assistant@5.15.8-2",
+  "homepage": "https://www.qt.io/developers/",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a85bec8941ca38afd80eaa2cf489f0e78a8e9860e803409a27fefe56c071629a",
+  "raw_entry": "Package: qt5-assistant\nSource: qttools-opensource-src\nVersion: 5.15.8-2\nInstalled-Size: 925\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: qttools5-dev-tools (<< 5.9.2-5~)\nDepends: libqt5sql5-sqlite, qtchooser, libc6 (>= 2.34), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5help5 (>= 5.15.1), libqt5network5 (>= 5.0.2), libqt5printsupport5 (>= 5.0.2), libqt5sql5 (>= 5.0.2), libqt5webkit5 (>= 5.212.0~alpha4-8~), libqt5widgets5 (>= 5.14.1), libstdc++6 (>= 5)\nSuggests: qt5-doc\nBreaks: qttools5-dev-tools (<< 5.9.2-5~)\nDescription: Qt 5 Assistant\nMulti-Arch: foreign\nHomepage: https://www.qt.io/developers/\nDescription-md5: e02b0032d23d018a06ab8636684c6004\nTag: uitoolkit::qt\nSection: devel\nPriority: optional\nFilename: pool/main/q/qttools-opensource-src/qt5-assistant_5.15.8-2_amd64.deb\nSize: 349180\nMD5sum: e9bfecb1bee7e513c2919f0bc2feb148\nSHA256: a85bec8941ca38afd80eaa2cf489f0e78a8e9860e803409a27fefe56c071629a"
+}

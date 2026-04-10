@@ -1,0 +1,8 @@
+{
+  "package_id": "llvm-19-tools@1:19.1.7-3~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "49d8676e75116e0526c7d93c87e7c39f86c1bf335e7cc594497a03e1713ec63a",
+  "raw_entry": "Package: llvm-19-tools\nSource: llvm-toolchain-19\nVersion: 1:19.1.7-3~deb12u1\nInstalled-Size: 2557\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.36), libgcc-s1 (>= 3.3), libstdc++6 (>= 11), libz3-4 (>= 4.8.12), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4), python3, python3-pygments, python3-yaml\nDescription: Modular compiler and toolchain technologies, tools\nHomepage: https://www.llvm.org/\nDescription-md5: 709eba32627c3c079585c05fc5963fe8\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-19/llvm-19-tools_19.1.7-3~deb12u1_amd64.deb\nSize: 512772\nMD5sum: c64b8c2e31eb5d4d3cb93a186d32791e\nSHA256: 49d8676e75116e0526c7d93c87e7c39f86c1bf335e7cc594497a03e1713ec63a"
+}

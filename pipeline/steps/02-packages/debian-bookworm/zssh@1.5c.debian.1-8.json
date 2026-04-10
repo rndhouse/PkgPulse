@@ -1,0 +1,8 @@
+{
+  "package_id": "zssh@1.5c.debian.1-8",
+  "homepage": "http://zssh.sourceforge.net/",
+  "maintainer": "Debian Deepin Packaging Team <pkg-deepin-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6e800806549fd12c6845400001e30dcf791e5b36b3648086a0000a15a8f2c66d",
+  "raw_entry": "Package: zssh\nVersion: 1.5c.debian.1-8\nInstalled-Size: 63\nMaintainer: Debian Deepin Packaging Team <pkg-deepin-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: lrzsz, openssh-client | telnet | telnet-ssl, libc6 (>= 2.27), libreadline8 (>= 6.0)\nDescription: interactive file transfers over ssh\nHomepage: http://zssh.sourceforge.net/\nDescription-md5: 7840e98cd5436488f415d9612c82e09d\nTag: hardware::modem, interface::commandline, protocol::TODO, protocol::ssh,\n role::program, scope::utility, uitoolkit::ncurses, use::downloading\nSection: net\nPriority: optional\nFilename: pool/main/z/zssh/zssh_1.5c.debian.1-8_amd64.deb\nSize: 22220\nMD5sum: b920e9cf708c149df21ea1dc2437b86d\nSHA256: 6e800806549fd12c6845400001e30dcf791e5b36b3648086a0000a15a8f2c66d"
+}

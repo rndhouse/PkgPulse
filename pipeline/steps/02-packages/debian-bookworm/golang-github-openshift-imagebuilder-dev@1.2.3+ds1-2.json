@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-github-openshift-imagebuilder-dev@1.2.3+ds1-2",
+  "homepage": "https://github.com/openshift/imagebuilder",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9db20638d053fd90599fed6e96eecca9038816f1517b3ea1e28a859256091524",
+  "raw_entry": "Package: golang-github-openshift-imagebuilder-dev\nSource: golang-github-openshift-imagebuilder\nVersion: 1.2.3+ds1-2\nInstalled-Size: 715\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: all\nDepends: golang-github-containerd-containerd-dev, golang-github-containers-storage-dev (>> 1.11), golang-github-docker-distribution-dev, golang-github-docker-docker-dev (>> 18.09.3+dfsg1), golang-github-fsouza-go-dockerclient-dev, golang-github-opencontainers-image-spec-dev, golang-github-ulikunitz-xz-dev, golang-glog-dev\nDescription: Builds container images using Dockerfile as input\nHomepage: https://github.com/openshift/imagebuilder\nDescription-md5: 24dd02358d6e43f7e098dba8eca47934\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-github-openshift-imagebuilder/golang-github-openshift-imagebuilder-dev_1.2.3+ds1-2_all.deb\nSize: 131804\nMD5sum: c427a4a477df49b142e588716b3d2e13\nSHA256: 9db20638d053fd90599fed6e96eecca9038816f1517b3ea1e28a859256091524"
+}

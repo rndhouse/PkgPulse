@@ -1,0 +1,8 @@
+{
+  "package_id": "libprotoc-dev@3.21.12-3",
+  "homepage": "https://github.com/google/protobuf/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3bcf9ee5c115309e72bf8866b2e2607755b568a11a97b0f5d0b450b522e7496f",
+  "raw_entry": "Package: libprotoc-dev\nSource: protobuf\nVersion: 3.21.12-3\nInstalled-Size: 6931\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: libprotobuf-dev (<< 2.1.0)\nDepends: libprotoc32 (= 3.21.12-3), libprotobuf-dev (= 3.21.12-3)\nBreaks: libprotobuf-dev (<< 2.1.0)\nDescription: protocol buffers compiler library (development files)\nMulti-Arch: same\nHomepage: https://github.com/google/protobuf/\nDescription-md5: 441ff9619f6d64f58de3a01f647b0edb\nTag: devel::code-generator, devel::lang:c++, devel::library, devel::rpc,\n implemented-in::c++, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/protobuf/libprotoc-dev_3.21.12-3_amd64.deb\nSize: 949072\nMD5sum: 1af7e653593c7d8b0c4a4821dba9141d\nSHA256: 3bcf9ee5c115309e72bf8866b2e2607755b568a11a97b0f5d0b450b522e7496f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "hime-gtk2-immodule@0.9.11+dfsg-2+b4",
+  "homepage": "http://hime-ime.github.io",
+  "maintainer": "Debian Input Method Team <debian-input-method@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f2022e1cd3dfb532e17fe8b7c902345452932f2131714d0b6df8ebedd5d79f4b",
+  "raw_entry": "Package: hime-gtk2-immodule\nSource: hime (0.9.11+dfsg-2)\nVersion: 0.9.11+dfsg-2+b4\nInstalled-Size: 66\nMaintainer: Debian Input Method Team <debian-input-method@lists.debian.org>\nArchitecture: amd64\nReplaces: hime (<< 0.9.10+git20150821+dfsg-1)\nDepends: libc6 (>= 2.14), libglib2.0-0 (>= 2.12.0), libgtk2.0-0 (>= 2.24.0), libhime (>= 0.9.11+dfsg), libpango-1.0-0 (>= 1.14.0), hime (>= 0.9.11+dfsg-2)\nBreaks: hime (<< 0.9.10+git20150821+dfsg-1)\nDescription: GTK2 input method module with HIME as backend\nMulti-Arch: same\nHomepage: http://hime-ime.github.io\nDescription-md5: af766b32a59da4ae3b2b3d1f9b813e25\nTag: uitoolkit::gtk\nSection: utils\nPriority: optional\nFilename: pool/main/h/hime/hime-gtk2-immodule_0.9.11+dfsg-2+b4_amd64.deb\nSize: 20956\nMD5sum: abdd90378e1c191aae66eabc072e4139\nSHA256: f2022e1cd3dfb532e17fe8b7c902345452932f2131714d0b6df8ebedd5d79f4b"
+}

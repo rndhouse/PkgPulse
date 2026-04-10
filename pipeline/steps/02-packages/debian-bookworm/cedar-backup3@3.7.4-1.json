@@ -1,0 +1,8 @@
+{
+  "package_id": "cedar-backup3@3.7.4-1",
+  "homepage": "https://github.com/pronovic/cedar-backup3",
+  "maintainer": "Kenneth J. Pronovici <pronovic@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4038c5203bbd5a0f31aed457b74e851c55ceb2b53d3d3fa407573e6d9c6d962c",
+  "raw_entry": "Package: cedar-backup3\nVersion: 3.7.4-1\nInstalled-Size: 1269\nMaintainer: Kenneth J. Pronovici <pronovic@debian.org>\nArchitecture: all\nDepends: python3-chardet, python3-importlib-metadata, python3:any (>= 3.8~)\nRecommends: dvd+rw-tools, wodim, genisoimage, eject, ssh, cedar-backup3-doc, awscli, fdisk\nSuggests: subversion, default-mysql-client | virtual-mysql-client, postgresql-client, grepmail, gnupg\nDescription: local and remote backups to CD/DVD media or Amazon S3 storage\nHomepage: https://github.com/pronovic/cedar-backup3\nDescription-md5: 33453566e74f16c0bd5c3fc52cde62c5\nTag: admin::backup, admin::recovery, devel::lang:python,\n hardware::storage:cd-writer, hardware::storage:dvd-writer,\n implemented-in::python, interface::commandline, protocol::sftp,\n role::program, scope::application, scope::utility,\n works-with-format::tar, works-with::archive\nSection: admin\nPriority: optional\nFilename: pool/main/c/cedar-backup3/cedar-backup3_3.7.4-1_all.deb\nSize: 182948\nMD5sum: dfdf0f80874f8353ded09edc750d2b85\nSHA256: 4038c5203bbd5a0f31aed457b74e851c55ceb2b53d3d3fa407573e6d9c6d962c"
+}

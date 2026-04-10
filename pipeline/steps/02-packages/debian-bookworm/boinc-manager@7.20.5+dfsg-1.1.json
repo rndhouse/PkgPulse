@@ -1,0 +1,8 @@
+{
+  "package_id": "boinc-manager@7.20.5+dfsg-1.1",
+  "homepage": "https://boinc.berkeley.edu/",
+  "maintainer": "Debian BOINC Maintainers <pkg-boinc-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4c2f0eb49d28849b53453a54531ffe8119d71f2f58a1fb53a0b7b157cd2c1eac",
+  "raw_entry": "Package: boinc-manager\nSource: boinc\nVersion: 7.20.5+dfsg-1.1\nInstalled-Size: 7330\nMaintainer: Debian BOINC Maintainers <pkg-boinc-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libboinc7 (>= 7.20.5+dfsg), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libglib2.0-0 (>= 2.12.0), libgtk-3-0 (>= 3.0.0), libnotify4 (>= 0.7.0), libstdc++6 (>= 11), libwxbase3.2-1 (>= 3.2.2+dfsg), libwxgtk-webview3.2-1 (>= 3.2.2+dfsg), libwxgtk3.2-1 (>= 3.2.1+dfsg-2), boinc-client\nSuggests: libgl1-mesa-glx, libxt6\nDescription: GUI to control and monitor the BOINC core client\nHomepage: https://boinc.berkeley.edu/\nDescription-md5: 18cdf3bcfd01c25a71225cc0291571cd\nTag: implemented-in::c++, interface::graphical, interface::x11,\n role::program, uitoolkit::gtk, uitoolkit::wxwidgets, x11::application\nSection: x11\nPriority: optional\nFilename: pool/main/b/boinc/boinc-manager_7.20.5+dfsg-1.1_amd64.deb\nSize: 2494444\nMD5sum: d8a0d6ae8d8ede46b0f228e87659c33a\nSHA256: 4c2f0eb49d28849b53453a54531ffe8119d71f2f58a1fb53a0b7b157cd2c1eac"
+}

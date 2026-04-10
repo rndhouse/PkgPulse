@@ -1,0 +1,8 @@
+{
+  "package_id": "sssd@2.6.3-1ubuntu3",
+  "homepage": "https://github.com/SSSD/sssd",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>",
+  "sha256": "3dac0e1fc61174abb29baa0a949982d7874ec57025804af6c7b4133c173479d8",
+  "raw_entry": "Package: sssd\nArchitecture: amd64\nVersion: 2.6.3-1ubuntu3\nMulti-Arch: foreign\nPriority: extra\nSection: utils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 31\nDepends: python3-sss (= 2.6.3-1ubuntu3), sssd-ad (= 2.6.3-1ubuntu3), sssd-common (= 2.6.3-1ubuntu3), sssd-ipa (= 2.6.3-1ubuntu3), sssd-krb5 (= 2.6.3-1ubuntu3), sssd-ldap (= 2.6.3-1ubuntu3), sssd-proxy (= 2.6.3-1ubuntu3)\nFilename: pool/main/s/sssd/sssd_2.6.3-1ubuntu3_amd64.deb\nSize: 4108\nMD5sum: f2fdef32edcd6b78f007d32ea284b542\nSHA1: 1d53e702e4441ec91a373f8bd4afcc358fb881c4\nSHA256: 3dac0e1fc61174abb29baa0a949982d7874ec57025804af6c7b4133c173479d8\nSHA512: 8eb37d1b05870ac1d155e42a809222c895c53bd25355c17a44b7687897ec737caa881a8782aa627a8c4592ab0402d13c9f7e49287b891c22b6deae34d7d5d106\nHomepage: https://github.com/SSSD/sssd\nDescription: System Security Services Daemon -- metapackage\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-mate-core, ubuntu-mate-desktop\nDescription-md5: fbc7eaa314ae2423fee9d2943b3f4223"
+}

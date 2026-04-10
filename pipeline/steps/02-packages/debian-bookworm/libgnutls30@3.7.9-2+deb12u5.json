@@ -1,0 +1,8 @@
+{
+  "package_id": "libgnutls30@3.7.9-2+deb12u5",
+  "homepage": "https://www.gnutls.org/",
+  "maintainer": "Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fca04ed22e0a38861ae45142a59ba5a09362d949677bab6a4992aa328464b13b",
+  "raw_entry": "Package: libgnutls30\nSource: gnutls28\nVersion: 3.7.9-2+deb12u5\nInstalled-Size: 3382\nMaintainer: Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg1), libhogweed6 (>= 3.6), libidn2-0 (>= 2.0.0), libnettle8 (>= 3.7~), libp11-kit0 (>= 0.23.18.1), libtasn1-6 (>= 4.14), libunistring2 (>= 0.9.7)\nSuggests: gnutls-bin\nDescription: GNU TLS library - main runtime library\nMulti-Arch: same\nHomepage: https://www.gnutls.org/\nDescription-md5: 62280ac2a597a21eda709c611a5c0008\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gnutls28/libgnutls30_3.7.9-2+deb12u5_amd64.deb\nSize: 1405940\nMD5sum: 46743d29e4f4eafa683a3e211df2593a\nSHA256: fca04ed22e0a38861ae45142a59ba5a09362d949677bab6a4992aa328464b13b"
+}

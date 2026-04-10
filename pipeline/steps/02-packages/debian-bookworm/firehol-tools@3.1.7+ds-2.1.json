@@ -1,0 +1,8 @@
+{
+  "package_id": "firehol-tools@3.1.7+ds-2.1",
+  "homepage": "https://firehol.org",
+  "maintainer": "Jerome Benoit <calculus@rezozer.net>",
+  "original_maintainer": null,
+  "sha256": "2218861677a14ee75576e596c2caec2bebbdb441726ea0230186f38564e7eddb",
+  "raw_entry": "Package: firehol-tools\nSource: firehol\nVersion: 3.1.7+ds-2.1\nInstalled-Size: 444\nMaintainer: Jerome Benoit <calculus@rezozer.net>\nArchitecture: all\nReplaces: firehol-tools-doc (<< 3.1.5+ds1-1)\nDepends: firehol-common (= 3.1.7+ds-2.1), curl, wget, whois, jq, screen\nRecommends: git, unzip\nSuggests: graphviz\nEnhances: firehol (= 3.1.7+ds-2.1), fireqos (= 3.1.7+ds-2.1)\nBreaks: firehol-tools-doc (<< 3.1.5+ds1-1)\nDescription: easy to use but powerful traffic suite (extra tools)\nHomepage: https://firehol.org\nDescription-md5: 942e911d4095f45d536d9ae62429ce0c\nSection: net\nPriority: optional\nFilename: pool/main/f/firehol/firehol-tools_3.1.7+ds-2.1_all.deb\nSize: 93400\nMD5sum: 23ca97b8cf50d9613ba14f7da2c8831c\nSHA256: 2218861677a14ee75576e596c2caec2bebbdb441726ea0230186f38564e7eddb"
+}

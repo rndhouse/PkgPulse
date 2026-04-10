@@ -1,0 +1,8 @@
+{
+  "package_id": "signing-party@2.11-1",
+  "homepage": null,
+  "maintainer": "Guilhem Moulin <guilhem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8199196e776db1640ad52e99ce8178a951d2e31977468c3c61169b87c76b48bc",
+  "raw_entry": "Package: signing-party\nVersion: 2.11-1\nInstalled-Size: 542\nMaintainer: Guilhem Moulin <guilhem@debian.org>\nArchitecture: amd64\nProvides: keyanalyze, sig2dot, springgraph\nDepends: gnupg, libclass-methodmaker-perl, libgnupg-interface-perl, libmailtools-perl, libmime-tools-perl, libnet-idn-encode-perl, libterm-readkey-perl, libtext-template-perl, qprint, perl:any, python3:any, libc6 (>= 2.14), libmd0 (>= 0.0.0)\nRecommends: default-mta | mail-transport-agent, dialog | whiptail, libgd-gd2-noxpm-perl | libgd-gd2-perl, libpaper-utils\nSuggests: fonts-noto-cjk, fonts-noto-mono, imagemagick | graphicsmagick-imagemagick-compat, mutt | neomutt, qrencode, texlive-font-utils, texlive-latex-extra, texlive-latex-recommended, texlive-xetex, wipe\nDescription: Various OpenPGP related tools\nDescription-md5: 4e57b8bac73707bf9f015c2d22e04e3a\nTag: implemented-in::perl, interface::commandline, privacy::no-known-issues,\n role::program, scope::utility, security::cryptography,\n works-with::mail, works-with::pim, works-with::text\nSection: misc\nPriority: optional\nFilename: pool/main/s/signing-party/signing-party_2.11-1_amd64.deb\nSize: 177300\nMD5sum: 52a43c18ac06b85c8a1bb8d4b4c7f7bd\nSHA256: 8199196e776db1640ad52e99ce8178a951d2e31977468c3c61169b87c76b48bc"
+}

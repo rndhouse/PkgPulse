@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-freetype-sys-dev@0.13.1-1",
+  "homepage": "https://github.com/PistonDevelopers/freetype-sys",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "705e453cbe99021b7082337ce1b58f19a2c768771afca4fd386cccec41f3e1d7",
+  "raw_entry": "Package: librust-freetype-sys-dev\nSource: rust-freetype-sys\nVersion: 0.13.1-1\nInstalled-Size: 64\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-freetype-sys+default-dev (= 0.13.1-1), librust-freetype-sys-0+default-dev (= 0.13.1-1), librust-freetype-sys-0-dev (= 0.13.1-1), librust-freetype-sys-0.13+default-dev (= 0.13.1-1), librust-freetype-sys-0.13-dev (= 0.13.1-1), librust-freetype-sys-0.13.1+default-dev (= 0.13.1-1), librust-freetype-sys-0.13.1-dev (= 0.13.1-1)\nDepends: librust-cmake-0.1+default-dev (>= 0.1.42-~~), librust-libc-0.2+default-dev (>= 0.2.42-~~), librust-pkg-config-0.3+default-dev (>= 0.3.11-~~), libfreetype6-dev\nDescription: Low level binding for FreeType font library - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/PistonDevelopers/freetype-sys\nDescription-md5: 37145c2fae5978879873eb626f9236e7\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-freetype-sys/librust-freetype-sys-dev_0.13.1-1_amd64.deb\nSize: 11780\nMD5sum: 7a5987dd5b320f777b59e299a6d3d486\nSHA256: 705e453cbe99021b7082337ce1b58f19a2c768771afca4fd386cccec41f3e1d7"
+}

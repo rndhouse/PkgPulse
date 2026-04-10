@@ -1,0 +1,27 @@
+{
+  "requested_repo_slug": "0xax/notificator",
+  "requested_repo_url": "https://github.com/0xax/notificator",
+  "resolved_repo_slug": "0xAX/notificator",
+  "resolved_repo_url": "https://github.com/0xAX/notificator",
+  "maintenance_status": "dormant",
+  "package_count": 1,
+  "package_refs": [
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "golang-github-0xax-notificator-dev@0.0~git20210731.c42e3d4-1.1"
+    }
+  ],
+  "institution_inference": {
+    "institution_slug": "0xax",
+    "owner_source": "resolved_repo_owner",
+    "requested_owner": "0xax",
+    "resolved_owner": "0xax",
+    "owner_redirected": false,
+    "owner_aliases": [],
+    "homepage_domains": [],
+    "security_contact_domains": [],
+    "evidence_sources": [
+      "resolved_repo_owner"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libcsironn0@5.15.0+dfsg2-6",
+  "homepage": "http://www.plplot.org",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "50c1634df5b4349cabdfe28f591f03bbec6b46c29be17bc447dd2d19890579e0",
+  "raw_entry": "Package: libcsironn0\nSource: plplot\nVersion: 5.15.0+dfsg2-6\nInstalled-Size: 97\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libcsiro0 (<< 5.12.0-1)\nDepends: libc6 (>= 2.35), libqhull-r8.0 (>= 2020.1)\nBreaks: libcsiro0 (<< 5.12.0-1)\nDescription: Scientific plotting library (CSIRO nn library)\nMulti-Arch: same\nHomepage: http://www.plplot.org\nDescription-md5: 7fb74997c840a861f9afcfe0cb9ed5e9\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/plplot/libcsironn0_5.15.0+dfsg2-6_amd64.deb\nSize: 56404\nMD5sum: b72c22f3930a505255ae8e3b6aa6ab68\nSHA256: 50c1634df5b4349cabdfe28f591f03bbec6b46c29be17bc447dd2d19890579e0"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-github-lib-pq-dev@1.10.7-2",
+  "homepage": "https://github.com/lib/pq",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7e29f15626e94138b8fdbde8359bf0c5a526f9e9b53b6cdbd8f5f154e1e3bd71",
+  "raw_entry": "Package: golang-github-lib-pq-dev\nSource: golang-github-lib-pq\nVersion: 1.10.7-2\nInstalled-Size: 435\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: all\nReplaces: golang-pq-dev (<< 0.0~git20151007.0.ffe986a-1~)\nProvides: golang-pq-dev\nDepends: golang-github-jcmturner-gokrb5.v8-dev\nBreaks: golang-pq-dev (<< 0.0~git20151007.0.ffe986a-1~)\nDescription: pure Go Postgres driver for Go’s database/sql package\nMulti-Arch: foreign\nHomepage: https://github.com/lib/pq\nDescription-md5: e2723af3683a81dc8eebbd8727b682ff\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-github-lib-pq/golang-github-lib-pq-dev_1.10.7-2_all.deb\nSize: 84132\nMD5sum: 253ec41a43abe86c89fe0598f8d48391\nSHA256: 7e29f15626e94138b8fdbde8359bf0c5a526f9e9b53b6cdbd8f5f154e1e3bd71"
+}

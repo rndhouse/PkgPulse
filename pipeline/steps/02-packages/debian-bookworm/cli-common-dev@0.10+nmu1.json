@@ -1,0 +1,8 @@
+{
+  "package_id": "cli-common-dev@0.10+nmu1",
+  "homepage": "https://salsa.debian.org/dotnet-team/cli-common",
+  "maintainer": "Debian Mono Group <pkg-mono-group@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "58c9fef2c70d8b11ef75c588e39bc234692a3512f69e710612228923ae24caac",
+  "raw_entry": "Package: cli-common-dev\nSource: cli-common\nVersion: 0.10+nmu1\nInstalled-Size: 119\nMaintainer: Debian Mono Group <pkg-mono-group@lists.alioth.debian.org>\nArchitecture: all\nReplaces: cli-common (<< 0.4.0)\nProvides: dh-sequence-cli\nDepends: debhelper (>= 7.0.8), perl, mono-utils (>= 4.4~) | cil-disassembler, mono-devel (>= 4.4~) | strong-name-tool, libxml-dom-perl\nDescription: common files for building CLI packages\nHomepage: https://salsa.debian.org/dotnet-team/cli-common\nDescription-md5: 3920a08599d8970b5296ceb111af4410\nTag: devel::ecma-cli, devel::lang:perl, devel::library, devel::packaging,\n implemented-in::perl, interface::commandline, role::program,\n scope::utility, suite::debian, works-with::software:package,\n works-with::software:source\nSection: cli-mono\nPriority: optional\nFilename: pool/main/c/cli-common/cli-common-dev_0.10+nmu1_all.deb\nSize: 44396\nMD5sum: 1305990c7e5ce6383e6795309c910f25\nSHA256: 58c9fef2c70d8b11ef75c588e39bc234692a3512f69e710612228923ae24caac"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "bash@5.2.15-2+b10",
+  "homepage": "http://tiswww.case.edu/php/chet/bash/bashtop.html",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "be3ab2fd057cb9a29e733d0d8c2b867468731d99af2ce62a63ec6a6c7928572f",
+  "raw_entry": "Package: bash\nSource: bash (5.2.15-2)\nVersion: 5.2.15-2+b10\nEssential: yes\nInstalled-Size: 7164\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: bash-completion (<< 20060301-0), bash-doc (<= 2.05-1)\nDepends: base-files (>= 2.1.12), debianutils (>= 5.6-0.1)\nPre-Depends: libc6 (>= 2.36), libtinfo6 (>= 6)\nRecommends: bash-completion (>= 20060301-0)\nSuggests: bash-doc\nConflicts: bash-completion (<< 20060301-0)\nDescription: GNU Bourne Again SHell\nMulti-Arch: foreign\nHomepage: http://tiswww.case.edu/php/chet/bash/bashtop.html\nDescription-md5: 3522aa7b4374048d6450e348a5bb45d9\nTag: admin::TODO, devel::TODO, devel::interpreter, implemented-in::c,\n interface::shell, interface::text-mode, role::program,\n scope::application, suite::gnu, uitoolkit::ncurses\nSection: shells\nPriority: required\nFilename: pool/main/b/bash/bash_5.2.15-2+b10_amd64.deb\nSize: 1490048\nMD5sum: fbbc9c0c551979123914e47f7d67821a\nSHA256: be3ab2fd057cb9a29e733d0d8c2b867468731d99af2ce62a63ec6a6c7928572f"
+}

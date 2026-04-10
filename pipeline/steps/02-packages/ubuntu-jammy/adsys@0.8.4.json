@@ -1,0 +1,8 @@
+{
+  "package_id": "adsys@0.8.4",
+  "homepage": "https://github.com/ubuntu/adsys",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "ca925028d4cf0cd89c07e31c4b1268930a15df855d420db9bde7d179e101be5a",
+  "raw_entry": "Package: adsys\nArchitecture: amd64\nVersion: 0.8.4\nBuilt-Using: golang-1.18 (= 1.18-1ubuntu1)\nPriority: optional\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 23148\nDepends: libc6 (>= 2.34), libpam0g (>= 0.99.7.1), libsmbclient (>= 2:4.0.3+dfsg1), init-system-helpers (>= 1.52), python3, python3-samba, samba-dsdb-modules, sssd, sssd-dbus\nRecommends: ubuntu-advantage-desktop-daemon\nFilename: pool/main/a/adsys/adsys_0.8.4_amd64.deb\nSize: 6203380\nMD5sum: 3b6fdb40dee30a4c0033df659b76aadf\nSHA1: 6375e9f07eb3b35ce3b19bf8fb3816246ef12f26\nSHA256: ca925028d4cf0cd89c07e31c4b1268930a15df855d420db9bde7d179e101be5a\nSHA512: de109ecb848a9c028a7ef0a75cfc315763453d98d54f913cf67afa1e4ea8dd0f709ae74929938811581efb7b8addef9e0bc70a0a2994ef419a7b1375be48aea3\nHomepage: https://github.com/ubuntu/adsys\nDescription: AD SYStem integration\nDescription-md5: 720becc0977ae4c845fb5e5c1a8cdc87"
+}

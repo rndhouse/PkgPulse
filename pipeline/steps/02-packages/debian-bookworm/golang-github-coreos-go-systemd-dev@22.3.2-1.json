@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-github-coreos-go-systemd-dev@22.3.2-1",
+  "homepage": "https://github.com/coreos/go-systemd",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "47badcc08b4959a873794b4d591865c3e30a8e7b4a02960e19faa83f3a1d34a0",
+  "raw_entry": "Package: golang-github-coreos-go-systemd-dev\nSource: golang-github-coreos-go-systemd\nVersion: 22.3.2-1\nInstalled-Size: 386\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: all\nReplaces: golang-go-systemd-dev\nProvides: golang-go-systemd-dev\nDepends: golang-dbus-dev (>= 5.0.2~), libsystemd-dev, pkg-config\nConflicts: golang-go-systemd-dev\nDescription: Go client bindings for systemd socket activation, journal and D-Bus\nHomepage: https://github.com/coreos/go-systemd\nDescription-md5: 3679fef4434b17e55c34179e71a637e7\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-github-coreos-go-systemd/golang-github-coreos-go-systemd-dev_22.3.2-1_all.deb\nSize: 55380\nMD5sum: f2e2d507fac8cb961ac0fce74551e813\nSHA256: 47badcc08b4959a873794b4d591865c3e30a8e7b4a02960e19faa83f3a1d34a0"
+}

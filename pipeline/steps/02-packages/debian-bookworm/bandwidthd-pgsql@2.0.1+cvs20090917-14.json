@@ -1,0 +1,8 @@
+{
+  "package_id": "bandwidthd-pgsql@2.0.1+cvs20090917-14",
+  "homepage": "http://bandwidthd.sourceforge.net/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9ed2d469f5dddf7c27f02dffb49040be50664198fc21b0c770f71a85a377f4e9",
+  "raw_entry": "Package: bandwidthd-pgsql\nSource: bandwidthd\nVersion: 2.0.1+cvs20090917-14\nInstalled-Size: 241\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: dbconfig-common, postgresql-client, ucf, debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34), libgd3 (>= 2.1.0~alpha~), libpcap0.8 (>= 0.9.8), libpq5, lsb-base\nRecommends: php, php-gd, php-pgsql\nSuggests: apache2, postgresql\nConflicts: apache2 (<< 2.4), bandwidthd\nDescription: Tracks usage of TCP/IP and builds html files with graphs\nHomepage: http://bandwidthd.sourceforge.net/\nDescription-md5: b4120e22362bbb25d4cf0cf5697efb1c\nTag: admin::monitoring, implemented-in::c, implemented-in::php,\n interface::daemon, protocol::ip, role::program, scope::utility,\n use::viewing, works-with-format::html, works-with::network-traffic,\n works-with::text\nSection: net\nPriority: optional\nFilename: pool/main/b/bandwidthd/bandwidthd-pgsql_2.0.1+cvs20090917-14_amd64.deb\nSize: 77860\nMD5sum: f0c0f7a2614b12b4e3bc4a64da04c9af\nSHA256: 9ed2d469f5dddf7c27f02dffb49040be50664198fc21b0c770f71a85a377f4e9"
+}

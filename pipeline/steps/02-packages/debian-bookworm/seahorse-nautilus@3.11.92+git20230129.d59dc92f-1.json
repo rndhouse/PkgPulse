@@ -1,0 +1,8 @@
+{
+  "package_id": "seahorse-nautilus@3.11.92+git20230129.d59dc92f-1",
+  "homepage": "https://wiki.gnome.org/Apps/Seahorse",
+  "maintainer": "Debian Privacy Maintainers <pkg-privacy-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "72b30e251fe0d2fd36eeeeee39a351544b07ba00434bb661ad56c790fd669d8b",
+  "raw_entry": "Package: seahorse-nautilus\nVersion: 3.11.92+git20230129.d59dc92f-1\nInstalled-Size: 1125\nMaintainer: Debian Privacy Maintainers <pkg-privacy-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: seahorse-plugins\nDepends: dconf-gsettings-backend | gsettings-backend, libc6 (>= 2.34), libcryptui0a (>= 3.12.2), libdbus-glib-1-2 (>= 0.78), libgcr-base-3-1 (>= 3.8.0), libglib2.0-0 (>= 2.37.3), libgpgme11 (>= 1.2.0), libgtk-3-0 (>= 3.3.16), libnautilus-extension4 (>= 43.1), libnotify4 (>= 0.7.0)\nRecommends: seahorse\nEnhances: nautilus\nDescription: Nautilus extension for Seahorse integration\nHomepage: https://wiki.gnome.org/Apps/Seahorse\nDescription-md5: 8f869c172d6ce4df49ad76e4d273d0e0\nTag: role::plugin, security::cryptography, uitoolkit::gtk\nSection: gnome\nPriority: optional\nFilename: pool/main/s/seahorse-nautilus/seahorse-nautilus_3.11.92+git20230129.d59dc92f-1_amd64.deb\nSize: 155300\nMD5sum: ac7f4505feb97630a5d00427a54a1cad\nSHA256: 72b30e251fe0d2fd36eeeeee39a351544b07ba00434bb661ad56c790fd669d8b"
+}

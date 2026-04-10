@@ -1,0 +1,8 @@
+{
+  "package_id": "g++-mingw-w64-x86-64-win32@12.2.0-14+deb12u1+25.2+b1",
+  "homepage": "https://www.gnu.org/software/gcc/",
+  "maintainer": "Stephen Kitt <skitt@debian.org>",
+  "original_maintainer": null,
+  "sha256": "88c84d22f35866730f8d00aae7c9fe8d7f6666632986324ae339699813a22095",
+  "raw_entry": "Package: g++-mingw-w64-x86-64-win32\nSource: gcc-mingw-w64 (25.2)\nVersion: 12.2.0-14+deb12u1+25.2+b1\nInstalled-Size: 59907\nMaintainer: Stephen Kitt <skitt@debian.org>\nArchitecture: amd64\nReplaces: g++-mingw-w64-x86-64 (<< 9.3.0-8+22), gcc-mingw-w64 (<< 4.6.3-3+4)\nDepends: gcc-mingw-w64-x86-64-win32 (= 12.2.0-14+deb12u1+25.2+b1), gcc-mingw-w64-x86-64-win32-runtime (= 12.2.0-14+deb12u1+25.2+b1), gcc-mingw-w64-base (= 12.2.0-14+deb12u1+25.2+b1), libc6 (>= 2.36), libgcc-s1 (>= 4.2), libgmp10 (>= 2:6.2.1+dfsg1), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libstdc++6 (>= 5.2), zlib1g (>= 1:1.1.4)\nSuggests: gcc-12-locales (>= 12.2.0)\nBreaks: g++-mingw-w64-x86-64 (<< 9.3.0-8+22), gcc-mingw-w64 (<< 4.6.3-3+4)\nDescription: GNU C++ compiler for MinGW-w64, Win64/Win32\nHomepage: https://www.gnu.org/software/gcc/\nBuilt-Using: gcc-12 (= 12.2.0-14+deb12u1)\nDescription-md5: b7a278b6e6a5418562b9721cbfb394f2\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-mingw-w64/g++-mingw-w64-x86-64-win32_12.2.0-14+deb12u1+25.2+b1_amd64.deb\nSize: 12995576\nMD5sum: df99446667362e70d69b8224b341ecc4\nSHA256: 88c84d22f35866730f8d00aae7c9fe8d7f6666632986324ae339699813a22095"
+}

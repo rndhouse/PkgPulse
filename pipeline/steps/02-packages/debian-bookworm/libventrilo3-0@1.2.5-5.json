@@ -1,0 +1,8 @@
+{
+  "package_id": "libventrilo3-0@1.2.5-5",
+  "homepage": "https://github.com/econnell/mangler",
+  "maintainer": "Vincent Cheng <vcheng@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d91c510a471967e1e9063c737f62ffb57c60bf66ca624bf846a79cb8f0332eef",
+  "raw_entry": "Package: libventrilo3-0\nSource: mangler\nVersion: 1.2.5-5\nInstalled-Size: 338\nMaintainer: Vincent Cheng <vcheng@debian.org>\nArchitecture: amd64\nReplaces: mangler (<< 1.2.2-1)\nDepends: libc6 (>= 2.34), libgsm1 (>= 1.0.18), libopus0 (>= 1.1), libspeex1 (>= 1.2~)\nBreaks: mangler (<< 1.2.2-1)\nDescription: library for communicating with Ventrilo servers\nMulti-Arch: same\nHomepage: https://github.com/econnell/mangler\nDescription-md5: f9bb15fa5fd99b188c7cfa4054562a07\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/mangler/libventrilo3-0_1.2.5-5_amd64.deb\nSize: 68000\nMD5sum: 736c267cf5dbcda52e54eab981cca008\nSHA256: d91c510a471967e1e9063c737f62ffb57c60bf66ca624bf846a79cb8f0332eef"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "lxqt@31",
+  "homepage": "http://www.lxqt.org/",
+  "maintainer": "LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c51de314febd71927b12b40d7bab4871fa7de8f1cee8efa39b90e6df75816450",
+  "raw_entry": "Package: lxqt\nSource: lxqt-metapackages\nVersion: 31\nInstalled-Size: 9\nMaintainer: LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: lxqt-common (<< 0.12.3)\nDepends: featherpad, lximage-qt, lxqt-about, lxqt-admin, lxqt-branding-debian | lxqt-branding, lxqt-core (= 31), lxqt-openssh-askpass, lxqt-powermanagement, lxqt-sudo, pavucontrol-qt | pavucontrol, qlipper | clipit | xfce4-clipman, qps, qterminal, qttranslations5-l10n, sddm-theme-debian-elarun | sddm-theme | x-display-manager, xarchiver | ark | engrampa, xfwm4 | x-window-manager\nRecommends: audacious | clementine | qmmp, cmst | nm-tray | network-manager-gnome | plasma-nm | wicd, feathernotes, gucharmap, firefox | www-browser, meteo-qt, preload, qpdfview, quassel | quassel-client | hexchat | irssi | weechat, screengrab, smplayer, smtube, thunderbird | mail-reader\nSuggests: calibre, compton-conf, juffed, nomacs, obconf-qt, qtpass, qt5-style-kvantum, shutter, vokoscreen\nBreaks: lxqt-common (<< 0.12.3)\nDescription: Metapackage for LXQt\nMulti-Arch: same\nHomepage: http://www.lxqt.org/\nDescription-md5: 9e9319a563c8abe114bafe408b184c0e\nSection: metapackages\nPriority: optional\nFilename: pool/main/l/lxqt-metapackages/lxqt_31_amd64.deb\nSize: 3208\nMD5sum: 69640f567c9a858f0770048eac6859a4\nSHA256: c51de314febd71927b12b40d7bab4871fa7de8f1cee8efa39b90e6df75816450"
+}

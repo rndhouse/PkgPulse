@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-audit@1:3.0.9-1",
+  "homepage": "https://people.redhat.com/sgrubb/audit/",
+  "maintainer": "Laurent Bigonville <bigon@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2ca0f14f23d4d7bada97f292479953ccee6e40a812ce544f08787a5700566012",
+  "raw_entry": "Package: python3-audit\nSource: audit\nVersion: 1:3.0.9-1\nInstalled-Size: 314\nMaintainer: Laurent Bigonville <bigon@debian.org>\nArchitecture: amd64\nDepends: libaudit1 (= 1:3.0.9-1), libauparse0 (= 1:3.0.9-1), python3 (<< 3.12), python3 (>= 3.11~), python3:any, libc6 (>= 2.14)\nDescription: Python3 bindings for security auditing\nHomepage: https://people.redhat.com/sgrubb/audit/\nDescription-md5: fd94855bbf9417e3ba14572436002335\nSection: python\nPriority: optional\nFilename: pool/main/a/audit/python3-audit_3.0.9-1_amd64.deb\nSize: 63948\nMD5sum: 2f4fb2720fc762d80c418aaac13df1f7\nSHA256: 2ca0f14f23d4d7bada97f292479953ccee6e40a812ce544f08787a5700566012"
+}

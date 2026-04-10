@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-ipsec23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/prog_guide/ipsec_lib.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "87c8299870a378a1e5b0dce67220b68c46329d01cf65b3a3fa6db6348a307cb3",
+  "raw_entry": "Package: librte-ipsec23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 92\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-cryptodev23 (>= 20.08), librte-eal23 (>= 22.11), librte-hash23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-net23 (>= 22.11~rc2), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-security23 (>= 21.11), librte-telemetry23 (>= 22.11)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-ipsec runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/prog_guide/ipsec_lib.html\nDescription-md5: aa02e7b2bd25643377fd3561794019aa\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-ipsec23_22.11.11-0+deb12u1_amd64.deb\nSize: 43156\nMD5sum: d3c69eacb673d012e31c6ee99b3ed48e\nSHA256: 87c8299870a378a1e5b0dce67220b68c46329d01cf65b3a3fa6db6348a307cb3"
+}

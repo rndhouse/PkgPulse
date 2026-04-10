@@ -1,0 +1,8 @@
+{
+  "package_id": "smcroute@2.5.6-1",
+  "homepage": "http://troglobit.com/smcroute.html",
+  "maintainer": "Micha Lenk <micha@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ffd0926e86bcbc68533cb43a96022b97b18750e1cee64f656cfe60f0dc451c01",
+  "raw_entry": "Package: smcroute\nVersion: 2.5.6-1\nInstalled-Size: 182\nMaintainer: Micha Lenk <micha@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcap2 (>= 1:2.10), libsystemd0, lsb-base (>= 3.0-6)\nPre-Depends: init-system-helpers (>= 1.54~)\nConflicts: mrouted, pimd, quagga-pimd\nDescription: static multicast router daemon\nHomepage: http://troglobit.com/smcroute.html\nDescription-md5: d93f96b4858be89be53d345ac6a56222\nTag: admin::configuring, implemented-in::c, interface::daemon,\n interface::shell, network::routing, role::program, use::routing\nSection: net\nPriority: optional\nFilename: pool/main/s/smcroute/smcroute_2.5.6-1_amd64.deb\nSize: 73936\nMD5sum: e19b1d859d1de9445093a686ebef2a1e\nSHA256: ffd0926e86bcbc68533cb43a96022b97b18750e1cee64f656cfe60f0dc451c01"
+}

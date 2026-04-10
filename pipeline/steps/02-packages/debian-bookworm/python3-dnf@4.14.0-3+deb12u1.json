@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-dnf@4.14.0-3+deb12u1",
+  "homepage": "https://github.com/rpm-software-management/dnf",
+  "maintainer": "Frédéric Pierret <frederic.pierret@qubes-os.org>",
+  "original_maintainer": null,
+  "sha256": "35d3729be2e6845e6fe8f5babc51e75b4900e8dedf81fef4e35eaf3ea546d06c",
+  "raw_entry": "Package: python3-dnf\nSource: dnf\nVersion: 4.14.0-3+deb12u1\nInstalled-Size: 987\nMaintainer: Frédéric Pierret <frederic.pierret@qubes-os.org>\nArchitecture: all\nDepends: python3:any, dnf-data (= 4.14.0-3+deb12u1), python3-gpg, python3-hawkey (>= 0.48.0-1~), python3-libdnf (>= 0.48.0-1~), python3-libcomps (>= 0.1.15-1~), python3-rpm (>= 4.14.0-1~), python3-distutils | libpython3-stdlib (<< 3.7~)\nRecommends: deltarpm, python3-unbound\nSuggests: python3-dnf-doc\nDescription: Python interface to DNF (Python 3)\nMulti-Arch: foreign\nHomepage: https://github.com/rpm-software-management/dnf\nDescription-md5: c5dc3bbcfd293592f67d5f8bdc092f5a\nSection: python\nPriority: optional\nFilename: pool/main/d/dnf/python3-dnf_4.14.0-3+deb12u1_all.deb\nSize: 160568\nMD5sum: 820dcc9acf78cf3e9033e52146f75bf7\nSHA256: 35d3729be2e6845e6fe8f5babc51e75b4900e8dedf81fef4e35eaf3ea546d06c"
+}

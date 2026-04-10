@@ -1,0 +1,8 @@
+{
+  "package_id": "sendmail@8.17.1.9-2+deb12u2",
+  "homepage": "http://www.sendmail.org",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a9baa32b9e490f31ef7326434f538b68a1bbbfda12d8677d7adaed6cf7ea145b",
+  "raw_entry": "Package: sendmail\nVersion: 8.17.1.9-2+deb12u2\nInstalled-Size: 226\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: sendmail-base, sendmail-bin, sendmail-cf, sensible-mda\nSuggests: sendmail-doc, rmail\nDescription: powerful, efficient, and scalable Mail Transport Agent (metapackage)\nHomepage: http://www.sendmail.org\nDescription-md5: bbd5bcb657e377a34338360f5cd6def0\nTag: interface::daemon, mail::smtp, mail::transport-agent, protocol::ipv6,\n protocol::smtp, role::metapackage, role::program, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/s/sendmail/sendmail_8.17.1.9-2+deb12u2_all.deb\nSize: 217544\nMD5sum: 1ba1f17c28d239cbfc34cc4c411b7f23\nSHA256: a9baa32b9e490f31ef7326434f538b68a1bbbfda12d8677d7adaed6cf7ea145b"
+}

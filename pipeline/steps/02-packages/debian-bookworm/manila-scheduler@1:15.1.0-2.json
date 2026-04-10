@@ -1,0 +1,8 @@
+{
+  "package_id": "manila-scheduler@1:15.1.0-2",
+  "homepage": "https://github.com/openstack/manila",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "73124d5fa876e8e4f77513a7ddca1aca40cd15ca61b42f122234f7f2bac53aca",
+  "raw_entry": "Package: manila-scheduler\nSource: manila\nVersion: 1:15.1.0-2\nInstalled-Size: 32\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: manila-common (= 1:15.1.0-2), lsb-base\nDescription: OpenStack shared file system as a service - Scheduler server\nHomepage: https://github.com/openstack/manila\nDescription-md5: 3d5e80e2df18870bf302457915e178f1\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/m/manila/manila-scheduler_15.1.0-2_all.deb\nSize: 7896\nMD5sum: 876a01dc83daf042eb88f94f8d68276b\nSHA256: 73124d5fa876e8e4f77513a7ddca1aca40cd15ca61b42f122234f7f2bac53aca"
+}

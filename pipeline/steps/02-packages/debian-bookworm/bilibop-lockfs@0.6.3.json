@@ -1,0 +1,8 @@
+{
+  "package_id": "bilibop-lockfs@0.6.3",
+  "homepage": "https://un.poivron.org/~quidame/wiki/bilibop",
+  "maintainer": "Yann Amar <quidame@poivron.org>",
+  "original_maintainer": null,
+  "sha256": "7284ecebee15fbf4aa00f5d5491d0bf72a598618d6ec0a48a0c7135037526155",
+  "raw_entry": "Package: bilibop-lockfs\nSource: bilibop\nVersion: 0.6.3\nInstalled-Size: 141\nMaintainer: Yann Amar <quidame@poivron.org>\nArchitecture: amd64\nDepends: bilibop-common (= 0.6.3), initramfs-tools, udev (>= 242-6)\nRecommends: cryptsetup\nSuggests: aufs-dkms, bilibop-device-policy, gnome-icon-theme, libnotify-bin, plymouth\nDescription: lock filesystems and write changes into RAM\nHomepage: https://un.poivron.org/~quidame/wiki/bilibop\nDescription-md5: 3d0ab976669fa15081c34e0bcced86df\nTag: admin::boot, admin::filesystem, implemented-in::shell, role::plugin,\n role::program, suite::debian\nSection: admin\nPriority: optional\nFilename: pool/main/b/bilibop/bilibop-lockfs_0.6.3_amd64.deb\nSize: 51308\nMD5sum: 4e77e50e431e96a1570cbaeee306cd7e\nSHA256: 7284ecebee15fbf4aa00f5d5491d0bf72a598618d6ec0a48a0c7135037526155"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gkdebconf@2.1.1",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4d980fdc264046ba8beec4f1f0ce61e9d905756ac1038397d7f98ccaf8611794",
+  "raw_entry": "Package: gkdebconf\nVersion: 2.1.1\nInstalled-Size: 371\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: debconf | debconf-2.0, gettext-base, ssh-askpass, sudo, xterm | x-terminal-emulator, dconf-gsettings-backend | gsettings-backend, libc6 (>= 2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.26.0), libgtk-3-0 (>= 3.9.12)\nSuggests: libgtk3-perl, debconf-kde-helper, liblocale-gettext-perl, libterm-readline-gnu-perl, whiptail | dialog\nDescription: Helper to reconfigure packages with Debconf\nDescription-md5: fb90f5c2f8aecab41e9466d02bd9f0b3\nTag: admin::configuring, interface::graphical, interface::x11, role::program,\n suite::debian, uitoolkit::gtk, use::configuring, x11::application\nSection: admin\nPriority: optional\nFilename: pool/main/g/gkdebconf/gkdebconf_2.1.1_amd64.deb\nSize: 90092\nMD5sum: ee9b6ce61f63247a328dafcfd1405724\nSHA256: 4d980fdc264046ba8beec4f1f0ce61e9d905756ac1038397d7f98ccaf8611794"
+}

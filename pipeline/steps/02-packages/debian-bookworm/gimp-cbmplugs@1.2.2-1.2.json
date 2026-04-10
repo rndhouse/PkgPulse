@@ -1,0 +1,8 @@
+{
+  "package_id": "gimp-cbmplugs@1.2.2-1.2",
+  "homepage": null,
+  "maintainer": "David Weinehall <tao@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9f3e0ba737e9ad7d3a010a9baffd598c89d357178bacdeab57477cfb08a0e32f",
+  "raw_entry": "Package: gimp-cbmplugs\nSource: cbmplugs\nVersion: 1.2.2-1.2\nInstalled-Size: 752\nMaintainer: David Weinehall <tao@debian.org>\nArchitecture: amd64\nReplaces: gimp1.2-cbmplugs, gimp1.3-cbmplugs\nDepends: gimp, libc6 (>= 2.34), libgimp2.0 (>= 2.4.0), libglib2.0-0 (>= 2.24.0)\nConflicts: gimp1.2-cbmplugs, gimp1.3-cbmplugs\nDescription: plugins for The GIMP to import/export Commodore 64 files\nDescription-md5: 83bb05f36ed18e38e4dd73094c6e3a00\nTag: implemented-in::c, interface::graphical, interface::x11, role::plugin,\n role::program, suite::gimp, use::converting, works-with::image,\n works-with::image:raster, x11::application\nSection: graphics\nPriority: optional\nFilename: pool/main/c/cbmplugs/gimp-cbmplugs_1.2.2-1.2_amd64.deb\nSize: 30328\nMD5sum: 991e3d2e5b8a657988a215e3de8f8310\nSHA256: 9f3e0ba737e9ad7d3a010a9baffd598c89d357178bacdeab57477cfb08a0e32f"
+}

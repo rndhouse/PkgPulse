@@ -1,0 +1,8 @@
+{
+  "package_id": "libcogl-dev@1.22.8-3build1",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "sha256": "5d4435500cc4abbb7809d5ed5ab1407a517675d08475bf79e8c5550a4890d5de",
+  "raw_entry": "Package: libcogl-dev\nArchitecture: amd64\nVersion: 1.22.8-3build1\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: cogl\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2941\nDepends: gir1.2-cogl-1.0 (= 1.22.8-3build1), libcairo2-dev, libcogl-path20 (= 1.22.8-3build1), libcogl20 (= 1.22.8-3build1), libdrm-dev, libgbm-dev, libgdk-pixbuf-2.0-dev (>= 2.0) | libgdk-pixbuf2.0-dev (>= 2.0), libgl-dev, libgles-dev, libglib2.0-dev (>= 2.28.0), libwayland-dev, libx11-dev, libxcomposite-dev, libxdamage-dev, libxext-dev, libxfixes-dev, libxrandr-dev\nRecommends: pkg-config\nSuggests: libcogl-doc\nBreaks: libcogl-path-dev (<< 1.22.4-4~)\nReplaces: libcogl-path-dev (<< 1.22.4-4~)\nFilename: pool/main/c/cogl/libcogl-dev_1.22.8-3build1_amd64.deb\nSize: 216602\nMD5sum: de244c9636309177e2193ff0c1a95079\nSHA1: b906060349267c7be79447285f2e29c3b426f6bb\nSHA256: 5d4435500cc4abbb7809d5ed5ab1407a517675d08475bf79e8c5550a4890d5de\nSHA512: 1ea4e47dab2a4d25e376762e95fc7a388c20565f1d2e0d50db0d13799bae7e1da39077324db186b6be9ea103ad9b76a2352859fe2ad42a99956ff40be60fb830\nDescription: Object oriented GL/GLES Abstraction/Utility Layer (development files)\nDescription-md5: be3115f4a0115636a1065d55d8a70f4a"
+}

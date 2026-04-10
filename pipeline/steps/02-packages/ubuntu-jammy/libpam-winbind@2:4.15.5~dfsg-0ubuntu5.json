@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-winbind@2:4.15.5~dfsg-0ubuntu5",
+  "homepage": "http://www.samba.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "sha256": "e1b0bdb04434f2f76e25b6f823b2a8b9ba0e6db11eda70f6f7d874ef8671ff9f",
+  "raw_entry": "Package: libpam-winbind\nArchitecture: amd64\nVersion: 2:4.15.5~dfsg-0ubuntu5\nMulti-Arch: same\nPriority: optional\nSection: net\nSource: samba\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 222\nPre-Depends: dpkg (>= 1.15.6~)\nDepends: libpam-runtime (>= 1.0.1-6), libpam0g (>= 1.1.3-2~), samba-common (= 2:4.15.5~dfsg-0ubuntu5), winbind:any (= 2:4.15.5~dfsg-0ubuntu5), libbsd0 (>= 0.0), libc6 (>= 2.33), libtalloc2 (>= 2.3.3~), libwbclient0 (= 2:4.15.5~dfsg-0ubuntu5)\nSuggests: libnss-winbind\nFilename: pool/main/s/samba/libpam-winbind_4.15.5~dfsg-0ubuntu5_amd64.deb\nSize: 35302\nMD5sum: e441ea2a419f8a9ff1ac7a2517d2fc05\nSHA1: cc48bbf98eb23db6ad1bc91bb04b15b05156df3d\nSHA256: e1b0bdb04434f2f76e25b6f823b2a8b9ba0e6db11eda70f6f7d874ef8671ff9f\nSHA512: 8ef6a93696b281f28ecd0d511d5d3ad936ccaf89e7fa79f8dc5796fc90c7335fd67461a8545b6071a600bcae02ee80e830ae27e62dfb4a49c98a5a3f2702fb9f\nHomepage: http://www.samba.org\nDescription: Windows domain authentication integration plugin\nTask: samba-server\nDescription-md5: fba9076429d270720a91324cff071fed"
+}

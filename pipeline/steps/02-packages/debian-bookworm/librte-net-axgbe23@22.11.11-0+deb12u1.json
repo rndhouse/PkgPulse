@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-axgbe23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/guides/nics/axgbe.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8ad81937872abca326590a1e8a2d9b1a102a9158d9f0a07ee23f7d3087369141",
+  "raw_entry": "Package: librte-net-axgbe23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 128\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.17), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-bus-vdev23 (>= 22.11~rc2), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11), librte-pci23 (>= 22.11~rc2), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-axgbe runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/guides/nics/axgbe.html\nDescription-md5: 3303a7322396b4a4fd6f48901596d4fe\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-axgbe23_22.11.11-0+deb12u1_amd64.deb\nSize: 47840\nMD5sum: 86191a460f02f5dcc26ee6460e112981\nSHA256: 8ad81937872abca326590a1e8a2d9b1a102a9158d9f0a07ee23f7d3087369141"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "ipset@7.15-1build1",
+  "homepage": "http://ipset.netfilter.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "sha256": "661742c21d0ae129e3aa531e314501b30dcc5b05fe23deca8851af645655def9",
+  "raw_entry": "Package: ipset\nArchitecture: amd64\nVersion: 7.15-1build1\nPriority: extra\nSection: net\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 132\nProvides: ipset-7.15\nDepends: libc6 (>= 2.34), libipset13 (>= 7.15-1~)\nRecommends: iptables\nBreaks: xtables-addons-common (<< 1.41~)\nFilename: pool/main/i/ipset/ipset_7.15-1build1_amd64.deb\nSize: 32774\nMD5sum: eb9a7159e53e7d44397077397bb18c47\nSHA1: af924c584a169c16d32266c7457c2c65e732f267\nSHA256: 661742c21d0ae129e3aa531e314501b30dcc5b05fe23deca8851af645655def9\nSHA512: 3ca998261979ffb3b06ff69aeabc591d04b2cf7cba32adcdb37d2369c6c56aca97afd30cf7ce648381996f1ae9a5f714eab2053066e409b4415b342cbe3d9d79\nHomepage: http://ipset.netfilter.org/\nDescription: administration tool for kernel IP sets\nDescription-md5: d87e199641d9d6fbb0e52a65cf412bde"
+}

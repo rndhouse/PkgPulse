@@ -1,0 +1,8 @@
+{
+  "package_id": "netplan.io@0.106-2+deb12u1",
+  "homepage": "https://netplan.io/",
+  "maintainer": "Debian netplan Maintainers <team+netplan@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ce8119252082ac320d2cfa8208de0d297e673c144945271fac458bc71c05d6f1",
+  "raw_entry": "Package: netplan.io\nVersion: 0.106-2+deb12u1\nInstalled-Size: 447\nMaintainer: Debian netplan Maintainers <team+netplan@tracker.debian.org>\nArchitecture: amd64\nReplaces: nplan (<< 0.34~)\nProvides: nplan\nDepends: libc6 (>= 2.34), libglib2.0-0 (>= 2.70.0), libnetplan0 (= 0.106-2+deb12u1), libsystemd0 (>= 243), iproute2, python3, python3-dbus, python3-rich, python3-yaml, python3-netifaces, systemd (>= 248~)\nSuggests: network-manager | wpasupplicant, openvswitch-switch, iw\nConflicts: netplan\nBreaks: nplan (<< 0.34~)\nDescription: YAML network configuration abstraction for various backends\nMulti-Arch: foreign\nHomepage: https://netplan.io/\nDescription-md5: 171990596b9adbbde53590d783767a6d\nSection: net\nPriority: optional\nFilename: pool/main/n/netplan.io/netplan.io_0.106-2+deb12u1_amd64.deb\nSize: 102136\nMD5sum: 646724a0bcbf10b89d1b171c9e8bf677\nSHA256: ce8119252082ac320d2cfa8208de0d297e673c144945271fac458bc71c05d6f1"
+}

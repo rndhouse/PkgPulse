@@ -1,0 +1,8 @@
+{
+  "package_id": "libtulip-dev@5.4.0+dfsg-3+b3",
+  "homepage": "http://tulip.labri.fr/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "381cc36fa63762ae686b77342cbf90c939f05ccda1ff4dc7f2a5f3060f8e7bd1",
+  "raw_entry": "Package: libtulip-dev\nSource: tulip (5.4.0+dfsg-3)\nVersion: 5.4.0+dfsg-3+b3\nInstalled-Size: 1219\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libtulip-ogl-dev, libtulip-qt4-dev, tulip (<= 2)\nDepends: tulip (= 5.4.0+dfsg-3+b3), libc6-dev\nSuggests: cmake\nEnhances: qtcreator\nConflicts: libtulip-dev\nDescription: Tulip graph library - core development files\nHomepage: http://tulip.labri.fr/\nDescription-md5: f83e5965b8e0d02d4f2c8a4a460e5cc2\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/t/tulip/libtulip-dev_5.4.0+dfsg-3+b3_amd64.deb\nSize: 176388\nMD5sum: 7be7eac4a93dd5ed641790f96ffb89dd\nSHA256: 381cc36fa63762ae686b77342cbf90c939f05ccda1ff4dc7f2a5f3060f8e7bd1"
+}

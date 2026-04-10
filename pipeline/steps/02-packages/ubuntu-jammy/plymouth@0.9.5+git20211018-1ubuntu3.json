@@ -1,0 +1,8 @@
+{
+  "package_id": "plymouth@0.9.5+git20211018-1ubuntu3",
+  "homepage": "http://www.freedesktop.org/wiki/Software/Plymouth",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Laurent Bigonville <bigon@debian.org>",
+  "sha256": "8cf74463f6ed1e9321d78eafca7632039da147de7581fa1bcd3e079548be02e5",
+  "raw_entry": "Package: plymouth\nArchitecture: amd64\nVersion: 0.9.5+git20211018-1ubuntu3\nPriority: standard\nSection: x11\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Laurent Bigonville <bigon@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 924\nDepends: init-system-helpers (>= 1.18), lsb-base (>= 3.0-6), systemd (>= 232-8~), udev (>= 232-8~), libc6 (>= 2.34), libdrm2 (>= 2.4.47), libplymouth5 (>= 0.9.5+git20211018-1ubuntu3)\nRecommends: plymouth-theme-ubuntu-text | plymouth-theme\nSuggests: desktop-base, plymouth-themes\nConflicts: console-common\nBreaks: plymouth-drm (<< 0.9.0-6~), plymouth-themes (<< 0.9.0-8~)\nReplaces: plymouth-drm (<< 0.9.0-6~), plymouth-themes (<< 0.9.0-8~)\nFilename: pool/main/p/plymouth/plymouth_0.9.5+git20211018-1ubuntu3_amd64.deb\nSize: 133046\nMD5sum: 0c125d0de805c179a0095ab8ce1d746b\nSHA1: b832cd562475f4956f3f8775c6b95184b6251828\nSHA256: 8cf74463f6ed1e9321d78eafca7632039da147de7581fa1bcd3e079548be02e5\nSHA512: e9a7ea8d86c56c2439f4e03b63e50f6bbf7bb4ff1ba8e6e242a91491fb35b13c999aea062964e6dbf43691702cb861ef17d92e1c2d3d6645f35168f9503eee04\nHomepage: http://www.freedesktop.org/wiki/Software/Plymouth\nDescription: boot animation, logger and I/O multiplexer\nTask: standard\nDescription-md5: 3bdea2047eb9e9c5a5a0546b4dbac457"
+}

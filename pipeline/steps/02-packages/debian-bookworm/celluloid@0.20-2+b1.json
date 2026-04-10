@@ -1,0 +1,8 @@
+{
+  "package_id": "celluloid@0.20-2+b1",
+  "homepage": "https://github.com/celluloid-player/celluloid",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b20eb1cd8363074124d39c01e4d45d975f915f117ee82c37349a0560195390fc",
+  "raw_entry": "Package: celluloid\nSource: celluloid (0.20-2)\nVersion: 0.20-2+b1\nInstalled-Size: 1041\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nReplaces: gnome-mpv (<< 0.17-1~)\nDepends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libepoxy0 (>= 1.0), libglib2.0-0 (>= 2.41.4), libgtk-3-0 (>= 3.22), libmpv2 (>= 0.32), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), dconf-gsettings-backend | gsettings-backend\nRecommends: youtube-dl\nBreaks: gnome-mpv (<< 0.17-1~)\nDescription: simple GTK+ frontend for mpv\nHomepage: https://github.com/celluloid-player/celluloid\nDescription-md5: 36039aaa9324deae871f44000a6a65b0\nTag: uitoolkit::gtk\nSection: video\nPriority: optional\nFilename: pool/main/c/celluloid/celluloid_0.20-2+b1_amd64.deb\nSize: 210252\nMD5sum: 3bf1109f95f3bccf63cd17b810e44233\nSHA256: b20eb1cd8363074124d39c01e4d45d975f915f117ee82c37349a0560195390fc"
+}

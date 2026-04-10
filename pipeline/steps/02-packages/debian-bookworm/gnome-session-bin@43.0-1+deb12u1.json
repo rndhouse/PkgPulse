@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-session-bin@43.0-1+deb12u1",
+  "homepage": null,
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "242d29df34b2d7c9d0cab405f51cfb9604e5787f72143ba2e137e16671edbd75",
+  "raw_entry": "Package: gnome-session-bin\nSource: gnome-session\nVersion: 43.0-1+deb12u1\nInstalled-Size: 481\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: default-dbus-session-bus | dbus-session-bus, gsettings-desktop-schemas, upower (>= 0.9.0), xwayland, dconf-gsettings-backend | gsettings-backend, libc6 (>= 2.34), libegl1, libepoxy0 (>= 1.0), libgl1, libgles2, libglib2.0-0 (>= 2.70.0), libgnome-desktop-3-20 (>= 3.34.2), libgtk-3-0 (>= 3.22.0), libice6 (>= 1:1.0.0), libjson-glib-1.0-0 (>= 1.5.2), libsm6, libsystemd0 (>= 209), libx11-6, libxcomposite1 (>= 1:0.4.5)\nRecommends: default-logind | logind\nBreaks: gdm3 (<< 3.37.90)\nDescription: GNOME Session Manager - Minimal runtime\nDescription-md5: 4c2133392307e0ef72a944d936883f7d\nTag: implemented-in::c, interface::graphical, interface::x11, role::program,\n suite::gnome, uitoolkit::gtk\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gnome-session/gnome-session-bin_43.0-1+deb12u1_amd64.deb\nSize: 122260\nMD5sum: 3619264679acac9056592256db2abf90\nSHA256: 242d29df34b2d7c9d0cab405f51cfb9604e5787f72143ba2e137e16671edbd75"
+}

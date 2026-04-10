@@ -1,0 +1,8 @@
+{
+  "package_id": "389-ds@2.3.1+dfsg1-1+deb12u1",
+  "homepage": "https://directory.fedoraproject.org",
+  "maintainer": "Debian FreeIPA Team <pkg-freeipa-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "de49c33ffef0e9b86cc8d4709116b755739290a8f7e5849d7220cc96b9b64b69",
+  "raw_entry": "Package: 389-ds\nSource: 389-ds-base\nVersion: 2.3.1+dfsg1-1+deb12u1\nInstalled-Size: 42\nMaintainer: Debian FreeIPA Team <pkg-freeipa-devel@alioth-lists.debian.net>\nArchitecture: all\nDepends: 389-ds-base, cockpit-389-ds\nDescription: 389 Directory Server suite - metapackage\nHomepage: https://directory.fedoraproject.org\nDescription-md5: 72b0f037b5c7bab3e3a681a127817467\nTag: role::metapackage, security::authentication, system::server\nSection: net\nPriority: optional\nFilename: pool/main/3/389-ds-base/389-ds_2.3.1+dfsg1-1+deb12u1_all.deb\nSize: 14096\nMD5sum: a227469ff35ea8c05dd2ff1893e6cc9f\nSHA256: de49c33ffef0e9b86cc8d4709116b755739290a8f7e5849d7220cc96b9b64b69"
+}

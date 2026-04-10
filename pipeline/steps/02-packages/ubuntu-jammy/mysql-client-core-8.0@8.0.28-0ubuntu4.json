@@ -1,0 +1,8 @@
+{
+  "package_id": "mysql-client-core-8.0@8.0.28-0ubuntu4",
+  "homepage": "http://dev.mysql.com/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>",
+  "sha256": "2659942ab2c31551e4cd634f65f65b56786848b628e8ff2ceb5d30f0e51eea30",
+  "raw_entry": "Package: mysql-client-core-8.0\nArchitecture: amd64\nVersion: 8.0.28-0ubuntu4\nPriority: optional\nSection: database\nSource: mysql-8.0\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 60049\nProvides: virtual-mysql-client-core\nDepends: libc6 (>= 2.34), libedit2 (>= 2.11-20080614-0), libgcc-s1 (>= 3.4), liblz4-1 (>= 0.0~r127), libssl3 (>= 3.0.0~~alpha1), libstdc++6 (>= 11), libzstd1 (>= 1.4.0), zlib1g (>= 1:1.2.11)\nConflicts: mariadb-client-10.1, mariadb-client-10.3, mariadb-client-core-10.1, mariadb-client-core-10.3, mysql-client-5.7, mysql-client-core-5.7, virtual-mysql-client-core\nFilename: pool/main/m/mysql-8.0/mysql-client-core-8.0_8.0.28-0ubuntu4_amd64.deb\nSize: 2729736\nMD5sum: 5ded1beff8fb8592deee9cf1bf072876\nSHA1: d64df253222a2b089a47b94f273432ee37d03197\nSHA256: 2659942ab2c31551e4cd634f65f65b56786848b628e8ff2ceb5d30f0e51eea30\nSHA512: f977e659b20cdb9f8f26757d734a7f811f6af61e8750e87636ceb44efddab74029deb6925022510dd3f545027743e1805d66cd33e01cd4ad1759f5506f0f1652\nHomepage: http://dev.mysql.com/\nDescription: MySQL database core client binaries\nTask: lamp-server\nDescription-md5: 94a7aede8ba9259b1382d4dfca4cdde0"
+}

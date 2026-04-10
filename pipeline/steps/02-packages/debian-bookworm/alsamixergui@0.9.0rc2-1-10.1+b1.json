@@ -1,0 +1,8 @@
+{
+  "package_id": "alsamixergui@0.9.0rc2-1-10.1+b1",
+  "homepage": null,
+  "maintainer": "Paul Brossier <piem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "0fde57650e553afc941bc633913d551c717635c0a163ddebd717cc0d96cf9383",
+  "raw_entry": "Package: alsamixergui\nSource: alsamixergui (0.9.0rc2-1-10.1)\nVersion: 0.9.0rc2-1-10.1+b1\nInstalled-Size: 92\nMaintainer: Paul Brossier <piem@debian.org>\nArchitecture: amd64\nProvides: x-audio-mixer\nDepends: libasound2 (>= 1.0.16), libc6 (>= 2.34), libfltk1.1 (>= 1.1.6-6), libgcc-s1 (>= 3.0), libstdc++6 (>= 5), alsa-utils\nDescription: graphical soundcard mixer for ALSA soundcard driver\nDescription-md5: eed6350c7b7ae40f4c2d5c4e4c967d6a\nTag: admin::hardware, admin::kernel, devel::lang:c, devel::library,\n implemented-in::c, implemented-in::c++, interface::graphical,\n interface::x11, role::devel-lib, role::program, scope::application,\n sound::mixer, uitoolkit::fltk, works-with::audio, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/a/alsamixergui/alsamixergui_0.9.0rc2-1-10.1+b1_amd64.deb\nSize: 29604\nMD5sum: 16234e04b8841815d12425c25868ae9b\nSHA256: 0fde57650e553afc941bc633913d551c717635c0a163ddebd717cc0d96cf9383"
+}

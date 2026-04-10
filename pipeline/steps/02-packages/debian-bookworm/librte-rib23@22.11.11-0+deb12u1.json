@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-rib23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/api/rte__rib_8h.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0c641cffb4a3f05ae74397138fe46fb631d810cd76d149ba54c8038b3eed93b3",
+  "raw_entry": "Package: librte-rib23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 53\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mempool23 (>= 22.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librib runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/api/rte__rib_8h.html\nDescription-md5: f431bd231a2ba226e7eb97f46f3b9496\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-rib23_22.11.11-0+deb12u1_amd64.deb\nSize: 19600\nMD5sum: 927b29f5c21221703e9bd8efc92fd084\nSHA256: 0c641cffb4a3f05ae74397138fe46fb631d810cd76d149ba54c8038b3eed93b3"
+}

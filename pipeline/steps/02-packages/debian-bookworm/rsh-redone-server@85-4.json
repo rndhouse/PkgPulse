@@ -1,0 +1,8 @@
+{
+  "package_id": "rsh-redone-server@85-4",
+  "homepage": "https://github.com/gsliepen/rsh-redone",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "78337e235aee31b15756ae93aa9f684801ceac3e0cd24ece25b0b0cc0072b5b4",
+  "raw_entry": "Package: rsh-redone-server\nSource: rsh-redone\nVersion: 85-4\nInstalled-Size: 67\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: rsh-server\nProvides: rsh-server\nDepends: openbsd-inetd | inet-superserver, libc6 (>= 2.34), libpam0g (>= 0.99.7.1)\nConflicts: rsh-server\nDescription: Reimplementation of rshd and rlogind\nHomepage: https://github.com/gsliepen/rsh-redone\nDescription-md5: 98dead85e8cae3cc7878805b04c9dfbd\nTag: implemented-in::c, interface::daemon, network::server, network::service,\n protocol::ip, protocol::ipv6, role::program, use::login\nSection: net\nPriority: optional\nFilename: pool/main/r/rsh-redone/rsh-redone-server_85-4_amd64.deb\nSize: 14860\nMD5sum: 52a3d4a39d72b74f41574ed199ea8f39\nSHA256: 78337e235aee31b15756ae93aa9f684801ceac3e0cd24ece25b0b0cc0072b5b4"
+}

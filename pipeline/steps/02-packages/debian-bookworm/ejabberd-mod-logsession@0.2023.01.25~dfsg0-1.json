@@ -1,0 +1,8 @@
+{
+  "package_id": "ejabberd-mod-logsession@0.2023.01.25~dfsg0-1",
+  "homepage": "https://github.com/processone/ejabberd-contrib",
+  "maintainer": "Ejabberd Packaging Team <ejabberd@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0b6a18767464aee0e19a2e2bf543e2c04666308844593dac5899bf66f8f595ec",
+  "raw_entry": "Package: ejabberd-mod-logsession\nSource: ejabberd-contrib\nVersion: 0.2023.01.25~dfsg0-1\nInstalled-Size: 26\nMaintainer: Ejabberd Packaging Team <ejabberd@packages.debian.org>\nArchitecture: amd64\nDepends: erlang-base (>= 1:25.2.2+dfsg), erlang-abi (= 17.0), ejabberd (= 23.01-1)\nDescription: ejabberd module to log session connections to a text file\nMulti-Arch: allowed\nHomepage: https://github.com/processone/ejabberd-contrib\nDescription-md5: 2e9c05ec34aa61009d556357b2cc169c\nSection: net\nPriority: optional\nFilename: pool/main/e/ejabberd-contrib/ejabberd-mod-logsession_0.2023.01.25~dfsg0-1_amd64.deb\nSize: 8084\nMD5sum: ffd485d069e4c5747a8d3214af5640c6\nSHA256: 0b6a18767464aee0e19a2e2bf543e2c04666308844593dac5899bf66f8f595ec"
+}

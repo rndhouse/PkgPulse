@@ -1,0 +1,8 @@
+{
+  "package_id": "logsave@1.46.5-2ubuntu1",
+  "homepage": "http://e2fsprogs.sourceforge.net",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Theodore Y. Ts'o <tytso@mit.edu>",
+  "sha256": "3e30f5f13eca3a01fad25359e2e319f42d01fba99cfba759f4d4636ff78bcc53",
+  "raw_entry": "Package: logsave\nArchitecture: amd64\nVersion: 1.46.5-2ubuntu1\nMulti-Arch: foreign\nPriority: required\nSection: admin\nSource: e2fsprogs\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Theodore Y. Ts'o <tytso@mit.edu>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 97\nDepends: libc6 (>= 2.34)\nBreaks: e2fsprogs (<< 1.45.3-1)\nReplaces: e2fsprogs (<< 1.45.3-1)\nFilename: pool/main/e/e2fsprogs/logsave_1.46.5-2ubuntu1_amd64.deb\nSize: 10708\nMD5sum: 8f5111b18816e0502caf4c4847af253e\nSHA1: 5cda73ac2ec98a7313f962c12bb44796043a9623\nSHA256: 3e30f5f13eca3a01fad25359e2e319f42d01fba99cfba759f4d4636ff78bcc53\nSHA512: 211ca17354246140e8d683410281da8b093ecc224593ce45fd3e8ce6821f98d2108cf0befd77e7798a9dc171dbf9af6781bae9066ee08226a3217f131b881b27\nHomepage: http://e2fsprogs.sourceforge.net\nDescription: save the output of a command in a log file\nTask: minimal, server-minimal\nDescription-md5: 423ff285c4e5f41ac959b0fda6f812fe"
+}

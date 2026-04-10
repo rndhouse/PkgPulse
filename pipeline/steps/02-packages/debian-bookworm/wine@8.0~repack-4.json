@@ -1,0 +1,8 @@
+{
+  "package_id": "wine@8.0~repack-4",
+  "homepage": "https://www.winehq.org",
+  "maintainer": "Debian Wine Party <debian-wine@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "79672e2f542c450fe7e7a16a930ac8787fcfa804d29c2bf37e3d33297dbe60b0",
+  "raw_entry": "Package: wine\nVersion: 8.0~repack-4\nInstalled-Size: 134\nMaintainer: Debian Wine Party <debian-wine@lists.debian.org>\nArchitecture: all\nReplaces: libwine (<< 5.5-6), wine-stable (<< 3.0.1ubuntu1~)\nProvides: wine\nDepends: wine64 (>= 8.0~repack-4) | wine32 (>= 8.0~repack-4), wine64 (<< 8.0~repack-4.1~) | wine32 (<< 8.0~repack-4.1~)\nSuggests: q4wine, winbind, winetricks, playonlinux, wine-binfmt, dosbox (>= 0.74-4.2~), exe-thumbnailer | kio-extras\nBreaks: libwine (<< 5.5-6), wine-stable (<< 3.0.1ubuntu1~)\nDescription: Windows API implementation - standard suite\nMulti-Arch: foreign\nHomepage: https://www.winehq.org\nDescription-md5: aaa17f910b7198338e5e3d08ce256208\nTag: game::TODO, interface::graphical, interface::x11, role::metapackage,\n role::program, scope::application, uitoolkit::TODO, use::TODO,\n use::converting, use::gameplaying, use::simulating, x11::application\nSection: otherosfs\nPriority: optional\nFilename: pool/main/w/wine/wine_8.0~repack-4_all.deb\nSize: 70608\nMD5sum: c964e63135efb3188f62cfc93c2ac6b7\nSHA256: 79672e2f542c450fe7e7a16a930ac8787fcfa804d29c2bf37e3d33297dbe60b0"
+}

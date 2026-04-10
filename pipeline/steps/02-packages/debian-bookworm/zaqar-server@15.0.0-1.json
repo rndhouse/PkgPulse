@@ -1,0 +1,8 @@
+{
+  "package_id": "zaqar-server@15.0.0-1",
+  "homepage": "https://github.com/openstack/zaqar/",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "95f5dfc71788d33c557e53e753260e3affeed9ca8c1c17c698a04575b7ab3092",
+  "raw_entry": "Package: zaqar-server\nSource: zaqar\nVersion: 15.0.0-1\nInstalled-Size: 147\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, debconf, python3-keystoneclient, q-text-as-data, zaqar-common (= 15.0.0-1), debconf (>= 0.5) | debconf-2.0, lsb-base\nDescription: OpenStack Queueing as a Service - API server\nHomepage: https://github.com/openstack/zaqar/\nDescription-md5: fe958c889efeb84a83d31900d936f016\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/z/zaqar/zaqar-server_15.0.0-1_all.deb\nSize: 24436\nMD5sum: 711dde81715a22513cb30e908700ab54\nSHA256: 95f5dfc71788d33c557e53e753260e3affeed9ca8c1c17c698a04575b7ab3092"
+}

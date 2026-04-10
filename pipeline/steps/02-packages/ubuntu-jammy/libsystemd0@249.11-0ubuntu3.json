@@ -1,0 +1,8 @@
+{
+  "package_id": "libsystemd0@249.11-0ubuntu3",
+  "homepage": "https://www.freedesktop.org/wiki/Software/systemd",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "sha256": "bc6a7bf1d5122b80b409bf63e38c2cfaa149028eaac8110d57e1f255337de10c",
+  "raw_entry": "Package: libsystemd0\nArchitecture: amd64\nVersion: 249.11-0ubuntu3\nMulti-Arch: same\nPriority: required\nSection: libs\nSource: systemd\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 992\nPre-Depends: libc6 (>= 2.34), libcap2 (>= 1:2.24-9~), libgcrypt20 (>= 1.9.0), liblz4-1 (>= 0.0~r122), liblzma5 (>= 5.1.1alpha+20120614), libzstd1 (>= 1.4.0)\nFilename: pool/main/s/systemd/libsystemd0_249.11-0ubuntu3_amd64.deb\nSize: 317482\nMD5sum: 97f6f18549240f66c842e54ef5b67784\nSHA1: ad06b72aec76746ba17b5f007b8ddf305bef3f92\nSHA256: bc6a7bf1d5122b80b409bf63e38c2cfaa149028eaac8110d57e1f255337de10c\nSHA512: 7f38752747816c51502a77cb79620d17ec460cb15a21abb83fc906413d189e726613b4b25f465839f9fbf854ecb62bc242864a0b5b50eb8735ce7176429c42dc\nHomepage: https://www.freedesktop.org/wiki/Software/systemd\nDescription: systemd utility library\nTask: minimal, server-minimal\nDescription-md5: 92180a6b506aa0eff52136aeb8212dc6"
+}

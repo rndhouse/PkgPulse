@@ -1,0 +1,8 @@
+{
+  "package_id": "libqpid-proton11-dev@0.37.0-2+b1",
+  "homepage": "https://qpid.apache.org/proton/",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "34562099ed80a9e9debcbdca2717331029fb6c35b3ad32c1a21d77ecfae42335",
+  "raw_entry": "Package: libqpid-proton11-dev\nSource: qpid-proton (0.37.0-2)\nVersion: 0.37.0-2+b1\nInstalled-Size: 463\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: amd64\nReplaces: libqpid-proton2-dev, libqpid-proton8-dev\nProvides: libqpid-proton-dev\nDepends: libqpid-proton11 (= 0.37.0-2+b1)\nBreaks: libqpid-proton2-dev, libqpid-proton8-dev\nDescription: C Development libraries for writing messaging apps with Qpid Proton\nHomepage: https://qpid.apache.org/proton/\nDescription-md5: 4618de3ea3e9628228ce2c6c7fc81ef6\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/q/qpid-proton/libqpid-proton11-dev_0.37.0-2+b1_amd64.deb\nSize: 71688\nMD5sum: 39ca1fef7482459771aaae64e75ce8df\nSHA256: 34562099ed80a9e9debcbdca2717331029fb6c35b3ad32c1a21d77ecfae42335"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "swi-prolog-nox@9.0.4+dfsg-2",
+  "homepage": "https://www.swi-prolog.org",
+  "maintainer": "Lev Lamberov <dogsleg@debian.org>",
+  "original_maintainer": null,
+  "sha256": "89a76ab4329bb86194fd9208e99c4e58a2deed3b586ddc5db782d5896e9f89f9",
+  "raw_entry": "Package: swi-prolog-nox\nSource: swi-prolog\nVersion: 9.0.4+dfsg-2\nInstalled-Size: 694\nMaintainer: Lev Lamberov <dogsleg@debian.org>\nArchitecture: amd64\nDepends: libarchive13 (>= 3.1.2), libc6 (>= 2.14), libedit2 (>= 3.1-20140620-0), libpcre2-8-0 (>= 10.32), libreadline8 (>= 6.0), libssl3 (>= 3.0.0), libyaml-0-2, swi-prolog-core (= 9.0.4+dfsg-2), swi-prolog-core-packages (= 9.0.4+dfsg-2)\nSuggests: elpa-ediprolog, swi-prolog-java (= 9.0.4+dfsg-2), swi-prolog-doc, swi-prolog-odbc (= 9.0.4+dfsg-2), swi-prolog-bdb (= 9.0.4+dfsg-2)\nDescription: ISO/Edinburgh-style Prolog interpreter - without X support\nHomepage: https://www.swi-prolog.org\nDescription-md5: 99ad09f347d1413561aeae50b2b55d33\nTag: devel::interpreter, devel::lang:prolog, devel::library,\n implemented-in::TODO, implemented-in::c, interface::commandline,\n interface::text-mode, role::devel-lib, role::program, role::shared-lib,\n uitoolkit::ncurses, works-with::software:source\nSection: interpreters\nPriority: optional\nFilename: pool/main/s/swi-prolog/swi-prolog-nox_9.0.4+dfsg-2_amd64.deb\nSize: 166736\nMD5sum: 10d585d520132e03283453bb24235c18\nSHA256: 89a76ab4329bb86194fd9208e99c4e58a2deed3b586ddc5db782d5896e9f89f9"
+}

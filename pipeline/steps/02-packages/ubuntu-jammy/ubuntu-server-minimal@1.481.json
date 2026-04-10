@@ -1,0 +1,8 @@
+{
+  "package_id": "ubuntu-server-minimal@1.481",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "062bed525f9a8ec56481d667abe2d4783f400b943e6035d914546bcbcfbabe0f",
+  "raw_entry": "Package: ubuntu-server-minimal\nArchitecture: amd64\nVersion: 1.481\nPriority: optional\nSection: metapackages\nSource: ubuntu-meta\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 53\nDepends: apparmor, apport, apt, bcache-tools, btrfs-progs, cloud-init, cryptsetup, dbus, lvm2, mdadm, multipath-tools, netbase, ntfs-3g, open-iscsi, pollinate, snapd, ssh-import-id, sudo, systemd, systemd-sysv, ubuntu-drivers-common, ubuntu-release-upgrader-core, udev, xfsprogs\nRecommends: needrestart, unattended-upgrades\nFilename: pool/main/u/ubuntu-meta/ubuntu-server-minimal_1.481_amd64.deb\nSize: 2752\nMD5sum: 6d2584ce144b505a9c6dec35d3488841\nSHA1: acb2945724c99422b7ca19b09254d9b482469ab1\nSHA256: 062bed525f9a8ec56481d667abe2d4783f400b943e6035d914546bcbcfbabe0f\nSHA512: 9c7bea4cece1270ad6376ccc6e4d9eeca8de899c69ad478725591462ba0dea09a9c2cb822e52bf0dac57682db580a90104472db8c8a8625712c90d8a05d8399f\nDescription: The Ubuntu Server minimal system\nTask: server-minimal\nDescription-md5: 01f166809ad4ba446f4c172de6c08fe0"
+}

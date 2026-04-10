@@ -1,0 +1,8 @@
+{
+  "package_id": "sysvinit-core@3.06-4",
+  "homepage": "https://github.com/slicer69/sysvinit",
+  "maintainer": "Debian sysvinit maintainers <debian-init-diversity@chiark.greenend.org.uk>",
+  "original_maintainer": null,
+  "sha256": "03a2f4838cfce53f1ef84d3a284971550442301ffb801ddf3ec07deb778016c7",
+  "raw_entry": "Package: sysvinit-core\nSource: sysvinit\nVersion: 3.06-4\nInstalled-Size: 343\nMaintainer: Debian sysvinit maintainers <debian-init-diversity@chiark.greenend.org.uk>\nArchitecture: amd64\nReplaces: manpages-de (<< 4.15.0-9~), manpages-es (<< 4.15.0-9~), manpages-fr (<< 4.15.0-9~), manpages-hu (<< 1:4.15.0-9~), manpages-pl (<< 1:4.15.0-9~), runit-init, systemd-sysv, sysvinit (<< 2.88dsf-44~)\nDepends: initscripts, sysv-rc | file-rc | openrc, sysvinit-utils (>= 2.86.ds1-66), mount, debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34), libselinux1 (>= 3.1~)\nRecommends: orphan-sysvinit-scripts\nSuggests: bootlogd\nConflicts: runit-init, systemd-sysv\nBreaks: manpages-de (<< 4.15.0-9~), manpages-es (<< 4.15.0-9~), manpages-fr (<< 4.15.0-9~), manpages-hu (<< 1:4.15.0-9~), manpages-pl (<< 1:4.15.0-9~)\nDescription: System-V-like init\nHomepage: https://github.com/slicer69/sysvinit\nDescription-md5: cdbb6994dc957304ed617d9da2e8489a\nSection: admin\nPriority: optional\nFilename: pool/main/s/sysvinit/sysvinit-core_3.06-4_amd64.deb\nSize: 182116\nMD5sum: db94f3f10972be5ec603f173b51b44c8\nSHA256: 03a2f4838cfce53f1ef84d3a284971550442301ffb801ddf3ec07deb778016c7"
+}

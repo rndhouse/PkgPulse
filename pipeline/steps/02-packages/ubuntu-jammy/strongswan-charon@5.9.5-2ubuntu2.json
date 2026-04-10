@@ -1,0 +1,8 @@
+{
+  "package_id": "strongswan-charon@5.9.5-2ubuntu2",
+  "homepage": "http://www.strongswan.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "strongSwan Maintainers <pkg-swan-devel@lists.alioth.debian.org>",
+  "sha256": "6fd4b2c71490262f2e0c1c3f5f3133ab2f9e35ac84353ae3561e4838a55d461e",
+  "raw_entry": "Package: strongswan-charon\nArchitecture: amd64\nVersion: 5.9.5-2ubuntu2\nPriority: optional\nSection: net\nSource: strongswan\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: strongSwan Maintainers <pkg-swan-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 251\nProvides: ike-server\nPre-Depends: debconf | debconf-2.0\nDepends: iproute2 | iproute, libstrongswan (= 5.9.5-2ubuntu2), libc6 (>= 2.34), strongswan-libcharon (>= 5.9.5)\nRecommends: strongswan-starter\nFilename: pool/main/s/strongswan/strongswan-charon_5.9.5-2ubuntu2_amd64.deb\nSize: 23674\nMD5sum: 758049549dfa943392f350ba604ed608\nSHA1: ea82d2ba61ef715f296ad1d925a89cd688d2d933\nSHA256: 6fd4b2c71490262f2e0c1c3f5f3133ab2f9e35ac84353ae3561e4838a55d461e\nSHA512: 10eba123ab673418ec34fc61ffd82f7e8883ee257c9ad928fa4bec8e39bfcff792364315703e6a5c37e22b9d9f25cb4e76e6d2eb7591898379fe2d916dcbc3b6\nHomepage: http://www.strongswan.org\nDescription: strongSwan Internet Key Exchange daemon\nDescription-md5: 3f55915d17f7e36d9b31e2c4da5c11d2"
+}

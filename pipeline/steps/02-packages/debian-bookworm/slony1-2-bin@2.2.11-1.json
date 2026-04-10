@@ -1,0 +1,8 @@
+{
+  "package_id": "slony1-2-bin@2.2.11-1",
+  "homepage": "http://slony.info/",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1ac7d678a210cd72f6210060f62d6ccb346a64dbebbc9c2639ac584d752559c5",
+  "raw_entry": "Package: slony1-2-bin\nSource: slony1-2\nVersion: 2.2.11-1\nInstalled-Size: 832\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nProvides: slony1-bin\nDepends: lsb-base (>= 3.0-6), logrotate, postgresql-common, perl:any, libc6 (>= 2.34), libpq5\nRecommends: libdbd-pg-perl, ntp | time-daemon, postgresql-15-slony1-2\nSuggests: libpg-perl, slony1-2-doc\nConflicts: slony1-bin\nDescription: replication system for PostgreSQL: daemon and administration tools\nHomepage: http://slony.info/\nDescription-md5: 8c1e911069818f6f365047cde52730be\nSection: database\nPriority: optional\nFilename: pool/main/s/slony1-2/slony1-2-bin_2.2.11-1_amd64.deb\nSize: 216448\nMD5sum: 940819c77ce0c6c811578b4e4963efae\nSHA256: 1ac7d678a210cd72f6210060f62d6ccb346a64dbebbc9c2639ac584d752559c5"
+}

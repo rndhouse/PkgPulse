@@ -1,0 +1,8 @@
+{
+  "package_id": "php8.2-pinba@1.1.2-16",
+  "homepage": "http://pinba.org",
+  "maintainer": "Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "82e8685138d2264eef3660538b1bd68500a8552899a609b6e3e45b2de33765ef",
+  "raw_entry": "Package: php8.2-pinba\nSource: php-pinba\nVersion: 1.1.2-16\nInstalled-Size: 92\nMaintainer: Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>\nArchitecture: amd64\nReplaces: php-pinba (<< 1.1.2-16~)\nProvides: php-pinba\nDepends: php8.2-common, phpapi-20220829, libc6 (>= 2.14), libprotobuf-c1 (>= 1.0.1)\nPre-Depends: php-common (>= 2:69~)\nBreaks: php-pinba (<< 1.1.2-16~)\nDescription: Pinba module for PHP\nHomepage: http://pinba.org\nDescription-md5: 36af076290cf0e7be86d5f4fdaf67e42\nSection: php\nPriority: optional\nFilename: pool/main/p/php-pinba/php8.2-pinba_1.1.2-16_amd64.deb\nSize: 24320\nMD5sum: 2397df553d41dd2072e1eafd2d70736c\nSHA256: 82e8685138d2264eef3660538b1bd68500a8552899a609b6e3e45b2de33765ef"
+}

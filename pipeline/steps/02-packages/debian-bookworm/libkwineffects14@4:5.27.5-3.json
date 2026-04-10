@@ -1,0 +1,8 @@
+{
+  "package_id": "libkwineffects14@4:5.27.5-3",
+  "homepage": "https://projects.kde.org/projects/kde/workspace/kwin",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dd7bb01e47ecd70acdfb50857e72cb6451bcb08dda87fa8e9dd9e623a76e6260",
+  "raw_entry": "Package: libkwineffects14\nSource: kwin\nVersion: 4:5.27.5-3\nInstalled-Size: 360\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: libkwineffects13\nDepends: libc6 (>= 2.32), libepoxy0 (>= 1.0), libkf5configcore5 (>= 5.102.0~), libkf5coreaddons5 (>= 5.102.0~), libkf5i18n5 (>= 5.102.0~), libkwinglutils14 (= 4:5.27.5-3), libqt5core5a (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~), libqt5qml5 (>= 5.15.2~), libqt5quick5 (>= 5.15.2~) | libqt5quick5-gles (>= 5.15.2~), libstdc++6 (>= 5)\nBreaks: libkwin4-effect-builtins1, libkwineffects13\nDescription: KDE window manager effects library\nHomepage: https://projects.kde.org/projects/kde/workspace/kwin\nDescription-md5: 369c6490ef9bdfbd7a1b365d7c9e10e4\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/kwin/libkwineffects14_5.27.5-3_amd64.deb\nSize: 101936\nMD5sum: e5029392f717296283279abafd180be6\nSHA256: dd7bb01e47ecd70acdfb50857e72cb6451bcb08dda87fa8e9dd9e623a76e6260"
+}

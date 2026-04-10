@@ -1,0 +1,8 @@
+{
+  "package_id": "myspell-fo@0.4.2+repack1-4",
+  "homepage": "https://fo.speling.org",
+  "maintainer": "Agustin Martin Domingo <agmartin@debian.org>",
+  "original_maintainer": null,
+  "sha256": "77d6451ecd7842e21b12c1e12db5e4931f30dcff67b6a785cf90e3720d1b40f5",
+  "raw_entry": "Package: myspell-fo\nSource: ispell-fo\nVersion: 0.4.2+repack1-4\nInstalled-Size: 8101\nMaintainer: Agustin Martin Domingo <agmartin@debian.org>\nArchitecture: all\nReplaces: myspell-fo-fo, openoffice.org-spellcheck-fo\nProvides: hunspell-dictionary, hunspell-dictionary-fo, hunspell-fo, myspell-dictionary, myspell-dictionary-fo, myspell-fo-fo, openoffice.org-spellcheck-fo\nDepends: dictionaries-common (>= 1.0)\nSuggests: hunspell, libreoffice-core | openoffice.org-hunspell | openoffice.org-core (>= 2.0.2), iceape-browser | iceweasel | icedove\nConflicts: hunspell-fo, myspell-fo-fo, openoffice.org-spellcheck-fo\nBreaks: openoffice.org (<= 1.0.3-2)\nDescription: Faroese dictionary for myspell\nHomepage: https://fo.speling.org\nDescription-md5: 922911029b535b9d5d9837e530ea175a\nTag: culture::faroese, made-of::dictionary, role::app-data, use::checking\nSection: text\nPriority: optional\nFilename: pool/main/i/ispell-fo/myspell-fo_0.4.2+repack1-4_all.deb\nSize: 1594288\nMD5sum: 502418930108e37c8afe42bec026b1dd\nSHA256: 77d6451ecd7842e21b12c1e12db5e4931f30dcff67b6a785cf90e3720d1b40f5"
+}

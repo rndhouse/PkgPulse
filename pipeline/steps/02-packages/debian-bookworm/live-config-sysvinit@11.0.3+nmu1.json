@@ -1,0 +1,8 @@
+{
+  "package_id": "live-config-sysvinit@11.0.3+nmu1",
+  "homepage": "https://salsa.debian.org/live-team/live-config",
+  "maintainer": "Debian Live Maintainers <debian-live@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c567065d5fb6361bbab837f7bb761a40381759f6c8e296746761dfd912b8e4bb",
+  "raw_entry": "Package: live-config-sysvinit\nSource: live-config\nVersion: 11.0.3+nmu1\nInstalled-Size: 26\nMaintainer: Debian Live Maintainers <debian-live@lists.debian.org>\nArchitecture: all\nReplaces: live-config-backend\nProvides: live-config-backend\nDepends: sysvinit-core | sysvinit (<< 2.88dsf-44)\nConflicts: live-config-backend\nDescription: Live System Configuration Components (sysvinit backend)\nHomepage: https://salsa.debian.org/live-team/live-config\nDescription-md5: 9ffe61f2c8d777e92bb1072683085250\nSection: misc\nPriority: optional\nFilename: pool/main/l/live-config/live-config-sysvinit_11.0.3+nmu1_all.deb\nSize: 4748\nMD5sum: 75c6f8e301b6193c733b1019e200e9ff\nSHA256: c567065d5fb6361bbab837f7bb761a40381759f6c8e296746761dfd912b8e4bb"
+}

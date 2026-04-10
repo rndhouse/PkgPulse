@@ -1,0 +1,8 @@
+{
+  "package_id": "festival@1:2.5.0-9",
+  "homepage": "https://www.cstr.ed.ac.uk/projects/festival/",
+  "maintainer": "Debian TTS Team <tts-project@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "d635d3aebabb5e4bf4d2f1f1bb65a0de4ca1b4ffd8e52bd473b17d3e235e88a7",
+  "raw_entry": "Package: festival\nVersion: 1:2.5.0-9\nInstalled-Size: 2656\nMaintainer: Debian TTS Team <tts-project@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libestools2.5, libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2), sgml-base (>= 1.28), adduser, alsa-utils, lsb-base\nRecommends: festvox-kallpc16k | festival-voice\nSuggests: pidgin-festival, festival-freebsoft-utils\nDescription: General multi-lingual speech synthesis system\nMulti-Arch: foreign\nHomepage: https://www.cstr.ed.ac.uk/projects/festival/\nDescription-md5: 1426e113a68d1ed6c7f4e04b2a40e020\nTag: accessibility::speech, devel::interpreter, implemented-in::scheme,\n interface::text-mode, network::client, network::server, role::program,\n sound::speech, uitoolkit::ncurses, works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/f/festival/festival_2.5.0-9_amd64.deb\nSize: 642616\nMD5sum: 6774756d687aefb4ebab5d1a41463c29\nSHA256: d635d3aebabb5e4bf4d2f1f1bb65a0de4ca1b4ffd8e52bd473b17d3e235e88a7"
+}

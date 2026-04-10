@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-null23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/browse/dpdk/tree/drivers/net/null",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "adf4b3a4ae53c0e17c8f1f92acb4dd6f9c89013ab5b44f6d07eab666026b7bb9",
+  "raw_entry": "Package: librte-net-null23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 68\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 20.11), librte-bus-vdev23 (>= 22.11), librte-eal23 (>= 22.11), librte-ethdev23 (>= 20.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11), librte-pci23 (>= 22.11~rc2), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-null runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/browse/dpdk/tree/drivers/net/null\nDescription-md5: 163d74ebe99f50759431ecdf3fca7b8e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-null23_22.11.11-0+deb12u1_amd64.deb\nSize: 22260\nMD5sum: 9e88b04d11f9c653e53408c6fdbe42ce\nSHA256: adf4b3a4ae53c0e17c8f1f92acb4dd6f9c89013ab5b44f6d07eab666026b7bb9"
+}

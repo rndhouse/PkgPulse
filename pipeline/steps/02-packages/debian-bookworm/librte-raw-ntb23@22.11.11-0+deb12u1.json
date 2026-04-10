@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-raw-ntb23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/rawdevs/ntb.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9167e21063027f9acdaf42db642d8f15160b080a6197e5a5968550d4dfd1b9ec",
+  "raw_entry": "Package: librte-raw-ntb23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 108\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-pci23 (>= 22.11~rc2), librte-rawdev23 (>= 22.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-raw-ntb runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/rawdevs/ntb.html\nDescription-md5: 4de2c9e0a75799d16a125369c73c3e74\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-raw-ntb23_22.11.11-0+deb12u1_amd64.deb\nSize: 34204\nMD5sum: 2a104b2556f72a7e4b717874584a315b\nSHA256: 9167e21063027f9acdaf42db642d8f15160b080a6197e5a5968550d4dfd1b9ec"
+}

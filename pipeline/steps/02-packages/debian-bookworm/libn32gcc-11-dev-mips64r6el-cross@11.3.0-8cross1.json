@@ -1,0 +1,8 @@
+{
+  "package_id": "libn32gcc-11-dev-mips64r6el-cross@11.3.0-8cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6221b34453815b1d0bc0461e741ce8df123e7f5cd74b15f5e5f9195090dbf0c7",
+  "raw_entry": "Package: libn32gcc-11-dev-mips64r6el-cross\nSource: gcc-11-cross-mipsen (5+c3)\nVersion: 11.3.0-8cross1\nInstalled-Size: 3276\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nDepends: gcc-11-cross-base-mipsen (= 11.3.0-8cross1), lib32gcc-s1-mips64r6el-cross (>= 11.3.0-8cross1), libn32gcc-s1-mips64r6el-cross (>= 11.3.0-8cross1), lib32gomp1-mips64r6el-cross (>= 11.3.0-8cross1), libn32gomp1-mips64r6el-cross (>= 11.3.0-8cross1), lib32atomic1-mips64r6el-cross (>= 11.3.0-8cross1), libn32atomic1-mips64r6el-cross (>= 11.3.0-8cross1)\nRecommends: libc6-dev-mips64r6el-cross (>= 2.23-1~)\nDescription: GCC support library (n32 development files)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-11 (= 11.3.0-8)\nDescription-md5: a9971e06562bd28587b8a1e082d3c523\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gcc-11-cross-mipsen/libn32gcc-11-dev-mips64r6el-cross_11.3.0-8cross1_all.deb\nSize: 310340\nMD5sum: 165c108d789d6de0169d287ffde6e0b5\nSHA256: 6221b34453815b1d0bc0461e741ce8df123e7f5cd74b15f5e5f9195090dbf0c7"
+}

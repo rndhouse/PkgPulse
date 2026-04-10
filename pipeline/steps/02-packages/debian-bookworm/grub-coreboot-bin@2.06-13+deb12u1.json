@@ -1,0 +1,8 @@
+{
+  "package_id": "grub-coreboot-bin@2.06-13+deb12u1",
+  "homepage": "https://www.gnu.org/software/grub/",
+  "maintainer": "GRUB Maintainers <pkg-grub-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "221623d8ae9adcb5eab9f5a8560a681642de06ec74a8fe28851eb7c420e9a04f",
+  "raw_entry": "Package: grub-coreboot-bin\nSource: grub2\nVersion: 2.06-13+deb12u1\nInstalled-Size: 1952\nMaintainer: GRUB Maintainers <pkg-grub-devel@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: grub-common (<= 1.97~beta2-1), grub-coreboot (<< 1.99-1), grub-linuxbios, grub2 (<< 2.06-13+deb12u1)\nDepends: grub-common (= 2.06-13+deb12u1)\nConflicts: grub-linuxbios (<< 2.06-13+deb12u1)\nDescription: GRand Unified Bootloader, version 2 (Coreboot modules)\nMulti-Arch: foreign\nHomepage: https://www.gnu.org/software/grub/\nDescription-md5: be941282995956a28b42e4848b6d427b\nSection: admin\nPriority: optional\nFilename: pool/main/g/grub2/grub-coreboot-bin_2.06-13+deb12u1_amd64.deb\nSize: 634884\nMD5sum: 037d7dec6ca979ab7807a107db5bbbd3\nSHA256: 221623d8ae9adcb5eab9f5a8560a681642de06ec74a8fe28851eb7c420e9a04f"
+}

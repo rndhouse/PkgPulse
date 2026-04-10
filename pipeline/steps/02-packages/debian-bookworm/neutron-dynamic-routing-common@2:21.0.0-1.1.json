@@ -1,0 +1,8 @@
+{
+  "package_id": "neutron-dynamic-routing-common@2:21.0.0-1.1",
+  "homepage": "https://github.com/openstack/neutron-dynamic-routing",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "58fefee18ffdbcc283fd4ad5415721da57fab4f20f0c225ebcbb5b2f03fa3874",
+  "raw_entry": "Package: neutron-dynamic-routing-common\nSource: neutron-dynamic-routing\nVersion: 2:21.0.0-1.1\nInstalled-Size: 128\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: neutron-common, python3-neutron-dynamic-routing (= 2:21.0.0-1.1), debconf (>= 0.5) | debconf-2.0\nDescription: OpenStack Neutron Dynamic Routing - common files\nHomepage: https://github.com/openstack/neutron-dynamic-routing\nDescription-md5: de43144c27254d31aa4dea1da5761640\nSection: net\nPriority: optional\nFilename: pool/main/n/neutron-dynamic-routing/neutron-dynamic-routing-common_21.0.0-1.1_all.deb\nSize: 18076\nMD5sum: 3fcd8368b87103a66f0444db745670ec\nSHA256: 58fefee18ffdbcc283fd4ad5415721da57fab4f20f0c225ebcbb5b2f03fa3874"
+}

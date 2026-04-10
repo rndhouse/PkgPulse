@@ -1,0 +1,8 @@
+{
+  "package_id": "libsilo-bin@4.11-3+b2",
+  "homepage": "https://wci.llnl.gov/simulation/computer-codes/silo/",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "97d006e2357f48d3784d8f0d76bf0f9c4a04f140fc21a917425e75935787fd89",
+  "raw_entry": "Package: libsilo-bin\nSource: silo-llnl (4.11-3)\nVersion: 4.11-3+b2\nInstalled-Size: 481\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nDepends: libsiloh5-0 (= 4.11-3+b2), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5widgets5 (>= 5.14.1), libreadline8 (>= 6.0), libstdc++6 (>= 5.2)\nDescription: Utilities to manipulate libsilo files\nMulti-Arch: foreign\nHomepage: https://wci.llnl.gov/simulation/computer-codes/silo/\nDescription-md5: 9554086ae8ffcfab42b65ca08337b3b9\nTag: interface::graphical, interface::x11, role::program, uitoolkit::qt,\n x11::application\nSection: science\nPriority: optional\nFilename: pool/main/s/silo-llnl/libsilo-bin_4.11-3+b2_amd64.deb\nSize: 142616\nMD5sum: c7a621a5dab8b429718b7df7a7e3cc9f\nSHA256: 97d006e2357f48d3784d8f0d76bf0f9c4a04f140fc21a917425e75935787fd89"
+}

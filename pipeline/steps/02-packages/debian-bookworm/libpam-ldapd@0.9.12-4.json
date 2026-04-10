@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-ldapd@0.9.12-4",
+  "homepage": "https://arthurdejong.org/nss-pam-ldapd/",
+  "maintainer": "Arthur de Jong <adejong@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e85e5226c9e0d446c520b1681548e76a616fbbc2a68af229cb3f079e166277b8",
+  "raw_entry": "Package: libpam-ldapd\nSource: nss-pam-ldapd\nVersion: 0.9.12-4\nInstalled-Size: 78\nMaintainer: Arthur de Jong <adejong@debian.org>\nArchitecture: amd64\nProvides: libpam-ldap\nDepends: libc6 (>= 2.17), libpam0g (>= 1.1.3-2), nslcd (>= 0.9.0) | nslcd-2, libpam-runtime (>= 1.0.1-6)\nConflicts: libpam-ldap\nDescription: PAM module for using LDAP as an authentication service\nMulti-Arch: same\nHomepage: https://arthurdejong.org/nss-pam-ldapd/\nDescription-md5: a68cceed2d243cdea8ef0c6500b412f7\nTag: admin::login, admin::user-management, implemented-in::c, protocol::ldap,\n role::plugin, role::program, security::authentication,\n use::configuring, use::login\nSection: admin\nPriority: optional\nFilename: pool/main/n/nss-pam-ldapd/libpam-ldapd_0.9.12-4_amd64.deb\nSize: 35808\nMD5sum: 603d9bf228ae5a2770be7e15ea69777f\nSHA256: e85e5226c9e0d446c520b1681548e76a616fbbc2a68af229cb3f079e166277b8"
+}

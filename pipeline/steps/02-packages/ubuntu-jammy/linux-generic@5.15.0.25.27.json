@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-generic@5.15.0.25.27",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "fb3e5094b95f2aa0448cdf183d9596370533ab93068e97658804258e01ff75a9",
+  "raw_entry": "Package: linux-generic\nArchitecture: amd64\nVersion: 5.15.0.25.27\nPriority: optional\nSection: kernel\nSource: linux-meta\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 19\nProvides: kernel-testing--linux--full--generic, kernel-testing--linux--full--preferred\nDepends: linux-image-generic (= 5.15.0.25.27), linux-headers-generic (= 5.15.0.25.27)\nFilename: pool/main/l/linux-meta/linux-generic_5.15.0.25.27_amd64.deb\nSize: 1696\nMD5sum: 8d103c045d6c149e26583c9899ef3ff9\nSHA1: c5899470543948778e11c361e682229aa4ebde07\nSHA256: fb3e5094b95f2aa0448cdf183d9596370533ab93068e97658804258e01ff75a9\nSHA512: 0c425b7f3f907d1d0723b1028c1edb4740a7b12d9565e4c00e328936b68dcee5ae26a6a792cf178a886172dbc6cab81cc372642dcf046c651cae6c0553f262fe\nDescription: Complete Generic Linux kernel and headers\nDescription-md5: 000d0a6187a93215f75bba542cc6df27"
+}

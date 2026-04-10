@@ -1,0 +1,8 @@
+{
+  "package_id": "libfreerdp-client2-2@2.11.7+dfsg1-6~deb12u1",
+  "homepage": "https://www.freerdp.com/",
+  "maintainer": "Debian Remote Maintainers <debian-remote@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8eeb2c04591b46cfbbcb8f01005d315eba7c03895a2de42c8a7742cf43368a02",
+  "raw_entry": "Package: libfreerdp-client2-2\nSource: freerdp2\nVersion: 2.11.7+dfsg1-6~deb12u1\nInstalled-Size: 866\nMaintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>\nArchitecture: amd64\nReplaces: libfreerdp-client2 (<< 2.0.0~git20170725.1.1648deb+dfsg1-1~), libfreerdp-client2-2\nDepends: libasound2 (>= 1.0.18), libc6 (>= 2.28), libcups2 (>= 1.7.0), libfreerdp2-2 (= 2.11.7+dfsg1-6~deb12u1), libpulse0 (>= 0.99.1), libusb-1.0-0 (>= 2:1.0.19), libwinpr2-2 (>= 2.9.0+dfsg1)\nBreaks: libfreerdp-client2 (<< 2.0.0~git20170725.1.1648deb+dfsg1-1~), libfreerdp-client2-2 (<< 2.11.7+dfsg1-6~deb12u1)\nDescription: Free Remote Desktop Protocol library (client library)\nMulti-Arch: same\nHomepage: https://www.freerdp.com/\nDescription-md5: d4c3a0a2893d75653c3049e1d2066881\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/f/freerdp2/libfreerdp-client2-2_2.11.7+dfsg1-6~deb12u1_amd64.deb\nSize: 276116\nMD5sum: aba9845885fee88be992f6d6d9611ffd\nSHA256: 8eeb2c04591b46cfbbcb8f01005d315eba7c03895a2de42c8a7742cf43368a02"
+}

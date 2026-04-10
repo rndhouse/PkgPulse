@@ -1,0 +1,8 @@
+{
+  "package_id": "telnetd-ssl@0.17.41+really0.17-3",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "40596e2e9aa74c02e38ab2c085723a8c871371bea5d3c4a418683063216c57ea",
+  "raw_entry": "Package: telnetd-ssl\nSource: netkit-telnet-ssl\nVersion: 0.17.41+really0.17-3\nInstalled-Size: 159\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nProvides: telnet-server\nDepends: adduser, openbsd-inetd | inet-superserver, passwd, openssl, libc6 (>= 2.34), libssl3 (>= 3.0.0)\nConflicts: telnetd\nDescription: telnet server with SSL encryption support\nDescription-md5: 1a10d998ad920e25b516a5fe5797e63c\nTag: admin::login, implemented-in::c, interface::daemon, network::server,\n protocol::ipv6, protocol::ssl, role::program, security::authentication,\n security::cryptography, uitoolkit::ncurses, use::login\nSection: net\nPriority: optional\nFilename: pool/main/n/netkit-telnet-ssl/telnetd-ssl_0.17.41+really0.17-3_amd64.deb\nSize: 58232\nMD5sum: 9d664e4ab87818f8a27dbab8bdf3ed9f\nSHA256: 40596e2e9aa74c02e38ab2c085723a8c871371bea5d3c4a418683063216c57ea"
+}

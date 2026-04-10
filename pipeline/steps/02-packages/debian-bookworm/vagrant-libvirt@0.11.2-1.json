@@ -1,0 +1,8 @@
+{
+  "package_id": "vagrant-libvirt@0.11.2-1",
+  "homepage": "https://github.com/vagrant-libvirt/vagrant-libvirt",
+  "maintainer": "Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d7a388fa150202792945b7fd613e6d579fc9dbdd6f5ace21f7b7f93401f39fa9",
+  "raw_entry": "Package: vagrant-libvirt\nVersion: 0.11.2-1\nInstalled-Size: 382\nMaintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: vagrant, ruby-fog-libvirt (>= 0.6.0), ruby-fog-core (>= 2), ruby-rexml, ruby-xml-simple, ruby-diffy, ruby-nokogiri (>= 1.6)\nRecommends: qemu-utils, nfs-kernel-server, libguestfs-tools\nDescription: Vagrant plugin that adds an Libvirt provider to Vagrant\nHomepage: https://github.com/vagrant-libvirt/vagrant-libvirt\nDescription-md5: ed190ec18bd45760e72f5ad4c0240fbe\nSection: ruby\nPriority: optional\nFilename: pool/main/v/vagrant-libvirt/vagrant-libvirt_0.11.2-1_all.deb\nSize: 71288\nMD5sum: 977a390b9bc72dd6a80cb3dd9053a134\nSHA256: d7a388fa150202792945b7fd613e6d579fc9dbdd6f5ace21f7b7f93401f39fa9"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-common-mlx5-23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/nics/mlx5.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "809627aacbad07eb31826ba94889933287a158f91a284fc493f7347662364553",
+  "raw_entry": "Package: librte-common-mlx5-23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 207\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: ibverbs-providers (>= 42), libbsd0 (>= 0.0), libc6 (>= 2.28), libfdt1 (>= 1.6.1), libibverbs1 (>= 35), libnuma1 (>= 2.0.11), librte-bus-auxiliary23 (>= 22.11.11), librte-bus-pci23 (>= 22.11), librte-eal23 (>= 22.11), librte-hash23 (>= 18.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-net23 (>= 22.11~rc2), librte-pci23 (>= 22.11), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nDescription: Data Plane Development Kit (librte-common-mlx5 runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/nics/mlx5.html\nDescription-md5: a954330c94e96305e3ac766523534401\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-common-mlx5-23_22.11.11-0+deb12u1_amd64.deb\nSize: 78732\nMD5sum: 84ce216176ee186de5c1a6de55b2ba7d\nSHA256: 809627aacbad07eb31826ba94889933287a158f91a284fc493f7347662364553"
+}

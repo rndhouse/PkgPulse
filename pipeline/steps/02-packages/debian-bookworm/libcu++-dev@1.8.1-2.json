@@ -1,0 +1,8 @@
+{
+  "package_id": "libcu++-dev@1.8.1-2",
+  "homepage": "https://github.com/NVIDIA/libcudacxx",
+  "maintainer": "Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "76b27664a8b8c67b660c23056fe838080a8c6bf8725154805676f12d672b31c0",
+  "raw_entry": "Package: libcu++-dev\nSource: libcudacxx\nVersion: 1.8.1-2\nInstalled-Size: 5570\nMaintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>\nArchitecture: all\nReplaces: nvidia-cuda-dev (= 11.7.0-1), nvidia-cuda-dev (= 11.7.1-1), nvidia-cuda-dev (<< 11.6.2-5~)\nBreaks: nvidia-cuda-dev (= 11.7.0-1), nvidia-cuda-dev (= 11.7.1-1), nvidia-cuda-dev (<< 11.6.2-5~)\nDescription: NVIDIA C++ Standard Library\nMulti-Arch: foreign\nHomepage: https://github.com/NVIDIA/libcudacxx\nDescription-md5: 90031761a59373978eec5ca80911b54e\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libc/libcudacxx/libcu++-dev_1.8.1-2_all.deb\nSize: 553648\nMD5sum: b41a45b489b84cec905d483ca127043f\nSHA256: 76b27664a8b8c67b660c23056fe838080a8c6bf8725154805676f12d672b31c0"
+}

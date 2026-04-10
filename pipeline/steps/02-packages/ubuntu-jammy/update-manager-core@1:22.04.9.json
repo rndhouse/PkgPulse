@@ -1,0 +1,8 @@
+{
+  "package_id": "update-manager-core@1:22.04.9",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "85aa09616ba8d936fe722c049f8abe3d1957d01b189c5b33de34c233039b9851",
+  "raw_entry": "Package: update-manager-core\nArchitecture: all\nVersion: 1:22.04.9\nPriority: standard\nSection: admin\nSource: update-manager\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 192\nDepends: python3:any (>= 3.2~), python3-update-manager (= 1:22.04.9), python3-distro-info, distro-info-data, lsb-release, ubuntu-release-upgrader-core (>= 1:18.04.9), ubuntu-advantage-tools\nRecommends: libpam-modules (>= 1.0.1-9ubuntu3)\nBreaks: computer-janitor (<= 1.11-0ubuntu1), update-manager (<< 1:0.146.2)\nReplaces: update-manager (<< 1:0.146.2)\nFilename: pool/main/u/update-manager/update-manager-core_22.04.9_all.deb\nSize: 11560\nMD5sum: 310acca77bc8f62a4dbdd16336c70036\nSHA1: 516c79d0832b253f928ec2831fe3f952e15b8780\nSHA256: 85aa09616ba8d936fe722c049f8abe3d1957d01b189c5b33de34c233039b9851\nSHA512: 3c2852e3ae14b7d225d009b777da42c2eb69fa5b64adceea652901ba94256a3a5e860d3e1552ce3471ebcea83b5551621c602aef8dbe8e4a797f7a280f71d202\nDescription: manage release upgrades\nTask: standard\nDescription-md5: 0a19dc54e8c67de7adf0ecfe839b541f"
+}

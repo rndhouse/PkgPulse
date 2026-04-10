@@ -1,0 +1,8 @@
+{
+  "package_id": "clamav@1.4.3+dfsg-1~deb12u2",
+  "homepage": "https://www.clamav.net/",
+  "maintainer": "ClamAV Team <pkg-clamav-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ef5b7d32ace6a24686476db864fefd2742adb4b771b1499abd2023220a6f91da",
+  "raw_entry": "Package: clamav\nVersion: 1.4.3+dfsg-1~deb12u2\nInstalled-Size: 32731\nMaintainer: ClamAV Team <pkg-clamav-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: clamav-freshclam (>= 1.4.3+dfsg) | clamav-data, libc6 (>= 2.34), libclamav12 (>= 1.4.3), libcurl4 (>= 7.16.2), libgcc-s1 (>= 4.2), libjson-c5 (>= 0.15), libssl3 (>= 3.0.0), zlib1g (>= 1:1.2.3.3)\nRecommends: clamav-base\nSuggests: libclamunrar, clamav-doc\nDescription: anti-virus utility for Unix - command-line interface\nMulti-Arch: foreign\nHomepage: https://www.clamav.net/\nDescription-md5: fb7be82d5591a0f3facf827f0a60c5d6\nTag: implemented-in::c, interface::commandline, role::program,\n scope::utility, security::antivirus, use::scanning, works-with::file,\n works-with::mail\nSection: utils\nPriority: optional\nFilename: pool/main/c/clamav/clamav_1.4.3+dfsg-1~deb12u2_amd64.deb\nSize: 6924080\nMD5sum: fba65a57c4662f392d3343a8b84d4e3e\nSHA256: ef5b7d32ace6a24686476db864fefd2742adb4b771b1499abd2023220a6f91da"
+}

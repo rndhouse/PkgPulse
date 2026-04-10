@@ -1,0 +1,8 @@
+{
+  "package_id": "blackbox@0.70.1-39",
+  "homepage": "https://sourceforge.net/projects/blackboxwm/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "67554862a08337723762275d79e9e38a4a447232be95b007b9b916ba6c68b163",
+  "raw_entry": "Package: blackbox\nVersion: 0.70.1-39\nInstalled-Size: 599\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nProvides: x-window-manager\nDepends: libbt0 (>= 0.70.1), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 11), libx11-6, libxext6\nSuggests: menu (>= 1.5)\nDescription: Window manager for X\nHomepage: https://sourceforge.net/projects/blackboxwm/\nDescription-md5: 7045fee6354b0d290ca6be346f63eb3a\nTag: implemented-in::c++, interface::graphical, interface::x11,\n role::program, uitoolkit::xlib, x11::application, x11::window-manager\nSection: x11\nPriority: optional\nFilename: pool/main/b/blackbox/blackbox_0.70.1-39_amd64.deb\nSize: 211180\nMD5sum: 950ce4e2258558597ca17c164748c709\nSHA256: 67554862a08337723762275d79e9e38a4a447232be95b007b9b916ba6c68b163"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-sepolgen@3.4-1",
+  "homepage": "https://selinuxproject.org",
+  "maintainer": "Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "12bb5331b91023e42bc23cbb246b402bd1b5a88aee854d0f8994335079e6ddff",
+  "raw_entry": "Package: python3-sepolgen\nSource: selinux-python\nVersion: 3.4-1\nInstalled-Size: 3333\nMaintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>\nArchitecture: all\nReplaces: python-sepolgen (<< 2.6)\nDepends: checkpolicy (>= 3.4), make, python3-selinux (>= 3.4), python3-setools (>= 4.4.0), semodule-utils (>= 3.4), python3:any\nRecommends: selinux-policy-dev\nBreaks: python-sepolgen (<< 2.6)\nDescription: Python3 module used in SELinux policy generation\nHomepage: https://selinuxproject.org\nDescription-md5: 03778db4097db3afbc6b04fa1214dd9a\nSection: python\nPriority: optional\nFilename: pool/main/s/selinux-python/python3-sepolgen_3.4-1_all.deb\nSize: 427304\nMD5sum: af37e139f9065b39141603c5b3813eea\nSHA256: 12bb5331b91023e42bc23cbb246b402bd1b5a88aee854d0f8994335079e6ddff"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libasound2-plugins@1.2.6-1",
+  "homepage": "https://www.alsa-project.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>",
+  "sha256": "fe40ad1628f91af2ce68da255f5aba59230861dda3677397ecf50c285be34001",
+  "raw_entry": "Package: libasound2-plugins\nArchitecture: amd64\nVersion: 1.2.6-1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: alsa-plugins\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian ALSA Maintainers <pkg-alsa-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 339\nDepends: libasound2 (>= 1.2.5), libc6 (>= 2.34), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, libpulse0 (>= 0.99.1-1~), libsamplerate0 (>= 0.1.7)\nFilename: pool/main/a/alsa-plugins/libasound2-plugins_1.2.6-1_amd64.deb\nSize: 70354\nMD5sum: b67af34e06535b430ac3b44e5591440a\nSHA1: 97db37ff670204bc3f6e9c6ac4aad6642f3df009\nSHA256: fe40ad1628f91af2ce68da255f5aba59230861dda3677397ecf50c285be34001\nSHA512: 2aba283121169de71cde1b8b3d298ef036052f87061b2d6102e9869680d9532d7c61be9896e97687ad35c8df7daa528c29a765186d7a1e1fda876301d467bd8d\nHomepage: https://www.alsa-project.org/\nDescription: ALSA library additional plugins\nTask: ubuntu-desktop-minimal, ubuntu-desktop, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: d5c7c8a00460bf9dc4d137b2036d2d1e"
+}

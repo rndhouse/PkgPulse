@@ -1,0 +1,8 @@
+{
+  "package_id": "libopenblas64-pthread-dev@0.3.21+ds-4",
+  "homepage": "https://www.openblas.net/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d9e960d0c716048c62f75d90434d94082022736d4ea94d57d5ba8438e6f48f4d",
+  "raw_entry": "Package: libopenblas64-pthread-dev\nSource: openblas\nVersion: 0.3.21+ds-4\nInstalled-Size: 57147\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libblas64.so, liblapack64.so\nDepends: libopenblas64-0-pthread (= 0.3.21+ds-4)\nDescription: Optimized BLAS (linear algebra) library (dev, 64bit, pthread)\nMulti-Arch: same\nHomepage: https://www.openblas.net/\nDescription-md5: 136afed735ae89412e09f534153080ee\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/o/openblas/libopenblas64-pthread-dev_0.3.21+ds-4_amd64.deb\nSize: 4844332\nMD5sum: 031e7c3e26dae9bf276e6ef24eac0aef\nSHA256: d9e960d0c716048c62f75d90434d94082022736d4ea94d57d5ba8438e6f48f4d"
+}

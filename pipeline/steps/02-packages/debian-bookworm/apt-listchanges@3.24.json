@@ -1,0 +1,8 @@
+{
+  "package_id": "apt-listchanges@3.24",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3ee48f35c66b16a64d1d20e6a383977c4d4e60123e5d2af9475ea2c0e3eb30ba",
+  "raw_entry": "Package: apt-listchanges\nVersion: 3.24\nInstalled-Size: 423\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: apt (>= 0.5.3), python3-apt (>= 0.7.93), python3-debconf, sensible-utils, ucf (>= 0.28), debconf (>= 0.5) | debconf-2.0, python3:any (>= 3.7~)\nSuggests: default-mta | mail-transport-agent, python3-gi, www-browser, x-terminal-emulator\nDescription: package change history notification tool\nDescription-md5: ff242d11e25a826706c61be7ebf92ad4\nTag: admin::package-management, implemented-in::python,\n interface::commandline, role::program, scope::utility, suite::debian,\n use::viewing, works-with::logfile, works-with::software:package\nSection: utils\nPriority: standard\nFilename: pool/main/a/apt-listchanges/apt-listchanges_3.24_all.deb\nSize: 132932\nMD5sum: 88d6ce44c644fae0419211649204e0e8\nSHA256: 3ee48f35c66b16a64d1d20e6a383977c4d4e60123e5d2af9475ea2c0e3eb30ba"
+}

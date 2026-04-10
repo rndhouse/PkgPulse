@@ -1,0 +1,8 @@
+{
+  "package_id": "x2gothinclient-management@1.5.0.1-10",
+  "homepage": "https://code.x2go.org/releases/source/x2gothinclient",
+  "maintainer": "Debian Remote Maintainers <debian-remote@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d158af6c589d5bc4afad6b74e41ca012bbac45cf89b6ba336b4b1e145f5c4484",
+  "raw_entry": "Package: x2gothinclient-management\nSource: x2gothinclient\nVersion: 1.5.0.1-10\nInstalled-Size: 150\nMaintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>\nArchitecture: all\nReplaces: x2gothinclientmanagement (<< 1.5.0.0)\nDepends: debootstrap\nRecommends: atftpd | tftpd | tftpd-hpa, syslinux, pxelinux, syslinux-themes-debian-squeeze, nfs-kernel-server\nSuggests: dhcp3-server | dnsmasq | isc-dhcp-server\nBreaks: x2gothinclientmanagement (<< 1.5.0.0)\nDescription: Management tools for X2Go Thin Client chroot server\nHomepage: https://code.x2go.org/releases/source/x2gothinclient\nDescription-md5: c8084ed584ad391947cba3d9a878708d\nSection: admin\nPriority: optional\nFilename: pool/main/x/x2gothinclient/x2gothinclient-management_1.5.0.1-10_all.deb\nSize: 54112\nMD5sum: 6e76c67af49bf3d6061dfee2d1729df3\nSHA256: d158af6c589d5bc4afad6b74e41ca012bbac45cf89b6ba336b4b1e145f5c4484"
+}

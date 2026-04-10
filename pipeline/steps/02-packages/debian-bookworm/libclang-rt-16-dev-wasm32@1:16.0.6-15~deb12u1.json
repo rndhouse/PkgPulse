@@ -1,0 +1,8 @@
+{
+  "package_id": "libclang-rt-16-dev-wasm32@1:16.0.6-15~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d51b9077caf0dfcb5cd2368716b36362e18a40e1872212f57dc8a206314524df",
+  "raw_entry": "Package: libclang-rt-16-dev-wasm32\nSource: llvm-toolchain-16\nVersion: 1:16.0.6-15~deb12u1\nInstalled-Size: 269\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libclang-common-16-dev (<< 1:16~++20230115053056+df5fc4504b86-1~exp1)\nRecommends: libclang-common-16-dev (>= 1:16~++20230115053056+df5fc4504b86-1~exp1)\nBreaks: libclang-common-16-dev (<< 1:16~++20230115053056+df5fc4504b86-1~exp1)\nDescription: Compiler-rt - wasm32 builtins\nMulti-Arch: foreign\nHomepage: https://www.llvm.org/\nDescription-md5: 0a3a8bf20b284a6b0fb9f63d5541c217\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-16/libclang-rt-16-dev-wasm32_16.0.6-15~deb12u1_all.deb\nSize: 75108\nMD5sum: 80538e62d0d3be9ac08b42428250b173\nSHA256: d51b9077caf0dfcb5cd2368716b36362e18a40e1872212f57dc8a206314524df"
+}

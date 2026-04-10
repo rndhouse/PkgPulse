@@ -1,0 +1,8 @@
+{
+  "package_id": "cwdaemon@0.10.2-3+b1",
+  "homepage": "http://cwdaemon.sourceforge.net/",
+  "maintainer": "Debian Hamradio Maintainers <debian-hams@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7560e67ab94c5dfccb90db32f8bfc51e39fdd93e6bbd7d8aea8282187cd6fae6",
+  "raw_entry": "Package: cwdaemon\nSource: cwdaemon (0.10.2-3)\nVersion: 0.10.2-3+b1\nInstalled-Size: 252\nMaintainer: Debian Hamradio Maintainers <debian-hams@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcw7, lsb-base (>= 3.0-6)\nPre-Depends: init-system-helpers (>= 1.54~)\nConflicts: winkeydaemon\nDescription: morse daemon for the parallel or serial port\nHomepage: http://cwdaemon.sourceforge.net/\nDescription-md5: 83babfe35ac6c695008de32a16460ff8\nTag: hardware::hamradio, hardware::modem, interface::daemon, network::server,\n role::program, use::converting, works-with::text\nSection: hamradio\nPriority: optional\nFilename: pool/main/c/cwdaemon/cwdaemon_0.10.2-3+b1_amd64.deb\nSize: 138504\nMD5sum: ff08845b0b391b424ced7fd7981a97e6\nSHA256: 7560e67ab94c5dfccb90db32f8bfc51e39fdd93e6bbd7d8aea8282187cd6fae6"
+}

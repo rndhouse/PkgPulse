@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-generic@5.15.0.25.27",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "30057cff4dc3b5e296430091357437fbf4cdfee97d583886840f4d04e5eb5616",
+  "raw_entry": "Package: linux-image-generic\nArchitecture: amd64\nVersion: 5.15.0.25.27\nPriority: optional\nSection: kernel\nSource: linux-meta\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 19\nProvides: virtualbox-guest-modules (= 5.15.0-25), wireguard-modules (= 1.0.0), zfs-modules (= 2.1.2-1ubuntu3)\nDepends: linux-image-5.15.0-25-generic, linux-modules-extra-5.15.0-25-generic, linux-firmware, intel-microcode, amd64-microcode\nRecommends: thermald\nFilename: pool/main/l/linux-meta/linux-image-generic_5.15.0.25.27_amd64.deb\nSize: 2564\nMD5sum: d909fbb1700b5f194d6d610720a06ed8\nSHA1: 7627c110d02ac9b00093034cbf3abdb6cbb8824f\nSHA256: 30057cff4dc3b5e296430091357437fbf4cdfee97d583886840f4d04e5eb5616\nSHA512: e245c83f02ecc5987b59b4703ce67e85d9100fcf4f43ff4090722fde4e8df295ee3b29d8106ead1511b3404e60ab19d84f70e828f1e033fc6773d58c1fcbb0a5\nDescription: Generic Linux kernel image\nDescription-md5: 6d632579c673704f44b290b16e7dbfd1"
+}

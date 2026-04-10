@@ -1,0 +1,73 @@
+{
+  "requested_owner": "ayatanaindicators",
+  "package_count": 54,
+  "canonical_repo_count": 17,
+  "sample_repo_slugs": [
+    "AyatanaIndicators/ayatana-ido",
+    "AyatanaIndicators/ayatana-indicator-application",
+    "AyatanaIndicators/ayatana-indicator-bluetooth",
+    "AyatanaIndicators/ayatana-indicator-datetime",
+    "AyatanaIndicators/ayatana-indicator-display",
+    "AyatanaIndicators/ayatana-indicator-keyboard",
+    "AyatanaIndicators/ayatana-indicator-messages",
+    "AyatanaIndicators/ayatana-indicator-notifications",
+    "AyatanaIndicators/ayatana-indicator-power",
+    "AyatanaIndicators/ayatana-indicator-printers",
+    "AyatanaIndicators/ayatana-indicator-session",
+    "AyatanaIndicators/ayatana-indicator-sound",
+    "AyatanaIndicators/ayatana-settings",
+    "AyatanaIndicators/libayatana-appindicator",
+    "AyatanaIndicators/libayatana-common",
+    "AyatanaIndicators/libayatana-indicator",
+    "AyatanaIndicators/qmenumodel"
+  ],
+  "sample_package_ids": [
+    "ayatana-indicator-application@22.2.0-1+b1",
+    "ayatana-indicator-bluetooth@22.9.1-1",
+    "ayatana-indicator-common@0.9.8-1",
+    "ayatana-indicator-datetime@22.9.1-1+deb12u1",
+    "ayatana-indicator-display@22.9.4-1",
+    "ayatana-indicator-keyboard@22.9.1-2",
+    "ayatana-indicator-messages@22.9.0-1+b1",
+    "ayatana-indicator-notifications@22.9.0-1+b1",
+    "ayatana-indicator-power@22.9.5-1",
+    "ayatana-indicator-printers@22.9.0-1",
+    "ayatana-indicator-session@22.9.1-1",
+    "ayatana-indicator-sound@22.9.2-3",
+    "ayatana-settings@21.1.28-1",
+    "gir1.2-ayatanaappindicator-0.1@0.5.92-1",
+    "gir1.2-ayatanaappindicator3-0.1@0.5.90-7ubuntu2",
+    "gir1.2-ayatanaappindicator3-0.1@0.5.92-1",
+    "gir1.2-ayatanacommon-0.0@0.9.8-1",
+    "gir1.2-ayatanaido3-0.4@0.9.1-1",
+    "gir1.2-ayatanaido3-0.4@0.9.3-1",
+    "gir1.2-messagingmenu-1.0@22.2.0-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-prompt.txt",
+  "registry_path": "pipeline/institutions.json",
+  "result_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-result.json",
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "likely_institutional_owner": false,
+      "confidence": "medium",
+      "recommended_registry_action": "no_registry_change",
+      "institution_name": "Ayatana Indicators",
+      "institution_kind": "unknown",
+      "suggested_institution_slug": "",
+      "suggested_primary_github_owner": "ayatanaindicators",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_institution_slug": "",
+      "rationale": "`ayatanaindicators` is a branded project namespace for indicator components, but the evidence does not show a separate durable organization behind it."
+    }
+  }
+}

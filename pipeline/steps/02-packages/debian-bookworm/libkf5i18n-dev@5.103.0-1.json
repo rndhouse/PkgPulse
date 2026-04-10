@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5i18n-dev@5.103.0-1",
+  "homepage": "https://invent.kde.org/frameworks/ki18n",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "27e759d2bbc485f8ae26493b3de4e40ec249c5ee03eea9c2cb7e46c6d042f01d",
+  "raw_entry": "Package: libkf5i18n-dev\nSource: ki18n\nVersion: 5.103.0-1\nInstalled-Size: 277\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: gettext, libkf5i18n5 (= 5.103.0-1), libkf5i18nlocaledata5 (= 5.103.0-1), python3:any, qtscript5-dev (>= 5.8.0~)\nRecommends: libkf5i18n-doc (= 5.103.0-1)\nBreaks: kross-dev (<< 5.54), libkf5configwidgets-dev (<< 5.54), libkf5iconthemes-dev (<< 5.54), libkf5jsembed-dev (<< 5.54), libkf5khtml-dev (<< 5.54), libkf5notifyconfig-dev (<< 5.54), libkf5pty-dev (<< 5.54), libkf5service-dev (<< 5.54), libkf5unitconversion-dev (<< 5.54)\nDescription: Advanced internationalization framework.\nMulti-Arch: same\nHomepage: https://invent.kde.org/frameworks/ki18n\nDescription-md5: 134a85795a3777c158dd3833ae2d176c\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/k/ki18n/libkf5i18n-dev_5.103.0-1_amd64.deb\nSize: 39356\nMD5sum: b02f6bf61210f7a29776bc0b81a2f2d4\nSHA256: 27e759d2bbc485f8ae26493b3de4e40ec249c5ee03eea9c2cb7e46c6d042f01d"
+}

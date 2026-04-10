@@ -1,0 +1,8 @@
+{
+  "package_id": "libdbi-dev@0.9.0-6",
+  "homepage": "https://libdbi.sourceforge.net/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9c2f70218eeb3704aba5981153559a2a88fcfb814fb2ec05a68118a8fc686375",
+  "raw_entry": "Package: libdbi-dev\nSource: libdbi\nVersion: 0.9.0-6\nInstalled-Size: 155\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: libdbi0, libdbi0-dev, libdbi1 (<< 0.8.4-2)\nProvides: libdbi0-dev\nDepends: libdbi1 (= 0.9.0-6)\nConflicts: libdbi0-dev\nDescription: DB Independent Abstraction Layer for C  -- development files\nHomepage: https://libdbi.sourceforge.net/\nDescription-md5: 98dc3b749976b17d062eeee349991034\nTag: devel::lang:c, devel::library, implemented-in::c, role::devel-lib,\n works-with::db\nSection: libdevel\nPriority: optional\nFilename: pool/main/libd/libdbi/libdbi-dev_0.9.0-6_amd64.deb\nSize: 35964\nMD5sum: 631dc4b69fc86ddb5cbd620b7425cf8a\nSHA256: 9c2f70218eeb3704aba5981153559a2a88fcfb814fb2ec05a68118a8fc686375"
+}

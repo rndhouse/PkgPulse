@@ -1,0 +1,8 @@
+{
+  "package_id": "texinfo@6.8-6+b1",
+  "homepage": "https://www.gnu.org/software/texinfo/",
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e397ec5b52f54db5ad82b1f95e62f2ae85fe2c728f3cf94a8af77bdf57340389",
+  "raw_entry": "Package: texinfo\nSource: texinfo (6.8-6)\nVersion: 6.8-6+b1\nInstalled-Size: 12462\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: amd64\nReplaces: tetex-base (<< 1.0.2+20000804-9), tetex-bin (<< 3.0), texinfo-doc-nonfree\nDepends: libc6 (>= 2.33), perl (>= 5.36.0-4), perlapi-5.36.0, libtext-unidecode-perl, libxml-libxml-perl, tex-common\nSuggests: texlive-base, texlive-latex-base, texlive-plain-generic, texlive-fonts-recommended\nBreaks: ja-trans (<= 0.7-3.1), tetex-base (<< 3.0), tetex-bin (<< 3.0), texinfo-doc-nonfree\nDescription: Documentation system for on-line information and printed output\nMulti-Arch: foreign\nHomepage: https://www.gnu.org/software/texinfo/\nDescription-md5: 1c7c77fec8377bb6e9c62acc5e9736a6\nTag: interface::commandline, role::program, scope::utility, suite::gnu,\n use::converting, works-with-format::info, works-with-format::tex,\n works-with::text\nSection: text\nPriority: optional\nFilename: pool/main/t/texinfo/texinfo_6.8-6+b1_amd64.deb\nSize: 1815916\nMD5sum: 6f68ca5c7d038bb262ee785235394a9e\nSHA256: e397ec5b52f54db5ad82b1f95e62f2ae85fe2c728f3cf94a8af77bdf57340389"
+}

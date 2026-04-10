@@ -1,0 +1,8 @@
+{
+  "package_id": "polymake-common@4.6-5",
+  "homepage": "http://www.polymake.org/",
+  "maintainer": "David Bremner <bremner@debian.org>",
+  "original_maintainer": null,
+  "sha256": "fe917235cf72c76a780a5dc54330ca742dfd1dc86866f5b37aaa44202ec47015",
+  "raw_entry": "Package: polymake-common\nSource: polymake\nVersion: 4.6-5\nInstalled-Size: 18784\nMaintainer: David Bremner <bremner@debian.org>\nArchitecture: all\nReplaces: polymake (<< 3.2)\nDepends: libpolymake-dev-common (= 4.6-5), g++, libjson-perl, libmongodb-perl, libterm-readkey-perl, libterm-readline-gnu-perl, libxml-writer-perl, sensible-utils, singular, perl:any\nBreaks: polymake (<< 3.2)\nDescription: Tool for algorithmic discrete geometry -- shared files\nHomepage: http://www.polymake.org/\nDescription-md5: 9fc9af3cee3db7e3cb1cdafe712ed933\nSection: math\nPriority: optional\nFilename: pool/main/p/polymake/polymake-common_4.6-5_all.deb\nSize: 3942940\nMD5sum: f6b6e93cf4f442b29b324d20bf27b4d1\nSHA256: fe917235cf72c76a780a5dc54330ca742dfd1dc86866f5b37aaa44202ec47015"
+}

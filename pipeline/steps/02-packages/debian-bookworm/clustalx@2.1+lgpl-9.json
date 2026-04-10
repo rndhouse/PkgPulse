@@ -1,0 +1,8 @@
+{
+  "package_id": "clustalx@2.1+lgpl-9",
+  "homepage": "http://www.clustal.org/clustal2/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0652646ca70393e6835095902cd3848ae4ac7f74c89b8e1d6b3810278522843b",
+  "raw_entry": "Package: clustalx\nVersion: 2.1+lgpl-9\nInstalled-Size: 1342\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.29), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.2.0) | libqt5gui5-gles (>= 5.2.0), libqt5widgets5 (>= 5.0.2), libqt5xml5 (>= 5.0.2), libstdc++6 (>= 5.2)\nSuggests: clustalw, texlive-latex-extra, boxshade\nDescription: Multiple alignment of nucleic acid and protein sequences (graphical interface)\nHomepage: http://www.clustal.org/clustal2/\nDescription-md5: a79728f91dcfed21b62f89dea1743319\nTag: biology::format:aln, biology::peptidic, field::biology,\n field::biology:bioinformatics, implemented-in::c,\n interface::commandline, interface::graphical, interface::x11,\n role::program, scope::utility, uitoolkit::motif, uitoolkit::qt,\n use::analysing, use::comparing, use::viewing,\n works-with-format::plaintext, works-with::TODO, x11::application\nSection: science\nPriority: optional\nFilename: pool/main/c/clustalx/clustalx_2.1+lgpl-9_amd64.deb\nSize: 437256\nMD5sum: ad562f1f2bac1bfb4556d487364cc64b\nSHA256: 0652646ca70393e6835095902cd3848ae4ac7f74c89b8e1d6b3810278522843b"
+}

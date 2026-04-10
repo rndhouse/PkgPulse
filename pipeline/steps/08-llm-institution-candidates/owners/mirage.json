@@ -1,0 +1,69 @@
+{
+  "requested_owner": "mirage",
+  "package_count": 35,
+  "canonical_repo_count": 14,
+  "sample_repo_slugs": [
+    "mirage/alcotest",
+    "mirage/bigarray-compat",
+    "mirage/ca-certs",
+    "mirage/eqaf",
+    "mirage/mirage-crypto",
+    "mirage/mmap",
+    "mirage/ocaml-base64",
+    "mirage/ocaml-cohttp",
+    "mirage/ocaml-conduit",
+    "mirage/ocaml-cstruct",
+    "mirage/ocaml-hex",
+    "mirage/ocaml-ipaddr",
+    "mirage/ocaml-magic-mime",
+    "mirage/ocaml-uri"
+  ],
+  "sample_package_ids": [
+    "libalcotest-ocaml-dev@1.6.0-1+b1",
+    "libbase64-ocaml-dev@3.5.0-1+b1",
+    "libbase64-ocaml@3.5.0-1+b1",
+    "libbigarray-compat-ocaml-dev@1.1.0-1",
+    "libbigarray-compat-ocaml@1.1.0-1",
+    "libca-certs-ocaml-dev@0.2.3-1+b2",
+    "libca-certs-ocaml@0.2.3-1+b2",
+    "libcohttp-lwt-jsoo-ocaml-dev@4.0.0-3+b5",
+    "libcohttp-lwt-jsoo-ocaml@4.0.0-3+b5",
+    "libcohttp-lwt-ocaml-dev@4.0.0-3+b5",
+    "libcohttp-lwt-ocaml@4.0.0-3+b5",
+    "libcohttp-lwt-unix-ocaml-dev@4.0.0-3+b5",
+    "libcohttp-lwt-unix-ocaml@4.0.0-3+b5",
+    "libcohttp-ocaml-dev@4.0.0-3+b5",
+    "libcohttp-ocaml@4.0.0-3+b5",
+    "libconduit-lwt-ocaml-dev@4.0.2-3+b10",
+    "libconduit-lwt-ocaml@4.0.2-3+b10",
+    "libconduit-ocaml-dev@4.0.2-3+b10",
+    "libconduit-ocaml@4.0.2-3+b10",
+    "libcstruct-ocaml-dev@6.1.1-1+b1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-prompt.txt",
+  "registry_path": "pipeline/institutions.json",
+  "result_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-result.json",
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "likely_institutional_owner": false,
+      "confidence": "medium",
+      "recommended_registry_action": "no_registry_change",
+      "institution_name": "MirageOS",
+      "institution_kind": "unknown",
+      "suggested_institution_slug": "",
+      "suggested_primary_github_owner": "mirage",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_institution_slug": "",
+      "rationale": "`mirage` is a durable project/community around MirageOS, but the evidence does not justify a separate institution entry under the conservative policy."
+    }
+  }
+}

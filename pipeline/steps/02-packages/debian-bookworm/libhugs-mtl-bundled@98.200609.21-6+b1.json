@@ -1,0 +1,8 @@
+{
+  "package_id": "libhugs-mtl-bundled@98.200609.21-6+b1",
+  "homepage": "https://www.haskell.org/hugs/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "275a018568f2604fd0a2d7279756a002788b375d8a8839adf88346930e94693f",
+  "raw_entry": "Package: libhugs-mtl-bundled\nSource: hugs98 (98.200609.21-6)\nVersion: 98.200609.21-6+b1\nInstalled-Size: 62\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nProvides: libhugs-mtl\nDepends: hugs (= 98.200609.21-6+b1), libhugs-base\nConflicts: libhugs-mtl\nDescription: Monad transformer library\nHomepage: https://www.haskell.org/hugs/\nDescription-md5: 2c70dc109336fe13b7f3d8589f702200\nTag: devel::lang:haskell, devel::library, implemented-in::haskell,\n role::devel-lib\nSection: haskell\nPriority: optional\nFilename: pool/main/h/hugs98/libhugs-mtl-bundled_98.200609.21-6+b1_amd64.deb\nSize: 11756\nMD5sum: 1b697d7db1c08ebb2877316161b2b547\nSHA256: 275a018568f2604fd0a2d7279756a002788b375d8a8839adf88346930e94693f"
+}

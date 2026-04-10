@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-pyfftw@0.13.0-2+b2",
+  "homepage": "https://github.com/pyFFTW/pyFFTW",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b8852c859c40631dcef7646fe6989ab7e817f6e145e56c830640b4ae7e7c4ab8",
+  "raw_entry": "Package: python3-pyfftw\nSource: pyfftw (0.13.0-2)\nVersion: 0.13.0-2+b2\nInstalled-Size: 449\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: python3-fftw3\nProvides: python3-fftw3\nDepends: python3-numpy (>= 1:1.22.0), python3-numpy-abi9, python3 (<< 3.12), python3 (>= 3.11~), python3:any, libc6 (>= 2.4), libfftw3-double3 (>= 3.3.10), libfftw3-long3 (>= 3.3.10), libfftw3-single3 (>= 3.3.10)\nRecommends: python3-scipy (>= 0.16.0), python3-dask (>= 0.15.0)\nConflicts: python3-fftw3\nDescription: Pythonic wrapper around FFTW - Python 3\nHomepage: https://github.com/pyFFTW/pyFFTW\nDescription-md5: 6acad1c7acdcf84aa4c097fe5a448320\nSection: python\nPriority: optional\nFilename: pool/main/p/pyfftw/python3-pyfftw_0.13.0-2+b2_amd64.deb\nSize: 107584\nMD5sum: 366b830746ca28617071544486a2b8f6\nSHA256: b8852c859c40631dcef7646fe6989ab7e817f6e145e56c830640b4ae7e7c4ab8"
+}

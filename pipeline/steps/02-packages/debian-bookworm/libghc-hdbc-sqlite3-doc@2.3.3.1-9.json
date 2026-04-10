@@ -1,0 +1,8 @@
+{
+  "package_id": "libghc-hdbc-sqlite3-doc@2.3.3.1-9",
+  "homepage": "https://github.com/hdbc/hdbc-sqlite3",
+  "maintainer": "Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "04038b487e28b6116d2176127b5d90f1835758621ae04b509220a7541130a00b",
+  "raw_entry": "Package: libghc-hdbc-sqlite3-doc\nSource: hdbc-sqlite3\nVersion: 2.3.3.1-9\nInstalled-Size: 405\nMaintainer: Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: haskell-hdbc-sqlite3-doc (<< 2.3.0.0-2)\nProvides: haskell-hdbc-sqlite3-doc\nDepends: haddock-interface-38\nRecommends: ghc-doc, libghc-hdbc-doc, libghc-hdbc-sqlite3-dev, libjs-mathjax\nSuggests: libghc-hdbc-sqlite3-prof\nConflicts: haskell-hdbc-sqlite3-doc (<< 2.3.0.0-2)\nDescription: Sqlite v3 HDBC (Haskell Database Connectivity) Documentation\nHomepage: https://github.com/hdbc/hdbc-sqlite3\nDescription-md5: de52b21cd00aef230ddf56b0f92c39e3\nTag: devel::doc, devel::lang:haskell, devel::lang:sql, role::documentation\nSection: doc\nPriority: optional\nFilename: pool/main/h/hdbc-sqlite3/libghc-hdbc-sqlite3-doc_2.3.3.1-9_all.deb\nSize: 54116\nMD5sum: e3d0957abbc91b1db7761abae6f59315\nSHA256: 04038b487e28b6116d2176127b5d90f1835758621ae04b509220a7541130a00b"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-bitop@1.0.2-7",
+  "homepage": "http://bitop.luajit.org",
+  "maintainer": "Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "adea9e219e7ddd3c61507c287c3467159a3a721ce33e56cae7bf2db9565f4634",
+  "raw_entry": "Package: lua-bitop\nVersion: 1.0.2-7\nInstalled-Size: 86\nMaintainer: Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: liblua5.1-bitop0 (<< 1.0.1-6~)\nProvides: liblua5.1-bitop0, lua5.1-bitop, lua5.2-bitop, lua5.3-bitop, lua5.4-bitop\nDepends: libc6 (>= 2.4)\nBreaks: liblua5.1-bitop0 (<< 1.0.1-6~)\nDescription: fast bit manipulation library for the Lua language\nMulti-Arch: same\nHomepage: http://bitop.luajit.org\nDescription-md5: f334595b41b0fe5141a0457c868d6671\nLua-Versions: 5.1 5.2 5.3 5.4\nSection: interpreters\nPriority: optional\nFilename: pool/main/l/lua-bitop/lua-bitop_1.0.2-7_amd64.deb\nSize: 7768\nMD5sum: 93f9a1089a7c407c2b5e62be18dce810\nSHA256: adea9e219e7ddd3c61507c287c3467159a3a721ce33e56cae7bf2db9565f4634"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "electronics-asic-dev@0.3",
+  "homepage": null,
+  "maintainer": "Debian Electronics Team <pkg-electronics-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "0b6217aed3468477fd5c681efd60bef24f27d860b544929149e05c70c12bcc4b",
+  "raw_entry": "Package: electronics-asic-dev\nSource: debian-electronics\nVersion: 0.3\nInstalled-Size: 21\nMaintainer: Debian Electronics Team <pkg-electronics-devel@alioth-lists.debian.net>\nArchitecture: all\nDepends: electronics-tasks (= 0.3)\nRecommends: electric, graywolf, gtkwave, iverilog, magic, netgen-lvs, qflow, qrouter, verilator, yosys\nSuggests: alliance, coriolis, gdsiiconvert, gwave, klayout, libgdsii-dev, opensta, python3-gdsii, python3-gdspy\nDescription: Debian ASIC development packages\nDescription-md5: facfeda9be44fbb74531c293a19fd663\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-electronics/electronics-asic-dev_0.3_all.deb\nSize: 4552\nMD5sum: 9e45e6ca936e0ffa0a5b0f62c5d66516\nSHA256: 0b6217aed3468477fd5c681efd60bef24f27d860b544929149e05c70c12bcc4b"
+}

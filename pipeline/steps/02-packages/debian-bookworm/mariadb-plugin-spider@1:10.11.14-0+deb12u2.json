@@ -1,0 +1,8 @@
+{
+  "package_id": "mariadb-plugin-spider@1:10.11.14-0+deb12u2",
+  "homepage": "https://mariadb.org/",
+  "maintainer": "Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "50ffc7de39439e383600ffd1ca0847be029891444b2f9c48e9a8ed66256f5393",
+  "raw_entry": "Package: mariadb-plugin-spider\nSource: mariadb\nVersion: 1:10.11.14-0+deb12u2\nInstalled-Size: 1069\nMaintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: mariadb-server-10.0, mariadb-server-10.1\nDepends: mariadb-server (= 1:10.11.14-0+deb12u2), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 4.3)\nBreaks: mariadb-server-10.0, mariadb-server-10.1\nDescription: Spider storage engine for MariaDB\nHomepage: https://mariadb.org/\nDescription-md5: 0834409e7a3afca41f173143a638f5ab\nTag: implemented-in::c++, role::plugin, works-with::db\nSection: database\nPriority: optional\nFilename: pool/main/m/mariadb/mariadb-plugin-spider_10.11.14-0+deb12u2_amd64.deb\nSize: 331796\nMD5sum: 77fe2bd9c1d0ac9258bfb1fe124a473d\nSHA256: 50ffc7de39439e383600ffd1ca0847be029891444b2f9c48e9a8ed66256f5393"
+}

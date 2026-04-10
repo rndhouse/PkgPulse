@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-greetd-ipc-dev@0.9.0-1",
+  "homepage": "https://kl.wtf/projects/greetd",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "c3bff76de4fee10cfdbcd7478081672dfe7ee9c6f61001e45780ba4dde51d81a",
+  "raw_entry": "Package: librust-greetd-ipc-dev\nSource: rust-greetd-ipc\nVersion: 0.9.0-1\nInstalled-Size: 32\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-greetd-ipc+default-dev (= 0.9.0-1), librust-greetd-ipc-0+default-dev (= 0.9.0-1), librust-greetd-ipc-0-dev (= 0.9.0-1), librust-greetd-ipc-0.9+default-dev (= 0.9.0-1), librust-greetd-ipc-0.9-dev (= 0.9.0-1), librust-greetd-ipc-0.9.0+default-dev (= 0.9.0-1), librust-greetd-ipc-0.9.0-dev (= 0.9.0-1)\nDepends: librust-serde-1+default-dev, librust-serde-1+derive-dev, librust-serde-json-1+default-dev\nSuggests: librust-greetd-ipc+async-trait-dev (= 0.9.0-1), librust-greetd-ipc+thiserror-dev (= 0.9.0-1), librust-greetd-ipc+tokio-dev (= 0.9.0-1), librust-greetd-ipc+tokio-codec-dev (= 0.9.0-1)\nDescription: The greetd IPC protocol - Rust source code\nMulti-Arch: same\nHomepage: https://kl.wtf/projects/greetd\nDescription-md5: 8c1c666b9d10bd85646f0d5b2442bed9\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-greetd-ipc/librust-greetd-ipc-dev_0.9.0-1_amd64.deb\nSize: 5860\nMD5sum: 862d7465fa34f574f959378725cea23c\nSHA256: c3bff76de4fee10cfdbcd7478081672dfe7ee9c6f61001e45780ba4dde51d81a"
+}

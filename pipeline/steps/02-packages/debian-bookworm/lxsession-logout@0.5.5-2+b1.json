@@ -1,0 +1,8 @@
+{
+  "package_id": "lxsession-logout@0.5.5-2+b1",
+  "homepage": "http://www.lxde.org/",
+  "maintainer": "Debian LXDE Maintainers <pkg-lxde-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a11686a7b10db712a80a808080cbb68e8f1733dac5144e2ff8fa613298f99702",
+  "raw_entry": "Package: lxsession-logout\nSource: lxsession (0.5.5-2)\nVersion: 0.5.5-2+b1\nInstalled-Size: 58\nMaintainer: Debian LXDE Maintainers <pkg-lxde-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: lxsession (<< 0.5.3-1)\nDepends: libc6 (>= 2.4), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.26.0), libgtk2.0-0 (>= 2.24.0), libx11-6, lxsession-data, lxlock | xdg-utils, policykit-1\nRecommends: lsb-release, consolekit | logind | default-logind\nBreaks: lxsession (<< 0.5.3-1)\nDescription: utility to logout from a LXDE or an Openbox session\nMulti-Arch: allowed\nHomepage: http://www.lxde.org/\nDescription-md5: 0487baba3d88fe612cdde2250455703e\nTag: uitoolkit::gtk\nSection: x11\nPriority: optional\nFilename: pool/main/l/lxsession/lxsession-logout_0.5.5-2+b1_amd64.deb\nSize: 18448\nMD5sum: 58451aaaf8014bf08ebfec65ee32240f\nSHA256: a11686a7b10db712a80a808080cbb68e8f1733dac5144e2ff8fa613298f99702"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "brz@3.3.2-3",
+  "homepage": "https://www.breezy-vcs.org/",
+  "maintainer": "Debian Breezy Maintainers <pkg-bazaar-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c50496e9df63952b278b45b94bef22d99118da5047e868c7f8fb04a2d68f4434",
+  "raw_entry": "Package: brz\nSource: breezy\nVersion: 3.3.2-3\nInstalled-Size: 569\nMaintainer: Debian Breezy Maintainers <pkg-bazaar-maint@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: bzr, bzr-email, bzr-fastimport, bzr-git, bzr-stats, bzr-upload, git-remote-bzr\nDepends: python3-breezy (<= 3.3.2-3.1~), python3-breezy (>= 3.3.2-3), python3, libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpython3.11 (>= 3.11.0)\nRecommends: python3-gpg, python3-dulwich (>= 0.21.2)\nSuggests: brz-doc, python3-breezy.tests, python3-fastimport (>= 0.9.8)\nConflicts: bzr (<< 2.7.0+bzr6622-1), bzr-git (<< 0.6.13+bzr1650+brz1), git-remote-bzr\nDescription: easy to use distributed version control system\nHomepage: https://www.breezy-vcs.org/\nDescription-md5: 4daa260c32bc7524a58f92196d3808bc\nSection: vcs\nPriority: optional\nFilename: pool/main/b/breezy/brz_3.3.2-3_amd64.deb\nSize: 211228\nMD5sum: fd815818a9374ac689ab4db6024178d5\nSHA256: c50496e9df63952b278b45b94bef22d99118da5047e868c7f8fb04a2d68f4434"
+}

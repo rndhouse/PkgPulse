@@ -1,0 +1,8 @@
+{
+  "package_id": "libstdc++6-arc-cross@12.2.0-13cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dd40ed10ec71624b8586689bbe23fcf8a6524de2ea05aa2b48c4d0df1ec73772",
+  "raw_entry": "Package: libstdc++6-arc-cross\nSource: gcc-12-cross-ports (12)\nVersion: 12.2.0-13cross1\nInstalled-Size: 1776\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nReplaces: libstdc++6-12-dbg-arc-cross (<< 4.9.0-3)\nProvides: libstdc++6-arc-dcv1\nDepends: gcc-12-cross-base-ports (= 12.2.0-13cross1), libc6-arc-cross (>= 2.36), libgcc-s1-arc-cross (>= 4.2)\nConflicts: scim (<< 1.4.2-1)\nDescription: GNU Standard C++ Library v3 (arc)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-13)\nDescription-md5: 5c7e475abfc5ee064ff21e4c4abfc03f\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-ports/libstdc++6-arc-cross_12.2.0-13cross1_all.deb\nSize: 533788\nMD5sum: 3e9a792d0691980ce31adddf781fda66\nSHA256: dd40ed10ec71624b8586689bbe23fcf8a6524de2ea05aa2b48c4d0df1ec73772"
+}

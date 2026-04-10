@@ -1,0 +1,8 @@
+{
+  "package_id": "libmosquittopp-dev@2.0.11-1.2+deb12u2",
+  "homepage": "https://mosquitto.org/",
+  "maintainer": "Roger A. Light <roger@atchoo.org>",
+  "original_maintainer": null,
+  "sha256": "4385eca5074d94158f6715bd00673eed676372ce9ec1e2b3a7fd7afdda64a796",
+  "raw_entry": "Package: libmosquittopp-dev\nSource: mosquitto\nVersion: 2.0.11-1.2+deb12u2\nInstalled-Size: 78\nMaintainer: Roger A. Light <roger@atchoo.org>\nArchitecture: amd64\nReplaces: libmosquittopp0-dev (<< 1.2-1~)\nDepends: libmosquittopp1 (<< 2.0.11-1.2+deb12u2.1~), libmosquittopp1 (>= 2.0.11-1.2+deb12u2), libmosquitto-dev\nBreaks: libmosquittopp0-dev (<< 1.2-1~)\nDescription: MQTT version 3.1 client C++ library, development files\nMulti-Arch: same\nHomepage: https://mosquitto.org/\nDescription-md5: c5f9bbcc930cd67ad24072907bcd3b2a\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/m/mosquitto/libmosquittopp-dev_2.0.11-1.2+deb12u2_amd64.deb\nSize: 51616\nMD5sum: 862c4c2f28f1ba14a82d912fb9a9a2e1\nSHA256: 4385eca5074d94158f6715bd00673eed676372ce9ec1e2b3a7fd7afdda64a796"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "ssh-import-id@5.11-0ubuntu1",
+  "homepage": "http://launchpad.net/ssh-import-id",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Andrew Starr-Bochicchio <asb@debian.org>",
+  "sha256": "245ebcce7417b587f06c38dbdc103e445334b93766aaa05594dd5ba09be142f7",
+  "raw_entry": "Package: ssh-import-id\nArchitecture: all\nVersion: 5.11-0ubuntu1\nPriority: extra\nSection: misc\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Andrew Starr-Bochicchio <asb@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 53\nDepends: ca-certificates, openssh-client, python3-distro, wget, python3:any\nRecommends: openssh-server\nFilename: pool/main/s/ssh-import-id/ssh-import-id_5.11-0ubuntu1_all.deb\nSize: 10052\nMD5sum: e39fb9d116f70d6c41dcd3c433cac492\nSHA1: 816a26ca5b1bfa61fb11788afdd2ad8f7df579a2\nSHA256: 245ebcce7417b587f06c38dbdc103e445334b93766aaa05594dd5ba09be142f7\nSHA512: 5d1e9c3a0f488ab5f7366623a7ce66dfeea379851d1eaf79d48f282fdc31d92a355ad634aa726c248e36bad03e96312d652740ca3244e0ddd091712ef7d7120a\nHomepage: http://launchpad.net/ssh-import-id\nDescription: securely retrieve an SSH public key and install it locally\nTask: server-minimal, cloud-image, openssh-server\nDescription-md5: 28404285c28db44d2e1c02dc4290d166"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "qapt-deb-installer@3.0.5-2",
+  "homepage": "https://invent.kde.org/system/libqapt",
+  "maintainer": "Debian KDE Extras Team <pkg-kde-extras@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d7d3ce51faa780f92562ce4e663cfe8111990ab273ebbf7ff664891ee13a34f7",
+  "raw_entry": "Package: qapt-deb-installer\nSource: libqapt\nVersion: 3.0.5-2\nInstalled-Size: 519\nMaintainer: Debian KDE Extras Team <pkg-kde-extras@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libqapt3-runtime (= 3.0.5-2), kio, libapt-pkg6.0 (>= 0.8.0), libc6 (>= 2.14), libdebconf-kde1 (>= 1.0.0), libgcc-s1 (>= 3.0), libkf5coreaddons5 (>= 5.0.0), libkf5i18n5 (>= 5.0.0), libkf5kiocore5 (>= 5.69.0), libkf5textwidgets5 (>= 5.0.0), libkf5widgetsaddons5 (>= 5.0.0), libqapt3 (>= 3.0.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.8.0) | libqt5gui5-gles (>= 5.8.0), libqt5widgets5 (>= 5.8.0), libstdc++6 (>= 5.2)\nDescription: tool for installing deb files\nHomepage: https://invent.kde.org/system/libqapt\nDescription-md5: b01355b293289ed35612ec0b93eef68d\nTag: uitoolkit::qt\nSection: kde\nPriority: optional\nFilename: pool/main/libq/libqapt/qapt-deb-installer_3.0.5-2_amd64.deb\nSize: 90364\nMD5sum: fa32706398158c49005898662640692c\nSHA256: d7d3ce51faa780f92562ce4e663cfe8111990ab273ebbf7ff664891ee13a34f7"
+}

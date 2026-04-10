@@ -1,0 +1,8 @@
+{
+  "package_id": "html2ps@1.0b7-6",
+  "homepage": "http://user.it.uu.se/~jan/html2ps.html",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8f74dd358adeb091a2086a4da705fcb13a3d0f65fa96b9d88d58bd07d2e21561",
+  "raw_entry": "Package: html2ps\nVersion: 1.0b7-6\nInstalled-Size: 261\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: perl:any, perlmagick, libwww-perl, libhtml-parser-perl, libpaper-utils\nSuggests: ghostscript, weblint-perl, texlive-base, postscript-viewer, xhtml2ps\nDescription: HTML to PostScript converter\nHomepage: http://user.it.uu.se/~jan/html2ps.html\nDescription-md5: 62fc50b03c59d477d3150cd72ba96598\nTag: interface::commandline, role::program, scope::utility, use::converting,\n works-with-format::html, works-with-format::postscript,\n works-with::text\nSection: text\nPriority: optional\nFilename: pool/main/h/html2ps/html2ps_1.0b7-6_all.deb\nSize: 96096\nMD5sum: 9138b41acffc98711ee7ef02866c6204\nSHA256: 8f74dd358adeb091a2086a4da705fcb13a3d0f65fa96b9d88d58bd07d2e21561"
+}

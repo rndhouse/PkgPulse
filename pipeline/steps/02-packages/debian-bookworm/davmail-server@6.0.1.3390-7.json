@@ -1,0 +1,8 @@
+{
+  "package_id": "davmail-server@6.0.1.3390-7",
+  "homepage": "https://davmail.sourceforge.net/",
+  "maintainer": "Alexandre Rossi <niol@zincube.net>",
+  "original_maintainer": null,
+  "sha256": "ef56cc309d43cb4e752d2a3387e0346adea8d5aeee7cdbc126aaee037c0a26f6",
+  "raw_entry": "Package: davmail-server\nSource: davmail\nVersion: 6.0.1.3390-7\nInstalled-Size: 802\nMaintainer: Alexandre Rossi <niol@zincube.net>\nArchitecture: all\nReplaces: davmail (<= 6.0.1.3390-1.1)\nDepends: logrotate, adduser, default-jre-headless | java8-runtime-headless | java9-runtime-headless | java10-runtime-headless | java11-runtime-headless, libcommons-codec-java, libcommons-logging-java, libhtmlcleaner-java, libhttpclient-java, libjackrabbit-java, libjcifs-java, libjettison-java, libjna-java, liblog4j1.2-java, libmail-java, libslf4j-java, libstax2-api-java, libwoodstox-java\nPre-Depends: init-system-helpers (>= 1.54~)\nBreaks: davmail (<= 6.0.1.3390-1.1)\nDescription: POP/IMAP/SMTP/CalDav/LDAP to Microsoft Exchange gateway - headless\nHomepage: https://davmail.sourceforge.net/\nDescription-md5: cc360db0a8d2d7792d063d68e4fc5aa8\nSection: net\nPriority: optional\nFilename: pool/main/d/davmail/davmail-server_6.0.1.3390-7_all.deb\nSize: 751924\nMD5sum: 5c4b77a02aa5390e42925c885a6cffbd\nSHA256: ef56cc309d43cb4e752d2a3387e0346adea8d5aeee7cdbc126aaee037c0a26f6"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "otpclient@3.1.4-1",
+  "homepage": "https://github.com/paolostivanin/OTPClient",
+  "maintainer": "Francisco Vilmar Cardoso Ruviaro <vilmar@debian.org>",
+  "original_maintainer": null,
+  "sha256": "de6e1931bd657cf603fe16774a3240002f588b4bcf8a9e18630297cfbad30b20",
+  "raw_entry": "Package: otpclient\nVersion: 3.1.4-1\nInstalled-Size: 330\nMaintainer: Francisco Vilmar Cardoso Ruviaro <vilmar@debian.org>\nArchitecture: amd64\nDepends: libbaseencode1 (>= 1.0.9), libc6 (>= 2.34), libcotp12 (>= 1.2.2), libgcrypt20 (>= 1.10.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.67.3), libgtk-3-0 (>= 3.19.12), libjansson4 (>= 2.14), libpng16-16 (>= 1.6.2-1), libprotobuf-c1 (>= 1.0.1), libqrencode4 (>= 3.2.0), libsecret-1-0 (>= 0.7), libuuid1 (>= 2.16), libzbar0 (>= 0.10)\nSuggests: otpclient-cli (= 3.1.4-1)\nDescription: Simple GTK+ software to generate OTPs (TOTP and HOTP)\nHomepage: https://github.com/paolostivanin/OTPClient\nDescription-md5: be7f24eafe094577720ee99c78faee8b\nTag: uitoolkit::gtk\nSection: utils\nPriority: optional\nFilename: pool/main/o/otpclient/otpclient_3.1.4-1_amd64.deb\nSize: 62776\nMD5sum: 3392dbd7473741a071e2f0fce8645e41\nSHA256: de6e1931bd657cf603fe16774a3240002f588b4bcf8a9e18630297cfbad30b20"
+}

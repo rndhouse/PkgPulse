@@ -1,0 +1,8 @@
+{
+  "package_id": "printer-driver-pnm2ppa@1.13+nondbs-0ubuntu9",
+  "homepage": "http://pnm2ppa.sf.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Printing Team <debian-printing@lists.debian.org>",
+  "sha256": "ed9904168f88fc189e3aebb6f1ddeae3e10a5175f11b2e212751f036923b43b5",
+  "raw_entry": "Package: printer-driver-pnm2ppa\nArchitecture: amd64\nVersion: 1.13+nondbs-0ubuntu9\nPriority: optional\nSection: text\nSource: pnm2ppa\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Printing Team <debian-printing@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1870\nDepends: libc6 (>= 2.34), debconf (>= 0.5) | debconf-2.0, ghostscript\nSuggests: magicfilter | apsfilter\nConflicts: pbm2ppa\nBreaks: pnm2ppa (<< 1.13-3~)\nReplaces: pnm2ppa (<< 1.13-3~)\nFilename: pool/main/p/pnm2ppa/printer-driver-pnm2ppa_1.13+nondbs-0ubuntu9_amd64.deb\nSize: 251734\nMD5sum: b881d1a2d77ecb7b0a6391ad94cf23bd\nSHA1: 6201b9ba9590f3dc43da4d96e7a4263623d8d448\nSHA256: ed9904168f88fc189e3aebb6f1ddeae3e10a5175f11b2e212751f036923b43b5\nSHA512: 67f61984881816742752cb061282ea0a5c3b686423812e6f0c0e1b839c3573cd56d9aaa740148dcb15a54954c5cc6e8c34931ac41fc853a4fa3ab3a699dedea3\nHomepage: http://pnm2ppa.sf.net/\nDescription: printer driver for HP-GDI printers\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-desktop-raspi, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 849382da46e29649d87fee9f5fd75baf"
+}

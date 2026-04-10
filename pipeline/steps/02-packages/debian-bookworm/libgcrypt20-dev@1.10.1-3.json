@@ -1,0 +1,8 @@
+{
+  "package_id": "libgcrypt20-dev@1.10.1-3",
+  "homepage": "https://directory.fsf.org/project/libgcrypt/",
+  "maintainer": "Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2bb2953d27f3bcd786f2e9c8c9bafef757ff3b1068fd79946942b2993b34a705",
+  "raw_entry": "Package: libgcrypt20-dev\nSource: libgcrypt20\nVersion: 1.10.1-3\nInstalled-Size: 2419\nMaintainer: Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libgcrypt-dev\nDepends: libc6-dev | libc-dev, libgcrypt20 (= 1.10.1-3), libgpg-error-dev\nSuggests: libgcrypt20-doc\nConflicts: libgcrypt-dev\nDescription: LGPL Crypto library - development files\nHomepage: https://directory.fsf.org/project/libgcrypt/\nDescription-md5: 0d74680c9807811396a5a59f02910c8c\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libg/libgcrypt20/libgcrypt20-dev_1.10.1-3_amd64.deb\nSize: 752224\nMD5sum: a70311f055dfcbfdf2d7b5320c4faabc\nSHA256: 2bb2953d27f3bcd786f2e9c8c9bafef757ff3b1068fd79946942b2993b34a705"
+}

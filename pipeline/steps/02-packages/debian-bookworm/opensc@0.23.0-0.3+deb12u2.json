@@ -1,0 +1,8 @@
+{
+  "package_id": "opensc@0.23.0-0.3+deb12u2",
+  "homepage": "https://github.com/OpenSC/OpenSC/wiki",
+  "maintainer": "Debian OpenSC Maintainers <pkg-opensc-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "54c7041f1db7e8ad09755cf3be8dd188d42cee37459ef52f4323bcff2c7bf516",
+  "raw_entry": "Package: opensc\nVersion: 0.23.0-0.3+deb12u2\nInstalled-Size: 1673\nMaintainer: Debian OpenSC Maintainers <pkg-opensc-maint@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: opensc-pkcs11 (= 0.23.0-0.3+deb12u2), libc6 (>= 2.34), libreadline8 (>= 6.0), libssl3 (>= 3.0.0), zlib1g (>= 1:1.1.4)\nRecommends: pcscd\nConflicts: mozilla-opensc\nDescription: Smart card utilities with support for PKCS#15 compatible cards\nMulti-Arch: foreign\nHomepage: https://github.com/OpenSC/OpenSC/wiki\nDescription-md5: dd2ad5a60d89b751725f27f8b92414df\nTag: admin::hardware, hardware::TODO, hardware::embedded, implemented-in::c,\n interface::commandline, role::program, scope::utility,\n security::authentication, security::cryptography\nSection: utils\nPriority: optional\nFilename: pool/main/o/opensc/opensc_0.23.0-0.3+deb12u2_amd64.deb\nSize: 372320\nMD5sum: 00dbb5dd65125a7984bc9d44bae3bd65\nSHA256: 54c7041f1db7e8ad09755cf3be8dd188d42cee37459ef52f4323bcff2c7bf516"
+}

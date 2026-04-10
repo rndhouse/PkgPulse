@@ -1,0 +1,8 @@
+{
+  "package_id": "uwsgi-plugin-mono@2.0.21-5.1",
+  "homepage": "http://projects.unbit.it/uwsgi/",
+  "maintainer": "uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "784bb142f538636e8afd11a7de0fbb9a64744b4709a42d5ac4978699d2e25b1c",
+  "raw_entry": "Package: uwsgi-plugin-mono\nSource: uwsgi\nVersion: 2.0.21-5.1\nInstalled-Size: 82\nMaintainer: uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: uwsgi-core (= 2.0.21-5.1), libc6 (>= 2.14), libmonosgen-2.0-1 (>= 4.1.0.1738)\nDescription: Mono/ASP.NET plugin for uWSGI\nHomepage: http://projects.unbit.it/uwsgi/\nDescription-md5: c49a81762fa3ef44c0a7027428be0eb7\nSection: web\nPriority: optional\nFilename: pool/main/u/uwsgi/uwsgi-plugin-mono_2.0.21-5.1_amd64.deb\nSize: 41552\nMD5sum: 098f8d68fc01408e1947c2e284410c8c\nSHA256: 784bb142f538636e8afd11a7de0fbb9a64744b4709a42d5ac4978699d2e25b1c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libreoffice-base-drivers@4:7.4.7-1+deb12u10",
+  "homepage": "http://www.libreoffice.org",
+  "maintainer": "Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c5e2e98c0cc468e1dfe775bc36f93892ce87539466ed1bbcd56aa34918b2d8af",
+  "raw_entry": "Package: libreoffice-base-drivers\nSource: libreoffice\nVersion: 4:7.4.7-1+deb12u10\nInstalled-Size: 2450\nMaintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>\nArchitecture: amd64\nReplaces: libreoffice-base (<< 1:4.3.0-3), libreoffice-core (<< 1:6.2.0~beta1~)\nDepends: libreoffice-core-nogui | libreoffice-core, libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), libuno-cppu3 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3 (>= 5.3.0~alpha), libuno-sal3 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3 (>= 1.4.0), uno-libs-private\nRecommends: libreoffice-sdbc-hsqldb, libreoffice-sdbc-firebird\nSuggests: libjtds-java, libreoffice-sdbc-mysql | libmyodbc | libmariadb-java, libreoffice-sdbc-postgresql | odbc-postgresql | libpg-java, libsqliteodbc | tdsodbc | odbc-mdbtools\nBreaks: libreoffice-base (<< 1:4.3.0-3)\nDescription: Database connectivity drivers for LibreOffice\nHomepage: http://www.libreoffice.org\nDescription-md5: 95a600bf1d7e583b757fe5b8ea210d10\nSection: database\nPriority: optional\nFilename: pool/main/libr/libreoffice/libreoffice-base-drivers_7.4.7-1+deb12u10_amd64.deb\nSize: 545420\nMD5sum: 5a2e85a1d8fdf52156ffef17f8370f1f\nSHA256: c5e2e98c0cc468e1dfe775bc36f93892ce87539466ed1bbcd56aa34918b2d8af"
+}

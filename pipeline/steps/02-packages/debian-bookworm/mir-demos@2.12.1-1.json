@@ -1,0 +1,8 @@
+{
+  "package_id": "mir-demos@2.12.1-1",
+  "homepage": "https://mir-server.io/",
+  "maintainer": "Debian Mir Team <team+mir@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "595f82b9ffb93c1e2e27d7f71475b47ba050a675ed8aa9178979401371255661",
+  "raw_entry": "Package: mir-demos\nSource: mir\nVersion: 2.12.1-1\nInstalled-Size: 1147\nMaintainer: Debian Mir Team <team+mir@tracker.debian.org>\nArchitecture: amd64\nReplaces: miral-examples\nProvides: miral-examples (= 1.5)\nDepends: libboost-filesystem1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libegl1, libfreetype6 (>= 2.2.1), libgcc-s1 (>= 3.3.1), libgles2, libglib2.0-0 (>= 2.12.0), libmiral5 (>= 3.6.0), libmircore2 (>= 2.8.0), libstdc++6 (>= 11), libwayland-client0 (>= 1.20.0), libwayland-egl1 (>= 1.15.0), inotify-tools\nRecommends: dmz-cursor-theme, fonts-liberation, qtwayland5, xwayland\nBreaks: miral-examples\nDescription: Mir Display Server - demonstration programs\nHomepage: https://mir-server.io/\nDescription-md5: 438fbed9a91dcd2671ec41b04913bd86\nSection: x11\nPriority: optional\nFilename: pool/main/m/mir/mir-demos_2.12.1-1_amd64.deb\nSize: 126840\nMD5sum: 8269de9a0be6bb5415dc0dcfb80808a9\nSHA256: 595f82b9ffb93c1e2e27d7f71475b47ba050a675ed8aa9178979401371255661"
+}

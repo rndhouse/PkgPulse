@@ -1,0 +1,8 @@
+{
+  "package_id": "gammu-smsd@1.42.0-8",
+  "homepage": "https://wammu.eu/gammu/",
+  "maintainer": "Boian Bonev <bbonev@ipacct.com>",
+  "original_maintainer": null,
+  "sha256": "b0180461002ae7bb58ffb35d0a7f964d0db41efa4f3cf972448ee340b83482e2",
+  "raw_entry": "Package: gammu-smsd\nSource: gammu\nVersion: 1.42.0-8\nInstalled-Size: 272\nMaintainer: Boian Bonev <bbonev@ipacct.com>\nArchitecture: amd64\nDepends: adduser, libc6 (>= 2.34), libgammu8 (>= 1.42.0), libgsmsd8 (>= 1.42.0)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: gammu, gammu-doc (>= 1.42.0-8)\nDescription: SMS message daemon\nHomepage: https://wammu.eu/gammu/\nDescription-md5: e36e4d0f7657805b68533f3d10f281f5\nTag: admin::hardware, hardware::TODO, hardware::embedded, hardware::modem,\n implemented-in::c, interface::commandline, interface::daemon,\n network::server, role::program, scope::utility, use::transmission,\n works-with::db\nSection: comm\nPriority: optional\nFilename: pool/main/g/gammu/gammu-smsd_1.42.0-8_amd64.deb\nSize: 143760\nMD5sum: 564269e17b9cbded5aae448270f58e76\nSHA256: b0180461002ae7bb58ffb35d0a7f964d0db41efa4f3cf972448ee340b83482e2"
+}

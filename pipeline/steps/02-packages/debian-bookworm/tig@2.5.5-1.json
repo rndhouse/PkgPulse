@@ -1,0 +1,8 @@
+{
+  "package_id": "tig@2.5.5-1",
+  "homepage": "https://jonas.github.io/tig/",
+  "maintainer": "Sebastian Harl <tokkee@debian.org>",
+  "original_maintainer": null,
+  "sha256": "763694ceae8d8a57587c80e582d0e01e9fc09e325153ac856ffc10482db369bb",
+  "raw_entry": "Package: tig\nVersion: 2.5.5-1\nInstalled-Size: 1186\nMaintainer: Sebastian Harl <tokkee@debian.org>\nArchitecture: amd64\nDepends: git (>= 1:1.7.0.4-2~) | git-core (>= 1:1.5.4), libc6 (>= 2.33), libncursesw6 (>= 6), libpcre2-8-0 (>= 10.22), libpcre2-posix3 (>= 10.34), libreadline8 (>= 6.3), libtinfo6 (>= 6)\nEnhances: git\nDescription: ncurses-based text-mode interface for Git\nHomepage: https://jonas.github.io/tig/\nDescription-md5: 87da0058d5250d8c6b5bd9f5d3ab52ff\nTag: devel::rcs, implemented-in::c, interface::text-mode, role::program,\n uitoolkit::ncurses, use::viewing, works-with::software:source,\n works-with::vcs\nSection: vcs\nPriority: optional\nFilename: pool/main/t/tig/tig_2.5.5-1_amd64.deb\nSize: 373200\nMD5sum: 6d16acde4d230ad7beef5b391cf41a03\nSHA256: 763694ceae8d8a57587c80e582d0e01e9fc09e325153ac856ffc10482db369bb"
+}

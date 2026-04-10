@@ -1,0 +1,8 @@
+{
+  "package_id": "bpftrace@0.17.0-1",
+  "homepage": "https://github.com/iovisor/bpftrace",
+  "maintainer": "Vincent Bernat <bernat@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3069968632fdded9f6833881f248aa96fcaef9677c9ec37e592f5e3636afccb8",
+  "raw_entry": "Package: bpftrace\nVersion: 0.17.0-1\nInstalled-Size: 3887\nMaintainer: Vincent Bernat <bernat@debian.org>\nArchitecture: amd64\nDepends: libbpf1 (>= 1:0.6.0), libbpfcc (>= 0.25.0+ds), libc6 (>= 2.34), libclang1-14 (>= 1:9~svn359771-1~), libdw1 (>= 0.161), libgcc-s1 (>= 3.0), libllvm14, libstdc++6 (>= 11)\nDescription: high-level tracing language for Linux eBPF\nHomepage: https://github.com/iovisor/bpftrace\nDescription-md5: 77220d45de965013d79717740b8659e5\nSection: utils\nPriority: optional\nFilename: pool/main/b/bpftrace/bpftrace_0.17.0-1_amd64.deb\nSize: 936508\nMD5sum: f13d3bc0d78d58405d671276e8f3cc76\nSHA256: 3069968632fdded9f6833881f248aa96fcaef9677c9ec37e592f5e3636afccb8"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libgomp-plugin-amdgcn1@12.2.0-14+deb12u1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8cc80d9403a96e50ca16f6f54c6fb78911b8aa803d826268737b876f89e6f03e",
+  "raw_entry": "Package: libgomp-plugin-amdgcn1\nSource: gcc-12\nVersion: 12.2.0-14+deb12u1\nInstalled-Size: 69\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-12-base (= 12.2.0-14+deb12u1), libgomp1 (>= 10), libc6 (>= 2.34)\nDescription: GCC OpenMP v4.5 plugin for offloading to GCN\nMulti-Arch: same\nHomepage: http://gcc.gnu.org/\nDescription-md5: b4d23ce73f3592d1c5e0dc4540aca4d1\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gcc-12/libgomp-plugin-amdgcn1_12.2.0-14+deb12u1_amd64.deb\nSize: 22524\nMD5sum: 9d05d71aaaa8dad5edc4d5643d48e7ab\nSHA256: 8cc80d9403a96e50ca16f6f54c6fb78911b8aa803d826268737b876f89e6f03e"
+}

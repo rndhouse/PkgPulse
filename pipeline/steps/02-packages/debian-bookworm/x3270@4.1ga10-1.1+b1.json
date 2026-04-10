@@ -1,0 +1,8 @@
+{
+  "package_id": "x3270@4.1ga10-1.1+b1",
+  "homepage": "http://x3270.bgp.nu/",
+  "maintainer": "Philipp Kern <pkern@debian.org>",
+  "original_maintainer": null,
+  "sha256": "eaaa743965a960de1cfb0bec40b533def64f46eadf34a497e3f868c7dda76f32",
+  "raw_entry": "Package: x3270\nSource: ibm-3270 (4.1ga10-1.1)\nVersion: 4.1ga10-1.1+b1\nInstalled-Size: 1768\nMaintainer: Philipp Kern <pkern@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libssl3 (>= 3.0.0), libx11-6, libxaw7 (>= 2:1.0.14), libxmu6 (>= 2:1.1.3), libxt6, 3270-common (= 4.1ga10-1.1+b1)\nRecommends: xfonts-x3270-misc\nDescription: X11 program for telnet sessions to IBM mainframes\nHomepage: http://x3270.bgp.nu/\nDescription-md5: 1b04e13e7325804aa3a858e261497525\nTag: implemented-in::c, interface::graphical, interface::x11,\n protocol::telnet, role::program, uitoolkit::athena, x11::application\nSection: net\nPriority: optional\nFilename: pool/main/i/ibm-3270/x3270_4.1ga10-1.1+b1_amd64.deb\nSize: 631908\nMD5sum: eaf2a698be9af8fe7402851c3e8982be\nSHA256: eaaa743965a960de1cfb0bec40b533def64f46eadf34a497e3f868c7dda76f32"
+}

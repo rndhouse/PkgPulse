@@ -1,0 +1,8 @@
+{
+  "package_id": "qml-module-lomiri-metrics@1.3.5010+dfsg-1",
+  "homepage": "https://gitlab.com/ubports/development/core/lomiri-ui-toolkit/",
+  "maintainer": "Debian UBports Team <team+ubports@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "66690df57f91105b78f0990470f21564632f9ecf8f8116f962ff0c8b870a4254",
+  "raw_entry": "Package: qml-module-lomiri-metrics\nSource: lomiri-ui-toolkit\nVersion: 1.3.5010+dfsg-1\nInstalled-Size: 576\nMaintainer: Debian UBports Team <team+ubports@tracker.debian.org>\nArchitecture: amd64\nReplaces: qtdeclarative5-lomiri-ui-toolkit-plugin (<< 1.3.3000~)\nDepends: libc6 (>= 2.14), liblomirimetrics5 (>= 1.3.3000), libqt5core5a (>= 5.15.1), libqt5qml5 (>= 5.12.8~), libstdc++6 (>= 5)\nBreaks: qtdeclarative5-lomiri-ui-toolkit-plugin (<< 1.3.3000~)\nDescription: Qt Components for Lomiri - Metrics QML plugin\nMulti-Arch: same\nHomepage: https://gitlab.com/ubports/development/core/lomiri-ui-toolkit/\nDescription-md5: 6aaf32db62f098c4511e3ca4f8c2ba6d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/lomiri-ui-toolkit/qml-module-lomiri-metrics_1.3.5010+dfsg-1_amd64.deb\nSize: 455436\nMD5sum: 3205e048d2909137e775e38004e79505\nSHA256: 66690df57f91105b78f0990470f21564632f9ecf8f8116f962ff0c8b870a4254"
+}

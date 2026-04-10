@@ -1,0 +1,8 @@
+{
+  "package_id": "libqt5waylandcompositor5@5.15.8-2",
+  "homepage": "https://doc.qt.io/qt-5/wayland-and-qt.html",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "743665dc2b3e12952faf53de830756c90ee52310307afc0629ed53edb971b96f",
+  "raw_entry": "Package: libqt5waylandcompositor5\nSource: qtwayland-opensource-src\nVersion: 5.15.8-2\nInstalled-Size: 1954\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nProvides: qtwayland-compositor-abi-5-15-8\nDepends: libc6 (>= 2.14), libgl1, libqt5core5a (>= 5.15.8+dfsg~), libqt5gui5 (>= 5.15.8+dfsg~) | libqt5gui5-gles (>= 5.15.8+dfsg~), libqt5qml5 (>= 5.15.8+dfsg~), libqt5quick5 (>= 5.15.8+dfsg~) | libqt5quick5-gles (>= 5.15.8+dfsg~), libstdc++6 (>= 5), libwayland-server0 (>= 1.9.91), libxkbcommon0 (>= 0.5.0), qtbase-abi-5-15-8, qtdeclarative-abi-5-15-8\nDescription: QtWayland compositor library\nMulti-Arch: same\nHomepage: https://doc.qt.io/qt-5/wayland-and-qt.html\nDescription-md5: 56edadfc07488e0d9aca516c2084a0c4\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/q/qtwayland-opensource-src/libqt5waylandcompositor5_5.15.8-2_amd64.deb\nSize: 354428\nMD5sum: 7fbce62a0359bf7e9e3b3b44f8165024\nSHA256: 743665dc2b3e12952faf53de830756c90ee52310307afc0629ed53edb971b96f"
+}

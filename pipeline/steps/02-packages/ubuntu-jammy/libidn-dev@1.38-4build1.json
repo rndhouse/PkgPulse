@@ -1,0 +1,8 @@
+{
+  "package_id": "libidn-dev@1.38-4build1",
+  "homepage": "https://www.gnu.org/software/libidn/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Libidn Team <help-libidn@gnu.org>",
+  "sha256": "83c102154a70d0146932e4622cb557a646ce59cd974f9b96f316fb95e1a91925",
+  "raw_entry": "Package: libidn-dev\nArchitecture: amd64\nVersion: 1.38-4build1\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: libidn\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Libidn Team <help-libidn@gnu.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 437\nDepends: libidn12 (= 1.38-4build1), pkg-config\nSuggests: idn\nBreaks: libidn11-dev (<< 1.38-1~)\nReplaces: libidn11-dev (<< 1.38-1~)\nFilename: pool/main/libi/libidn/libidn-dev_1.38-4build1_amd64.deb\nSize: 166472\nMD5sum: 6853b04cc6dd7408d6ef6ecffe1e058a\nSHA1: a3c2173d03972ba6d519c4c9a537dedb46ec43a7\nSHA256: 83c102154a70d0146932e4622cb557a646ce59cd974f9b96f316fb95e1a91925\nSHA512: 9336213c19a27cdb1e1c6a0d19ca40cc7a374b15573fc5be611f4e99e3ca858831bf5e01c138dd4d1169c6e6144b1879c7fd63c7c72be0461f73abbc09105d61\nHomepage: https://www.gnu.org/software/libidn/\nDescription: Development files for GNU Libidn, an IDN library\nDescription-md5: f005342d9bdea9b8e87a08215650fda5"
+}

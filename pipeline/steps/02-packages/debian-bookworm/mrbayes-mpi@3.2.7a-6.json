@@ -1,0 +1,8 @@
+{
+  "package_id": "mrbayes-mpi@3.2.7a-6",
+  "homepage": "http://mrbayes.csit.fsu.edu/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8caab4ac53486ec48d68083c5f9c1a7c68178ac3de211d102d71a02de00b71c0",
+  "raw_entry": "Package: mrbayes-mpi\nSource: mrbayes\nVersion: 3.2.7a-6\nInstalled-Size: 1614\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libhmsbeagle1v5 (>= 3.1.2+dfsg), libreadline8 (>= 6.0), mpi-default-bin, ssh\nSuggests: mpi-default, mrbayes-doc\nDescription: Bayesian Inference of Phylogeny - mpi version\nHomepage: http://mrbayes.csit.fsu.edu/\nDescription-md5: d4667b242cc8f99f098ff96397619072\nSection: science\nPriority: optional\nFilename: pool/main/m/mrbayes/mrbayes-mpi_3.2.7a-6_amd64.deb\nSize: 596764\nMD5sum: 29fcd74aa451a4e00e794e7a6abeed91\nSHA256: 8caab4ac53486ec48d68083c5f9c1a7c68178ac3de211d102d71a02de00b71c0"
+}

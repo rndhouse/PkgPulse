@@ -1,0 +1,8 @@
+{
+  "package_id": "puppet-module-neutron@21.0.0-1",
+  "homepage": "https://github.com/openstack/puppet-neutron",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1d0f98dde1f6c434439bf040e14e6bdc5bdf2556a69486cc0509afbb48d481e9",
+  "raw_entry": "Package: puppet-module-neutron\nVersion: 21.0.0-1\nInstalled-Size: 1113\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: puppet, puppet-module-duritong-sysctl, puppet-module-keystone (>= 21.0.0), puppet-module-openstacklib (>= 21.0.0), puppet-module-oslo (>= 21.0.0), puppet-module-puppetlabs-inifile, puppet-module-puppetlabs-stdlib, puppet-module-vswitch (>= 17.0.0)\nDescription: Puppet module for OpenStack Neutron\nHomepage: https://github.com/openstack/puppet-neutron\nDescription-md5: d819ec6e5c1f1c939159a1a1ee693176\nSection: admin\nPriority: optional\nFilename: pool/main/p/puppet-module-neutron/puppet-module-neutron_21.0.0-1_all.deb\nSize: 112384\nMD5sum: 37448e6f64ed4869f542947da816057c\nSHA256: 1d0f98dde1f6c434439bf040e14e6bdc5bdf2556a69486cc0509afbb48d481e9"
+}

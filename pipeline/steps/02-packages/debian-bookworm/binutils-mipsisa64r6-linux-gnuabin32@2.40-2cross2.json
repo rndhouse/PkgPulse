@@ -1,0 +1,8 @@
+{
+  "package_id": "binutils-mipsisa64r6-linux-gnuabin32@2.40-2cross2",
+  "homepage": "https://www.gnu.org/software/binutils/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "094f7f5fcc9a8237d8b5b27a07289159ff78e919bc59c6e7154be7ee8e99c7c4",
+  "raw_entry": "Package: binutils-mipsisa64r6-linux-gnuabin32\nSource: binutils-mipsen (10+c2)\nVersion: 2.40-2cross2\nInstalled-Size: 16184\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nDepends: binutils-common (>= 2.40-2), libbinutils (>= 2.39.50), libc6 (>= 2.36), libgcc-s1 (>= 4.2), libjansson4 (>= 2.14), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: binutils-doc (>= 2.40-2)\nBreaks: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nDescription: GNU binary utilities, for mipsisa64r6-linux-gnuabin32 target\nMulti-Arch: allowed\nHomepage: https://www.gnu.org/software/binutils/\nBuilt-Using: binutils (= 2.40-2)\nDescription-md5: 63658ed1f5477df83840da5dbc816fea\nSection: devel\nPriority: optional\nFilename: pool/main/b/binutils-mipsen/binutils-mipsisa64r6-linux-gnuabin32_2.40-2cross2_amd64.deb\nSize: 2795788\nMD5sum: c4bb61b06ff9efa6526570af3ff66b62\nSHA256: 094f7f5fcc9a8237d8b5b27a07289159ff78e919bc59c6e7154be7ee8e99c7c4"
+}

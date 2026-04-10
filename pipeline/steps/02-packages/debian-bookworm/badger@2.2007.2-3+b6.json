@@ -1,0 +1,8 @@
+{
+  "package_id": "badger@2.2007.2-3+b6",
+  "homepage": "https://github.com/dgraph-io/badger",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "141e7d9cb4d82853e3dfa12f4842cf2c313a3c524c1b42e4b2541d30ffff272c",
+  "raw_entry": "Package: badger\nSource: badger (2.2007.2-3)\nVersion: 2.2007.2-3+b6\nInstalled-Size: 8988\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libzstd1 (>= 1.5.2)\nDescription: Fast key-value DB in Go.\nHomepage: https://github.com/dgraph-io/badger\nBuilt-Using: golang-1.19 (= 1.19.8-2), golang-github-cespare-xxhash (= 2.1.1-2), golang-github-datadog-zstd (= 1.4.5+patch1-1), golang-github-dgraph-io-ristretto (= 0.0.3-2), golang-github-dgryski-go-farm (= 0.0~git20171119.ac7624ea8da3-1.1), golang-github-dustin-go-humanize (= 1.0.0-3), golang-github-golang-protobuf-1-3 (= 1.3.5-4), golang-github-golang-snappy (= 0.0.2-3), golang-github-pkg-errors (= 0.9.1-2), golang-github-spf13-cobra (= 1.6.1-1), golang-github-spf13-pflag (= 1.0.6~git20210604-d5e0c0615ace-1), golang-golang-x-net (= 1:0.7.0+dfsg-1), golang-golang-x-sys (= 0.3.0-1)\nDescription-md5: cb4604b047b6451ff06fb2435dc7aa1e\nSection: devel\nPriority: optional\nFilename: pool/main/b/badger/badger_2.2007.2-3+b6_amd64.deb\nSize: 2931140\nMD5sum: 50da625d39d5589db6820243dedf33a0\nSHA256: 141e7d9cb4d82853e3dfa12f4842cf2c313a3c524c1b42e4b2541d30ffff272c"
+}

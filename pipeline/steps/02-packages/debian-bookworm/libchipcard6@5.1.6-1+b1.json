@@ -1,0 +1,8 @@
+{
+  "package_id": "libchipcard6@5.1.6-1+b1",
+  "homepage": "https://www.aquamaniac.de/rdm/projects/libchipcard",
+  "maintainer": "Micha Lenk <micha@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3055d9260e70ae8211259b07bdda2ad50c6a2a1a4f59672eadce909abca44a9c",
+  "raw_entry": "Package: libchipcard6\nSource: libchipcard (5.1.6-1)\nVersion: 5.1.6-1+b1\nInstalled-Size: 586\nMaintainer: Micha Lenk <micha@debian.org>\nArchitecture: amd64\nProvides: libgwenhywfar79-plugins-ct\nDepends: libchipcard-data (>= 5.1.6-1), libc6 (>= 2.33), libgwenhywfar79 (>= 5.0.0.1), libpcsclite1 (>= 1.3.0), zlib1g (>= 1:1.1.4)\nConflicts: libgwenhywfar79-plugins-ct\nDescription: library for accessing smartcards\nMulti-Arch: same\nHomepage: https://www.aquamaniac.de/rdm/projects/libchipcard\nDescription-md5: 706eeaa04e2fe067b2699e412d96e293\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libc/libchipcard/libchipcard6_5.1.6-1+b1_amd64.deb\nSize: 163292\nMD5sum: 83855977206216dd5254ba1521cedeaf\nSHA256: 3055d9260e70ae8211259b07bdda2ad50c6a2a1a4f59672eadce909abca44a9c"
+}

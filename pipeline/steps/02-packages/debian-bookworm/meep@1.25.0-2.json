@@ -1,0 +1,8 @@
+{
+  "package_id": "meep@1.25.0-2",
+  "homepage": "https://meep.readthedocs.io",
+  "maintainer": "Thorsten Alteholz <debian@alteholz.de>",
+  "original_maintainer": null,
+  "sha256": "f9b91bfa8627732d2c64710cb86a5dc31625d99372e218b3c8d79dbbaf577db7",
+  "raw_entry": "Package: meep\nVersion: 1.25.0-2\nInstalled-Size: 1038\nMaintainer: Thorsten Alteholz <debian@alteholz.de>\nArchitecture: amd64\nDepends: guile-3.0-libs, libc6 (>= 2.34), libctl7 (>= 4.5.0-8), libgcc-s1 (>= 3.0), libmeep30 (>= 1.25.0), libstdc++6 (>= 11)\nRecommends: h5utils\nConflicts: meep-mpi-default, meep-mpich2, meep-openmpi\nDescription: software package for FDTD simulation\nHomepage: https://meep.readthedocs.io\nDescription-md5: 684bc85e134e63461d18af5de507f4fa\nTag: field::physics, implemented-in::c++, role::program\nSection: science\nPriority: optional\nFilename: pool/main/m/meep/meep_1.25.0-2_amd64.deb\nSize: 296884\nMD5sum: b529e05c2d9636a3c08092e9a6b0087d\nSHA256: f9b91bfa8627732d2c64710cb86a5dc31625d99372e218b3c8d79dbbaf577db7"
+}

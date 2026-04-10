@@ -1,0 +1,8 @@
+{
+  "package_id": "libhiprand-dev@5.3.3-4",
+  "homepage": "https://github.com/rocmsoftwareplatform/rocrand",
+  "maintainer": "ROCm Team <debian-ai@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1c4422dfdf9971c4ec6dbe4050e4499137481ffd087ac5473c3dee5a518f2a99",
+  "raw_entry": "Package: libhiprand-dev\nSource: rocrand\nVersion: 5.3.3-4\nInstalled-Size: 172\nMaintainer: ROCm Team <debian-ai@lists.debian.org>\nArchitecture: amd64\nDepends: libhiprand1 (= 5.3.3-4), libamdhip64-dev\nDescription: wrapper library to port from cuRAND applications to HIP - headers\nHomepage: https://github.com/rocmsoftwareplatform/rocrand\nDescription-md5: 2c0989b39fec874e668b33a35e4bae4c\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/r/rocrand/libhiprand-dev_5.3.3-4_amd64.deb\nSize: 23272\nMD5sum: 7bfb3fb81397822bf5e23a7937b58b75\nSHA256: 1c4422dfdf9971c4ec6dbe4050e4499137481ffd087ac5473c3dee5a518f2a99"
+}

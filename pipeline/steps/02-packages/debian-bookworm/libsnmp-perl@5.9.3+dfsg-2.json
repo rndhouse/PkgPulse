@@ -1,0 +1,8 @@
+{
+  "package_id": "libsnmp-perl@5.9.3+dfsg-2",
+  "homepage": "https://net-snmp.sourceforge.net/",
+  "maintainer": "Craig Small <csmall@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3afd25ae77f35a2568b553488464a60295f8f12be37d86d51a58ba0de7700827",
+  "raw_entry": "Package: libsnmp-perl\nSource: net-snmp\nVersion: 5.9.3+dfsg-2\nInstalled-Size: 2159\nMaintainer: Craig Small <csmall@debian.org>\nArchitecture: amd64\nReplaces: libsnmp-dev (= 5.9+dfsg-1)\nDepends: perl (>= 5.36.0-6), perlapi-5.36.0, libc6 (>= 2.15), libnetsnmptrapd40 (>= 5.9.3+dfsg), libsnmp40 (>= 5.9.3+dfsg)\nBreaks: libsnmp-dev (= 5.9+dfsg-1)\nDescription: SNMP (Simple Network Management Protocol) Perl5 support\nHomepage: https://net-snmp.sourceforge.net/\nDescription-md5: 5ee88a696b0fa001f969ddb758d70f1f\nTag: devel::lang:perl, devel::library, implemented-in::c,\n implemented-in::perl, protocol::snmp, role::devel-lib\nSection: perl\nPriority: optional\nFilename: pool/main/n/net-snmp/libsnmp-perl_5.9.3+dfsg-2_amd64.deb\nSize: 1735316\nMD5sum: 253424048e54614cce652eb35dac10f1\nSHA256: 3afd25ae77f35a2568b553488464a60295f8f12be37d86d51a58ba0de7700827"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "coq@8.16.1+dfsg-1+b2",
+  "homepage": "http://coq.inria.fr/",
+  "maintainer": "Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6496db435f9585e1f1527d9418070f15977b049c01c37c9bd33f7cc4152f8677",
+  "raw_entry": "Package: coq\nSource: coq (8.16.1+dfsg-1)\nVersion: 8.16.1+dfsg-1+b2\nInstalled-Size: 352732\nMaintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>\nArchitecture: amd64\nReplaces: coq-libs (<< 8.2.pl1)\nProvides: coq-8.16.1+4.13.1\nDepends: libcoq-stdlib (= 8.16.1+dfsg-1+b2), libcoq-core-ocaml-cpf60, libfindlib-ocaml-0thr1, libzarith-ocaml-4dps0, ocaml-base-4.13.1, python3:any, libc6 (>= 2.35), libgmp10 (>= 2:6.2.1+dfsg1), ocaml-nox, ocaml-findlib\nSuggests: coqide | proofgeneral, ledit | readline-editor, libcoq-core-ocaml-dev, why (>= 2.19), coq-doc\nBreaks: coq-libs (<< 8.2.pl1)\nDescription: proof assistant for higher-order logic (toplevel and compiler)\nHomepage: http://coq.inria.fr/\nDescription-md5: 2c4259e8b83c839ff539d48b854ee31a\nTag: devel::compiler, field::mathematics, implemented-in::ocaml,\n interface::commandline, interface::text-mode, role::program,\n scope::utility, uitoolkit::ncurses\nSection: math\nPriority: optional\nFilename: pool/main/c/coq/coq_8.16.1+dfsg-1+b2_amd64.deb\nSize: 93212572\nMD5sum: f6794aca0a7a2eea78ddbb0f0bee49b6\nSHA256: 6496db435f9585e1f1527d9418070f15977b049c01c37c9bd33f7cc4152f8677"
+}

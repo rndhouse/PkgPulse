@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-bleak@0.20.2-1",
+  "homepage": "https://github.com/hbldh/bleak",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a35faa297f00bc13c2a0675521c64169a09a3c0748076df8f1ce0711305e5aa3",
+  "raw_entry": "Package: python3-bleak\nSource: bleak\nVersion: 0.20.2-1\nInstalled-Size: 593\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nDepends: bluez, python3-async-timeout | python3 (>> 3.11), python3-dbus-fast, python3-typing-extensions | python3 (>> 3.8), python3:any\nBreaks: python3-home-assistant-bluetooth (<< 1.6.0)\nDescription: Bluetooth Low Energy platform agnostic client\nHomepage: https://github.com/hbldh/bleak\nDescription-md5: a4833ba020f4cdb5262b7a2d54c48555\nSection: python\nPriority: optional\nFilename: pool/main/b/bleak/python3-bleak_0.20.2-1_all.deb\nSize: 116332\nMD5sum: 80b8a57e3c9703780e682b06616288f9\nSHA256: a35faa297f00bc13c2a0675521c64169a09a3c0748076df8f1ce0711305e5aa3"
+}

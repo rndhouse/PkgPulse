@@ -1,0 +1,8 @@
+{
+  "package_id": "openjdk-11-jdk-headless@11.0.14.1+1-0ubuntu1",
+  "homepage": "https://openjdk.java.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "OpenJDK Team <openjdk@lists.launchpad.net>",
+  "sha256": "8b1f6a458947c8741fb73f6ccc1147c50d96cda1dd445338833632aec70858b2",
+  "raw_entry": "Package: openjdk-11-jdk-headless\nArchitecture: amd64\nVersion: 11.0.14.1+1-0ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: java\nSource: openjdk-lts\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: OpenJDK Team <openjdk@lists.launchpad.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 218106\nProvides: java-compiler, java-sdk-headless, java10-sdk-headless, java11-sdk-headless, java2-sdk-headless, java5-sdk-headless, java6-sdk-headless, java7-sdk-headless, java8-sdk-headless, java9-sdk-headless\nDepends: openjdk-11-jre-headless (= 11.0.14.1+1-0ubuntu1), libc6 (>= 2.34)\nSuggests: openjdk-11-demo, openjdk-11-source\nBreaks: openjdk-11-jre-headless (<< 11.0.11+3-2~)\nReplaces: openjdk-11-jre-headless (<< 11.0.11+3-2~)\nFilename: pool/main/o/openjdk-lts/openjdk-11-jdk-headless_11.0.14.1+1-0ubuntu1_amd64.deb\nSize: 213585422\nMD5sum: 4c25b5dbefad05c2f307648a3097c4b4\nSHA1: fd7d6051d9051529ccfe1dd8a6e3d7296ccb20ed\nSHA256: 8b1f6a458947c8741fb73f6ccc1147c50d96cda1dd445338833632aec70858b2\nSHA512: 71004209bb6d16c42bf17804890d7ae89bf015023193807c6d7da0f1e5f35e4d13bcd20df526fa3f61c96f10bdd80c5622648f42f1299d8b3ccc6eacf9fe067a\nHomepage: https://openjdk.java.net/\nDescription: OpenJDK Development Kit (JDK) (headless)\nDescription-md5: 494a52f34d707a832270d6d51a78f511"
+}

@@ -1,0 +1,73 @@
+{
+  "requested_owner": "pytroll",
+  "package_count": 22,
+  "canonical_repo_count": 14,
+  "sample_repo_slugs": [
+    "pytroll/aggdraw",
+    "pytroll/donfig",
+    "pytroll/pycoast",
+    "pytroll/pydecorate",
+    "pytroll/pygac",
+    "pytroll/pyninjotiff",
+    "pytroll/pyorbital",
+    "pytroll/pyresample",
+    "pytroll/pyspectral",
+    "pytroll/python-geotiepoints",
+    "pytroll/pytroll-schedule",
+    "pytroll/satpy",
+    "pytroll/trollimage",
+    "pytroll/trollsift"
+  ],
+  "sample_package_ids": [
+    "pygac-bin@1.7.1-2",
+    "pyspectral-bin@0.12.3+ds-1",
+    "python-pycoast-doc@1.6.1+dfsg-2",
+    "python-pyorbital-doc@1.7.3-2",
+    "python-pyresample-doc@1.26.0-5",
+    "python-pyresample-test@1.26.0-5",
+    "python3-aggdraw@1.3.15-2+b1",
+    "python3-donfig@0.7.0+dfsg-2",
+    "python3-geotiepoints@1.5.1-1+b1",
+    "python3-pycoast@1.6.1+dfsg-2",
+    "python3-pydecorate@0.3.3-1",
+    "python3-pygac@1.7.1-2",
+    "python3-pyninjotiff@0.4.0-2",
+    "python3-pyorbital@1.7.3-2",
+    "python3-pyresample@1.26.0-5+b1",
+    "python3-pyspectral-doc@0.12.3+ds-1",
+    "python3-pyspectral@0.12.3+ds-1",
+    "python3-satpy@0.39.0-2",
+    "python3-trollimage@1.20.1-1",
+    "python3-trollsched@0.6.0-5"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0002",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stderr.txt",
+  "batch_elapsed_ms": 211855,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "Pytroll",
+      "responsive_steward_kind": "community_org",
+      "suggested_responsive_steward_slug": "pytroll",
+      "suggested_primary_github_owner": "pytroll",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": ""
+    }
+  }
+}

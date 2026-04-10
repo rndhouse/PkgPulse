@@ -1,0 +1,8 @@
+{
+  "package_id": "biometryd-bin@0.3.0-2",
+  "homepage": "https://gitlab.com/ubports/development/core/biometryd/",
+  "maintainer": "Debian UBports Team <team+ubports@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5cee02a1b9c2080a2448ca18fcc1eaf87b788d80d6b117c008c1086a026abb9d",
+  "raw_entry": "Package: biometryd-bin\nSource: biometryd\nVersion: 0.3.0-2\nInstalled-Size: 64\nMaintainer: Debian UBports Team <team+ubports@tracker.debian.org>\nArchitecture: amd64\nDepends: libbiometry1 (= 0.3.0-2), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)\nDescription: biometryd mediates/multiplexes to biometric devices - daemon/helper binaries\nMulti-Arch: foreign\nHomepage: https://gitlab.com/ubports/development/core/biometryd/\nDescription-md5: ef0ea8548ff9c10a04401fb93737aba1\nSection: devel\nPriority: optional\nFilename: pool/main/b/biometryd/biometryd-bin_0.3.0-2_amd64.deb\nSize: 20280\nMD5sum: 6d407085457165ac4de2ee797e360a2a\nSHA256: 5cee02a1b9c2080a2448ca18fcc1eaf87b788d80d6b117c008c1086a026abb9d"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libclang-13-dev@1:13.0.1-11+b2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cf4163512027ef24ba44bc356110d96fc7853592196116a7b52c63f74514ed2f",
+  "raw_entry": "Package: libclang-13-dev\nSource: llvm-toolchain-13 (1:13.0.1-11)\nVersion: 1:13.0.1-11+b2\nInstalled-Size: 231092\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: llvm-13-dev (<< 1:13.0.1-4ubuntu1)\nDepends: libstdc++-12-dev, libgcc-12-dev, libobjc-12-dev, libclang1-13 (= 1:13.0.1-11+b2), libclang-common-13-dev (= 1:13.0.1-11+b2)\nBreaks: llvm-13-dev (<< 1:13.0.1-4ubuntu1)\nDescription: Clang library - Development package\nHomepage: https://www.llvm.org/\nDescription-md5: 717dc060c9e309ee7a15c4fb295c5fc7\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-13/libclang-13-dev_13.0.1-11+b2_amd64.deb\nSize: 22281076\nMD5sum: 13ab17724225713b50cc7651ea2bb167\nSHA256: cf4163512027ef24ba44bc356110d96fc7853592196116a7b52c63f74514ed2f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libcifpp-data@5.0.7.1-1",
+  "homepage": "https://github.com/PDB-REDO/libcifpp",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "40d915473ce8ba36d6823791878aa475e3e7a16437538a38c0e3cd2692733406",
+  "raw_entry": "Package: libcifpp-data\nSource: libcifpp\nVersion: 5.0.7.1-1\nInstalled-Size: 10253\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libcifpp1 (<< 1.0.1-4)\nDepends: debconf (>= 0.5) | debconf-2.0\nBreaks: libcifpp1 (<< 1.0.1-4)\nDescription: Data files for libcifpp\nMulti-Arch: foreign\nHomepage: https://github.com/PDB-REDO/libcifpp\nDescription-md5: d91828b69ee1a1929d983efdd78265a6\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libc/libcifpp/libcifpp-data_5.0.7.1-1_all.deb\nSize: 452008\nMD5sum: 1b452d996d7e32ca5f69e313facaf4a0\nSHA256: 40d915473ce8ba36d6823791878aa475e3e7a16437538a38c0e3cd2692733406"
+}

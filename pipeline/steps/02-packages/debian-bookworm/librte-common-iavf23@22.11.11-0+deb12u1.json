@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-common-iavf23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/nics/intel_vf.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f09e1c92fd8ac7f3f7a1d7c91a8d0762fa9f8d54ccb5253dc66d7d173dc3cdc5",
+  "raw_entry": "Package: librte-common-iavf23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 75\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-telemetry23 (>= 21.08)\nDescription: Data Plane Development Kit (librte-common-iavf runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/nics/intel_vf.html\nDescription-md5: 7c29c0f0841e1ccc6e4924c67b1aa710\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-common-iavf23_22.11.11-0+deb12u1_amd64.deb\nSize: 25148\nMD5sum: 7f9729b928fae1efb3f18608535241fd\nSHA256: f09e1c92fd8ac7f3f7a1d7c91a8d0762fa9f8d54ccb5253dc66d7d173dc3cdc5"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "seccomp@2.5.4-1+deb12u1",
+  "homepage": "https://github.com/seccomp/libseccomp",
+  "maintainer": "Kees Cook <kees@debian.org>",
+  "original_maintainer": null,
+  "sha256": "0102183f74158afd260125f145c10d23e6b5fc876ac4cbe79a8226e7d3361586",
+  "raw_entry": "Package: seccomp\nSource: libseccomp\nVersion: 2.5.4-1+deb12u1\nInstalled-Size: 33\nMaintainer: Kees Cook <kees@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libseccomp2 (>= 2.2.1)\nSuggests: libseccomp-dev\nDescription: helper tools for high level interface to Linux seccomp filter\nHomepage: https://github.com/seccomp/libseccomp\nDescription-md5: 288b26d85c99739b7f18d60004ee2e63\nSection: utils\nPriority: optional\nFilename: pool/main/libs/libseccomp/seccomp_2.5.4-1+deb12u1_amd64.deb\nSize: 10620\nMD5sum: ad7d60c13eca04cae9d2f977f5b84785\nSHA256: 0102183f74158afd260125f145c10d23e6b5fc876ac4cbe79a8226e7d3361586"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "cockpit-tests@287.1-0+deb12u3",
+  "homepage": "https://cockpit-project.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5a2dc55ab338cc386629b676a7a1924a29d74c5c6ba2470cd1be96975138b82d",
+  "raw_entry": "Package: cockpit-tests\nSource: cockpit\nVersion: 287.1-0+deb12u3\nInstalled-Size: 587\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: cockpit-test-assets\nProvides: cockpit-test-assets\nDepends: libc6 (>= 2.4), libpam0g (>= 0.99.7.1), cockpit-system (>= 287.1-0+deb12u3), openssh-client\nConflicts: cockpit-test-assets\nDescription: Tests for Cockpit\nMulti-Arch: foreign\nHomepage: https://cockpit-project.org/\nDescription-md5: 0b4ed46aa862cd96d493b081c605101e\nSection: admin\nPriority: optional\nFilename: pool/main/c/cockpit/cockpit-tests_287.1-0+deb12u3_amd64.deb\nSize: 475116\nMD5sum: 729c82510962ac6b0ff9793e3d59fa0a\nSHA256: 5a2dc55ab338cc386629b676a7a1924a29d74c5c6ba2470cd1be96975138b82d"
+}

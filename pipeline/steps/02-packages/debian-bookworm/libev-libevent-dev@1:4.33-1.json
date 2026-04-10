@@ -1,0 +1,8 @@
+{
+  "package_id": "libev-libevent-dev@1:4.33-1",
+  "homepage": "http://software.schmorp.de/pkg/libev.html",
+  "maintainer": "Boyuan Yang <byang@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d65d21234c280e0106f63b7fcc45cd97860f096018ce5b75fab3f524884db231",
+  "raw_entry": "Package: libev-libevent-dev\nSource: libev\nVersion: 1:4.33-1\nInstalled-Size: 33\nMaintainer: Boyuan Yang <byang@debian.org>\nArchitecture: all\nDepends: libev-dev, libev4 (<< 1:4.33+1~), libev4 (>= 1:4.33)\nConflicts: libevent-dev\nDescription: libevent event loop compatibility wrapper for libev\nHomepage: http://software.schmorp.de/pkg/libev.html\nDescription-md5: bc41b1d90d9eaded8c6e06ccc20cc460\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libe/libev/libev-libevent-dev_4.33-1_all.deb\nSize: 19280\nMD5sum: dad9df35f58e0e7921a19698caca8701\nSHA256: d65d21234c280e0106f63b7fcc45cd97860f096018ce5b75fab3f524884db231"
+}

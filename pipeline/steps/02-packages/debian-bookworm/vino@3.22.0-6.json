@@ -1,0 +1,8 @@
+{
+  "package_id": "vino@3.22.0-6",
+  "homepage": "https://wiki.gnome.org/Projects/Vino",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ea3bd32d47c6a96c1b6de92bfe3182dca9f911733b63fb7c8186dae7b6f608b8",
+  "raw_entry": "Package: vino\nVersion: 3.22.0-6\nInstalled-Size: 2247\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libavahi-glib1 (>= 0.6.16), libc6 (>= 2.15), libcairo2 (>= 1.10.0), libgcrypt20 (>= 1.8.0), libglib2.0-0 (>= 2.37.3), libgnutls30 (>= 3.6.12), libgtk-3-0 (>= 3.0.0), libice6 (>= 1:1.0.0), libjpeg62-turbo (>= 1.3.1), libnotify4 (>= 0.7.0), libsecret-1-0 (>= 0.7), libsm6, libx11-6, libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxtst6, zlib1g (>= 1:1.1.4), dconf-gsettings-backend | gsettings-backend\nRecommends: gvfs\nSuggests: gnome-control-center\nBreaks: gnome-control-center (<< 1:3.13.2)\nDescription: VNC server for GNOME\nHomepage: https://wiki.gnome.org/Projects/Vino\nDescription-md5: a21f62d453ff4ea676a2699029dd5caa\nTag: interface::graphical, interface::x11, network::server, protocol::ssl,\n role::program, suite::gnome, uitoolkit::gtk, use::viewing,\n x11::application\nSection: gnome\nPriority: optional\nFilename: pool/main/v/vino/vino_3.22.0-6_amd64.deb\nSize: 412452\nMD5sum: d66ee21a5bdf48d60a7c5bfa229f9c46\nSHA256: ea3bd32d47c6a96c1b6de92bfe3182dca9f911733b63fb7c8186dae7b6f608b8"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "usbguard@1.1.2+ds-3+b1",
+  "homepage": "https://usbguard.github.io/",
+  "maintainer": "Birger Schacht <birger@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3eadd822b4ecdcba8f4d4a224be23ad647b47fd7d1b971c1839bc8f5ad54b6fe",
+  "raw_entry": "Package: usbguard\nSource: usbguard (1.1.2+ds-3)\nVersion: 1.1.2+ds-3+b1\nInstalled-Size: 561\nMaintainer: Birger Schacht <birger@debian.org>\nArchitecture: amd64\nDepends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.26.0), libpolkit-gobject-1-0 (>= 0.99), libseccomp2 (>= 0.0.0~20120605), libstdc++6 (>= 11), libusbguard1 (>= 1.1.2+ds), dbus\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: USB device authorization policy framework\nHomepage: https://usbguard.github.io/\nDescription-md5: a6cec4108f73a10ab878fe530fbe674b\nTag: hardware::usb, security::privacy\nSection: utils\nPriority: optional\nFilename: pool/main/u/usbguard/usbguard_1.1.2+ds-3+b1_amd64.deb\nSize: 169284\nMD5sum: 9e03b60cd816430afe4dd1deb6199d72\nSHA256: 3eadd822b4ecdcba8f4d4a224be23ad647b47fd7d1b971c1839bc8f5ad54b6fe"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "sssd-ldap@2.8.2-4+deb12u1",
+  "homepage": "https://github.com/SSSD/sssd",
+  "maintainer": "Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "0142c56f02967c74dc67eafd5951d4de30156ab72e021e6a73db655cb9a24876",
+  "raw_entry": "Package: sssd-ldap\nSource: sssd\nVersion: 2.8.2-4+deb12u1\nInstalled-Size: 72\nMaintainer: Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: libsss-idmap0 (= 2.8.2-4+deb12u1), sssd-common (= 2.8.2-4+deb12u1), sssd-krb5-common (= 2.8.2-4+deb12u1), libc6 (>= 2.4), libtalloc2 (>= 2.0.4~git20101213), libtevent0 (>= 0.9.9)\nRecommends: ldap-utils\nSuggests: libsasl2-modules-ldap\nDescription: System Security Services Daemon -- LDAP back end\nHomepage: https://github.com/SSSD/sssd\nDescription-md5: 0d4cb3d2fe39a40d7b6d878a4103345c\nSection: utils\nPriority: optional\nFilename: pool/main/s/sssd/sssd-ldap_2.8.2-4+deb12u1_amd64.deb\nSize: 36220\nMD5sum: 258fbd11a9ebd13df750a6738710ea6a\nSHA256: 0142c56f02967c74dc67eafd5951d4de30156ab72e021e6a73db655cb9a24876"
+}

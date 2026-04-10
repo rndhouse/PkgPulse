@@ -1,0 +1,8 @@
+{
+  "package_id": "pass-otp@1.2.0-7",
+  "homepage": "https://github.com/tadfisher/pass-otp",
+  "maintainer": "Philip Rinn <rinni@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9e316aa340f8a3592d6dab75cc11c93a30292efbe24d8cfd9436fc555887af0d",
+  "raw_entry": "Package: pass-otp\nVersion: 1.2.0-7\nInstalled-Size: 41\nMaintainer: Philip Rinn <rinni@debian.org>\nArchitecture: all\nReplaces: pass-extension-otp (<< 1.2.0-5~)\nDepends: pass (>= 1.7.0)\nRecommends: oathtool, qrencode\nSuggests: zbar-tools\nBreaks: pass-extension-otp (<< 1.2.0-5~)\nDescription: pass extension for managing one-time-password tokens\nHomepage: https://github.com/tadfisher/pass-otp\nDescription-md5: 1d1455c05fe43c47185023387ac0623c\nTag: implemented-in::shell, role::plugin, role::program\nSection: admin\nPriority: optional\nFilename: pool/main/p/pass-otp/pass-otp_1.2.0-7_all.deb\nSize: 12088\nMD5sum: 51acb7a9eca19ddb1f915e3c784818e2\nSHA256: 9e316aa340f8a3592d6dab75cc11c93a30292efbe24d8cfd9436fc555887af0d"
+}

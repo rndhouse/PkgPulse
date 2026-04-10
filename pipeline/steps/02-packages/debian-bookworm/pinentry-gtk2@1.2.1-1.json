@@ -1,0 +1,8 @@
+{
+  "package_id": "pinentry-gtk2@1.2.1-1",
+  "homepage": "https://www.gnupg.org/related_software/pinentry/",
+  "maintainer": "Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ee9bfd15d5d787a441c62c75f685b17f40040fa386315235de4d6889c46c0f72",
+  "raw_entry": "Package: pinentry-gtk2\nSource: pinentry\nVersion: 1.2.1-1\nInstalled-Size: 157\nMaintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: pinentry, pinentry-x11\nDepends: libassuan0 (>= 2.1.0), libc6 (>= 2.34), libglib2.0-0 (>= 2.15.5), libgpg-error0 (>= 1.16), libgtk2.0-0 (>= 2.18.0), libncursesw6 (>= 6), libsecret-1-0 (>= 0.7), libtinfo6 (>= 6)\nSuggests: pinentry-doc\nEnhances: gnupg-agent\nDescription: GTK+-2-based PIN or pass-phrase entry dialog for GnuPG\nHomepage: https://www.gnupg.org/related_software/pinentry/\nDescription-md5: f80a139d64b6c1b0688af51229dc3ca2\nTag: interface::graphical, interface::x11, role::program, scope::utility,\n security::authentication, uitoolkit::gtk, uitoolkit::ncurses,\n x11::application\nSection: utils\nPriority: optional\nFilename: pool/main/p/pinentry/pinentry-gtk2_1.2.1-1_amd64.deb\nSize: 82960\nMD5sum: 4a1810024234346eeba7cdb8ebc51cb2\nSHA256: ee9bfd15d5d787a441c62c75f685b17f40040fa386315235de4d6889c46c0f72"
+}

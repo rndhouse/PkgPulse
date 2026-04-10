@@ -1,0 +1,8 @@
+{
+  "package_id": "gxmessage@3.4.3-1+b2",
+  "homepage": "http://homepages.ihug.co.nz/~trmusson/programs.html#gxmessage",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8a0be936fe49e2597ba8b36484d5a19883f3e5f91985584524a42d11564696df",
+  "raw_entry": "Package: gxmessage\nSource: gxmessage (3.4.3-1)\nVersion: 3.4.3-1+b2\nInstalled-Size: 141\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: gmessage\nProvides: gmessage\nDepends: dpkg (>= 1.15.4) | install-info, libc6 (>= 2.4), libglib2.0-0 (>= 2.12.0), libgtk-3-0 (>= 3.0.0), libpango-1.0-0 (>= 1.14.0)\nConflicts: gmessage\nDescription: xmessage clone based on GTK+\nHomepage: http://homepages.ihug.co.nz/~trmusson/programs.html#gxmessage\nDescription-md5: 449ab2763292b48c2502876a53c3a2c3\nTag: devel::lang:posix-shell, implemented-in::c, interface::graphical,\n interface::x11, role::program, scope::utility, suite::gnu,\n uitoolkit::gtk, x11::application\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gxmessage/gxmessage_3.4.3-1+b2_amd64.deb\nSize: 48504\nMD5sum: fea92d411cb3c30c3a2bdadc0069da36\nSHA256: 8a0be936fe49e2597ba8b36484d5a19883f3e5f91985584524a42d11564696df"
+}

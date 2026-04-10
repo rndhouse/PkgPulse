@@ -1,0 +1,8 @@
+{
+  "package_id": "libmumps-ptscotch-5.5@5.5.1-1",
+  "homepage": "http://mumps-solver.org/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e45d9fb404dee093cf43742243193606cd99eaae2127f8babd29d96af0ad874e",
+  "raw_entry": "Package: libmumps-ptscotch-5.5\nSource: mumps\nVersion: 5.5.1-1\nInstalled-Size: 9831\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgfortran5 (>= 10), liblapack3 | liblapack.so.3, libopenmpi3 (>= 4.1.4), libptscotch-7.0 (>= 7.0.1), libscalapack-openmpi2.2 (>= 2.2.1)\nDescription: Direct linear systems solver - PTScotch-version shared libraries\nMulti-Arch: same\nHomepage: http://mumps-solver.org/\nDescription-md5: dda2423c0624e114135fde415d2ed7b5\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/mumps/libmumps-ptscotch-5.5_5.5.1-1_amd64.deb\nSize: 1849996\nMD5sum: 7a0c907c19fb44330a45cb9bbb5192a6\nSHA256: e45d9fb404dee093cf43742243193606cd99eaae2127f8babd29d96af0ad874e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-sh4-linux-gnu@4:12.2.0-5",
+  "homepage": null,
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b9e59dc0e8da9a379aa66473fba1976b303a99658b03432ed4a3e1357d0ce7bc",
+  "raw_entry": "Package: gcc-sh4-linux-gnu\nSource: gcc-defaults-ports (1.204)\nVersion: 4:12.2.0-5\nInstalled-Size: 25\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: cpp-sh4-linux-gnu (= 4:12.2.0-5), gcc-12-sh4-linux-gnu (>= 12.2.0-1~)\nRecommends: libc6-dev-sh4-cross | libc-dev-sh4-cross\nSuggests: make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb-sh4-linux-gnu, gcc-doc\nDescription: GNU C compiler for the sh4 architecture\nMulti-Arch: foreign\nDescription-md5: 890c6dc590c651e561e51c27cd990372\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-defaults-ports/gcc-sh4-linux-gnu_12.2.0-5_amd64.deb\nSize: 1468\nMD5sum: 8b84081a5ccbec84b024a536078c4bc2\nSHA256: b9e59dc0e8da9a379aa66473fba1976b303a99658b03432ed4a3e1357d0ce7bc"
+}

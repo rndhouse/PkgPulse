@@ -1,0 +1,8 @@
+{
+  "package_id": "libclang1-15@1:15.0.6-4+b1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "252db4f3896bce455d9d5e12222bb93902180d73fc26c350c4121b561c5c0723",
+  "raw_entry": "Package: libclang1-15\nSource: llvm-toolchain-15 (1:15.0.6-4)\nVersion: 1:15.0.6-4+b1\nInstalled-Size: 31210\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libllvm15, libstdc++6 (>= 11)\nDescription: C interface to the Clang library\nHomepage: https://www.llvm.org/\nDescription-md5: 6fbabc5fd121a4ff6b254de59627b6de\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-15/libclang1-15_15.0.6-4+b1_amd64.deb\nSize: 6346072\nMD5sum: b3d72216cc43d90f614574ebd49011d0\nSHA256: 252db4f3896bce455d9d5e12222bb93902180d73fc26c350c4121b561c5c0723"
+}

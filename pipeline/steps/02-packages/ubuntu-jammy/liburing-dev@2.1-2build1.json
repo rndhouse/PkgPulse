@@ -1,0 +1,8 @@
+{
+  "package_id": "liburing-dev@2.1-2build1",
+  "homepage": "https://github.com/axboe/liburing",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Guillem Jover <guillem@debian.org>",
+  "sha256": "96664e55ce35184c70747567b5cc635b27bd647983fc7ac4669d4bab5aca856c",
+  "raw_entry": "Package: liburing-dev\nArchitecture: amd64\nVersion: 2.1-2build1\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: liburing\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Guillem Jover <guillem@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 133\nDepends: liburing2 (= 2.1-2build1), libc6-dev | libc-dev, linux-libc-dev (>= 5.1)\nFilename: pool/main/libu/liburing/liburing-dev_2.1-2build1_amd64.deb\nSize: 51832\nMD5sum: 4d77117e23719ab9c64d3fd97eae7b4b\nSHA1: 44140851d00ffdc1b5aab6350565454ccd62cfa7\nSHA256: 96664e55ce35184c70747567b5cc635b27bd647983fc7ac4669d4bab5aca856c\nSHA512: cdc0f8a8b66d1d894d3130f81170a1c1c715a55226692af1aa80ed3f3d532f5b50e9ff04c33c5254a3d5cb0f44e9f9628377bc6f6711c531fab093a86a660605\nHomepage: https://github.com/axboe/liburing\nDescription: Linux kernel io_uring access library - development files\nDescription-md5: 920173f8b04b2b4fddbbff6162ef6c52"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "nmh@1.8~RC2-2",
+  "homepage": null,
+  "maintainer": "Alexander Zangerl <az@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d03665cb0f13fd0af346648cafc3bb55f1076f1350015474aaff06aa3086e0d1",
+  "raw_entry": "Package: nmh\nVersion: 1.8~RC2-2\nInstalled-Size: 7609\nMaintainer: Alexander Zangerl <az@debian.org>\nArchitecture: amd64\nReplaces: mh\nProvides: mail-reader, mh\nDepends: libc6 (>= 2.36), libcurl4 (>= 7.16.2), libdb5.3, liblockfile1 (>= 1.0), libreadline8 (>= 6.0), libsasl2-2 (>= 2.1.28+dfsg), libssl3 (>= 3.0.0), libtinfo6 (>= 6), netbase (>= 3.16-1), mailcap, sensible-utils, libsasl2-modules\nRecommends: default-mta | mail-transport-agent\nSuggests: exmh, mh-e, mh-book, par, libmime-tools-perl, libmailtools-perl\nConflicts: mh\nDescription: set of electronic mail handling programs\nDescription-md5: 0fe4ac62551f8d845ccba50fec7f0625\nTag: implemented-in::c, interface::commandline, interface::text-mode,\n mail::pop, mail::smtp, mail::user-agent, network::client,\n protocol::pop3, protocol::smtp, role::program, scope::application,\n uitoolkit::ncurses, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/n/nmh/nmh_1.8~RC2-2_amd64.deb\nSize: 1489216\nMD5sum: 107ee4b6273b7d6fa6edfd39ab23905a\nSHA256: d03665cb0f13fd0af346648cafc3bb55f1076f1350015474aaff06aa3086e0d1"
+}

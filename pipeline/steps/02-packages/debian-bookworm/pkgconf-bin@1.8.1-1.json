@@ -1,0 +1,8 @@
+{
+  "package_id": "pkgconf-bin@1.8.1-1",
+  "homepage": "http://pkgconf.org/",
+  "maintainer": "Andrej Shadura <andrewsh@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8fb5a8f83e46ad04b4cf02651ceec56c0611a335cf0d30780d859a95d0400174",
+  "raw_entry": "Package: pkgconf-bin\nSource: pkgconf\nVersion: 1.8.1-1\nInstalled-Size: 81\nMaintainer: Andrej Shadura <andrewsh@debian.org>\nArchitecture: amd64\nReplaces: pkg-config (<< 1.8), pkgconf (<< 1.8.0-2~)\nDepends: libc6 (>= 2.34), libpkgconf3 (>= 1.8.0)\nBreaks: pkgconf (<< 1.8.0-2~)\nDescription: manage compile and link flags for libraries (binaries)\nMulti-Arch: foreign\nHomepage: http://pkgconf.org/\nDescription-md5: b74f6385546be5efe9d9826fa19e8d04\nSection: devel\nPriority: optional\nFilename: pool/main/p/pkgconf/pkgconf-bin_1.8.1-1_amd64.deb\nSize: 29472\nMD5sum: d4fa0f15d2852c7b02ed7f6b38f8144d\nSHA256: 8fb5a8f83e46ad04b4cf02651ceec56c0611a335cf0d30780d859a95d0400174"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "krb5-kdc-ldap@1.20.1-2+deb12u4",
+  "homepage": "https://web.mit.edu/kerberos/",
+  "maintainer": "Sam Hartman <hartmans@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e152d32be6c3dc2bcaec042ec91e8ac6b6a77ed2d80facb105932a7863e1a0a5",
+  "raw_entry": "Package: krb5-kdc-ldap\nSource: krb5\nVersion: 1.20.1-2+deb12u4\nInstalled-Size: 293\nMaintainer: Sam Hartman <hartmans@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libgssrpc4 (>= 1.6.dfsg.2), libk5crypto3 (>= 1.20), libkadm5srv-mit12 (>= 1.18.2), libkdb5-10 (>= 1.20.1), libkrb5-3 (>= 1.14+dfsg), libkrb5support0 (>= 1.17), libldap-2.5-0 (>= 2.5.4), krb5-kdc (= 1.20.1-2+deb12u4)\nDescription: MIT Kerberos key server (KDC) LDAP plugin\nHomepage: https://web.mit.edu/kerberos/\nDescription-md5: cf27e9acb56671eabef7c903664b1b10\nSection: net\nPriority: optional\nFilename: pool/main/k/krb5/krb5-kdc-ldap_1.20.1-2+deb12u4_amd64.deb\nSize: 88016\nMD5sum: c07045a1ae9df16e023b615d5a129bce\nSHA256: e152d32be6c3dc2bcaec042ec91e8ac6b6a77ed2d80facb105932a7863e1a0a5"
+}

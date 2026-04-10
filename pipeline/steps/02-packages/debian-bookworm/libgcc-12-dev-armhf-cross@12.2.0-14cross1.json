@@ -1,0 +1,8 @@
+{
+  "package_id": "libgcc-12-dev-armhf-cross@12.2.0-14cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "55d2d48dc29a7a08c8a9287b0b0214db886dda5ae33a88138cfc782612f3b1a1",
+  "raw_entry": "Package: libgcc-12-dev-armhf-cross\nSource: gcc-12-cross (15)\nVersion: 12.2.0-14cross1\nInstalled-Size: 7100\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nReplaces: libtsan2-armhf-cross (<< 12-20211113-2~)\nDepends: gcc-12-cross-base (>= 12.2.0-14), libgcc-s1-armhf-cross (>= 12.2.0-14cross1), libgomp1-armhf-cross (>= 12.2.0-14cross1), libatomic1-armhf-cross (>= 12.2.0-14cross1), libasan8-armhf-cross (>= 12.2.0-14cross1), libubsan1-armhf-cross (>= 12.2.0-14cross1)\nRecommends: libc6-dev-armhf-cross (>= 2.23-1~)\nBreaks: libtsan2-armhf-cross (<< 12-20211113-2~)\nDescription: GCC support library (development files)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: 4ab7cb439b47e1d0796fbaf8447229ac\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross/libgcc-12-dev-armhf-cross_12.2.0-14cross1_all.deb\nSize: 741568\nMD5sum: 2529f756a2b00b59dd36a459f3fd6f5e\nSHA256: 55d2d48dc29a7a08c8a9287b0b0214db886dda5ae33a88138cfc782612f3b1a1"
+}

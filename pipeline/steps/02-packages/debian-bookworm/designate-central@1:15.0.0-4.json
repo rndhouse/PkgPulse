@@ -1,0 +1,8 @@
+{
+  "package_id": "designate-central@1:15.0.0-4",
+  "homepage": "https://github.com/openstack/designate",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "eb43f0bda414ea3db67072d2d2f03d4732119deb7e585540355b96b542b70934",
+  "raw_entry": "Package: designate-central\nSource: designate\nVersion: 1:15.0.0-4\nInstalled-Size: 31\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: designate-common (= 1:15.0.0-4), python3-designate (= 1:15.0.0-4), lsb-base (>= 3.0.6)\nDescription: OpenStack DNS as a Service - central daemon\nHomepage: https://github.com/openstack/designate\nDescription-md5: 555318af061865ddf2a1b49a8f9d3c28\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/d/designate/designate-central_15.0.0-4_all.deb\nSize: 8016\nMD5sum: 64794c9f3e832283e7d8d5634103d48b\nSHA256: eb43f0bda414ea3db67072d2d2f03d4732119deb7e585540355b96b542b70934"
+}

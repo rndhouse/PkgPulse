@@ -1,0 +1,8 @@
+{
+  "package_id": "libigdfcl1@1.0.12504.6-1+deb12u1",
+  "homepage": "https://github.com/intel/intel-graphics-compiler",
+  "maintainer": "Debian OpenCL team <pkg-opencl-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f36ec860a03e84764f77a6b8f1b445188fe75de635a07162c966bcfdcac6eb8b",
+  "raw_entry": "Package: libigdfcl1\nSource: intel-graphics-compiler\nVersion: 1.0.12504.6-1+deb12u1\nInstalled-Size: 678\nMaintainer: Debian OpenCL team <pkg-opencl-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libigdfcl1+llvm14\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libllvm14, libopencl-clang14, libstdc++6 (>= 11)\nBreaks: intel-opencl-icd (<< 21.32.20609-2~)\nDescription: Intel graphics compiler for OpenCL -- OpenCL library\nMulti-Arch: same\nHomepage: https://github.com/intel/intel-graphics-compiler\nDescription-md5: 00e7add36fe7905b8d782adaac4d7edc\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/i/intel-graphics-compiler/libigdfcl1_1.0.12504.6-1+deb12u1_amd64.deb\nSize: 86244\nMD5sum: e3d0dc5f929f4203ddc06b9232796adb\nSHA256: f36ec860a03e84764f77a6b8f1b445188fe75de635a07162c966bcfdcac6eb8b"
+}

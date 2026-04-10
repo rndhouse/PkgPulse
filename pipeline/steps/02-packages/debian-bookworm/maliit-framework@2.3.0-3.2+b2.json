@@ -1,0 +1,8 @@
+{
+  "package_id": "maliit-framework@2.3.0-3.2+b2",
+  "homepage": "https://github.com/maliit/framework",
+  "maintainer": "Debian UBports Team <team+ubports@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8061701d59807b5caa2e2d4cef2cc801ca29a8518f8f2f7fd69bf3f172d1fd4f",
+  "raw_entry": "Package: maliit-framework\nSource: maliit-framework (2.3.0-3.2)\nVersion: 2.3.0-3.2+b2\nInstalled-Size: 484\nMaintainer: Debian UBports Team <team+ubports@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libmaliit-plugins2 (>= 2.3.0), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.2), libqt5gui5 (>= 5.6.0~beta) | libqt5gui5-gles (>= 5.6.0~beta), libqt5quick5 (>= 5.0.2) | libqt5quick5-gles (>= 5.0.2), libqt5waylandclient5 (>= 5.10.1), libstdc++6 (>= 5), libwayland-client0 (>= 1.20.0), qtbase-abi-5-15-8, qtwayland-client-abi-5-15-8, qml-module-qtquick-localstorage\nRecommends: maliit-inputmethod-plugin\nBreaks: gir1.2-maliit-1.0 (<< 2.3.0-3.2), libmaliit-glib0 (<< 2.3.0-3.2), libmaliit0 (<< 2.3.0-3.2), maliit-dbus-activation (<< 2.3.0-3.2), maliit-inputcontext-qt4 (<< 2.3.0-3.2)\nDescription: Maliit Input Method Framework\nHomepage: https://github.com/maliit/framework\nDescription-md5: 9dded4821f0efcc99e26f74ca71599f2\nTag: role::shared-lib\nSection: misc\nPriority: optional\nFilename: pool/main/m/maliit-framework/maliit-framework_2.3.0-3.2+b2_amd64.deb\nSize: 113336\nMD5sum: 9d5332b79d9c0c770518023cd5611b7b\nSHA256: 8061701d59807b5caa2e2d4cef2cc801ca29a8518f8f2f7fd69bf3f172d1fd4f"
+}

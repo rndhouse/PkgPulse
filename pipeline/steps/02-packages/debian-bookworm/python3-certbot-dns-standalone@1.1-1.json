@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-certbot-dns-standalone@1.1-1",
+  "homepage": "https://github.com/siilike/certbot-dns-standalone",
+  "maintainer": "Debian Let's Encrypt <team+letsencrypt@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9a15a66487580a20d23f55a6a61044aabb87e1bc92230801f473ab0dabe2be47",
+  "raw_entry": "Package: python3-certbot-dns-standalone\nSource: python-certbot-dns-standalone\nVersion: 1.1-1\nInstalled-Size: 36\nMaintainer: Debian Let's Encrypt <team+letsencrypt@tracker.debian.org>\nArchitecture: all\nDepends: certbot, python3-acme-abi-2, python3-certbot-abi-2, python3-acme, python3-certbot, python3-dnslib, python3-mock, python3-pkg-resources, python3:any\nEnhances: certbot\nDescription: Standalone DNS Authenticator plugin for Certbot\nHomepage: https://github.com/siilike/certbot-dns-standalone\nDescription-md5: 01e88c13f1ed4d5c443063085f70aee8\nSection: python\nPriority: optional\nFilename: pool/main/p/python-certbot-dns-standalone/python3-certbot-dns-standalone_1.1-1_all.deb\nSize: 7052\nMD5sum: 90f46c330eb38f104f9d8da29a00a7ed\nSHA256: 9a15a66487580a20d23f55a6a61044aabb87e1bc92230801f473ab0dabe2be47"
+}

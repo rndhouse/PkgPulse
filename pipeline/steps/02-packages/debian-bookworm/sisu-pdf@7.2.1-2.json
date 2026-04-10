@@ -1,0 +1,8 @@
+{
+  "package_id": "sisu-pdf@7.2.1-2",
+  "homepage": "http://www.sisudoc.org/",
+  "maintainer": "SiSU Project <sisu@lists.sisudoc.org>",
+  "original_maintainer": null,
+  "sha256": "32a7fe7f81ca42ee67341aaebbbc2a8717e917441cdd648d3b12d9ab439047a6",
+  "raw_entry": "Package: sisu-pdf\nSource: sisu\nVersion: 7.2.1-2\nInstalled-Size: 178\nMaintainer: SiSU Project <sisu@lists.sisudoc.org>\nArchitecture: all\nDepends: ruby | ruby-interpreter, sisu (= 7.2.1-2), tex-common, texlive-base, texlive-binaries, texlive-latex-base, texlive-latex-extra, texlive-latex-recommended, texlive-pictures, texlive-plain-generic, texlive-xetex\nSuggests: cjk-latex, evince | pdf-viewer, texlive-lang-chinese, texlive-lang-cjk, texlive-lang-japanese, texlive-lang-korean\nDescription: dependencies to convert SiSU LaTeX output to pdf\nHomepage: http://www.sisudoc.org/\nDescription-md5: de2a302edb4698d24c3207104699bec3\nTag: implemented-in::ruby, role::dummy, role::metapackage, role::program,\n works-with-format::pdf, works-with-format::tex, works-with::text\nSection: text\nPriority: optional\nFilename: pool/main/s/sisu/sisu-pdf_7.2.1-2_all.deb\nSize: 166992\nMD5sum: 239d2b5bc0086716b31c3ea1336bc9e1\nSHA256: 32a7fe7f81ca42ee67341aaebbbc2a8717e917441cdd648d3b12d9ab439047a6"
+}

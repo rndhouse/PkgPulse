@@ -1,0 +1,8 @@
+{
+  "package_id": "dovecot-lmtpd@1:2.3.19.1+dfsg1-2.1+deb12u1",
+  "homepage": "https://dovecot.org/",
+  "maintainer": "Dovecot Maintainers <dovecot@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bea3bd2ddff9ef212cd14e011c73df446a35e07ce79568718dac63b6123b0142",
+  "raw_entry": "Package: dovecot-lmtpd\nSource: dovecot\nVersion: 1:2.3.19.1+dfsg1-2.1+deb12u1\nInstalled-Size: 1412\nMaintainer: Dovecot Maintainers <dovecot@packages.debian.org>\nArchitecture: amd64\nReplaces: dovecot-common (<< 1:2.0.14-2~)\nDepends: dovecot-core (= 1:2.3.19.1+dfsg1-2.1+deb12u1), ucf, libc6 (>= 2.34)\nBreaks: dovecot-common (<< 1:2.0.14-2~)\nDescription: secure POP3/IMAP server - LMTP server\nHomepage: https://dovecot.org/\nDescription-md5: 1f512867746b7f058518f80e369c13d8\nSection: mail\nPriority: optional\nFilename: pool/main/d/dovecot/dovecot-lmtpd_2.3.19.1+dfsg1-2.1+deb12u1_amd64.deb\nSize: 1378240\nMD5sum: a00218a512934e3adaf2f679ce4ce5d7\nSHA256: bea3bd2ddff9ef212cd14e011c73df446a35e07ce79568718dac63b6123b0142"
+}

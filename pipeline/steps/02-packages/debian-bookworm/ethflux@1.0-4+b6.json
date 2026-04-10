@@ -1,0 +1,8 @@
+{
+  "package_id": "ethflux@1.0-4+b6",
+  "homepage": "https://github.com/DCSO/ethflux",
+  "maintainer": "Debian Go Packaging Team <pkg-go-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fbeeb3a6b8d0736ea8642bc531ebd6b2904938fa34b7209b684928ae37361a27",
+  "raw_entry": "Package: ethflux\nSource: ethflux (1.0-4)\nVersion: 1.0-4+b6\nInstalled-Size: 2106\nMaintainer: Debian Go Packaging Team <pkg-go-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34)\nDescription: InfluxDB data gatherer for ethtool-style network interface information\nHomepage: https://github.com/DCSO/ethflux\nBuilt-Using: golang-1.19 (= 1.19.8-2), golang-github-dcso-fluxline (= 0.0~git20200907.78686e5-3), golang-github-safchain-ethtool (= 0.3.0-1), golang-github-showmax-go-fqdn (= 1.0.0-4), golang-golang-x-sys (= 0.3.0-1), golang-logrus (= 1.9.0-1)\nDescription-md5: bf060f6034f115aa0e6e54849aceb80f\nSection: net\nPriority: optional\nFilename: pool/main/e/ethflux/ethflux_1.0-4+b6_amd64.deb\nSize: 769232\nMD5sum: 569501137f505f3d8205693e33a29fe3\nSHA256: fbeeb3a6b8d0736ea8642bc531ebd6b2904938fa34b7209b684928ae37361a27"
+}

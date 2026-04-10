@@ -1,0 +1,8 @@
+{
+  "package_id": "emms@5.1-1+b1",
+  "homepage": "https://www.gnu.org/software/emms/",
+  "maintainer": "Arnaud Fontaine <arnau@debian.org>",
+  "original_maintainer": null,
+  "sha256": "44705dca9a7e2568e7e5d1426262bd6e27e2c34ddaa57b62369edbfce3591593",
+  "raw_entry": "Package: emms\nSource: emms (5.1-1)\nVersion: 5.1-1+b1\nInstalled-Size: 1115\nMaintainer: Arnaud Fontaine <arnau@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libgcc1 (>= 1:3.0), libstdc++6 (>= 5.2), libtag1v5 (>= 1.9.1-2.2~), emacsen-common (>= 2.0.8)\nRecommends: emacs (>= 1:25.2+1-7~) | emacs25 | emacs-snapshot, vorbis-tools | mpg321 | mplayer | vlc | mpd (>= 0.12.0) | xine-ui\nSuggests: mp3info\nEnhances: emacs, emacs-snapshot, emacs25\nDescription: Emacs MultiMedia System\nHomepage: https://www.gnu.org/software/emms/\nDescription-md5: 99d13267d248f801ff2cee2566395f79\nTag: implemented-in::lisp, interface::commandline, made-of::info,\n role::documentation, role::plugin, role::program, sound::player,\n suite::emacs, suite::gnu, use::playing, works-with-format::mp3,\n works-with-format::oggvorbis, works-with::audio, works-with::video\nSection: sound\nPriority: optional\nFilename: pool/main/e/emms/emms_5.1-1+b1_amd64.deb\nSize: 329680\nMD5sum: 778a2849d84e3e1d0e97c3220ee1e16e\nSHA256: 44705dca9a7e2568e7e5d1426262bd6e27e2c34ddaa57b62369edbfce3591593"
+}

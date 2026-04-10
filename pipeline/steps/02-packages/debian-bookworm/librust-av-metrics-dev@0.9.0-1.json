@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-av-metrics-dev@0.9.0-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "f9c43e9ec7d9caa40c2e13dad17a0734d8acc27b77c1128843d96abd8f1bc306",
+  "raw_entry": "Package: librust-av-metrics-dev\nSource: rust-av-metrics\nVersion: 0.9.0-1\nInstalled-Size: 131\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-av-metrics+default-dev (= 0.9.0-1), librust-av-metrics+serde-dev (= 0.9.0-1), librust-av-metrics-0+default-dev (= 0.9.0-1), librust-av-metrics-0+serde-dev (= 0.9.0-1), librust-av-metrics-0-dev (= 0.9.0-1), librust-av-metrics-0.9+default-dev (= 0.9.0-1), librust-av-metrics-0.9+serde-dev (= 0.9.0-1), librust-av-metrics-0.9-dev (= 0.9.0-1), librust-av-metrics-0.9.0+default-dev (= 0.9.0-1), librust-av-metrics-0.9.0+serde-dev (= 0.9.0-1), librust-av-metrics-0.9.0-dev (= 0.9.0-1)\nDepends: librust-crossbeam-0.8+default-dev, librust-itertools-0.10+default-dev, librust-lab-0.11+default-dev, librust-num-traits-0.2+default-dev, librust-rayon-1+default-dev (>= 1.5-~~), librust-serde-1+default-dev, librust-serde-1+derive-dev, librust-thiserror-1+default-dev, librust-v-frame-0.3+default-dev\nDescription: Collection of algorithms for measuring audio/video metrics - Rust source code\nMulti-Arch: same\nDescription-md5: d319652bb52709168adbb989865a4dcf\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-av-metrics/librust-av-metrics-dev_0.9.0-1_amd64.deb\nSize: 22524\nMD5sum: 01022020ffb4e65bd1e2bff3b5021ef0\nSHA256: f9c43e9ec7d9caa40c2e13dad17a0734d8acc27b77c1128843d96abd8f1bc306"
+}

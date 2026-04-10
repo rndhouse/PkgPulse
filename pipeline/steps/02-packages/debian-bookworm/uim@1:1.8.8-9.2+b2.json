@@ -1,0 +1,8 @@
+{
+  "package_id": "uim@1:1.8.8-9.2+b2",
+  "homepage": "https://github.com/uim/uim/wiki",
+  "maintainer": "NOKUBI Takatsugu <knok@daionet.gr.jp>",
+  "original_maintainer": null,
+  "sha256": "08e5ac1cd6e4f7e82f4a549115a74963f8d38c2249d8d965959c8539156ffceb",
+  "raw_entry": "Package: uim\nSource: uim (1:1.8.8-9.2)\nVersion: 1:1.8.8-9.2+b2\nInstalled-Size: 187\nMaintainer: NOKUBI Takatsugu <knok@daionet.gr.jp>\nArchitecture: amd64\nReplaces: libuim-data (<< 1:1.8.6+gh20161003.0.d63dadd-5~), uim-anthy (<< 1:1.8.6+gh20161003.0.d63dadd-5~), uim-common (<< 1:1.8.6+gh20161003.0.d63dadd-5~), uim-skk (<< 1:1.8.6+gh20161003.0.d63dadd-5~), uim-utils (<< 1:1.8.6+gh20161003.0.d63dadd-5~)\nDepends: libc6 (>= 2.34), libuim-scm0 (>= 1:1.5.7), libuim8 (>= 1:1.7.0), uim-plugins (>= 1:1.8.8-9.2)\nPre-Depends: dpkg (>= 1.15.7.2), uim-data (>= 1:1.8.8-9.2)\nRecommends: wordlist, im-config, uim-gtk2.0 (>= 1:1.8.8-9.2), uim-qt5 (>= 1:1.8.8-9.2), uim-gtk3 (>= 1:1.8.8-9.2), uim-xim (>= 1:1.8.8-9.2), uim-fep (>= 1:1.8.8-9.2)\nSuggests: uim-mozc | uim-anthy | uim-skk\nBreaks: libuim-data (<< 1:1.8.6+gh20161003.0.d63dadd-5~), uim-anthy (<< 1:1.8.6+gh20161003.0.d63dadd-5~), uim-common (<< 1:1.8.6+gh20161003.0.d63dadd-5~), uim-skk (<< 1:1.8.6+gh20161003.0.d63dadd-5~), uim-utils (<< 1:1.8.6+gh20161003.0.d63dadd-5~)\nDescription: Universal Input Method - main binary package\nMulti-Arch: foreign\nHomepage: https://github.com/uim/uim/wiki\nDescription-md5: 7d5fc5c62a66ae896a4bce984f82125e\nTag: accessibility::input, role::metapackage\nSection: utils\nPriority: optional\nFilename: pool/main/u/uim/uim_1.8.8-9.2+b2_amd64.deb\nSize: 70916\nMD5sum: 9c305dc4660ef265ed674f72d2601599\nSHA256: 08e5ac1cd6e4f7e82f4a549115a74963f8d38c2249d8d965959c8539156ffceb"
+}

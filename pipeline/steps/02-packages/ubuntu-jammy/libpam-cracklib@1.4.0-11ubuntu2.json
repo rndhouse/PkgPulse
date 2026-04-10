@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-cracklib@1.4.0-11ubuntu2",
+  "homepage": "http://www.linux-pam.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Steve Langasek <vorlon@debian.org>",
+  "sha256": "91b04ece144e284959c9a6c5a3341a40dce2936f0fb8a4a15d7443d60c856ce5",
+  "raw_entry": "Package: libpam-cracklib\nArchitecture: amd64\nVersion: 1.4.0-11ubuntu2\nMulti-Arch: same\nPriority: optional\nSection: admin\nSource: pam\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Steve Langasek <vorlon@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 100\nDepends: libc6 (>= 2.14), libcrack2 (>= 2.8.12), libpam0g (>= 1.1.1), libpam-runtime (>= 1.0.1-6), cracklib-runtime, wamerican | wordlist\nReplaces: libpam-modules (<< 1.1.0-3), libpam0g-cracklib\nFilename: pool/main/p/pam/libpam-cracklib_1.4.0-11ubuntu2_amd64.deb\nSize: 13530\nMD5sum: 5c3f94388bdda9539a338655e85aa039\nSHA1: 4edb36a1a9f920e4a1720bfd0ba72c9a3670d0e6\nSHA256: 91b04ece144e284959c9a6c5a3341a40dce2936f0fb8a4a15d7443d60c856ce5\nSHA512: 4864039b88f24031be2ebbcfc34c1ac6242e8e384a9293b45db2699224320bce309d12f592bba0074d9e860f65c5cbc1fad861e32a86bcf15aaa929bbbd9ee4e\nHomepage: http://www.linux-pam.org/\nDescription: PAM module to enable cracklib support\nDescription-md5: 0f6f2fd98962cbee59aa831979aad971"
+}

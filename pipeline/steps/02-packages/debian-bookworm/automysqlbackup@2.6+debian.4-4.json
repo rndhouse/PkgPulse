@@ -1,0 +1,8 @@
+{
+  "package_id": "automysqlbackup@2.6+debian.4-4",
+  "homepage": "http://sourceforge.net/projects/automysqlbackup/",
+  "maintainer": "Thomas Goirand <zigo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "6c92ad5736fc4e9518790c26568e4ea38a23d8b4560aa4cb234c72c5813ada4b",
+  "raw_entry": "Package: automysqlbackup\nVersion: 2.6+debian.4-4\nInstalled-Size: 57\nMaintainer: Thomas Goirand <zigo@debian.org>\nArchitecture: all\nDepends: bsd-mailx | mailx, default-mysql-client | virtual-mysql-client\nRecommends: mutt\nDescription: daily, weekly and monthly backup for your MySQL database\nHomepage: http://sourceforge.net/projects/automysqlbackup/\nDescription-md5: 9c8e4fa606e583f71f74faee893365ac\nTag: admin::backup, implemented-in::shell, interface::commandline,\n role::program, scope::utility, system::server, works-with::db\nSection: admin\nPriority: optional\nFilename: pool/main/a/automysqlbackup/automysqlbackup_2.6+debian.4-4_all.deb\nSize: 14576\nMD5sum: 5682403eb98d08300cc07219a289f684\nSHA256: 6c92ad5736fc4e9518790c26568e4ea38a23d8b4560aa4cb234c72c5813ada4b"
+}

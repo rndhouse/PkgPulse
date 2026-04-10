@@ -1,0 +1,70 @@
+{
+  "requested_owner": "ecmwf",
+  "package_count": 25,
+  "canonical_repo_count": 11,
+  "sample_repo_slugs": [
+    "ecmwf/atlas",
+    "ecmwf/eckit",
+    "ecmwf/ecmwflibs",
+    "ecmwf/fckit",
+    "ecmwf/fdb",
+    "ecmwf/findlibs",
+    "ecmwf/magics-python",
+    "ecmwf/metkit",
+    "ecmwf/metview-python",
+    "ecmwf/odc",
+    "ecmwf/pyodc"
+  ],
+  "sample_package_ids": [
+    "fdb5@5.10.8-2",
+    "libatlas-ecmwf-0@0.31.1-3",
+    "libatlas-ecmwf-dev@0.31.1-3",
+    "libatlas-ecmwf-utils@0.31.1-3",
+    "libeckit-dev@1.20.2-1",
+    "libeckit-utils@1.20.2-1",
+    "libeckit0d@1.20.2-1",
+    "libfckit-dev@0.10.0-2",
+    "libfckit-utils@0.10.0-2",
+    "libfckit0d@0.10.0-2",
+    "libfdb5-0d@5.10.8-2",
+    "libfdb5-dev@5.10.8-2",
+    "libmetkit-data@1.9.2-1",
+    "libmetkit-dev@1.9.2-1",
+    "libmetkit-utils@1.9.2-1",
+    "libmetkit0d@1.9.2-1",
+    "libodc-0d@1.4.6-2",
+    "libodc-dev@1.4.6-2",
+    "odc@1.4.6-2",
+    "python3-ecmwflibs@2:0.5.0-1+b1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0002",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stderr.txt",
+  "batch_elapsed_ms": 211855,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "ECMWF",
+      "responsive_steward_kind": "government",
+      "suggested_responsive_steward_slug": "ecmwf",
+      "suggested_primary_github_owner": "ecmwf",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": ""
+    }
+  }
+}

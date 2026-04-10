@@ -1,0 +1,8 @@
+{
+  "package_id": "mysql-common@5.8+1.1.0",
+  "homepage": null,
+  "maintainer": "Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4ed466bda89528440ba41f46dbac4336aef2a0fcc074645c3320d82b114a2741",
+  "raw_entry": "Package: mysql-common\nSource: mysql-defaults (1.1.0)\nVersion: 5.8+1.1.0\nInstalled-Size: 33\nMaintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>\nArchitecture: all\nReplaces: mariadb-server-5.5, mysql-common-5.6, mysql-server-5.5, percona-xtradb-cluster-common-5.5\nProvides: mysql-common-5.6\nConflicts: mariadb-server-5.5, mysql-common-5.6, mysql-server-5.5, percona-xtradb-cluster-common-5.5\nBreaks: mariadb-common (<< 10.0.20-3~)\nDescription: MySQL database common files, e.g. /etc/mysql/my.cnf\nMulti-Arch: foreign\nDescription-md5: 562d254c602f89e4390e28f6362283c8\nTag: devel::lang:sql, implemented-in::c, implemented-in::c++, role::app-data,\n works-with::db\nSection: database\nPriority: optional\nFilename: pool/main/m/mysql-defaults/mysql-common_5.8+1.1.0_all.deb\nSize: 6636\nMD5sum: 2cf95538b4e438afdcce35dac5ccac1f\nSHA256: 4ed466bda89528440ba41f46dbac4336aef2a0fcc074645c3320d82b114a2741"
+}

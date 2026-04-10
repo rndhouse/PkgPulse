@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-magnumclient@4.0.0-2",
+  "homepage": "http://www.openstack.org/",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "91fb6453f2d732bfd5c2b27ee2acc86855ea90bf53f5a6c13e3184787c785a60",
+  "raw_entry": "Package: python3-magnumclient\nSource: python-magnumclient\nVersion: 4.0.0-2\nInstalled-Size: 554\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: python3-cryptography (>= 3.0), python3-decorator, python3-keystoneauth1, python3-os-client-config, python3-osc-lib, python3-oslo.i18n, python3-oslo.log, python3-oslo.serialization, python3-oslo.utils, python3-pbr, python3-prettytable, python3-requests, python3-stevedore, python3:any\nSuggests: python-magnumclient-doc\nDescription: client library for Magnum API - Python 3.x\nHomepage: http://www.openstack.org/\nDescription-md5: fb8351643b7c021bdae4188df312ad85\nTag: admin::virtualization, implemented-in::python, interface::shell,\n role::program, role::shared-lib, suite::openstack, system::cloud,\n system::virtual\nSection: python\nPriority: optional\nFilename: pool/main/p/python-magnumclient/python3-magnumclient_4.0.0-2_all.deb\nSize: 66992\nMD5sum: d607d994a9573bc95baf85c80ae18969\nSHA256: 91fb6453f2d732bfd5c2b27ee2acc86855ea90bf53f5a6c13e3184787c785a60"
+}

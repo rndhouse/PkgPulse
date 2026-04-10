@@ -1,0 +1,8 @@
+{
+  "package_id": "libignition-fuel-tools-dev@7.0.0+ds-3+b1",
+  "homepage": "https://ignitionrobotics.org/libs/fuel_tools",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "36e519ab0eb1981526c52f769a5f4112c9b423b25a8c76b1ca06bf0960e13108",
+  "raw_entry": "Package: libignition-fuel-tools-dev\nSource: ignition-fuel-tools (7.0.0+ds-3)\nVersion: 7.0.0+ds-3+b1\nInstalled-Size: 195\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libjsoncpp-dev, libignition-cmake-dev (>= 2.3.0), libignition-common-core-dev (>= 4), libignition-msgs-dev (>= 8), libcurl4-openssl-dev | libcurl-dev, libtinyxml2-dev, libyaml-dev, libzip-dev, libignition-fuel-tools7-7 (= 7.0.0+ds-3+b1)\nSuggests: ignition-tools\nDescription: Ignition fuel-tools classes and functions - Development files\nMulti-Arch: same\nHomepage: https://ignitionrobotics.org/libs/fuel_tools\nDescription-md5: 301ac59ad391539935fcfa938322bb97\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/i/ignition-fuel-tools/libignition-fuel-tools-dev_7.0.0+ds-3+b1_amd64.deb\nSize: 31452\nMD5sum: bed97272f912f805570dfa30f506148c\nSHA256: 36e519ab0eb1981526c52f769a5f4112c9b423b25a8c76b1ca06bf0960e13108"
+}

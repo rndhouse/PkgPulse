@@ -1,0 +1,8 @@
+{
+  "package_id": "xen-tools@4.9.2-1",
+  "homepage": "https://xen-tools.org/software/xen-tools",
+  "maintainer": "Axel Beckert <abe@debian.org>",
+  "original_maintainer": null,
+  "sha256": "aef4a8082502eb10c02ce1498995bd429fe4f623584def1900b57fca20a2c6a4",
+  "raw_entry": "Package: xen-tools\nVersion: 4.9.2-1\nInstalled-Size: 719\nMaintainer: Axel Beckert <abe@debian.org>\nArchitecture: all\nDepends: debootstrap | cdebootstrap, libconfig-inifiles-perl, libdata-validate-domain-perl, libdata-validate-ip-perl, libdata-validate-uri-perl, libfile-slurp-perl, libfile-which-perl, libsort-versions-perl, libterm-ui-perl | perl (<< 5.17.0), libtext-template-perl, mount, openssh-client, perl, perl:any\nRecommends: debian-archive-keyring, debootstrap (>= 1.0.117~), e2fsprogs, libexpect-perl, lvm2, rinse (>= 1.9.1-1), ubuntu-keyring | ubuntu-archive-keyring, xen-hypervisor, xen-utils\nSuggests: btrfs-progs | btrfs-tools, cfengine2, grub-xen-host, reiserfsprogs, xfsprogs\nDescription: Tools to manage Xen virtual servers\nHomepage: https://xen-tools.org/software/xen-tools\nDescription-md5: bd7c335a144a8a0622a7ecf3cd7fd351\nTag: admin::virtualization, devel::debian, implemented-in::perl,\n implemented-in::python, interface::commandline, role::program,\n scope::utility, suite::openstack, system::cloud, system::virtual\nSection: utils\nPriority: optional\nFilename: pool/main/x/xen-tools/xen-tools_4.9.2-1_all.deb\nSize: 130656\nMD5sum: f8499459c14274b6f9c23fa34379f98c\nSHA256: aef4a8082502eb10c02ce1498995bd429fe4f623584def1900b57fca20a2c6a4"
+}

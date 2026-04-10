@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5package5@5.103.0-1",
+  "homepage": "https://invent.kde.org/frameworks/kpackage",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "acb91f9b2ddd6c657f01e8039465c35b08e0caad68c4c02daa1db5c73859e429",
+  "raw_entry": "Package: libkf5package5\nSource: kpackage\nVersion: 5.103.0-1\nInstalled-Size: 185\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: libkf5package-data (= 5.103.0-1), libc6 (>= 2.14), libkf5archive5 (>= 5.103.0~), libkf5coreaddons5 (>= 5.103.0~), libkf5i18n5 (>= 5.103.0~), libqt5core5a (>= 5.15.2~), libqt5dbus5 (>= 5.15.2~), libstdc++6 (>= 5)\nRecommends: kpackagetool5 (>= 5.103.0-1)\nBreaks: kpackagelauncherqml (<< 5.54), libkf5declarative5 (<< 5.54), libkf5kcmutils5 (<< 5.42), libkf5plasma5 (<< 5.54), libkf5plasmaquick5 (<< 5.54), libkf5quickaddons5 (<< 5.54), libkf5runner5 (<< 5.42), plasma-framework (<< 5.54), qml-module-org-kde-runnermodel (<< 5.42)\nDescription: non-binary asset management framework\nMulti-Arch: same\nHomepage: https://invent.kde.org/frameworks/kpackage\nDescription-md5: b7efa0eeea2c63d86118031ee091a8e4\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/kpackage/libkf5package5_5.103.0-1_amd64.deb\nSize: 55012\nMD5sum: 3d48438d305c2694df0d9c45b076c5ed\nSHA256: acb91f9b2ddd6c657f01e8039465c35b08e0caad68c4c02daa1db5c73859e429"
+}

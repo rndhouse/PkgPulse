@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-avr@1:5.4.0+Atmel3.6.2-3",
+  "homepage": null,
+  "maintainer": "Hakan Ardo <hakan@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1d0723749c4cbd55eb2478795a581dd29783150e3340a72c4aa7606d96109fbd",
+  "raw_entry": "Package: gcc-avr\nVersion: 1:5.4.0+Atmel3.6.2-3\nInstalled-Size: 68544\nMaintainer: Hakan Ardo <hakan@debian.org>\nArchitecture: amd64\nProvides: c-compiler-avr\nDepends: libc6 (>= 2.33), libgmp10 (>= 2:6.2.1+dfsg), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), zlib1g (>= 1:1.1.4), binutils-avr (>= 2.26.20160125+Atmel3.6.2)\nSuggests: gcc-doc (>= 4:4.8), gcc (>= 4:4.8), avr-libc (>= 1:2.0.0+Atmel3.6.2)\nConflicts: avr-libc (<= 1:1.7.1-2)\nDescription: GNU C compiler (cross compiler for avr)\nDescription-md5: 4f2d9a1e3db47f1ff1dc62bc336adcec\nTag: devel::compiler, devel::lang:c, devel::library, implemented-in::c,\n interface::commandline, role::devel-lib, role::program, scope::utility,\n suite::gnu, works-with::software:source\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-avr/gcc-avr_5.4.0+Atmel3.6.2-3_amd64.deb\nSize: 15399376\nMD5sum: 2be90b08afe26888d2755aedf64b2720\nSHA256: 1d0723749c4cbd55eb2478795a581dd29783150e3340a72c4aa7606d96109fbd"
+}

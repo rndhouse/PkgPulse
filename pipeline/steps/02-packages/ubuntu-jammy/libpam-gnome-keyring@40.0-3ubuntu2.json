@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-gnome-keyring@40.0-3ubuntu2",
+  "homepage": "https://wiki.gnome.org/GnomeKeyring",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "sha256": "1380802d748f7477682b63f37f366cac1d0d9a0c89a13da99361f67cc1b00048",
+  "raw_entry": "Package: libpam-gnome-keyring\nArchitecture: amd64\nVersion: 40.0-3ubuntu2\nMulti-Arch: same\nPriority: optional\nSection: admin\nSource: gnome-keyring\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 71\nDepends: libc6 (>= 2.33), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), libpam-runtime (>= 1.0.1-6)\nRecommends: gnome-keyring\nFilename: pool/main/g/gnome-keyring/libpam-gnome-keyring_40.0-3ubuntu2_amd64.deb\nSize: 16998\nMD5sum: da80cb5c2387dde78b7a784bba317f50\nSHA1: 2b9b6beb570f1a58a2d8524e9342eb6d23b39592\nSHA256: 1380802d748f7477682b63f37f366cac1d0d9a0c89a13da99361f67cc1b00048\nSHA512: cf23069fe3e18f01d4dd4d4ec11bc5a7d51a6c184378e6ad515006bfd2b6f766c3b75fe244790c04c6693de75b482c5020ae220248384e68bb666a57b998b58f\nHomepage: https://wiki.gnome.org/GnomeKeyring\nDescription: PAM module to unlock the GNOME keyring upon login\nTask: ubuntu-desktop-minimal, ubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-audio, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 3673d193052d71d8a785db5f957ea3ee"
+}

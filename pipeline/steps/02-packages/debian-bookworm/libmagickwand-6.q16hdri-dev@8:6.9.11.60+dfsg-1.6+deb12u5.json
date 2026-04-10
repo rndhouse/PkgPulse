@@ -1,0 +1,8 @@
+{
+  "package_id": "libmagickwand-6.q16hdri-dev@8:6.9.11.60+dfsg-1.6+deb12u5",
+  "homepage": "https://www.imagemagick.org/",
+  "maintainer": "ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "eb5105e6a32c83fed81b264f7a907af0125fc84825d625f172b681a2c3320da7",
+  "raw_entry": "Package: libmagickwand-6.q16hdri-dev\nSource: imagemagick\nVersion: 8:6.9.11.60+dfsg-1.6+deb12u5\nInstalled-Size: 2651\nMaintainer: ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libmagickwand-dev (<< 8:6.8.3.10-1~)\nDepends: libmagickwand-6-headers (= 8:6.9.11.60+dfsg-1.6+deb12u5), libmagickwand-6.q16hdri-6 (= 8:6.9.11.60+dfsg-1.6+deb12u5), libmagickcore-6.q16hdri-6-extra (= 8:6.9.11.60+dfsg-1.6+deb12u5), libmagickcore-6.q16hdri-dev (= 8:6.9.11.60+dfsg-1.6+deb12u5), pkg-config\nPre-Depends: dpkg (>= 1.17.11)\nBreaks: libmagickwand-dev (<< 8:6.8.3.10-1~)\nDescription: image manipulation library - development files (Q16HDRI)\nMulti-Arch: same\nHomepage: https://www.imagemagick.org/\nDescription-md5: 129fb0c8f9aeae8e8d848457773b5c4e\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/i/imagemagick/libmagickwand-6.q16hdri-dev_6.9.11.60+dfsg-1.6+deb12u5_amd64.deb\nSize: 409428\nMD5sum: 6f64b786942cc96ac324ddced0531347\nSHA256: eb5105e6a32c83fed81b264f7a907af0125fc84825d625f172b681a2c3320da7"
+}

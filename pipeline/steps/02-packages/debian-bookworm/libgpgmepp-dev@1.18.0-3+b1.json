@@ -1,0 +1,8 @@
+{
+  "package_id": "libgpgmepp-dev@1.18.0-3+b1",
+  "homepage": "https://www.gnupg.org/related_software/gpgme/",
+  "maintainer": "Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cd8ad11061ee6fc1fa06c0f404f45cd30206a1483848907726a601afd8002928",
+  "raw_entry": "Package: libgpgmepp-dev\nSource: gpgme1.0 (1.18.0-3)\nVersion: 1.18.0-3+b1\nInstalled-Size: 4852\nMaintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: kdepimlibs5-dev\nDepends: libgpgmepp6 (= 1.18.0-3+b1), libqgpgme15 (= 1.18.0-3+b1), qtbase5-dev\nRecommends: libgpgmepp-doc (= 1.18.0-3+b1)\nBreaks: kdepimlibs5-dev\nDescription: C++ and Qt bindings for GPGME (development files)\nMulti-Arch: same\nHomepage: https://www.gnupg.org/related_software/gpgme/\nDescription-md5: d409b90b546df24f9e29efdc20935e54\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gpgme1.0/libgpgmepp-dev_1.18.0-3+b1_amd64.deb\nSize: 664280\nMD5sum: 6f46f3c1828c35b98a9330918616fa99\nSHA256: cd8ad11061ee6fc1fa06c0f404f45cd30206a1483848907726a601afd8002928"
+}

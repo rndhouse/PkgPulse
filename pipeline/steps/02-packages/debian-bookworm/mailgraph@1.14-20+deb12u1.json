@@ -1,0 +1,8 @@
+{
+  "package_id": "mailgraph@1.14-20+deb12u1",
+  "homepage": "https://mailgraph.schweikert.ch",
+  "maintainer": "Jörg Frings-Fürst <debian@jff.email>",
+  "original_maintainer": null,
+  "sha256": "1fb9dfdb440a4acf7575e89847b7822dd1952002020eba697f4e17c1db41e2f7",
+  "raw_entry": "Package: mailgraph\nVersion: 1.14-20+deb12u1\nInstalled-Size: 110\nMaintainer: Jörg Frings-Fürst <debian@jff.email>\nArchitecture: all\nDepends: perl:any, libfile-tail-perl, librrds-perl, lsb-base (>= 3.0-6), ucf (>= 0.28)\nPre-Depends: init-system-helpers (>= 1.54~), debconf (>= 0.5) | debconf-2.0\nRecommends: httpd | apache2, default-mta | exim4 | postfix | sendmail | mail-transport-agent\nDescription: RRDtool frontend for Mail statistics\nHomepage: https://mailgraph.schweikert.ch\nDescription-md5: ce49fad41b7ea59a431312e0d92c9eab\nTag: implemented-in::perl, interface::daemon, network::server, role::program,\n use::monitor, web::cgi, works-with::db, works-with::mail\nSection: admin\nPriority: optional\nFilename: pool/main/m/mailgraph/mailgraph_1.14-20+deb12u1_all.deb\nSize: 29920\nMD5sum: 3c16aa7436492e991fecf469fae7617b\nSHA256: 1fb9dfdb440a4acf7575e89847b7822dd1952002020eba697f4e17c1db41e2f7"
+}

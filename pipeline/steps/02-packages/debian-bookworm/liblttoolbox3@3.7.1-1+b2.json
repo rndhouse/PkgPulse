@@ -1,0 +1,8 @@
+{
+  "package_id": "liblttoolbox3@3.7.1-1+b2",
+  "homepage": "https://apertium.org/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "40b49302d65cee60710fe374e97723885c360993eea7dcfcbb6f4f5d4c06af92",
+  "raw_entry": "Package: liblttoolbox3\nSource: lttoolbox (3.7.1-1)\nVersion: 3.7.1-1+b2\nInstalled-Size: 671\nMaintainer: Debian Science Team <debian-science-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: liblttoolbox, liblttoolbox3-3.3-0v5 (<= 3.3.2~r61000-3.1)\nProvides: liblttoolbox\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libicu72 (>= 72.1~rc-1~), libstdc++6 (>= 11), libxml2 (>= 2.7.4)\nConflicts: liblttoolbox\nBreaks: liblttoolbox3-3.3-0v5 (<= 3.3.2~r61000-3.1)\nDescription: Shared library for lttoolbox\nMulti-Arch: same\nHomepage: https://apertium.org/\nDescription-md5: 3dd75916523be5d1f6e1f1a24c225e72\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/lttoolbox/liblttoolbox3_3.7.1-1+b2_amd64.deb\nSize: 229996\nMD5sum: 6bbedfdbcb65f5b6aaa4c2b75ba5ccdc\nSHA256: 40b49302d65cee60710fe374e97723885c360993eea7dcfcbb6f4f5d4c06af92"
+}

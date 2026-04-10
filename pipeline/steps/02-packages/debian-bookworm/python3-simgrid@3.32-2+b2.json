@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-simgrid@3.32-2+b2",
+  "homepage": "https://simgrid.org/",
+  "maintainer": "Martin Quinson <mquinson@debian.org>",
+  "original_maintainer": null,
+  "sha256": "420b3402e9cd34519bf1863e0917274aee728318ee854857b993c82cda72f0cc",
+  "raw_entry": "Package: python3-simgrid\nSource: simgrid (3.32-2)\nVersion: 3.32-2+b2\nInstalled-Size: 827\nMaintainer: Martin Quinson <mquinson@debian.org>\nArchitecture: amd64\nReplaces: simgrid (<< 3.11)\nDepends: libc6 (>= 2.32), libgcc-s1 (>= 3.0), libsimgrid3.32 (>= 3.32-2), libstdc++6 (>= 11), python3 (<< 3.12), python3 (>= 3.11~)\nBreaks: simgrid (<< 3.11)\nDescription: Python3 bindings for the SimGrid Toolkit\nHomepage: https://simgrid.org/\nDescription-md5: b02569d1d127c334a22bac8974dbdb7e\nSection: python\nPriority: optional\nFilename: pool/main/s/simgrid/python3-simgrid_3.32-2+b2_amd64.deb\nSize: 287608\nMD5sum: aac3a96bdc8d2dfbe3317ae584c8eef9\nSHA256: 420b3402e9cd34519bf1863e0917274aee728318ee854857b993c82cda72f0cc"
+}

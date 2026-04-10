@@ -1,0 +1,8 @@
+{
+  "package_id": "libgssapi-krb5-2@1.20.1-2+deb12u4",
+  "homepage": "https://web.mit.edu/kerberos/",
+  "maintainer": "Sam Hartman <hartmans@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ae20a9d90d0998ccb062a42739c8c5c725579e2d3f44fbd16b026e336b4543bb",
+  "raw_entry": "Package: libgssapi-krb5-2\nSource: krb5\nVersion: 1.20.1-2+deb12u4\nInstalled-Size: 425\nMaintainer: Sam Hartman <hartmans@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libcom-err2 (>= 1.43.9), libk5crypto3 (>= 1.20), libkrb5-3 (= 1.20.1-2+deb12u4), libkrb5support0 (>= 1.15~beta1)\nSuggests: krb5-doc, krb5-user\nBreaks: moonshot-gss-eap (<= 1.0)\nDescription: MIT Kerberos runtime libraries - krb5 GSS-API Mechanism\nMulti-Arch: same\nHomepage: https://web.mit.edu/kerberos/\nDescription-md5: 2dd7fe357b29d0ba6727171c01f0301c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/krb5/libgssapi-krb5-2_1.20.1-2+deb12u4_amd64.deb\nSize: 135032\nMD5sum: 373ed83bf76f3ee1b7ac21f836409005\nSHA256: ae20a9d90d0998ccb062a42739c8c5c725579e2d3f44fbd16b026e336b4543bb"
+}

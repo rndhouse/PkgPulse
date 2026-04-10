@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-placement@8.0.0-2",
+  "homepage": "https://github.com/openstack/placement",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7f7628556cc2b45998d34822714dcac41066a96ab2b7deb64e611c60a4dd512a",
+  "raw_entry": "Package: python3-placement\nSource: placement\nVersion: 8.0.0-2\nInstalled-Size: 1213\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: alembic, python3-jsonschema, python3-keystonemiddleware, python3-microversion-parse, python3-os-resource-classes (>= 1.1.0), python3-os-traits (>= 2.8.0), python3-oslo.concurrency, python3-oslo.config, python3-oslo.context, python3-oslo.db (>= 8.6.0), python3-oslo.log, python3-oslo.middleware, python3-oslo.policy (>= 3.7.0), python3-oslo.serialization, python3-oslo.upgradecheck (>= 1.3.0), python3-oslo.utils, python3-pbr, python3-requests, python3-routes, python3-sqlalchemy (>= 1.4.0), python3-webob, python3-pkg-resources, python3:any\nDescription: OpenStack resource inventory Placement - Python library\nHomepage: https://github.com/openstack/placement\nDescription-md5: 714d514b6539dbf6e70f9a4a6cff466d\nSection: python\nPriority: optional\nFilename: pool/main/p/placement/python3-placement_8.0.0-2_all.deb\nSize: 170940\nMD5sum: 9b05b53b8f616aa067a03e63a63e890d\nSHA256: 7f7628556cc2b45998d34822714dcac41066a96ab2b7deb64e611c60a4dd512a"
+}

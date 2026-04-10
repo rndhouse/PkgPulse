@@ -1,0 +1,8 @@
+{
+  "package_id": "strongswan-swanctl@5.9.8-5+deb12u2",
+  "homepage": "http://www.strongswan.org",
+  "maintainer": "strongSwan Maintainers <pkg-swan-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d5ff8c381134a10379807675048439d476f08bc125ad4b5971b63ee31df63741",
+  "raw_entry": "Package: strongswan-swanctl\nSource: strongswan\nVersion: 5.9.8-5+deb12u2\nInstalled-Size: 499\nMaintainer: strongSwan Maintainers <pkg-swan-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: strongswan-starter (<< 5.8.0-1)\nDepends: libstrongswan (= 5.9.8-5+deb12u2), libc6 (>= 2.34)\nBreaks: strongswan-starter (<< 5.8.0-1)\nDescription: strongSwan IPsec client, swanctl command\nHomepage: http://www.strongswan.org\nDescription-md5: 0da8661efd13d913c22e863856990337\nSection: net\nPriority: optional\nFilename: pool/main/s/strongswan/strongswan-swanctl_5.9.8-5+deb12u2_amd64.deb\nSize: 180424\nMD5sum: 6d5e9e8da740c42ee1694a93f1a8ec4c\nSHA256: d5ff8c381134a10379807675048439d476f08bc125ad4b5971b63ee31df63741"
+}

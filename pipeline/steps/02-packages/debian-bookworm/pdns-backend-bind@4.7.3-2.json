@@ -1,0 +1,8 @@
+{
+  "package_id": "pdns-backend-bind@4.7.3-2",
+  "homepage": "https://www.powerdns.com/",
+  "maintainer": "pdns packagers <pdns@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ec1741f7b08346aeafbfdf1433b93d2cd359748b08f52516bbbeaf2ce9f0c016",
+  "raw_entry": "Package: pdns-backend-bind\nSource: pdns\nVersion: 4.7.3-2\nInstalled-Size: 316\nMaintainer: pdns packagers <pdns@packages.debian.org>\nArchitecture: amd64\nProvides: pdns-backend\nDepends: pdns-server (= 4.7.3-2), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)\nDescription: BIND backend for PowerDNS\nHomepage: https://www.powerdns.com/\nDescription-md5: 102c9606b65f82d362adffd1fbf33801\nSection: net\nPriority: optional\nFilename: pool/main/p/pdns/pdns-backend-bind_4.7.3-2_amd64.deb\nSize: 101920\nMD5sum: 8d3b0103a86d23178a34948b6d6a2234\nSHA256: ec1741f7b08346aeafbfdf1433b93d2cd359748b08f52516bbbeaf2ce9f0c016"
+}

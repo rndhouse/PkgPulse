@@ -1,0 +1,8 @@
+{
+  "package_id": "openvswitch-common@2.17.0-0ubuntu1",
+  "homepage": "http://openvswitch.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Open vSwitch developers <dev@openvswitch.org>",
+  "sha256": "d60e79fbe007066b47ff48dd561e1c2396d7697388a84cfeaf70c684e073d4cb",
+  "raw_entry": "Package: openvswitch-common\nArchitecture: amd64\nVersion: 2.17.0-0ubuntu1\nPriority: extra\nSection: net\nSource: openvswitch\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Open vSwitch developers <dev@openvswitch.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2931\nDepends: openssl, python3-six, python3:any, libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), libssl3 (>= 3.0.0~~alpha1), libunbound8 (>= 1.8.0)\nSuggests: ethtool, openvswitch-doc\nBreaks: openvswitch-switch (<< 2.13.0~git20200212.15ae9db33-0ubuntu2~)\nReplaces: openvswitch-switch (<< 2.13.0~git20200212.15ae9db33-0ubuntu2~)\nFilename: pool/main/o/openvswitch/openvswitch-common_2.17.0-0ubuntu1_amd64.deb\nSize: 930008\nMD5sum: 2d667da447b0d7bc4876b90ea517ec96\nSHA1: 7b2b6394f0c3188d16c9ec1e37f2151602e8cb08\nSHA256: d60e79fbe007066b47ff48dd561e1c2396d7697388a84cfeaf70c684e073d4cb\nSHA512: f038bc369200d3639e7abccd659abd3c2e0fc05ea3de96795f58118933c5e73df4180ca5b0caa491868d87f1e1bc44605111fa4c827eb82b29e47efdb5757f00\nHomepage: http://openvswitch.org/\nDescription: Open vSwitch common components\nDescription-md5: 592fb336c66a49b36ec2d6b8873eb66a"
+}

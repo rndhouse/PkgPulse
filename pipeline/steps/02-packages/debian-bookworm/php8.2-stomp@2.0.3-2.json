@@ -1,0 +1,8 @@
+{
+  "package_id": "php8.2-stomp@2.0.3-2",
+  "homepage": "https://pecl.php.net/package/stomp",
+  "maintainer": "Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e72e5f9018af98d4cb37ef2eee2c90a1206287569c5a2af1fc0e47b0c44bb004",
+  "raw_entry": "Package: php8.2-stomp\nSource: php-stomp\nVersion: 2.0.3-2\nInstalled-Size: 80\nMaintainer: Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>\nArchitecture: amd64\nReplaces: php-stomp (<< 2.0.3-2~)\nProvides: php-stomp\nDepends: php8.2-common, phpapi-20220829, libc6 (>= 2.14)\nPre-Depends: php-common (>= 2:69~)\nBreaks: php-stomp (<< 2.0.3-2~)\nDescription: Streaming Text Oriented Messaging Protocol (STOMP) client module for PHP\nHomepage: https://pecl.php.net/package/stomp\nDescription-md5: a388bef12448d244d9d25941bc1b0664\nSection: web\nPriority: optional\nFilename: pool/main/p/php-stomp/php8.2-stomp_2.0.3-2_amd64.deb\nSize: 19724\nMD5sum: 1cec8e65a3a3fc5ae5e6231f0f810394\nSHA256: e72e5f9018af98d4cb37ef2eee2c90a1206287569c5a2af1fc0e47b0c44bb004"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "perdition-postgresql@2.2-3.2+b1",
+  "homepage": "http://horms.net/projects/perdition/",
+  "maintainer": "Simon Horman <horms@debian.org>",
+  "original_maintainer": null,
+  "sha256": "890c78cd42df5597bee468aaa23e976ce3799cded31580f3e783cc03e4bf5bf7",
+  "raw_entry": "Package: perdition-postgresql\nSource: perdition (2.2-3.2)\nVersion: 2.2-3.2+b1\nInstalled-Size: 59\nMaintainer: Simon Horman <horms@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libpq5, libvanessa-adt1 (>= 0.0.9), libvanessa-logger0 (>= 0.0.6), perdition (= 2.2-3.2+b1)\nDescription: Library to allow perdition to access PostgreSQL based popmaps\nHomepage: http://horms.net/projects/perdition/\nDescription-md5: 3e692953665ee2a5730c661a39a85da8\nTag: devel::lang:sql, mail::pop, protocol::pop3, protocol::ssl,\n role::program, role::shared-lib, use::proxying, works-with::db,\n works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/p/perdition/perdition-postgresql_2.2-3.2+b1_amd64.deb\nSize: 16204\nMD5sum: 69b337cee59b93fc0e6aba31ac05e6d2\nSHA256: 890c78cd42df5597bee468aaa23e976ce3799cded31580f3e783cc03e4bf5bf7"
+}

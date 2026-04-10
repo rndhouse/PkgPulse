@@ -1,0 +1,8 @@
+{
+  "package_id": "cluster-glue-dev@1.0.12-21+b2",
+  "homepage": "https://github.com/ClusterLabs/cluster-glue",
+  "maintainer": "Debian HA Maintainers <debian-ha-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "e99c9b4377391efd73cf7d2f88d5c647114eb9c10a6089655729598cd6bda44d",
+  "raw_entry": "Package: cluster-glue-dev\nSource: cluster-glue (1.0.12-21)\nVersion: 1.0.12-21+b2\nInstalled-Size: 44\nMaintainer: Debian HA Maintainers <debian-ha-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: cluster-glue (<< 1.0.12-8)\nDepends: liblrm2-dev (>= 1.0.12-21+b2), libpils2-dev (>= 1.0.12-21+b2), libplumb2-dev (>= 1.0.12-21+b2), libplumbgpl2-dev (>= 1.0.12-21+b2), libstonith1-dev (>= 1.0.12-21+b2)\nBreaks: cluster-glue (<< 1.0.12-8)\nDescription: Development files for the cluster glue components\nHomepage: https://github.com/ClusterLabs/cluster-glue\nDescription-md5: f40eecf106cf0864f5af36616f656200\nTag: devel::library, role::devel-lib\nSection: admin\nPriority: optional\nFilename: pool/main/c/cluster-glue/cluster-glue-dev_1.0.12-21+b2_amd64.deb\nSize: 16096\nMD5sum: eec355f3903644a56fd1f0c1c87265eb\nSHA256: e99c9b4377391efd73cf7d2f88d5c647114eb9c10a6089655729598cd6bda44d"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "fdisk@2.38.1-5+deb12u3",
+  "homepage": "https://www.kernel.org/pub/linux/utils/util-linux/",
+  "maintainer": "util-linux packagers <util-linux@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a7bf5a6fee968c3bebeb37b13396ed195c59459e4631271bb3acac0d9cf42491",
+  "raw_entry": "Package: fdisk\nSource: util-linux\nVersion: 2.38.1-5+deb12u3\nInstalled-Size: 479\nMaintainer: util-linux packagers <util-linux@packages.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libfdisk1 (>= 2.38), libmount1 (>= 2.24.2), libncursesw6 (>= 6), libreadline8 (>= 6.0), libsmartcols1 (>= 2.28~rc1), libtinfo6 (>= 6)\nRecommends: sensible-utils\nDescription: collection of partitioning utilities\nMulti-Arch: foreign\nHomepage: https://www.kernel.org/pub/linux/utils/util-linux/\nDescription-md5: 389774810aae3f2323ace16ab9ab19ae\nTag: admin::filesystem, implemented-in::c, interface::commandline,\n role::program, uitoolkit::ncurses\nSection: utils\nPriority: important\nFilename: pool/main/u/util-linux/fdisk_2.38.1-5+deb12u3_amd64.deb\nSize: 141320\nMD5sum: b091e9b6c4ab044d462ef7d2e137643a\nSHA256: a7bf5a6fee968c3bebeb37b13396ed195c59459e4631271bb3acac0d9cf42491"
+}

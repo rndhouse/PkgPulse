@@ -1,0 +1,8 @@
+{
+  "package_id": "dlocate@1.12",
+  "homepage": "https://github.com/craig-sanders/dlocate",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "27ddd6d5dceff8136e918b4af870f6cf6d26d5c75e41e8ac73131c4ecd5c6570",
+  "raw_entry": "Package: dlocate\nVersion: 1.12\nInstalled-Size: 69\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: dctrl-tools | grep-dctrl (>= 0.11), dpkg (>= 1.8.0), perl:any\nRecommends: supercat\nDescription: fast alternative to dpkg -L and dpkg -S\nHomepage: https://github.com/craig-sanders/dlocate\nDescription-md5: 445255bd3de2ad4cb98002359fe0465f\nTag: admin::package-management, implemented-in::perl, interface::commandline,\n role::program, scope::utility, suite::debian, use::searching,\n works-with::file, works-with::software:package\nSection: utils\nPriority: optional\nFilename: pool/main/d/dlocate/dlocate_1.12_all.deb\nSize: 19536\nMD5sum: ab5693b48f931d8d19e952fcd772a5c8\nSHA256: 27ddd6d5dceff8136e918b4af870f6cf6d26d5c75e41e8ac73131c4ecd5c6570"
+}

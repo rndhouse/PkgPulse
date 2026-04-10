@@ -1,0 +1,8 @@
+{
+  "package_id": "surfraw@2.3.0-2",
+  "homepage": "http://gitlab.com/Surfraw/surfraw",
+  "maintainer": "Debian surfraw maintainers <surfraw-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "967008875f2da32600bbe070572c89891988c9c2bc0c440d3a1328ad21f0d03d",
+  "raw_entry": "Package: surfraw\nVersion: 2.3.0-2\nInstalled-Size: 511\nMaintainer: Debian surfraw maintainers <surfraw-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: lynx | www-browser, sensible-utils\nRecommends: surfraw-extra (>> 2.2.7-1), links | elinks | elinks-lite | w3m, curl | wget | libwww-perl\nSuggests: screen\nBreaks: surfraw-extra (<= 2.2.7-1)\nDescription: fast unix command line interface to WWW\nHomepage: http://gitlab.com/Surfraw/surfraw\nDescription-md5: 524983f08a36475caf4af72611753cdb\nTag: implemented-in::shell, interface::commandline, network::client,\n protocol::http, role::program, use::browsing, use::searching,\n web::browser\nSection: web\nPriority: optional\nFilename: pool/main/s/surfraw/surfraw_2.3.0-2_all.deb\nSize: 106140\nMD5sum: ba1566b7cda9c1542e8b985288fa39c1\nSHA256: 967008875f2da32600bbe070572c89891988c9c2bc0c440d3a1328ad21f0d03d"
+}

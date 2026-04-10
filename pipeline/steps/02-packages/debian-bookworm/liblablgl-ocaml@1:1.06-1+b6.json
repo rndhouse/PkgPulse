@@ -1,0 +1,8 @@
+{
+  "package_id": "liblablgl-ocaml@1:1.06-1+b6",
+  "homepage": "https://github.com/garrigue/lablgl",
+  "maintainer": "Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7e9e4aadb645af8859f255777afd25926d375ecb378c1c1b025fa7b6c2700cbf",
+  "raw_entry": "Package: liblablgl-ocaml\nSource: lablgl (1:1.06-1)\nVersion: 1:1.06-1+b6\nInstalled-Size: 198\nMaintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>\nArchitecture: amd64\nProvides: liblablgl-ocaml-oi621\nDepends: liblabltk-ocaml-go925, ocaml-base-4.13.1, libc6 (>= 2.14), libgl1, libglu1-mesa | libglu1, libglut3.12 (>= 3.4.0), libtcl8.6 (>= 8.6.0), libtk8.6 (>= 8.6.0), libx11-6, libxmu6 (>= 2:1.1.3)\nDescription: Runtime libraries for lablgl\nHomepage: https://github.com/garrigue/lablgl\nDescription-md5: dfab78f17151d9e64ecb6ebb0bc82031\nTag: implemented-in::ocaml, interface::3d, interface::graphical,\n interface::x11, role::program, role::shared-lib, uitoolkit::gtk,\n uitoolkit::tk, x11::application\nSection: ocaml\nPriority: optional\nFilename: pool/main/l/lablgl/liblablgl-ocaml_1.06-1+b6_amd64.deb\nSize: 52228\nMD5sum: 93e3a33b9f153c579010bb0cae5743ca\nSHA256: 7e9e4aadb645af8859f255777afd25926d375ecb378c1c1b025fa7b6c2700cbf"
+}

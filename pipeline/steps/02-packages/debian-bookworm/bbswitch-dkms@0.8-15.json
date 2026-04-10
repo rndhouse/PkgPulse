@@ -1,0 +1,8 @@
+{
+  "package_id": "bbswitch-dkms@0.8-15",
+  "homepage": "https://github.com/Bumblebee-Project/bbswitch",
+  "maintainer": "Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "97fc1d77ca8c8e357c18719e44e06ee8aa3311e7edd166e054550a37c5a41051",
+  "raw_entry": "Package: bbswitch-dkms\nSource: bbswitch\nVersion: 0.8-15\nInstalled-Size: 39\nMaintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: dkms (>= 2.1.0.0)\nSuggests: bumblebee\nDescription: Interface for toggling the power on NVIDIA Optimus video cards (dkms)\nMulti-Arch: foreign\nHomepage: https://github.com/Bumblebee-Project/bbswitch\nDescription-md5: 2aec4ffd630293c91ac285479e2b0c2c\nSection: kernel\nPriority: optional\nFilename: pool/main/b/bbswitch/bbswitch-dkms_0.8-15_amd64.deb\nSize: 12972\nMD5sum: 87d0e8f55adce1424636d19389bf2cc9\nSHA256: 97fc1d77ca8c8e357c18719e44e06ee8aa3311e7edd166e054550a37c5a41051"
+}

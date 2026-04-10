@@ -1,0 +1,8 @@
+{
+  "package_id": "openssh-client@1:8.9p1-3",
+  "homepage": "http://www.openssh.com/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>",
+  "sha256": "c6dc594d9eb0b0225efaac5996983ad1df9821e4ed2e829951adb7d464e78864",
+  "raw_entry": "Package: openssh-client\nArchitecture: amd64\nVersion: 1:8.9p1-3\nMulti-Arch: foreign\nPriority: standard\nSection: net\nSource: openssh\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 3079\nProvides: rsh-client, ssh-client\nDepends: adduser (>= 3.10), dpkg (>= 1.7.0), passwd, libc6 (>= 2.34), libedit2 (>= 2.11-20080614-0), libfido2-1 (>= 1.8.0), libgssapi-krb5-2 (>= 1.17), libselinux1 (>= 3.1~), libssl3 (>= 3.0.1), zlib1g (>= 1:1.1.4)\nRecommends: xauth\nSuggests: keychain, libpam-ssh, monkeysphere, ssh-askpass\nConflicts: sftp\nBreaks: openssh-sk-helper\nReplaces: openssh-sk-helper, ssh, ssh-krb5\nFilename: pool/main/o/openssh/openssh-client_8.9p1-3_amd64.deb\nSize: 908546\nMD5sum: d03fe8fdabf11c949c2170b6ccbeb395\nSHA1: 99717545460cb9a8850e4e0bad239fd8051713bd\nSHA256: c6dc594d9eb0b0225efaac5996983ad1df9821e4ed2e829951adb7d464e78864\nSHA512: c1c138c18038a1272e93cd7c8512a4ec6a5e1c1c503538399ed909e22dc63fdfed9718e671cc75a902466bf713b99282d8020ac829b7351d7ffc9668e00ca1c3\nHomepage: http://www.openssh.com/\nDescription: secure shell (SSH) client, for secure access to remote machines\nTask: standard, server-minimal\nDescription-md5: 8cde3280ebad71c16b3e8c661dae6c6d"
+}

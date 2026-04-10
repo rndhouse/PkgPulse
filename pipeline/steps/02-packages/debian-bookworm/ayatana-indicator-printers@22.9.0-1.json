@@ -1,0 +1,8 @@
+{
+  "package_id": "ayatana-indicator-printers@22.9.0-1",
+  "homepage": "https://github.com/AyatanaIndicators/ayatana-indicator-printers",
+  "maintainer": "Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fb0c1293b9ff16d67b94c2307a0d5262a3586c54230aa596c01ab4ba7cc1561d",
+  "raw_entry": "Package: ayatana-indicator-printers\nVersion: 22.9.0-1\nInstalled-Size: 551\nMaintainer: Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: indicator-printers\nDepends: libayatana-common0 (>= 0.9.4), libc6 (>= 2.34), libcups2 (>= 1.6.0), libglib2.0-0 (>= 2.43.2), init-system-helpers (>= 1.52), ayatana-indicator-common (>= 0.8.0)\nRecommends: system-config-printer\nSuggests: cups (>= 1.5)\nBreaks: indicator-printers\nDescription: Ayatana Indicator showing active print jobs\nHomepage: https://github.com/AyatanaIndicators/ayatana-indicator-printers\nDescription-md5: 0f23c3f3ccdaf33ca86fd579568ba317\nTag: uitoolkit::gtk\nSection: x11\nPriority: optional\nFilename: pool/main/a/ayatana-indicator-printers/ayatana-indicator-printers_22.9.0-1_amd64.deb\nSize: 39868\nMD5sum: d9d079fa08f0811b5de802154b627ddd\nSHA256: fb0c1293b9ff16d67b94c2307a0d5262a3586c54230aa596c01ab4ba7cc1561d"
+}

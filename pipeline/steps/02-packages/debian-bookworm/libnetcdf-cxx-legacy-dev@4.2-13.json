@@ -1,0 +1,8 @@
+{
+  "package_id": "libnetcdf-cxx-legacy-dev@4.2-13",
+  "homepage": "http://www.unidata.ucar.edu/software/netcdf/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "aaa65f0c7bc309981ea9401cba5a1dacbb5f77323287e1f88ec3de95dd599b8f",
+  "raw_entry": "Package: libnetcdf-cxx-legacy-dev\nSource: netcdf-cxx-legacy\nVersion: 4.2-13\nInstalled-Size: 285\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libnetcdf-dev (<< 1:4.3.3.1+ds-1~), netcdf-doc (<< 1:4.3.3.1+ds-1~)\nDepends: libnetcdf-c++4 (= 4.2-13), libnetcdf-dev\nBreaks: libnetcdf-dev (<< 1:4.3.3.1+ds-1~), netcdf-doc (<< 1:4.3.3.1+ds-1~)\nDescription: legacy NetCDF C++ interface - development files\nHomepage: http://www.unidata.ucar.edu/software/netcdf/\nDescription-md5: 0112fca6d679f102d841ddefa4d9a768\nTag: devel::lang:c++, devel::library, implemented-in::c++, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/n/netcdf-cxx-legacy/libnetcdf-cxx-legacy-dev_4.2-13_amd64.deb\nSize: 52308\nMD5sum: 8efd0a62021557a8c3840dc5dc6323c8\nSHA256: aaa65f0c7bc309981ea9401cba5a1dacbb5f77323287e1f88ec3de95dd599b8f"
+}

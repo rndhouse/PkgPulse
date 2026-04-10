@@ -1,0 +1,8 @@
+{
+  "package_id": "science-dataacquisition@1.14.5",
+  "homepage": "https://wiki.debian.org/DebianScience/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9c8fef9685b9f87a62057bfe6ff0b32f3b0cf32356782c6df54256ee2c653a44",
+  "raw_entry": "Package: science-dataacquisition\nSource: debian-science\nVersion: 1.14.5\nInstalled-Size: 31\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: science-config (= 1.14.5), science-tasks (= 1.14.5)\nRecommends: clickhouse-tools, csvkit, engauge-digitizer, filo, g3data, ghkl, jaaa, libfreenect-dev, libgetdata-tools, lxi-tools, netcdf-bin, open3d-gui, open3d-tools, python3-pyvisa, segyio-bin, vnlog, xlsx2csv, xyscan\nSuggests: binoculars, epics, gnudatalanguage, gpsd, hart, linux-image-2.6-rt, mx-dataacquisition, opendap, plot-digitizer, python3-pytango, python3-sardana, python3-streamz, python3-taurus, qtdmm, rt-tests, tango-accesscontrol, tango-db, tango-starter, xenomai-runtime\nDescription: Debian Science data acquisition packages\nHomepage: https://wiki.debian.org/DebianScience/\nDescription-md5: 54fc379349ef51d233f06bdeb40d026d\nTag: role::metapackage, suite::debian\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-science/science-dataacquisition_1.14.5_all.deb\nSize: 10492\nMD5sum: a2189210a6b6e8fabb86114660a441d1\nSHA256: 9c8fef9685b9f87a62057bfe6ff0b32f3b0cf32356782c6df54256ee2c653a44"
+}

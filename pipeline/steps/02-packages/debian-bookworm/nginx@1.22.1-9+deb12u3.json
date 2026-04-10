@@ -1,0 +1,8 @@
+{
+  "package_id": "nginx@1.22.1-9+deb12u3",
+  "homepage": "https://nginx.org",
+  "maintainer": "Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "cba42902e1c113fdadfdd45dd33e55a42771bdbfc072e774612234782bdc0aae",
+  "raw_entry": "Package: nginx\nVersion: 1.22.1-9+deb12u3\nInstalled-Size: 1330\nMaintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: nginx-core (<< 1.22.1-6~), nginx-extras (<< 1.22.1-6~), nginx-light (<< 1.22.1-6~)\nProvides: httpd, httpd-cgi, nginx-abi-1.22.1-7\nDepends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libpcre2-8-0 (>= 10.22), libssl3 (>= 3.0.0), zlib1g (>= 1:1.1.4), iproute2, nginx-common (<< 1.22.1-9+deb12u3.1~), nginx-common (>= 1.22.1-9+deb12u3)\nBreaks: nginx-core (<< 1.22.1-6~), nginx-extras (<< 1.22.1-6~), nginx-light (<< 1.22.1-6~)\nDescription: small, powerful, scalable web/proxy server\nHomepage: https://nginx.org\nDescription-md5: cb534cf82475d3e706f730549c99229f\nTag: implemented-in::c, interface::daemon, network::server, network::service,\n protocol::http, role::program, use::proxying\nSection: httpd\nPriority: optional\nFilename: pool/main/n/nginx/nginx_1.22.1-9+deb12u3_amd64.deb\nSize: 527996\nMD5sum: 1f5b72ff02c42e3794ae545eda99fd00\nSHA256: cba42902e1c113fdadfdd45dd33e55a42771bdbfc072e774612234782bdc0aae"
+}

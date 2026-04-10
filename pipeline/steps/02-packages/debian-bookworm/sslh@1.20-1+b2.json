@@ -1,0 +1,8 @@
+{
+  "package_id": "sslh@1.20-1+b2",
+  "homepage": "http://www.rutschle.net/tech/sslh/README.html",
+  "maintainer": "Don Armstrong <don@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4024f4fd3ea51f8b2d30abd261ebae07cde572fe38371699f991b0e878ad9bf0",
+  "raw_entry": "Package: sslh\nSource: sslh (1.20-1)\nVersion: 1.20-1+b2\nInstalled-Size: 178\nMaintainer: Don Armstrong <don@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcap2 (>= 1:2.10), libconfig9, libpcre3, libwrap0 (>= 7.6-4~), debconf (>= 0.5), init-system-helpers (>= 1.51), adduser, lsb-base (>= 3.0-6), update-inetd\nRecommends: apache2 | httpd, openssh-server | ssh-server\nSuggests: openbsd-inetd | inet-superserver\nConflicts: libnet-proxy-perl\nDescription: Applicative protocol multiplexer\nHomepage: http://www.rutschle.net/tech/sslh/README.html\nDescription-md5: f4689a572a444f710de3ad341846f07b\nTag: implemented-in::c, interface::daemon, network::server, network::vpn,\n protocol::ssh, protocol::ssl, role::program, scope::utility\nSection: net\nPriority: optional\nFilename: pool/main/s/sslh/sslh_1.20-1+b2_amd64.deb\nSize: 54408\nMD5sum: 83d2f4be6429032ac4a96a3d2b787b82\nSHA256: 4024f4fd3ea51f8b2d30abd261ebae07cde572fe38371699f991b0e878ad9bf0"
+}

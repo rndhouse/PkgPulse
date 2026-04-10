@@ -1,0 +1,8 @@
+{
+  "package_id": "libhdf5-cpp-103-1@1.10.8+repack1-1",
+  "homepage": "http://hdfgroup.org/HDF5/",
+  "maintainer": "Gilles Filippini <pini@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a8f3330f697b439927e754e18e84c8210818c8c1b519aff18ec246a26044c1bf",
+  "raw_entry": "Package: libhdf5-cpp-103-1\nSource: hdf5\nVersion: 1.10.8+repack1-1\nInstalled-Size: 592\nMaintainer: Gilles Filippini <pini@debian.org>\nArchitecture: amd64\nReplaces: libhdf5-cpp-103 (<< 1.10.5)\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libhdf5-103-1, libstdc++6 (>= 5.2)\nBreaks: libhdf5-cpp-103 (<< 1.10.5)\nDescription: HDF5 - C++ runtime files - serial version\nMulti-Arch: same\nHomepage: http://hdfgroup.org/HDF5/\nDescription-md5: f98ebd9a835975b2031fe61ea3c6da71\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/h/hdf5/libhdf5-cpp-103-1_1.10.8+repack1-1_amd64.deb\nSize: 128304\nMD5sum: 84a90e2e9cf836f2669348e1867be833\nSHA256: a8f3330f697b439927e754e18e84c8210818c8c1b519aff18ec246a26044c1bf"
+}

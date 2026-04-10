@@ -1,0 +1,8 @@
+{
+  "package_id": "di-netboot-assistant@0.78~deb12u1",
+  "homepage": "https://wiki.debian.org/DebianInstaller/NetbootAssistant",
+  "maintainer": "Debian Install System Team <debian-boot@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "48f7e683af9abf2cf56cf4260d25c40e1b065420dc57832a4edf55c32faf5a23",
+  "raw_entry": "Package: di-netboot-assistant\nVersion: 0.78~deb12u1\nInstalled-Size: 177\nMaintainer: Debian Install System Team <debian-boot@lists.debian.org>\nArchitecture: all\nDepends: ca-certificates, wget | curl, binutils\nRecommends: tftpd-hpa | atftpd | dnsmasq\nSuggests: dnsmasq | kea | isc-dhcp-server | udhcpd, syslinux, vim-addon-manager\nDescription: Debian-Installer netboot assistant\nHomepage: https://wiki.debian.org/DebianInstaller/NetbootAssistant\nDescription-md5: 7cec50d96a813f436c4b0bfa50531181\nTag: admin::boot, admin::install, implemented-in::shell,\n interface::commandline, role::program, use::downloading\nSection: utils\nPriority: optional\nFilename: pool/main/d/di-netboot-assistant/di-netboot-assistant_0.78~deb12u1_all.deb\nSize: 42212\nMD5sum: 5c244a04bb461c670a8fa6a5671be59a\nSHA256: 48f7e683af9abf2cf56cf4260d25c40e1b065420dc57832a4edf55c32faf5a23"
+}

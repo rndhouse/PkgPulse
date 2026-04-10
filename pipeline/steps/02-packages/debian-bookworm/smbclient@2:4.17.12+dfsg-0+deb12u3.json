@@ -1,0 +1,8 @@
+{
+  "package_id": "smbclient@2:4.17.12+dfsg-0+deb12u3",
+  "homepage": "https://www.samba.org",
+  "maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7f016a0b9c7993a750058ec7e39707c07fa564e2b6d9c6534d1367e67d8d8336",
+  "raw_entry": "Package: smbclient\nSource: samba\nVersion: 2:4.17.12+dfsg-0+deb12u3\nInstalled-Size: 1979\nMaintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: samba-client\nDepends: samba-common (= 2:4.17.12+dfsg-0+deb12u3), samba-libs (= 2:4.17.12+dfsg-0+deb12u3), libarchive13 (>= 3.0.4), libbsd0 (>= 0.0), libc6 (>= 2.34), libgnutls30 (>= 3.7.0), libpopt0 (>= 1.14), libreadline8 (>= 6.0), libsmbclient (>= 2:4.10.0+dfsg), libtalloc2 (>= 2.3.4~), libtevent0 (>= 0.13.0~)\nSuggests: cifs-utils, heimdal-clients\nDescription: command-line SMB/CIFS clients for Unix\nHomepage: https://www.samba.org\nDescription-md5: 476018eed30b7f1e76b02afe22aaf008\nTag: implemented-in::c, interface::commandline, interface::text-mode,\n network::client, protocol::smb, role::program, suite::samba,\n uitoolkit::ncurses, use::browsing\nSection: net\nPriority: optional\nFilename: pool/main/s/samba/smbclient_4.17.12+dfsg-0+deb12u3_amd64.deb\nSize: 443128\nMD5sum: f4c8d7f13356edfc2770943c378e1a0b\nSHA256: 7f016a0b9c7993a750058ec7e39707c07fa564e2b6d9c6534d1367e67d8d8336"
+}

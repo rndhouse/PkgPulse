@@ -1,0 +1,8 @@
+{
+  "package_id": "libgcc-11-dev@11.3.0-12",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ca9f6d0e48c482e32b5198b4dd6bd406b4eeb79b8557acc7ce4e89697cd6afa0",
+  "raw_entry": "Package: libgcc-11-dev\nSource: gcc-11\nVersion: 11.3.0-12\nInstalled-Size: 13732\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nReplaces: libtsan0 (<< 11.2.0-11)\nDepends: gcc-11-base (= 11.3.0-12), libgcc-s1 (>= 11.3.0-12), libgomp1 (>= 11.3.0-12), libitm1 (>= 11.3.0-12), libatomic1 (>= 11.3.0-12), libasan6 (>= 11.3.0-12), liblsan0 (>= 11.3.0-12), libtsan0 (>= 11.3.0-12), libubsan1 (>= 11.3.0-12), libquadmath0 (>= 11.3.0-12)\nRecommends: libc6-dev (>= 2.23-1~)\nBreaks: libtsan0 (<< 11.2.0-11)\nDescription: GCC support library (development files)\nMulti-Arch: same\nHomepage: http://gcc.gnu.org/\nDescription-md5: 4ab7cb439b47e1d0796fbaf8447229ac\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gcc-11/libgcc-11-dev_11.3.0-12_amd64.deb\nSize: 2364840\nMD5sum: 353c4ab685b169248b7dfa611092f835\nSHA256: ca9f6d0e48c482e32b5198b4dd6bd406b4eeb79b8557acc7ce4e89697cd6afa0"
+}

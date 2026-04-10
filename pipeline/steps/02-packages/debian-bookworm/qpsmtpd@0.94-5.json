@@ -1,0 +1,8 @@
+{
+  "package_id": "qpsmtpd@0.94-5",
+  "homepage": "http://smtpd.develooper.com/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5921219c9324bcdf820daefb2686438aed4261dd3799e6aa319c718846f257fd",
+  "raw_entry": "Package: qpsmtpd\nVersion: 0.94-5\nInstalled-Size: 996\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: debconf (>= 1.0.0), perl:any, adduser (>= 3.0), libdigest-hmac-perl, libmail-spf-perl (>= 2.8.0), libnet-dns-perl, libnet-perl, libmailtools-perl, libipc-shareable-perl, libclamav-client-perl, libsocket6-perl, libio-socket-inet6-perl, lsb-base\nSuggests: spamassassin (>= 3.0.0), clamav-daemon, tinycdb, libnet-ldap-perl\nDescription: Flexible SMTP daemon for network-level spam detection\nHomepage: http://smtpd.develooper.com/\nDescription-md5: 9047d0dbdf28ebebb1e89abaf63105ed\nTag: interface::daemon, mail::filters, protocol::smtp, role::program,\n works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/q/qpsmtpd/qpsmtpd_0.94-5_all.deb\nSize: 264664\nMD5sum: 12416ee1ef3735b2e356138e626fc8fa\nSHA256: 5921219c9324bcdf820daefb2686438aed4261dd3799e6aa319c718846f257fd"
+}

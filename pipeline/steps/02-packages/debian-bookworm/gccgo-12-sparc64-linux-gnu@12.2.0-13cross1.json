@@ -1,0 +1,8 @@
+{
+  "package_id": "gccgo-12-sparc64-linux-gnu@12.2.0-13cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3f027cef52254f6b875b52da96be3a3ec835cf9e545b2c3b1e7f6a836e546a06",
+  "raw_entry": "Package: gccgo-12-sparc64-linux-gnu\nSource: gcc-12-cross-ports (12)\nVersion: 12.2.0-13cross1\nInstalled-Size: 23452\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-12-sparc64-linux-gnu-base (= 12.2.0-13cross1), gcc-12-sparc64-linux-gnu (= 12.2.0-13cross1), libgo-12-dev-sparc64-cross (>= 12), libc6-dev-sparc64-cross (>= 2.23-1~), libc6 (>= 2.36), libgmp10 (>= 2:6.2.1+dfsg1), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: gccgo-12-doc\nConflicts: golang-go (<< 2:1.3.3-1ubuntu2)\nDescription: GNU Go compiler\nMulti-Arch: foreign\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-13)\nDescription-md5: 58c2a4ce4d3fe6815f7a6ee86b4db16d\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-ports/gccgo-12-sparc64-linux-gnu_12.2.0-13cross1_amd64.deb\nSize: 7951192\nMD5sum: bb62db688dac390719c47ac96bed4de6\nSHA256: 3f027cef52254f6b875b52da96be3a3ec835cf9e545b2c3b1e7f6a836e546a06"
+}

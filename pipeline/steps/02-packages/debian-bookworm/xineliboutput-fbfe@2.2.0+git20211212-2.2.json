@@ -1,0 +1,8 @@
+{
+  "package_id": "xineliboutput-fbfe@2.2.0+git20211212-2.2",
+  "homepage": "http://sourceforge.net/projects/xineliboutput",
+  "maintainer": "Debian VDR Team <pkg-vdr-dvb-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9c2fe93d4a212002474d9cbf08d15ef7531291133f6cbda3538d371aee23cefe",
+  "raw_entry": "Package: xineliboutput-fbfe\nSource: vdr-plugin-xineliboutput\nVersion: 2.2.0+git20211212-2.2\nInstalled-Size: 270\nMaintainer: Debian VDR Team <pkg-vdr-dvb-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: xineliboutput-sxfe (<< 2.2.0+git20211212-2.1)\nDepends: libc6 (>= 2.34), libcec6 (>= 6.0.2), libjpeg62-turbo (>= 1.3.1), libxine2 (>= 1.2.0), libxine2-xvdr (= 2.2.0+git20211212-2.2), libxine2-console\nBreaks: xineliboutput-sxfe (<< 2.2.0+git20211212-2.1)\nDescription: Remote Framebuffer frontend for vdr-plugin-xineliboutput\nHomepage: http://sourceforge.net/projects/xineliboutput\nDescription-md5: d596be84dc2b6d9650d5715ae6d73ef1\nSection: video\nPriority: optional\nFilename: pool/main/v/vdr-plugin-xineliboutput/xineliboutput-fbfe_2.2.0+git20211212-2.2_amd64.deb\nSize: 75952\nMD5sum: 0cb30e40c8619ff23ea79552ba00b4ba\nSHA256: 9c2fe93d4a212002474d9cbf08d15ef7531291133f6cbda3538d371aee23cefe"
+}

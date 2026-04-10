@@ -1,0 +1,8 @@
+{
+  "package_id": "libhx509-5-heimdal@7.8.git20221117.28daf24+dfsg-2",
+  "homepage": "http://www.h5l.org/",
+  "maintainer": "Brian May <bam@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5037a9e91be36f16efb9cc99c0a4e9dc7e3ffd5b1cab37cafb99a8da9d80c349",
+  "raw_entry": "Package: libhx509-5-heimdal\nSource: heimdal\nVersion: 7.8.git20221117.28daf24+dfsg-2\nInstalled-Size: 347\nMaintainer: Brian May <bam@debian.org>\nArchitecture: amd64\nDepends: libasn1-8-heimdal (>= 1.4.0+git20110226), libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libhcrypto5-heimdal (>= 1.4.0+git20110226), libheimbase1-heimdal (>= 1.6~git20131117), libroken19-heimdal (>= 1.7~git20150920), libwind0-heimdal (>= 1.4.0+git20110226)\nDescription: Heimdal Kerberos - X509 support library\nMulti-Arch: same\nHomepage: http://www.h5l.org/\nDescription-md5: dea700b25446cf97ce3dbf1b8546ecbb\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/h/heimdal/libhx509-5-heimdal_7.8.git20221117.28daf24+dfsg-2_amd64.deb\nSize: 113772\nMD5sum: 695b5f42b4937ca3c0b90ba174c5afa6\nSHA256: 5037a9e91be36f16efb9cc99c0a4e9dc7e3ffd5b1cab37cafb99a8da9d80c349"
+}

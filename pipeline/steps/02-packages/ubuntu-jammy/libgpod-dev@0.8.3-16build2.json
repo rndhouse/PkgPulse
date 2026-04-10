@@ -1,0 +1,8 @@
+{
+  "package_id": "libgpod-dev@0.8.3-16build2",
+  "homepage": "http://www.gtkpod.org/wiki/Libgpod",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "sha256": "26b9b3cf29156dec2229d069ac68cab071893e672119c804bd1bb980ed8fa088",
+  "raw_entry": "Package: libgpod-dev\nArchitecture: amd64\nVersion: 0.8.3-16build2\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: libgpod\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian QA Group <packages@qa.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 837\nDepends: libgpod4 (= 0.8.3-16build2), libglib2.0-dev, libgdk-pixbuf-2.0-dev | libgdk-pixbuf2.0-dev, libimobiledevice-dev\nSuggests: libgpod-doc\nBreaks: libgpod-nogtk-dev (<< 0.8.3-8.1~)\nReplaces: libgpod-nogtk-dev (<< 0.8.3-8.1~)\nFilename: pool/main/libg/libgpod/libgpod-dev_0.8.3-16build2_amd64.deb\nSize: 236406\nMD5sum: c021a7ee59eea070da0168afe6c4e1a0\nSHA1: 80d693d97df00a9815d7b134c11b7bfe145b828c\nSHA256: 26b9b3cf29156dec2229d069ac68cab071893e672119c804bd1bb980ed8fa088\nSHA512: 8a976878fa64c1bcd16ac91563b52b20cefd44d4acd21b8a3b3ccd081fafabe35a1d3fdfebd766a69a943f8253aa8f817e308e61ecd770f107668c82ce8c60ea\nHomepage: http://www.gtkpod.org/wiki/Libgpod\nDescription: development files for libgpod\nDescription-md5: 344168e89c989d05df365c2e722e3f86"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "qt3d5-dev-tools@5.15.8+dfsg-2",
+  "homepage": "https://doc.qt.io/qt-5/qt3d-index.html",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "578f110f07e38df4f140b071fc771c63afe92c0923f5b266cfa63dfaea2e32da",
+  "raw_entry": "Package: qt3d5-dev-tools\nSource: qt3d-opensource-src\nVersion: 5.15.8+dfsg-2\nInstalled-Size: 218\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: qt3d-assimpsceneio-plugin (<< 5.9.0+dfsg-1~), qt3d-gltfsceneio-plugin (<< 5.9.2+dfsg-1~)\nDepends: libassimp5 (>= 5.2.5~ds0), libc6 (>= 2.34), libqt5core5a (>= 5.15.8+dfsg~), libstdc++6 (>= 5.2)\nBreaks: qt3d-assimpsceneio-plugin (<< 5.9.0+dfsg-1~), qt3d-gltfsceneio-plugin (<< 5.9.2+dfsg-1~)\nDescription: Qt 3D development tools\nMulti-Arch: foreign\nHomepage: https://doc.qt.io/qt-5/qt3d-index.html\nDescription-md5: 7346385409b850f61df3e3c7dc76ff3d\nTag: uitoolkit::qt\nSection: devel\nPriority: optional\nFilename: pool/main/q/qt3d-opensource-src/qt3d5-dev-tools_5.15.8+dfsg-2_amd64.deb\nSize: 69916\nMD5sum: 0eeaa0af80358021e3622d0292a6519e\nSHA256: 578f110f07e38df4f140b071fc771c63afe92c0923f5b266cfa63dfaea2e32da"
+}

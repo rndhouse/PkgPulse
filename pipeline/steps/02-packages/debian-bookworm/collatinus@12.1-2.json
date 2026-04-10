@@ -1,0 +1,8 @@
+{
+  "package_id": "collatinus@12.1-2",
+  "homepage": null,
+  "maintainer": "Georges Khaznadar <georgesk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "072a616937a918616141856717a46b4f958706efe632194737d565b21c71d782",
+  "raw_entry": "Package: collatinus\nVersion: 12.1-2\nInstalled-Size: 14484\nMaintainer: Georges Khaznadar <georgesk@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5network5 (>= 5.0.2), libqt5printsupport5 (>= 5.0.2), libqt5widgets5 (>= 5.0.2), libquazip5-1 (>= 0.7.3), libstdc++6 (>= 5), locales, djvulibre-bin, djview4 | djview\nRecommends: felix-latin-data\nConflicts: collatinus-doc (<< 9.4), collatinus7, collatinus8, collatinus9 (<< 9.4)\nDescription: lemmatisation of latin text\nDescription-md5: 2b502b7be683c2b8175e8307263d0e4c\nTag: field::linguistics, implemented-in::c++, interface::graphical,\n interface::x11, role::program, scope::application, uitoolkit::qt,\n use::learning, x11::application\nSection: text\nPriority: optional\nFilename: pool/main/c/collatinus/collatinus_12.1-2_amd64.deb\nSize: 3454256\nMD5sum: 343c85e5b9b230dcd65543995b253ea5\nSHA256: 072a616937a918616141856717a46b4f958706efe632194737d565b21c71d782"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libefiboot-dev@37-6ubuntu2",
+  "homepage": "https://github.com/rhinstaller/efivar",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian UEFI Maintainers <debian-efi@lists.debian.org>",
+  "sha256": "a9cc8d58d3231bfed73b8e07543e1c7f4c08cc0a92e9264acb8e686f42f13f93",
+  "raw_entry": "Package: libefiboot-dev\nArchitecture: amd64\nVersion: 37-6ubuntu2\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: efivar\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian UEFI Maintainers <debian-efi@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 30\nDepends: libefiboot1 (= 37-6ubuntu2)\nConflicts: libefivar-dev (<< 27-1)\nReplaces: libefivar-dev (<< 27-1)\nFilename: pool/main/e/efivar/libefiboot-dev_37-6ubuntu2_amd64.deb\nSize: 3154\nMD5sum: 7b6768aa4e05f767badcef15dcf83e86\nSHA1: 06f24e099a0b42f218e4c3387959b0f33f1b4c24\nSHA256: a9cc8d58d3231bfed73b8e07543e1c7f4c08cc0a92e9264acb8e686f42f13f93\nSHA512: 654ca602e17766ad50cbf30d841e845c22c03bc364f65aab095b643758bb6892660157a12dcccf82a41ed51b501842839db38f07be0c1fb89d75d350284a37d4\nHomepage: https://github.com/rhinstaller/efivar\nDescription: Development headers for libefiboot\nDescription-md5: b8d9456f2a1792649b3d2002a90ee90d"
+}

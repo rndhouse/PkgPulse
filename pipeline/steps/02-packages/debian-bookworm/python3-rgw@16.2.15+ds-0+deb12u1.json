@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-rgw@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "87ada61f55ddddedebf3f50ce53f0dfab0e41691918e16db4b416f382c7f6af4",
+  "raw_entry": "Package: python3-rgw\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 331\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: librgw2 (>= 16.2.15+ds-0+deb12u1), python3-rados (= 16.2.15+ds-0+deb12u1), python3 (<< 3.12), python3 (>= 3.11~), libc6 (>= 2.14)\nDescription: Python 3 libraries for the Ceph librgw library\nHomepage: http://ceph.com/\nDescription-md5: 06f6fa39d546967387c6ab7f058abce7\nSection: python\nPriority: optional\nFilename: pool/main/c/ceph/python3-rgw_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 113424\nMD5sum: b499f3c21189dc666b7dc2d7e2586e12\nSHA256: 87ada61f55ddddedebf3f50ce53f0dfab0e41691918e16db4b416f382c7f6af4"
+}

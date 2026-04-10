@@ -1,0 +1,8 @@
+{
+  "package_id": "homer-api@5.0.6+dfsg2-3.2",
+  "homepage": "http://sipcapture.org",
+  "maintainer": "Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2e4a59b7f874893cd1c805acf5b23457a3c41c582ebb1e39210492e9db28c22d",
+  "raw_entry": "Package: homer-api\nVersion: 5.0.6+dfsg2-3.2\nInstalled-Size: 1159\nMaintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: apache2 (>= 2.4.6-4~) | httpd, adduser, apache | apache-ssl | apache-perl | apache2 | httpd-cgi, php | php5 | php-cgi | libapache2-mod-php, kamailio (>= 4.3.0), kamailio-extra-modules (>= 4.3.0), kamailio-geoip-modules (>= 4.3.0), homer-api-datastore\nRecommends: homer-ui\nSuggests: captagent\nDescription: HOMER Capture Node REST API\nHomepage: http://sipcapture.org\nDescription-md5: 9dcaa022f54bfa69a5852e3e86a01d65\nSection: net\nPriority: optional\nFilename: pool/main/h/homer-api/homer-api_5.0.6+dfsg2-3.2_amd64.deb\nSize: 123972\nMD5sum: e071096d1e434379ad0a58b1f971fbab\nSHA256: 2e4a59b7f874893cd1c805acf5b23457a3c41c582ebb1e39210492e9db28c22d"
+}

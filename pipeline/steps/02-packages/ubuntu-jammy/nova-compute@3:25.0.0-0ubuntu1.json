@@ -1,0 +1,8 @@
+{
+  "package_id": "nova-compute@3:25.0.0-0ubuntu1",
+  "homepage": "https://launchpad.net/nova",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Openstack Maintainers <openstack@lists.launchpad.net>",
+  "sha256": "a17db18cc09da47c854ff43a4aa9f6d6e0a8d074fc5f19d34430800a817434a7",
+  "raw_entry": "Package: nova-compute\nArchitecture: all\nVersion: 3:25.0.0-0ubuntu1\nPriority: extra\nSection: net\nSource: nova\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Openstack Maintainers <openstack@lists.launchpad.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 65\nDepends: bridge-utils, nova-compute-kvm | nova-compute-hypervisor, python3-nova (= 3:25.0.0-0ubuntu1)\nFilename: pool/main/n/nova/nova-compute_25.0.0-0ubuntu1_all.deb\nSize: 8618\nMD5sum: f2b606d6bfc9db6994a410bb500d46c1\nSHA1: 1c6b50f002e12adeb9b1e0d47ab5a9a3c9042c6f\nSHA256: a17db18cc09da47c854ff43a4aa9f6d6e0a8d074fc5f19d34430800a817434a7\nSHA512: 71c1c44f904a0a0e620410b9e00c1ec660cb349f9fd90a64460b4f9cd8022b9ceeecc1c6538dcebdd7f4442480045c252994473d004efe8191892f758daa4ae1\nHomepage: https://launchpad.net/nova\nDescription: OpenStack Compute - compute node base\nDescription-md5: 3ba5242ed5b20ea217068529d959352e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gradle@4.4.1-18",
+  "homepage": "https://gradle.org",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2b51d8a2a87baee72370cbfdf5c049e391af952fdb99174930e69204c504ce2a",
+  "raw_entry": "Package: gradle\nVersion: 4.4.1-18\nInstalled-Size: 509\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libgradle-core-java (<< 1.12)\nDepends: default-jre-headless (>= 2:1.8) | java8-runtime-headless, libgradle-core-java (>= 4.4.1-18), libgradle-plugins-java (>= 4.4.1-18)\nSuggests: gradle-doc\nBreaks: gradle-debian-helper (<< 2.0~), libgradle-core-java (<< 1.12)\nDescription: Powerful build system for the JVM\nHomepage: https://gradle.org\nDescription-md5: dc7c348ba78fae9c679e7d8a527a89ff\nSection: java\nPriority: optional\nFilename: pool/main/g/gradle/gradle_4.4.1-18_all.deb\nSize: 397548\nMD5sum: 2e77fc5623cd251b6b30480fab5859c3\nSHA256: 2b51d8a2a87baee72370cbfdf5c049e391af952fdb99174930e69204c504ce2a"
+}

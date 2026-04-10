@@ -1,0 +1,8 @@
+{
+  "package_id": "monitoring-plugins-basic@2.3.3-5+deb12u2",
+  "homepage": "https://www.monitoring-plugins.org",
+  "maintainer": "Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "46a0dfe3134234b3810e771d1370cff3ac4796cb4e88a1ce93aacaedd4e9051b",
+  "raw_entry": "Package: monitoring-plugins-basic\nSource: monitoring-plugins\nVersion: 2.3.3-5+deb12u2\nInstalled-Size: 1955\nMaintainer: Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: nagios-plugins-basic\nDepends: iputils-ping, monitoring-plugins-common, procps, ucf, libc6 (>= 2.34), libssl3 (>= 3.0.0)\nRecommends: libcap2-bin\nSuggests: icinga2\nDescription: Plugins for nagios compatible monitoring systems (basic)\nHomepage: https://www.monitoring-plugins.org\nDescription-md5: 0ebf82c1421b961a4c00adda72f8022b\nTag: admin::monitoring, devel::lang:perl, devel::library, implemented-in::c,\n implemented-in::perl, interface::commandline, role::devel-lib,\n role::plugin, role::program, use::monitor\nSection: net\nPriority: optional\nFilename: pool/main/m/monitoring-plugins/monitoring-plugins-basic_2.3.3-5+deb12u2_amd64.deb\nSize: 285356\nMD5sum: 9811ff5f4b098a99dd50cab5bd45760c\nSHA256: 46a0dfe3134234b3810e771d1370cff3ac4796cb4e88a1ce93aacaedd4e9051b"
+}

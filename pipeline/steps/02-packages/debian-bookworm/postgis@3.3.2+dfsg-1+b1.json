@@ -1,0 +1,8 @@
+{
+  "package_id": "postgis@3.3.2+dfsg-1+b1",
+  "homepage": "http://postgis.net/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "75b1986aee2409d11f1a3f79ed29e53b2aa77209ba755f95990f74816e3bb3b5",
+  "raw_entry": "Package: postgis\nSource: postgis (3.3.2+dfsg-1)\nVersion: 3.3.2+dfsg-1+b1\nInstalled-Size: 361\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgdal32 (>= 2.0.1), libgeos-c1v5 (>= 3.6), libpq5, libproj25 (>= 5.2.0)\nRecommends: postgresql-postgis, postgis-doc\nDescription: Geographic objects support for PostgreSQL\nHomepage: http://postgis.net/\nDescription-md5: 8aab8a2ee2d60aceb4196de4389b1c02\nTag: field::geography, implemented-in::c, role::program, use::organizing\nSection: misc\nPriority: optional\nFilename: pool/main/p/postgis/postgis_3.3.2+dfsg-1+b1_amd64.deb\nSize: 132968\nMD5sum: eaf76d7beaf9de906bd8f7a63de1d2af\nSHA256: 75b1986aee2409d11f1a3f79ed29e53b2aa77209ba755f95990f74816e3bb3b5"
+}

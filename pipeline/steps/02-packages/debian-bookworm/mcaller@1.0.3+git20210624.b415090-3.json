@@ -1,0 +1,8 @@
+{
+  "package_id": "mcaller@1.0.3+git20210624.b415090-3",
+  "homepage": "https://github.com/al-mcintyre/mCaller",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0b7e322886b6f13c891a65fe9461c678e1839a5a5a841596269ca96f8b8a2cc7",
+  "raw_entry": "Package: mcaller\nVersion: 1.0.3+git20210624.b415090-3\nInstalled-Size: 83\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nDepends: python3, python3-sklearn, python3-h5py, python3-biopython, python3-matplotlib, python3-seaborn, python3-numpy, python3-pysam, python3-scipy, python3-pandas\nRecommends: nanopolish | poretools\nSuggests: graphmap, bwa\nDescription: find methylation in nanopore reads\nHomepage: https://github.com/al-mcintyre/mCaller\nDescription-md5: 21d7e8ff00b05a342e2b9b40a1f24fd8\nSection: science\nPriority: optional\nFilename: pool/main/m/mcaller/mcaller_1.0.3+git20210624.b415090-3_all.deb\nSize: 18984\nMD5sum: a8c24d9e9a52cea806516b5c50368ea0\nSHA256: 0b7e322886b6f13c891a65fe9461c678e1839a5a5a841596269ca96f8b8a2cc7"
+}

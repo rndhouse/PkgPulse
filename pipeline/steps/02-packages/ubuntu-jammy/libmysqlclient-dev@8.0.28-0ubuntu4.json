@@ -1,0 +1,8 @@
+{
+  "package_id": "libmysqlclient-dev@8.0.28-0ubuntu4",
+  "homepage": "http://dev.mysql.com/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>",
+  "sha256": "69f1eb5df64f6ca8c2c09f6395f24b5ce4ac568aebfc9679dd75944940e8c446",
+  "raw_entry": "Package: libmysqlclient-dev\nArchitecture: amd64\nVersion: 8.0.28-0ubuntu4\nPriority: optional\nSection: libdevel\nSource: mysql-8.0\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 8736\nDepends: libmysqlclient21 (= 8.0.28-0ubuntu4), libssl-dev, libzstd-dev, zlib1g-dev\nBreaks: libmysqld-dev (<< 8.0)\nReplaces: libmysqld-dev (<< 8.0)\nFilename: pool/main/m/mysql-8.0/libmysqlclient-dev_8.0.28-0ubuntu4_amd64.deb\nSize: 1567852\nMD5sum: 26ee8cef71f6a813059f45dfcc76f0fb\nSHA1: 4ea26c84b048035efb4809e6d8197002e92b649c\nSHA256: 69f1eb5df64f6ca8c2c09f6395f24b5ce4ac568aebfc9679dd75944940e8c446\nSHA512: 05565717cd3a38f4f852fd9e0ff58d4284adae053b86b97ea0d9c6cc1b91921973aa842fb4fdff89e0363cf67bf4f1265cf32d4afb50cbad373847dea20878c0\nHomepage: http://dev.mysql.com/\nDescription: MySQL database development files\nDescription-md5: 716f7a81dc4e3e8899c7eaa66b24736d"
+}

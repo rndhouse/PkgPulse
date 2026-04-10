@@ -1,0 +1,8 @@
+{
+  "package_id": "gpgsm@2.2.40-1.1+deb12u2",
+  "homepage": "https://www.gnupg.org/",
+  "maintainer": "Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "de6c4f4b26a0534a417f7bc0f9b70ae4dc865d9e1fd83aeb698a24bffea37f8c",
+  "raw_entry": "Package: gpgsm\nSource: gnupg2\nVersion: 2.2.40-1.1+deb12u2\nInstalled-Size: 993\nMaintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: gnupg2 (<< 2.1.10-2)\nDepends: gpgconf (= 2.2.40-1.1+deb12u2), libassuan0 (>= 2.5.0), libc6 (>= 2.34), libgcrypt20 (>= 1.10.0), libgpg-error0 (>= 1.42), libksba8 (>= 1.6.0), libreadline8 (>= 6.0)\nRecommends: gnupg (= 2.2.40-1.1+deb12u2)\nBreaks: gnupg2 (<< 2.1.10-2)\nDescription: GNU privacy guard - S/MIME version\nMulti-Arch: foreign\nHomepage: https://www.gnupg.org/\nDescription-md5: d09741caa0bbe13153a4e4c54325393d\nTag: implemented-in::c, interface::commandline, role::program,\n scope::utility, security::cryptography, suite::gnu, works-with::file,\n works-with::text\nSection: utils\nPriority: optional\nFilename: pool/main/g/gnupg2/gpgsm_2.2.40-1.1+deb12u2_amd64.deb\nSize: 671420\nMD5sum: 8935109fc6c91ee6afb29c2f8ce8d592\nSHA256: de6c4f4b26a0534a417f7bc0f9b70ae4dc865d9e1fd83aeb698a24bffea37f8c"
+}

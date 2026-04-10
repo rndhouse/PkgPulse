@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-quickcheck+regex-dev@1.0.3-2",
+  "homepage": "https://github.com/BurntSushi/quickcheck",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "bd6f50d62de0ee0a2867612d616f9083093469bb7081c30279bdcde3e03bd94e",
+  "raw_entry": "Package: librust-quickcheck+regex-dev\nSource: rust-quickcheck\nVersion: 1.0.3-2\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-quickcheck-1+regex-dev (= 1.0.3-2), librust-quickcheck-1.0+regex-dev (= 1.0.3-2), librust-quickcheck-1.0.3+regex-dev (= 1.0.3-2)\nDepends: librust-quickcheck-dev (= 1.0.3-2), librust-env-logger-0.9+regex-dev | librust-env-logger-0.8+regex-dev (>= 0.8.2-~~)\nDescription: Automatic property based testing with shrinking - feature \"regex\"\nMulti-Arch: same\nHomepage: https://github.com/BurntSushi/quickcheck\nDescription-md5: 31fbc0ad7eda56303a3408e787be5eef\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-quickcheck/librust-quickcheck+regex-dev_1.0.3-2_amd64.deb\nSize: 1240\nMD5sum: 608dd071c351caea29e34fda6cb84641\nSHA256: bd6f50d62de0ee0a2867612d616f9083093469bb7081c30279bdcde3e03bd94e"
+}

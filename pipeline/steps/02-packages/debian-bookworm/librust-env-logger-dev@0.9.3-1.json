@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-env-logger-dev@0.9.3-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "2c6759071d177cf95a36213715c2fcd39a67ec41b2c8d9e390c6a73b3aac28cc",
+  "raw_entry": "Package: librust-env-logger-dev\nSource: rust-env-logger\nVersion: 0.9.3-1\nInstalled-Size: 176\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-env-logger-0-dev (= 0.9.3-1), librust-env-logger-0.9-dev (= 0.9.3-1), librust-env-logger-0.9.3-dev (= 0.9.3-1)\nDepends: librust-log-0.4+default-dev (>= 0.4.8-~~), librust-log-0.4+std-dev (>= 0.4.8-~~)\nRecommends: librust-env-logger+default-dev (= 0.9.3-1)\nSuggests: librust-env-logger+atty-dev (= 0.9.3-1), librust-env-logger+humantime-dev (= 0.9.3-1), librust-env-logger+regex-dev (= 0.9.3-1), librust-env-logger+termcolor-dev (= 0.9.3-1)\nDescription: Log implementation configured via environment variable - Rust source code\nMulti-Arch: same\nDescription-md5: a8badda090f75a85f1fcdc1312b7cb92\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-env-logger/librust-env-logger-dev_0.9.3-1_amd64.deb\nSize: 30828\nMD5sum: 9f86c989716ef49b0740156b214a32a4\nSHA256: 2c6759071d177cf95a36213715c2fcd39a67ec41b2c8d9e390c6a73b3aac28cc"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "clickhouse-server@18.16.1+ds-7.3+b2",
+  "homepage": "https://clickhouse.yandex/",
+  "maintainer": "Alexander GQ Gerasiov <gq@debian.org>",
+  "original_maintainer": null,
+  "sha256": "343046f3c71fab487838cb3da1bd1c14ca0090b5f63bcb245b637de0324e677b",
+  "raw_entry": "Package: clickhouse-server\nSource: clickhouse (18.16.1+ds-7.3)\nVersion: 18.16.1+ds-7.3+b2\nInstalled-Size: 1212\nMaintainer: Alexander GQ Gerasiov <gq@debian.org>\nArchitecture: amd64\nDepends: clickhouse-common (= 18.16.1+ds-7.3+b2), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libjemalloc2 (>= 5.0.0), libpocofoundation80 (>= 1.11.0), libpoconet80 (>= 1.11.0), libpoconetssl80 (>= 1.11.0), libpocoutil80 (>= 1.11.0), libpocoxml80 (>= 1.11.0), libre2-9 (>= 0+hg23), libstdc++6 (>= 12.2.0-9), zlib1g (>= 1:1.1.4), adduser\nRecommends: clickhouse-client (= 18.16.1+ds-7.3+b2)\nDescription: column-oriented database system (server runner)\nHomepage: https://clickhouse.yandex/\nDescription-md5: 40ffe1390c0d529d732668d8ed763668\nSection: database\nPriority: optional\nFilename: pool/main/c/clickhouse/clickhouse-server_18.16.1+ds-7.3+b2_amd64.deb\nSize: 359152\nMD5sum: a719034fde248fed7a93fb1104deccbe\nSHA256: 343046f3c71fab487838cb3da1bd1c14ca0090b5f63bcb245b637de0324e677b"
+}

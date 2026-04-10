@@ -1,0 +1,8 @@
+{
+  "package_id": "icedtea-netx@1.8.8-2",
+  "homepage": "https://github.com/AdoptOpenJDK/IcedTea-Web",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8f84a0ca44cacb499b74e70c9cd7130903c3074adc18dbdbe4fabdf5e9e3da85",
+  "raw_entry": "Package: icedtea-netx\nSource: icedtea-web\nVersion: 1.8.8-2\nInstalled-Size: 1972\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: icedtea-netx-common (<< 1.7.1-1~), openjdk-6-jre (<< 6b18-1.8.7-3), openjdk-6-jre-headless (<< 6b18-1.8.7-3)\nProvides: icedtea-netx-common\nDepends: default-jre, librhino-java, libtagsoup-java\nBreaks: icedtea-netx-common (<< 1.7.1-1~), openjdk-6-jre (<< 6b18-1.8.7-3), openjdk-6-jre-headless (<< 6b18-1.8.7-3)\nDescription: Implementation of the Java Network Launching Protocol (JNLP)\nHomepage: https://github.com/AdoptOpenJDK/IcedTea-Web\nDescription-md5: b659364567afb3eaf45ea576931b0842\nSection: java\nPriority: optional\nFilename: pool/main/i/icedtea-web/icedtea-netx_1.8.8-2_all.deb\nSize: 1767756\nMD5sum: 5fdfb074da3cad545139481f0e097ab6\nSHA256: 8f84a0ca44cacb499b74e70c9cd7130903c3074adc18dbdbe4fabdf5e9e3da85"
+}

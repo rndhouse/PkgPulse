@@ -1,0 +1,8 @@
+{
+  "package_id": "mopidy-podcast@3.0.1-1",
+  "homepage": "https://github.com/tkem/mopidy-podcast",
+  "maintainer": "Stein Magnus Jodal <jodal@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7e158b706af057d568e69e67b571921debf87457278ce4cba527b6219bf84744",
+  "raw_entry": "Package: mopidy-podcast\nVersion: 3.0.1-1\nInstalled-Size: 152\nMaintainer: Stein Magnus Jodal <jodal@debian.org>\nArchitecture: all\nDepends: mopidy (>= 3.0.0), python3-cachetools, python3-pkg-resources, python3-pykka (>= 2.0.1), python3-uritools, python3:any, libjs-sphinxdoc (>= 4.3)\nBreaks: mopidy-podcast-gpodder (<< 2.0)\nDescription: Mopidy extension for searching and browsing podcasts\nHomepage: https://github.com/tkem/mopidy-podcast\nBuilt-Using: sphinx (= 4.5.0-3)\nDescription-md5: 2b4df444213662360b57c5ffc3350f09\nSection: sound\nPriority: optional\nFilename: pool/main/m/mopidy-podcast/mopidy-podcast_3.0.1-1_all.deb\nSize: 27432\nMD5sum: 0e96da2b261cc01325e75e3166692ba0\nSHA256: 7e158b706af057d568e69e67b571921debf87457278ce4cba527b6219bf84744"
+}

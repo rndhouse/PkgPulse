@@ -1,0 +1,8 @@
+{
+  "package_id": "nano@7.2-1+deb12u1",
+  "homepage": "https://www.nano-editor.org/",
+  "maintainer": "Jordi Mallach <jordi@debian.org>",
+  "original_maintainer": null,
+  "sha256": "45a9b3960aa5ac18552459225ec26800abb73fc2edd11626046daf6d968ac968",
+  "raw_entry": "Package: nano\nVersion: 7.2-1+deb12u1\nInstalled-Size: 2804\nMaintainer: Jordi Mallach <jordi@debian.org>\nArchitecture: amd64\nReplaces: nano-tiny (<< 2.8.6-2), pico\nDepends: libc6 (>= 2.34), libncursesw6 (>= 6), libtinfo6 (>= 6)\nSuggests: hunspell\nConflicts: pico\nBreaks: nano-tiny (<< 2.8.6-2)\nDescription: small, friendly text editor inspired by Pico\nHomepage: https://www.nano-editor.org/\nDescription-md5: af29527665aea4297c3c5acbb24cf1fa\nTag: implemented-in::c, interface::text-mode, role::program, scope::utility,\n suite::gnu, uitoolkit::ncurses, use::editing, works-with::text\nSection: editors\nPriority: important\nFilename: pool/main/n/nano/nano_7.2-1+deb12u1_amd64.deb\nSize: 689556\nMD5sum: 03eeaaa603022ccbd061c8a4751fc947\nSHA256: 45a9b3960aa5ac18552459225ec26800abb73fc2edd11626046daf6d968ac968"
+}

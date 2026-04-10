@@ -1,0 +1,8 @@
+{
+  "package_id": "x2gothinclient-minidesktop@1.5.0.1-10",
+  "homepage": "https://code.x2go.org/releases/source/x2gothinclient",
+  "maintainer": "Debian Remote Maintainers <debian-remote@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f6bc843ccfd01792e1b8ee70085e771f5d17e5a97d3405692930b6ec1dd62446",
+  "raw_entry": "Package: x2gothinclient-minidesktop\nSource: x2gothinclient\nVersion: 1.5.0.1-10\nInstalled-Size: 87\nMaintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>\nArchitecture: all\nReplaces: x2gothinclient-minidesktop-mate\nProvides: lightdm-greeter\nDepends: dconf-gsettings-backend | gsettings-backend, mate-desktop-environment-core, mate-icon-theme, mate-themes, mate-backgrounds, mate-media-pulse | hello, mate-settings-daemon-pulse | hello, murrine-themes, nuvola-icon-theme | hicolor-icon-theme, firefox-esr | firefox | chromium | x-www-browser, libglib2.0-bin, pavucontrol, pinentry-x2go, pulseaudio, xauth, xinit, x2gothinclient-common (>= 1.5.0.1-10), x2gothinclient-common (<< 1.5.0.1-10.1), lightdm\nPre-Depends: x2goclient\nRecommends: alsa-tools\nConflicts: x2gothinclient\nBreaks: x2gothinclient-minidesktop-mate\nDescription: Minimal desktop for X2Go Thin Client chroot (based on MATE)\nHomepage: https://code.x2go.org/releases/source/x2gothinclient\nDescription-md5: 9470ab90ac785b01691e22d73d7f3ae6\nSection: admin\nPriority: optional\nFilename: pool/main/x/x2gothinclient/x2gothinclient-minidesktop_1.5.0.1-10_all.deb\nSize: 22148\nMD5sum: 01d8c3638537003d91d87ad47774c70e\nSHA256: f6bc843ccfd01792e1b8ee70085e771f5d17e5a97d3405692930b6ec1dd62446"
+}

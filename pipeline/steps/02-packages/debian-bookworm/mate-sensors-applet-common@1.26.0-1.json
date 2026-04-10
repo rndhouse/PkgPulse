@@ -1,0 +1,8 @@
+{
+  "package_id": "mate-sensors-applet-common@1.26.0-1",
+  "homepage": "http://www.mate-desktop.org/",
+  "maintainer": "Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "91bbce6528a82fbeae6a236b3ea24bbeb0fa391f662b62d89fc2b3cb9af3a66f",
+  "raw_entry": "Package: mate-sensors-applet-common\nSource: mate-sensors-applet\nVersion: 1.26.0-1\nInstalled-Size: 4420\nMaintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>\nArchitecture: all\nReplaces: mate-sensors-applet (<< 1.9.0)\nDepends: dconf-gsettings-backend | gsettings-backend\nBreaks: mate-sensors-applet (<< 1.9.0)\nDescription: Display readings from hardware sensors in your MATE panel (common files)\nHomepage: http://www.mate-desktop.org/\nDescription-md5: e4c76cc2aa83bdb03da567c8b9533dda\nSection: x11\nPriority: optional\nFilename: pool/main/m/mate-sensors-applet/mate-sensors-applet-common_1.26.0-1_all.deb\nSize: 119420\nMD5sum: bc4ff6120a6aedc8f80e30a5ea82dbce\nSHA256: 91bbce6528a82fbeae6a236b3ea24bbeb0fa391f662b62d89fc2b3cb9af3a66f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libkrb5-dev@1.19.2-2",
+  "homepage": "http://web.mit.edu/kerberos/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Sam Hartman <hartmans@debian.org>",
+  "sha256": "058e0b6cf61b0aa44088c0eada65137b9773040ec07a2be1c147ff4c6abb2646",
+  "raw_entry": "Package: libkrb5-dev\nArchitecture: amd64\nVersion: 1.19.2-2\nMulti-Arch: same\nPriority: extra\nSection: libdevel\nSource: krb5\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Sam Hartman <hartmans@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 178\nDepends: krb5-multidev (= 1.19.2-2)\nSuggests: krb5-doc\nConflicts: heimdal-dev\nReplaces: krb5-multidev (<< 1.8+dfsg~alpha1-3)\nFilename: pool/main/k/krb5/libkrb5-dev_1.19.2-2_amd64.deb\nSize: 11968\nMD5sum: c34cc223544a54d10d21d9fa4e05f0b5\nSHA1: 6b51645330c7ced1b9f1d2d40f07b9b01441d08f\nSHA256: 058e0b6cf61b0aa44088c0eada65137b9773040ec07a2be1c147ff4c6abb2646\nSHA512: c9b34f7f2406550e43ca4106ba6c17e266c7f80bd100425160f569575de826a749b97cd78e54a95e532a5b0939b49b1420dc086685ebbbbdace7034e8499aedd\nHomepage: http://web.mit.edu/kerberos/\nDescription: headers and development libraries for MIT Kerberos\nDescription-md5: 2f88a00ff06db459d4a3aee80c1e2778"
+}

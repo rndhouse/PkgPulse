@@ -1,0 +1,8 @@
+{
+  "package_id": "berkeley-express@1.5.3+dfsg-3+b1",
+  "homepage": "http://bio.math.berkeley.edu/eXpress/index.html",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ee5573beead703122f930e6ea49d658fc1dbe8a2e4fc30f0bff467ee74db9f9c",
+  "raw_entry": "Package: berkeley-express\nSource: berkeley-express (1.5.3+dfsg-3)\nVersion: 1.5.3+dfsg-3+b1\nInstalled-Size: 730\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbamtools2.5.2 (>= 2.5.2+dfsg), libboost-filesystem1.74.0 (>= 1.74.0), libboost-program-options1.74.0 (>= 1.74.0), libboost-thread1.74.0 (>= 1.74.0), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libprotobuf32 (>= 3.21.9), libstdc++6 (>= 11)\nRecommends: med-config\nDescription: Streaming quantification for high-throughput sequencing\nHomepage: http://bio.math.berkeley.edu/eXpress/index.html\nDescription-md5: 4d4c6aaf75f2e0fff660b1816f1f13c6\nTag: biology::nucleic-acids, field::biology, field::biology:bioinformatics,\n implemented-in::c++, interface::commandline, role::program,\n works-with::biological-sequence\nSection: science\nPriority: optional\nFilename: pool/main/b/berkeley-express/berkeley-express_1.5.3+dfsg-3+b1_amd64.deb\nSize: 225860\nMD5sum: 63267c258394505ec00a86d875d90978\nSHA256: ee5573beead703122f930e6ea49d658fc1dbe8a2e4fc30f0bff467ee74db9f9c"
+}

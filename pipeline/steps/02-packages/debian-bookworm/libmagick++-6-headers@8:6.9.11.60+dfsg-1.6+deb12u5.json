@@ -1,0 +1,8 @@
+{
+  "package_id": "libmagick++-6-headers@8:6.9.11.60+dfsg-1.6+deb12u5",
+  "homepage": "https://www.imagemagick.org/",
+  "maintainer": "ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6ddcdc2cd0cd01d951290903530073951a1f31abba9d4698cefa82ae763d87a2",
+  "raw_entry": "Package: libmagick++-6-headers\nSource: imagemagick\nVersion: 8:6.9.11.60+dfsg-1.6+deb12u5\nInstalled-Size: 330\nMaintainer: ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>\nArchitecture: all\nDepends: libmagickwand-6-headers (= 8:6.9.11.60+dfsg-1.6+deb12u5), libmagickcore-6-headers (= 8:6.9.11.60+dfsg-1.6+deb12u5), imagemagick-6-common (= 8:6.9.11.60+dfsg-1.6+deb12u5)\nPre-Depends: dpkg (>= 1.15.7.2)\nDescription: object-oriented C++ interface to ImageMagick - header files\nMulti-Arch: foreign\nHomepage: https://www.imagemagick.org/\nDescription-md5: 06ec9b73bbf347a03e40ab70696842f9\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/i/imagemagick/libmagick++-6-headers_6.9.11.60+dfsg-1.6+deb12u5_all.deb\nSize: 47512\nMD5sum: bcded36eb1cebb8beae72d72d0bc3f54\nSHA256: 6ddcdc2cd0cd01d951290903530073951a1f31abba9d4698cefa82ae763d87a2"
+}

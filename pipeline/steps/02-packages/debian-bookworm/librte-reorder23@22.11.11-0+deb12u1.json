@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-reorder23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/api/rte__reorder_8h.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9cc045d42c04cc29e7dc430e7a5d085c3f3a6da28cd8de3f149dde1e0293b5a6",
+  "raw_entry": "Package: librte-reorder23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 41\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 22.11), librte-mempool23 (>= 22.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-reorder runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/api/rte__reorder_8h.html\nDescription-md5: 1bd5f612b3b33b52891bfc6584ec9ad4\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-reorder23_22.11.11-0+deb12u1_amd64.deb\nSize: 16916\nMD5sum: 66865a3dc709057a94e892c994274258\nSHA256: 9cc045d42c04cc29e7dc430e7a5d085c3f3a6da28cd8de3f149dde1e0293b5a6"
+}

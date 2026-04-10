@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-tooz@3.1.0-3",
+  "homepage": "https://github.com/openstack/tooz",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6fd7dbd2adaf92d1c4dc50344edf00328fb93bf1a13327edfa192c51a7166b63",
+  "raw_entry": "Package: python3-tooz\nSource: python-tooz\nVersion: 3.1.0-3\nInstalled-Size: 352\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: python3-etcd3, python3-etcd3gw, python3-fasteners, python3-futurist, python3-grpcio, python3-kazoo, python3-msgpack, python3-oslo.serialization, python3-oslo.utils (>= 4.7.0), python3-pbr, python3-pymemcache, python3-pymysql, python3-redis, python3-requests, python3-stevedore, python3-tenacity, python3-voluptuous, python3-zake, python3:any\nSuggests: python3-sysv-ipc\nDescription: coordination library for distributed systems - Python 3.x\nHomepage: https://github.com/openstack/tooz\nDescription-md5: fc1b262081296627a08349bf86a474b8\nTag: admin::virtualization, implemented-in::python, role::shared-lib,\n suite::openstack, system::cloud, system::virtual\nSection: python\nPriority: optional\nFilename: pool/main/p/python-tooz/python3-tooz_3.1.0-3_all.deb\nSize: 52336\nMD5sum: c513248c2446c1d746c45e176bfa2a49\nSHA256: 6fd7dbd2adaf92d1c4dc50344edf00328fb93bf1a13327edfa192c51a7166b63"
+}

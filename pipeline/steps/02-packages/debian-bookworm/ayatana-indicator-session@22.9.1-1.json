@@ -1,0 +1,8 @@
+{
+  "package_id": "ayatana-indicator-session@22.9.1-1",
+  "homepage": "https://github.com/AyatanaIndicators/ayatana-indicator-session",
+  "maintainer": "Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e858e0d20a562cfc76a249eba3468ba547f9dba6cc93b168f3d0dba3cbf50beb",
+  "raw_entry": "Package: ayatana-indicator-session\nVersion: 22.9.1-1\nInstalled-Size: 1307\nMaintainer: Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: indicator-session\nDepends: ayatana-indicator-common (>= 0.8.0), gsettings-desktop-schemas, systemd, dconf-gsettings-backend | gsettings-backend, init-system-helpers (>= 1.52), libayatana-common0 (>= 0.9.5), libc6 (>= 2.34), libglib2.0-0 (>= 2.70.0)\nRecommends: yelp\nSuggests: apport, gnome-screensaver | mate-screensaver, mate-indicator-applet | xfce4-indicator-plugin | indicator-renderer, unity-control-center | gnome-control-center | mate-control-center | lomiri-system-settings, unity-control-center-signon | gnome-control-center-signon | mate-control-center | lomiri-system-settings, lightdm, zenity\nBreaks: indicator-session\nDescription: Ayatana Indicator showing session management, status and user switching\nHomepage: https://github.com/AyatanaIndicators/ayatana-indicator-session\nDescription-md5: da7da35c28f0cd49ca996d2036c95a64\nSection: gnome\nPriority: optional\nFilename: pool/main/a/ayatana-indicator-session/ayatana-indicator-session_22.9.1-1_amd64.deb\nSize: 186160\nMD5sum: e4235200e1a108227e4aa9a11a08f305\nSHA256: e858e0d20a562cfc76a249eba3468ba547f9dba6cc93b168f3d0dba3cbf50beb"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libstorj-dev@1.0.3-1.2+b1",
+  "homepage": "https://github.com/Storj/libstorj",
+  "maintainer": "Josue Ortega <josue@debian.org>",
+  "original_maintainer": null,
+  "sha256": "aa4ddf23ed06be681ba00fef7b4a3988ca7c7bbc5f50e236fc067809d2f7154e",
+  "raw_entry": "Package: libstorj-dev\nSource: libstorj (1.0.3-1.2)\nVersion: 1.0.3-1.2+b1\nInstalled-Size: 297\nMaintainer: Josue Ortega <josue@debian.org>\nArchitecture: amd64\nProvides: libstorj-dev\nDepends: libstorj0 (= 1.0.3-1.2+b1), libmicrohttpd-dev, libcurl4-gnutls-dev, nettle-dev, libjson-c-dev, libuv1-dev\nConflicts: libstorj-dev\nDescription: C library for file transfer on Storj network (Development files)\nMulti-Arch: same\nHomepage: https://github.com/Storj/libstorj\nDescription-md5: 6f01bd63d17139c532fa79999b672c27\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libs/libstorj/libstorj-dev_1.0.3-1.2+b1_amd64.deb\nSize: 63544\nMD5sum: d61a62f832dc9e98adad5220e0de0c24\nSHA256: aa4ddf23ed06be681ba00fef7b4a3988ca7c7bbc5f50e236fc067809d2f7154e"
+}

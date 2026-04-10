@@ -1,0 +1,8 @@
+{
+  "package_id": "nettle-dev@3.8.1-2",
+  "homepage": "http://www.lysator.liu.se/~nisse/nettle/",
+  "maintainer": "Magnus Holmgren <holmgren@debian.org>",
+  "original_maintainer": null,
+  "sha256": "aa8e4331a974f00db23a14389c67dfe66bc359b09b6c2dbfe555230942feb6be",
+  "raw_entry": "Package: nettle-dev\nSource: nettle\nVersion: 3.8.1-2\nInstalled-Size: 2936\nMaintainer: Magnus Holmgren <holmgren@debian.org>\nArchitecture: amd64\nReplaces: libnettle-dev\nDepends: libnettle8 (= 3.8.1-2), libhogweed6 (= 3.8.1-2), libgmp-dev\nConflicts: libnettle-dev\nDescription: low level cryptographic library (development files)\nMulti-Arch: same\nHomepage: http://www.lysator.liu.se/~nisse/nettle/\nDescription-md5: 71d39c111aac4d3815d7606eac8b4fe3\nTag: devel::doc, devel::lang:c, devel::library, implemented-in::c,\n role::devel-lib, role::documentation, security::cryptography\nSection: libdevel\nPriority: optional\nFilename: pool/main/n/nettle/nettle-dev_3.8.1-2_amd64.deb\nSize: 1239012\nMD5sum: b87e613344ff745d91f1512dbc18aa38\nSHA256: aa8e4331a974f00db23a14389c67dfe66bc359b09b6c2dbfe555230942feb6be"
+}

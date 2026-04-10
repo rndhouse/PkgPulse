@@ -1,0 +1,8 @@
+{
+  "package_id": "dhis-server@5.3-3",
+  "homepage": "http://www.dhis.org/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e5e47ec7af8885c2246532c95f08c0fe5e9ddb0cad6bff6fb90dd5975225c519",
+  "raw_entry": "Package: dhis-server\nVersion: 5.3-3\nInstalled-Size: 87\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg1)\nRecommends: dhis-dns-engine, dhis-tools-dns\nSuggests: dhis-mx-sendmail-engine\nDescription: Dynamic Host Information System - server\nHomepage: http://www.dhis.org/\nDescription-md5: c48d722cbf3d202d449b50d61ade7d66\nTag: implemented-in::c, interface::daemon, network::server, protocol::ip,\n role::program\nSection: net\nPriority: optional\nFilename: pool/main/d/dhis-server/dhis-server_5.3-3_amd64.deb\nSize: 29516\nMD5sum: 46948f67524a5e2292ce3f0f4ef9bcce\nSHA256: e5e47ec7af8885c2246532c95f08c0fe5e9ddb0cad6bff6fb90dd5975225c519"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "iproute2@5.15.0-1ubuntu2",
+  "homepage": "https://wiki.linuxfoundation.org/networking/iproute2",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Alexander Wirt <formorer@debian.org>",
+  "sha256": "fd3d3ce97525be164ed723e49c1e4d84328506a443d7eb2348401d26612b6a79",
+  "raw_entry": "Package: iproute2\nArchitecture: amd64\nVersion: 5.15.0-1ubuntu2\nMulti-Arch: foreign\nPriority: important\nSection: net\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Alexander Wirt <formorer@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2880\nProvides: arpd\nDepends: debconf (>= 0.5) | debconf-2.0, libbpf0 (>= 1:0.2), libbsd0 (>= 0.0), libc6 (>= 2.34), libcap2 (>= 1:2.10), libdb5.3, libelf1 (>= 0.131), libmnl0 (>= 1.0.3-4~), libselinux1 (>= 3.1~), libxtables12 (>= 1.6.0+snapshot20161117), libcap2-bin\nRecommends: libatm1 (>= 2.4.1-17~)\nSuggests: iproute2-doc\nConflicts: arpd, iproute (<< 20130000-1)\nReplaces: iproute\nFilename: pool/main/i/iproute2/iproute2_5.15.0-1ubuntu2_amd64.deb\nSize: 1070038\nMD5sum: 17734e1c651e12247a20f12978e04b42\nSHA1: 2c68290bfb59aece17166971c67709252163455e\nSHA256: fd3d3ce97525be164ed723e49c1e4d84328506a443d7eb2348401d26612b6a79\nSHA512: c7a98d73152f51d844d9868b8b7bc6ff2d8be4d07ec579c4ff6a15e14663c7c8dc3e3b7d40124f7d1d062dafbb98fad4a87031b04dd2df171320d1a48c727ce8\nHomepage: https://wiki.linuxfoundation.org/networking/iproute2\nDescription: networking and traffic control tools\nTask: minimal, server-minimal\nDescription-md5: d10cc46ca4a9e5489b7d2c879fcfba17"
+}

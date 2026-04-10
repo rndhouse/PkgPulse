@@ -1,0 +1,8 @@
+{
+  "package_id": "sgt-puzzles@20230122.806ae71-2",
+  "homepage": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+  "maintainer": "Ben Hutchings <benh@debian.org>",
+  "original_maintainer": null,
+  "sha256": "aff833d3cc47e7eeb7785a0c7540fbdc1d1ba7af9d2bd5ae045c132ce2bc1cc6",
+  "raw_entry": "Package: sgt-puzzles\nVersion: 20230122.806ae71-2\nInstalled-Size: 11550\nMaintainer: Ben Hutchings <benh@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcairo2 (>= 1.14.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.12.0), libgtk-3-0 (>= 3.21.4), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0)\nRecommends: xdg-utils, www-browser\nDescription: Simon Tatham's Portable Puzzle Collection - 1-player puzzle games\nHomepage: https://www.chiark.greenend.org.uk/~sgtatham/puzzles/\nDescription-md5: b3827e9d8912b6118023d92e0a6f1801\nTag: game::puzzle, implemented-in::c, interface::graphical, interface::x11,\n role::program, uitoolkit::gtk, use::gameplaying, x11::application\nSection: games\nPriority: optional\nFilename: pool/main/s/sgt-puzzles/sgt-puzzles_20230122.806ae71-2_amd64.deb\nSize: 2318824\nMD5sum: 24dc4992f03406d823840e83a7ad5dca\nSHA256: aff833d3cc47e7eeb7785a0c7540fbdc1d1ba7af9d2bd5ae045c132ce2bc1cc6"
+}

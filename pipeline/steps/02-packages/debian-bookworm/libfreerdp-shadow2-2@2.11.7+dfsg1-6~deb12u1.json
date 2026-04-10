@@ -1,0 +1,8 @@
+{
+  "package_id": "libfreerdp-shadow2-2@2.11.7+dfsg1-6~deb12u1",
+  "homepage": "https://www.freerdp.com/",
+  "maintainer": "Debian Remote Maintainers <debian-remote@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cc7c0cb574c35e952a61674c8b33cc42df65fa4d428855da177fdbda81fb2005",
+  "raw_entry": "Package: libfreerdp-shadow2-2\nSource: freerdp2\nVersion: 2.11.7+dfsg1-6~deb12u1\nInstalled-Size: 244\nMaintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>\nArchitecture: amd64\nReplaces: libfreerdp-shadow2 (<< 2.0.0~git20170725.1.1648deb+dfsg1-1~), libfreerdp-shadow2-2\nDepends: libc6 (>= 2.14), libfreerdp-server2-2 (= 2.11.7+dfsg1-6~deb12u1), libfreerdp2-2 (>= 2.3.0+dfsg1), libwinpr-tools2-2 (= 2.11.7+dfsg1-6~deb12u1), libwinpr2-2 (>= 2.4.1+dfsg1)\nBreaks: libfreerdp-shadow2 (<< 2.0.0~git20170725.1.1648deb+dfsg1-1~), libfreerdp-shadow2-2 (<< 2.11.7+dfsg1-6~deb12u1)\nDescription: FreeRDP Remote Desktop Protocol shadow libraries\nMulti-Arch: same\nHomepage: https://www.freerdp.com/\nDescription-md5: 49dfefe1574ce260a63ff9685cd6b5a0\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/f/freerdp2/libfreerdp-shadow2-2_2.11.7+dfsg1-6~deb12u1_amd64.deb\nSize: 77988\nMD5sum: 0507b4f27c75ed29a1aaca216e1337d6\nSHA256: cc7c0cb574c35e952a61674c8b33cc42df65fa4d428855da177fdbda81fb2005"
+}

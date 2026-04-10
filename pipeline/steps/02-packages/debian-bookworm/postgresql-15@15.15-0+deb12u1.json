@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15@15.15-0+deb12u1",
+  "homepage": "http://www.postgresql.org/",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8f3e0961ca20a3e5ffcac8ee57090d8624c4009d7ba3de4184c1dcddb1ad9436",
+  "raw_entry": "Package: postgresql-15\nVersion: 15.15-0+deb12u1\nInstalled-Size: 52952\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nProvides: postgresql-15-jit-llvm (= 14), postgresql-contrib-15\nDepends: locales | locales-all, postgresql-client-15, postgresql-common (>= 241~), ssl-cert, tzdata, debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgssapi-krb5-2 (>= 1.14+dfsg), libicu72 (>= 72.1~rc-1~), libldap-2.5-0 (>= 2.5.4), libllvm14, liblz4-1 (>= 0.0~r130), libpam0g (>= 0.99.7.1), libpq5 (>= 14~beta2), libselinux1 (>= 3.1~), libssl3 (>= 3.0.0), libstdc++6 (>= 5.2), libsystemd0, libuuid1 (>= 2.16), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nRecommends: sysstat\nBreaks: dbconfig-common (<< 2.0.22~)\nDescription: The World's Most Advanced Open Source Relational Database\nHomepage: http://www.postgresql.org/\nDescription-md5: ff581fbc7eeb8143b9e56451b41dadfa\nPostgresql-Catversion: 202209061\nSection: database\nPriority: optional\nFilename: pool/main/p/postgresql-15/postgresql-15_15.15-0+deb12u1_amd64.deb\nSize: 16871936\nMD5sum: d8a9d1bd17c406709a73c9b93674aec7\nSHA256: 8f3e0961ca20a3e5ffcac8ee57090d8624c4009d7ba3de4184c1dcddb1ad9436"
+}

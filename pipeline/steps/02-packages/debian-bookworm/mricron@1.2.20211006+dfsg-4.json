@@ -1,0 +1,8 @@
+{
+  "package_id": "mricron@1.2.20211006+dfsg-4",
+  "homepage": "https://www.nitrc.org/projects/mricron",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "21019e1c5d9dbcd73aed894d4c52cb55bd8edb0b5496cf3f6be8c9f2713040f3",
+  "raw_entry": "Package: mricron\nVersion: 1.2.20211006+dfsg-4\nInstalled-Size: 3862\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: mricron-data, libc6 (>= 2.34), libqt5pas1 (>= 2.6~beta-1), libx11-6\nRecommends: pigz, dcm2niix\nSuggests: fsl-core, mricron-doc\nDescription: magnetic resonance image conversion, viewing and analysis\nHomepage: https://www.nitrc.org/projects/mricron\nDescription-md5: cc721466ec6facf8bca38abe85b9b92d\nTag: field::medicine, field::medicine:imaging, interface::graphical,\n interface::x11, role::program, uitoolkit::gtk, uitoolkit::qt,\n use::analysing, use::converting, use::viewing, x11::application\nSection: science\nPriority: optional\nFilename: pool/main/m/mricron/mricron_1.2.20211006+dfsg-4_amd64.deb\nSize: 1049956\nMD5sum: 40aef8bb919995418f47456ba62b706c\nSHA256: 21019e1c5d9dbcd73aed894d4c52cb55bd8edb0b5496cf3f6be8c9f2713040f3"
+}

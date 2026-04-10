@@ -1,0 +1,8 @@
+{
+  "package_id": "pinentry-qt@1.2.1-1",
+  "homepage": "https://www.gnupg.org/related_software/pinentry/",
+  "maintainer": "Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "20b807eaee583e1c968f10e883e908bcb73a5d733ac1723c6bb7068dd806a937",
+  "raw_entry": "Package: pinentry-qt\nSource: pinentry\nVersion: 1.2.1-1\nInstalled-Size: 245\nMaintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: pinentry, pinentry-x11\nDepends: libassuan0 (>= 2.1.0), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgpg-error0 (>= 1.16), libncursesw6 (>= 6), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.9.0~beta) | libqt5gui5-gles (>= 5.9.0~beta), libqt5widgets5 (>= 5.10.0), libstdc++6 (>= 4.1.1), libtinfo6 (>= 6)\nSuggests: pinentry-doc\nEnhances: gnupg-agent\nDescription: Qt-based PIN or pass-phrase entry dialog for GnuPG\nMulti-Arch: foreign\nHomepage: https://www.gnupg.org/related_software/pinentry/\nDescription-md5: 480e061717e70d5bcfc8be66e3b7d9ab\nTag: uitoolkit::ncurses, uitoolkit::qt\nSection: utils\nPriority: optional\nFilename: pool/main/p/pinentry/pinentry-qt_1.2.1-1_amd64.deb\nSize: 109220\nMD5sum: d659e3f096649f728b449c9afed20fb6\nSHA256: 20b807eaee583e1c968f10e883e908bcb73a5d733ac1723c6bb7068dd806a937"
+}

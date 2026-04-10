@@ -1,0 +1,8 @@
+{
+  "package_id": "br2684ctl@1:2.5.1-4+b2",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "07fabcce15c07b362329e555e0f314e12e9009839a493cb3a8041f781666860a",
+  "raw_entry": "Package: br2684ctl\nSource: linux-atm (1:2.5.1-4)\nVersion: 1:2.5.1-4+b2\nInstalled-Size: 26\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libatm1 (= 1:2.5.1-4+b2), libc6 (>= 2.34)\nDescription: Utility for configuring RFC 2684 ATM/Ethernet bridging\nMulti-Arch: foreign\nDescription-md5: 171f5800bf9793f93f66667e1f1305f7\nTag: admin::configuring, admin::hardware, admin::kernel, devel::lang:c,\n devel::library, hardware::modem, hardware::modem:dsl, hardware::usb,\n implemented-in::c, interface::commandline, protocol::atm,\n protocol::ethernet, role::devel-lib, role::program, scope::utility,\n use::configuring, use::driver\nSection: net\nPriority: optional\nFilename: pool/main/l/linux-atm/br2684ctl_2.5.1-4+b2_amd64.deb\nSize: 6896\nMD5sum: 44a0619d3a1f8be9ea0e72466e707377\nSHA256: 07fabcce15c07b362329e555e0f314e12e9009839a493cb3a8041f781666860a"
+}

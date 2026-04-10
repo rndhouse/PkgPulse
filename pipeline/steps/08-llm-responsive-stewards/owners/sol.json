@@ -1,0 +1,67 @@
+{
+  "requested_owner": "sol",
+  "package_count": 27,
+  "canonical_repo_count": 8,
+  "sample_repo_slugs": [
+    "sol/aeson-qq",
+    "sol/call-stack",
+    "sol/doctest-haskell",
+    "sol/hpack",
+    "sol/interpolate",
+    "sol/logging-facade",
+    "sol/markdown-unlit",
+    "sol/with-location"
+  ],
+  "sample_package_ids": [
+    "doctest@0.18.2-1+b4",
+    "hpack@0.34.7-1+b4",
+    "libghc-aeson-qq-dev@0.8.4-1+b5",
+    "libghc-aeson-qq-doc@0.8.4-1",
+    "libghc-aeson-qq-prof@0.8.4-1+b5",
+    "libghc-call-stack-dev@0.4.0-1+b3",
+    "libghc-call-stack-doc@0.4.0-1",
+    "libghc-call-stack-prof@0.4.0-1+b3",
+    "libghc-doctest-dev@0.18.2-1+b4",
+    "libghc-doctest-doc@0.18.2-1",
+    "libghc-doctest-prof@0.18.2-1+b4",
+    "libghc-hpack-dev@0.34.7-1+b4",
+    "libghc-hpack-doc@0.34.7-1",
+    "libghc-hpack-prof@0.34.7-1+b4",
+    "libghc-interpolate-dev@0.2.1-2+b4",
+    "libghc-interpolate-doc@0.2.1-2",
+    "libghc-interpolate-prof@0.2.1-2+b4",
+    "libghc-logging-facade-dev@0.3.1-1+b2",
+    "libghc-logging-facade-doc@0.3.1-1",
+    "libghc-logging-facade-prof@0.3.1-1+b2"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0002",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stderr.txt",
+  "batch_elapsed_ms": 211855,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unlikely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "no_registry_change",
+      "responsive_steward_name": "sol",
+      "responsive_steward_kind": "other",
+      "suggested_responsive_steward_slug": "sol",
+      "suggested_primary_github_owner": "sol",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": ""
+    }
+  }
+}

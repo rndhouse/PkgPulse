@@ -1,0 +1,8 @@
+{
+  "package_id": "libapache2-mpm-itk@2.4.7-04-1+b1",
+  "homepage": "http://mpm-itk.sesse.net/",
+  "maintainer": "Steinar H. Gunderson <sesse@debian.org>",
+  "original_maintainer": null,
+  "sha256": "053962ef6463f97aa9200d06bc0c58a643d16b499e1967f3a989c58ecebe305d",
+  "raw_entry": "Package: libapache2-mpm-itk\nSource: mpm-itk (2.4.7-04-1)\nVersion: 2.4.7-04-1+b1\nInstalled-Size: 53\nMaintainer: Steinar H. Gunderson <sesse@debian.org>\nArchitecture: amd64\nReplaces: apache2 (<< 2.4.6-4~)\nDepends: libc6 (>= 2.4), libcap2 (>= 1:2.10), apache2-api-20120211, apache2-bin (>= 2.4.16)\nBreaks: apache2 (<< 2.4.9-2~)\nDescription: multiuser module for Apache\nHomepage: http://mpm-itk.sesse.net/\nDescription-md5: b644c5fc7698218780d7e4130a4d369b\nSection: httpd\nPriority: optional\nFilename: pool/main/m/mpm-itk/libapache2-mpm-itk_2.4.7-04-1+b1_amd64.deb\nSize: 14772\nMD5sum: bac1c8ade11c36cf9efd05f56f9ba992\nSHA256: 053962ef6463f97aa9200d06bc0c58a643d16b499e1967f3a989c58ecebe305d"
+}

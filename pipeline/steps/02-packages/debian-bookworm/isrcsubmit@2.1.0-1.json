@@ -1,0 +1,8 @@
+{
+  "package_id": "isrcsubmit@2.1.0-1",
+  "homepage": "http://jonnyjd.github.io/musicbrainz-isrcsubmit/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d7abc73425e80eb9407df6a739483d386049275071cc26ab8cf5cf63b81e7a4e",
+  "raw_entry": "Package: isrcsubmit\nVersion: 2.1.0-1\nInstalled-Size: 59\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: all\nDepends: python3:any, python3-libdiscid, python3-musicbrainzngs (>= 0.4)\nRecommends: cdrdao, python3-keyring, www-browser, xdg-utils\nDescription: extract ISRCs from audio CDs and submit them to MusicBrainz\nHomepage: http://jonnyjd.github.io/musicbrainz-isrcsubmit/\nDescription-md5: 9c9f15e159b461d5b1e66b3b4a93744c\nTag: implemented-in::python, interface::commandline, role::program,\n works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/i/isrcsubmit/isrcsubmit_2.1.0-1_all.deb\nSize: 17972\nMD5sum: 66becc4755db918da964737e7ffe8160\nSHA256: d7abc73425e80eb9407df6a739483d386049275071cc26ab8cf5cf63b81e7a4e"
+}

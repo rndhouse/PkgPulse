@@ -1,0 +1,8 @@
+{
+  "package_id": "perdition-odbc@2.2-3.2+b1",
+  "homepage": "http://horms.net/projects/perdition/",
+  "maintainer": "Simon Horman <horms@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3e16b3e8a87c2c5af5985e98261bbf31f452335264c6069f0d62d0e941b7f38d",
+  "raw_entry": "Package: perdition-odbc\nSource: perdition (2.2-3.2)\nVersion: 2.2-3.2+b1\nInstalled-Size: 57\nMaintainer: Simon Horman <horms@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libodbc2 (>= 2.3.1), libvanessa-adt1 (>= 0.0.9), libvanessa-logger0 (>= 0.0.6), perdition (= 2.2-3.2+b1)\nDescription: Library to allow perdition to access ODBC based popmaps\nHomepage: http://horms.net/projects/perdition/\nDescription-md5: 433301e7bd22d4e934a2c86a3535e9a1\nTag: mail::pop, protocol::pop3, protocol::ssl, role::program,\n role::shared-lib, use::proxying, works-with::db, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/p/perdition/perdition-odbc_2.2-3.2+b1_amd64.deb\nSize: 16360\nMD5sum: 1f2956ed1f1e7da207ed93e04b2739c6\nSHA256: 3e16b3e8a87c2c5af5985e98261bbf31f452335264c6069f0d62d0e941b7f38d"
+}

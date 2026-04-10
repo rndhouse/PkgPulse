@@ -1,0 +1,8 @@
+{
+  "package_id": "sudo@1.9.9-1ubuntu2",
+  "homepage": "https://www.sudo.ws/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Sudo Maintainers <sudo@packages.debian.org>",
+  "sha256": "869d850758d9223f3f6d5d2e31e1d3151034f47cfdb3220357255d2f2b81747e",
+  "raw_entry": "Package: sudo\nArchitecture: amd64\nVersion: 1.9.9-1ubuntu2\nPriority: important\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Sudo Maintainers <sudo@packages.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2504\nDepends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), zlib1g (>= 1:1.2.0.2), libpam-modules, lsb-base\nConflicts: sudo-ldap\nReplaces: sudo-ldap\nFilename: pool/main/s/sudo/sudo_1.9.9-1ubuntu2_amd64.deb\nSize: 820274\nMD5sum: 4b174daa855fb95bfa585df9eb2874b5\nSHA1: 01d72e294955f0cf578b5344272846c38dd4031e\nSHA256: 869d850758d9223f3f6d5d2e31e1d3151034f47cfdb3220357255d2f2b81747e\nSHA512: be66dbad8cf34a2cf1c9a4120a403a4a312bce687dea7cf60c1bdb3b53bd4e6408b97d2d8d64531aa9a9144aa972260742c3210f73169bbf8e4920f283dbcb8e\nHomepage: https://www.sudo.ws/\nDescription: Provide limited super user privileges to specific users\nTask: minimal, server-minimal\nDescription-md5: acd82d558698567df941afe9b1ac35df"
+}

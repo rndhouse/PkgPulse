@@ -1,0 +1,8 @@
+{
+  "package_id": "cvm-pgsql@0.97-3",
+  "homepage": "https://untroubled.org/cvm/cvm.html",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "08c5f4471a03dfaedce5eb584128579513ef44b285cb90a4c8b26c74374a48f5",
+  "raw_entry": "Package: cvm-pgsql\nSource: cvm\nVersion: 0.97-3\nInstalled-Size: 106\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libbg2 (>= 2.03), libc6 (>= 2.4), libcrypt1 (>= 1:4.1.0), libcvm1 (>= 0.97), libpq5\nRecommends: cvm\nDescription: Credential Validation Modules (PostgreSQL)\nHomepage: https://untroubled.org/cvm/cvm.html\nDescription-md5: 0112e4fa1d6b00d0825398ed92204133\nTag: devel::lang:sql, interface::commandline, role::program, scope::utility,\n security::authentication, works-with::db\nSection: admin\nPriority: optional\nFilename: pool/main/c/cvm/cvm-pgsql_0.97-3_amd64.deb\nSize: 57020\nMD5sum: cc19885dccfd8f730a54d211bba1fe23\nSHA256: 08c5f4471a03dfaedce5eb584128579513ef44b285cb90a4c8b26c74374a48f5"
+}

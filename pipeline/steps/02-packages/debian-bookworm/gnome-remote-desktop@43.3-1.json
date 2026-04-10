@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-remote-desktop@43.3-1",
+  "homepage": "https://wiki.gnome.org/Projects/Mutter/RemoteDesktop",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "357fc9af685a46378758eab2c6e9cee29c0d80630febacca1c9a2832ef610ef9",
+  "raw_entry": "Package: gnome-remote-desktop\nVersion: 43.3-1\nInstalled-Size: 1036\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: dconf-gsettings-backend | gsettings-backend, init-system-helpers (>= 1.52), libc6 (>= 2.34), libcairo2 (>= 1.10.0), libepoxy0 (>= 1.4.3), libfreerdp-server2-2 (>= 2.8.0+dfsg1), libfreerdp2-2 (>= 2.8.0+dfsg1), libfuse3-3 (>= 3.2.3), libglib2.0-0 (>= 2.68), libnotify4 (>= 0.7.0), libpipewire-0.3-0 (>= 0.3.6), libsecret-1-0 (>= 0.7), libtss2-esys-3.0.2-0 (>= 2.3.1), libtss2-mu0 (>= 3.0.1), libtss2-rc0 (>= 3.0.1), libtss2-tctildr0 (>= 3.0.1), libwinpr2-2 (>= 2.3.0), libxkbcommon0 (>= 1.0.0), fuse3, libmutter-11-0 (>= 43), pipewire (>= 0.3.0), pipewire-media-session | wireplumber\nBreaks: gnome-control-center (<< 1:42)\nDescription: Remote desktop daemon for GNOME using PipeWire\nHomepage: https://wiki.gnome.org/Projects/Mutter/RemoteDesktop\nDescription-md5: 207751ad94eed32ddf42c55308e4a5d7\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gnome-remote-desktop/gnome-remote-desktop_43.3-1_amd64.deb\nSize: 200024\nMD5sum: cbbecfae446cceb95cb8cbc8902fdb01\nSHA256: 357fc9af685a46378758eab2c6e9cee29c0d80630febacca1c9a2832ef610ef9"
+}

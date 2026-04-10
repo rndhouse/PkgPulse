@@ -1,0 +1,8 @@
+{
+  "package_id": "hunspell-fr-classical@1:7.0-1",
+  "homepage": "https://grammalecte.net/home.php?prj=fr",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Sébastien Villemot <sebastien@debian.org>",
+  "sha256": "dcfbae0b109c8606bd39c91c557bc565658f8a2ee2fabac8110cd66abe110f8e",
+  "raw_entry": "Package: hunspell-fr-classical\nArchitecture: all\nVersion: 1:7.0-1\nMulti-Arch: foreign\nPriority: optional\nSection: text\nSource: hunspell-fr\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Sébastien Villemot <sebastien@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2854\nProvides: hunspell-dictionary, hunspell-dictionary-fr\nDepends: dictionaries-common\nSuggests: hunspell\nConflicts: hunspell-fr-comprehensive, hunspell-fr-modern, hunspell-fr-revised, myspell-fr, myspell-fr-gut\nBreaks: hunspell-fr (<< 1:4.11-1~)\nReplaces: hunspell-fr (<< 1:4.11-1~)\nFilename: pool/main/h/hunspell-fr/hunspell-fr-classical_7.0-1_all.deb\nSize: 346960\nMD5sum: f3b91f17c3e29b3a1fbfd45d86ec90ab\nSHA1: 64d7bc595156c83ab0105f784f767390f19ae004\nSHA256: dcfbae0b109c8606bd39c91c557bc565658f8a2ee2fabac8110cd66abe110f8e\nSHA512: 6d7e499c5e9cd68b712f303b94238ea1f4acae940d59f88f17e175fe2bf8d583a0a143149c6557f1978d0243b81abc6c97b1759db1e95e3528e3a0972d112a2f\nHomepage: https://grammalecte.net/home.php?prj=fr\nDescription: French dictionary for hunspell (classical version)\nTask: ubuntu-desktop-default-languages, ubuntu-mate-live\nDescription-md5: 7cd9d5b62a62472403a252096d58d6ab"
+}

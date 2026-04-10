@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-openvswitch@3.1.0-2+deb12u1",
+  "homepage": "http://openvswitch.org/",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "158369b027b2052a2e72631df0f4f9ffe8ddfdf7a3dd7c8f068285c749e53f1d",
+  "raw_entry": "Package: python3-openvswitch\nSource: openvswitch\nVersion: 3.1.0-2+deb12u1\nInstalled-Size: 3249\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: amd64\nDepends: python3 (<< 3.12), python3 (>= 3.11~), python3-sortedcontainers, python3:any, libbpf1 (>= 1:0.7.0), libc6 (>= 2.34), libnuma1 (>= 2.0.11), libssl3 (>= 3.0.0), libunbound8 (>= 1.8.0), libxdp1 (>= 1.2.9~)\nSuggests: python3-netaddr, python3-pyparsing\nDescription: Python 3 bindings for Open vSwitch\nHomepage: http://openvswitch.org/\nDescription-md5: b48125d32305301f27c5399b2d5f9139\nSection: python\nPriority: optional\nFilename: pool/main/o/openvswitch/python3-openvswitch_3.1.0-2+deb12u1_amd64.deb\nSize: 925776\nMD5sum: ef54107c616f25720a00649918c6acd9\nSHA256: 158369b027b2052a2e72631df0f4f9ffe8ddfdf7a3dd7c8f068285c749e53f1d"
+}

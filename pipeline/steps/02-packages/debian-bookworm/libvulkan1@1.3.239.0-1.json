@@ -1,0 +1,8 @@
+{
+  "package_id": "libvulkan1@1.3.239.0-1",
+  "homepage": "https://github.com/KhronosGroup/Vulkan-Loader",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "622f28b807ba55a1f5ad1622ff83aa2c5b11fedbec074850e04c10a8f28b43d3",
+  "raw_entry": "Package: libvulkan1\nSource: vulkan-loader\nVersion: 1.3.239.0-1\nInstalled-Size: 477\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nReplaces: libvulkan-dev (<< 1.1.70+dfsg1-2), vulkan-loader\nDepends: libc6 (>= 2.34)\nRecommends: mesa-vulkan-drivers | vulkan-icd\nBreaks: libvulkan-dev (<< 1.1.70+dfsg1-2), vulkan-loader\nDescription: Vulkan loader library\nMulti-Arch: same\nHomepage: https://github.com/KhronosGroup/Vulkan-Loader\nDescription-md5: f5e062d54743b536f33527b69a36753e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/v/vulkan-loader/libvulkan1_1.3.239.0-1_amd64.deb\nSize: 116232\nMD5sum: 690644972d2afb2dcd0de06760f958e0\nSHA256: 622f28b807ba55a1f5ad1622ff83aa2c5b11fedbec074850e04c10a8f28b43d3"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "elpa-ledger@4.0.0-1",
+  "homepage": null,
+  "maintainer": "Debian Emacsen team <debian-emacsen@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ba1bebe0dcd403699dd4d48775e703d7dbaf8549424d39db80fe6db7c40ce2de",
+  "raw_entry": "Package: elpa-ledger\nSource: ledger-mode\nVersion: 4.0.0-1\nInstalled-Size: 280\nMaintainer: Debian Emacsen team <debian-emacsen@lists.debian.org>\nArchitecture: all\nReplaces: ledger (<< 3.0.0~20140226+bedae81+dfsg1-2)\nDepends: dh-elpa-helper, emacsen-common\nSuggests: ledger\nEnhances: ledger\nConflicts: emacsen-common (<< 2.0.0)\nBreaks: ledger (<< 3.0.0~20140226+bedae81+dfsg1-2)\nDescription: command-line double-entry accounting program (emacs interface)\nDescription-md5: 040e8612cc3e0fb19b383e4d0c610ffa\nSection: utils\nPriority: optional\nFilename: pool/main/l/ledger-mode/elpa-ledger_4.0.0-1_all.deb\nSize: 53776\nMD5sum: 7dda407d26668b0ca4dd39a110c02b02\nSHA256: ba1bebe0dcd403699dd4d48775e703d7dbaf8549424d39db80fe6db7c40ce2de"
+}

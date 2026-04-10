@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-bnxt23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/nics/bnxt.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "33195d91c4cb3f843f9c1ad8883491aec672f43d77c83b474fe698c49ae23079",
+  "raw_entry": "Package: librte-net-bnxt23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 2513\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.34), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-bus-vdev23 (>= 22.11~rc2), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 22.11), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11), librte-pci23 (>= 22.11~rc2), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-bnxt runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/nics/bnxt.html\nDescription-md5: dd9becf254fe57b4b2043547499dd879\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-bnxt23_22.11.11-0+deb12u1_amd64.deb\nSize: 278604\nMD5sum: 94ac6eeb683807dedfc4ccddd558b2a3\nSHA256: 33195d91c4cb3f843f9c1ad8883491aec672f43d77c83b474fe698c49ae23079"
+}

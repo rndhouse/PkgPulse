@@ -1,0 +1,8 @@
+{
+  "package_id": "u-boot-tools@2022.01+dfsg-2ubuntu2",
+  "homepage": "https://www.denx.de/wiki/U-Boot/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Vagrant Cascadian <vagrant@debian.org>",
+  "sha256": "907b6bc988661836604148ea4578dc4c030b206f10c905865f154514052eaff4",
+  "raw_entry": "Package: u-boot-tools\nArchitecture: amd64\nVersion: 2022.01+dfsg-2ubuntu2\nMulti-Arch: foreign\nPriority: optional\nSection: admin\nSource: u-boot\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Vagrant Cascadian <vagrant@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 752\nDepends: libc6 (>= 2.34), libssl3 (>= 3.0.0~~alpha1)\nRecommends: device-tree-compiler, libubootenv-tool\nBreaks: u-boot (<< 2010.12-2), uboot-envtools (<< 20081215-3~), uboot-mkimage (<= 0.4build1)\nReplaces: u-boot (<< 2010.12-2), uboot-envtools (<< 20081215-3~), uboot-mkimage (<= 0.4build1)\nFilename: pool/main/u/u-boot/u-boot-tools_2022.01+dfsg-2ubuntu2_amd64.deb\nSize: 195448\nMD5sum: 564ab97319021d6df26066f296f15eb2\nSHA1: b0d808e8490c1496fcc98897bd7a33a95ecb616f\nSHA256: 907b6bc988661836604148ea4578dc4c030b206f10c905865f154514052eaff4\nSHA512: d4bc44aca311f8deee2a23c43191713d503b46d033b13ccbb1debb0960b483d6dd3452475678ce9c691b3ffece17283c70b3344a3ad8942fbeada9abb1080645\nHomepage: https://www.denx.de/wiki/U-Boot/\nDescription: companion tools for Das U-Boot bootloader\nDescription-md5: 3db761b210d4c694ba67e5f3a6107e32"
+}

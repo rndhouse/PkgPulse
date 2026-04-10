@@ -1,0 +1,8 @@
+{
+  "package_id": "phpsysinfo@3.4.2-3",
+  "homepage": "https://phpsysinfo.github.io/phpsysinfo/",
+  "maintainer": "William Desportes <williamdes@wdes.fr>",
+  "original_maintainer": null,
+  "sha256": "29b8832bda8ac4e047dcdeeab9499269701e3cf189d9cd1f5e77dc61a1e25939",
+  "raw_entry": "Package: phpsysinfo\nVersion: 3.4.2-3\nInstalled-Size: 3957\nMaintainer: William Desportes <williamdes@wdes.fr>\nArchitecture: all\nDepends: debconf (>= 0.5) | debconf-2.0, libapache2-mod-php | lighttpd | nginx | php-fpm | httpd, libjs-bootstrap4, php, php-mbstring, php-xml | php-xsl | php-dom\nSuggests: lm-sensors, www-browser\nDescription: PHP based host information\nMulti-Arch: foreign\nHomepage: https://phpsysinfo.github.io/phpsysinfo/\nDescription-md5: 0893d873babcd4553149129b89b27fa5\nTag: hardware::detection, implemented-in::php, interface::web, role::program,\n role::source\nSection: web\nPriority: optional\nFilename: pool/main/p/phpsysinfo/phpsysinfo_3.4.2-3_all.deb\nSize: 757300\nMD5sum: 408c79c7465428db0ec1e088b70f1272\nSHA256: 29b8832bda8ac4e047dcdeeab9499269701e3cf189d9cd1f5e77dc61a1e25939"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libxtensor-blas-dev@0.20.0-2",
+  "homepage": "https://github.com/xtensor-stack/xtensor-blas",
+  "maintainer": "Drew Parsons <dparsons@debian.org>",
+  "original_maintainer": null,
+  "sha256": "65a22b089562b41897fae2ee6e7e6aeff1d4c765d124e57d60954c5a132c1670",
+  "raw_entry": "Package: libxtensor-blas-dev\nSource: xtensor-blas\nVersion: 0.20.0-2\nInstalled-Size: 7043\nMaintainer: Drew Parsons <dparsons@debian.org>\nArchitecture: amd64\nReplaces: xtensor-blas-dev (<< 0.18.0-2~)\nDepends: libxtensor-dev (>= 0.24.0~), libxtensor-dev (<< 0.25), libopenblas-dev | libblis-dev | libatlas-base-dev | libblas-dev | libblas.so, libopenblas-dev | libatlas-base-dev | liblapack-dev | liblapack.so\nBreaks: xtensor-blas-dev (<< 0.18.0-2~)\nDescription: an extension to xtensor offering bindings to BLAS and LAPACK\nMulti-Arch: same\nHomepage: https://github.com/xtensor-stack/xtensor-blas\nDescription-md5: e7d3c3a352eac895b38b4040b4ae81cd\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/x/xtensor-blas/libxtensor-blas-dev_0.20.0-2_amd64.deb\nSize: 223936\nMD5sum: 92c13d4a65605f00ce8c98bbcae50e21\nSHA256: 65a22b089562b41897fae2ee6e7e6aeff1d4c765d124e57d60954c5a132c1670"
+}

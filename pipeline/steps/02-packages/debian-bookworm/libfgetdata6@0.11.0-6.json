@@ -1,0 +1,8 @@
+{
+  "package_id": "libfgetdata6@0.11.0-6",
+  "homepage": "https://getdata.sourceforge.net/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ecaf4a271178df5c147034aed3d41c7dff956a1798add5a9a22ee2009fad4cdf",
+  "raw_entry": "Package: libfgetdata6\nSource: libgetdata\nVersion: 0.11.0-6\nInstalled-Size: 236\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libfgetdata2\nDepends: libgetdata8 (= 0.11.0-6), libc6 (>= 2.14)\nBreaks: libfgetdata2\nDescription: library to read/write dirfile data - Fortran 77 bindings\nMulti-Arch: same\nHomepage: https://getdata.sourceforge.net/\nDescription-md5: 5c43839330d52f7d65d59a1253049f35\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libg/libgetdata/libfgetdata6_0.11.0-6_amd64.deb\nSize: 133820\nMD5sum: 0fb6fc7a24aa2c92daf67c5f09c3577f\nSHA256: ecaf4a271178df5c147034aed3d41c7dff956a1798add5a9a22ee2009fad4cdf"
+}

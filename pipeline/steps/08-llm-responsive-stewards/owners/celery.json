@@ -1,0 +1,68 @@
+{
+  "requested_owner": "celery",
+  "package_count": 21,
+  "canonical_repo_count": 8,
+  "sample_repo_slugs": [
+    "celery/billiard",
+    "celery/case",
+    "celery/django-celery-beat",
+    "celery/django-celery-results",
+    "celery/kombu",
+    "celery/py-amqp",
+    "celery/sphinx_celery",
+    "celery/vine"
+  ],
+  "sample_package_ids": [
+    "python-amqp-doc@5.0.9-1",
+    "python-amqp-doc@5.1.1-1",
+    "python-billiard-doc@4.1.0-1",
+    "python-case-doc@1.5.3+dfsg-5",
+    "python-django-celery-beat-doc@2.4.0-1",
+    "python-django-celery-results-doc@2.4.0-3",
+    "python-kombu-doc@5.2.3-1",
+    "python-kombu-doc@5.2.4-1",
+    "python-vine-doc@5.0.0+dfsg-2",
+    "python-vine-doc@5.0.0+dfsg-3",
+    "python3-amqp@5.0.9-1",
+    "python3-amqp@5.1.1-1",
+    "python3-billiard@4.1.0-1",
+    "python3-case@1.5.3+dfsg-5",
+    "python3-django-celery-beat@2.4.0-1",
+    "python3-django-celery-results@2.4.0-3",
+    "python3-kombu@5.2.3-1",
+    "python3-kombu@5.2.4-1",
+    "python3-sphinx-celery@2.0.0-2",
+    "python3-vine@5.0.0+dfsg-2"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0002",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stderr.txt",
+  "batch_elapsed_ms": 211855,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "Celery",
+      "responsive_steward_kind": "project_org",
+      "suggested_responsive_steward_slug": "celery",
+      "suggested_primary_github_owner": "celery",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": ""
+    }
+  }
+}

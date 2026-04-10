@@ -1,0 +1,8 @@
+{
+  "package_id": "gccgo-12-multilib-mips64-linux-gnuabi64@12.2.0-14cross5",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d88267b02a0b5132af163fa3c61086a14d6de671fdb80a63e64bf9d6e15e3316",
+  "raw_entry": "Package: gccgo-12-multilib-mips64-linux-gnuabi64\nSource: gcc-12-cross-mipsen (3+c3)\nVersion: 12.2.0-14cross5\nInstalled-Size: 9\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-12-mips64-linux-gnuabi64-base (= 12.2.0-14cross5), gccgo-12-mips64-linux-gnuabi64 (= 12.2.0-14cross5), gcc-12-multilib-mips64-linux-gnuabi64 (= 12.2.0-14cross5), lib32go-12-dev-mips64-cross (>= 12.2.0-14cross5), libn32go-12-dev-mips64-cross (>= 12.2.0-14cross5)\nDescription: GNU Go compiler (multilib support) (cross compiler for mips64 architecture)\nMulti-Arch: foreign\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: 1e4f8bd6274cd11c9b788b05bbea1797\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-mipsen/gccgo-12-multilib-mips64-linux-gnuabi64_12.2.0-14cross5_amd64.deb\nSize: 1300\nMD5sum: 1578d980b321eaa6f99c48e32d67209e\nSHA256: d88267b02a0b5132af163fa3c61086a14d6de671fdb80a63e64bf9d6e15e3316"
+}

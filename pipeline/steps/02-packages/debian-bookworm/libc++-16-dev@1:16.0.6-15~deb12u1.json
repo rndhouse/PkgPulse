@@ -1,0 +1,8 @@
+{
+  "package_id": "libc++-16-dev@1:16.0.6-15~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7d7ea267779b6e673fca0c5da7ec8af5934d64dd25553421f7fab05f4c36dfd7",
+  "raw_entry": "Package: libc++-16-dev\nSource: llvm-toolchain-16\nVersion: 1:16.0.6-15~deb12u1\nInstalled-Size: 10172\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libc++-x.y-dev\nProvides: libc++-x.y-dev\nDepends: libc++1-16 (= 1:16.0.6-15~deb12u1), libunwind-16-dev\nConflicts: libc++-x.y-dev\nBreaks: libc++-dev (<< 44)\nDescription: LLVM C++ Standard library (development files)\nMulti-Arch: same\nHomepage: https://www.llvm.org/\nDescription-md5: 8cd44d2ae4969ab1c95a30917ddc69e7\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-16/libc++-16-dev_16.0.6-15~deb12u1_amd64.deb\nSize: 1059932\nMD5sum: 294d3cd622ab4b5ec4256fe64416bc8c\nSHA256: 7d7ea267779b6e673fca0c5da7ec8af5934d64dd25553421f7fab05f4c36dfd7"
+}

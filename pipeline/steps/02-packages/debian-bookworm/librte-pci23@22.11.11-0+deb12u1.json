@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-pci23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/api/rte__pci_8h.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0d6e67b4b154ff209a79a7fd2774640be2e732b7481fd32780e36efa82ea6b6c",
+  "raw_entry": "Package: librte-pci23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 40\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-telemetry23 (>= 21.08)\nDescription: Data Plane Development Kit (librte-pci runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/api/rte__pci_8h.html\nDescription-md5: 6566a2e8549860f85218a4b403d638c9\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-pci23_22.11.11-0+deb12u1_amd64.deb\nSize: 14260\nMD5sum: debb6c734ac93c5c82fbe05ace5b7780\nSHA256: 0d6e67b4b154ff209a79a7fd2774640be2e732b7481fd32780e36efa82ea6b6c"
+}

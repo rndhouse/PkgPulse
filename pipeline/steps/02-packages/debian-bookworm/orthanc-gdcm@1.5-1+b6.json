@@ -1,0 +1,8 @@
+{
+  "package_id": "orthanc-gdcm@1.5-1+b6",
+  "homepage": "https://www.orthanc-server.com/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1b4586cd170f5e4965fed6a7c83808f9ee3e93c5b6760aba890b484a0e80c615",
+  "raw_entry": "Package: orthanc-gdcm\nSource: orthanc-gdcm (1.5-1)\nVersion: 1.5-1+b6\nInstalled-Size: 788\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libboost-filesystem1.74.0 (>= 1.74.0+ds1), libboost-iostreams1.74.0 (>= 1.74.0+ds1), libboost-locale1.74.0 (>= 1.74.0+ds1), libboost-regex1.74.0-icu72, libboost-thread1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libdcmtk17 (>= 3.6.7), libgcc-s1 (>= 3.0), libgdcm3.0 (>= 3.0.21), libjsoncpp25 (>= 1.9.5), libpugixml1v5 (>= 1.4), libstdc++6 (>= 11), libuuid1 (>= 2.16), orthanc (>= 1.9.7+dfsg-6)\nDescription: DICOM transcoder/decoder for Orthanc using GDCM (notably for JPEG2k)\nHomepage: https://www.orthanc-server.com/\nBuilt-Using: orthanc (= 1.10.1+dfsg-2+deb12u1)\nDescription-md5: cc4d35b84801ac0befba4552473b883d\nSection: science\nPriority: optional\nFilename: pool/main/o/orthanc-gdcm/orthanc-gdcm_1.5-1+b6_amd64.deb\nSize: 251844\nMD5sum: c1081fdfac5f1827eb90ebe54422eee4\nSHA256: 1b4586cd170f5e4965fed6a7c83808f9ee3e93c5b6760aba890b484a0e80c615"
+}

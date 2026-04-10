@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-certbot-dns-digitalocean@2.0.0-1",
+  "homepage": "https://certbot.eff.org/",
+  "maintainer": "Debian Let's Encrypt <team+letsencrypt@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "306c598fece67d5d4ab0c9847d72f8c51f61f5df2d04f8388f2ed57e460131d2",
+  "raw_entry": "Package: python3-certbot-dns-digitalocean\nSource: python-certbot-dns-digitalocean\nVersion: 2.0.0-1\nInstalled-Size: 36\nMaintainer: Debian Let's Encrypt <team+letsencrypt@tracker.debian.org>\nArchitecture: all\nDepends: certbot, python3-certbot-abi-2 (>= 2.0), python3-acme, python3-certbot, python3-digitalocean, python3-pkg-resources, python3:any\nEnhances: certbot\nDescription: DigitalOcean DNS plugin for Certbot\nHomepage: https://certbot.eff.org/\nDescription-md5: 948f45608eba198edf872e5bb77386c8\nSection: python\nPriority: optional\nFilename: pool/main/p/python-certbot-dns-digitalocean/python3-certbot-dns-digitalocean_2.0.0-1_all.deb\nSize: 7296\nMD5sum: d28eeccee856022b38d8e32d1e5fa415\nSHA256: 306c598fece67d5d4ab0c9847d72f8c51f61f5df2d04f8388f2ed57e460131d2"
+}

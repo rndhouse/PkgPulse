@@ -1,0 +1,8 @@
+{
+  "package_id": "regina-normal@7.3-2",
+  "homepage": "http://regina-normal.github.io/",
+  "maintainer": "Ben Burton <bab@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f393b8033368df4f4084ac8daef6227a796bdf1075bee14eb129278d5d5f0e34",
+  "raw_entry": "Package: regina-normal\nVersion: 7.3-2\nInstalled-Size: 51836\nMaintainer: Ben Burton <bab@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcgraph6, libgcc-s1 (>= 4.0), libgmp10 (>= 2:6.2.1+dfsg1), libgmpxx4ldbl (>= 2:6.2.1+dfsg1), libgvc6, libjansson4 (>= 2.14), libpopt0 (>= 1.14), libpython3.11 (>= 3.11.0), libqt6core6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6svgwidgets6 (>= 6.2.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 12), libtokyocabinet9 (>= 1.4.47), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4), perl:any, python3 (<< 3.12), python3 (>= 3.11~), python3:any\nRecommends: regina-normal-doc (>= 7.3-0), evince | pdf-viewer\nSuggests: regina-normal-dev, gap\nDescription: mathematical software for low-dimensional topology\nHomepage: http://regina-normal.github.io/\nDescription-md5: 84bf960fe7fd5bc17782966df43d06a1\nTag: field::mathematics, implemented-in::c++, interface::commandline,\n interface::graphical, interface::x11, role::program, scope::utility,\n suite::kde, uitoolkit::qt, x11::application\nSection: math\nPriority: optional\nFilename: pool/main/r/regina-normal/regina-normal_7.3-2_amd64.deb\nSize: 16734696\nMD5sum: f65543a22b88e47dcf9a83cb2e7ec353\nSHA256: f393b8033368df4f4084ac8daef6227a796bdf1075bee14eb129278d5d5f0e34"
+}

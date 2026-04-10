@@ -1,0 +1,8 @@
+{
+  "package_id": "xdg-desktop-portal-gtk@1.14.1-1",
+  "homepage": "https://flatpak.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "667df1c27235bc6f744ba7dc1897ff2bd914e820e2772767129209a8f5b122fa",
+  "raw_entry": "Package: xdg-desktop-portal-gtk\nVersion: 1.14.1-1\nInstalled-Size: 746\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: xdg-desktop-portal-backend (= 1.14.0)\nDepends: dbus-user-session | dbus-x11, gsettings-desktop-schemas, xdg-desktop-portal (>= 1.14.0), libc6 (>= 2.34), libfontconfig1 (>= 2.12.6), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.55.1), libgtk-3-0 (>= 3.21.5)\nSuggests: accountsservice, evince, xdg-desktop-portal-gnome\nDescription: GTK+/GNOME portal backend for xdg-desktop-portal\nMulti-Arch: foreign\nHomepage: https://flatpak.org/\nDescription-md5: 4e488fa004136715b8ea7a1eda5b8734\nTag: uitoolkit::gtk\nSection: gnome\nPriority: optional\nFilename: pool/main/x/xdg-desktop-portal-gtk/xdg-desktop-portal-gtk_1.14.1-1_amd64.deb\nSize: 131568\nMD5sum: 8697ef36ef8f1e80d23478e9d7373dec\nSHA256: 667df1c27235bc6f744ba7dc1897ff2bd914e820e2772767129209a8f5b122fa"
+}

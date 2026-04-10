@@ -1,0 +1,8 @@
+{
+  "package_id": "tcpreplay@4.4.3-1",
+  "homepage": "http://tcpreplay.appneta.com/",
+  "maintainer": "Christoph Biedl <debian.axhn@manchmal.in-ulm.de>",
+  "original_maintainer": null,
+  "sha256": "d5e42924a67df72719ba8d876c07300d73bf9f3fe472a8f2fd8c41e30f2ab222",
+  "raw_entry": "Package: tcpreplay\nVersion: 4.4.3-1\nInstalled-Size: 1962\nMaintainer: Christoph Biedl <debian.axhn@manchmal.in-ulm.de>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libdumbnet1 (>= 1.8), libpcap0.8 (>= 0.9.8)\nDescription: Tool to replay saved tcpdump files at arbitrary speeds\nHomepage: http://tcpreplay.appneta.com/\nDescription-md5: 5873922df77735ca30c2fd3d61d5271a\nTag: interface::commandline, role::program, scope::utility, security::ids,\n use::transmission\nSection: net\nPriority: optional\nFilename: pool/main/t/tcpreplay/tcpreplay_4.4.3-1_amd64.deb\nSize: 325324\nMD5sum: 651a0b084b6278fc2cbc921fd33463c2\nSHA256: d5e42924a67df72719ba8d876c07300d73bf9f3fe472a8f2fd8c41e30f2ab222"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "mapcache-cgi@1.14.0-1",
+  "homepage": "http://www.mapserver.org/mapcache/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "57c1c724cb658cd2a042c9908864bd40e0b3519b59df17cf9c0c945e140b750e",
+  "raw_entry": "Package: mapcache-cgi\nSource: mapcache\nVersion: 1.14.0-1\nInstalled-Size: 33\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libapr1 (>= 1.2.7), libaprutil1 (>= 1.2.7+dfsg), libc6 (>= 2.34), libfcgi0ldbl (>= 2.4.2), libmapcache1 (>= 1.14.0)\nDescription: tile caching server - CGI binary\nHomepage: http://www.mapserver.org/mapcache/\nDescription-md5: 5a4135ea381b9f8dc7bb9cc226c9a02b\nTag: implemented-in::c, interface::web, role::program, use::viewing,\n web::cgi, works-with-format::html, works-with-format::png,\n works-with-format::svg, works-with-format::tiff,\n works-with-format::xml, works-with-format::xml:xslt, works-with::file,\n works-with::image, works-with::image:raster, works-with::image:vector,\n works-with::text\nSection: web\nPriority: optional\nFilename: pool/main/m/mapcache/mapcache-cgi_1.14.0-1_amd64.deb\nSize: 8936\nMD5sum: 74895f1bba026049e185899a044ac8f4\nSHA256: 57c1c724cb658cd2a042c9908864bd40e0b3519b59df17cf9c0c945e140b750e"
+}

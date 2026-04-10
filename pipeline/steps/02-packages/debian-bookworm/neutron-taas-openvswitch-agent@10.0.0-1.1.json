@@ -1,0 +1,8 @@
+{
+  "package_id": "neutron-taas-openvswitch-agent@10.0.0-1.1",
+  "homepage": "https://opendev.org/x/tap-as-a-service",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f02c48e81b16cf7a8ec686294a69bcba240f48cac1afb710b4bf3f9de09c9281",
+  "raw_entry": "Package: neutron-taas-openvswitch-agent\nSource: neutron-taas\nVersion: 10.0.0-1.1\nInstalled-Size: 31\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: neutron-common (>= 2:16.0.0), python3-neutron-taas (= 10.0.0-1.1), lsb-base (>= 3.0.6)\nDescription: OpenStack virtual network service - Tap-as-a-Service agent\nHomepage: https://opendev.org/x/tap-as-a-service\nDescription-md5: e7164a1f09e6e72abccfe98eabcecfcf\nSection: net\nPriority: optional\nFilename: pool/main/n/neutron-taas/neutron-taas-openvswitch-agent_10.0.0-1.1_all.deb\nSize: 6824\nMD5sum: 682e458c3dca687f59e489b62a8fefdd\nSHA256: f02c48e81b16cf7a8ec686294a69bcba240f48cac1afb710b4bf3f9de09c9281"
+}

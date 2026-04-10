@@ -1,0 +1,8 @@
+{
+  "package_id": "ubuntu-image@2.2+22.04ubuntu2",
+  "homepage": "http://launchpad.net/ubuntu-image",
+  "maintainer": "Lukasz 'sil2100' Zemczak <lukasz.zemczak@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "56b03e7ca30cf0145c27c93e043717a6304d271da2e2f7a6de5147d81ef5555e",
+  "raw_entry": "Package: ubuntu-image\nArchitecture: amd64\nVersion: 2.2+22.04ubuntu2\nBuilt-Using: golang-1.18 (= 1.18-1ubuntu1)\nPriority: optional\nSection: utils\nOrigin: Ubuntu\nMaintainer: Lukasz 'sil2100' Zemczak <lukasz.zemczak@ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 13333\nDepends: libc6 (>= 2.34), fdisk, gdisk, livecd-rootfs, mtools, snapd\nConflicts: python3-ubuntu-image\nFilename: pool/main/u/ubuntu-image/ubuntu-image_2.2+22.04ubuntu2_amd64.deb\nSize: 4257462\nMD5sum: 2e5f8dc3ecad0d338792ed76fc371601\nSHA1: a31630b578cf0eacd52df398986e9051280fbfa1\nSHA256: 56b03e7ca30cf0145c27c93e043717a6304d271da2e2f7a6de5147d81ef5555e\nSHA512: 49a2efad6bcb6a24c3c96eb2f961eb0f080794273dd1d05509d0e00b1c90533004cfd37eb522631f0daadaedc3395f056efc412f25d878ae93b35411027ff249\nHomepage: http://launchpad.net/ubuntu-image\nDescription: Toolkit for building Ubuntu images.\nDescription-md5: 75921ed691fb4953c109620a2251f607"
+}

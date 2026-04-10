@@ -1,0 +1,8 @@
+{
+  "package_id": "udiskie@2.4.2-1",
+  "homepage": "https://github.com/coldfix/udiskie",
+  "maintainer": "Gianfranco Costamagna <locutusofborg@debian.org>",
+  "original_maintainer": null,
+  "sha256": "683d64ea4e24f45537efae74701e75d87a8234636c49542e62999e870d2c7f1d",
+  "raw_entry": "Package: udiskie\nVersion: 2.4.2-1\nInstalled-Size: 435\nMaintainer: Gianfranco Costamagna <locutusofborg@debian.org>\nArchitecture: all\nDepends: python3-gi, python3-pkg-resources, python3-distutils, udisks2, python3-docopt, python3-importlib-resources | python3 (>> 3.7), python3-yaml, python3:any\nRecommends: gir1.2-gtk-3.0, gir1.2-notify-0.7, gobject-introspection, notification-daemon, python3-keyutils\nDescription: automounter for removable media for Python\nHomepage: https://github.com/coldfix/udiskie\nDescription-md5: 59a04110c167bcb768ed4beb35bbd479\nSection: utils\nPriority: optional\nFilename: pool/main/u/udiskie/udiskie_2.4.2-1_all.deb\nSize: 77524\nMD5sum: b1526737a78ca30fe05cab63c3a44b6c\nSHA256: 683d64ea4e24f45537efae74701e75d87a8234636c49542e62999e870d2c7f1d"
+}

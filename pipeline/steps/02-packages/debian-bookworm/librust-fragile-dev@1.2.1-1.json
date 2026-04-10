@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-fragile-dev@1.2.1-1",
+  "homepage": "https://github.com/mitsuhiko/fragile",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "7d1295156e86d98d3dff45c733f417e0448759e40da1ad5e5445effa61085c69",
+  "raw_entry": "Package: librust-fragile-dev\nSource: rust-fragile\nVersion: 1.2.1-1\nInstalled-Size: 82\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-fragile+default-dev (= 1.2.1-1), librust-fragile+slab-dev (= 1.2.1-1), librust-fragile-1+default-dev (= 1.2.1-1), librust-fragile-1+slab-dev (= 1.2.1-1), librust-fragile-1-dev (= 1.2.1-1), librust-fragile-1.2+default-dev (= 1.2.1-1), librust-fragile-1.2+slab-dev (= 1.2.1-1), librust-fragile-1.2-dev (= 1.2.1-1), librust-fragile-1.2.1+default-dev (= 1.2.1-1), librust-fragile-1.2.1+slab-dev (= 1.2.1-1), librust-fragile-1.2.1-dev (= 1.2.1-1)\nDepends: librust-slab-0.4+default-dev (>= 0.4.4-~~)\nDescription: Wrapper types that permit sending non Send types - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/mitsuhiko/fragile\nDescription-md5: e0035f10b688b403a2ee7dcdb05212ce\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-fragile/librust-fragile-dev_1.2.1-1_amd64.deb\nSize: 14480\nMD5sum: 10526f7b936fb3f42a6e95a772f1216a\nSHA256: 7d1295156e86d98d3dff45c733f417e0448759e40da1ad5e5445effa61085c69"
+}

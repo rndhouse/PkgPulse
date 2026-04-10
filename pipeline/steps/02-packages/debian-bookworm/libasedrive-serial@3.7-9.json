@@ -1,0 +1,8 @@
+{
+  "package_id": "libasedrive-serial@3.7-9",
+  "homepage": "https://www.athena-scs.com/",
+  "maintainer": "Ludovic Rousseau <rousseau@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5285a3f6612be02b4f5590ce8e0606ca17d6268ce87d4a9aaf45e58430b3a2bd",
+  "raw_entry": "Package: libasedrive-serial\nSource: asedriveiiie\nVersion: 3.7-9\nInstalled-Size: 73\nMaintainer: Ludovic Rousseau <rousseau@debian.org>\nArchitecture: amd64\nProvides: pcsc-ifd-handler\nDepends: libc6 (>= 2.15), debconf (>= 0.5) | debconf-2.0, pcscd\nDescription: PC/SC driver for the Athena ASEDrive IIIe serial smart card reader\nHomepage: https://www.athena-scs.com/\nDescription-md5: ecd3dff6552d09b71315fad2ea3d608d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/a/asedriveiiie/libasedrive-serial_3.7-9_amd64.deb\nSize: 25508\nMD5sum: 52649bd1a000f869071369af97db49d0\nSHA256: 5285a3f6612be02b4f5590ce8e0606ca17d6268ce87d4a9aaf45e58430b3a2bd"
+}

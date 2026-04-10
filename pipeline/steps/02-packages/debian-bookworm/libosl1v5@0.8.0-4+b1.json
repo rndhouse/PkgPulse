@@ -1,0 +1,8 @@
+{
+  "package_id": "libosl1v5@0.8.0-4+b1",
+  "homepage": "https://gps.tanaka.ecc.u-tokyo.ac.jp/gpsshogi/pukiwiki.php",
+  "maintainer": "Yann Dirson <dirson@debian.org>",
+  "original_maintainer": null,
+  "sha256": "52ec94ab38f5d076d214b48a30d4853ca1a48f9b9848f7779e35feeb12c80836",
+  "raw_entry": "Package: libosl1v5\nSource: libosl (0.8.0-4)\nVersion: 0.8.0-4+b1\nInstalled-Size: 4738\nMaintainer: Yann Dirson <dirson@debian.org>\nArchitecture: amd64\nReplaces: libosl1\nDepends: libboost-filesystem1.74.0 (>= 1.74.0), libboost-iostreams1.74.0 (>= 1.74.0), libboost-serialization1.74.0 (>= 1.74.0), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 12)\nSuggests: libosl-doc\nConflicts: libosl1\nDescription: library for Shogi playing programs\nHomepage: https://gps.tanaka.ecc.u-tokyo.ac.jp/gpsshogi/pukiwiki.php\nDescription-md5: c72051bdbc2bd1c10693f2d0ef57c111\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libo/libosl/libosl1v5_0.8.0-4+b1_amd64.deb\nSize: 1349560\nMD5sum: e06ebeb411d43539cd8f40e76bd262a9\nSHA256: 52ec94ab38f5d076d214b48a30d4853ca1a48f9b9848f7779e35feeb12c80836"
+}

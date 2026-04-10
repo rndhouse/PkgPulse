@@ -1,0 +1,8 @@
+{
+  "package_id": "sniproxy@0.6.0-2.1",
+  "homepage": "https://github.com/dlundquist/sniproxy",
+  "maintainer": "Jan Dittberner <jandd@debian.org>",
+  "original_maintainer": null,
+  "sha256": "416de9e8a159f79b3fbdfbdf4ce550fc47cd520aeaf0d90ed51623d77090e6a4",
+  "raw_entry": "Package: sniproxy\nVersion: 0.6.0-2.1\nInstalled-Size: 124\nMaintainer: Jan Dittberner <jandd@debian.org>\nArchitecture: amd64\nDepends: lsb-base, init-system-helpers (>= 1.51), libc6 (>= 2.34), libev4 (>= 1:4.04), libpcre3, libudns0 (>= 0.4)\nRecommends: logrotate\nDescription: Transparent TLS and HTTP layer 4 proxy with SNI support\nHomepage: https://github.com/dlundquist/sniproxy\nDescription-md5: 4124f85582aa6704d623bae64e3ff35f\nSection: web\nPriority: optional\nFilename: pool/main/s/sniproxy/sniproxy_0.6.0-2.1_amd64.deb\nSize: 40692\nMD5sum: 915f6c6dcc41b1f254504aee01aa20be\nSHA256: 416de9e8a159f79b3fbdfbdf4ce550fc47cd520aeaf0d90ed51623d77090e6a4"
+}

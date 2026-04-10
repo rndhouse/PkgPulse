@@ -1,0 +1,8 @@
+{
+  "package_id": "libslepc64-real3.18@3.18.2+dfsg1-2",
+  "homepage": "http://slepc.upv.es/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e1c2707fc063f4205d53a2927c8df4eb3ed743b8798b1d80824ab377e029c5cf",
+  "raw_entry": "Package: libslepc64-real3.18\nSource: slepc\nVersion: 3.18.2+dfsg1-2\nInstalled-Size: 3742\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libblas3 | libblas.so.3, libc6 (>= 2.29), liblapack3 | liblapack.so.3, libopenmpi3 (>= 4.1.4), libpetsc64-real3.18 (>= 3.18.5+dfsg1), libscalapack-openmpi2.2 (>= 2.2.1)\nConflicts: libslepc2.3.2, libslepc3.6 (<= 3.6.1.dfsg1-2)\nDescription: Scalable Library for Eigenvalue Problem Computations (64-bit)\nHomepage: http://slepc.upv.es/\nDescription-md5: 896ed47ecdfa5c2387568c6319f48fa8\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/slepc/libslepc64-real3.18_3.18.2+dfsg1-2_amd64.deb\nSize: 1205704\nMD5sum: 87e713114bf807c49a23cd5e06e2f8dd\nSHA256: e1c2707fc063f4205d53a2927c8df4eb3ed743b8798b1d80824ab377e029c5cf"
+}

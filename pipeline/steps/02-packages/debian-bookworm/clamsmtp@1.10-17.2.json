@@ -1,0 +1,8 @@
+{
+  "package_id": "clamsmtp@1.10-17.2",
+  "homepage": "http://thewalter.net/stef/software/clamsmtp/",
+  "maintainer": "ClamAV Team <pkg-clamav-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2c00c42b465a005d27af61e72c07226c14f31d93be0021f3374758a02a74d76e",
+  "raw_entry": "Package: clamsmtp\nVersion: 1.10-17.2\nInstalled-Size: 141\nMaintainer: ClamAV Team <pkg-clamav-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: dpkg (>= 1.10.11), clamav-daemon (>= 0.75.1), adduser, lsb-base (>= 3.0-6), libc6 (>= 2.34), debconf (>= 0.5) | debconf-2.0\nRecommends: postfix | mail-transport-agent\nDescription: virus-scanning SMTP proxy\nHomepage: http://thewalter.net/stef/software/clamsmtp/\nDescription-md5: cdf08a4ae6d4e7583dc83022589ace70\nTag: implemented-in::c, interface::daemon, mail::smtp, network::server,\n network::service, protocol::smtp, role::program, security::antivirus,\n use::proxying, use::scanning, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/c/clamsmtp/clamsmtp_1.10-17.2_amd64.deb\nSize: 50868\nMD5sum: 019118c9fda04a2e675586d28a7d8217\nSHA256: 2c00c42b465a005d27af61e72c07226c14f31d93be0021f3374758a02a74d76e"
+}

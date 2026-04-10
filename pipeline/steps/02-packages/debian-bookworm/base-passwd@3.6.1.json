@@ -1,0 +1,8 @@
+{
+  "package_id": "base-passwd@3.6.1",
+  "homepage": null,
+  "maintainer": "Colin Watson <cjwatson@debian.org>",
+  "original_maintainer": null,
+  "sha256": "908ca1b35125f49125ae56945a72bc11ce0fcec85a8d980d10d83bb3a610f518",
+  "raw_entry": "Package: base-passwd\nVersion: 3.6.1\nEssential: yes\nInstalled-Size: 247\nMaintainer: Colin Watson <cjwatson@debian.org>\nArchitecture: amd64\nReplaces: base\nDepends: libc6 (>= 2.34), libdebconfclient0 (>= 0.145), libselinux1 (>= 3.1~)\nRecommends: debconf (>= 0.5) | debconf-2.0\nDescription: Debian base system master password and group files\nMulti-Arch: foreign\nDescription-md5: aad0cc52ee72b2469af5552851e49f03\nTag: admin::configuring, admin::user-management, implemented-in::c,\n interface::commandline, role::app-data, role::program, scope::utility,\n security::authentication, suite::debian, use::login\nSection: admin\nPriority: required\nFilename: pool/main/b/base-passwd/base-passwd_3.6.1_amd64.deb\nSize: 59972\nMD5sum: 652645fa6f182394ddee2ce6a36fe347\nSHA256: 908ca1b35125f49125ae56945a72bc11ce0fcec85a8d980d10d83bb3a610f518"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "policycoreutils-dbus@3.4-1",
+  "homepage": "https://selinuxproject.org",
+  "maintainer": "Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "095501180c30f1162161156fed822d744239ab5b5eb6d65421cc8f595049794b",
+  "raw_entry": "Package: policycoreutils-dbus\nSource: selinux-dbus\nVersion: 3.4-1\nInstalled-Size: 57\nMaintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>\nArchitecture: all\nReplaces: policycoreutils-gui (<< 2.7~)\nDepends: dbus (>= 1.8), gir1.2-glib-2.0, policycoreutils (>= 3.4), policycoreutils-python-utils (>= 3.4), policykit-1, python3-dbus, python3-gi, python3-selinux (>= 3.4), python3:any\nBreaks: policycoreutils-gui (<< 2.7~)\nDescription: SELinux core policy utilities (D-Bus daemon)\nHomepage: https://selinuxproject.org\nDescription-md5: a9fd585e3d16b666d69c9ef51016e56c\nSection: utils\nPriority: optional\nFilename: pool/main/s/selinux-dbus/policycoreutils-dbus_3.4-1_all.deb\nSize: 27016\nMD5sum: 143f7b41bafa796607b6b5620098a3ff\nSHA256: 095501180c30f1162161156fed822d744239ab5b5eb6d65421cc8f595049794b"
+}

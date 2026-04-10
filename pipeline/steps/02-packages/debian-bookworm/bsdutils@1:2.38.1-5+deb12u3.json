@@ -1,0 +1,8 @@
+{
+  "package_id": "bsdutils@1:2.38.1-5+deb12u3",
+  "homepage": "https://www.kernel.org/pub/linux/utils/util-linux/",
+  "maintainer": "util-linux packagers <util-linux@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6cae172b006a4603e710e046c3acba8d98d36748894cbe3eeda31d415fec331e",
+  "raw_entry": "Package: bsdutils\nSource: util-linux (2.38.1-5+deb12u3)\nVersion: 1:2.38.1-5+deb12u3\nEssential: yes\nInstalled-Size: 355\nMaintainer: util-linux packagers <util-linux@packages.debian.org>\nArchitecture: amd64\nPre-Depends: libc6 (>= 2.34), libsystemd0\nRecommends: bsdextrautils\nDescription: basic utilities from 4.4BSD-Lite\nMulti-Arch: foreign\nHomepage: https://www.kernel.org/pub/linux/utils/util-linux/\nDescription-md5: 07a52b485dd8e72c97ccec74c54564a0\nTag: admin::logging, implemented-in::c, interface::commandline,\n role::program, scope::utility, suite::bsd,\n works-with::software:running, works-with::text\nSection: utils\nPriority: required\nFilename: pool/main/u/util-linux/bsdutils_2.38.1-5+deb12u3_amd64.deb\nSize: 94412\nMD5sum: f4baab3ccede75d0949409fd9ce20b22\nSHA256: 6cae172b006a4603e710e046c3acba8d98d36748894cbe3eeda31d415fec331e"
+}

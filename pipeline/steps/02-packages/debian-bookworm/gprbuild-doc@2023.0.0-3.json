@@ -1,0 +1,8 @@
+{
+  "package_id": "gprbuild-doc@2023.0.0-3",
+  "homepage": "https://github.com/AdaCore/gprbuild",
+  "maintainer": "Nicolas Boulenguez <nicolas@debian.org>",
+  "original_maintainer": null,
+  "sha256": "20de67fa61cd082e37a31389a74602092a2af667f8acced9dc79f296c1ef817a",
+  "raw_entry": "Package: gprbuild-doc\nSource: gprbuild\nVersion: 2023.0.0-3\nInstalled-Size: 2124\nMaintainer: Nicolas Boulenguez <nicolas@debian.org>\nArchitecture: all\nReplaces: gprbuild (<< 2021.0.0.0778b109-1)\nDepends: libjs-sphinxdoc (>= 5.2)\nSuggests: gprbuild\nBreaks: gprbuild (<< 2021.0.0.0778b109-1)\nDescription: multi-language extensible build tool (documentation)\nMulti-Arch: foreign\nHomepage: https://github.com/AdaCore/gprbuild\nBuilt-Using: sphinx (= 5.3.0-4)\nDescription-md5: ce55a9d70218721427625dfec46bb041\nTag: devel::doc, devel::examples, devel::lang:ada, devel::lang:c,\n devel::lang:c++, devel::lang:fortran, devel::library,\n implemented-in::c, made-of::html, made-of::info, made-of::pdf,\n role::devel-lib, role::documentation\nSection: doc\nPriority: optional\nFilename: pool/main/g/gprbuild/gprbuild-doc_2023.0.0-3_all.deb\nSize: 931512\nMD5sum: eea68b2c11e36f759d0efee45f3fbf09\nSHA256: 20de67fa61cd082e37a31389a74602092a2af667f8acced9dc79f296c1ef817a"
+}

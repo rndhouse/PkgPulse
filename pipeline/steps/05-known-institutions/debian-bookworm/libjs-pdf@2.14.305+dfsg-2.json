@@ -1,0 +1,28 @@
+{
+  "package_id": "libjs-pdf@2.14.305+dfsg-2",
+  "input_name": "debian-bookworm",
+  "homepage": "https://mozilla.github.io/pdf.js/",
+  "normalized_github_url": "https://github.com/mozilla/pdf.js",
+  "canonical_repo_url": "https://github.com/mozilla/pdf.js",
+  "canonical_repo_slug": "mozilla/pdf.js",
+  "requested_owner": "mozilla",
+  "url_kind": "pages_project",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_institution_registry"
+  ],
+  "known_institution": {
+    "institution_slug": "mozilla",
+    "display_name": "Mozilla",
+    "kind": "foundation",
+    "primary_github_owner": "mozilla",
+    "matched_github_owner": "mozilla",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "mozilla.org"
+    ],
+    "assumptions_applied": [
+      "known_institution_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

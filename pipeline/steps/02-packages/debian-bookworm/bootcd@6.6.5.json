@@ -1,0 +1,8 @@
+{
+  "package_id": "bootcd@6.6.5",
+  "homepage": null,
+  "maintainer": "Bernd Schumacher <bernd@bschu.de>",
+  "original_maintainer": null,
+  "sha256": "306f48365e9be325d3cbf445eddde49e280a62163794647b081f4d39b2590133",
+  "raw_entry": "Package: bootcd\nVersion: 6.6.5\nInstalled-Size: 421\nMaintainer: Bernd Schumacher <bernd@bschu.de>\nArchitecture: all\nDepends: busybox | busybox-static | busybox-cvs | busybox-cvs-static, cpio, dosfstools, e2fsprogs, fdisk | util-linux (<< 2.29.2-3~), file, genisoimage, initramfs-tools, grub-efi-amd64-bin, isolinux, lsb-base (>= 3.0-6), rsync, shellia (>= 5.7.5), syslinux, syslinux-common, xorriso, uuid-runtime\nRecommends: wodim\nSuggests: ssh, discover | discover1, elilo, aufs-tools\nConflicts: bootcd-backup, bootcd-i386, bootcd-ia64, bootcd-mkinitramfs\nDescription: bootcd tools can copy a running or mounted Debian system.\nDescription-md5: c11b117611c2ea47e742119e6f9df8d2\nTag: admin::boot, admin::filesystem, hardware::storage:cd,\n hardware::storage:floppy, role::app-data, role::program, scope::utility\nSection: utils\nPriority: optional\nFilename: pool/main/b/bootcd/bootcd_6.6.5_all.deb\nSize: 84412\nMD5sum: 519d9e8eac5be48229a1ce688768633c\nSHA256: 306f48365e9be325d3cbf445eddde49e280a62163794647b081f4d39b2590133"
+}

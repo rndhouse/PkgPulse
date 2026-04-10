@@ -1,0 +1,8 @@
+{
+  "package_id": "zstd@1.5.4+dfsg2-5",
+  "homepage": "https://github.com/facebook/zstd",
+  "maintainer": "RPM packaging team <team+pkg-rpm@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3f6f833ae2fd533a0c9238310aef1148f51a64aa5d5f1278451ddc793d4d6d15",
+  "raw_entry": "Package: zstd\nSource: libzstd\nVersion: 1.5.4+dfsg2-5\nInstalled-Size: 2102\nMaintainer: RPM packaging team <team+pkg-rpm@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), liblz4-1 (>= 1.8.0), liblzma5 (>= 5.1.1alpha+20120614), libstdc++6 (>= 12), zlib1g (>= 1:1.1.4)\nDescription: fast lossless compression algorithm -- CLI tool\nMulti-Arch: foreign\nHomepage: https://github.com/facebook/zstd\nDescription-md5: d2e4d40bb07cc70b5a32d3b4a9b5f53d\nTag: implemented-in::c, interface::commandline, role::program,\n scope::utility, use::compressing\nSection: utils\nPriority: optional\nFilename: pool/main/libz/libzstd/zstd_1.5.4+dfsg2-5_amd64.deb\nSize: 700656\nMD5sum: a2a9b064a44328f5c02e5ae4642efafa\nSHA256: 3f6f833ae2fd533a0c9238310aef1148f51a64aa5d5f1278451ddc793d4d6d15"
+}

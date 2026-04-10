@@ -1,0 +1,8 @@
+{
+  "package_id": "spice-vdagent@0.22.1-1",
+  "homepage": "http://www.spice-space.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "sha256": "da74e916290dd29a391aeb0e6d1b769400e5beb8646ab308746d59303a3d9c97",
+  "raw_entry": "Package: spice-vdagent\nArchitecture: amd64\nVersion: 0.22.1-1\nPriority: optional\nSection: x11\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian QA Group <packages@qa.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 209\nPre-Depends: init-system-helpers (>= 1.54~)\nDepends: libasound2 (>= 1.0.22), libc6 (>= 2.34), libdbus-1-3 (>= 1.9.14), libdrm2 (>= 2.4.3), libglib2.0-0 (>= 2.67.3), libgtk-3-0 (>= 3.22), libpciaccess0, libsystemd0, libx11-6, libxinerama1 (>= 2:1.1.4), libxrandr2 (>= 2:1.2.99.2)\nFilename: pool/main/s/spice-vdagent/spice-vdagent_0.22.1-1_amd64.deb\nSize: 59728\nMD5sum: 59c8399fca9eac6d0a6df7c0e2ee565b\nSHA1: f5939c09c3fa0e79688662b1434bbb3333b69138\nSHA256: da74e916290dd29a391aeb0e6d1b769400e5beb8646ab308746d59303a3d9c97\nSHA512: 20c906060f14a7803bc43a9372559e1a1c133b0c8d1e99757426480fb9191bd4be00af90969ff18733fee2112458f2883ad01f6e577a7d71cda1c9cfc4b3bf06\nHomepage: http://www.spice-space.org/\nDescription: Spice agent for Linux\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-desktop-raspi, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: df2858be4be42209784ab8f096d666b9"
+}

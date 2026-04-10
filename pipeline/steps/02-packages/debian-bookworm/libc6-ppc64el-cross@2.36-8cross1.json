@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-ppc64el-cross@2.36-8cross1",
+  "homepage": null,
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7dc83c625a2051927ca9d5063bbe5ce8adc8e0fb09564b68ade28e8136c9c23c",
+  "raw_entry": "Package: libc6-ppc64el-cross\nSource: cross-toolchain-base (66)\nVersion: 2.36-8cross1\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: all\nProvides: libc6-ppc64el-dcv1\nDescription: GNU C Library: Shared libraries (for cross-compiling)\nMulti-Arch: foreign\nBuilt-Using: binutils (= 2.40-2), linux (= 6.1.4-1), gcc-12 (= 12.2.0-14), glibc (= 2.36-8)\nDescription-md5: b266351f0a5ff19b39a85a1e2ab438d7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/cross-toolchain-base/libc6-ppc64el-cross_2.36-8cross1_all.deb\nSize: 1352540\nMD5sum: 0d7a36770bbbb7cf52023e43b4c151aa\nSHA256: 7dc83c625a2051927ca9d5063bbe5ce8adc8e0fb09564b68ade28e8136c9c23c"
+}

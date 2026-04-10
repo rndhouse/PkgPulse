@@ -1,0 +1,8 @@
+{
+  "package_id": "nut-server@2.8.0-7",
+  "homepage": "https://networkupstools.org/",
+  "maintainer": "Laurent Bigonville <bigon@debian.org>",
+  "original_maintainer": null,
+  "sha256": "48e1e88db8b2ed5d1369a11ae341d19e04d0d251461943af81f493f62180be22",
+  "raw_entry": "Package: nut-server\nSource: nut\nVersion: 2.8.0-7\nInstalled-Size: 7195\nMaintainer: Laurent Bigonville <bigon@debian.org>\nArchitecture: amd64\nDepends: adduser, lsb-base, nut-client (= 2.8.0-7), udev, libc6 (>= 2.34), libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.14), libnutscan2 (>= 2.8.0), libupsclient6 (>= 2.8.0), libusb-1.0-0 (>= 2:1.0.16), libwrap0 (>= 7.6-4~)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: nut-cgi, nut-i2c, nut-ipmi, nut-modbus, nut-snmp, nut-xml\nDescription: network UPS tools - core system\nHomepage: https://networkupstools.org/\nDescription-md5: cf50e3b4416f9edcc4a33c7f641661ef\nTag: hardware::power:ups, interface::daemon, role::program\nSection: admin\nPriority: optional\nFilename: pool/main/n/nut/nut-server_2.8.0-7_amd64.deb\nSize: 1228560\nMD5sum: d368633dd6908114301300a697065fa4\nSHA256: 48e1e88db8b2ed5d1369a11ae341d19e04d0d251461943af81f493f62180be22"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libxnvctrl-dev@510.47.03-0ubuntu1",
+  "homepage": null,
+  "maintainer": "Ubuntu MOTU Developers <ubuntu-motu@lists.ubuntu.com>",
+  "original_maintainer": "Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>",
+  "sha256": "a9d360da1d1fe504d01e1fa4e11d4364ff6feff76622733c56a6c556927bb2ed",
+  "raw_entry": "Package: libxnvctrl-dev\nArchitecture: amd64\nVersion: 510.47.03-0ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: nvidia-settings\nOrigin: Ubuntu\nMaintainer: Ubuntu MOTU Developers <ubuntu-motu@lists.ubuntu.com>\nOriginal-Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 446\nDepends: libxnvctrl0 (= 510.47.03-0ubuntu1)\nBreaks: nvidia-settings (<< 346.35-0ubuntu2~)\nReplaces: nvidia-settings (<< 346.35-0ubuntu2~)\nFilename: pool/main/n/nvidia-settings/libxnvctrl-dev_510.47.03-0ubuntu1_amd64.deb\nSize: 73700\nMD5sum: 8bf02bb52219ae1793df69998c803ba4\nSHA1: 99de9b1cd47e7fdfc16b31126ae422d1e0b45c30\nSHA256: a9d360da1d1fe504d01e1fa4e11d4364ff6feff76622733c56a6c556927bb2ed\nSHA512: e2e23234baca451166efaeb634232df7d9f89bd3410abb30e652ca83b8cbefc1512e831f201242193650064bdfe84cea4c5ccaf3b32dd3b965a40ddeb131a7d3\nDescription: NV-CONTROL X extension (development files)\nDescription-md5: 71c9cd04112d6cef6a0d35dd8ec66dd8"
+}

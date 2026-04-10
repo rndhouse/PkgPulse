@@ -1,0 +1,8 @@
+{
+  "package_id": "roundcube-plugins@1.6.5+dfsg-1+deb12u6",
+  "homepage": "https://www.roundcube.net/",
+  "maintainer": "Debian Roundcube Maintainers <pkg-roundcube-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "4f29d1803b2bc87cf3386c7ff4b24fda350614f0031b1ee3e796d7af6ad081ab",
+  "raw_entry": "Package: roundcube-plugins\nSource: roundcube\nVersion: 1.6.5+dfsg-1+deb12u6\nInstalled-Size: 5020\nMaintainer: Debian Roundcube Maintainers <pkg-roundcube-maintainers@alioth-lists.debian.net>\nArchitecture: all\nReplaces: roundcube-plugins-extra (<= 0.7-20120110)\nDepends: roundcube-core (= 1.6.5+dfsg-1+deb12u6)\nPre-Depends: dpkg (>= 1.17.14)\nSuggests: php-cli, php-crypt-gpg, php-net-sieve, php-zip, python3\nBreaks: roundcube-plugins-extra (<= 0.7-20120110)\nDescription: skinnable AJAX based webmail solution for IMAP servers - plugins\nHomepage: https://www.roundcube.net/\nDescription-md5: 9d938733bb09501e1220d825f58b84a0\nSection: web\nPriority: optional\nFilename: pool/main/r/roundcube/roundcube-plugins_1.6.5+dfsg-1+deb12u6_all.deb\nSize: 777056\nMD5sum: 235656c38eff5961e72b0b8c70c3ecf0\nSHA256: 4f29d1803b2bc87cf3386c7ff4b24fda350614f0031b1ee3e796d7af6ad081ab"
+}

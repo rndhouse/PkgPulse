@@ -1,0 +1,8 @@
+{
+  "package_id": "pandoc@2.17.1.1-2~deb12u1",
+  "homepage": "https://pandoc.org/",
+  "maintainer": "Debian Haskell Group <debian-haskell@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "18728969bc79d5cc25db572b164ebeb0f29e12ec1389750f05d648f8bdb43af5",
+  "raw_entry": "Package: pandoc\nVersion: 2.17.1.1-2~deb12u1\nInstalled-Size: 168399\nMaintainer: Debian Haskell Group <debian-haskell@lists.debian.org>\nArchitecture: amd64\nProvides: pandoc-abi (= 1.22.2.1-1)\nDepends: libc6 (>= 2.34), libffi8 (>= 3.4), libgmp10 (>= 2:6.2.1+dfsg1), liblua5.3-0, libyaml-0-2, zlib1g (>= 1:1.1.4), pandoc-data (>= 2.17.1.1-2~deb12u1), pandoc-data (<< 2.17.1.1-2~deb12u1.~)\nSuggests: texlive-latex-recommended, texlive-xetex, texlive-luatex, pandoc-citeproc, texlive-latex-extra, context, wkhtmltopdf, librsvg2-bin, groff, ghc, nodejs, php, perl, python, ruby, r-base-core, libjs-mathjax, libjs-katex, citation-style-language-styles\nDescription: general markup converter\nMulti-Arch: foreign\nHomepage: https://pandoc.org/\nDescription-md5: 9a7d56e6f9295166181061b1bdb27648\nTag: devel::doc, implemented-in::haskell, interface::commandline,\n role::documentation, role::program, use::converting,\n works-with-format::bib, works-with-format::docbook,\n works-with-format::html, works-with-format::json,\n works-with-format::man, works-with-format::odf,\n works-with-format::plaintext, works-with-format::tex,\n works-with-format::xml, works-with::text\nSection: text\nPriority: optional\nFilename: pool/main/p/pandoc/pandoc_2.17.1.1-2~deb12u1_amd64.deb\nSize: 21278916\nMD5sum: 6d1aac766e7505811654526c1d3bdc2c\nSHA256: 18728969bc79d5cc25db572b164ebeb0f29e12ec1389750f05d648f8bdb43af5"
+}

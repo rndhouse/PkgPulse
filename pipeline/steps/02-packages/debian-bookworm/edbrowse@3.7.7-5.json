@@ -1,0 +1,8 @@
+{
+  "package_id": "edbrowse@3.7.7-5",
+  "homepage": "https://edbrowse.org/",
+  "maintainer": "Debian Accessibility Team <pkg-a11y-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "d38c1e57346bba5604fff61030081d88cc0121234a37a4409db92c80031dbbc9",
+  "raw_entry": "Package: edbrowse\nVersion: 3.7.7-5\nInstalled-Size: 1447\nMaintainer: Debian Accessibility Team <pkg-a11y-devel@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: editor, mail-reader, www-browser\nDepends: libc6 (>= 2.34), libcurl4 (>= 7.16.2), libduktape207 (>= 2.0.3), libpcre2-8-0 (>= 10.22), libreadline8 (>= 6.0), libtidy5deb1 (>= 1:5.2.0)\nRecommends: poppler-utils | xpdf-utils\nDescription: /bin/ed-alike webbrowser written in C\nMulti-Arch: foreign\nHomepage: https://edbrowse.org/\nDescription-md5: ecc4b1917bfcb0d22e6940aa458b95a5\nTag: accessibility::screen-reader, implemented-in::perl,\n interface::commandline, protocol::http, protocol::ssl, role::program,\n use::browsing, web::browser, works-with-format::html, works-with::text\nSection: net\nPriority: optional\nFilename: pool/main/e/edbrowse/edbrowse_3.7.7-5_amd64.deb\nSize: 466432\nMD5sum: aa09923addeb259978625d91641e3e36\nSHA256: d38c1e57346bba5604fff61030081d88cc0121234a37a4409db92c80031dbbc9"
+}

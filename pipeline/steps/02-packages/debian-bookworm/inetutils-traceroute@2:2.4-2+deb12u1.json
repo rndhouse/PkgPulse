@@ -1,0 +1,8 @@
+{
+  "package_id": "inetutils-traceroute@2:2.4-2+deb12u1",
+  "homepage": "https://www.gnu.org/software/inetutils/",
+  "maintainer": "Guillem Jover <guillem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4c8eb57312472ef2e23c6d325cd79ee322f573401ea3f8df6527cf34749748dd",
+  "raw_entry": "Package: inetutils-traceroute\nSource: inetutils\nVersion: 2:2.4-2+deb12u1\nInstalled-Size: 120\nMaintainer: Guillem Jover <guillem@debian.org>\nArchitecture: amd64\nProvides: traceroute\nDepends: libc6 (>= 2.34), netbase\nDescription: trace the IPv4 route to another host\nHomepage: https://www.gnu.org/software/inetutils/\nDescription-md5: 4a32545f5c244d2cb70b9da16bbc2212\nTag: admin::monitoring, implemented-in::c, interface::commandline,\n network::routing, network::scanner, protocol::ip, role::program,\n scope::utility, suite::gnu, use::analysing, works-with::network-traffic\nSection: net\nPriority: optional\nFilename: pool/main/i/inetutils/inetutils-traceroute_2.4-2+deb12u1_amd64.deb\nSize: 67136\nMD5sum: 20290d6ccccf148a8fb7fc51a96a8170\nSHA256: 4c8eb57312472ef2e23c6d325cd79ee322f573401ea3f8df6527cf34749748dd"
+}

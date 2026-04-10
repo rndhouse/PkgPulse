@@ -1,0 +1,8 @@
+{
+  "package_id": "freeradius-utils@3.2.1+dfsg-4+deb12u1",
+  "homepage": "http://www.freeradius.org/",
+  "maintainer": "Debian FreeRADIUS Packaging Team <pkg-freeradius-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c41f74584d21a2501e2dad39c1be1a049f26e6d8983064e3f00e0df9e6bd884c",
+  "raw_entry": "Package: freeradius-utils\nSource: freeradius\nVersion: 3.2.1+dfsg-4+deb12u1\nInstalled-Size: 361\nMaintainer: Debian FreeRADIUS Packaging Team <pkg-freeradius-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: freeradius-common, freeradius-config, libfreeradius3 (= 3.2.1+dfsg-4+deb12u1), libc6 (>= 2.34), libgdbm6 (>= 1.16), libpcap0.8 (>= 0.9.8), libpcre3, libssl3 (>= 3.0.0), libtalloc2 (>= 2.0.4~git20101213)\nRecommends: libdbi-perl\nConflicts: radiusd-livingston, yardradius\nDescription: FreeRADIUS client utilities\nHomepage: http://www.freeradius.org/\nDescription-md5: 24b3cb63eaad19ed5b58df947d58078e\nTag: role::program\nSection: net\nPriority: optional\nFilename: pool/main/f/freeradius/freeradius-utils_3.2.1+dfsg-4+deb12u1_amd64.deb\nSize: 104600\nMD5sum: cd09e1a434df804170cb9ca08f9a095c\nSHA256: c41f74584d21a2501e2dad39c1be1a049f26e6d8983064e3f00e0df9e6bd884c"
+}

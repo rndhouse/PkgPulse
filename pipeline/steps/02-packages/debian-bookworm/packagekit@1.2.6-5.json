@@ -1,0 +1,8 @@
+{
+  "package_id": "packagekit@1.2.6-5",
+  "homepage": "https://www.freedesktop.org/software/PackageKit/",
+  "maintainer": "Matthias Klumpp <mak@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b6c8edb72d87b4ec94a1eb4240051b2918ad08dd001b2e0abc71295b5400560a",
+  "raw_entry": "Package: packagekit\nVersion: 1.2.6-5\nInstalled-Size: 2952\nMaintainer: Matthias Klumpp <mak@debian.org>\nArchitecture: amd64\nDepends: libglib2.0-bin, polkitd, init-system-helpers (>= 1.52), libappstream4 (>= 0.15.0), libapt-pkg6.0 (>= 1.9.2), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.70.0), libgstreamer1.0-0 (>= 1.0.0), libpackagekit-glib2-18 (>= 1.2.4), libpolkit-gobject-1-0 (>= 0.99), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 11), libsystemd0 (>= 214)\nRecommends: appstream, packagekit-tools, systemd\nBreaks: plymouth (<< 0.9.5)\nDescription: Provides a package management service\nMulti-Arch: foreign\nHomepage: https://www.freedesktop.org/software/PackageKit/\nDescription-md5: 2a370c6f43c72ec3adb4412d3b3bdca0\nTag: admin::package-management, implemented-in::c, implemented-in::python,\n role::program\nSection: admin\nPriority: optional\nFilename: pool/main/p/packagekit/packagekit_1.2.6-5_amd64.deb\nSize: 609512\nMD5sum: a76fba1e6342a3c07d348bc50fd93906\nSHA256: b6c8edb72d87b4ec94a1eb4240051b2918ad08dd001b2e0abc71295b5400560a"
+}

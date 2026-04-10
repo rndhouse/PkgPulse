@@ -1,0 +1,8 @@
+{
+  "package_id": "namazu2@2.0.21-23",
+  "homepage": "http://www.namazu.org/",
+  "maintainer": "NOKUBI Takatsugu <knok@daionet.gr.jp>",
+  "original_maintainer": null,
+  "sha256": "b9e82d3378ab583b7aede5990a1d77b578bc878ce3d054e7eb282ac11b8cf45f",
+  "raw_entry": "Package: namazu2\nVersion: 2.0.21-23\nInstalled-Size: 489\nMaintainer: NOKUBI Takatsugu <knok@daionet.gr.jp>\nArchitecture: amd64\nReplaces: namazu (<< 2.0), namazu2-index-tools (<< 2.0.21-16)\nProvides: namazu\nDepends: perl:any, libc6 (>= 2.14), libnmz7 (>= 2.0.21), namazu2-common (= 2.0.21-23), debconf (>= 0.5) | debconf-2.0\nSuggests: www-browser, apache2, namazu2-index-tools, emacsen-common, tk\nConflicts: namazu (<< 2.0), namazu-el, tknamazu\nBreaks: namazu2-index-tools (<< 2.0.21-16)\nDescription: full text search engine - binary and CGI script\nHomepage: http://www.namazu.org/\nDescription-md5: 80eff83b4a168bb67efb50f9a3c994e4\nTag: devel::lang:perl, devel::library, implemented-in::c,\n implemented-in::perl, interface::web, network::server, role::devel-lib,\n role::program, use::searching, web::cgi\nSection: text\nPriority: optional\nFilename: pool/main/n/namazu2/namazu2_2.0.21-23_amd64.deb\nSize: 98868\nMD5sum: 7b7f9e9abc850e5640ae82fd53bae81e\nSHA256: b9e82d3378ab583b7aede5990a1d77b578bc878ce3d054e7eb282ac11b8cf45f"
+}

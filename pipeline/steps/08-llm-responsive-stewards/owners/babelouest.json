@@ -1,0 +1,63 @@
+{
+  "requested_owner": "babelouest",
+  "package_count": 17,
+  "canonical_repo_count": 7,
+  "sample_repo_slugs": [
+    "babelouest/glewlwyd",
+    "babelouest/hoel",
+    "babelouest/iddawc",
+    "babelouest/orcania",
+    "babelouest/rhonabwy",
+    "babelouest/ulfius",
+    "babelouest/yder"
+  ],
+  "sample_package_ids": [
+    "glewlwyd-common@2.7.5-3+deb12u1",
+    "glewlwyd@2.7.5-3+deb12u1",
+    "idwcc@1.1.8-1",
+    "libhoel-dev@1.4.27-1",
+    "libhoel1.4@1.4.27-1",
+    "libiddawc-dev@1.1.8-1",
+    "libiddawc1.1@1.1.8-1",
+    "liborcania-dev@2.3.2-1",
+    "liborcania2.3@2.3.2-1",
+    "librhonabwy-dev@1.1.11-1",
+    "librhonabwy1.1@1.1.11-1",
+    "libulfius-dev@2.7.13-1",
+    "libulfius2.7@2.7.13-1",
+    "libyder-dev@1.4.19-1",
+    "libyder2.0@1.4.19-1",
+    "rnbyc@1.1.11-1",
+    "uwsc@2.7.13-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unclear",
+      "confidence": "medium",
+      "recommended_registry_action": "unclear",
+      "responsive_steward_name": "babelouest",
+      "responsive_steward_kind": "other",
+      "suggested_responsive_steward_slug": "babelouest",
+      "suggested_primary_github_owner": "babelouest",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Active upstream namespace, but the evidence does not show an institutional home."
+    }
+  }
+}

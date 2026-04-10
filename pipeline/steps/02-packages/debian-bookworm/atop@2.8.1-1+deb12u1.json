@@ -1,0 +1,8 @@
+{
+  "package_id": "atop@2.8.1-1+deb12u1",
+  "homepage": "https://atoptool.nl/",
+  "maintainer": "Marc Haber <atop@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "48d18aaeaafb4513ea2a6d8741bb454d720d0331b225fa5f41211288bf99a4d5",
+  "raw_entry": "Package: atop\nVersion: 2.8.1-1+deb12u1\nInstalled-Size: 533\nMaintainer: Marc Haber <atop@packages.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libncursesw6 (>= 6), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: cron | cron-daemon\nDescription: Monitor for system resources and process activity\nHomepage: https://atoptool.nl/\nDescription-md5: 2a32ea85feda1b5ec3fb2dbfd516b9ba\nTag: admin::accounting, admin::monitoring, interface::text-mode,\n role::program, scope::utility, uitoolkit::ncurses, use::monitor,\n works-with::software:running\nSection: admin\nPriority: optional\nFilename: pool/main/a/atop/atop_2.8.1-1+deb12u1_amd64.deb\nSize: 190828\nMD5sum: 3ee211d1eab50e419d7bf7e01e253935\nSHA256: 48d18aaeaafb4513ea2a6d8741bb454d720d0331b225fa5f41211288bf99a4d5"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "task-desktop@3.73",
+  "homepage": null,
+  "maintainer": "Debian Install System Team <debian-boot@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b9aace77296e6d8115757a2217d16837019620bb738eebe9098dce85ecd57fd1",
+  "raw_entry": "Package: task-desktop\nSource: tasksel\nVersion: 3.73\nInstalled-Size: 6\nMaintainer: Debian Install System Team <debian-boot@lists.debian.org>\nArchitecture: all\nDepends: tasksel (= 3.73), xorg, xserver-xorg-video-all, xserver-xorg-input-all, desktop-base\nRecommends: task-gnome-desktop | task-xfce-desktop | task-kde-desktop | task-lxde-desktop | task-gnome-flashback-desktop | task-cinnamon-desktop | task-mate-desktop | task-lxqt-desktop, xdg-utils, fonts-symbola, avahi-daemon, libnss-mdns, anacron, eject, iw, alsa-utils, sudo, firefox | firefox-esr, cups\nDescription: Debian desktop environment\nDescription-md5: 17cb4a1ed6025b48045cc576bf52317c\nSection: tasks\nPriority: optional\nFilename: pool/main/t/tasksel/task-desktop_3.73_all.deb\nSize: 1036\nMD5sum: 610b85bd313d60374456fca6b9077ca8\nSHA256: b9aace77296e6d8115757a2217d16837019620bb738eebe9098dce85ecd57fd1"
+}

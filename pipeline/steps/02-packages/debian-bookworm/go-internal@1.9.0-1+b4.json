@@ -1,0 +1,8 @@
+{
+  "package_id": "go-internal@1.9.0-1+b4",
+  "homepage": "https://github.com/rogpeppe/go-internal",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e3d3388c703ead65ba629f381d2656358b2dae98fca81f872b49c039894fa786",
+  "raw_entry": "Package: go-internal\nSource: golang-github-rogpeppe-go-internal (1.9.0-1)\nVersion: 1.9.0-1+b4\nInstalled-Size: 14591\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34)\nDescription: Selected Go-internal packages factored out from the standard library (binaries)\nHomepage: https://github.com/rogpeppe/go-internal\nBuilt-Using: golang-1.19 (= 1.19.8-2), golang-github-pkg-diff (= 0.0~git20210226.20ebb0f-1)\nDescription-md5: ad1524a66a3041c36f10fa689303ed26\nSection: devel\nPriority: optional\nFilename: pool/main/g/golang-github-rogpeppe-go-internal/go-internal_1.9.0-1+b4_amd64.deb\nSize: 2638416\nMD5sum: 1c1b9f851b1e9654ea3f17353a65a26a\nSHA256: e3d3388c703ead65ba629f381d2656358b2dae98fca81f872b49c039894fa786"
+}

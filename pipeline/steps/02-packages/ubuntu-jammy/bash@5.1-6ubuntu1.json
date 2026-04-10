@@ -1,0 +1,8 @@
+{
+  "package_id": "bash@5.1-6ubuntu1",
+  "homepage": "http://tiswww.case.edu/php/chet/bash/bashtop.html",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Matthias Klose <doko@debian.org>",
+  "sha256": "543fc0be88d2cf33ada88fe0cf82e1ec3fdcdd56e411dd2958eb3ef6e1a3d2fa",
+  "raw_entry": "Package: bash\nArchitecture: amd64\nVersion: 5.1-6ubuntu1\nMulti-Arch: foreign\nPriority: required\nEssential: yes\nSection: shells\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Matthias Klose <doko@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1864\nPre-Depends: libc6 (>= 2.34), libtinfo6 (>= 6)\nDepends: base-files (>= 2.1.12), debianutils (>= 2.15)\nRecommends: bash-completion (>= 20060301-0)\nSuggests: bash-doc\nConflicts: bash-completion (<< 20060301-0)\nReplaces: bash-completion (<< 20060301-0), bash-doc (<= 2.05-1)\nFilename: pool/main/b/bash/bash_5.1-6ubuntu1_amd64.deb\nSize: 768660\nMD5sum: 11adc5970b295d29ff2a206bcef6224f\nSHA1: 69b0696ad1f101d2ec4c599c279e9524c4b744c9\nSHA256: 543fc0be88d2cf33ada88fe0cf82e1ec3fdcdd56e411dd2958eb3ef6e1a3d2fa\nSHA512: 89af38fe631eb29e89b8659aca7fa2b26e4a88c907ee1b759f336cc8e0a6d56562380651f210b1ed480bd727d21dfb9b9de9e839310cecdc619d7362cac607b4\nHomepage: http://tiswww.case.edu/php/chet/bash/bashtop.html\nDescription: GNU Bourne Again SHell\nTask: minimal\nDescription-md5: 3522aa7b4374048d6450e348a5bb45d9"
+}

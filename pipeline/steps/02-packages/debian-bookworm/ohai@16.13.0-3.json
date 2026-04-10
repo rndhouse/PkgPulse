@@ -1,0 +1,8 @@
+{
+  "package_id": "ohai@16.13.0-3",
+  "homepage": "https://github.com/chef/ohai/",
+  "maintainer": "Debian Ruby Extras Maintainers <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3c60bc31ab61f17874a6339964a9e8ec9a3ee8d5151323530ce8cd543e1abd0f",
+  "raw_entry": "Package: ohai\nVersion: 16.13.0-3\nInstalled-Size: 622\nMaintainer: Debian Ruby Extras Maintainers <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: ruby, ruby-chef-config (>= 14.12), ruby-chef-config (<< 17), ruby-chef-utils (>= 16.0), ruby-chef-utils (<< 17), ruby-ffi (>= 1.9), ruby-ffi-yajl (>= 2.2), ruby-ipaddress, ruby-mixlib-cli (>= 1.7.0), ruby-mixlib-config (>= 2.0), ruby-mixlib-config (<< 4.0), ruby-mixlib-log (>= 2.0.1), ruby-mixlib-log (<< 4.0), ruby-mixlib-shellout (>= 3.2.5), ruby-plist (>= 3.1), ruby-train-core\nBreaks: chef (<< 15)\nDescription: Detects data about your operating system and reports it in JSON\nHomepage: https://github.com/chef/ohai/\nDescription-md5: e7614c4a2f2143a1d06c4d3a646fc455\nRuby-Versions: all\nTag: implemented-in::ruby, role::program\nSection: admin\nPriority: optional\nFilename: pool/main/o/ohai/ohai_16.13.0-3_all.deb\nSize: 102168\nMD5sum: 41d788431523141fb8486c42efe5a15c\nSHA256: 3c60bc31ab61f17874a6339964a9e8ec9a3ee8d5151323530ce8cd543e1abd0f"
+}

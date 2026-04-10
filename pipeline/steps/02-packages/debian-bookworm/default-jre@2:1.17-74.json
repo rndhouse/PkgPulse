@@ -1,0 +1,8 @@
+{
+  "package_id": "default-jre@2:1.17-74",
+  "homepage": "https://wiki.debian.org/Java/",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2a068aa9b0501704a2d383aee06f12e598c813a4bc51ed158948b2e0aabd79db",
+  "raw_entry": "Package: default-jre\nSource: java-common (0.74)\nVersion: 2:1.17-74\nInstalled-Size: 6\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: java-runtime (= 17), java10-runtime, java11-runtime, java12-runtime, java13-runtime, java14-runtime, java15-runtime, java16-runtime, java17-runtime, java2-runtime, java5-runtime, java6-runtime, java7-runtime, java8-runtime, java9-runtime\nDepends: default-jre-headless (= 2:1.17-74), openjdk-17-jre\nDescription: Standard Java or Java compatible Runtime\nHomepage: https://wiki.debian.org/Java/\nCnf-Extra-Commands: java,jexec\nDescription-md5: e747dcb24f92ffabcbdfba1db72f26e8\nTag: devel::lang:java, devel::runtime, interface::commandline,\n interface::graphical, interface::x11, role::metapackage, role::program,\n x11::application\nSection: java\nPriority: optional\nFilename: pool/main/j/java-common/default-jre_1.17-74_amd64.deb\nSize: 1056\nMD5sum: ef0071489b67f63cf0b5ec963b547c6b\nSHA256: 2a068aa9b0501704a2d383aee06f12e598c813a4bc51ed158948b2e0aabd79db"
+}

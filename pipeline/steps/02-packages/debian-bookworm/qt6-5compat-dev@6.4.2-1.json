@@ -1,0 +1,8 @@
+{
+  "package_id": "qt6-5compat-dev@6.4.2-1",
+  "homepage": "https://www.qt.io/developers/",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d6b2643fff5e6def03c72a7d19c950a40209b61c19c6dbc3b60c5402d08060f0",
+  "raw_entry": "Package: qt6-5compat-dev\nSource: qt6-5compat\nVersion: 6.4.2-1\nInstalled-Size: 171\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: libqt6core5compat6-dev (<< 6.4.1-2~)\nProvides: libqt6core5compat6-dev (= 6.4.2-1)\nDepends: libqt6core5compat6 (= 6.4.2-1), qt6-base-dev\nBreaks: libqt6core5compat6-dev (<< 6.4.1-2~)\nDescription: Qt 6 Qt5Compat - development files\nMulti-Arch: same\nHomepage: https://www.qt.io/developers/\nDescription-md5: 97b7ff583ebe799030959acc78d9d8de\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/q/qt6-5compat/qt6-5compat-dev_6.4.2-1_amd64.deb\nSize: 23200\nMD5sum: f228de90e1cbede5af6e7b99dbd26263\nSHA256: d6b2643fff5e6def03c72a7d19c950a40209b61c19c6dbc3b60c5402d08060f0"
+}

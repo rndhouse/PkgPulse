@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-django-hyperkitty@1.3.7-1",
+  "homepage": "https://gitlab.com/mailman/hyperkitty",
+  "maintainer": "Debian Mailman Team <pkg-mailman-hackers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e8b71078aa1e7dc97ecdf34f545eefa5d996fb7b768595e89b783602b1247066",
+  "raw_entry": "Package: python3-django-hyperkitty\nSource: hyperkitty\nVersion: 1.3.7-1\nInstalled-Size: 9377\nMaintainer: Debian Mailman Team <pkg-mailman-hackers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: python-django-hyperkitty\nDepends: fonts-font-awesome, fonts-glyphicons-halflings, libjs-bootstrap4, libjs-jquery, libjs-jquery-ui, python3-dateutil, python3-django (>= 2:3.2), python3-django (<< 3:4.2), python3-django-compressor, python3-django-extensions, python3-django-gravatar2, python3-django-haystack, python3-django-mailman3 (>= 1.3.8), python3-django-q, python3-djangorestframework, python3-elasticsearch, python3-flufl.lock, python3-mailmanclient, python3-mistune (>= 2.0.0), python3-networkx, python3-robot-detection, python3-tz, python3:any, libjs-sphinxdoc (>= 5.2)\nRecommends: mailman3-web\nConflicts: python-django-hyperkitty\nBreaks: mailman3-web (<< 0+20180916-10~)\nDescription: Web user interface to access GNU Mailman3 archives\nHomepage: https://gitlab.com/mailman/hyperkitty\nDescription-md5: 65a1aef453e1d681adaf79f986f0b50c\nSection: python\nPriority: optional\nFilename: pool/main/h/hyperkitty/python3-django-hyperkitty_1.3.7-1_all.deb\nSize: 1119280\nMD5sum: d2c348d9cf86dfcaade629370d874979\nSHA256: e8b71078aa1e7dc97ecdf34f545eefa5d996fb7b768595e89b783602b1247066"
+}

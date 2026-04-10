@@ -1,0 +1,8 @@
+{
+  "package_id": "dkms@3.0.10-8+deb12u1",
+  "homepage": "https://github.com/dell/dkms",
+  "maintainer": "Dynamic Kernel Module System Team <dkms@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "12da620048a926afa72f1f46f3477fb9ad3d2a6b3446da56cc43fe1a413b6944",
+  "raw_entry": "Package: dkms\nVersion: 3.0.10-8+deb12u1\nInstalled-Size: 186\nMaintainer: Dynamic Kernel Module System Team <dkms@packages.debian.org>\nArchitecture: all\nProvides: dkms-autopkgtest (= 3.0.10-8+deb12u1)\nDepends: kmod | kldutils, gcc | c-compiler, dpkg-dev, make | build-essential, patch\nPre-Depends: lsb-release\nRecommends: fakeroot, sudo, linux-headers-generic | linux-headers-686-pae | linux-headers-amd64 | linux-headers\nSuggests: menu, e2fsprogs\nBreaks: blcr-dkms (<< 0.8.6~b3-1.0), blktap-dkms (<< 2.0.93-0.10.0), oss4-dkms (<< 4.2-build2020-1~), sl-modem-dkms (<< 2.9.11~20110321-16.0)\nDescription: Dynamic Kernel Module System (DKMS)\nMulti-Arch: foreign\nHomepage: https://github.com/dell/dkms\nDescription-md5: 232c475017017fa9b762bad26978f5d1\nTag: admin::kernel, devel::buildtools, devel::lang:c, devel::library,\n devel::packaging, implemented-in::c, implemented-in::shell,\n interface::commandline, role::devel-lib, role::program, scope::utility,\n suite::debian, works-with::software:source\nSection: kernel\nPriority: optional\nFilename: pool/main/d/dkms/dkms_3.0.10-8+deb12u1_all.deb\nSize: 48716\nMD5sum: d7ba143de15d19bd6e723875c385371b\nSHA256: 12da620048a926afa72f1f46f3477fb9ad3d2a6b3446da56cc43fe1a413b6944"
+}

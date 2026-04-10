@@ -1,0 +1,8 @@
+{
+  "package_id": "libapache2-mod-auth-mellon@0.18.1-1",
+  "homepage": "https://github.com/latchset/mod_auth_mellon/",
+  "maintainer": "Thijs Kinkhorst <thijs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "420fb15a990dfff5e7ffcebd73281d90d70511a0407e05062a18b33570f727b9",
+  "raw_entry": "Package: libapache2-mod-auth-mellon\nVersion: 0.18.1-1\nInstalled-Size: 230\nMaintainer: Thijs Kinkhorst <thijs@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libcurl4 (>= 7.16.2), libglib2.0-0 (>= 2.14.0), liblasso3 (>= 2.5.0), libssl3 (>= 3.0.0), apache2-api-20120211, apache2-bin (>= 2.4.16)\nDescription: SAML 2.0 authentication module for Apache\nHomepage: https://github.com/latchset/mod_auth_mellon/\nDescription-md5: 4862e66932c68c760e55bf807f636b0c\nTag: implemented-in::c, interface::web, protocol::http, role::plugin,\n security::authentication, suite::apache\nSection: web\nPriority: optional\nFilename: pool/main/liba/libapache2-mod-auth-mellon/libapache2-mod-auth-mellon_0.18.1-1_amd64.deb\nSize: 86576\nMD5sum: b7fd5f487c8626167999082f6f6d9ea7\nSHA256: 420fb15a990dfff5e7ffcebd73281d90d70511a0407e05062a18b33570f727b9"
+}

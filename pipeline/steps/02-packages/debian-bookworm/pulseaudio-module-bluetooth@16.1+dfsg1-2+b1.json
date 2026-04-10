@@ -1,0 +1,8 @@
+{
+  "package_id": "pulseaudio-module-bluetooth@16.1+dfsg1-2+b1",
+  "homepage": "https://www.pulseaudio.org",
+  "maintainer": "Pulseaudio maintenance team <pkg-pulseaudio-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6a2e933eb1b51dc76853c7df78c35d6f356a16c5298f212678a52a0730bf34e6",
+  "raw_entry": "Package: pulseaudio-module-bluetooth\nSource: pulseaudio (16.1+dfsg1-2)\nVersion: 16.1+dfsg1-2+b1\nInstalled-Size: 352\nMaintainer: Pulseaudio maintenance team <pkg-pulseaudio-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbluetooth3 (>= 4.91), libc6 (>= 2.14), libdbus-1-3 (>= 1.9.14), libglib2.0-0 (>= 2.12.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.14), libpulse0 (= 16.1+dfsg1-2+b1), libsbc1 (>= 2.0), pulseaudio (= 16.1+dfsg1-2+b1), bluez (>= 5.23)\nRecommends: gstreamer1.0-plugins-bad (>= 1.19)\nDescription: Bluetooth module for PulseAudio sound server\nHomepage: https://www.pulseaudio.org\nDescription-md5: 76e05b466d11ac60deff61d94d607904\nTag: admin::hardware, admin::kernel, devel::lang:c, devel::library,\n hardware::TODO, implemented-in::c, role::devel-lib, role::plugin,\n use::driver, works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/p/pulseaudio/pulseaudio-module-bluetooth_16.1+dfsg1-2+b1_amd64.deb\nSize: 106552\nMD5sum: 11de5e6751a2a0f3c2dec7e270be56d2\nSHA256: 6a2e933eb1b51dc76853c7df78c35d6f356a16c5298f212678a52a0730bf34e6"
+}

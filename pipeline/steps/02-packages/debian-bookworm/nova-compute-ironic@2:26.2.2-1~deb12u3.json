@@ -1,0 +1,8 @@
+{
+  "package_id": "nova-compute-ironic@2:26.2.2-1~deb12u3",
+  "homepage": "http://www.openstack.org/software/openstack-compute/",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "79637d1a231e72a39ca96d0500743af330828dbcf01b0dd645083a3942331fc6",
+  "raw_entry": "Package: nova-compute-ironic\nSource: nova\nVersion: 2:26.2.2-1~deb12u3\nInstalled-Size: 21\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nProvides: nova-compute-hypervisor\nDepends: adduser, dpkg-dev, nova-common, nova-compute, python3-ironicclient, python3-libvirt\nRecommends: guestmount\nConflicts: nova-baremetal, nova-compute-kvm, nova-compute-lxc, nova-compute-qemu, nova-compute-xen\nDescription: OpenStack Compute - compute node (Ironic)\nHomepage: http://www.openstack.org/software/openstack-compute/\nDescription-md5: 5831d0390e765e41a636fe4f9697285d\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/n/nova/nova-compute-ironic_26.2.2-1~deb12u3_all.deb\nSize: 8988\nMD5sum: 645d74d56d40fb3d5f314381f4afcd3a\nSHA256: 79637d1a231e72a39ca96d0500743af330828dbcf01b0dd645083a3942331fc6"
+}

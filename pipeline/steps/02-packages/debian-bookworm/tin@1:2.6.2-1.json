@@ -1,0 +1,8 @@
+{
+  "package_id": "tin@1:2.6.2-1",
+  "homepage": "http://www.tin.org/",
+  "maintainer": "Marco d'Itri <md@linux.it>",
+  "original_maintainer": null,
+  "sha256": "1ed9b647dbea8c39dd6ef168f1cb198ae6291a53d7b2ca0dfaa5847dfd7eb2ea",
+  "raw_entry": "Package: tin\nVersion: 1:2.6.2-1\nInstalled-Size: 2889\nMaintainer: Marco d'Itri <md@linux.it>\nArchitecture: amd64\nProvides: news-reader\nDepends: libc6 (>= 2.34), libcanlock3 (>= 3.0.0), libicu72 (>= 72.1~rc-1~), libncursesw6 (>= 6), libpcre2-8-0 (>= 10.22), libssl3 (>= 3.0.0), libtinfo6 (>= 6), libuu0 (>= 0.5.20), debconf (>= 0.5) | debconf-2.0\nRecommends: default-mta | mail-transport-agent\nSuggests: gnupg, ispell\nDescription: Full-screen easy to use Usenet newsreader\nHomepage: http://www.tin.org/\nDescription-md5: 8a58989374e91e839f8418fe3d2d240f\nTag: implemented-in::c, interface::text-mode, network::client,\n protocol::nntp, role::program, scope::application, uitoolkit::ncurses\nSection: news\nPriority: optional\nFilename: pool/main/t/tin/tin_2.6.2-1_amd64.deb\nSize: 781508\nMD5sum: 4292fcc390233cd259bd14c1201f17c6\nSHA256: 1ed9b647dbea8c39dd6ef168f1cb198ae6291a53d7b2ca0dfaa5847dfd7eb2ea"
+}

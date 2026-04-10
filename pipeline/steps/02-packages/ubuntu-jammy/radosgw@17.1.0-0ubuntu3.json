@@ -1,0 +1,8 @@
+{
+  "package_id": "radosgw@17.1.0-0ubuntu3",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "sha256": "5dbe42f423d0bea88e744d0a4a4ec26aeee9dcd7cd5f472a071c4caf1934e1c2",
+  "raw_entry": "Package: radosgw\nArchitecture: amd64\nVersion: 17.1.0-0ubuntu3\nPriority: optional\nSection: admin\nSource: ceph\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 44695\nDepends: ceph-common (= 17.1.0-0ubuntu3), librgw2 (= 17.1.0-0ubuntu3), libboost-context1.74.0 (>= 1.74.0), libboost-filesystem1.74.0 (>= 1.74.0), libboost-thread1.74.0 (>= 1.74.0), libc6 (>= 2.34), libcurl3-gnutls (>= 7.28.0), libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.0), libgoogle-perftools4, libicu70 (>= 70.1-1~), libldap-2.5-0 (>= 2.5.4), liblua5.3-0, librabbitmq4 (>= 0.10.0), librados2 (>= 16.0.0), libsqlite3-0 (>= 3.5.9), libssl3 (>= 3.0.0~~alpha1), libstdc++6 (>= 12)\nSuggests: logrotate\nFilename: pool/main/c/ceph/radosgw_17.1.0-0ubuntu3_amd64.deb\nSize: 12870244\nMD5sum: 6234447a0e29df0eaecc0567af787934\nSHA1: de730e8efbd80424190e3005674c031cf8c6790d\nSHA256: 5dbe42f423d0bea88e744d0a4a4ec26aeee9dcd7cd5f472a071c4caf1934e1c2\nSHA512: 870f7cbdcd5963e8f30c63866c188828712bf143adfad4960d25391c4669d13ebf0b0f3675f266ad9450532cc897e8c174749e940b64f9689cf7a027457ae15d\nHomepage: http://ceph.com/\nDescription: REST gateway for RADOS distributed object store\nDescription-md5: b4529fcdad48f423601d2e19b1260783"
+}

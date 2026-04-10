@@ -1,0 +1,8 @@
+{
+  "package_id": "unifrac-tools@1.2-2",
+  "homepage": "https://github.com/biocore/unifrac-binaries",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "13fd2dde3aa276c6364127d81d574951c9a9349eb42bd35bc0f5c0a4cd7104fe",
+  "raw_entry": "Package: unifrac-tools\nVersion: 1.2-2\nInstalled-Size: 7564\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libssu-tools\nProvides: libssu-tools\nDepends: libblas3 | libblas.so.3, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgomp1 (>= 6), liblapacke (>= 3.11.0), liblz4-1 (>= 0.0~r130), libstdc++6 (>= 11), libsz2 (>= 1.0.6), zlib1g (>= 1:1.1.4), libssu0\nConflicts: libssu-tools\nDescription: high-performance phylogenetic diversity calculations (binaries)\nHomepage: https://github.com/biocore/unifrac-binaries\nDescription-md5: 4540e3335bfe0016fedb62685772dffe\nSection: science\nPriority: optional\nFilename: pool/main/u/unifrac-tools/unifrac-tools_1.2-2_amd64.deb\nSize: 1568796\nMD5sum: cf03fb8ffeb7a659f93b2ebb4b986f64\nSHA256: 13fd2dde3aa276c6364127d81d574951c9a9349eb42bd35bc0f5c0a4cd7104fe"
+}

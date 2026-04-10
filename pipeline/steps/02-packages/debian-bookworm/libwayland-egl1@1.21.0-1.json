@@ -1,0 +1,8 @@
+{
+  "package_id": "libwayland-egl1@1.21.0-1",
+  "homepage": "https://wayland.freedesktop.org/",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cb4225f0e15e00a3570d4cbc288c87ff477d73e741c3f1c5a6d47cf350d45378",
+  "raw_entry": "Package: libwayland-egl1\nSource: wayland\nVersion: 1.21.0-1\nInstalled-Size: 33\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nReplaces: libwayland-egl1-mesa (<< 18.0.5-0)\nProvides: libwayland-egl1-mesa\nDepends: libc6 (>= 2.2.5)\nBreaks: libwayland-egl1-mesa (<< 18.0.5-0)\nDescription: wayland compositor infrastructure - EGL library\nMulti-Arch: same\nHomepage: https://wayland.freedesktop.org/\nDescription-md5: 92edd0b217c5e64e02643b5160d26b04\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/w/wayland/libwayland-egl1_1.21.0-1_amd64.deb\nSize: 8640\nMD5sum: 149a9237fd98bb13ce2e94737e693621\nSHA256: cb4225f0e15e00a3570d4cbc288c87ff477d73e741c3f1c5a6d47cf350d45378"
+}

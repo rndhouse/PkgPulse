@@ -1,0 +1,8 @@
+{
+  "package_id": "xserver-xorg@1:7.7+23",
+  "homepage": "https://www.x.org/",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dd76ed278dfe10f46cc4c7073ebb8f2395ab6c65b9c2e2d5724be8be5dd3782c",
+  "raw_entry": "Package: xserver-xorg\nSource: xorg\nVersion: 1:7.7+23\nInstalled-Size: 238\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nProvides: xserver\nDepends: xserver-xorg-core (>= 2:1.17.2-2), xserver-xorg-video-all | xorg-driver-video, xserver-xorg-input-all | xorg-driver-input, xkb-data (>= 1.4), x11-xkb-utils\nRecommends: libgl1-mesa-dri, xserver-xorg-legacy\nDescription: X.Org X server\nHomepage: https://www.x.org/\nDescription-md5: 3d8c1d268e8af6b69f54d86fbd5a3939\nTag: hardware::input, hardware::video, interface::daemon, network::server,\n role::metapackage, role::program, use::driver, x11::xserver\nSection: x11\nPriority: optional\nFilename: pool/main/x/xorg/xserver-xorg_7.7+23_amd64.deb\nSize: 94216\nMD5sum: 624e8f53a32ecb7c61c05c1129d0773f\nSHA256: dd76ed278dfe10f46cc4c7073ebb8f2395ab6c65b9c2e2d5724be8be5dd3782c"
+}

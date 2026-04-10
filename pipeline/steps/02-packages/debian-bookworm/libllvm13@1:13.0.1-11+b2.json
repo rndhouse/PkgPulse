@@ -1,0 +1,8 @@
+{
+  "package_id": "libllvm13@1:13.0.1-11+b2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d39ab04b2579c3fe199fe6aa0bc0ca0620ec2f7df1c4336673ce44ed9d26fc65",
+  "raw_entry": "Package: libllvm13\nSource: llvm-toolchain-13 (1:13.0.1-11)\nVersion: 1:13.0.1-11+b2\nInstalled-Size: 97725\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.36), libedit2 (>= 2.11-20080614-0), libffi8 (>= 3.4), libgcc-s1 (>= 3.3), libstdc++6 (>= 12), libtinfo6 (>= 6), libxml2 (>= 2.7.4), libz3-4 (>= 4.8.12), zlib1g (>= 1:1.2.0)\nDescription: Modular compiler and toolchain technologies, runtime library\nMulti-Arch: same\nHomepage: https://www.llvm.org/\nDescription-md5: a8854f4edf76a8c14ce34dc209bd1d11\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-13/libllvm13_13.0.1-11+b2_amd64.deb\nSize: 20155092\nMD5sum: 48f785e141fa617683e1001acb9d411e\nSHA256: d39ab04b2579c3fe199fe6aa0bc0ca0620ec2f7df1c4336673ce44ed9d26fc65"
+}

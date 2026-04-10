@@ -1,0 +1,8 @@
+{
+  "package_id": "tor@0.4.7.16-1",
+  "homepage": "https://www.torproject.org/",
+  "maintainer": "Peter Palfrader <weasel@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5bebd99f99edcb8410f62503c3a008dc01ff0ce8515172f601207fadf1f99749",
+  "raw_entry": "Package: tor\nVersion: 0.4.7.16-1\nInstalled-Size: 5603\nMaintainer: Peter Palfrader <weasel@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcap2 (>= 1:2.10), libevent-2.1-7 (>= 2.1.8-stable), liblzma5 (>= 5.1.1alpha+20120614), libseccomp2 (>= 0.0.0~20120605), libssl3 (>= 3.0.0), libsystemd0, libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4), adduser, runit-helper (>= 2.14.0~), lsb-base\nRecommends: logrotate, tor-geoipdb, torsocks\nSuggests: mixmaster, torbrowser-launcher, socat, apparmor-utils, nyx, obfs4proxy\nConflicts: libssl0.9.8 (<< 0.9.8g-9)\nBreaks: runit (<< 2.1.2-51~)\nDescription: anonymizing overlay network for TCP\nHomepage: https://www.torproject.org/\nDescription-md5: 9106e8e4b3843ebd532ba2b89615a92e\nTag: implemented-in::c, interface::daemon, network::client, network::routing,\n network::server, role::program, security::cryptography,\n security::privacy, use::proxying, use::routing\nSection: net\nPriority: optional\nFilename: pool/main/t/tor/tor_0.4.7.16-1_amd64.deb\nSize: 1995844\nMD5sum: a611feebe8e82153a74d409b6633e748\nSHA256: 5bebd99f99edcb8410f62503c3a008dc01ff0ce8515172f601207fadf1f99749"
+}

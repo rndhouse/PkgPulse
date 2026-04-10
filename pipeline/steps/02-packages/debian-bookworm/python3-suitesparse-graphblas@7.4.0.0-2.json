@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-suitesparse-graphblas@7.4.0.0-2",
+  "homepage": "https://github.com/GraphBLAS/python-suitesparse-graphblas",
+  "maintainer": "Debian Science Team <debian-science-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "548b439e828ce694782f1f453aa1a5ae8d9610199b771bd7fa50a3e87a8a989c",
+  "raw_entry": "Package: python3-suitesparse-graphblas\nSource: python-suitesparse-graphblas\nVersion: 7.4.0.0-2\nInstalled-Size: 2498\nMaintainer: Debian Science Team <debian-science-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: python3-numpy (>= 1:1.22.0), python3-numpy-abi9, python3 (<< 3.12), python3 (>= 3~), python3-cffi-backend-api-min (<= 9729), python3-cffi-backend-api-max (>= 9729), python3:any, libc6 (>= 2.14), libgraphblas7 (>= 7.4.0+dfsg)\nDescription: Python CFFI Binding around SuiteSparse:GraphBLAS (Python 3)\nHomepage: https://github.com/GraphBLAS/python-suitesparse-graphblas\nDescription-md5: 63acce9963201de202d7de544c4b45f4\nSection: python\nPriority: optional\nFilename: pool/main/p/python-suitesparse-graphblas/python3-suitesparse-graphblas_7.4.0.0-2_amd64.deb\nSize: 256820\nMD5sum: 9ce294c64772944ee516875c2c55a306\nSHA256: 548b439e828ce694782f1f453aa1a5ae8d9610199b771bd7fa50a3e87a8a989c"
+}

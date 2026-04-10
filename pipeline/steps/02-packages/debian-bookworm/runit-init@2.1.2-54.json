@@ -1,0 +1,8 @@
+{
+  "package_id": "runit-init@2.1.2-54",
+  "homepage": "http://smarden.org/runit/",
+  "maintainer": "Lorenzo Puliti <plorenzo@disroot.org>",
+  "original_maintainer": null,
+  "sha256": "317d2e62ed762ba99498f43d343713f3ecbb2f61a5522fafd956a0fa08ef9a2a",
+  "raw_entry": "Package: runit-init\nSource: runit\nVersion: 2.1.2-54\nInstalled-Size: 45\nMaintainer: Lorenzo Puliti <plorenzo@disroot.org>\nArchitecture: amd64\nReplaces: runit (<< 2.1.2-10~), systemd-sysv, sysvinit-core\nDepends: runit (>= 2.1.2-43~), getty-run, insserv, initscripts, mount\nRecommends: runit-services\nConflicts: libnss-systemd, systemd-sysv, sysvinit-core\nDescription: system-wide service supervision (as init system)\nHomepage: http://smarden.org/runit/\nDescription-md5: 41eb3ed3f391bc35d1cbabcb0ecf227c\nSection: admin\nPriority: optional\nFilename: pool/main/r/runit/runit-init_2.1.2-54_amd64.deb\nSize: 22280\nMD5sum: 8b35e8f7ddbf880afcf5569a78e81b34\nSHA256: 317d2e62ed762ba99498f43d343713f3ecbb2f61a5522fafd956a0fa08ef9a2a"
+}

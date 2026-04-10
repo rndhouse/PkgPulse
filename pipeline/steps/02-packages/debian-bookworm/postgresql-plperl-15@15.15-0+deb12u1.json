@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-plperl-15@15.15-0+deb12u1",
+  "homepage": "http://www.postgresql.org/",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b19635a5b0a29b15e6860e4aa6e3fed414795890c3c38d4bcaf9033688f8f2fc",
+  "raw_entry": "Package: postgresql-plperl-15\nSource: postgresql-15\nVersion: 15.15-0+deb12u1\nInstalled-Size: 385\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nProvides: postgresql-plperl\nDepends: perl, postgresql-15 (= 15.15-0+deb12u1), libc6 (>= 2.34), libperl5.36 (>= 5.36.0)\nDescription: PL/Perl procedural language for PostgreSQL 15\nHomepage: http://www.postgresql.org/\nDescription-md5: 18ddc53b40c99b420c85550d381182d3\nSection: database\nPriority: optional\nFilename: pool/main/p/postgresql-15/postgresql-plperl-15_15.15-0+deb12u1_amd64.deb\nSize: 93304\nMD5sum: 8f797498def240aeea1d1ac1019c2285\nSHA256: b19635a5b0a29b15e6860e4aa6e3fed414795890c3c38d4bcaf9033688f8f2fc"
+}

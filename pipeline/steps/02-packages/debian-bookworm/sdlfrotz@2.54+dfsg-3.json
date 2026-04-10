@@ -1,0 +1,8 @@
+{
+  "package_id": "sdlfrotz@2.54+dfsg-3",
+  "homepage": "https://davidgriffith.gitlab.io/frotz/",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ae5f1f9869d124cf66aa3cf3d83b1c88006cccbedcde72747be54afe4497cff7",
+  "raw_entry": "Package: sdlfrotz\nSource: frotz\nVersion: 2.54+dfsg-3\nInstalled-Size: 238\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: zcode-support\nProvides: zcode-interpreter\nDepends: libc6 (>= 2.34), libfreetype6 (>= 2.2.1), libjpeg62-turbo (>= 1.3.1), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-mixer-2.0-0 (>= 2.6.0), zlib1g (>= 1:1.2.0)\nConflicts: zcode-support\nDescription: interpreter of Z-code story-files (SDL version)\nHomepage: https://davidgriffith.gitlab.io/frotz/\nDescription-md5: 204bddf178c83e10e66be82a6750765c\nTag: uitoolkit::sdl\nSection: games\nPriority: optional\nFilename: pool/main/f/frotz/sdlfrotz_2.54+dfsg-3_amd64.deb\nSize: 106608\nMD5sum: 73e6b67fed3204132761bed020234e4b\nSHA256: ae5f1f9869d124cf66aa3cf3d83b1c88006cccbedcde72747be54afe4497cff7"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "llvm-19-examples@1:19.1.7-3~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b9e2bcd7a5953ea177707ce3b659d77a5bcef2fcf658c9480e182994589d8b8a",
+  "raw_entry": "Package: llvm-19-examples\nSource: llvm-toolchain-19\nVersion: 1:19.1.7-3~deb12u1\nInstalled-Size: 468\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: all\nDepends: llvm-19-dev (>= 1:19.1.7-3~deb12u1), llvm-19-dev (<< 1:19.1.7-3~deb12u1+c~)\nDescription: Modular compiler and toolchain technologies, examples\nHomepage: https://www.llvm.org/\nDescription-md5: 61fee537b751bf39ce1ac5bf27ca3806\nSection: doc\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-19/llvm-19-examples_19.1.7-3~deb12u1_all.deb\nSize: 285312\nMD5sum: 09366d8d17c83082dfcf78156ddcda07\nSHA256: b9e2bcd7a5953ea177707ce3b659d77a5bcef2fcf658c9480e182994589d8b8a"
+}

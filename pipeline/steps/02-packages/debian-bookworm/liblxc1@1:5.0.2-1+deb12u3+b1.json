@@ -1,0 +1,8 @@
+{
+  "package_id": "liblxc1@1:5.0.2-1+deb12u3+b1",
+  "homepage": "https://linuxcontainers.org/",
+  "maintainer": "pkg-lxc <pkg-lxc-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c3d1486ebff6cfe3488af11a544912b301065ffee9602f859e42035432f4a7cf",
+  "raw_entry": "Package: liblxc1\nSource: lxc (1:5.0.2-1+deb12u3)\nVersion: 1:5.0.2-1+deb12u3+b1\nInstalled-Size: 1127\nMaintainer: pkg-lxc <pkg-lxc-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libapparmor1 (>= 2.6~devel), libc6 (>= 2.36), libcap2 (>= 1:2.10), libgcc-s1 (>= 3.3.1), libseccomp2 (>= 2.5.0), libselinux1 (>= 3.1~)\nSuggests: cgroupfs-mount | systemd\nDescription: Linux Containers userspace tools (library)\nMulti-Arch: same\nHomepage: https://linuxcontainers.org/\nDescription-md5: 1e0f601ab32a2567bee52c30378f862a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/lxc/liblxc1_5.0.2-1+deb12u3+b1_amd64.deb\nSize: 380404\nMD5sum: 910fffdfd70b86e604ce1bb9ac98fb42\nSHA256: c3d1486ebff6cfe3488af11a544912b301065ffee9602f859e42035432f4a7cf"
+}

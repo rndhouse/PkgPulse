@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-krb5@4.11-1+b1",
+  "homepage": "https://www.eyrie.org/~eagle/software/pam-krb5/",
+  "maintainer": "Russ Allbery <rra@debian.org>",
+  "original_maintainer": null,
+  "sha256": "84992bc832396aacb1416d52d5a76eb1c87aaf06fafa4dc73ca59793f0e7bda2",
+  "raw_entry": "Package: libpam-krb5\nSource: libpam-krb5 (4.11-1)\nVersion: 4.11-1+b1\nInstalled-Size: 168\nMaintainer: Russ Allbery <rra@debian.org>\nArchitecture: amd64\nDepends: krb5-config, libpam-runtime, libpam0g (>= 0.99.7.1), libc6 (>= 2.33), libkrb5-3 (>= 1.10.2+dfsg)\nConflicts: libpam-heimdal\nDescription: PAM module for MIT Kerberos\nMulti-Arch: same\nHomepage: https://www.eyrie.org/~eagle/software/pam-krb5/\nDescription-md5: 9a55be1ab4c79745fc72cfd7ff8deebb\nTag: admin::login, implemented-in::c, network::client, protocol::kerberos,\n role::plugin, role::program, security::authentication, use::login\nSection: admin\nPriority: optional\nFilename: pool/main/libp/libpam-krb5/libpam-krb5_4.11-1+b1_amd64.deb\nSize: 92952\nMD5sum: 9514de9211b6718dbf8f08910a90dbbd\nSHA256: 84992bc832396aacb1416d52d5a76eb1c87aaf06fafa4dc73ca59793f0e7bda2"
+}

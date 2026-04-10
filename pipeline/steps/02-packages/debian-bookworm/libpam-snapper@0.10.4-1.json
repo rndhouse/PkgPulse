@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-snapper@0.10.4-1",
+  "homepage": "http://snapper.io/",
+  "maintainer": "Hideki Yamane <henrich@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4f163bfcc82835999a502efc8bf802aac4ff7a0c0bed3501a63f174ca45466cd",
+  "raw_entry": "Package: libpam-snapper\nSource: snapper\nVersion: 0.10.4-1\nInstalled-Size: 58\nMaintainer: Hideki Yamane <henrich@debian.org>\nArchitecture: amd64\nDepends: snapper, libc6 (>= 2.34), libdbus-1-3 (>= 1.9.14), libpam0g (>= 0.99.7.1)\nBreaks: snapper (<< 0.8.11-1)\nDescription: PAM module for Linux filesystem snapshot management tool\nHomepage: http://snapper.io/\nDescription-md5: 46efe8ad060046e71acb637119d9384e\nSection: admin\nPriority: optional\nFilename: pool/main/s/snapper/libpam-snapper_0.10.4-1_amd64.deb\nSize: 14000\nMD5sum: 0f3a3c2503edc1fab49d492c4cecfd61\nSHA256: 4f163bfcc82835999a502efc8bf802aac4ff7a0c0bed3501a63f174ca45466cd"
+}

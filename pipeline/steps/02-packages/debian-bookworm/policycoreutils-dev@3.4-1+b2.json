@@ -1,0 +1,8 @@
+{
+  "package_id": "policycoreutils-dev@3.4-1+b2",
+  "homepage": "https://selinuxproject.org",
+  "maintainer": "Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f003555d56b43a9296718bcca79efeb1cc695236053e721dd988a2b005269754",
+  "raw_entry": "Package: policycoreutils-dev\nSource: selinux-python (3.4-1)\nVersion: 3.4-1+b2\nInstalled-Size: 375\nMaintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: policycoreutils (<< 2.4)\nDepends: binutils, policycoreutils (>= 3.4), python3-selinux (>= 3.4), python3-sepolgen (= 3.4-1), python3-sepolicy (= 3.4-1), semodule-utils (>= 3.4), python3:any, libc6 (>= 2.34), libselinux1 (>= 3.4)\nBreaks: policycoreutils (<< 2.4)\nDescription: SELinux core policy utilities (development utilities)\nHomepage: https://selinuxproject.org\nBuilt-Using: libsepol (= 3.4-2.1)\nDescription-md5: 530fe6be5f801e94cbd1e8e451e87359\nSection: devel\nPriority: optional\nFilename: pool/main/s/selinux-python/policycoreutils-dev_3.4-1+b2_amd64.deb\nSize: 129764\nMD5sum: 31aa19b12717ecf23eeb0acb2695d1ef\nSHA256: f003555d56b43a9296718bcca79efeb1cc695236053e721dd988a2b005269754"
+}

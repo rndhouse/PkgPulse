@@ -1,0 +1,8 @@
+{
+  "package_id": "gedit-plugin-terminal@44.1-2",
+  "homepage": "https://wiki.gnome.org/Apps/Gedit#Plugins",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "75b627d8669ecc8aea1d191fe11950f62c48ae46b5e2c23bde76033e8a86e7f9",
+  "raw_entry": "Package: gedit-plugin-terminal\nSource: gedit-plugins\nVersion: 44.1-2\nInstalled-Size: 214\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: gedit-plugins (<< 3.22.0-2~)\nDepends: dconf-gsettings-backend | gsettings-backend, python3:any, gedit (>= 44~), gedit (<< 45~), gedit-plugins-common (>= 44.1-2), gir1.2-glib-2.0, gir1.2-gtk-3.0, gir1.2-pango-1.0, gir1.2-peas-1.0, gir1.2-tepl-6, gir1.2-vte-2.91, python3-gi\nEnhances: gedit\nBreaks: gedit-plugins (<< 3.22.0-2~)\nDescription: Terminal plugin for gedit\nHomepage: https://wiki.gnome.org/Apps/Gedit#Plugins\nDescription-md5: fefef9bc0b37c5b23de5f4bdd8d59ce1\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gedit-plugins/gedit-plugin-terminal_44.1-2_amd64.deb\nSize: 20824\nMD5sum: 4e4e964d4fba4f28e0f83808d701d4f9\nSHA256: 75b627d8669ecc8aea1d191fe11950f62c48ae46b5e2c23bde76033e8a86e7f9"
+}

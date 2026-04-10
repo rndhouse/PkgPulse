@@ -1,0 +1,8 @@
+{
+  "package_id": "povray@1:3.7.0.10-2+b2",
+  "homepage": "http://www.povray.org",
+  "maintainer": "Andreas Beckmann <anbe@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2e5e7e3d0936d17effed60bf6b940e05880a766afb2f8774b0889f56f3270c74",
+  "raw_entry": "Package: povray\nSource: povray (1:3.7.0.10-2)\nVersion: 1:3.7.0.10-2+b2\nInstalled-Size: 3760\nMaintainer: Andreas Beckmann <anbe@debian.org>\nArchitecture: amd64\nReplaces: povray-3.5, povray-3.6\nDepends: libboost-thread1.74.0 (>= 1.74.0), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libimath-3-1-29 (>= 3.1.5), libjpeg62-turbo (>= 1.3.1), libopenexr-3-1-30 (>= 3.1.5), libpng16-16 (>= 1.6.2-1), libsdl1.2debian (>= 1.2.15), libstdc++6 (>= 11), libtiff6 (>= 4.0.3), zlib1g (>= 1:1.1.4)\nRecommends: povray-includes\nSuggests: povray-doc, povray-examples\nConflicts: povray-3.5, povray-3.6\nDescription: Persistence of vision raytracer (3D renderer)\nMulti-Arch: foreign\nHomepage: http://www.povray.org\nDescription-md5: 1955185be2ce9918236f80d9162051ec\nTag: uitoolkit::sdl\nSection: graphics\nPriority: optional\nFilename: pool/main/p/povray/povray_3.7.0.10-2+b2_amd64.deb\nSize: 1345528\nMD5sum: 7b41221fa1fed97ae3a3ac9351336fa5\nSHA256: 2e5e7e3d0936d17effed60bf6b940e05880a766afb2f8774b0889f56f3270c74"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "synaptic@0.91.3",
+  "homepage": "https://github.com/mvo5/synaptic/wiki",
+  "maintainer": "Michael Vogt <mvo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e35be88cf6594ef058d85acdfbb3216d735939bf32ce99b63d7cb455ef4ed628",
+  "raw_entry": "Package: synaptic\nVersion: 0.91.3\nInstalled-Size: 7627\nMaintainer: Michael Vogt <mvo@debian.org>\nArchitecture: amd64\nDepends: libapt-pkg6.0 (>= 1.9.0), libc6 (>= 2.34), libept1.6.0 (>= 1.2.1), libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.14.0), libgtk-3-0 (>= 3.21.5), libpango-1.0-0 (>= 1.14.0), libstdc++6 (>= 11), libvte-2.91-0 (>= 0.49.92), libxapian30 (>= 1.4.19~), hicolor-icon-theme, polkitd | policykit-1, pkexec | policykit-1\nRecommends: libgtk3-perl, xdg-utils\nSuggests: dwww, deborphan, apt-xapian-index, tasksel, software-properties-gtk\nDescription: Graphical package manager\nHomepage: https://github.com/mvo5/synaptic/wiki\nDescription-md5: d4fb8e90c9684f1113e56123c017d85f\nTag: admin::package-management, implemented-in::c++, interface::graphical,\n interface::x11, role::program, scope::application, suite::debian,\n uitoolkit::gtk, works-with::software:package, x11::application\nSection: admin\nPriority: optional\nFilename: pool/main/s/synaptic/synaptic_0.91.3_amd64.deb\nSize: 2062496\nMD5sum: 0e4163f5a2677a9446d345334a9926e1\nSHA256: e35be88cf6594ef058d85acdfbb3216d735939bf32ce99b63d7cb455ef4ed628"
+}

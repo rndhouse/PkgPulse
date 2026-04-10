@@ -1,0 +1,8 @@
+{
+  "package_id": "rbd-fuse-dbg@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f5f08b009cf1a728c4ad00b8e0fce53b665b733b1a43e7859d52ca4adb961e96",
+  "raw_entry": "Package: rbd-fuse-dbg\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 2174\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: rbd-fuse (= 16.2.15+ds-0+deb12u1)\nDescription: debugging symbols for rbd-fuse\nHomepage: http://ceph.com/\nBuild-Ids: 88928319e5ab41240ecfa40d333682602b6dfef2\nDescription-md5: 6633c0fbe85e41d69458f848f3c8fea8\nTag: role::debug-symbols\nSection: debug\nPriority: optional\nFilename: pool/main/c/ceph/rbd-fuse-dbg_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 2115688\nMD5sum: dc53d3b0bf1f4c0079d2e5bdeceb8a48\nSHA256: f5f08b009cf1a728c4ad00b8e0fce53b665b733b1a43e7859d52ca4adb961e96"
+}

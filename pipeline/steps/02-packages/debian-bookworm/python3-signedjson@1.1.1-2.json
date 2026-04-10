@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-signedjson@1.1.1-2",
+  "homepage": "https://github.com/matrix-org/python-signedjson",
+  "maintainer": "Matrix Packaging Team <pkg-matrix-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0f53927889bc2f553445cc138de951933ed561f9c8b112f10c5befdb6eef7680",
+  "raw_entry": "Package: python3-signedjson\nSource: python-signedjson\nVersion: 1.1.1-2\nInstalled-Size: 38\nMaintainer: Matrix Packaging Team <pkg-matrix-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: python3-canonicaljson (>= 1.0.0), python3-importlib-metadata, python3-nacl (>= 0.3.0), python3-typing-extensions (>= 3.5), python3-unpaddedbase64 (>= 1.0.1), python3:any\nDescription: sign JSON with Ed25519 signatures in Python 3\nHomepage: https://github.com/matrix-org/python-signedjson\nDescription-md5: a1b3e322da3d79889a579df4e0361066\nSection: python\nPriority: optional\nFilename: pool/main/p/python-signedjson/python3-signedjson_1.1.1-2_all.deb\nSize: 7044\nMD5sum: 2fb9b75ae00159e7af358c692de90651\nSHA256: 0f53927889bc2f553445cc138de951933ed561f9c8b112f10c5befdb6eef7680"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-unsigned-5.17.0-1003-oem@5.17.0-1003.3",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "e0c3af6fa4b40a3b87d80763e12a137343f08884f21298c94f7323251f3246a2",
+  "raw_entry": "Package: linux-image-unsigned-5.17.0-1003-oem\nArchitecture: amd64\nVersion: 5.17.0-1003.3\nPriority: optional\nSection: kernel\nSource: linux-oem-5.17\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 11211\nProvides: fuse-module, ivtv-modules, kvm-api-4, linux-image, redhat-cluster-modules, spl-dkms, spl-modules, v4l2loopback-dkms, v4l2loopback-modules, virtualbox-guest-modules, zfs-dkms, zfs-modules\nDepends: kmod, linux-base (>= 4.5ubuntu1~16.04.1), linux-modules-5.17.0-1003-oem\nRecommends: grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo, initramfs-tools | linux-initramfs-tool\nSuggests: fdutils, linux-oem-5.17-tools, linux-headers-5.17.0-1003-oem\nConflicts: linux-image-5.17.0-1003-oem\nFilename: pool/main/l/linux-oem-5.17/linux-image-unsigned-5.17.0-1003-oem_5.17.0-1003.3_amd64.deb\nSize: 11274432\nMD5sum: f0709b039dd1b3bb6ddf159b6d32417e\nSHA1: f3b8fdfcb497a289bc99677bb7208703bd0a3fb7\nSHA256: e0c3af6fa4b40a3b87d80763e12a137343f08884f21298c94f7323251f3246a2\nSHA512: 54b500ae97a71535e15a5ac26fe456474b12e33d27f075ebd1aaacbc46ec55a58df7657afa9c45aac84f2fe6d2c1b73d7b5952d8ff6c409fe1362d7642dd92f0\nDescription: Linux kernel image for version 5.17.0 on 64 bit x86 SMP\nDescription-md5: 57ea7a0516a1214f09a31bb2fb0c522b"
+}

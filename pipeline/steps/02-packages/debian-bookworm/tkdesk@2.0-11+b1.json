@@ -1,0 +1,8 @@
+{
+  "package_id": "tkdesk@2.0-11+b1",
+  "homepage": "http://tkdesk.sourceforge.net/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ee48ef3b03d1702362c1ba01cdfb684be1c3a523bb055b28827d4c759659ed63",
+  "raw_entry": "Package: tkdesk\nSource: tkdesk (2.0-11)\nVersion: 2.0-11+b1\nInstalled-Size: 2423\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.2.1), libtcl8.6 (>= 8.6.0), libtk8.6 (>= 8.6.0), libx11-6, libxext6, libxft2 (>> 2.1.1), libxss1, tcl-itcl4 (>= 4.0.0), tk8.6-blt2.5 (>= 2.5.3), zlib1g (>= 1:1.1.4)\nDescription: Tk/tcl based X11 Desktop/File manager\nHomepage: http://tkdesk.sourceforge.net/\nDescription-md5: e64d3f26a5d024d64b5cd704cb4f8907\nTag: implemented-in::tcl, interface::graphical, interface::x11,\n role::program, scope::application, uitoolkit::tk, use::browsing,\n use::organizing, works-with::file, x11::application\nSection: x11\nPriority: optional\nFilename: pool/main/t/tkdesk/tkdesk_2.0-11+b1_amd64.deb\nSize: 487736\nMD5sum: c3d6a7fb22bae910e8e6c0d59aed8836\nSHA256: ee48ef3b03d1702362c1ba01cdfb684be1c3a523bb055b28827d4c759659ed63"
+}

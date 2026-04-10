@@ -1,0 +1,8 @@
+{
+  "package_id": "openocd@0.12.0-1",
+  "homepage": "http://openocd.sourceforge.net/",
+  "maintainer": "Debian Electronics Packaging Team <pkg-electronics-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bfd27387e048d8b61037cc068afb70a56d388ab5ad9bc5d9293922f2e891259f",
+  "raw_entry": "Package: openocd\nVersion: 0.12.0-1\nInstalled-Size: 8933\nMaintainer: Debian Electronics Packaging Team <pkg-electronics-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcapstone4 (>= 4), libftdi1-2 (>= 1.5), libgpiod2 (>= 1.1), libhidapi-hidraw0 (>= 0.8.0~rc1+git20140201.3a66d4e+dfsg), libjaylink0 (>= 0.3.1), libjim0.81 (>= 0.73), libusb-1.0-0 (>= 2:1.0.16)\nDescription: Open on-chip JTAG/SWD debug solution for embedded target devices\nHomepage: http://openocd.sourceforge.net/\nDescription-md5: b2a19673f432fb73b8d93f00a05e52d2\nTag: devel::debugger, hardware::embedded, implemented-in::c, role::program\nSection: embedded\nPriority: optional\nFilename: pool/main/o/openocd/openocd_0.12.0-1_amd64.deb\nSize: 3512160\nMD5sum: 5a3442b63f28739c59dce4d747315997\nSHA256: bfd27387e048d8b61037cc068afb70a56d388ab5ad9bc5d9293922f2e891259f"
+}

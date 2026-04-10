@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-pointcloud@1.2.4-2+b1",
+  "homepage": "https://github.com/pgpointcloud/pointcloud",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "38fc5bfd9c136663d4abd85e7f0f099a5a4593efa3cba68c9801ce1eafdf509e",
+  "raw_entry": "Package: postgresql-15-pointcloud\nSource: pgpointcloud (1.2.4-2)\nVersion: 1.2.4-2+b1\nInstalled-Size: 451\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nDepends: postgresql-15, libc6 (>= 2.14), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)\nDescription: PostgreSQL extension for storing point cloud (LIDAR) data\nHomepage: https://github.com/pgpointcloud/pointcloud\nDescription-md5: 20845f89fe7791d32eb14519483ec92e\nSection: database\nPriority: optional\nFilename: pool/main/p/pgpointcloud/postgresql-15-pointcloud_1.2.4-2+b1_amd64.deb\nSize: 111184\nMD5sum: 7ef66c492831bbe1bdbcaee65ddd00a4\nSHA256: 38fc5bfd9c136663d4abd85e7f0f099a5a4593efa3cba68c9801ce1eafdf509e"
+}

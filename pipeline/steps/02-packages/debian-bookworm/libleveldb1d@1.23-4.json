@@ -1,0 +1,8 @@
+{
+  "package_id": "libleveldb1d@1.23-4",
+  "homepage": "https://github.com/google/leveldb",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c3816538baa3eb24eef2e0a154847d4954ce66465219b94df9e985168a035ec2",
+  "raw_entry": "Package: libleveldb1d\nSource: leveldb\nVersion: 1.23-4\nInstalled-Size: 366\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: libleveldb1\nDepends: libc6 (>= 2.33), libsnappy1v5 (>= 1.1.9), libstdc++6 (>= 12)\nConflicts: libleveldb1\nDescription: fast key-value storage library\nMulti-Arch: same\nHomepage: https://github.com/google/leveldb\nDescription-md5: 55131580d337fbb938918a6612dffca0\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/leveldb/libleveldb1d_1.23-4_amd64.deb\nSize: 131712\nMD5sum: c1c662d1e5d2187d612bce01b30685a7\nSHA256: c3816538baa3eb24eef2e0a154847d4954ce66465219b94df9e985168a035ec2"
+}

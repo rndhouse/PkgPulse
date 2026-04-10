@@ -1,0 +1,8 @@
+{
+  "package_id": "liblz4-1@1.9.3-2build2",
+  "homepage": "https://github.com/Cyan4973/lz4",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Nobuhiro Iwamatsu <iwamatsu@debian.org>",
+  "sha256": "ac9b54d0feb840345060c74fb687675c5e1eb2b195effafae38c5f9991041e98",
+  "raw_entry": "Package: liblz4-1\nArchitecture: amd64\nVersion: 1.9.3-2build2\nMulti-Arch: same\nPriority: required\nSection: libs\nSource: lz4\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Nobuhiro Iwamatsu <iwamatsu@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 145\nDepends: libc6 (>= 2.14)\nBreaks: liblz4-1a\nReplaces: liblz4-1a\nFilename: pool/main/l/lz4/liblz4-1_1.9.3-2build2_amd64.deb\nSize: 56930\nMD5sum: 58d698f1733da31519f22c214d1a964d\nSHA1: c7d04421bba9bb87f31af3237cdc109d81204fd2\nSHA256: ac9b54d0feb840345060c74fb687675c5e1eb2b195effafae38c5f9991041e98\nSHA512: 4a2d0cf0872219f45ace139a0f077836287d0a2725f746096f4ee7a51dd2a8b386593a2e05033a5e0ce10e5619f983b4e35c32bf04743f0a8815ed7021b9711b\nHomepage: https://github.com/Cyan4973/lz4\nDescription: Fast LZ compression algorithm library - runtime\nTask: minimal, server-minimal\nDescription-md5: c21cacb9494ced3b87993140a583422c"
+}

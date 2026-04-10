@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-bstr+regex-automata-dev@0.2.17-1+b1",
+  "homepage": "https://github.com/BurntSushi/bstr",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "342cc15359f3b7d5cce7ab90240f636d088e1be64c97e8bd9bb94ade25a8708d",
+  "raw_entry": "Package: librust-bstr+regex-automata-dev\nSource: rust-bstr (0.2.17-1)\nVersion: 0.2.17-1+b1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-bstr-0+regex-automata-dev (= 0.2.17-1+b1), librust-bstr-0.2+regex-automata-dev (= 0.2.17-1+b1), librust-bstr-0.2.17+regex-automata-dev (= 0.2.17-1+b1)\nDepends: librust-bstr-dev (= 0.2.17-1+b1), librust-regex-automata-0.1-dev (>= 0.1.5-~~)\nDescription: String type that is not required to be valid UTF-8 - feature \"regex-automata\"\nMulti-Arch: same\nHomepage: https://github.com/BurntSushi/bstr\nDescription-md5: 8d61d1eaf656392963ff36c0c095e978\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-bstr/librust-bstr+regex-automata-dev_0.2.17-1+b1_amd64.deb\nSize: 1252\nMD5sum: bce1e395db78a69289d9b41339ba099d\nSHA256: 342cc15359f3b7d5cce7ab90240f636d088e1be64c97e8bd9bb94ade25a8708d"
+}

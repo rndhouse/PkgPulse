@@ -1,0 +1,8 @@
+{
+  "package_id": "mutt@2.2.12-0.1~deb12u1",
+  "homepage": "http://www.mutt.org/",
+  "maintainer": "Mutt maintainers <mutt@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fadc0196d1862176f07bcb2f31ca18f9c777a6854a6e99d43d3d585bca04c6f0",
+  "raw_entry": "Package: mutt\nVersion: 2.2.12-0.1~deb12u1\nInstalled-Size: 7121\nMaintainer: Mutt maintainers <mutt@packages.debian.org>\nArchitecture: amd64\nProvides: imap-client, mail-reader\nDepends: libc6 (>= 2.34), libgnutls30 (>= 3.7.5), libgpg-error0 (>= 1.33), libgpgme11 (>= 1.11.1), libgsasl18 (>= 1.1), libgssapi-krb5-2 (>= 1.17), libidn2-0 (>= 2.0.0), libncursesw6 (>= 6), libtinfo6 (>= 6), libtokyocabinet9 (>= 1.4.47), zlib1g (>= 1:1.1.4)\nRecommends: locales, mailcap, sensible-utils\nSuggests: default-mta | mail-transport-agent, urlview, aspell | ispell, gnupg, openssl, ca-certificates\nDescription: text-based mailreader supporting MIME, GPG, PGP and threading\nHomepage: http://www.mutt.org/\nDescription-md5: 14c29b7cb02b614c08865f8fb8a0ac39\nTag: implemented-in::c, interface::text-mode, mail::imap, mail::pop,\n mail::user-agent, network::client, protocol::imap, protocol::ipv6,\n protocol::pop3, protocol::smtp, protocol::ssl, role::program,\n uitoolkit::ncurses, use::editing, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/m/mutt/mutt_2.2.12-0.1~deb12u1_amd64.deb\nSize: 1883572\nMD5sum: 24056e9280938d09ac997a29e09f5408\nSHA256: fadc0196d1862176f07bcb2f31ca18f9c777a6854a6e99d43d3d585bca04c6f0"
+}

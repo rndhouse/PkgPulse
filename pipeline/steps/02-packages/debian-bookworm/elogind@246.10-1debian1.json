@@ -1,0 +1,8 @@
+{
+  "package_id": "elogind@246.10-1debian1",
+  "homepage": "https://github.com/elogind/elogind",
+  "maintainer": "Debian Ecosystem Init Diversity Team <debian-init-diversity@chiark.greenend.org.uk>",
+  "original_maintainer": null,
+  "sha256": "4b6c3f1f5877acc63c63c6b26b1022304aceefbd3778ea2f6b66abf77ec65939",
+  "raw_entry": "Package: elogind\nVersion: 246.10-1debian1\nInstalled-Size: 2243\nMaintainer: Debian Ecosystem Init Diversity Team <debian-init-diversity@chiark.greenend.org.uk>\nArchitecture: amd64\nDepends: libacl1 (>= 2.2.23), libc6 (>= 2.34), libcap2 (>= 1:2.10), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), libudev1, libelogind0 (= 246.10-1debian1), lsb-base (>= 3.1), dbus (>= 1.9.14)\nPre-Depends: debconf, init-system-helpers (>= 1.54~)\nRecommends: libpam-elogind, polkitd\nConflicts: systemd\nDescription: user, seat and session management daemon\nMulti-Arch: foreign\nHomepage: https://github.com/elogind/elogind\nDescription-md5: 84bb10fa92dfca9e74b6130a241352df\nSection: admin\nPriority: optional\nFilename: pool/main/e/elogind/elogind_246.10-1debian1_amd64.deb\nSize: 653912\nMD5sum: 473a08dbe5e371862c4444384cd5d01a\nSHA256: 4b6c3f1f5877acc63c63c6b26b1022304aceefbd3778ea2f6b66abf77ec65939"
+}

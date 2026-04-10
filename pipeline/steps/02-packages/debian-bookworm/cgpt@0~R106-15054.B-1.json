@@ -1,0 +1,8 @@
+{
+  "package_id": "cgpt@0~R106-15054.B-1",
+  "homepage": "https://chromium.googlesource.com/chromiumos/platform/vboot_reference",
+  "maintainer": "Sophie Brun <sophie@offensive-security.com>",
+  "original_maintainer": null,
+  "sha256": "5118373c89e6cdd63697f85378ded3514fe5eba42f1335b8881f3981f5336bcd",
+  "raw_entry": "Package: cgpt\nSource: vboot-utils\nVersion: 0~R106-15054.B-1\nInstalled-Size: 77\nMaintainer: Sophie Brun <sophie@offensive-security.com>\nArchitecture: amd64\nProvides: crossystem\nDepends: libc6 (>= 2.34), libuuid1 (>= 2.16), flashrom\nDescription: GPT manipulation tool with support for Chromium OS extensions\nMulti-Arch: foreign\nHomepage: https://chromium.googlesource.com/chromiumos/platform/vboot_reference\nDescription-md5: 20f7ed5c2ae3417c32a02f2d829aa535\nSection: admin\nPriority: optional\nFilename: pool/main/v/vboot-utils/cgpt_0~R106-15054.B-1_amd64.deb\nSize: 28920\nMD5sum: 2fa07823138504eb32e89d52fa889ad6\nSHA256: 5118373c89e6cdd63697f85378ded3514fe5eba42f1335b8881f3981f5336bcd"
+}

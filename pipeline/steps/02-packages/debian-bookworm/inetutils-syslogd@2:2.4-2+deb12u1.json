@@ -1,0 +1,8 @@
+{
+  "package_id": "inetutils-syslogd@2:2.4-2+deb12u1",
+  "homepage": "https://www.gnu.org/software/inetutils/",
+  "maintainer": "Guillem Jover <guillem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7002833acfedd3254bdc9ba1ad4d90019df4c38f0f299610fbd291147732efbb",
+  "raw_entry": "Package: inetutils-syslogd\nSource: inetutils\nVersion: 2:2.4-2+deb12u1\nInstalled-Size: 167\nMaintainer: Guillem Jover <guillem@debian.org>\nArchitecture: amd64\nReplaces: syslogd\nProvides: linux-kernel-log-daemon, system-log-daemon\nDepends: libc6 (>= 2.34), sysvinit-utils (>= 3.05-4~), netbase\nPre-Depends: init-system-helpers (>= 1.54~)\nConflicts: linux-kernel-log-daemon, system-log-daemon\nDescription: system logging daemon\nHomepage: https://www.gnu.org/software/inetutils/\nDescription-md5: 2114d87f02896f73b904f74e7b55d1af\nTag: admin::logging, implemented-in::c, interface::daemon, network::server,\n role::program, suite::gnu, works-with::logfile\nSection: net\nPriority: optional\nFilename: pool/main/i/inetutils/inetutils-syslogd_2.4-2+deb12u1_amd64.deb\nSize: 84184\nMD5sum: 8ac93ecfa6552fa88829e403f5166ccc\nSHA256: 7002833acfedd3254bdc9ba1ad4d90019df4c38f0f299610fbd291147732efbb"
+}

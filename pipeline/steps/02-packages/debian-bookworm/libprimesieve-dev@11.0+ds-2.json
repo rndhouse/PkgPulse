@@ -1,0 +1,8 @@
+{
+  "package_id": "libprimesieve-dev@11.0+ds-2",
+  "homepage": "https://github.com/kimwalisch/primesieve",
+  "maintainer": "Debian Math Team <team+math@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f1916fb44d49f33354e90aed3076b8ccbc709eb4ace2d24506f09f1595d60bd9",
+  "raw_entry": "Package: libprimesieve-dev\nSource: primesieve\nVersion: 11.0+ds-2\nInstalled-Size: 480\nMaintainer: Debian Math Team <team+math@tracker.debian.org>\nArchitecture: amd64\nReplaces: libprimesieve7-dev\nDepends: libprimesieve11 (= 11.0+ds-2), libprimesieve-dev-common (= 11.0+ds-2)\nSuggests: primesieve-doc (= 11.0+ds-2), pkg-config\nBreaks: libprimesieve7-dev\nDescription: fast prime number generator C/C++ library -- libdev\nMulti-Arch: same\nHomepage: https://github.com/kimwalisch/primesieve\nDescription-md5: af6c9e8135485b2cd9c3ee10f98650fb\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/primesieve/libprimesieve-dev_11.0+ds-2_amd64.deb\nSize: 100784\nMD5sum: 8e7b1767a786fbfc1e9bd6bf1fa4ddfc\nSHA256: f1916fb44d49f33354e90aed3076b8ccbc709eb4ace2d24506f09f1595d60bd9"
+}

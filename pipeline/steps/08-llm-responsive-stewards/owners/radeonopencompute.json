@@ -1,0 +1,60 @@
+{
+  "requested_owner": "radeonopencompute",
+  "package_count": 14,
+  "canonical_repo_count": 7,
+  "sample_repo_slugs": [
+    "RadeonOpenCompute/ROCR-Runtime",
+    "RadeonOpenCompute/ROCT-Thunk-Interface",
+    "RadeonOpenCompute/ROCm-Device-Libs",
+    "RadeonOpenCompute/rocm-cmake",
+    "RadeonOpenCompute/rocminfo",
+    "radeonopencompute/rocm-compilersupport",
+    "radeonopencompute/rocm_smi_lib"
+  ],
+  "sample_package_ids": [
+    "libamd-comgr-dev@5.2.3-2",
+    "libamd-comgr2@5.2.3-2",
+    "libhsa-runtime-dev@5.2.3-3",
+    "libhsa-runtime64-1@5.2.3-3",
+    "libhsakmt-dev@5.2.3+dfsg-1",
+    "libhsakmt1@5.2.3+dfsg-1",
+    "liboam-dev@5.2.3-2",
+    "liboam1@5.2.3-2",
+    "librocm-smi-dev@5.2.3-2",
+    "librocm-smi64-1@5.2.3-2",
+    "rocm-cmake@5.4.0-1",
+    "rocm-device-libs@5.2.3-2",
+    "rocm-smi@5.2.3-2",
+    "rocminfo@5.2.3-2"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "Radeon Open Compute",
+      "responsive_steward_kind": "project_org",
+      "suggested_responsive_steward_slug": "radeonopencompute",
+      "suggested_primary_github_owner": "radeonopencompute",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Official ROCm-related upstream project org with a clear maintenance path."
+    }
+  }
+}

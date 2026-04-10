@@ -1,0 +1,8 @@
+{
+  "package_id": "popa3d@1.0.3-1.1",
+  "homepage": "http://www.openwall.com/popa3d/",
+  "maintainer": "Krzysztof Krzyżaniak (eloy) <eloy@debian.org>",
+  "original_maintainer": null,
+  "sha256": "fe16986828b617d0356b525b03911821341bf7cd559c3b87901a385af5bc7736",
+  "raw_entry": "Package: popa3d\nVersion: 1.0.3-1.1\nInstalled-Size: 87\nMaintainer: Krzysztof Krzyżaniak (eloy) <eloy@debian.org>\nArchitecture: amd64\nProvides: pop3-server\nDepends: libc6 (>= 2.34), libpam0g (>= 0.99.7.1)\nPre-Depends: debconf (>= 1.2.9) | debconf-2.0, adduser, update-inetd\nRecommends: exim4 | mail-transport-agent\nConflicts: pop3-server\nDescription: Tiny POP3 daemon, designed with security as the primary goal\nHomepage: http://www.openwall.com/popa3d/\nDescription-md5: 61843b2fcfb89d8f6bcc09ed21531191\nTag: interface::daemon, mail::pop, network::server, protocol::pop3,\n role::program, security::authentication, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/p/popa3d/popa3d_1.0.3-1.1_amd64.deb\nSize: 31160\nMD5sum: bb67529eb3cbaaa3269a2f9812ea1598\nSHA256: fe16986828b617d0356b525b03911821341bf7cd559c3b87901a385af5bc7736"
+}

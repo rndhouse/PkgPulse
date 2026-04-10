@@ -1,0 +1,8 @@
+{
+  "package_id": "docker-compose@1.29.2-3",
+  "homepage": "https://docs.docker.com/compose/",
+  "maintainer": "Docker Compose Team <team+docker-compose@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "440943efa28c1fa6c785c61de98413dcf6ba9052e712199f1b0be7a08d4b4963",
+  "raw_entry": "Package: docker-compose\nVersion: 1.29.2-3\nInstalled-Size: 525\nMaintainer: Docker Compose Team <team+docker-compose@tracker.debian.org>\nArchitecture: all\nProvides: python3-compose\nDepends: python3-cached-property (>= 1.2.0) | python3 (>> 3.8), python3-distro (>= 1.5.0), python3-docker (>= 5), python3-dockerpty (>= 0.4.1), python3-docopt (>= 0.6.1), python3-dotenv (>= 0.13.0), python3-jsonschema, python3-requests (>= 2.20.0), python3-texttable (>= 0.9.0), python3-websocket (>= 0.32.0), python3-yaml (>= 3.10), python3:any, python3-distutils\nRecommends: docker.io (>= 1.9.0)\nDescription: define and run multi-container Docker applications with YAML\nHomepage: https://docs.docker.com/compose/\nDescription-md5: ca37d0b0580e04d0f4a879194deac93e\nSection: admin\nPriority: optional\nFilename: pool/main/d/docker-compose/docker-compose_1.29.2-3_all.deb\nSize: 122800\nMD5sum: ca5a7743425d78b4520b349113c265f4\nSHA256: 440943efa28c1fa6c785c61de98413dcf6ba9052e712199f1b0be7a08d4b4963"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libdolfin2019.2@2019.2.0~git20230116.bd54183-2",
+  "homepage": "http://fenicsproject.org",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4ca55de542c223143f82e9f9c15dbbdc4aaab3352d4a8e7f012a0439e2b70311",
+  "raw_entry": "Package: libdolfin2019.2\nSource: dolfin\nVersion: 2019.2.0~git20230116.bd54183-2\nInstalled-Size: 6591\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libboost-filesystem1.74.0 (>= 1.74.0+ds1), libboost-iostreams1.74.0 (>= 1.74.0+ds1), libboost-program-options1.74.0 (>= 1.74.0+ds1), libboost-timer1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.32), libcholmod3 (>= 1:4.5.2), libgcc-s1 (>= 3.0), libhdf5-openmpi-103-1 (>= 1.10.5), libopenmpi3 (>= 4.1.4), libpetsc-real3.18 (>= 3.18.4+dfsg1), libptscotch-7.0 (>= 7.0.3), libslepc-real3.18 (>= 3.18.2+dfsg1), libstdc++6 (>= 11), libumfpack5 (>= 1:4.5.2), zlib1g (>= 1:1.1.4)\nSuggests: dolfin-doc, python3-dolfin\nDescription: Shared libraries for DOLFIN\nMulti-Arch: same\nHomepage: http://fenicsproject.org\nDescription-md5: 36b945ea393f2c4a8fe500c27fbbb1a7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dolfin/libdolfin2019.2_2019.2.0~git20230116.bd54183-2_amd64.deb\nSize: 1855568\nMD5sum: 916f8798be46ec853d021f0156857864\nSHA256: 4ca55de542c223143f82e9f9c15dbbdc4aaab3352d4a8e7f012a0439e2b70311"
+}

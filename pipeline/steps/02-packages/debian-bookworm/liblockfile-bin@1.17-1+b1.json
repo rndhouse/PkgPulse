@@ -1,0 +1,8 @@
+{
+  "package_id": "liblockfile-bin@1.17-1+b1",
+  "homepage": "https://github.com/miquels/liblockfile",
+  "maintainer": "Miquel van Smoorenburg <miquels@cistron.nl>",
+  "original_maintainer": null,
+  "sha256": "40202fd6679ca16537c64f633a36c2a793ff527c54ddcc1402a0fc1316eecbcb",
+  "raw_entry": "Package: liblockfile-bin\nSource: liblockfile (1.17-1)\nVersion: 1.17-1+b1\nInstalled-Size: 53\nMaintainer: Miquel van Smoorenburg <miquels@cistron.nl>\nArchitecture: amd64\nReplaces: liblockfile1 (<< 1.09-1)\nDepends: libc6 (>= 2.14)\nBreaks: liblockfile1 (<< 1.09-1)\nDescription: support binaries for and cli utilities based on liblockfile\nMulti-Arch: foreign\nHomepage: https://github.com/miquels/liblockfile\nDescription-md5: 5092b0e0777cd0836ff80770762ad2eb\nTag: implemented-in::c, interface::commandline, role::program\nSection: utils\nPriority: standard\nFilename: pool/main/libl/liblockfile/liblockfile-bin_1.17-1+b1_amd64.deb\nSize: 20808\nMD5sum: f278475f5772834c535f57f10f132f10\nSHA256: 40202fd6679ca16537c64f633a36c2a793ff527c54ddcc1402a0fc1316eecbcb"
+}

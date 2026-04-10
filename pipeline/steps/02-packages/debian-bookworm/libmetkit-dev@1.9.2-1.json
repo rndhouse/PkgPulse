@@ -1,0 +1,8 @@
+{
+  "package_id": "libmetkit-dev@1.9.2-1",
+  "homepage": "https://github.com/ecmwf/metkit",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "131dba1a0957c8fc0f3a17c50b5b61450e8c7217d0b24a7c15b07accdbef6233",
+  "raw_entry": "Package: libmetkit-dev\nSource: metkit\nVersion: 1.9.2-1\nInstalled-Size: 471\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nReplaces: libodb-api-dev\nDepends: libmetkit0d (= 1.9.2-1), libeckit-dev, libodc-dev\nRecommends: pkg-config\nConflicts: libodb-api-dev\nDescription: Development files for the Metkit toolkit\nMulti-Arch: same\nHomepage: https://github.com/ecmwf/metkit\nDescription-md5: b404f9e9f4b2eda46ac44f899fd39740\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/m/metkit/libmetkit-dev_1.9.2-1_amd64.deb\nSize: 27940\nMD5sum: b952805a7336752b7faaf84f2e7487b4\nSHA256: 131dba1a0957c8fc0f3a17c50b5b61450e8c7217d0b24a7c15b07accdbef6233"
+}

@@ -1,0 +1,29 @@
+{
+  "package_id": "python3-osc-placement@3.1.1-0ubuntu1",
+  "input_name": "ubuntu-jammy",
+  "homepage": "https://github.com/openstack/osc-placement",
+  "normalized_github_url": "https://github.com/openstack/osc-placement",
+  "canonical_repo_url": "https://github.com/openstack/osc-placement",
+  "canonical_repo_slug": "openstack/osc-placement",
+  "requested_owner": "openstack",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_responsive_steward_registry"
+  ],
+  "known_responsive_steward": {
+    "responsive_steward_slug": "openinfra-foundation",
+    "display_name": "OpenInfra Foundation",
+    "kind": "foundation",
+    "primary_github_owner": "openstack",
+    "matched_github_owner": "openstack",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "openinfra.org",
+      "openstack.org"
+    ],
+    "assumptions_applied": [
+      "known_responsive_steward_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

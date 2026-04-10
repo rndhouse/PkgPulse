@@ -1,0 +1,8 @@
+{
+  "package_id": "uwsgi-plugins-all@2.0.21-5.1",
+  "homepage": "http://projects.unbit.it/uwsgi/",
+  "maintainer": "uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d29235e1a2081a4398561ea88d8cd344cd4c6879331076e0e47fdc1993cc9ab5",
+  "raw_entry": "Package: uwsgi-plugins-all\nSource: uwsgi\nVersion: 2.0.21-5.1\nInstalled-Size: 29\nMaintainer: uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: uwsgi-app-integration-plugins (= 2.0.21-5.1), uwsgi-infrastructure-plugins (= 2.0.21-5.1), uwsgi-plugin-asyncio-python3 (= 2.0.21-5.1), uwsgi-plugin-fiber (= 2.0.21-5.1), uwsgi-plugin-gevent-python3 (= 2.0.21-5.1), uwsgi-plugin-greenlet-python3 (= 2.0.21-5.1), uwsgi-plugin-rbthreads (= 2.0.21-5.1), uwsgi-plugin-tornado-python3 (= 2.0.21-5.1)\nDescription: all available plugins for uWSGI\nHomepage: http://projects.unbit.it/uwsgi/\nDescription-md5: 5edad8eb08b09a173884142f65e91a24\nTag: role::metapackage\nSection: web\nPriority: optional\nFilename: pool/main/u/uwsgi/uwsgi-plugins-all_2.0.21-5.1_amd64.deb\nSize: 19556\nMD5sum: 1d1cbbb37fad47147e2c79f12ff7fe7f\nSHA256: d29235e1a2081a4398561ea88d8cd344cd4c6879331076e0e47fdc1993cc9ab5"
+}

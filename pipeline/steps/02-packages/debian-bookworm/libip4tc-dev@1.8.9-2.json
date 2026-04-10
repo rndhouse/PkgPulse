@@ -1,0 +1,8 @@
+{
+  "package_id": "libip4tc-dev@1.8.9-2",
+  "homepage": "https://www.netfilter.org/",
+  "maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "14f1895af10f2fe9b5463b3ba59d47826cd860ab601e0f713cd7eb65c6eb104c",
+  "raw_entry": "Package: libip4tc-dev\nSource: iptables\nVersion: 1.8.9-2\nInstalled-Size: 41\nMaintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libiptc-dev (<< 1.8.4-2)\nDepends: libip4tc2 (= 1.8.9-2)\nBreaks: libiptc-dev (<< 1.8.4-2)\nDescription: Development files for libip4tc\nMulti-Arch: same\nHomepage: https://www.netfilter.org/\nDescription-md5: 57d66234c0401b5117d6cfe59615b27e\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/i/iptables/libip4tc-dev_1.8.9-2_amd64.deb\nSize: 9496\nMD5sum: 8f55901676cbc6f03227cd1c7f1aa4a1\nSHA256: 14f1895af10f2fe9b5463b3ba59d47826cd860ab601e0f713cd7eb65c6eb104c"
+}

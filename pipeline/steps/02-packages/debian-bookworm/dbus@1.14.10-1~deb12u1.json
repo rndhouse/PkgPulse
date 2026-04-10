@@ -1,0 +1,8 @@
+{
+  "package_id": "dbus@1.14.10-1~deb12u1",
+  "homepage": "https://dbus.freedesktop.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "35932ffdc1ae80348e93c1263c504e62cae8a2a1476f1541ef63a9cc0a271ef9",
+  "raw_entry": "Package: dbus\nVersion: 1.14.10-1~deb12u1\nInstalled-Size: 182\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: dbus-system-bus (= 1.14.10-1~deb12u1), default-dbus-system-bus\nDepends: dbus-bin (= 1.14.10-1~deb12u1), dbus-daemon (= 1.14.10-1~deb12u1), dbus-system-bus-common (>= 1.14.10-1~deb12u1), libc6 (>= 2.34), libdbus-1-3 (= 1.14.10-1~deb12u1), libexpat1 (>= 2.1~beta3), libsystemd0\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: default-dbus-session-bus | dbus-session-bus\nDescription: simple interprocess messaging system (system message bus)\nMulti-Arch: foreign\nHomepage: https://dbus.freedesktop.org/\nDescription-md5: 7c48e5e44b120f1b0ed0784fa95d28b4\nTag: devel::rpc, implemented-in::c, interface::daemon, protocol::TODO,\n role::program\nSection: admin\nPriority: standard\nFilename: pool/main/d/dbus/dbus_1.14.10-1~deb12u1_amd64.deb\nSize: 97360\nMD5sum: 0c774f7eb6e9bf0b19bd1403ec095b27\nSHA256: 35932ffdc1ae80348e93c1263c504e62cae8a2a1476f1541ef63a9cc0a271ef9"
+}

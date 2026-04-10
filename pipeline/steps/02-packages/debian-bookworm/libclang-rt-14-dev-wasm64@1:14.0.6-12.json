@@ -1,0 +1,8 @@
+{
+  "package_id": "libclang-rt-14-dev-wasm64@1:14.0.6-12",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6ff02807405e7183a25ad1bc0e3851051d2b11d06224670142235cadb083cf0c",
+  "raw_entry": "Package: libclang-rt-14-dev-wasm64\nSource: llvm-toolchain-14\nVersion: 1:14.0.6-12\nInstalled-Size: 276\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libclang-common-14-dev (<< 1:14.0.6-10~exp4)\nRecommends: libclang-common-14-dev (>= 1:14.0.6-10~exp4)\nBreaks: libclang-common-14-dev (<< 1:14.0.6-10~exp4)\nDescription: Compiler-rt - wasm64 builtins\nMulti-Arch: foreign\nHomepage: https://www.llvm.org/\nDescription-md5: f6fba666aadae95050bf103b52358363\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-14/libclang-rt-14-dev-wasm64_14.0.6-12_all.deb\nSize: 69068\nMD5sum: cf8c590fd45e241da4dac2b5eb968807\nSHA256: 6ff02807405e7183a25ad1bc0e3851051d2b11d06224670142235cadb083cf0c"
+}

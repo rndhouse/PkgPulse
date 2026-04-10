@@ -1,0 +1,8 @@
+{
+  "package_id": "cl-sql-aodbc@6.7.2-1.1",
+  "homepage": "http://clsql.kpe.io/",
+  "maintainer": "Kevin M. Rosenberg <kmr@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1bdbb65b661b5f0ef12b9eb887be67a5683a39c72b7c02c718a3ca707e554892",
+  "raw_entry": "Package: cl-sql-aodbc\nSource: cl-sql\nVersion: 6.7.2-1.1\nInstalled-Size: 61\nMaintainer: Kevin M. Rosenberg <kmr@debian.org>\nArchitecture: all\nProvides: cl-sql-backend\nDepends: cl-sql (= 6.7.2-1.1), cl-sql-mysql, cl-sql-postgresql\nSuggests: acl-pro-installer\nDescription: CLSQL database backend, AODBC\nHomepage: http://clsql.kpe.io/\nDescription-md5: 78668b107d69577f382cc919bc9d804e\nTag: devel::lang:lisp, devel::lang:sql, devel::library, implemented-in::lisp,\n role::app-data, works-with::db\nSection: lisp\nPriority: optional\nFilename: pool/main/c/cl-sql/cl-sql-aodbc_6.7.2-1.1_all.deb\nSize: 45288\nMD5sum: 22a8279a85b1f092bf939ac49867db81\nSHA256: 1bdbb65b661b5f0ef12b9eb887be67a5683a39c72b7c02c718a3ca707e554892"
+}

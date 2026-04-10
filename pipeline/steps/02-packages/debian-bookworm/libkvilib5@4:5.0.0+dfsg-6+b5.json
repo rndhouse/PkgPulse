@@ -1,0 +1,8 @@
+{
+  "package_id": "libkvilib5@4:5.0.0+dfsg-6+b5",
+  "homepage": "https://www.kvirc.net/",
+  "maintainer": "Debian KDE Extras Team <pkg-kde-extras@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "981692d9c86e0da25dd2bb076607ec3cf5a53fc4cb76a2272db13629c7d32d0e",
+  "raw_entry": "Package: libkvilib5\nSource: kvirc (4:5.0.0+dfsg-6)\nVersion: 4:5.0.0+dfsg-6+b5\nInstalled-Size: 934\nMaintainer: Debian KDE Extras Team <pkg-kde-extras@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf5xmlgui5 (>= 4.98.0), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.0.2), libqt5gui5 (>= 5.2.0) | libqt5gui5-gles (>= 5.2.0), libqt5network5 (>= 5.0.2), libqt5webkit5 (>= 5.212.0~alpha3), libqt5widgets5 (>= 5.11.0~rc1), libssl3 (>= 3.0.0), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)\nRecommends: kvirc (= 4:5.0.0+dfsg-6+b5)\nDescription: KVIrc (IRC client) base library\nMulti-Arch: same\nHomepage: https://www.kvirc.net/\nDescription-md5: 0c38b83a31212ebcf35e05de78797704\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/kvirc/libkvilib5_5.0.0+dfsg-6+b5_amd64.deb\nSize: 291384\nMD5sum: c9a82aefc79eef2f08e7aca8ded90fba\nSHA256: 981692d9c86e0da25dd2bb076607ec3cf5a53fc4cb76a2272db13629c7d32d0e"
+}

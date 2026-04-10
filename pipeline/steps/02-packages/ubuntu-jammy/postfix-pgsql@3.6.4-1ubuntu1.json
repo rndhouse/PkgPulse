@@ -1,0 +1,8 @@
+{
+  "package_id": "postfix-pgsql@3.6.4-1ubuntu1",
+  "homepage": "http://www.postfix.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "LaMont Jones <lamont@debian.org>",
+  "sha256": "aed85e258d4f1beb3d62d847fc5666220c9c3c34487b7a0883f22697c9537939",
+  "raw_entry": "Package: postfix-pgsql\nArchitecture: amd64\nVersion: 3.6.4-1ubuntu1\nPriority: optional\nSection: mail\nSource: postfix\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: LaMont Jones <lamont@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 124\nDepends: libc6 (>= 2.4), libpq5, postfix (= 3.6.4-1ubuntu1)\nBreaks: postfix (<< 3.1.3-7~)\nReplaces: postfix (<< 3.1.3-7~)\nFilename: pool/main/p/postfix/postfix-pgsql_3.6.4-1ubuntu1_amd64.deb\nSize: 21644\nMD5sum: 2da480122103d6c3839b0584bc946cf2\nSHA1: 8ef9beeb1615e6f606cf09e6702b5f01fe2ad17b\nSHA256: aed85e258d4f1beb3d62d847fc5666220c9c3c34487b7a0883f22697c9537939\nSHA512: 4f4b1f8e7081956d45632f0f0e67c9a5d7e67945c38cd0050d5148fd3a1230b9743a3b44c74e93df8967d896ae73082d6d82362421b913a6e157ee0148d5e10c\nHomepage: http://www.postfix.org\nDescription: PostgreSQL map support for Postfix\nDescription-md5: 546205f4e5c0c34da8348a5a0f8dfa40"
+}

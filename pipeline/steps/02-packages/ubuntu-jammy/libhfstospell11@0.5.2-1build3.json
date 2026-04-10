@@ -1,0 +1,8 @@
+{
+  "package_id": "libhfstospell11@0.5.2-1build3",
+  "homepage": "https://github.com/hfst/hfst-ospell",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Science Team <debian-science-maintainers@alioth-lists.debian.net>",
+  "sha256": "0a03258018d094dd80d1ee05c96f7a8f4cd61aaecb9ffabe365ed6f167e77c7b",
+  "raw_entry": "Package: libhfstospell11\nArchitecture: amd64\nVersion: 0.5.2-1build3\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: hfst-ospell\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Science Team <debian-science-maintainers@alioth-lists.debian.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 170\nProvides: libhfstospell\nDepends: libarchive13 (>= 3.0.4), libc6 (>= 2.33), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11)\nConflicts: libhfstospell, libhfstospell10\nReplaces: libhfstospell, libhfstospell10\nFilename: pool/main/h/hfst-ospell/libhfstospell11_0.5.2-1build3_amd64.deb\nSize: 61718\nMD5sum: 1d2112489371558d9992de4c93662d4c\nSHA1: 24c619a841e84f9c67eb84b67a4113a8459b4575\nSHA256: 0a03258018d094dd80d1ee05c96f7a8f4cd61aaecb9ffabe365ed6f167e77c7b\nSHA512: 61dc7aebbc01673b1cbb034958d3ab2af774376e133dfa25d06a72b20e88739f5127e3337e30fbf2b6c7454fb66804838664c5aa8782f44f211efc6c057e2885\nHomepage: https://github.com/hfst/hfst-ospell\nDescription: HFST spell checker runtime libraries\nTask: kubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop\nDescription-md5: 6082534013870c1e4cec822ce40b895b"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "inetutils-telnetd@2:2.4-2+deb12u1",
+  "homepage": "https://www.gnu.org/software/inetutils/",
+  "maintainer": "Guillem Jover <guillem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7c11dd731a297790c50b5058b9d9066fe3711467f334177f0701c198a3c188e7",
+  "raw_entry": "Package: inetutils-telnetd\nSource: inetutils\nVersion: 2:2.4-2+deb12u1\nInstalled-Size: 204\nMaintainer: Guillem Jover <guillem@debian.org>\nArchitecture: amd64\nProvides: telnet-server, telnetd\nDepends: libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libk5crypto3 (>= 1.6.dfsg.2), libkrb5-3 (>= 1.13~alpha1+dfsg), libtinfo6 (>= 6), inetutils-inetd | inet-superserver, inetutils-syslogd | system-log-daemon, netbase\nConflicts: telnet-server\nBreaks: telnetd (<< 0.17-46)\nDescription: telnet server\nHomepage: https://www.gnu.org/software/inetutils/\nDescription-md5: b4d98d011a88706592d378a4d185b214\nTag: admin::login, implemented-in::c, interface::daemon, network::server,\n protocol::telnet, role::program, suite::gnu, uitoolkit::ncurses,\n use::login\nSection: net\nPriority: optional\nFilename: pool/main/i/inetutils/inetutils-telnetd_2.4-2+deb12u1_amd64.deb\nSize: 102372\nMD5sum: 084bd2a276574563b9b93ea7e8ab3dc4\nSHA256: 7c11dd731a297790c50b5058b9d9066fe3711467f334177f0701c198a3c188e7"
+}

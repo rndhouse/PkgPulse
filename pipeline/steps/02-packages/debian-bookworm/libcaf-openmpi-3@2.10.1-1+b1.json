@@ -1,0 +1,8 @@
+{
+  "package_id": "libcaf-openmpi-3@2.10.1-1+b1",
+  "homepage": "https://www.opencoarrays.org/",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e37827061fcd44fd76d1572679e14f825be2d3a58189d3b33489d2ed4b50033c",
+  "raw_entry": "Package: libcaf-openmpi-3\nSource: open-coarrays (2.10.1-1)\nVersion: 2.10.1-1+b1\nInstalled-Size: 109\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nReplaces: libcoarrays0d (<< 1.8.10)\nDepends: libc6 (>= 2.14), libgfortran5 (>= 8), libopenmpi3 (>= 4.1.4)\nBreaks: libcoarrays0d (<< 1.8.10)\nDescription: Co-Array Fortran libraries  (OpenMPI)\nMulti-Arch: same\nHomepage: https://www.opencoarrays.org/\nDescription-md5: fb98a199d40670e2d06b868ea80280ff\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/open-coarrays/libcaf-openmpi-3_2.10.1-1+b1_amd64.deb\nSize: 37084\nMD5sum: 78681b7279a776f55b5ad164293cb189\nSHA256: e37827061fcd44fd76d1572679e14f825be2d3a58189d3b33489d2ed4b50033c"
+}

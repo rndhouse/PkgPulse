@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-5.15.0-1004-kvm@5.15.0-1004.4",
+  "homepage": null,
+  "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "9d5c29b166820bc413d54ff17327ebfcefe01eafb0f7fc6d0ecd4cc683e73dbc",
+  "raw_entry": "Package: linux-image-5.15.0-1004-kvm\nArchitecture: amd64\nVersion: 5.15.0-1004.4\nBuilt-Using: linux-kvm (= 5.15.0-1004.4)\nPriority: optional\nSection: kernel\nSource: linux-signed-kvm\nOrigin: Ubuntu\nMaintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 6395\nProvides: fuse-module, linux-image, spl-dkms, spl-modules, zfs-dkms, zfs-modules\nDepends: kmod, linux-base (>= 4.5ubuntu1~16.04.1), linux-modules-5.15.0-1004-kvm\nRecommends: grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo, initramfs-tools | linux-initramfs-tool\nSuggests: fdutils, linux-kvm-doc-5.15.0 | linux-kvm-source-5.15.0, linux-kvm-tools, linux-headers-5.15.0-1004-kvm\nConflicts: linux-image-unsigned-5.15.0-1004-kvm\nFilename: pool/main/l/linux-signed-kvm/linux-image-5.15.0-1004-kvm_5.15.0-1004.4_amd64.deb\nSize: 6464924\nMD5sum: f2f20ab2d245992d6a3ed1e2e5a599f7\nSHA1: a8d41e8407e1cd8a319fe66e5b58bd8d6390b475\nSHA256: 9d5c29b166820bc413d54ff17327ebfcefe01eafb0f7fc6d0ecd4cc683e73dbc\nSHA512: 82781dc2b2d0f8115ced941160b9ac5ed05ad7e658aac8e37d9eb6c11d61a4984b69600d64113ee6f682b34c3aecf6ff5a10199eda4a198c52cc1ae00aeea436\nDescription: Signed kernel image kvm\nDescription-md5: 278b82cbd79b352b7a64d268b71a6ba5"
+}

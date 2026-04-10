@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-mbuf22@21.11-1build1",
+  "homepage": "https://dpdk.org/doc/api/rte__mbuf_8h.html",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "sha256": "1f1f210c14ce550ebe97b34957c76b49d8d27cbe5d558e74f02761ffe4fb29fa",
+  "raw_entry": "Package: librte-mbuf22\nArchitecture: amd64\nVersion: 21.11-1build1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: dpdk\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 118\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal22 (>= 21.11), librte-kvargs22 (>= 18.08), librte-mempool22 (>= 21.11), librte-ring22 (>= 21.11), librte-telemetry22 (>= 21.08)\nConflicts: libdpdk0\nFilename: pool/main/d/dpdk/librte-mbuf22_21.11-1build1_amd64.deb\nSize: 26526\nMD5sum: 9f837acc41f2807aa2acfd03bd010a6b\nSHA1: 62ba24f91d4eea203b509fd173897936c71db3a6\nSHA256: 1f1f210c14ce550ebe97b34957c76b49d8d27cbe5d558e74f02761ffe4fb29fa\nSHA512: 4ec368ea14a9df65e24027f5392bf2369060c3acfd71cff63c94b68346caebb09387d2bccebc8ae4165c44544ac12ae32de8cb15f5401de4405a1f6f89ae0949\nHomepage: https://dpdk.org/doc/api/rte__mbuf_8h.html\nDescription: Data Plane Development Kit (librte-mbuf2 runtime library)\nDescription-md5: 54979a4079ad06d4280a3c0e750d42ee"
+}

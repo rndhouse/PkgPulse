@@ -1,0 +1,8 @@
+{
+  "package_id": "heimdal-kcm@7.8.git20221117.28daf24+dfsg-2",
+  "homepage": "http://www.h5l.org/",
+  "maintainer": "Brian May <bam@debian.org>",
+  "original_maintainer": null,
+  "sha256": "6b891f41d19a170e5347617d417c3c9b18a4e9f59eb1d2a47f35d9719ab15445",
+  "raw_entry": "Package: heimdal-kcm\nSource: heimdal\nVersion: 7.8.git20221117.28daf24+dfsg-2\nInstalled-Size: 101\nMaintainer: Brian May <bam@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libhcrypto5-heimdal (>= 1.4.0+git20110226), libheimntlm0-heimdal (>= 1.4.0+git20110226), libkrb5-26-heimdal (>= 1.4.0+git20110226), libroken19-heimdal (>= 1.7~git20150920)\nDescription: Heimdal Kerberos - KCM daemon\nHomepage: http://www.h5l.org/\nDescription-md5: 86f9cce037e4e689b26fa360d8bf0702\nTag: admin::user-management, implemented-in::c, network::client,\n protocol::kerberos, role::program, security::cryptography, use::login\nSection: net\nPriority: optional\nFilename: pool/main/h/heimdal/heimdal-kcm_7.8.git20221117.28daf24+dfsg-2_amd64.deb\nSize: 35748\nMD5sum: 735c4cd33ae3b43e0e577db2e960b9f1\nSHA256: 6b891f41d19a170e5347617d417c3c9b18a4e9f59eb1d2a47f35d9719ab15445"
+}

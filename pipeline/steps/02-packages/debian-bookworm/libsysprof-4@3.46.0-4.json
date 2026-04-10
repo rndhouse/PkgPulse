@@ -1,0 +1,8 @@
+{
+  "package_id": "libsysprof-4@3.46.0-4",
+  "homepage": "https://wiki.gnome.org/Apps/Sysprof",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a882efefee731a1af2f275e173c9247b60f8401fb3396b3435735e9ec8401f60",
+  "raw_entry": "Package: libsysprof-4\nSource: sysprof\nVersion: 3.46.0-4\nInstalled-Size: 562\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: sysprof (<< 3.42.1-2~)\nDepends: libc6 (>= 2.34), libglib2.0-0 (>= 2.73.0), libjson-glib-1.0-0 (>= 1.5.2), libpolkit-gobject-1-0 (>= 0.105), libstdc++6 (>= 4.1.1), libunwind8\nBreaks: sysprof (<< 3.42.1-2~)\nDescription: library for system-wide Linux profiler\nMulti-Arch: same\nHomepage: https://wiki.gnome.org/Apps/Sysprof\nDescription-md5: 8e7b7a420880b65309a1e7bc36fffb83\nSection: devel\nPriority: optional\nFilename: pool/main/s/sysprof/libsysprof-4_3.46.0-4_amd64.deb\nSize: 154704\nMD5sum: 54f63c884cdcb6f9582fb0f275e247d5\nSHA256: a882efefee731a1af2f275e173c9247b60f8401fb3396b3435735e9ec8401f60"
+}

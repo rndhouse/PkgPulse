@@ -1,0 +1,8 @@
+{
+  "package_id": "dovecot-submissiond@1:2.3.19.1+dfsg1-2.1+deb12u1",
+  "homepage": "https://dovecot.org/",
+  "maintainer": "Dovecot Maintainers <dovecot@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bfc734a91162202f47fddb882ee02a4c28a99f6b8bd8c667d92c8f853f69f28b",
+  "raw_entry": "Package: dovecot-submissiond\nSource: dovecot\nVersion: 1:2.3.19.1+dfsg1-2.1+deb12u1\nInstalled-Size: 1492\nMaintainer: Dovecot Maintainers <dovecot@packages.debian.org>\nArchitecture: amd64\nReplaces: dovecot-submission (<< 1:2.3.1-2~)\nDepends: dovecot-core (= 1:2.3.19.1+dfsg1-2.1+deb12u1), ucf, libc6 (>= 2.34)\nBreaks: dovecot-submission (<< 1:2.3.1-2~)\nDescription: secure POP3/IMAP server - mail submission agent\nHomepage: https://dovecot.org/\nDescription-md5: b7dc853a1d902701365098db008dcd75\nSection: mail\nPriority: optional\nFilename: pool/main/d/dovecot/dovecot-submissiond_2.3.19.1+dfsg1-2.1+deb12u1_amd64.deb\nSize: 1402224\nMD5sum: b7e1a3efbf3c7014f7ca5eba2f0accc0\nSHA256: bfc734a91162202f47fddb882ee02a4c28a99f6b8bd8c667d92c8f853f69f28b"
+}

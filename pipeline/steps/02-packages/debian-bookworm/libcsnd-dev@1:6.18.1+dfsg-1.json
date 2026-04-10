@@ -1,0 +1,8 @@
+{
+  "package_id": "libcsnd-dev@1:6.18.1+dfsg-1",
+  "homepage": "https://csound.github.io/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6c2504552cd76e2f04a7843c3593ea4cf1ee9b7af3cca080e3d4491770eecd5f",
+  "raw_entry": "Package: libcsnd-dev\nSource: csound\nVersion: 1:6.18.1+dfsg-1\nInstalled-Size: 114\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nProvides: liblua5.1-luacsnd-dev\nDepends: libcsnd6-6.0v5 (<< 1:6.18.1+dfsg-1.1~), libcsnd6-6.0v5 (>= 1:6.18.1+dfsg-1), libcsound64-dev\nSuggests: liblua5.1-luacsnd\nDescription: development files for Csound -- C++ API\nMulti-Arch: same\nHomepage: https://csound.github.io/\nDescription-md5: 3f5013301d4391f041e2ea094c348cb2\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/csound/libcsnd-dev_6.18.1+dfsg-1_amd64.deb\nSize: 30108\nMD5sum: 52d89b6dc2e4022d0680661b6499a8c3\nSHA256: 6c2504552cd76e2f04a7843c3593ea4cf1ee9b7af3cca080e3d4491770eecd5f"
+}

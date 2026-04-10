@@ -1,0 +1,8 @@
+{
+  "package_id": "udev@252.39-1~deb12u1",
+  "homepage": "https://www.freedesktop.org/wiki/Software/systemd",
+  "maintainer": "Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a092d83258471adc5fd8fa27cebdddd572e9f7636d9885f96060a2a9591fa503",
+  "raw_entry": "Package: udev\nSource: systemd\nVersion: 252.39-1~deb12u1\nInstalled-Size: 10924\nMaintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libacl1 (>= 2.2.23), libblkid1 (>= 2.37.2), libc6 (>= 2.34), libcap2 (>= 1:2.10), libkmod2 (>= 15), libselinux1 (>= 3.1~), adduser, libudev1 (= 252.39-1~deb12u1)\nDescription: /dev/ and hotplug management daemon\nMulti-Arch: foreign\nHomepage: https://www.freedesktop.org/wiki/Software/systemd\nDescription-md5: e875ddb09f46f1f7672af537f0c875ca\nTag: admin::boot, admin::filesystem, admin::hardware, admin::kernel,\n devel::lang:c, devel::library, hardware::detection, implemented-in::c,\n implemented-in::shell, interface::daemon, role::devel-lib,\n role::program\nSection: admin\nPriority: important\nFilename: pool/main/s/systemd/udev_252.39-1~deb12u1_amd64.deb\nSize: 1720016\nMD5sum: be0cd21337974195fc7403eca80d7729\nSHA256: a092d83258471adc5fd8fa27cebdddd572e9f7636d9885f96060a2a9591fa503"
+}

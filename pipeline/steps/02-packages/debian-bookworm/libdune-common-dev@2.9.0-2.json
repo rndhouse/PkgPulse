@@ -1,0 +1,8 @@
+{
+  "package_id": "libdune-common-dev@2.9.0-2",
+  "homepage": "https://www.dune-project.org/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7805cf23bafc77b31aff0a55f5de06dfdcccfad34b14430a162d87a4fec3a7b9",
+  "raw_entry": "Package: libdune-common-dev\nSource: dune-common\nVersion: 2.9.0-2\nInstalled-Size: 2225\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libdune-common-2.9.0\nDepends: libatlas3-base, libc6 (>= 2.34), libgcc-s1 (>= 3.0), liblapack3 | liblapack.so.3, libstdc++6 (>= 11), cmake (>= 3.13), gfortran, mpi-default-bin, mpi-default-dev, pkg-config, libatlas-base-dev, liblapack-dev\nRecommends: python3\nSuggests: libdune-common-doc (= 2.9.0-2)\nDescription: toolbox for solving PDEs -- basic classes (development files)\nMulti-Arch: same\nHomepage: https://www.dune-project.org/\nDescription-md5: 6b7febfda4fb6035c9e5ebe00c5dfc58\nTag: devel::lang:c++, devel::library, field::mathematics,\n implemented-in::c++, implemented-in::shell, role::devel-lib,\n role::program\nSection: libdevel\nPriority: optional\nFilename: pool/main/d/dune-common/libdune-common-dev_2.9.0-2_amd64.deb\nSize: 378204\nMD5sum: fb687528884556cc4fd96eeecf60e44b\nSHA256: 7805cf23bafc77b31aff0a55f5de06dfdcccfad34b14430a162d87a4fec3a7b9"
+}

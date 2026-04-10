@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-sss@2.8.2-4+deb12u1",
+  "homepage": "https://github.com/SSSD/sssd",
+  "maintainer": "Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "518c12193c7af3d77fb448ee41775ca5b1d1c32677a40cb7bbe98dc5af5db5c6",
+  "raw_entry": "Package: libpam-sss\nSource: sssd\nVersion: 2.8.2-4+deb12u1\nInstalled-Size: 121\nMaintainer: Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: libpam-pwquality (>= 1.2.2-1), libpam-runtime (>= 1.0.1-6), libc6 (>= 2.34), libgssapi-krb5-2 (>= 1.17), libpam0g (>= 0.99.7.1)\nRecommends: sssd\nDescription: Pam module for the System Security Services Daemon\nMulti-Arch: same\nHomepage: https://github.com/SSSD/sssd\nDescription-md5: 917151896ca3a8e201cc53bf9cde21fc\nTag: role::shared-lib\nSection: utils\nPriority: optional\nFilename: pool/main/s/sssd/libpam-sss_2.8.2-4+deb12u1_amd64.deb\nSize: 42024\nMD5sum: 044af8aa3f11c2e59aaca9d7a402081c\nSHA256: 518c12193c7af3d77fb448ee41775ca5b1d1c32677a40cb7bbe98dc5af5db5c6"
+}

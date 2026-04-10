@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-vdpa-sfc23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/guides/vdpadevs/sfc.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3a2b6008eb6adc2e6e167006ef1b1ea17a10da0151cf52988818a0873ba50a5c",
+  "raw_entry": "Package: librte-vdpa-sfc23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 72\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.34), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-common-sfc-efx23 (>= 21.11), librte-cryptodev23 (>= 18.05), librte-dmadev23 (>= 21.11), librte-eal23 (>= 22.11), librte-ethdev23 (>= 17.11), librte-hash23 (>= 18.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 18.05), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11), librte-pci23 (>= 22.11), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08), librte-vhost23 (>= 22.11)\nDescription: Data Plane Development Kit (librte-vdpa-sfc runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/guides/vdpadevs/sfc.html\nDescription-md5: 795f7e72c99ae0eb1cc1c9ed9c63bae2\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-vdpa-sfc23_22.11.11-0+deb12u1_amd64.deb\nSize: 25064\nMD5sum: 66fdff2453a4c7a5cd41d21e69210b7b\nSHA256: 3a2b6008eb6adc2e6e167006ef1b1ea17a10da0151cf52988818a0873ba50a5c"
+}

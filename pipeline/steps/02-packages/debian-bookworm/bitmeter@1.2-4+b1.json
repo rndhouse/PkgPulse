@@ -1,0 +1,8 @@
+{
+  "package_id": "bitmeter@1.2-4+b1",
+  "homepage": "http://devel.tlrmx.org/audio/",
+  "maintainer": "Debian Multimedia Maintainers <pkg-multimedia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "60f70ac005fd83f2df838f1382817e55b6028ea127c1b621563feac5d78f35d5",
+  "raw_entry": "Package: bitmeter\nSource: bitmeter (1.2-4)\nVersion: 1.2-4+b1\nInstalled-Size: 201\nMaintainer: Debian Multimedia Maintainers <pkg-multimedia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: bitscope\nProvides: bitscope\nDepends: libatk1.0-0 (>= 1.12.4), libc6 (>= 2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.12.0), libgtk2.0-0 (>= 2.8.0), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, jackd (>= 0.50.0)\nConflicts: bitscope\nDescription: diagnosis tool for JACK audio software\nHomepage: http://devel.tlrmx.org/audio/\nDescription-md5: e238e9bad56b65a9699666476624bfb6\nTag: implemented-in::c, interface::graphical, interface::x11, role::program,\n uitoolkit::gtk, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/b/bitmeter/bitmeter_1.2-4+b1_amd64.deb\nSize: 128872\nMD5sum: e0b2e28d9b12b14439e0fc880bac04ba\nSHA256: 60f70ac005fd83f2df838f1382817e55b6028ea127c1b621563feac5d78f35d5"
+}

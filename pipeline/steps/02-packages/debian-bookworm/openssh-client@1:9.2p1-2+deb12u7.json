@@ -1,0 +1,8 @@
+{
+  "package_id": "openssh-client@1:9.2p1-2+deb12u7",
+  "homepage": "https://www.openssh.com/",
+  "maintainer": "Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ebcf438221dabddee078bbdf79f1f126f345ed6e7f830662bf13ae1aece6b629",
+  "raw_entry": "Package: openssh-client\nSource: openssh\nVersion: 1:9.2p1-2+deb12u7\nInstalled-Size: 5792\nMaintainer: Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>\nArchitecture: amd64\nReplaces: openssh-sk-helper, ssh, ssh-krb5\nProvides: ssh-client\nDepends: adduser, passwd, libc6 (>= 2.36), libedit2 (>= 2.11-20080614-0), libfido2-1 (>= 1.8.0), libgssapi-krb5-2 (>= 1.17), libselinux1 (>= 3.1~), libssl3 (>= 3.0.17), zlib1g (>= 1:1.1.4)\nRecommends: xauth\nSuggests: keychain, libpam-ssh, monkeysphere, ssh-askpass\nConflicts: sftp\nBreaks: openssh-sk-helper\nDescription: secure shell (SSH) client, for secure access to remote machines\nMulti-Arch: foreign\nHomepage: https://www.openssh.com/\nDescription-md5: 8cde3280ebad71c16b3e8c661dae6c6d\nTag: implemented-in::c, interface::commandline, interface::shell,\n network::client, protocol::sftp, protocol::ssh, role::program,\n security::authentication, security::cryptography, uitoolkit::ncurses,\n use::login, use::transmission, works-with::file\nSection: net\nPriority: standard\nFilename: pool/main/o/openssh/openssh-client_9.2p1-2+deb12u7_amd64.deb\nSize: 992320\nMD5sum: 06e462d7cf10e131025408560026eca8\nSHA256: ebcf438221dabddee078bbdf79f1f126f345ed6e7f830662bf13ae1aece6b629"
+}

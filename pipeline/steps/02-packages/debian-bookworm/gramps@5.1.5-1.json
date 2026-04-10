@@ -1,0 +1,8 @@
+{
+  "package_id": "gramps@5.1.5-1",
+  "homepage": "https://www.gramps-project.org/",
+  "maintainer": "Ross Gammon <rossgammon@debian.org>",
+  "original_maintainer": null,
+  "sha256": "77875e0983e97498e91a14b4fd4033998146a582c7932a993cf268929a9fda6b",
+  "raw_entry": "Package: gramps\nVersion: 5.1.5-1\nInstalled-Size: 44101\nMaintainer: Ross Gammon <rossgammon@debian.org>\nArchitecture: all\nReplaces: python-gramps, python3-gramps\nDepends: gir1.2-gtk-3.0 (>= 3.12.0), librsvg2-2, python3-gi (>= 3.12.0), python3-gi-cairo, python3-bsddb3, xdg-utils, python3:any\nRecommends: graphviz, gir1.2-gexiv2-0.10, gir1.2-osmgpsmap-1.0, python3-icu, gir1.2-geocodeglib-1.0\nSuggests: fonts-freefont-ttf, gir1.2-goocanvas-2.0, gir1.2-gtkspell3-3.0, python3-pil, rcs, python3-numpy\nConflicts: python-gramps, python3-gramps\nDescription: Genealogical research program\nHomepage: https://www.gramps-project.org/\nDescription-md5: 4b8460288fec6ae3a1337b9f64a45957\nTag: field::genealogy, implemented-in::python, interface::graphical,\n interface::x11, role::program, suite::gnome, uitoolkit::gtk,\n works-with::people, x11::application\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gramps/gramps_5.1.5-1_all.deb\nSize: 6748788\nMD5sum: def2e29a89fe75fc3a25bd23972adede\nSHA256: 77875e0983e97498e91a14b4fd4033998146a582c7932a993cf268929a9fda6b"
+}

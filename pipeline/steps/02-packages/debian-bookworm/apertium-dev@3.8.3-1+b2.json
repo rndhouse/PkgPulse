@@ -1,0 +1,8 @@
+{
+  "package_id": "apertium-dev@3.8.3-1+b2",
+  "homepage": "https://apertium.org/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "8338f32688da6364ee371bef888bcf9a7749df86ea3142a6946ee0a398b73988",
+  "raw_entry": "Package: apertium-dev\nSource: apertium (3.8.3-1)\nVersion: 3.8.3-1+b2\nInstalled-Size: 481\nMaintainer: Debian Science Team <debian-science-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: libapertium3-dev\nDepends: apertium (= 3.8.3-1+b2), libxml2-dev, lttoolbox-dev (>= 3.7.1), python3:any, libapertium3 (>= 3.8.3), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libicu72 (>= 72.1~rc-1~), liblttoolbox3 (>= 3.7.1), libstdc++6 (>= 11), libxml2 (>= 2.7.4)\nRecommends: apertium-get\nConflicts: libapertium3-dev\nDescription: Development tools and library for Apertium\nHomepage: https://apertium.org/\nDescription-md5: 788dfc1c9e13fb4174f202b4c2387d73\nSection: science\nPriority: optional\nFilename: pool/main/a/apertium/apertium-dev_3.8.3-1+b2_amd64.deb\nSize: 96308\nMD5sum: d9b98ea5c51a439b3660c84862eb73c2\nSHA256: 8338f32688da6364ee371bef888bcf9a7749df86ea3142a6946ee0a398b73988"
+}

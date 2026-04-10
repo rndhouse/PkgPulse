@@ -1,0 +1,8 @@
+{
+  "package_id": "dovecot-managesieved@1:2.3.19.1+dfsg1-2.1+deb12u1",
+  "homepage": "https://dovecot.org/",
+  "maintainer": "Dovecot Maintainers <dovecot@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bf22812dcd6d11e085f99bc4582b8612e1ae3c5dfba37fcfe1e7c1b2fcbadadb",
+  "raw_entry": "Package: dovecot-managesieved\nSource: dovecot\nVersion: 1:2.3.19.1+dfsg1-2.1+deb12u1\nInstalled-Size: 1514\nMaintainer: Dovecot Maintainers <dovecot@packages.debian.org>\nArchitecture: amd64\nReplaces: dovecot-common (<< 1:2.0.14-2~)\nDepends: dovecot-core (= 1:2.3.19.1+dfsg1-2.1+deb12u1), dovecot-sieve (= 1:2.3.19.1+dfsg1-2.1+deb12u1), ucf, libc6 (>= 2.34)\nBreaks: dovecot-common (<< 1:2.0.14-2~)\nDescription: secure POP3/IMAP server - ManageSieve server\nHomepage: https://dovecot.org/\nDescription-md5: 9c22507acd609a92f0a6377258e2d338\nTag: implemented-in::c, interface::daemon, mail::filters, network::server,\n role::program, use::filtering, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/d/dovecot/dovecot-managesieved_2.3.19.1+dfsg1-2.1+deb12u1_amd64.deb\nSize: 1399116\nMD5sum: 6f2322f3953be2227c565e578ae19599\nSHA256: bf22812dcd6d11e085f99bc4582b8612e1ae3c5dfba37fcfe1e7c1b2fcbadadb"
+}

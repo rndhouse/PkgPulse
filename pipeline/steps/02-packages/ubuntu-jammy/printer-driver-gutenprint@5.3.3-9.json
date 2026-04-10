@@ -1,0 +1,8 @@
+{
+  "package_id": "printer-driver-gutenprint@5.3.3-9",
+  "homepage": "http://gimp-print.sourceforge.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Printing Group <debian-printing@lists.debian.org>",
+  "sha256": "685f3cf1a702477f14db0cd64dea9abeaeb63a765db30d086a6ba0f7caa16868",
+  "raw_entry": "Package: printer-driver-gutenprint\nArchitecture: amd64\nVersion: 5.3.3-9\nPriority: optional\nSection: graphics\nSource: gutenprint\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Printing Group <debian-printing@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 950\nDepends: cups, cups-client, cups-filters | ghostscript-cups (<< 9.08), libc6 (>= 2.34), libcups2 (>= 2.3~b6), libgutenprint9 (>= 5.3.1), libusb-1.0-0 (>= 2:1.0.8), zlib1g (>= 1:1.1.4)\nSuggests: gutenprint-doc (>= 5.3.3-9), gutenprint-locales (>= 5.3.3-9)\nFilename: pool/main/g/gutenprint/printer-driver-gutenprint_5.3.3-9_amd64.deb\nSize: 487206\nMD5sum: aa5c67e36a382159a47ddc97ed9a52f7\nSHA1: a923c5e9720042e32c7e028442da9e28ca364d96\nSHA256: 685f3cf1a702477f14db0cd64dea9abeaeb63a765db30d086a6ba0f7caa16868\nSHA512: 1ef75d6d7c120651169594b49b2b929fab4fd4b6eed8b2f2dc2336f16ec1c7c05ebd05d3124d9fffe8e09013fdfd130ff6160a1f133ce4c761466a908ad5d469\nHomepage: http://gimp-print.sourceforge.net/\nDescription: printer drivers for CUPS\nTask: print-server, lubuntu-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 5f4c29079db880e202fde946549381ae"
+}

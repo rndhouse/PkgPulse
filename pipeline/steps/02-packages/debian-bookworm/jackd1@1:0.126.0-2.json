@@ -1,0 +1,8 @@
+{
+  "package_id": "jackd1@1:0.126.0-2",
+  "homepage": "https://jackaudio.org/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6b6402f5f99485cff7a6a3e48b57042d628599855ecafeae4575b3b447b7aa79",
+  "raw_entry": "Package: jackd1\nSource: jack-audio-connection-kit\nVersion: 1:0.126.0-2\nInstalled-Size: 328\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nReplaces: jack-daemon\nProvides: jack-daemon\nDepends: debconf (>= 0.5) | debconf-2.0, libjack0 (= 1:0.126.0-2), libasound2 (>= 1.0.16), libc6 (>= 2.34), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, libsamplerate0 (>= 0.1.7)\nRecommends: jackd1-firewire, libpam-modules, qjackctl\nSuggests: jack-tools, meterbridge\nConflicts: jack-daemon\nDescription: JACK Audio Connection Kit (server and example clients)\nHomepage: https://jackaudio.org/\nDescription-md5: d236af7f48ea4bfa984ea4189cd1b635\nTag: interface::daemon, role::program, works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/j/jack-audio-connection-kit/jackd1_0.126.0-2_amd64.deb\nSize: 97156\nMD5sum: 63992fd8cc1cec639c601e082071ddb2\nSHA256: 6b6402f5f99485cff7a6a3e48b57042d628599855ecafeae4575b3b447b7aa79"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libxmlsec1-dev@1.2.37-2",
+  "homepage": "https://www.aleksey.com/xmlsec/",
+  "maintainer": "Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "08215b130e62314f6793d0f2db97c25f97b758e85c7cfb8599780ce1d3ce0792",
+  "raw_entry": "Package: libxmlsec1-dev\nSource: xmlsec1\nVersion: 1.2.37-2\nInstalled-Size: 3080\nMaintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6-dev, libgcrypt20-dev, libgnutls28-dev, libnss3-dev, libssl-dev, libxml2-dev, libxmlsec1 (= 1.2.37-2), libxmlsec1-gcrypt (= 1.2.37-2), libxmlsec1-gnutls (= 1.2.37-2), libxmlsec1-nss (= 1.2.37-2), libxmlsec1-openssl (= 1.2.37-2), libxslt1-dev\nDescription: Development files for the XML security library\nHomepage: https://www.aleksey.com/xmlsec/\nDescription-md5: b3408f0c1ac880f2a8158d47f2fc55a4\nTag: devel::library, implemented-in::c, role::devel-lib,\n security::cryptography, works-with-format::xml\nSection: libdevel\nPriority: optional\nFilename: pool/main/x/xmlsec1/libxmlsec1-dev_1.2.37-2_amd64.deb\nSize: 417284\nMD5sum: b37284a700a5dba1105a17d682e82c4e\nSHA256: 08215b130e62314f6793d0f2db97c25f97b758e85c7cfb8599780ce1d3ce0792"
+}

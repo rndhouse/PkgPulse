@@ -1,0 +1,8 @@
+{
+  "package_id": "cpp-11-arm-linux-gnueabihf@11.3.0-11cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6cedfa685533af696297658f1979da06a53653e14cf21db51a91d506df7a7552",
+  "raw_entry": "Package: cpp-11-arm-linux-gnueabihf\nSource: gcc-11-cross (17)\nVersion: 11.3.0-11cross1\nInstalled-Size: 24953\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-11-arm-linux-gnueabihf-base (= 11.3.0-11cross1), libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg1), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: gcc-11-locales (>= 11)\nBreaks: libmagics++-dev (<< 2.28.0-4)\nDescription: GNU C preprocessor\nMulti-Arch: foreign\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-11 (= 11.3.0-11)\nDescription-md5: 7f9493441e3cdf1166438a9959deefe1\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-11-cross/cpp-11-arm-linux-gnueabihf_11.3.0-11cross1_amd64.deb\nSize: 8052256\nMD5sum: ef4e7ce42e5561d8d7b7a04b2f73a171\nSHA256: 6cedfa685533af696297658f1979da06a53653e14cf21db51a91d506df7a7552"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "clang-tools-13@1:13.0.1-11+b2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c5fc2535c8b9bb7f828836170c980c30621f923fc4e8afb125fde1f20c9dd2cf",
+  "raw_entry": "Package: clang-tools-13\nSource: llvm-toolchain-13 (1:13.0.1-11)\nVersion: 1:13.0.1-11+b2\nInstalled-Size: 29015\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libclang-cpp13 (>= 1:13.0.1), libclang1-13 (>= 1:13~++20200417041528+cc0ec3fdb9d-1~), libgcc-s1 (>= 3.0), libllvm13, libstdc++6 (>= 11), libxml2 (>= 2.7.4), clang-13 (= 1:13.0.1-11+b2), python3\nDescription: clang-based tools for C/C++ developments\nHomepage: https://www.llvm.org/\nDescription-md5: da24a5a87f39211c1ff10f03f06e0a3c\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-13/clang-tools-13_13.0.1-11+b2_amd64.deb\nSize: 6246668\nMD5sum: 4fee6796cb3abf658ec0723e55f7d0e2\nSHA256: c5fc2535c8b9bb7f828836170c980c30621f923fc4e8afb125fde1f20c9dd2cf"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "patch@2.7.6-7",
+  "homepage": "https://savannah.gnu.org/projects/patch/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8c6d49b771530dbe26d7bd060582dc7d2b4eeb603a20789debc1ef4bbbc4ef67",
+  "raw_entry": "Package: patch\nVersion: 2.7.6-7\nInstalled-Size: 248\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.17)\nSuggests: ed, diffutils-doc\nDescription: Apply a diff file to an original\nMulti-Arch: foreign\nHomepage: https://savannah.gnu.org/projects/patch/\nDescription-md5: d56076980d5ce0f54f9dd685e6ca0ce7\nBuild-Essential: yes\nTag: devel::rcs, implemented-in::c, interface::commandline, role::program,\n scope::utility, suite::gnu, use::editing, use::synchronizing,\n works-with-format::TODO, works-with-format::diff,\n works-with-format::plaintext, works-with::file,\n works-with::software:source, works-with::text\nSection: vcs\nPriority: optional\nFilename: pool/main/p/patch/patch_2.7.6-7_amd64.deb\nSize: 127848\nMD5sum: f1682a98c3f4dee94ab083e423283c84\nSHA256: 8c6d49b771530dbe26d7bd060582dc7d2b4eeb603a20789debc1ef4bbbc4ef67"
+}

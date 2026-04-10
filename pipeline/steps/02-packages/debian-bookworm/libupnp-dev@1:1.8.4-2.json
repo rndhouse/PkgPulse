@@ -1,0 +1,8 @@
+{
+  "package_id": "libupnp-dev@1:1.8.4-2",
+  "homepage": "http://pupnp.sourceforge.net/",
+  "maintainer": "James Cowgill <jcowgill@debian.org>",
+  "original_maintainer": null,
+  "sha256": "135d1188929adf01b0821d4f453167746162fee78f98e53d49b9bcb3746e0589",
+  "raw_entry": "Package: libupnp-dev\nSource: pupnp-1.8\nVersion: 1:1.8.4-2\nInstalled-Size: 907\nMaintainer: James Cowgill <jcowgill@debian.org>\nArchitecture: amd64\nReplaces: libupnp-1.8-dev (<< 1:1.8.2-1~), libupnp1.8-dev (<< 1:1.8.3-1~)\nDepends: libixml10 (= 1:1.8.4-2), libupnp13 (= 1:1.8.4-2)\nSuggests: libupnp-doc\nConflicts: libupnp6-dev\nBreaks: libupnp-1.8-dev (<< 1:1.8.2-1~), libupnp1.8-dev (<< 1:1.8.3-1~)\nDescription: Portable SDK for UPnP Devices, version 1.8 (development files)\nMulti-Arch: same\nHomepage: http://pupnp.sourceforge.net/\nDescription-md5: 626b41cfe31472af72d70957397cd1a3\nTag: devel::library, implemented-in::c, network::client,\n network::configuration, network::server, protocol::TODO,\n role::devel-lib, role::program, use::configuring\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/pupnp-1.8/libupnp-dev_1.8.4-2_amd64.deb\nSize: 211412\nMD5sum: 4d0daec2c1b8b227df4975b1ad9ffca6\nSHA256: 135d1188929adf01b0821d4f453167746162fee78f98e53d49b9bcb3746e0589"
+}

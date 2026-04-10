@@ -1,0 +1,8 @@
+{
+  "package_id": "pipewire-v4l2@0.3.65-3+deb12u1",
+  "homepage": "https://pipewire.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "558793361bbae0e879b63a045f2c5da8adb07f7ab06f2980c2422cb1092d2c2b",
+  "raw_entry": "Package: pipewire-v4l2\nSource: pipewire\nVersion: 0.3.65-3+deb12u1\nInstalled-Size: 113\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: libpipewire-0.3-modules (<< 0.3.54-1), pipewire-bin (<< 0.3.54-1)\nDepends: pipewire (= 0.3.65-3+deb12u1), libc6 (>= 2.34), libpipewire-0.3-0 (= 0.3.65-3+deb12u1)\nBreaks: libpipewire-0.3-modules (<< 0.3.54-1), pipewire-bin (<< 0.3.54-1)\nDescription: PipeWire V4L2 plugin\nMulti-Arch: same\nHomepage: https://pipewire.org/\nDescription-md5: b111863b8529458aac5dadaf0aa29f54\nSection: video\nPriority: optional\nFilename: pool/main/p/pipewire/pipewire-v4l2_0.3.65-3+deb12u1_amd64.deb\nSize: 46496\nMD5sum: 1a199cd91af7397a8d4f9042ca0220f2\nSHA256: 558793361bbae0e879b63a045f2c5da8adb07f7ab06f2980c2422cb1092d2c2b"
+}

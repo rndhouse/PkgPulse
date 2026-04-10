@@ -1,0 +1,8 @@
+{
+  "package_id": "drbd-utils@9.15.0-1build2",
+  "homepage": "https://www.drbd.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian DRBD Maintainers <debian-ha-maintainers@lists.alioth.debian.org>",
+  "sha256": "71e84e01ad33a115355980eb93c5fea146b60a12b45fea759c71ebd78ab32c5e",
+  "raw_entry": "Package: drbd-utils\nArchitecture: amd64\nVersion: 9.15.0-1build2\nPriority: extra\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian DRBD Maintainers <debian-ha-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1963\nDepends: lsb-base (>= 3.0-6), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 5.2), init-system-helpers (>= 1.51)\nRecommends: bsd-mailx | mailx\nSuggests: heartbeat\nBreaks: drbd8-utils (<< 2:8.9.0)\nReplaces: drbd8-utils (<< 2:8.9.0)\nFilename: pool/main/d/drbd-utils/drbd-utils_9.15.0-1build2_amd64.deb\nSize: 733792\nMD5sum: 629c348bef1debce565d5d2e890d6d32\nSHA1: a2b558afcf19cfba12a0156d7714c0cfcc25afc0\nSHA256: 71e84e01ad33a115355980eb93c5fea146b60a12b45fea759c71ebd78ab32c5e\nSHA512: 0a4d49150b148a70a47c2d7700679138f3bb90cfaf28cc8083ecca275e2ad325a2fe6055853fce347267f9a76b293f2ae0de914babe2acba9569b90570dc14cb\nHomepage: https://www.drbd.org/\nDescription: RAID 1 over TCP/IP for Linux (user utilities)\nDescription-md5: 7da3dade742b03d1a9c08b339123f93b"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libgdcm3.0@3.0.21-1",
+  "homepage": "http://gdcm.sourceforge.net/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f307d1aa932c5dcb2d2d541bdf8bb8d227421bacd427f62b128ee5116bd039b2",
+  "raw_entry": "Package: libgdcm3.0\nSource: gdcm\nVersion: 3.0.21-1\nInstalled-Size: 12339\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcharls2 (>= 2.0.0+dfsg), libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.0), libjson-c5 (>= 0.15), libopenjp2-7 (>= 2.2.0), libsocket++1 (>= 1.12.13+git20131030.5d039ba), libssl3 (>= 3.0.0), libstdc++6 (>= 11), libuuid1 (>= 2.16), zlib1g (>= 1:1.1.4)\nDescription: Grassroots DICOM runtime libraries\nMulti-Arch: same\nHomepage: http://gdcm.sourceforge.net/\nDescription-md5: 2d1a15e9eb401db30fa3da0f8d742afa\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gdcm/libgdcm3.0_3.0.21-1_amd64.deb\nSize: 2253132\nMD5sum: 8997a245e19e1cf45a3699d9198e4662\nSHA256: f307d1aa932c5dcb2d2d541bdf8bb8d227421bacd427f62b128ee5116bd039b2"
+}

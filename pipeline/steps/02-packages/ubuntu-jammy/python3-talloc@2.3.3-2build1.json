@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-talloc@2.3.3-2build1",
+  "homepage": "https://talloc.samba.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "sha256": "a6ad09518863286f1c894a3dbb2ac668fda35192317b11515430e0cb679a85c4",
+  "raw_entry": "Package: python3-talloc\nArchitecture: amd64\nVersion: 2.3.3-2build1\nMulti-Arch: same\nPriority: optional\nSection: python\nSource: talloc\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 77\nProvides: python3.10-talloc\nDepends: libtalloc2 (= 2.3.3-2build1), python3 (<< 3.11), python3 (>= 3.10~), libc6 (>= 2.4), libpython3.10 (>= 3.10.0)\nFilename: pool/main/t/talloc/python3-talloc_2.3.3-2build1_amd64.deb\nSize: 12962\nMD5sum: f4838b62bf9a05967cc97f50abba641b\nSHA1: 064a6b692f7605611ae8fc94fa67b99857bc34c4\nSHA256: a6ad09518863286f1c894a3dbb2ac668fda35192317b11515430e0cb679a85c4\nSHA512: dcb1cb1049419e2bc182dba4ca405b76f1a85d47a4dbbfb17947670880f1cae916b810fec96357247ea3d2a852d8d2f35984744deb69e0ce5770e924394bc4b1\nHomepage: https://talloc.samba.org/\nDescription: hierarchical pool based memory allocator - Python3 bindings\nTask: ubuntu-desktop-minimal, samba-server, ubuntu-desktop, kubuntu-desktop, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 1f69e5a938571daf4dc63c092547c640"
+}

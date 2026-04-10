@@ -1,0 +1,8 @@
+{
+  "package_id": "libecpg-compat3@15.15-0+deb12u1",
+  "homepage": "http://www.postgresql.org/",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cbe97f1cb7a2163245d5113ab3b15299d57508e596016dc9e00df88705e1264a",
+  "raw_entry": "Package: libecpg-compat3\nSource: postgresql-15\nVersion: 15.15-0+deb12u1\nInstalled-Size: 58\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libecpg6 (>= 9.0~), libpgtypes3\nDescription: older version of run-time library for ECPG programs\nMulti-Arch: same\nHomepage: http://www.postgresql.org/\nDescription-md5: 66ce228306ea5636e1cb757bd540255b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/postgresql-15/libecpg-compat3_15.15-0+deb12u1_amd64.deb\nSize: 20276\nMD5sum: 9248ea1a997cede65d138cf4334beb9c\nSHA256: cbe97f1cb7a2163245d5113ab3b15299d57508e596016dc9e00df88705e1264a"
+}

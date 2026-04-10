@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-lldb-19@1:19.1.7-3~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "466f509d83cb790eb88afeabfda4e9f122fc5944e536720c0dd195b0f2611a19",
+  "raw_entry": "Package: python3-lldb-19\nSource: llvm-toolchain-19\nVersion: 1:19.1.7-3~deb12u1\nInstalled-Size: 930\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: python3-lldb-x.y\nProvides: python3-lldb-x.y\nDepends: liblldb-19 (= 1:19.1.7-3~deb12u1)\nConflicts: python3-lldb-x.y\nDescription: Next generation, high-performance debugger, python3 lib\nHomepage: https://www.llvm.org/\nDescription-md5: 0185ffb3cdaadce7edcc313c1e68ae92\nSection: python\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-19/python3-lldb-19_19.1.7-3~deb12u1_amd64.deb\nSize: 159240\nMD5sum: c8e4c38bf34e33dfe5a3e67a0bd48b6b\nSHA256: 466f509d83cb790eb88afeabfda4e9f122fc5944e536720c0dd195b0f2611a19"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "geotiff-bin@1.7.1-2+b1",
+  "homepage": "https://geotiff.osgeo.org/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1c3ba2977df514a8c088cfed9c39cf1072389be5c7c703456509fdbecb6a576b",
+  "raw_entry": "Package: geotiff-bin\nSource: libgeotiff (1.7.1-2)\nVersion: 1.7.1-2+b1\nInstalled-Size: 125\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libgeotiff-dev (<< 1.4.0-4)\nDepends: libc6 (>= 2.34), libgeotiff5 (>= 1.6.0), libtiff6 (>= 4.0.3)\nSuggests: gdal-bin, libgeotiff-epsg\nBreaks: libgeotiff-dev (<< 1.4.0-4)\nDescription: GeoTIFF (geografic enabled TIFF) library -- tools\nMulti-Arch: foreign\nHomepage: https://geotiff.osgeo.org/\nDescription-md5: 577ca1f78223e22cbb23753bfc95d8fd\nTag: implemented-in::c, role::program\nSection: science\nPriority: optional\nFilename: pool/main/libg/libgeotiff/geotiff-bin_1.7.1-2+b1_amd64.deb\nSize: 46016\nMD5sum: 294be4765dd0f605236ca3890a06e5f8\nSHA256: 1c3ba2977df514a8c088cfed9c39cf1072389be5c7c703456509fdbecb6a576b"
+}

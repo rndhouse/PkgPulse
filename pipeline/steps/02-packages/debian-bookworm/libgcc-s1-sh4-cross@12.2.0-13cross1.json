@@ -1,0 +1,8 @@
+{
+  "package_id": "libgcc-s1-sh4-cross@12.2.0-13cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "901a39ebacdfe15cbbf74f1af2a0bfa23e6bd2a990601d0a367573512e80d0bc",
+  "raw_entry": "Package: libgcc-s1-sh4-cross\nSource: gcc-12-cross-ports (12)\nVersion: 12.2.0-13cross1\nInstalled-Size: 146\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nReplaces: libgcc1-sh4-cross (<< 1:10)\nProvides: libgcc-s1-sh4-dcv1, libgcc1-sh4-cross (= 1:12.2.0-13)\nDepends: gcc-12-cross-base-ports (= 12.2.0-13cross1), libc6-sh4-cross (>= 2.36)\nBreaks: libgcc1-sh4-cross (<< 1:10)\nDescription: GCC support library (sh4)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-13)\nDescription-md5: dca961cb406b7f3ffec5ae5354f5e0ce\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-ports/libgcc-s1-sh4-cross_12.2.0-13cross1_all.deb\nSize: 31804\nMD5sum: 6458b7440b54679354729879fa735318\nSHA256: 901a39ebacdfe15cbbf74f1af2a0bfa23e6bd2a990601d0a367573512e80d0bc"
+}

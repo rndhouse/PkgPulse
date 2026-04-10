@@ -1,0 +1,8 @@
+{
+  "package_id": "lib32ncurses-dev@6.4-4",
+  "homepage": "https://invisible-island.net/ncurses/",
+  "maintainer": "Craig Small <csmall@debian.org>",
+  "original_maintainer": null,
+  "sha256": "6cd9bec4ee481f73527a6624a2b0aafda2990e67a1d234c8cc5ac76563dbed16",
+  "raw_entry": "Package: lib32ncurses-dev\nSource: ncurses\nVersion: 6.4-4\nInstalled-Size: 1733\nMaintainer: Craig Small <csmall@debian.org>\nArchitecture: amd64\nReplaces: lib32ncurses5-dev, lib32ncursesw5-dev, lib32tinfo-dev\nProvides: lib32ncurses5-dev, lib32ncursesw5-dev, lib32tinfo-dev\nDepends: lib32ncurses6 (= 6.4-4), lib32ncursesw6 (= 6.4-4), lib32tinfo6 (= 6.4-4), libncurses-dev (= 6.4-4), lib32c-dev\nSuggests: ncurses-doc\nConflicts: lib32ncurses5-dev, lib32ncursesw5-dev, lib32tinfo-dev\nDescription: developer's libraries for ncurses (32-bit)\nHomepage: https://invisible-island.net/ncurses/\nDescription-md5: bac3e7f3ca63651fa01fb109ba48a2bd\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/n/ncurses/lib32ncurses-dev_6.4-4_amd64.deb\nSize: 317560\nMD5sum: 94bd50e65f923797b43f060371e83e35\nSHA256: 6cd9bec4ee481f73527a6624a2b0aafda2990e67a1d234c8cc5ac76563dbed16"
+}

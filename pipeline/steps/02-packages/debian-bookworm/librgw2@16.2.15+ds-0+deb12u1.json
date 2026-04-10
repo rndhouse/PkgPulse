@@ -1,0 +1,8 @@
+{
+  "package_id": "librgw2@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cd2e40e69d469131e97838d7bef153e0ed7d7ac411bb9c52a88e30ae54d7d94b",
+  "raw_entry": "Package: librgw2\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 13005\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: librados2 (= 16.2.15+ds-0+deb12u1), libboost-context1.74.0 (>= 1.74.0+ds1), libboost-filesystem1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libcurl3-gnutls (>= 7.28.0), libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.0), libicu72 (>= 72.1~rc-1~), libldap-2.5-0 (>= 2.5.4), liblua5.3-0, librabbitmq4 (>= 0.10.0), libssl3 (>= 3.0.0), libstdc++6 (>= 12)\nDescription: RADOS Gateway client library\nHomepage: http://ceph.com/\nDescription-md5: f22d09b57c5aae1c633c01f1f6921964\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/ceph/librgw2_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 3590204\nMD5sum: de5d73657fbac80e0d3aa88d0000ae74\nSHA256: cd2e40e69d469131e97838d7bef153e0ed7d7ac411bb9c52a88e30ae54d7d94b"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "sendfile@2.1b.20080616-10",
+  "homepage": "https://fex.belwue.de/saft/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cb36f7db42edd8495a13f5961cea5119f6972c6edb2366642945fdd80bb3191b",
+  "raw_entry": "Package: sendfile\nVersion: 2.1b.20080616-10\nInstalled-Size: 573\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libreadline8 (>= 6.0), openbsd-inetd | inet-superserver, perl | perl5, update-inetd, libdpkg-perl\nSuggests: pgp-i\nDescription: Simple Asynchronous File Transfer\nHomepage: https://fex.belwue.de/saft/\nDescription-md5: 544c219ea9ea2e5464e79b350c4ef1a4\nTag: interface::commandline, network::client, role::program,\n uitoolkit::ncurses, use::transmission, works-with::file\nSection: net\nPriority: optional\nFilename: pool/main/s/sendfile/sendfile_2.1b.20080616-10_amd64.deb\nSize: 189976\nMD5sum: bb43a3d03af787a39a3903d756702f2d\nSHA256: cb36f7db42edd8495a13f5961cea5119f6972c6edb2366642945fdd80bb3191b"
+}

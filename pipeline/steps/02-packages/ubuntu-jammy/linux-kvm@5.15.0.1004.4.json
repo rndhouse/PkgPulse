@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-kvm@5.15.0.1004.4",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "405e5d97997029dbd4b31de10b887992f13d926028f662cc7846042c497bebfd",
+  "raw_entry": "Package: linux-kvm\nArchitecture: amd64\nVersion: 5.15.0.1004.4\nPriority: optional\nSection: metapackages\nSource: linux-meta-kvm\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 12\nProvides: kernel-testing--linux-kvm--full--kvm, kernel-testing--linux-kvm--full--preferred\nDepends: linux-image-kvm (= 5.15.0.1004.4), linux-headers-kvm (= 5.15.0.1004.4)\nFilename: pool/main/l/linux-meta-kvm/linux-kvm_5.15.0.1004.4_amd64.deb\nSize: 1704\nMD5sum: f02f0945af78e72303f1ecccd61be699\nSHA1: a034e85b9c813979fd9fe15fe97bda26ded893c5\nSHA256: 405e5d97997029dbd4b31de10b887992f13d926028f662cc7846042c497bebfd\nSHA512: 066b41de0b95cd1706e00b02ace11b3702561f8b95146d6a12e5739f56e4cf8237caf4cba0ea5d07c29cdffce0526b701d1cea465966f11e461dd8a3b5152df4\nDescription: Complete Linux kernel for virtual systems.\nDescription-md5: 253e7b91934acfd4384c636877e8fca1"
+}

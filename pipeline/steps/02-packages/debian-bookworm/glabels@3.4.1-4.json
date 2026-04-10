@@ -1,0 +1,8 @@
+{
+  "package_id": "glabels@3.4.1-4",
+  "homepage": "http://glabels.org/",
+  "maintainer": "Jakob Haufe <sur5r@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f832e11cf114a8eea42a783ae59e7daec94c1efe3e718ef5d5ed2da2d1eab7b3",
+  "raw_entry": "Package: glabels\nVersion: 3.4.1-4\nInstalled-Size: 1338\nMaintainer: Jakob Haufe <sur5r@debian.org>\nArchitecture: amd64\nProvides: libglabels5\nDepends: glabels-data (= 3.4.1-4), barcode (>= 0.99), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libebook-1.2-21 (>= 3.17), libebook-contacts-1.2-4 (>= 3.16.2), libedataserver-1.2-27 (>= 3.17), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.37.3), libgtk-3-0 (>= 3.0.0), libiec16022-0 (>= 0.2.4), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libqrencode4 (>= 3.2.0), librsvg2-2 (>= 2.14.4), libxml2 (>= 2.7.4)\nRecommends: evince | atril\nSuggests: evolution-data-server\nDescription: label, business card and media cover creation program for GNOME\nHomepage: http://glabels.org/\nDescription-md5: 5a7fafb9272f7f4431c32b89e80ec465\nTag: implemented-in::c, interface::graphical, interface::x11, role::program,\n scope::application, suite::gnome, uitoolkit::gtk, use::printing,\n x11::application\nSection: gnome\nPriority: optional\nFilename: pool/main/g/glabels/glabels_3.4.1-4_amd64.deb\nSize: 461040\nMD5sum: 35bcf5555e03b19585c5e83d07fd6b10\nSHA256: f832e11cf114a8eea42a783ae59e7daec94c1efe3e718ef5d5ed2da2d1eab7b3"
+}

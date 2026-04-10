@@ -1,0 +1,8 @@
+{
+  "package_id": "network-manager-openvpn-gnome@1.8.18-1",
+  "homepage": "https://www.gnome.org/projects/NetworkManager/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "sha256": "7e615e243e9df013b57581411a0cf05097336ec01e168d69f3c72a805957bf81",
+  "raw_entry": "Package: network-manager-openvpn-gnome\nArchitecture: amd64\nVersion: 1.8.18-1\nPriority: optional\nSection: net\nSource: network-manager-openvpn\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 287\nDepends: libc6 (>= 2.34), libglib2.0-0 (>= 2.34), libgtk-3-0 (>= 3.4), libnm0 (>= 1.7.0), libnma0 (>= 1.8.0), libsecret-1-0 (>= 0.18), network-manager-openvpn (= 1.8.18-1)\nFilename: pool/main/n/network-manager-openvpn/network-manager-openvpn-gnome_1.8.18-1_amd64.deb\nSize: 48798\nMD5sum: a8fdadd6165c90239347f941b2a65555\nSHA1: 548f28f909e665145b91abd4cc18533774aec59e\nSHA256: 7e615e243e9df013b57581411a0cf05097336ec01e168d69f3c72a805957bf81\nSHA512: e09bfc8f1cc261ed1e7e4940195f2962154d47ee96ecd718a885903cff82df9122fe52995a5a4c5967b5149d828e52e7c2136162b5e7a250917a0633a25a99d2\nHomepage: https://www.gnome.org/projects/NetworkManager/\nDescription: network management framework (OpenVPN plugin GNOME GUI)\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 811f2c881f50e2e963e4b1b3e32014a3"
+}

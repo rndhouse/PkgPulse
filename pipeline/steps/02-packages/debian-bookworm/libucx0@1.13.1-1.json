@@ -1,0 +1,8 @@
+{
+  "package_id": "libucx0@1.13.1-1",
+  "homepage": "https://www.openucx.org",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f636d9893abece6a62ff943102b0caebeea8ba05c110550f5c8e6f01b015d3b5",
+  "raw_entry": "Package: libucx0\nSource: ucx\nVersion: 1.13.1-1\nInstalled-Size: 2600\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: ibverbs-providers (>= 25), libc6 (>= 2.34), libibverbs1 (>= 28), libnuma1 (>= 2.0.11), librdmacm1 (>= 23)\nBreaks: libopenmpi3 (<< 4.1.0-3)\nDescription: Unified Communication X libraries\nMulti-Arch: same\nHomepage: https://www.openucx.org\nDescription-md5: 83e9e3f7c1645625f6431aab28b6c3d7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/u/ucx/libucx0_1.13.1-1_amd64.deb\nSize: 860060\nMD5sum: a16631e1bc69029206f56638cd54dcfe\nSHA256: f636d9893abece6a62ff943102b0caebeea8ba05c110550f5c8e6f01b015d3b5"
+}

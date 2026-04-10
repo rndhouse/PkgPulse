@@ -1,0 +1,8 @@
+{
+  "package_id": "prime-phylo@1.0.11-10",
+  "homepage": "http://prime.sbc.su.se",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "56c5381ed9d39790f33bda843361d3beff7f23bfaea8bf08260263fd7836945d",
+  "raw_entry": "Package: prime-phylo\nVersion: 1.0.11-10\nInstalled-Size: 3148\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: perl:any, libblas3 | libblas.so.3, libboost-mpi1.74.0 (>= 1.74.0), libboost-serialization1.74.0 (>= 1.74.0), libc6 (>= 2.29), libgcc-s1 (>= 3.0), liblapack3 | liblapack.so.3, libopenmpi3 (>= 4.1.0), libstdc++6 (>= 9), libxml2 (>= 2.7.4)\nSuggests: njplot, treeviewx, muscle, probalign, mafft, python3-biopython, mrbayes, phyml, raxml\nDescription: bayesian estimation of gene trees taking the species tree into account\nHomepage: http://prime.sbc.su.se\nDescription-md5: d1248884237c1baa3cb1e6264fb39885\nSection: science\nPriority: optional\nFilename: pool/main/p/prime-phylo/prime-phylo_1.0.11-10_amd64.deb\nSize: 825864\nMD5sum: e2adb6028ab9ca2cf9998fa7d0855423\nSHA256: 56c5381ed9d39790f33bda843361d3beff7f23bfaea8bf08260263fd7836945d"
+}

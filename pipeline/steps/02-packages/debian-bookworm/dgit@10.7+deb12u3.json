@@ -1,0 +1,8 @@
+{
+  "package_id": "dgit@10.7+deb12u3",
+  "homepage": null,
+  "maintainer": "Ian Jackson <ijackson@chiark.greenend.org.uk>",
+  "original_maintainer": null,
+  "sha256": "b74ba2107c3b1b16427facdf657f2a58f23b2635d3a101e1c6795e7664d18d27",
+  "raw_entry": "Package: dgit\nVersion: 10.7+deb12u3\nInstalled-Size: 490\nMaintainer: Ian Jackson <ijackson@chiark.greenend.org.uk>\nArchitecture: all\nDepends: perl, libdpkg-perl, git-core, devscripts, dpkg-dev, git-buildpackage, liblist-moreutils-perl, liblocale-gettext-perl, coreutils (>= 8.23-1~), libdigest-sha-perl, dput, curl, apt, libjson-perl, ca-certificates, libtext-iconv-perl, libtext-glob-perl, libwww-curl-perl, libtext-csv-perl\nRecommends: ssh-client, distro-info-data, liburi-perl\nSuggests: sbuild | pbuilder | cowbuilder\nDescription: git interoperability with the Debian archive\nDescription-md5: 559081434127c75cd5fadde790e2eb02\nSection: devel\nPriority: optional\nFilename: pool/main/d/dgit/dgit_10.7+deb12u3_all.deb\nSize: 201804\nMD5sum: fb0253939c824407192d50c9cb34dbdb\nSHA256: b74ba2107c3b1b16427facdf657f2a58f23b2635d3a101e1c6795e7664d18d27"
+}

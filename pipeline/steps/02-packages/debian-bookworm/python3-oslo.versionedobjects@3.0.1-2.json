@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-oslo.versionedobjects@3.0.1-2",
+  "homepage": "https://github.com/openstack/oslo.versionedobjects",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a8b052b2b5f1af6912ddc5fcb8c407349a3f40673f888e3b154b45a483c3e51c",
+  "raw_entry": "Package: python3-oslo.versionedobjects\nSource: python-oslo.versionedobjects\nVersion: 3.0.1-2\nInstalled-Size: 354\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: python3-fixtures, python3-iso8601, python3-netaddr, python3-oslo.concurrency, python3-oslo.config, python3-oslo.context, python3-oslo.i18n, python3-oslo.log, python3-oslo.messaging, python3-oslo.serialization, python3-oslo.utils (>= 4.7.0), python3-webob, python3:any\nSuggests: python-oslo.versionedobjects-doc\nDescription: deals with DB schema versions and code expectations - Python 3.x\nHomepage: https://github.com/openstack/oslo.versionedobjects\nDescription-md5: c6b2b95b462e5eee58f88a171cd7f19e\nTag: admin::virtualization, implemented-in::python, role::shared-lib,\n suite::openstack, system::cloud, system::virtual\nSection: python\nPriority: optional\nFilename: pool/main/p/python-oslo.versionedobjects/python3-oslo.versionedobjects_3.0.1-2_all.deb\nSize: 57204\nMD5sum: 3eee09a24d3390ee86aa5eee15a2fde5\nSHA256: a8b052b2b5f1af6912ddc5fcb8c407349a3f40673f888e3b154b45a483c3e51c"
+}

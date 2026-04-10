@@ -1,0 +1,8 @@
+{
+  "package_id": "libmodsecurity3@3.0.9-1+deb12u1",
+  "homepage": "https://www.modsecurity.org/",
+  "maintainer": "Alberto Gonzalez Iniesta <agi@inittab.org>",
+  "original_maintainer": null,
+  "sha256": "6d003d7a8439242c4301bd6a2d7cd2c7dc5c818e5b9dec9dc11830529264b966",
+  "raw_entry": "Package: libmodsecurity3\nSource: modsecurity\nVersion: 3.0.9-1+deb12u1\nInstalled-Size: 2537\nMaintainer: Alberto Gonzalez Iniesta <agi@inittab.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcurl3-gnutls (>= 7.16.2), libfuzzy2 (>= 2.13), libgcc-s1 (>= 3.0), libgeoip1 (>= 1.6.12), liblua5.3-0, libmaxminddb0 (>= 1.0.2), libpcre2-8-0 (>= 10.22), libstdc++6 (>= 11), libxml2 (>= 2.8.0), libyajl2 (>= 2.0.4)\nDescription: ModSecurity v3 library component\nMulti-Arch: same\nHomepage: https://www.modsecurity.org/\nDescription-md5: e02d4affae1707ad1d4512b9e8eb7108\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/modsecurity/libmodsecurity3_3.0.9-1+deb12u1_amd64.deb\nSize: 564216\nMD5sum: 96b5ad5cf224a709f75760449c4098ed\nSHA256: 6d003d7a8439242c4301bd6a2d7cd2c7dc5c818e5b9dec9dc11830529264b966"
+}

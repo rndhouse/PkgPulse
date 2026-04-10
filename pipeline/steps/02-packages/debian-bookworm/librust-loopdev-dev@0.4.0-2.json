@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-loopdev-dev@0.4.0-2",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "98144c07e75a5e5178f3db2c758a31646d600bb9476d8c905e90a700ebd71768",
+  "raw_entry": "Package: librust-loopdev-dev\nSource: rust-loopdev\nVersion: 0.4.0-2\nInstalled-Size: 59\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-loopdev+default-dev (= 0.4.0-2), librust-loopdev+direct-io-dev (= 0.4.0-2), librust-loopdev-0+default-dev (= 0.4.0-2), librust-loopdev-0+direct-io-dev (= 0.4.0-2), librust-loopdev-0-dev (= 0.4.0-2), librust-loopdev-0.4+default-dev (= 0.4.0-2), librust-loopdev-0.4+direct-io-dev (= 0.4.0-2), librust-loopdev-0.4-dev (= 0.4.0-2), librust-loopdev-0.4.0+default-dev (= 0.4.0-2), librust-loopdev-0.4.0+direct-io-dev (= 0.4.0-2), librust-loopdev-0.4.0-dev (= 0.4.0-2)\nDepends: librust-bindgen-0.60+runtime-dev, librust-errno-0.2+default-dev, librust-libc-0.2+default-dev (>= 0.2.105-~~)\nDescription: Setup and control loop devices - Rust source code\nMulti-Arch: same\nDescription-md5: ef301da710b00f96747780724976dd02\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-loopdev/librust-loopdev-dev_0.4.0-2_amd64.deb\nSize: 11764\nMD5sum: 622a8493d8c5da5c8ded615469264859\nSHA256: 98144c07e75a5e5178f3db2c758a31646d600bb9476d8c905e90a700ebd71768"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "obexfs@0.11-2+b1",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "070a17f223facc192698012b544e7265cc50b746e172674c29ad06e71342dd1f",
+  "raw_entry": "Package: obexfs\nSource: obexfs (0.11-2)\nVersion: 0.11-2+b1\nInstalled-Size: 59\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: fuse, libbfb0, libbluetooth3 (>= 4.91), libc6 (>= 2.14), libfuse2 (>= 2.5), libmulticobex1, libobexftp0, libopenobex2\nDescription: mount filesystem of ObexFTP capable devices\nDescription-md5: d42207e7ce337f0fe5ddbe6e616bdd8a\nTag: admin::file-distribution, admin::filesystem, hardware::TODO,\n implemented-in::c, interface::commandline, protocol::TODO,\n role::program, scope::utility, use::downloading, use::synchronizing,\n use::transmission, works-with::file\nSection: comm\nPriority: optional\nFilename: pool/main/o/obexfs/obexfs_0.11-2+b1_amd64.deb\nSize: 16246\nMD5sum: e38a3687acb713ee9be242e1dc9e1118\nSHA256: 070a17f223facc192698012b544e7265cc50b746e172674c29ad06e71342dd1f"
+}

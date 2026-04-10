@@ -1,0 +1,8 @@
+{
+  "package_id": "libtbbmalloc2@2021.8.0-2+deb12u1",
+  "homepage": "https://www.threadingbuildingblocks.org/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c1ae1a60490c415cc1bf8b3485a42f77c331b49e48f083f9ae05df6734d7c4de",
+  "raw_entry": "Package: libtbbmalloc2\nSource: onetbb\nVersion: 2021.8.0-2+deb12u1\nInstalled-Size: 167\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libtbb12 (<< 2021.5-7ubuntu2), libtbb2 (<< 2020.3-1ubuntu2)\nDepends: libc6 (>= 2.34), libstdc++6 (>= 4.9)\nBreaks: libtbb12 (<< 2021.5-7ubuntu2), libtbb2 (<< 2020.3-1ubuntu2)\nDescription: parallelism helper library for C++ - runtime files\nMulti-Arch: same\nHomepage: https://www.threadingbuildingblocks.org/\nDescription-md5: b15724b4750838f2c22552972f27d07f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/onetbb/libtbbmalloc2_2021.8.0-2+deb12u1_amd64.deb\nSize: 46376\nMD5sum: 805f1ea1cdfa27bb6ae6fbf068d6196f\nSHA256: c1ae1a60490c415cc1bf8b3485a42f77c331b49e48f083f9ae05df6734d7c4de"
+}

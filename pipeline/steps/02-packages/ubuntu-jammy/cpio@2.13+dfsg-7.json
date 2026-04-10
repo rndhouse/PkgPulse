@@ -1,0 +1,8 @@
+{
+  "package_id": "cpio@2.13+dfsg-7",
+  "homepage": "https://www.gnu.org/software/cpio/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Anibal Monsalve Salazar <anibal@debian.org>",
+  "sha256": "01f9b856ccb74fb1c4230110e9fcea221eab9cd74dd1c2fd5470bb16f1528473",
+  "raw_entry": "Package: cpio\nArchitecture: amd64\nVersion: 2.13+dfsg-7\nMulti-Arch: foreign\nPriority: standard\nSection: utils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Anibal Monsalve Salazar <anibal@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 324\nDepends: libc6 (>= 2.34)\nSuggests: libarchive1\nConflicts: cpio-mt, mt-st (<< 0.6)\nReplaces: cpio-mt\nFilename: pool/main/c/cpio/cpio_2.13+dfsg-7_amd64.deb\nSize: 83236\nMD5sum: 3da5a3b08a83d205263a3fb0e6b814a0\nSHA1: 580f8b36ba71aca26512378f7133f16f7df48452\nSHA256: 01f9b856ccb74fb1c4230110e9fcea221eab9cd74dd1c2fd5470bb16f1528473\nSHA512: b08cfa9d0dd295b421ffa7644f145bde99414b8e69a7e178425556ed37111fa0addd1f20326323f9f6cacc0c65d10a36899df832f9a488dfd092be40fd198429\nHomepage: https://www.gnu.org/software/cpio/\nDescription: GNU cpio -- a program to manage archives of files\nTask: standard, server-minimal\nDescription-md5: 5f492bf139a41f29fd2d6fcadf43606e"
+}

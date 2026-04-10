@@ -1,0 +1,8 @@
+{
+  "package_id": "libmetkit0d@1.9.2-1",
+  "homepage": "https://github.com/ecmwf/metkit",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a8ea8a30c57c179310fd213dddbccd70e4fc55ffed471f0c69808024635d5de8",
+  "raw_entry": "Package: libmetkit0d\nSource: metkit\nVersion: 1.9.2-1\nInstalled-Size: 985\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nReplaces: libodb-api-0d\nDepends: libc6 (>= 2.34), libeccodes0 (>= 2.26.2), libeckit0d (>= 1.20.0), libgcc-s1 (>= 3.0), libodc-0d (>= 1.4.6), libstdc++6 (>= 11), libmetkit-data\nBreaks: libodb-api-0d\nDescription: Library for Meteorology tookit, implementing MARS language\nMulti-Arch: same\nHomepage: https://github.com/ecmwf/metkit\nDescription-md5: ffd1c836e3d87e69b2df136b1d6bd4dc\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/metkit/libmetkit0d_1.9.2-1_amd64.deb\nSize: 210268\nMD5sum: e5b018003a6f8fad589a4c4dcb633de6\nSHA256: a8ea8a30c57c179310fd213dddbccd70e4fc55ffed471f0c69808024635d5de8"
+}

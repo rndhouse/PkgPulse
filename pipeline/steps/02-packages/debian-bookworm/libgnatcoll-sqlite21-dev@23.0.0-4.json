@@ -1,0 +1,8 @@
+{
+  "package_id": "libgnatcoll-sqlite21-dev@23.0.0-4",
+  "homepage": "https://github.com/AdaCore/gnatcoll-db",
+  "maintainer": "Nicolas Boulenguez <nicolas@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1970f0b940a580c391b833f5fa93cc30fb3e11f212d565d50641804e3c1c5ba0",
+  "raw_entry": "Package: libgnatcoll-sqlite21-dev\nSource: libgnatcoll-db\nVersion: 23.0.0-4\nInstalled-Size: 367\nMaintainer: Nicolas Boulenguez <nicolas@debian.org>\nArchitecture: amd64\nReplaces: libgnatcoll-sqlite17-dev, libgnatcoll-sqlite18-dev, libgnatcoll-sqlite19-dev, libgnatcoll-sqlite20-dev\nDepends: libsqlite3-dev, gnat (<< 13), gnat (>= 12), libgnatcoll-sql5-dev (= 23.0.0-4), libgnatcoll-sqlite20 (= 23.0.0-4), libgnatcoll21-dev, libgnatprj10-dev, libxmlada-dom12-dev, libxmlada-input12-dev, libxmlada-sax12-dev, libxmlada-schema12-dev, libxmlada-unicode12-dev\nSuggests: libgnatcoll-db-bin, libgnatcoll-db-doc\nBreaks: libgnatcoll-sqlite17-dev, libgnatcoll-sqlite18-dev, libgnatcoll-sqlite19-dev, libgnatcoll-sqlite20-dev\nDescription: Ada library accessing SQLite databases\nHomepage: https://github.com/AdaCore/gnatcoll-db\nDescription-md5: 6ace095e1ca2fddd1a31ed1be038acf7\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libg/libgnatcoll-db/libgnatcoll-sqlite21-dev_23.0.0-4_amd64.deb\nSize: 73080\nMD5sum: ab6be71671deecc6d571f0c765bc2daa\nSHA256: 1970f0b940a580c391b833f5fa93cc30fb3e11f212d565d50641804e3c1c5ba0"
+}

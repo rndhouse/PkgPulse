@@ -1,0 +1,8 @@
+{
+  "package_id": "cryptmount@6.2.0-1+deb12u1",
+  "homepage": "https://github.com/rwpenney/cryptmount",
+  "maintainer": "RW Penney <rwpenney@users.sourceforge.net>",
+  "original_maintainer": null,
+  "sha256": "dee093a253bd44a5a07b7dd52865e0bf270cd3f7106d62e87ed095b325d7de03",
+  "raw_entry": "Package: cryptmount\nVersion: 6.2.0-1+deb12u1\nInstalled-Size: 231\nMaintainer: RW Penney <rwpenney@users.sourceforge.net>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcryptsetup12 (>= 2:2.4), libdevmapper1.02.1 (>= 2:1.02.97), libgcrypt20 (>= 1.10.0), libudev1 (>= 183)\nRecommends: e2fsprogs (>= 1.42.12), udev\nSuggests: dmsetup\nDescription: Management of encrypted file systems\nHomepage: https://github.com/rwpenney/cryptmount\nDescription-md5: f076a65f76ba1f6d4561f45655783505\nTag: admin::filesystem, role::program, scope::application,\n security::cryptography, security::privacy, works-with::file\nSection: admin\nPriority: optional\nFilename: pool/main/c/cryptmount/cryptmount_6.2.0-1+deb12u1_amd64.deb\nSize: 91984\nMD5sum: ff3254f9adc7426149dc49d22dc56805\nSHA256: dee093a253bd44a5a07b7dd52865e0bf270cd3f7106d62e87ed095b325d7de03"
+}

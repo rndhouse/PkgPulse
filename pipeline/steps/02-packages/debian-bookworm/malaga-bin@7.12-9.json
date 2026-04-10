@@ -1,0 +1,8 @@
+{
+  "package_id": "malaga-bin@7.12-9",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e70b4aeb747c103d37bfeb5fcfcee21fca904dde0023434149080f626615c8c8",
+  "raw_entry": "Package: malaga-bin\nSource: malaga\nVersion: 7.12-9\nInstalled-Size: 479\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libcairo2 (>= 1.2.4), libglib2.0-0 (>= 2.12.0), libgtk2.0-0 (>= 2.8.0), libmalaga7 (>= 7.12), libpango-1.0-0 (>= 1.14.0), libreadline8 (>= 6.0)\nRecommends: malaga-doc, info | info-browser\nSuggests: malaga-mode\nDescription: System for automatic language analysis\nDescription-md5: bb7e4b48fb06c00b7e3e3eee66d269fd\nTag: devel::lang:c, devel::library, field::linguistics, implemented-in::c,\n interface::commandline, interface::graphical, interface::x11,\n role::devel-lib, role::documentation, role::program, scope::utility,\n suite::emacs, uitoolkit::gtk, x11::application\nSection: misc\nPriority: optional\nFilename: pool/main/m/malaga/malaga-bin_7.12-9_amd64.deb\nSize: 175552\nMD5sum: 474fb439b2861c8d782c9fa82a4637f2\nSHA256: e70b4aeb747c103d37bfeb5fcfcee21fca904dde0023434149080f626615c8c8"
+}

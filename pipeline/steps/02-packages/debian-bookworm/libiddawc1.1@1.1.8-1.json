@@ -1,0 +1,8 @@
+{
+  "package_id": "libiddawc1.1@1.1.8-1",
+  "homepage": "https://github.com/babelouest/iddawc",
+  "maintainer": "Debian IoT Maintainers <debian-iot-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7586ed1d645f89015dc27fb074959916d38a21ca5a7b8d7d5e247e3d97e21278",
+  "raw_entry": "Package: libiddawc1.1\nSource: iddawc\nVersion: 1.1.8-1\nInstalled-Size: 176\nMaintainer: Debian IoT Maintainers <debian-iot-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libiddawc0.9 (<< 0.9.8-2)\nDepends: libc6 (>= 2.4), libgnutls30 (>= 3.7.0), libjansson4 (>= 2.14), liborcania2.3 (>= 2.2.2), librhonabwy1.1 (>= 1.1), libulfius2.7 (>= 2.7.0), libyder2.0 (>= 1.4.10)\nBreaks: libiddawc0.9 (<< 0.9.8-2)\nDescription: OAuth2 and OIDC client library\nMulti-Arch: same\nHomepage: https://github.com/babelouest/iddawc\nDescription-md5: 8746a8e0f0d088dfe3618b52a0920355\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/i/iddawc/libiddawc1.1_1.1.8-1_amd64.deb\nSize: 53036\nMD5sum: 208df82f60b57a657cf123497684784e\nSHA256: 7586ed1d645f89015dc27fb074959916d38a21ca5a7b8d7d5e247e3d97e21278"
+}

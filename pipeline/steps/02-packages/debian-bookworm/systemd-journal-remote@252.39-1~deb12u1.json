@@ -1,0 +1,8 @@
+{
+  "package_id": "systemd-journal-remote@252.39-1~deb12u1",
+  "homepage": "https://www.freedesktop.org/wiki/Software/systemd",
+  "maintainer": "Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "51be5b338f27cd1f8c6176a261792b7c2f8ae40603a2a6dfdfe052e3259c68af",
+  "raw_entry": "Package: systemd-journal-remote\nSource: systemd\nVersion: 252.39-1~deb12u1\nInstalled-Size: 271\nMaintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcurl4 (>= 7.16.2), libmicrohttpd12 (>= 0.9.50), libsystemd-shared (= 252.39-1~deb12u1), systemd\nDescription: tools for sending and receiving remote journal logs\nMulti-Arch: foreign\nHomepage: https://www.freedesktop.org/wiki/Software/systemd\nDescription-md5: 6bd80842a0c96acb169877c7a6a25ff6\nTag: admin::logging, implemented-in::c, network::service, role::program\nSection: admin\nPriority: optional\nFilename: pool/main/s/systemd/systemd-journal-remote_252.39-1~deb12u1_amd64.deb\nSize: 96476\nMD5sum: 90b4ce26e0656d36bfcf7a97a59ce394\nSHA256: 51be5b338f27cd1f8c6176a261792b7c2f8ae40603a2a6dfdfe052e3259c68af"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "mgetty@1.2.1-1.2",
+  "homepage": "http://mgetty.greenie.net/",
+  "maintainer": "Andreas Barth <aba@ayous.org>",
+  "original_maintainer": null,
+  "sha256": "3bbee42214f83a965dae0db0b46a7c66e5bcd20cd7bc34b7a49b15f1a2a1b092",
+  "raw_entry": "Package: mgetty\nVersion: 1.2.1-1.2\nInstalled-Size: 315\nMaintainer: Andreas Barth <aba@ayous.org>\nArchitecture: amd64\nReplaces: mgetty-docs\nDepends: libc6 (>= 2.33), logrotate (>= 3.5.4-1), dpkg (>= 1.15.4) | install-info\nSuggests: mgetty-fax\nConflicts: mgetty-docs (<= 1.1.30-6)\nDescription: Smart Modem getty replacement\nHomepage: http://mgetty.greenie.net/\nDescription-md5: c471e309a8d6f0abb1365c20109ee425\nTag: admin::login, hardware::modem, interface::commandline, role::program,\n use::login\nSection: comm\nPriority: optional\nFilename: pool/main/m/mgetty/mgetty_1.2.1-1.2_amd64.deb\nSize: 175964\nMD5sum: 9f3dbf1fd00a52d003178e34f27c20eb\nSHA256: 3bbee42214f83a965dae0db0b46a7c66e5bcd20cd7bc34b7a49b15f1a2a1b092"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "arp-scan@1.10.0-2",
+  "homepage": "https://github.com/royhills/arp-scan",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f0252f8138525cf4ec28516b607bbf6b5a46ffdfa69384107c7758d67952d120",
+  "raw_entry": "Package: arp-scan\nVersion: 1.10.0-2\nInstalled-Size: 1567\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcap2 (>= 1:2.10), libpcap0.8 (>= 1.5.1)\nRecommends: libwww-perl, libtext-csv-perl, ieee-data\nDescription: arp scanning and fingerprinting tool\nHomepage: https://github.com/royhills/arp-scan\nDescription-md5: 41fece0fe3a96af889ef6efbd16d29d1\nTag: admin::monitoring, implemented-in::c, interface::commandline,\n network::scanner, protocol::TODO, role::program, scope::utility\nSection: admin\nPriority: optional\nFilename: pool/main/a/arp-scan/arp-scan_1.10.0-2_amd64.deb\nSize: 487028\nMD5sum: af733e7a34945c318e5c3015dfbf5abf\nSHA256: f0252f8138525cf4ec28516b607bbf6b5a46ffdfa69384107c7758d67952d120"
+}

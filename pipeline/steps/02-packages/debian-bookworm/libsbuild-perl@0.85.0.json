@@ -1,0 +1,8 @@
+{
+  "package_id": "libsbuild-perl@0.85.0",
+  "homepage": null,
+  "maintainer": "sbuild maintainers <sbuild@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "56a4474c8e3dd798d6c4b38025adb28dc5b4ec63271d5432ffe47f408e69e37f",
+  "raw_entry": "Package: libsbuild-perl\nSource: sbuild\nVersion: 0.85.0\nInstalled-Size: 447\nMaintainer: sbuild maintainers <sbuild@packages.debian.org>\nArchitecture: all\nReplaces: sbuild (<= 0.58.4-1)\nDepends: apt, apt-utils, dpkg-dev, gnupg (>= 2.1), libdpkg-perl (>= 1.21.14), libexception-class-perl, libfilesys-df-perl, libmime-lite-perl, perl:any\nRecommends: autopkgtest (>= 4.0.4), schroot (>= 1.6.0)\nSuggests: default-mta | mail-transport-agent, libwww-perl\nDescription: Library for building Debian binary packages from Debian sources\nDescription-md5: d52c681207ccd9d9a8f4571221ebca1f\nTag: devel::debian, implemented-in::perl, role::program, suite::debian\nSection: perl\nPriority: optional\nFilename: pool/main/s/sbuild/libsbuild-perl_0.85.0_all.deb\nSize: 85668\nMD5sum: 2195ed2ecd7a2c7e6e54cc62b7e5594f\nSHA256: 56a4474c8e3dd798d6c4b38025adb28dc5b4ec63271d5432ffe47f408e69e37f"
+}

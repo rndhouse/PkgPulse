@@ -1,0 +1,8 @@
+{
+  "package_id": "libmumps-dev@5.5.1-1",
+  "homepage": "http://mumps-solver.org/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "56c32a1c702612e726b3d93c87ad7534946b7ed70ad708cd9eb6bb359453ec71",
+  "raw_entry": "Package: libmumps-dev\nSource: mumps\nVersion: 5.5.1-1\nInstalled-Size: 14530\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libmumps-headers-dev (= 5.5.1-1), libmumps-5.5 (= 5.5.1-1), libscalapack-mpi-dev, mpi-default-dev\nDescription: Direct linear systems solver - parallel development files\nMulti-Arch: same\nHomepage: http://mumps-solver.org/\nDescription-md5: df8d2f2904a9df44aec3849c3beec234\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/m/mumps/libmumps-dev_5.5.1-1_amd64.deb\nSize: 1688868\nMD5sum: 072d6a2431c2b2f4cc829cd8152067b8\nSHA256: 56c32a1c702612e726b3d93c87ad7534946b7ed70ad708cd9eb6bb359453ec71"
+}

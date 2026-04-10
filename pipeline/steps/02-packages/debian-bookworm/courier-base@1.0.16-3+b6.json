@@ -1,0 +1,8 @@
+{
+  "package_id": "courier-base@1.0.16-3+b6",
+  "homepage": "http://www.courier-mta.org/",
+  "maintainer": "Markus Wanner <markus@bluegap.ch>",
+  "original_maintainer": null,
+  "sha256": "68904d149163b8ff8f9590047de73c3d4d4d9cc09f750b55d778e2a094bd1024",
+  "raw_entry": "Package: courier-base\nSource: courier (1.0.16-3)\nVersion: 1.0.16-3+b6\nInstalled-Size: 696\nMaintainer: Markus Wanner <markus@bluegap.ch>\nArchitecture: amd64\nReplaces: courier-ssl (<< 0.75.0-1)\nDepends: adduser, courier-authdaemon, courier-authlib (>= 0.66.1), courier-authlib-userdb, debconf (>= 0.5) | debconf-2.0, gnutls-bin, lsb-base, sysvinit-utils (>= 2.88dsf-50), perl:any, libc6 (>= 2.34), libcourier-unicode4 (>= 2.1.2), libgamin0 | libfam0, libgdbm6 (>= 1.16), libgnutls30 (>= 3.7.5), libidn12 (>= 1.13), libpcre3\nBreaks: courier-authdaemon (<< 0.66.4-4~), courier-ssl (<< 0.75.0-1)\nDescription: Courier mail server - base system\nHomepage: http://www.courier-mta.org/\nDescription-md5: 555818a698d6dfec6122cd45f5263ef2\nTag: interface::daemon, mail::transport-agent, network::server,\n role::program, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/c/courier/courier-base_1.0.16-3+b6_amd64.deb\nSize: 279600\nMD5sum: f7a312a2a95f943844bb1c82bd92e094\nSHA256: 68904d149163b8ff8f9590047de73c3d4d4d9cc09f750b55d778e2a094bd1024"
+}

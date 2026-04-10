@@ -1,0 +1,8 @@
+{
+  "package_id": "plplot-driver-xwin@5.15.0+dfsg2-6",
+  "homepage": "http://www.plplot.org",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "56ce46d1b689778931b21562556b7ab37f5ba8418ffc94f73c63a9e22de5be90",
+  "raw_entry": "Package: plplot-driver-xwin\nSource: plplot\nVersion: 5.15.0+dfsg2-6\nInstalled-Size: 110\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: plplot12-driver-xwin\nDepends: libc6 (>= 2.34), libplplot17 (>= 5.15.0+dfsg), libx11-6\nConflicts: plplot12-driver-xwin\nDescription: Scientific plotting library (X11 driver)\nMulti-Arch: same\nHomepage: http://www.plplot.org\nDescription-md5: 9e16610ed4059fc60f1c2acf2c141f8d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/plplot/plplot-driver-xwin_5.15.0+dfsg2-6_amd64.deb\nSize: 60484\nMD5sum: 5b7462fd0b0de71933f652af50752aa5\nSHA256: 56ce46d1b689778931b21562556b7ab37f5ba8418ffc94f73c63a9e22de5be90"
+}

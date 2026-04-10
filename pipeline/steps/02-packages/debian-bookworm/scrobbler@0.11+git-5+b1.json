@@ -1,0 +1,8 @@
+{
+  "package_id": "scrobbler@0.11+git-5+b1",
+  "homepage": "http://qtscrob.sourceforge.net/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "28d1313ac21ad28cefb3c9aaac29c2f6dfad8062da7c969e69003f5caa4f48fd",
+  "raw_entry": "Package: scrobbler\nSource: qtscrob (0.11+git-5)\nVersion: 0.11+git-5+b1\nInstalled-Size: 265\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: scrobble-cli (<= 0.10-4)\nDepends: libc6 (>= 2.14), libgcc1 (>= 1:3.0), libmtp9 (>= 1.1.0), libqt5core5a (>= 5.12.2), libqt5network5 (>= 5.0.2), libqt5sql5 (>= 5.0.2), libstdc++6 (>= 5)\nBreaks: scrobble-cli (<= 0.10-4)\nDescription: audioscrobbler submitter for portable media players - console client\nHomepage: http://qtscrob.sourceforge.net/\nDescription-md5: b7098c5dc23b5e5955b5cf6894c33c8b\nTag: uitoolkit::qt\nSection: sound\nPriority: optional\nFilename: pool/main/q/qtscrob/scrobbler_0.11+git-5+b1_amd64.deb\nSize: 78024\nMD5sum: da62c1154fa005f70daf9def2eba89dc\nSHA256: 28d1313ac21ad28cefb3c9aaac29c2f6dfad8062da7c969e69003f5caa4f48fd"
+}

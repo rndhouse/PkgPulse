@@ -1,0 +1,8 @@
+{
+  "package_id": "libcoordgen3@3.0.1-1",
+  "homepage": "https://github.com/schrodinger/coordgenlibs",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "66f66e5c4b4083b75444fb5e929ab8595a96ff33c057d28dc2e4744697b6aefe",
+  "raw_entry": "Package: libcoordgen3\nSource: schroedinger-coordgenlibs\nVersion: 3.0.1-1\nInstalled-Size: 605\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libschroedinger-coordgenlibs1\nDepends: libc6 (>= 2.29), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)\nBreaks: libschroedinger-coordgenlibs1\nDescription: 2D coordinate generation for chemical compounds\nMulti-Arch: same\nHomepage: https://github.com/schrodinger/coordgenlibs\nDescription-md5: 84664fa6bf71a3626c133fe06dac78b4\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/schroedinger-coordgenlibs/libcoordgen3_3.0.1-1_amd64.deb\nSize: 211340\nMD5sum: 9f00d540dbf76a061f8d1ed690f2d74a\nSHA256: 66f66e5c4b4083b75444fb5e929ab8595a96ff33c057d28dc2e4744697b6aefe"
+}

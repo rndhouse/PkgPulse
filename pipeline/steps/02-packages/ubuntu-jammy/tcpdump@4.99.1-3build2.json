@@ -1,0 +1,8 @@
+{
+  "package_id": "tcpdump@4.99.1-3build2",
+  "homepage": "https://www.tcpdump.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Romain Francoise <rfrancoise@debian.org>",
+  "sha256": "f0fe4c260abb384f1bc0fb8259231fcd10eaefa05cc31fe6d01b54d6368f2e44",
+  "raw_entry": "Package: tcpdump\nArchitecture: amd64\nVersion: 4.99.1-3build2\nMulti-Arch: foreign\nPriority: standard\nSection: net\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Romain Francoise <rfrancoise@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1374\nDepends: adduser, libc6 (>= 2.34), libpcap0.8 (>= 1.9.0), libssl3 (>= 3.0.0~~alpha1)\nSuggests: apparmor (>= 2.3)\nBreaks: apparmor-profiles-extra (<< 1.12~)\nReplaces: apparmor-profiles-extra (<< 1.12~)\nFilename: pool/main/t/tcpdump/tcpdump_4.99.1-3build2_amd64.deb\nSize: 501232\nMD5sum: 2e3e8b1c913ec0fc249f2d72bc12954c\nSHA1: 4fc9ceafc2a79114890cf70eeae9284b4c8630d8\nSHA256: f0fe4c260abb384f1bc0fb8259231fcd10eaefa05cc31fe6d01b54d6368f2e44\nSHA512: 0db1f4ee91d0e0342b031c2ccb7c8a75894b264e47c2cc7da5f5eb4386e6f47c4ab3be1790d9dbf4e32760eebd1ce3772c23aab12b39983b274b0a5d15415edc\nHomepage: https://www.tcpdump.org/\nDescription: command-line network traffic analyzer\nTask: standard\nDescription-md5: f01841bfda357d116d7ff7b7a47e8782"
+}

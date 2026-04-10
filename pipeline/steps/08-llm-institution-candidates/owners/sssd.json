@@ -1,0 +1,58 @@
+{
+  "requested_owner": "sssd",
+  "package_count": 77,
+  "canonical_repo_count": 2,
+  "sample_repo_slugs": [
+    "SSSD/ding-libs",
+    "SSSD/sssd"
+  ],
+  "sample_package_ids": [
+    "libbasicobjects-dev@0.6.2-1",
+    "libbasicobjects0@0.6.2-1",
+    "libcollection-dev@0.6.2-1",
+    "libcollection4@0.6.2-1",
+    "libdhash-dev@0.6.2-1",
+    "libdhash1@0.6.2-1",
+    "libini-config-dev@0.6.2-1",
+    "libini-config5@0.6.2-1",
+    "libipa-hbac-dev@2.6.3-1ubuntu3",
+    "libipa-hbac-dev@2.8.2-4+deb12u1",
+    "libipa-hbac0@2.6.3-1ubuntu3",
+    "libipa-hbac0@2.8.2-4+deb12u1",
+    "libnss-sss@2.6.3-1ubuntu3",
+    "libnss-sss@2.8.2-4+deb12u1",
+    "libpam-sss@2.6.3-1ubuntu3",
+    "libpam-sss@2.8.2-4+deb12u1",
+    "libpath-utils-dev@0.6.2-1",
+    "libpath-utils1@0.6.2-1",
+    "libref-array-dev@0.6.2-1",
+    "libref-array1@0.6.2-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-prompt.txt",
+  "registry_path": "pipeline/institutions.json",
+  "result_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-result.json",
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "likely_institutional_owner": false,
+      "confidence": "medium",
+      "recommended_registry_action": "no_registry_change",
+      "institution_name": "SSSD",
+      "institution_kind": "unknown",
+      "suggested_institution_slug": "",
+      "suggested_primary_github_owner": "sssd",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_institution_slug": "",
+      "rationale": "SSSD has its own site and community, but the owner represents a software project rather than a distinct organization with durable institutional identity separate from the project itself."
+    }
+  }
+}

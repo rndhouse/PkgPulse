@@ -1,0 +1,8 @@
+{
+  "package_id": "pppconfig@2.3.27",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1740cb32421af6dfbd69f8b45774f7f0ecb27ad7849c82175867715ddee1d80c",
+  "raw_entry": "Package: pppconfig\nVersion: 2.3.27\nInstalled-Size: 792\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nReplaces: manpages-fr (<< 2.39.1-5)\nDepends: ppp (>= 2.3.7), whiptail | dialog\nSuggests: resolvconf\nConflicts: nscd (<< 2.3.2.ds1-14)\nDescription: Text menu based utility for configuring ppp\nDescription-md5: 5102905d41dde2de48ce3721c1a3a0e6\nTag: admin::configuring, hardware::modem, interface::text-mode,\n network::configuration, role::program, scope::utility,\n use::configuring, use::dialing\nSection: admin\nPriority: optional\nFilename: pool/main/p/pppconfig/pppconfig_2.3.27_all.deb\nSize: 132356\nMD5sum: d24cadc58eaaf9cf9ba2462bab8a5933\nSHA256: 1740cb32421af6dfbd69f8b45774f7f0ecb27ad7849c82175867715ddee1d80c"
+}

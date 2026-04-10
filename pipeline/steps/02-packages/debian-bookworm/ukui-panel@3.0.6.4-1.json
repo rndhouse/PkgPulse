@@ -1,0 +1,8 @@
+{
+  "package_id": "ukui-panel@3.0.6.4-1",
+  "homepage": "https://github.com/ukui/ukui-panel",
+  "maintainer": "kylin Team <team+kylin@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7d9671d45e87e73c263cb7d9bbb0f31f7897a573734ad9ac2851f87e2da12c07",
+  "raw_entry": "Package: ukui-panel\nVersion: 3.0.6.4-1\nInstalled-Size: 6275\nMaintainer: kylin Team <team+kylin@tracker.debian.org>\nArchitecture: amd64\nProvides: ukui-indicators\nDepends: dconf-gsettings-backend | gsettings-backend, libc6 (>= 2.33), libdbusmenu-qt5-2 (>= 0.3.2), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.49.2), libgsettings-qt1 (>= 0.1+14.04.20140408), libkf5windowsystem5 (>= 5.68.0-0kylin1k2~), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.14.1), libqt5gui5 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5network5 (>= 5.0.2), libqt5widgets5 (>= 5.6.0~beta), libqt5x11extras5 (>= 5.6.0), libqt5xdg3 (>= 3.1.0), libstdc++6 (>= 5.2), libudisks2-0 (>= 2.7.2), libukui-log4qt1 (>= 1.0.1), libx11-6, libxcb-composite0, libxcb-damage0, libxcb-image0 (>= 0.2), libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb1 (>= 1.6)\nSuggests: ukui-window-switch (>= 3.0.0-3), time-shutdown\nDescription: ukui desktop panel\nHomepage: https://github.com/ukui/ukui-panel\nDescription-md5: 27a3f1addb3a1991b1c3d2ed491e6af5\nTag: uitoolkit::gtk, uitoolkit::qt\nSection: x11\nPriority: optional\nFilename: pool/main/u/ukui-panel/ukui-panel_3.0.6.4-1_amd64.deb\nSize: 805412\nMD5sum: 1b06d8ef990deb77828ff91e690dd42a\nSHA256: 7d9671d45e87e73c263cb7d9bbb0f31f7897a573734ad9ac2851f87e2da12c07"
+}

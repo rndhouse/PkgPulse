@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-gke@5.15.0.1002.6",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "3346fdc6e7fe274b71344faeb370a331aae19dfa416fc619ca552b86e29b03eb",
+  "raw_entry": "Package: linux-image-gke\nArchitecture: amd64\nVersion: 5.15.0.1002.6\nPriority: optional\nSection: kernel\nSource: linux-meta-gke\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 9\nProvides: virtualbox-guest-modules (= 5.15.0-1002), zfs-modules (= 2.1.2-1ubuntu3)\nDepends: linux-image-5.15.0-1002-gke, linux-modules-extra-5.15.0-1002-gke\nFilename: pool/main/l/linux-meta-gke/linux-image-gke_5.15.0.1002.6_amd64.deb\nSize: 2298\nMD5sum: 672ed9923dfb2c737b21869f5b769ea8\nSHA1: 33404d1b8d9ebde3160e671126d4ed1df022b98f\nSHA256: 3346fdc6e7fe274b71344faeb370a331aae19dfa416fc619ca552b86e29b03eb\nSHA512: fa23b13f0f0add1d7188e49fd9a2fcf3af614e9ef6cb8463febe2760dc56cbf3e7c9c2a03e2dbdaed4d6e07e6157ae69a0ec6c361d5b74993af072fd34c05f7e\nDescription: Linux kernel image for gke systems.\nDescription-md5: abed387e63f56c5d0afca9b73116a80b"
+}

@@ -1,0 +1,64 @@
+{
+  "requested_owner": "cesnet",
+  "package_count": 18,
+  "canonical_repo_count": 4,
+  "sample_repo_slugs": [
+    "CESNET/canl-c",
+    "CESNET/gridsite",
+    "CESNET/libnetconf2",
+    "CESNET/libyang"
+  ],
+  "sample_package_ids": [
+    "gridsite-clients@3.0.0~20230214gitee81151-1+b1",
+    "gridsite-doc@3.0.0~20230214gitee81151-1",
+    "gridsite@3.0.0~20230214gitee81151-1+b1",
+    "libcanl-c-dev@3.0.0-4",
+    "libcanl-c-doc@3.0.0-4",
+    "libcanl-c-examples@3.0.0-4",
+    "libcanl-c4@3.0.0-4",
+    "libgridsite-dev@3.0.0~20230214gitee81151-1+b1",
+    "libgridsite6@3.0.0~20230214gitee81151-1+b1",
+    "libnetconf2-2@2.0.24-3+b1",
+    "libnetconf2-dev@2.0.24-3+b1",
+    "libnetconf2-doc@2.0.24-3",
+    "libyang-tools@2.1.30-2",
+    "libyang2-dev@2.0.112-6ubuntu2",
+    "libyang2-dev@2.1.30-2",
+    "libyang2-tools@2.1.30-2",
+    "libyang2@2.0.112-6ubuntu2",
+    "libyang2@2.1.30-2"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "CESNET",
+      "responsive_steward_kind": "consortium",
+      "suggested_responsive_steward_slug": "cesnet",
+      "suggested_primary_github_owner": "cesnet",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [
+        "cesnet.cz"
+      ],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "National research network consortium with durable institutional ownership."
+    }
+  }
+}

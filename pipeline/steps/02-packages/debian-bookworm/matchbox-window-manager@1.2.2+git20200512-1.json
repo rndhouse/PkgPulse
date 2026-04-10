@@ -1,0 +1,8 @@
+{
+  "package_id": "matchbox-window-manager@1.2.2+git20200512-1",
+  "homepage": "https://www.yoctoproject.org/software-item/matchbox/",
+  "maintainer": "Moray Allan <moray@debian.org>",
+  "original_maintainer": null,
+  "sha256": "17b7aa957f880f80cc890e1c3265d3d635df4c38d5fc73040299cc0aca88974d",
+  "raw_entry": "Package: matchbox-window-manager\nVersion: 1.2.2+git20200512-1\nInstalled-Size: 297\nMaintainer: Moray Allan <moray@debian.org>\nArchitecture: amd64\nReplaces: matchbox (<< 1:0.8.2)\nProvides: x-window-manager\nDepends: libc6 (>= 2.4), libexpat1 (>= 2.0.1), libmatchbox1 (>= 1.7-1), libstartup-notification0 (>= 0.2), libx11-6, libxext6\nDescription: window manager for resource-limited systems\nHomepage: https://www.yoctoproject.org/software-item/matchbox/\nDescription-md5: f87b15fbd6f82a3cce31fa8cabd171c5\nTag: interface::graphical, interface::x11, role::program, scope::application,\n system::embedded, uitoolkit::gtk, x11::application, x11::window-manager\nSection: embedded\nPriority: optional\nFilename: pool/main/m/matchbox-window-manager/matchbox-window-manager_1.2.2+git20200512-1_amd64.deb\nSize: 91360\nMD5sum: 1880819e0ff2aa16197dbb28dc3e46d6\nSHA256: 17b7aa957f880f80cc890e1c3265d3d635df4c38d5fc73040299cc0aca88974d"
+}

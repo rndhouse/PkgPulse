@@ -1,0 +1,8 @@
+{
+  "package_id": "wide-dhcpv6-relay@20080615-23",
+  "homepage": "http://wide-dhcpv6.sourceforge.net/",
+  "maintainer": "Roger Shimizu <rosh@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9540bf5e1373e20e37f245f8e9940adf0901c5eb2c298562c22a92b2580b975f",
+  "raw_entry": "Package: wide-dhcpv6-relay\nSource: wide-dhcpv6\nVersion: 20080615-23\nInstalled-Size: 112\nMaintainer: Roger Shimizu <rosh@debian.org>\nArchitecture: amd64\nDepends: lsb-base (>= 3.0-6), debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.17)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: DHCPv6 relay for automatic IPv6 hosts configuration\nHomepage: http://wide-dhcpv6.sourceforge.net/\nDescription-md5: 90c1ab4590972c6adb7bc27bc7ca2609\nTag: interface::daemon, network::configuration, network::server,\n protocol::dhcp, protocol::ipv6, role::program, use::configuring,\n use::proxying\nSection: net\nPriority: optional\nFilename: pool/main/w/wide-dhcpv6/wide-dhcpv6-relay_20080615-23_amd64.deb\nSize: 46320\nMD5sum: 6ae819962c8513817b6b87c8c504cbe9\nSHA256: 9540bf5e1373e20e37f245f8e9940adf0901c5eb2c298562c22a92b2580b975f"
+}

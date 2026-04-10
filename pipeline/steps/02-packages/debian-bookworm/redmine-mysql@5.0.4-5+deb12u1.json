@@ -1,0 +1,8 @@
+{
+  "package_id": "redmine-mysql@5.0.4-5+deb12u1",
+  "homepage": "https://www.redmine.org",
+  "maintainer": "Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "201b289ddce435b31d0f342390c94aa450438bc4d13b7286b4f3ea2666690a31",
+  "raw_entry": "Package: redmine-mysql\nSource: redmine\nVersion: 5.0.4-5+deb12u1\nInstalled-Size: 121\nMaintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: dbconfig-mysql | dbconfig-no-thanks, default-mysql-client | virtual-mysql-client, ruby-mysql2 (>= 0.5.0~)\nRecommends: redmine (= 5.0.4-5+deb12u1)\nSuggests: default-mysql-server | virtual-mysql-server\nDescription: metapackage providing MySQL dependencies for Redmine\nHomepage: https://www.redmine.org\nDescription-md5: 5334d370ac0b467914273b70a17e9522\nTag: role::metapackage\nSection: web\nPriority: optional\nFilename: pool/main/r/redmine/redmine-mysql_5.0.4-5+deb12u1_all.deb\nSize: 115744\nMD5sum: 63a8ebaad2e23047456d625948ab10ca\nSHA256: 201b289ddce435b31d0f342390c94aa450438bc4d13b7286b4f3ea2666690a31"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-dns-parser-dev@0.8.0-2",
+  "homepage": "https://github.com/tailhook/dns-parser",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "f6e10da9a2ab32922a33fd75bb506ea2acf4adde3adff813ae12cad0c59de5c1",
+  "raw_entry": "Package: librust-dns-parser-dev\nSource: rust-dns-parser\nVersion: 0.8.0-2\nInstalled-Size: 152\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-dns-parser+default-dev (= 0.8.0-2), librust-dns-parser-0+default-dev (= 0.8.0-2), librust-dns-parser-0-dev (= 0.8.0-2), librust-dns-parser-0.8+default-dev (= 0.8.0-2), librust-dns-parser-0.8-dev (= 0.8.0-2), librust-dns-parser-0.8.0+default-dev (= 0.8.0-2), librust-dns-parser-0.8.0-dev (= 0.8.0-2)\nDepends: librust-byteorder-1+default-dev, librust-quick-error-2+default-dev\nSuggests: librust-dns-parser+serde-dev (= 0.8.0-2), librust-dns-parser+serde-derive-dev (= 0.8.0-2), librust-dns-parser+with-serde-dev (= 0.8.0-2)\nDescription: Pure-rust DNS protocol parser library - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/tailhook/dns-parser\nDescription-md5: 78c0034c9f8bb7f2b4364aa3aabed527\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-dns-parser/librust-dns-parser-dev_0.8.0-2_amd64.deb\nSize: 23416\nMD5sum: fc39d6e7631269330b3fb47512bc8ed9\nSHA256: f6e10da9a2ab32922a33fd75bb506ea2acf4adde3adff813ae12cad0c59de5c1"
+}

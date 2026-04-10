@@ -1,0 +1,8 @@
+{
+  "package_id": "gdebi@0.9.5.7+nmu6",
+  "homepage": null,
+  "maintainer": "gdebi developers <gdebi@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "be29da88c9575b4ec2a34c94232fedf274ed18f7310eb08e637372bfe828f3c3",
+  "raw_entry": "Package: gdebi\nVersion: 0.9.5.7+nmu6\nInstalled-Size: 168\nMaintainer: gdebi developers <gdebi@packages.debian.org>\nArchitecture: all\nDepends: python3:any (>= 3.3~), gdebi-core (= 0.9.5.7+nmu6), gir1.2-gtk-3.0, gir1.2-vte-2.91, python3-gi, policykit-1, gnome-icon-theme\nRecommends: libgtk2-perl, shared-mime-info, lintian\nDescription: simple tool to view and install deb files - GNOME GUI\nDescription-md5: b35bbc94cd7094a087497e1d8ae3d6da\nTag: admin::package-management, implemented-in::python,\n interface::commandline, interface::graphical, interface::x11,\n protocol::ftp, protocol::http, role::program, scope::utility,\n suite::debian, uitoolkit::gtk, use::downloading,\n works-with::software:package, x11::application\nSection: admin\nPriority: optional\nFilename: pool/main/g/gdebi/gdebi_0.9.5.7+nmu6_all.deb\nSize: 41204\nMD5sum: 18996c6ebf0493859eb320ca68821b40\nSHA256: be29da88c9575b4ec2a34c94232fedf274ed18f7310eb08e637372bfe828f3c3"
+}

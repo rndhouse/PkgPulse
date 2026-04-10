@@ -1,0 +1,8 @@
+{
+  "package_id": "nagios-nrpe-server@4.1.0-1+b1",
+  "homepage": "https://github.com/NagiosEnterprises/nrpe",
+  "maintainer": "Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "035c2ea1e31b6bc109d17975616a79340d41e3905cfed6caeba46e5ce80cefc2",
+  "raw_entry": "Package: nagios-nrpe-server\nSource: nagios-nrpe (4.1.0-1)\nVersion: 4.1.0-1+b1\nInstalled-Size: 465\nMaintainer: Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: lsb-base, libc6 (>= 2.34), libssl3 (>= 3.0.0), libwrap0 (>= 7.6-4~)\nPre-Depends: adduser, init-system-helpers (>= 1.54~)\nRecommends: monitoring-plugins-basic | monitoring-plugins\nSuggests: xinetd | inetd\nConflicts: nagios-nrpe-doc\nDescription: Nagios Remote Plugin Executor Server\nHomepage: https://github.com/NagiosEnterprises/nrpe\nDescription-md5: a71d7976e91380d8197e4fb0bcdc04a9\nTag: admin::monitoring, implemented-in::c, interface::daemon,\n network::server, role::program, use::monitor\nSection: net\nPriority: optional\nFilename: pool/main/n/nagios-nrpe/nagios-nrpe-server_4.1.0-1+b1_amd64.deb\nSize: 366724\nMD5sum: 026bfd586ada009d7d7a3b766afa3b04\nSHA256: 035c2ea1e31b6bc109d17975616a79340d41e3905cfed6caeba46e5ce80cefc2"
+}

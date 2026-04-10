@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-winbind@2:4.17.12+dfsg-0+deb12u3",
+  "homepage": "https://www.samba.org",
+  "maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8e3f3e71082091cf4383a66fceea155cfaaf977bf68c9194993bd7abb8dd31f5",
+  "raw_entry": "Package: libpam-winbind\nSource: samba\nVersion: 2:4.17.12+dfsg-0+deb12u3\nInstalled-Size: 172\nMaintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libpam-runtime (>= 1.0.1-6), libpam0g (>= 1.1.3-2~), winbind:any (= 2:4.17.12+dfsg-0+deb12u3), libbsd0 (>= 0.0), libc6 (>= 2.34), libtalloc2 (>= 2.3.4~)\nSuggests: libnss-winbind\nDescription: Windows domain authentication integration plugin\nMulti-Arch: same\nHomepage: https://www.samba.org\nDescription-md5: fba9076429d270720a91324cff071fed\nTag: implemented-in::c, protocol::smb, role::plugin, suite::samba\nSection: net\nPriority: optional\nFilename: pool/main/s/samba/libpam-winbind_4.17.12+dfsg-0+deb12u3_amd64.deb\nSize: 74876\nMD5sum: e3ed91c968e11d7be5a1b4301076ed4b\nSHA256: 8e3f3e71082091cf4383a66fceea155cfaaf977bf68c9194993bd7abb8dd31f5"
+}

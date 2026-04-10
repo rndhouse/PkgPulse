@@ -1,0 +1,8 @@
+{
+  "package_id": "fluidsynth-dssi@1.0.0-8+b2",
+  "homepage": "http://dssi.sourceforge.net/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "54f1f340ab920a34fc4fbaf588a9e3057afc30595dac47056f53909cf75c8711",
+  "raw_entry": "Package: fluidsynth-dssi\nSource: fluidsynth-dssi (1.0.0-8)\nVersion: 1.0.0-8+b2\nInstalled-Size: 127\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nReplaces: dssi-plugin-fluidsynth\nProvides: dssi-plugin\nDepends: libc6 (>= 2.34), libfluidsynth3 (>= 2.0.5), libglib2.0-0 (>= 2.12.0), libgtk2.0-0 (>= 2.8.0), liblo7 (>= 0.26~repack)\nSuggests: dssi-host-jack\nConflicts: dssi-plugin-fluidsynth\nDescription: DSSI wrapper for the FluidSynth SoundFont-playing synthesizer\nHomepage: http://dssi.sourceforge.net/\nDescription-md5: 9b11f71e1b71a394403359490fe8dcdc\nTag: implemented-in::c, interface::commandline, interface::graphical,\n interface::x11, role::plugin, role::program, sound::midi,\n uitoolkit::gtk, use::playing, works-with::audio, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/f/fluidsynth-dssi/fluidsynth-dssi_1.0.0-8+b2_amd64.deb\nSize: 38592\nMD5sum: c2620eac70fd269bdc9362171f13ca97\nSHA256: 54f1f340ab920a34fc4fbaf588a9e3057afc30595dac47056f53909cf75c8711"
+}

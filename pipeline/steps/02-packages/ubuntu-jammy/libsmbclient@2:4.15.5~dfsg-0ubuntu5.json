@@ -1,0 +1,8 @@
+{
+  "package_id": "libsmbclient@2:4.15.5~dfsg-0ubuntu5",
+  "homepage": "http://www.samba.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "sha256": "ec74cc019a2f0c137956bf5b01ed9187e29fba7eeb240bb9d957a4f0305837c3",
+  "raw_entry": "Package: libsmbclient\nArchitecture: amd64\nVersion: 2:4.15.5~dfsg-0ubuntu5\nMulti-Arch: same\nPriority: extra\nSection: libs\nSource: samba\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 334\nPre-Depends: dpkg (>= 1.15.6~)\nDepends: samba-libs (= 2:4.15.5~dfsg-0ubuntu5), libbsd0 (>= 0.0), libc6 (>= 2.14), libtalloc2 (>= 2.3.3~), libtevent0 (>= 0.11.0~), libwbclient0 (= 2:4.15.5~dfsg-0ubuntu5)\nFilename: pool/main/s/samba/libsmbclient_4.15.5~dfsg-0ubuntu5_amd64.deb\nSize: 65924\nMD5sum: 2eb39f284363f45671782ef8788a72ef\nSHA1: b0008789662d6eaffc0b1dd5daf72fac00a0dc74\nSHA256: ec74cc019a2f0c137956bf5b01ed9187e29fba7eeb240bb9d957a4f0305837c3\nSHA512: b9dbe2dd093fb17f81691fb6ac5dc9b004d2dc59be06e2f0820d067395807c2c7306c8d9ce31dc800798c1231eeaa7ce980606eb036b361ead013d9945217ad6\nHomepage: http://www.samba.org\nDescription: shared library for communication with SMB/CIFS servers\nTask: ubuntu-desktop-minimal, samba-server, ubuntu-desktop, kubuntu-desktop, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 483547748179a567c24665e99ab5439e"
+}

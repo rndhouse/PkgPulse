@@ -1,0 +1,8 @@
+{
+  "package_id": "nsd@4.6.1-1",
+  "homepage": "https://www.nlnetlabs.nl/projects/nsd/about/",
+  "maintainer": "nsd packagers <nsd@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b4d862693d4169e9682d37e5c21b2d3b278a3bfc589302000a0b0ae1f9d5b75f",
+  "raw_entry": "Package: nsd\nVersion: 4.6.1-1\nInstalled-Size: 2324\nMaintainer: nsd packagers <nsd@packages.debian.org>\nArchitecture: amd64\nDepends: adduser, lsb-base, openssl, libc6 (>= 2.36), libevent-2.1-7 (>= 2.1.8-stable), libfstrm0 (>= 0.2.0), libprotobuf-c1 (>= 1.0.1), libssl3 (>= 3.0.0), libsystemd0\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: authoritative domain name server\nHomepage: https://www.nlnetlabs.nl/projects/nsd/about/\nDescription-md5: 9378aea937aae1ec536455a32d721617\nTag: interface::daemon, network::server, network::service, protocol::dns,\n role::dummy, role::program\nSection: net\nPriority: optional\nFilename: pool/main/n/nsd/nsd_4.6.1-1_amd64.deb\nSize: 545720\nMD5sum: 1038ecd374f8741b2528331b1158b683\nSHA256: b4d862693d4169e9682d37e5c21b2d3b278a3bfc589302000a0b0ae1f9d5b75f"
+}

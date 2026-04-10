@@ -1,0 +1,8 @@
+{
+  "package_id": "pdns-backend-ldap@4.7.3-2",
+  "homepage": "https://www.powerdns.com/",
+  "maintainer": "pdns packagers <pdns@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ef715aa0c64ed64369e565e4a6c315c72b3d9d0477af2cc9a9fe763bb1b03d8b",
+  "raw_entry": "Package: pdns-backend-ldap\nSource: pdns\nVersion: 4.7.3-2\nInstalled-Size: 1256\nMaintainer: pdns packagers <pdns@packages.debian.org>\nArchitecture: amd64\nProvides: pdns-backend\nDepends: pdns-server (= 4.7.3-2), libc6 (>= 2.34), libgcc-s1 (>= 3.4), libkrb5-3 (>= 1.11+dfsg), libldap-2.5-0 (>= 2.5.4), libssl3 (>= 3.0.0), libstdc++6 (>= 11)\nDescription: LDAP backend for PowerDNS\nHomepage: https://www.powerdns.com/\nDescription-md5: 4377905e3dbcdb557368f97cf2ebd506\nTag: interface::daemon, network::server, network::service, protocol::dns,\n protocol::ldap, role::program, works-with::db\nSection: net\nPriority: optional\nFilename: pool/main/p/pdns/pdns-backend-ldap_4.7.3-2_amd64.deb\nSize: 387432\nMD5sum: f8b174daa7c4a095179e4075b3fcba8d\nSHA256: ef715aa0c64ed64369e565e4a6c315c72b3d9d0477af2cc9a9fe763bb1b03d8b"
+}

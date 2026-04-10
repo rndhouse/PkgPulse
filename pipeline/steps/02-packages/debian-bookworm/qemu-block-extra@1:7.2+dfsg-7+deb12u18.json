@@ -1,0 +1,8 @@
+{
+  "package_id": "qemu-block-extra@1:7.2+dfsg-7+deb12u18",
+  "homepage": "http://www.qemu.org/",
+  "maintainer": "Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f5836e67bf6d768ab636c0eed3d7c90e3898ab2dc8941724aeff690d6acef8b5",
+  "raw_entry": "Package: qemu-block-extra\nSource: qemu\nVersion: 1:7.2+dfsg-7+deb12u18\nInstalled-Size: 328\nMaintainer: Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.29), libcurl3-gnutls (>= 7.16.3), libgfapi0 (>= 10.3), libiscsi7 (>= 1.18.0), libnfs13 (>= 1.11.0), librados2 (>= 16.2.15+ds), librbd1 (>= 16.2.6+ds), libssh-4 (>= 0.8.4), qemu-system-x86 (= 1:7.2+dfsg-7+deb12u18) | qemu-system-arm (= 1:7.2+dfsg-7+deb12u18) | qemu-system-mips (= 1:7.2+dfsg-7+deb12u18) | qemu-system-ppc (= 1:7.2+dfsg-7+deb12u18) | qemu-system-sparc (= 1:7.2+dfsg-7+deb12u18) | qemu-system-misc (= 1:7.2+dfsg-7+deb12u18) | qemu-utils (= 1:7.2+dfsg-7+deb12u18)\nEnhances: qemu-system-arm, qemu-system-mips, qemu-system-misc, qemu-system-sparc, qemu-system-x86, qemu-utils\nDescription: extra block backend modules for qemu-system and qemu-utils\nHomepage: http://www.qemu.org/\nDescription-md5: 2a9d1fab06fc3d6f649bc1fb06339800\nSection: otherosfs\nPriority: optional\nFilename: pool/main/q/qemu/qemu-block-extra_7.2+dfsg-7+deb12u18_amd64.deb\nSize: 108292\nMD5sum: c1f004bee8ca227a1cc571ef071733f2\nSHA256: f5836e67bf6d768ab636c0eed3d7c90e3898ab2dc8941724aeff690d6acef8b5"
+}

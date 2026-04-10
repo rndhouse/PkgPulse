@@ -1,0 +1,8 @@
+{
+  "package_id": "dovecot-pop3d@1:2.3.16+dfsg1-3ubuntu2",
+  "homepage": "https://dovecot.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Dovecot Maintainers <dovecot@packages.debian.org>",
+  "sha256": "85c1c48fb179a4e596e2199b60edb0d8bc9f4ca7e354990410f28de01a427e3e",
+  "raw_entry": "Package: dovecot-pop3d\nArchitecture: amd64\nVersion: 1:2.3.16+dfsg1-3ubuntu2\nPriority: optional\nSection: mail\nSource: dovecot\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Dovecot Maintainers <dovecot@packages.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 171\nProvides: pop3-server\nDepends: dovecot-core (= 1:2.3.16+dfsg1-3ubuntu2), ucf, libc6 (>= 2.34)\nSuggests: ufw\nFilename: pool/main/d/dovecot/dovecot-pop3d_2.3.16+dfsg1-3ubuntu2_amd64.deb\nSize: 37794\nMD5sum: dce356889cc8291b4d980b5e1b3694f9\nSHA1: 0a7e8a98ea3f0bb1aeab4be2727c98e7ab81e29a\nSHA256: 85c1c48fb179a4e596e2199b60edb0d8bc9f4ca7e354990410f28de01a427e3e\nSHA512: 0a1c58a890d2517a348803a2660c49026d4aa5cfc7ca9c2bfcfb9180fd51e6f39acbcd7a6eef72cd52cb0be114be82c29878f777844e44dc95121e2c231d4d65\nHomepage: https://dovecot.org/\nDescription: secure POP3/IMAP server - POP3 daemon\nTask: mail-server\nDescription-md5: 399e133dbb91be39d372ab3528375bab"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libc-bin@2.36-9+deb12u13",
+  "homepage": "https://www.gnu.org/software/libc/libc.html",
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3f7a7caf9a34875fb076f08d168430ad8c338c71b0b7e6c02d19e914d7bc4277",
+  "raw_entry": "Package: libc-bin\nSource: glibc\nVersion: 2.36-9+deb12u13\nEssential: yes\nInstalled-Size: 2041\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>> 2.36), libc6 (<< 2.37)\nRecommends: manpages\nBreaks: dh-lua (<< 27+nmu1~)\nDescription: GNU C Library: Binaries\nMulti-Arch: foreign\nHomepage: https://www.gnu.org/software/libc/libc.html\nDescription-md5: 23bffd7c48b5ed8394d07f8132ceb64c\nTag: role::shared-lib\nSection: libs\nPriority: required\nFilename: pool/main/g/glibc/libc-bin_2.36-9+deb12u13_amd64.deb\nSize: 608772\nMD5sum: fbbde4f6c8aa7ceb0b74f30207a94850\nSHA256: 3f7a7caf9a34875fb076f08d168430ad8c338c71b0b7e6c02d19e914d7bc4277"
+}

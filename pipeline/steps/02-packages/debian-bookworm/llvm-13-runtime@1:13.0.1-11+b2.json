@@ -1,0 +1,8 @@
+{
+  "package_id": "llvm-13-runtime@1:13.0.1-11+b2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b31ea23cf32c612924ed2098b5af5aa43158d926c60d80d7caaad1fc639eaff1",
+  "raw_entry": "Package: llvm-13-runtime\nSource: llvm-toolchain-13 (1:13.0.1-11)\nVersion: 1:13.0.1-11+b2\nInstalled-Size: 956\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.36), libgcc-s1 (>= 3.3), libllvm13, libstdc++6 (>= 11), libtinfo6 (>= 6), libz3-4 (>= 4.8.12), zlib1g (>= 1:1.1.4)\nRecommends: binfmt-support | systemd\nDescription: Modular compiler and toolchain technologies, IR interpreter\nHomepage: https://www.llvm.org/\nDescription-md5: a2e425ebfc2fcd56b539f44a28559b4a\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-13/llvm-13-runtime_13.0.1-11+b2_amd64.deb\nSize: 237764\nMD5sum: 3cb414628fd55c2d4e143c157c200d92\nSHA256: b31ea23cf32c612924ed2098b5af5aa43158d926c60d80d7caaad1fc639eaff1"
+}

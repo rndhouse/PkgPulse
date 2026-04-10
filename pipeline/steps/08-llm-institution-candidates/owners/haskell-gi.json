@@ -1,0 +1,56 @@
+{
+  "requested_owner": "haskell-gi",
+  "package_count": 60,
+  "canonical_repo_count": 1,
+  "sample_repo_slugs": [
+    "haskell-gi/haskell-gi"
+  ],
+  "sample_package_ids": [
+    "libghc-gi-atk-dev@2.0.25-1",
+    "libghc-gi-atk-doc@2.0.25-1",
+    "libghc-gi-atk-prof@2.0.25-1",
+    "libghc-gi-cairo-dev@1.0.27-1",
+    "libghc-gi-cairo-doc@1.0.27-1",
+    "libghc-gi-cairo-prof@1.0.27-1",
+    "libghc-gi-dbusmenu-dev@0.4.11-1",
+    "libghc-gi-dbusmenu-doc@0.4.11-1",
+    "libghc-gi-dbusmenu-prof@0.4.11-1",
+    "libghc-gi-dbusmenugtk3-dev@0.4.12-1",
+    "libghc-gi-dbusmenugtk3-doc@0.4.12-1",
+    "libghc-gi-dbusmenugtk3-prof@0.4.12-1",
+    "libghc-gi-freetype2-dev@2.0.2-1",
+    "libghc-gi-freetype2-doc@2.0.2-1",
+    "libghc-gi-freetype2-prof@2.0.2-1",
+    "libghc-gi-gdk-dev@3.0.26-1",
+    "libghc-gi-gdk-doc@3.0.26-1",
+    "libghc-gi-gdk-prof@3.0.26-1",
+    "libghc-gi-gdkpixbuf-dev@2.0.29-1",
+    "libghc-gi-gdkpixbuf-doc@2.0.29-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-prompt.txt",
+  "registry_path": "pipeline/institutions.json",
+  "result_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-result.json",
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "likely_institutional_owner": false,
+      "confidence": "high",
+      "recommended_registry_action": "no_registry_change",
+      "institution_name": "haskell-gi",
+      "institution_kind": "unknown",
+      "suggested_institution_slug": "",
+      "suggested_primary_github_owner": "haskell-gi",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_institution_slug": "",
+      "rationale": "`haskell-gi` is a project namespace for bindings generation, not a distinct organization."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "ejabberd-contrib@0.2023.01.25~dfsg0-1",
+  "homepage": "https://github.com/processone/ejabberd-contrib",
+  "maintainer": "Ejabberd Packaging Team <ejabberd@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e8eba372d0f409dbe163147018b8a7eefffa1a3be839f6214967d10fe136e01f",
+  "raw_entry": "Package: ejabberd-contrib\nVersion: 0.2023.01.25~dfsg0-1\nInstalled-Size: 25\nMaintainer: Ejabberd Packaging Team <ejabberd@packages.debian.org>\nArchitecture: all\nDepends: erlang-base, erlang-abi (= 17.0), ejabberd (= 23.01-1), ejabberd-mod-cron, ejabberd-mod-default-contacts, ejabberd-mod-default-rooms, ejabberd-mod-deny-omemo, ejabberd-mod-filter, ejabberd-mod-grafite, ejabberd-mod-irc, ejabberd-mod-isolation, ejabberd-mod-log-chat, ejabberd-mod-logsession, ejabberd-mod-logxml, ejabberd-mod-message-log, ejabberd-mod-muc-log-http, ejabberd-mod-post-log, ejabberd-mod-pottymouth, ejabberd-mod-rest, ejabberd-mod-s2s-log, ejabberd-mod-shcommands, ejabberd-mod-spam-filter, ejabberd-mod-statsdx, ejabberd-mod-webpresence\nDescription: user-contributed modules for ejabberd (metapackage)\nHomepage: https://github.com/processone/ejabberd-contrib\nDescription-md5: 7b5704c8dc6d0038641ee2e84c0cf4f9\nSection: net\nPriority: optional\nFilename: pool/main/e/ejabberd-contrib/ejabberd-contrib_0.2023.01.25~dfsg0-1_all.deb\nSize: 7044\nMD5sum: a3eb83b598092cc80305c48ce5da7ed3\nSHA256: e8eba372d0f409dbe163147018b8a7eefffa1a3be839f6214967d10fe136e01f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "magicrescue@1.1.10+dfsg-2",
+  "homepage": "https://github.com/jbj/magicrescue",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f34fe8b9fbddb10fc3c7cbde4694010455703c08c4851974dd46ce4e82b456d8",
+  "raw_entry": "Package: magicrescue\nVersion: 1.1.10+dfsg-2\nInstalled-Size: 255\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nDepends: dcraw, flac, libjpeg-turbo-progs, mpg123, sqlite3, unzip, zip, libc6 (>= 2.34), libgdbm-compat4 (>= 1.16)\nDescription: recover files by looking for magic bytes\nHomepage: https://github.com/jbj/magicrescue\nDescription-md5: f5963a5d8fb84b230c54744d94eda14a\nTag: admin::filesystem, admin::recovery, implemented-in::c,\n interface::commandline, role::program, scope::utility, use::scanning,\n works-with::file\nSection: utils\nPriority: optional\nFilename: pool/main/m/magicrescue/magicrescue_1.1.10+dfsg-2_amd64.deb\nSize: 82588\nMD5sum: ba5ff35e40295d26b26898588ce09c50\nSHA256: f34fe8b9fbddb10fc3c7cbde4694010455703c08c4851974dd46ce4e82b456d8"
+}

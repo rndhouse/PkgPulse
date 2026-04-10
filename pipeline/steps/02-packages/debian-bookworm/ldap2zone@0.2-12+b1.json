@@ -1,0 +1,8 @@
+{
+  "package_id": "ldap2zone@0.2-12+b1",
+  "homepage": "https://oss.gonicus.de/labs/gosa",
+  "maintainer": "Debian Edu Packaging Team <debian-edu-pkg-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "52942f9a467d49d5051c7011e673144f26b6440d97a4eddd74636b539b2aa1de",
+  "raw_entry": "Package: ldap2zone\nSource: ldap2zone (0.2-12)\nVersion: 0.2-12+b1\nInstalled-Size: 64\nMaintainer: Debian Edu Packaging Team <debian-edu-pkg-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libldap-2.5-0 (>= 2.5.4), bind9\nConflicts: ldapdns\nDescription: Extract DNS zones from LDAP trees\nHomepage: https://oss.gonicus.de/labs/gosa\nDescription-md5: d50c04cde0e2246050329bcf3ab97746\nTag: admin::configuring, implemented-in::c, interface::commandline,\n protocol::ldap, role::program, system::server, use::converting,\n works-with-format::ldif\nSection: utils\nPriority: optional\nFilename: pool/main/l/ldap2zone/ldap2zone_0.2-12+b1_amd64.deb\nSize: 16432\nMD5sum: 7ae677f7729c185d11075562fcc222b5\nSHA256: 52942f9a467d49d5051c7011e673144f26b6440d97a4eddd74636b539b2aa1de"
+}

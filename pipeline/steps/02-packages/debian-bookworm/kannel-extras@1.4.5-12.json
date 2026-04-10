@@ -1,0 +1,8 @@
+{
+  "package_id": "kannel-extras@1.4.5-12",
+  "homepage": "https://www.kannel.org/",
+  "maintainer": "Chris Hofstaedtler <zeha@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a407fb9dd943f42de72e0a43628213592731e22bffc13961905ac3aeb07484cf",
+  "raw_entry": "Package: kannel-extras\nSource: kannel\nVersion: 1.4.5-12\nInstalled-Size: 17158\nMaintainer: Chris Hofstaedtler <zeha@debian.org>\nArchitecture: amd64\nDepends: kannel (= 1.4.5-12), perl:any, libc6 (>= 2.34), libct4 (>= 0.64), libhiredis0.14 (>= 0.14.0), libmariadb3 (>= 3.0.0), libpcre3, libpq5, libsqlite3-0 (>= 3.5.9), libssl3 (>= 3.0.0), libxml2 (>= 2.7.4)\nSuggests: python\nDescription: WAP and SMS gateway extras\nHomepage: https://www.kannel.org/\nDescription-md5: 62f84bcc8e8fc61a8605dcead04575db\nTag: role::app-data\nSection: net\nPriority: optional\nFilename: pool/main/k/kannel/kannel-extras_1.4.5-12_amd64.deb\nSize: 1724320\nMD5sum: aa706b1837783c7aa744b7cf78cbb311\nSHA256: a407fb9dd943f42de72e0a43628213592731e22bffc13961905ac3aeb07484cf"
+}

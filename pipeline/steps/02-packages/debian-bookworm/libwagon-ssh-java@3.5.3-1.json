@@ -1,0 +1,8 @@
+{
+  "package_id": "libwagon-ssh-java@3.5.3-1",
+  "homepage": "http://maven.apache.org/wagon/",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f7c441021efc052cfcec83898d32b6d5683e800cdc9bcf18fbacb1e55c09b06a",
+  "raw_entry": "Package: libwagon-ssh-java\nSource: wagon\nVersion: 3.5.3-1\nInstalled-Size: 107\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libwagon-java (<< 3.0.0-2~)\nDepends: libjsch-agent-proxy-java, libjsch-java, libplexus-interactivity-api-java, libslf4j-java, libwagon-provider-api-java (>= 3.5.3-1)\nBreaks: libwagon-java (<< 3.0.0-2~)\nDescription: Artifact transport abstraction used in Maven (SSH providers)\nHomepage: http://maven.apache.org/wagon/\nDescription-md5: b613e06c8387cc42ecf11c7012ecc0d3\nSection: java\nPriority: optional\nFilename: pool/main/w/wagon/libwagon-ssh-java_3.5.3-1_all.deb\nSize: 52288\nMD5sum: 52d19faaa93f6c6be80701950f35762e\nSHA256: f7c441021efc052cfcec83898d32b6d5683e800cdc9bcf18fbacb1e55c09b06a"
+}

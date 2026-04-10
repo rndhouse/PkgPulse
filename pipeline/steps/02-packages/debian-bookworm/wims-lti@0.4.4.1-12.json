@@ -1,0 +1,8 @@
+{
+  "package_id": "wims-lti@0.4.4.1-12",
+  "homepage": "https://github.com/PremierLangage/wims-lti",
+  "maintainer": "Georges Khaznadar <georgesk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "702bf23d979646c281ecc4ab124493bd5a0b213e455dbb25fa3da82370b5a4ec",
+  "raw_entry": "Package: wims-lti\nVersion: 0.4.4.1-12\nInstalled-Size: 380\nMaintainer: Georges Khaznadar <georgesk@debian.org>\nArchitecture: all\nDepends: debconf (>= 0.5) | debconf-2.0, python3, python3-apscheduler, python3-oauthlib, python3-django, python3-lti, python3-redis, python3-pymongo, python3-memcache, python3-defusedxml, python3-httplib2, python3-wimsapi, libjs-bootstrap, libjs-jquery, fonts-font-awesome, libjs-popper.js, adduser, apache2, libapache2-mod-wsgi-py3, sqlite3, acl\nSuggests: wims\nEnhances: wims\nDescription: gateway server that links LMSs to WIMS servers, using LTI\nHomepage: https://github.com/PremierLangage/wims-lti\nDescription-md5: 53fe6676135b3fad3d8509a7a66ac4ab\nTag: implemented-in::python, interface::daemon, role::program\nSection: web\nPriority: optional\nFilename: pool/main/w/wims-lti/wims-lti_0.4.4.1-12_all.deb\nSize: 50412\nMD5sum: 05d2a42fcac020465815e148b0a1c20a\nSHA256: 702bf23d979646c281ecc4ab124493bd5a0b213e455dbb25fa3da82370b5a4ec"
+}

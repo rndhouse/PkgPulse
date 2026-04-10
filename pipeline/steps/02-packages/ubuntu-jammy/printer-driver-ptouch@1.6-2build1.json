@@ -1,0 +1,8 @@
+{
+  "package_id": "printer-driver-ptouch@1.6-2build1",
+  "homepage": "https://github.com/philpem/printer-driver-ptouch",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Printing Team <debian-printing@lists.debian.org>",
+  "sha256": "1349841d2f7d2010383e4af82754cdf00a94783cb821949fd5fea6a90a157521",
+  "raw_entry": "Package: printer-driver-ptouch\nArchitecture: amd64\nVersion: 1.6-2build1\nPriority: optional\nSection: text\nSource: ptouch-driver\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Printing Team <debian-printing@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 65\nDepends: ghostscript, python3:any, xz-utils, libc6 (>= 2.34), libcups2 (>= 2.3~b6)\nFilename: pool/main/p/ptouch-driver/printer-driver-ptouch_1.6-2build1_amd64.deb\nSize: 25084\nMD5sum: 5bedcac69b4a68a6506c8d292a7cb7e6\nSHA1: 31c6e5ba8143baebe6a11a427586200fce211f72\nSHA256: 1349841d2f7d2010383e4af82754cdf00a94783cb821949fd5fea6a90a157521\nSHA512: 91c236f145f06aa784332546ce7db291773db9e647a6648388ceb01095b525f673b7b06ef55d948d5b2b178ac08d8b23f9556b38efb9cdc4c841ad0836ea4faa\nHomepage: https://github.com/philpem/printer-driver-ptouch\nDescription: printer driver Brother P-touch label printers\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-desktop-raspi, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 8ace29fc51cc26f5b17212bea077277c"
+}

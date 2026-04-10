@@ -1,0 +1,8 @@
+{
+  "package_id": "dhis-client@5.5-6",
+  "homepage": "http://www.dhis.org/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5987e4d156e24d6d36632313eb4594d519b42340fe744736a43d166cc9495896",
+  "raw_entry": "Package: dhis-client\nVersion: 5.5-6\nInstalled-Size: 75\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: dhid (<< 5.1-5)\nProvides: dhid\nDepends: libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg1), debconf (>= 0.5.00) | debconf-2.0\nRecommends: dhis-tools-genkeys\nConflicts: dhid (<< 5.1-5)\nDescription: Dynamic Host Information System - client\nHomepage: http://www.dhis.org/\nDescription-md5: 2f7383bcfc42f0c60f1fcaf0d1baa02d\nTag: implemented-in::c, interface::commandline, network::client,\n protocol::ip, role::program\nSection: net\nPriority: optional\nFilename: pool/main/d/dhis-client/dhis-client_5.5-6_amd64.deb\nSize: 23840\nMD5sum: 740d3bd13c5e3c2383882aa3b888f7f7\nSHA256: 5987e4d156e24d6d36632313eb4594d519b42340fe744736a43d166cc9495896"
+}

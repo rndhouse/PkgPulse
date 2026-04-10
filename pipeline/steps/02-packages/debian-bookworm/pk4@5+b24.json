@@ -1,0 +1,8 @@
+{
+  "package_id": "pk4@5+b24",
+  "homepage": null,
+  "maintainer": "Michael Stapelberg <stapelberg@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1810b31c6fba4f652fd586e410b2d4969690823c24c9ca954c737f83b0aa3b3f",
+  "raw_entry": "Package: pk4\nSource: pk4 (5)\nVersion: 5+b24\nInstalled-Size: 15358\nMaintainer: Michael Stapelberg <stapelberg@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), debian-keyring, devscripts, dpkg-dev, systemd-sysv\nRecommends: sbuild\nDescription: make available the Debian source package producing the specified package\nBuilt-Using: golang-1.19 (= 1.19.8-2), golang-go.crypto (= 1:0.4.0-1), golang-golang-x-sync (= 0.1.0-1), golang-pault-go-debian (= 0.9-2), golang-pault-go-topsort (= 0.0~git20160529.f98d2ad-2)\nDescription-md5: 12a79bced01106d10b2470230cf64166\nSection: utils\nPriority: optional\nFilename: pool/main/p/pk4/pk4_5+b24_amd64.deb\nSize: 2823204\nMD5sum: dde421dc83077f6e1ef2190d1dd3f61f\nSHA256: 1810b31c6fba4f652fd586e410b2d4969690823c24c9ca954c737f83b0aa3b3f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net22@21.11-1build1",
+  "homepage": "https://dpdk.org/doc/guides/prog_guide/overview.html?highlight=librte_net#librte-net",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "sha256": "e41671bef1f9e66f8ebf6fcaac2912cd100df447d1e45466bc705b1642015d41",
+  "raw_entry": "Package: librte-net22\nArchitecture: amd64\nVersion: 21.11-1build1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: dpdk\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 72\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal22 (>= 21.11), librte-kvargs22 (>= 18.08), librte-mbuf22 (>= 21.11), librte-mempool22 (>= 21.11), librte-ring22 (>= 21.11), librte-telemetry22 (>= 21.08)\nConflicts: libdpdk0\nFilename: pool/main/d/dpdk/librte-net22_21.11-1build1_amd64.deb\nSize: 12294\nMD5sum: 0ac17d792bd7a41c80f57b30e6dacfcd\nSHA1: e0b730e20846bf21f7727ac28df0b36aaeccecb3\nSHA256: e41671bef1f9e66f8ebf6fcaac2912cd100df447d1e45466bc705b1642015d41\nSHA512: 25e175c54976dc53a9aa334c52fad0e33137c8a4f5c44cc2c019ed17d075a1c125489f1cdae6d12322d69020d99b36e3cd91d06b7c4041ac47a8b63b6567a29f\nHomepage: https://dpdk.org/doc/guides/prog_guide/overview.html?highlight=librte_net#librte-net\nDescription: Data Plane Development Kit (librte-net runtime library)\nDescription-md5: 7ffc78e3078b40286664736d587d8ff7"
+}

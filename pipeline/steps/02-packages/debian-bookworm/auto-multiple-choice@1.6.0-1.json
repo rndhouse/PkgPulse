@@ -1,0 +1,8 @@
+{
+  "package_id": "auto-multiple-choice@1.6.0-1",
+  "homepage": "http://www.auto-multiple-choice.net/",
+  "maintainer": "Alexis Bienvenüe <pado@passoire.fr>",
+  "original_maintainer": null,
+  "sha256": "9bfaf81581b2b80ced6b155f7fa90af864b601c78d848342a13bfa2b382a1d4f",
+  "raw_entry": "Package: auto-multiple-choice\nVersion: 1.6.0-1\nInstalled-Size: 126\nMaintainer: Alexis Bienvenüe <pado@passoire.fr>\nArchitecture: amd64\nReplaces: auto-multiple-choice-common (<< 1.3.0-1)\nDepends: libc6 (>= 2.34), libcairo2 (>= 1.12.0), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.16.0), libopencv-core406 (>= 4.6.0+dfsg), libopencv-imgcodecs406 (>= 4.6.0+dfsg), libopencv-imgproc406 (>= 4.6.0+dfsg), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libpoppler-glib8 (>= 0.22.1), libstdc++6 (>= 5.2), perl, auto-multiple-choice-common (= 1.6.0-1)\nRecommends: auto-multiple-choice-doc (= 1.6.0-1)\nSuggests: texstudio | texmaker | kile, libreoffice-calc\nBreaks: auto-multiple-choice-common (<< 1.3.0-1)\nDescription: Auto Multiple Choice - multiple choice papers management\nHomepage: http://www.auto-multiple-choice.net/\nDescription-md5: 0993a6d966114ad2c83df44de9dec7d5\nTag: hardware::printer, hardware::scanner, implemented-in::perl,\n interface::commandline, interface::graphical, interface::x11,\n role::program, uitoolkit::gtk, use::learning, use::scanning,\n use::typesetting, use::viewing, works-with-format::tex,\n works-with::text, x11::application\nSection: education\nPriority: optional\nFilename: pool/main/a/auto-multiple-choice/auto-multiple-choice_1.6.0-1_amd64.deb\nSize: 39412\nMD5sum: 909a72b80e012b02bb6ba2f944bd747a\nSHA256: 9bfaf81581b2b80ced6b155f7fa90af864b601c78d848342a13bfa2b382a1d4f"
+}

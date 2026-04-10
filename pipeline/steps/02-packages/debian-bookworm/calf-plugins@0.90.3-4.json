@@ -1,0 +1,8 @@
+{
+  "package_id": "calf-plugins@0.90.3-4",
+  "homepage": "https://calf-studio-gear.org/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "22ab015248af7791da1f4472244ef836e371aabf4b43594f4f6c6cd7b73800cc",
+  "raw_entry": "Package: calf-plugins\nSource: calf\nVersion: 0.90.3-4\nInstalled-Size: 23307\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nReplaces: calf-ladspa\nProvides: lv2-plugin\nDepends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libexpat1 (>= 2.0.1), libfluidsynth3 (>= 2.0.5), libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.16.0), libgtk2.0-0 (>= 2.24.0), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, libstdc++6 (>= 11)\nRecommends: gtk2-engines-pixbuf\nSuggests: ladish\nConflicts: calf-ladspa\nDescription: Calf Studio Gear - audio effects and sound generators\nHomepage: https://calf-studio-gear.org/\nDescription-md5: abe205afc21c5202c4783612ae4d43c4\nTag: interface::graphical, interface::x11, role::plugin, role::program,\n uitoolkit::gtk, works-with::audio, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/c/calf/calf-plugins_0.90.3-4_amd64.deb\nSize: 13338512\nMD5sum: 68c38bfa99e9ec2bdb70fcfd58bb4a77\nSHA256: 22ab015248af7791da1f4472244ef836e371aabf4b43594f4f6c6cd7b73800cc"
+}

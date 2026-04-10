@@ -1,0 +1,8 @@
+{
+  "package_id": "libkgantt2@2.8.0-1",
+  "homepage": "https://cgit.kde.org/kdiagram.git",
+  "maintainer": "Debian KDE Extras Team <pkg-kde-extras@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c73b62df40da98d2687d834a206a94899a851e82a7c19fd0373117aba60c2a4e",
+  "raw_entry": "Package: libkgantt2\nSource: kdiagram\nVersion: 2.8.0-1\nInstalled-Size: 552\nMaintainer: Debian KDE Extras Team <pkg-kde-extras@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5printsupport5 (>= 5.12.0~), libqt5widgets5 (>= 5.12.0~), libstdc++6 (>= 5.2)\nRecommends: libkgantt2-l10n (= 2.8.0-1)\nDescription: library for creating Gantt diagrams (shared library)\nMulti-Arch: same\nHomepage: https://cgit.kde.org/kdiagram.git\nDescription-md5: 5672966bdfb082a5687c5da49bb612f3\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/kdiagram/libkgantt2_2.8.0-1_amd64.deb\nSize: 137740\nMD5sum: 5dabfbc32fb34eafe03b2c3c0dfaa2ef\nSHA256: c73b62df40da98d2687d834a206a94899a851e82a7c19fd0373117aba60c2a4e"
+}

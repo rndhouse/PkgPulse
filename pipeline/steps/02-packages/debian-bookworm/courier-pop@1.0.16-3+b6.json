@@ -1,0 +1,8 @@
+{
+  "package_id": "courier-pop@1.0.16-3+b6",
+  "homepage": "http://www.courier-mta.org/",
+  "maintainer": "Markus Wanner <markus@bluegap.ch>",
+  "original_maintainer": null,
+  "sha256": "c05aa4cebc1f501377a1f814cc65a78cb465c1f3ea143ff009f581ea7fbccbb8",
+  "raw_entry": "Package: courier-pop\nSource: courier (1.0.16-3)\nVersion: 1.0.16-3+b6\nInstalled-Size: 270\nMaintainer: Markus Wanner <markus@bluegap.ch>\nArchitecture: amd64\nReplaces: courier-pop-ssl (<< 0.75.0-1~), pop3-server\nProvides: pop3-server\nDepends: courier-base (= 1.0.16-3+b6), debconf | debconf-2.0, default-mta | mail-transport-agent, sysvinit-utils (>= 2.88dsf-50) | init-d-script, courier-authlib (>= 0.71), libc6 (>= 2.34), libcourier-unicode4 (>= 2.1.2), libidn12 (>= 1.13)\nSuggests: courier-doc, mail-reader\nConflicts: pop3-server\nBreaks: courier-pop-ssl (<< 0.75.0-1~)\nDescription: Courier mail server - POP3 server\nHomepage: http://www.courier-mta.org/\nDescription-md5: 89ea9794c711647b9c31923297fd27c5\nTag: interface::daemon, mail::pop, network::server, network::service,\n protocol::pop3, role::program, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/c/courier/courier-pop_1.0.16-3+b6_amd64.deb\nSize: 130440\nMD5sum: 3fe3f07b228cbed3a76db3e30e427f6e\nSHA256: c05aa4cebc1f501377a1f814cc65a78cb465c1f3ea143ff009f581ea7fbccbb8"
+}

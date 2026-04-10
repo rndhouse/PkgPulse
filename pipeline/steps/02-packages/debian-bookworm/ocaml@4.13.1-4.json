@@ -1,0 +1,8 @@
+{
+  "package_id": "ocaml@4.13.1-4",
+  "homepage": "https://ocaml.org/",
+  "maintainer": "Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "98ca43adc3edb8994bb89830e51b3bdb7d25449db41a5702cf8ff39696c404ea",
+  "raw_entry": "Package: ocaml\nVersion: 4.13.1-4\nInstalled-Size: 285421\nMaintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>\nArchitecture: amd64\nReplaces: ocaml-nox (<< 4.13)\nProvides: libseq-ocaml-dev, libstdlib-shims-ocaml-dev, libuchar-ocaml-dev, ocaml-4.13.1, ocaml-best-compilers (= 4.13.1-4), ocaml-native-compilers (= 4.13.1-4)\nDepends: ocaml-interp (= 4.13.1-4), libncurses-dev, gcc, binutils, libc6 (>= 2.35), ocaml-base-4.13.1\nRecommends: ocaml-man, file\nSuggests: ocaml-doc, elpa-tuareg\nBreaks: ocaml-nox (<< 4.13)\nDescription: ML language implementation with a class-based object system\nHomepage: https://ocaml.org/\nDescription-md5: cd93523c79e01d09a2d592898dd5d034\nTag: devel::compiler, devel::interpreter, devel::lang:ocaml,\n implemented-in::ocaml, role::program, uitoolkit::ncurses\nSection: ocaml\nPriority: optional\nFilename: pool/main/o/ocaml/ocaml_4.13.1-4_amd64.deb\nSize: 72145688\nMD5sum: 9d534010cb0da34a626fd3fdd47a8a04\nSHA256: 98ca43adc3edb8994bb89830e51b3bdb7d25449db41a5702cf8ff39696c404ea"
+}

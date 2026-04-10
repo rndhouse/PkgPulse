@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-github-pborman-uuid-dev@1.2.0-2",
+  "homepage": "https://github.com/pborman/uuid",
+  "maintainer": "Debian Go Packaging Team <pkg-go-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7de4695400b25872f2f547810f7b633fab5e2000f61bb24068f7a818b3e8a5e3",
+  "raw_entry": "Package: golang-github-pborman-uuid-dev\nSource: golang-github-pborman-uuid\nVersion: 1.2.0-2\nInstalled-Size: 63\nMaintainer: Debian Go Packaging Team <pkg-go-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: golang-uuid-dev (<< 0.0+git20150824.0.cccd189-1~)\nProvides: golang-uuid-dev\nDepends: golang-github-google-uuid-dev\nBreaks: golang-uuid-dev (<< 0.0+git20150824.0.cccd189-1~)\nDescription: Go bindings to work with UUIDs\nHomepage: https://github.com/pborman/uuid\nDescription-md5: 946b8e48a66a79827d0918a1a3135114\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-github-pborman-uuid/golang-github-pborman-uuid-dev_1.2.0-2_all.deb\nSize: 12192\nMD5sum: 29a7c81a42714a07025af52f025e7718\nSHA256: 7de4695400b25872f2f547810f7b633fab5e2000f61bb24068f7a818b3e8a5e3"
+}

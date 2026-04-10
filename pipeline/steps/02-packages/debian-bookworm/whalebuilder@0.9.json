@@ -1,0 +1,8 @@
+{
+  "package_id": "whalebuilder@0.9",
+  "homepage": "https://www.uhoreg.ca/programming/debian/whalebuilder",
+  "maintainer": "Hubert Chathi <uhoreg@debian.org>",
+  "original_maintainer": null,
+  "sha256": "fbcf91bd346d811338e31c034bc29482c165e7ced9d4058989890de7105c8e0b",
+  "raw_entry": "Package: whalebuilder\nVersion: 0.9\nInstalled-Size: 56\nMaintainer: Hubert Chathi <uhoreg@debian.org>\nArchitecture: all\nDepends: ruby (>= 1:2.7), ruby-gpgme, ruby-debian, docker.io | docker-ce\nRecommends: debootstrap, eatmydata, fakeroot\nSuggests: xserver-xephyr | xpra\nDescription: Debian package builder using Docker\nHomepage: https://www.uhoreg.ca/programming/debian/whalebuilder\nDescription-md5: 11fd42d3a130f8ebedf1309c2d2f44c6\nSection: devel\nPriority: optional\nFilename: pool/main/w/whalebuilder/whalebuilder_0.9_all.deb\nSize: 15516\nMD5sum: 0b13baa46f75f2781af90bfef095e741\nSHA256: fbcf91bd346d811338e31c034bc29482c165e7ced9d4058989890de7105c8e0b"
+}

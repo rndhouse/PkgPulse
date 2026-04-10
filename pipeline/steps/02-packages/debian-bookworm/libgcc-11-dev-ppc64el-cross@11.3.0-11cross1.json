@@ -1,0 +1,8 @@
+{
+  "package_id": "libgcc-11-dev-ppc64el-cross@11.3.0-11cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "567a85c4010c3af3923356fbdc01b0af90288774eab5244340a39c406c486346",
+  "raw_entry": "Package: libgcc-11-dev-ppc64el-cross\nSource: gcc-11-cross (17)\nVersion: 11.3.0-11cross1\nInstalled-Size: 11845\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nReplaces: libtsan0-ppc64el-cross (<< 11.2.0-11)\nDepends: gcc-11-cross-base (>= 11.3.0-11), libgcc-s1-ppc64el-cross (>= 11.3.0-11cross1), libgomp1-ppc64el-cross (>= 11.3.0-11cross1), libitm1-ppc64el-cross (>= 11.3.0-11cross1), libatomic1-ppc64el-cross (>= 11.3.0-11cross1), libasan6-ppc64el-cross (>= 11.3.0-11cross1), liblsan0-ppc64el-cross (>= 11.3.0-11cross1), libtsan0-ppc64el-cross (>= 11.3.0-11cross1), libubsan1-ppc64el-cross (>= 11.3.0-11cross1), libquadmath0-ppc64el-cross (>= 11.3.0-11cross1)\nRecommends: libc6-dev-ppc64el-cross (>= 2.23-1~)\nBreaks: libtsan0-ppc64el-cross (<< 11.2.0-11)\nDescription: GCC support library (development files)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-11 (= 11.3.0-11)\nDescription-md5: 4ab7cb439b47e1d0796fbaf8447229ac\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gcc-11-cross/libgcc-11-dev-ppc64el-cross_11.3.0-11cross1_all.deb\nSize: 1271912\nMD5sum: 3ec06e2b6016734bc7e91cab8d515827\nSHA256: 567a85c4010c3af3923356fbdc01b0af90288774eab5244340a39c406c486346"
+}

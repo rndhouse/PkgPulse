@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-rustc-demangle+compiler-builtins-dev@0.1.21-1",
+  "homepage": "https://github.com/alexcrichton/rustc-demangle",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "122ec9467ac1f35e5452fd289ac49a2817162f1e7a9ee19252954d0d249d7fdb",
+  "raw_entry": "Package: librust-rustc-demangle+compiler-builtins-dev\nSource: rust-rustc-demangle\nVersion: 0.1.21-1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-rustc-demangle-0+compiler-builtins-dev (= 0.1.21-1), librust-rustc-demangle-0.1+compiler-builtins-dev (= 0.1.21-1), librust-rustc-demangle-0.1.21+compiler-builtins-dev (= 0.1.21-1)\nDepends: librust-rustc-demangle-dev (= 0.1.21-1), librust-compiler-builtins-0.1+default-dev (>= 0.1.2-~~)\nDescription: Rust compiler symbol demangling - feature \"compiler_builtins\"\nMulti-Arch: same\nHomepage: https://github.com/alexcrichton/rustc-demangle\nDescription-md5: cc136d3c7a3837d8ea1858691ed2705a\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-rustc-demangle/librust-rustc-demangle+compiler-builtins-dev_0.1.21-1_amd64.deb\nSize: 1240\nMD5sum: 4d687a9f7aaa41284aeb48625cad4620\nSHA256: 122ec9467ac1f35e5452fd289ac49a2817162f1e7a9ee19252954d0d249d7fdb"
+}

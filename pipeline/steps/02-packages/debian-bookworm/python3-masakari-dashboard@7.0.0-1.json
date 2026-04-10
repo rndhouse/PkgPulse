@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-masakari-dashboard@7.0.0-1",
+  "homepage": "https://opendev.org/openstack/masakari-dashboard",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f740193f5b90d50ea3d7b3c1abc04efe6ac168f8f620ebbb0b8097059807f772",
+  "raw_entry": "Package: python3-masakari-dashboard\nSource: masakari-dashboard\nVersion: 7.0.0-1\nInstalled-Size: 185\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: openstack-dashboard (>= 3:20.0.0+git2020.09.21.27036cc0eb), python3-openstacksdk, python3-pbr, python3-yaml, python3-django-horizon, python3:any\nBreaks: python3-django-horizon (<< 3:19.2.0-2~)\nDescription: OpenStack Virtual Machine High Availability (VMHA) - dashboard plugin\nHomepage: https://opendev.org/openstack/masakari-dashboard\nDescription-md5: eb30673829e23ccfb2690ebb36176061\nSection: python\nPriority: optional\nFilename: pool/main/m/masakari-dashboard/python3-masakari-dashboard_7.0.0-1_all.deb\nSize: 20656\nMD5sum: 17f24d1448eddc9872cbed5fdbbf9baf\nSHA256: f740193f5b90d50ea3d7b3c1abc04efe6ac168f8f620ebbb0b8097059807f772"
+}

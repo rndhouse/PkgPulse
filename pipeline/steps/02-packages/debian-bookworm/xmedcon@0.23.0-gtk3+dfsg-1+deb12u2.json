@@ -1,0 +1,8 @@
+{
+  "package_id": "xmedcon@0.23.0-gtk3+dfsg-1+deb12u2",
+  "homepage": "https://xmedcon.sourceforge.net/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1b1afa5f13759142ebd4fa189913eab24352a87a0bdb73ae4fb1b45f8612650c",
+  "raw_entry": "Package: xmedcon\nVersion: 0.23.0-gtk3+dfsg-1+deb12u2\nInstalled-Size: 213\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcairo2 (>= 1.10.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.16.0), libgtk-3-0 (>= 3.21.4), libmdc3 (>= 0.23.0-gtk3+dfsg)\nRecommends: medcon\nDescription: Medical Image (DICOM, ECAT, ...) conversion tool (GUI)\nHomepage: https://xmedcon.sourceforge.net/\nDescription-md5: b40c0fc98589850925479a578c1a440f\nTag: field::biology, implemented-in::c, interface::commandline,\n interface::graphical, interface::x11, role::program, scope::utility,\n uitoolkit::gtk, use::converting, works-with::image,\n works-with::image:raster, x11::application\nSection: graphics\nPriority: optional\nFilename: pool/main/x/xmedcon/xmedcon_0.23.0-gtk3+dfsg-1+deb12u2_amd64.deb\nSize: 67232\nMD5sum: b9e18ef76ab8e6341466c6646cfe3cfd\nSHA256: 1b1afa5f13759142ebd4fa189913eab24352a87a0bdb73ae4fb1b45f8612650c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "dropbear-bin@2022.83-1+deb12u3",
+  "homepage": "https://matt.ucc.asn.au/dropbear/dropbear.html",
+  "maintainer": "Guilhem Moulin <guilhem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "44ac9aaae0105bca66ea4d457852bf97020ccab33d5c088b0e5c8668891290a0",
+  "raw_entry": "Package: dropbear-bin\nSource: dropbear\nVersion: 2022.83-1+deb12u3\nInstalled-Size: 567\nMaintainer: Guilhem Moulin <guilhem@debian.org>\nArchitecture: amd64\nReplaces: dropbear (<< 2015.68-1)\nProvides: ssh-server\nDepends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libtomcrypt1 (>= 1.18.2), libtommath1 (>= 1.2.0), zlib1g (>= 1:1.1.4)\nSuggests: openssh-client\nBreaks: dropbear (<< 2015.68-1)\nDescription: lightweight SSH2 server and client - command line tools\nMulti-Arch: foreign\nHomepage: https://matt.ucc.asn.au/dropbear/dropbear.html\nDescription-md5: fd6d59a6fb8335f77ba5a60987d1c735\nSection: net\nPriority: optional\nFilename: pool/main/d/dropbear/dropbear-bin_2022.83-1+deb12u3_amd64.deb\nSize: 155520\nMD5sum: f69b118ed26647a14cdc24d07a56f79f\nSHA256: 44ac9aaae0105bca66ea4d457852bf97020ccab33d5c088b0e5c8668891290a0"
+}

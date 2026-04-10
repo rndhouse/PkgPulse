@@ -1,0 +1,8 @@
+{
+  "package_id": "armagetronad-dedicated@0.2.9.1.0-3",
+  "homepage": "https://armagetronad.org",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6ad54bc3cac560fea5bdee32a763c571d43c6355aa45a55775705b8a3371041a",
+  "raw_entry": "Package: armagetronad-dedicated\nSource: armagetronad\nVersion: 0.2.9.1.0-3\nInstalled-Size: 1987\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: adduser, armagetronad-common (= 0.2.9.1.0-3), lsb-base (>= 3.0-6), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11), libxml2 (>= 2.8.0)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: dedicated game server for Armagetron Advanced\nHomepage: https://armagetronad.org\nDescription-md5: 729ef16a08d7363b8d4f0b99c613eb67\nTag: game::arcade, implemented-in::c++, interface::graphical, interface::x11,\n network::server, role::program, use::gameplaying, x11::application\nSection: games\nPriority: optional\nFilename: pool/main/a/armagetronad/armagetronad-dedicated_0.2.9.1.0-3_amd64.deb\nSize: 704096\nMD5sum: 1e3a0d3363a344889feed7a60cfdfa8b\nSHA256: 6ad54bc3cac560fea5bdee32a763c571d43c6355aa45a55775705b8a3371041a"
+}

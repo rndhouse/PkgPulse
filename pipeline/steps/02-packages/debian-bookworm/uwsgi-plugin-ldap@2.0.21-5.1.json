@@ -1,0 +1,8 @@
+{
+  "package_id": "uwsgi-plugin-ldap@2.0.21-5.1",
+  "homepage": "http://projects.unbit.it/uwsgi/",
+  "maintainer": "uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9e5d5bb1be6f3ba4996acd43f8336c4589464631acb23e9385f141d07108d0bb",
+  "raw_entry": "Package: uwsgi-plugin-ldap\nSource: uwsgi\nVersion: 2.0.21-5.1\nInstalled-Size: 75\nMaintainer: uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: uwsgi-core (= 2.0.21-5.1), libc6 (>= 2.14), libldap-2.5-0 (>= 2.5.4)\nDescription: LDAP plugin for uWSGI\nHomepage: http://projects.unbit.it/uwsgi/\nDescription-md5: 1e50c20e96d37c14871bcd9945bf5e9b\nSection: web\nPriority: optional\nFilename: pool/main/u/uwsgi/uwsgi-plugin-ldap_2.0.21-5.1_amd64.deb\nSize: 39496\nMD5sum: 6962d7ba2cd1d4eeb0ba9fe9d9234fd6\nSHA256: 9e5d5bb1be6f3ba4996acd43f8336c4589464631acb23e9385f141d07108d0bb"
+}

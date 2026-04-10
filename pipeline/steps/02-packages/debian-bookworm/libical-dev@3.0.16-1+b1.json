@@ -1,0 +1,8 @@
+{
+  "package_id": "libical-dev@3.0.16-1+b1",
+  "homepage": "https://github.com/libical/libical",
+  "maintainer": "Nicolas Mora <babelouest@debian.org>",
+  "original_maintainer": null,
+  "sha256": "0875d010c98f0560f995bba49c7055031c081cb773974aff965857dfda86d9ad",
+  "raw_entry": "Package: libical-dev\nSource: libical3 (3.0.16-1)\nVersion: 3.0.16-1+b1\nInstalled-Size: 5087\nMaintainer: Nicolas Mora <babelouest@debian.org>\nArchitecture: amd64\nReplaces: libical3-dev (<< 3.0.1-5)\nProvides: libical3-dev\nDepends: gir1.2-ical-3.0 (= 3.0.16-1+b1), libical3 (= 3.0.16-1+b1), libicu-dev, libdb-dev\nBreaks: libical3-dev (<< 3.0.1-5)\nDescription: iCalendar library implementation in C (development)\nMulti-Arch: same\nHomepage: https://github.com/libical/libical\nDescription-md5: b25d9407fdbd7cb4237ea4499d48f2fc\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libi/libical3/libical-dev_3.0.16-1+b1_amd64.deb\nSize: 460032\nMD5sum: fc3b64ca6e6d5bc335b984bbff1800c7\nSHA256: 0875d010c98f0560f995bba49c7055031c081cb773974aff965857dfda86d9ad"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libcom-err2@1.46.5-2ubuntu1",
+  "homepage": "http://e2fsprogs.sourceforge.net",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Theodore Y. Ts'o <tytso@mit.edu>",
+  "sha256": "fee39a879c6f2f08a7f522c75ad71e18ee6ffafe056fb781336a7dd001ecd7a4",
+  "raw_entry": "Package: libcom-err2\nArchitecture: amd64\nVersion: 1.46.5-2ubuntu1\nMulti-Arch: same\nPriority: required\nSection: libs\nSource: e2fsprogs\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Theodore Y. Ts'o <tytso@mit.edu>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 101\nProvides: libcomerr2 (= 1.46.5-2ubuntu1)\nDepends: libc6 (>= 2.17)\nBreaks: libcomerr2 (<< 1.43.9-1~)\nReplaces: libcomerr2 (<< 1.43.9-1~)\nFilename: pool/main/e/e2fsprogs/libcom-err2_1.46.5-2ubuntu1_amd64.deb\nSize: 9846\nMD5sum: 0b64342f2674227bd98fbbe482f4f764\nSHA1: 3944c95556f48d4ec00de979fdd73988a745b2a4\nSHA256: fee39a879c6f2f08a7f522c75ad71e18ee6ffafe056fb781336a7dd001ecd7a4\nSHA512: 4d5bd4d84ef84a7b5f81e8e49e55c41680379884adf8ae3dfd4db76c5acf1b17793f531d3e1552bc1f5f4d39bbf166696cdfab88498bf1429a8d52091be42a9f\nHomepage: http://e2fsprogs.sourceforge.net\nDescription: common error description library\nTask: minimal, server-minimal\nDescription-md5: 5611f795c9947cfb9a2980a01506a1b9"
+}

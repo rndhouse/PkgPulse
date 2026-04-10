@@ -1,0 +1,8 @@
+{
+  "package_id": "runc@1.1.0-0ubuntu1",
+  "homepage": "https://github.com/opencontainers/runc",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Go Packaging Team <pkg-go-maintainers@lists.alioth.debian.org>",
+  "sha256": "cc19d81e01122e44d34fc53af90339549c09b2d6ba182fd437d4196c7024dde8",
+  "raw_entry": "Package: runc\nArchitecture: amd64\nVersion: 1.1.0-0ubuntu1\nBuilt-Using: golang-1.17 (= 1.17.3-1ubuntu1)\nPriority: extra\nSection: devel\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Go Packaging Team <pkg-go-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 17609\nDepends: libc6 (>= 2.34), libseccomp2 (>= 2.5.0)\nBreaks: docker.io (<= 1.13.1~ds1-2)\nFilename: pool/main/r/runc/runc_1.1.0-0ubuntu1_amd64.deb\nSize: 4086862\nMD5sum: 96dee3e4e4870c91f89b03ee0c625016\nSHA1: 75e571149c84f412555f013a3e5a98c2f2afea33\nSHA256: cc19d81e01122e44d34fc53af90339549c09b2d6ba182fd437d4196c7024dde8\nSHA512: b5277378036b3781341a6ca3f40b0f2534031749c8ed1b09597a8321936e942e1d377f30c622d6bd55a54f1382fd18d4632f787992f179222691d7cd0426766e\nHomepage: https://github.com/opencontainers/runc\nDescription: Open Container Project - runtime\nDescription-md5: a681cc11f1d5cbf09bfaf6eed3f0ea95"
+}

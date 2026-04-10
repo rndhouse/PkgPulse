@@ -1,0 +1,8 @@
+{
+  "package_id": "libmaeparser1@1.3.0-1",
+  "homepage": "https://www.schrodinger.com/maestro",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "58a65a87ab826cad1b36475835b732f60754a128d44e035b0ff8d094da82b853",
+  "raw_entry": "Package: libmaeparser1\nSource: schroedinger-maeparser\nVersion: 1.3.0-1\nInstalled-Size: 319\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libschroedinger-maeparser1\nDepends: libboost-iostreams1.74.0 (>= 1.74.0), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)\nBreaks: libschroedinger-maeparser1\nDescription: parser for Schrödinger Maestro files\nMulti-Arch: same\nHomepage: https://www.schrodinger.com/maestro\nDescription-md5: 0c56c722062e221fb65429cd41edc9b0\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/schroedinger-maeparser/libmaeparser1_1.3.0-1_amd64.deb\nSize: 88948\nMD5sum: 103d02ddeeec60315da1f73ab8f9cb63\nSHA256: 58a65a87ab826cad1b36475835b732f60754a128d44e035b0ff8d094da82b853"
+}

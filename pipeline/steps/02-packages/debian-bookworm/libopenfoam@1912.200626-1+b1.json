@@ -1,0 +1,8 @@
+{
+  "package_id": "libopenfoam@1912.200626-1+b1",
+  "homepage": "http://openfoam.com",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f804a7226daddd197924f151f08340320ecca17b71a9756703c9b58b5bdbb249",
+  "raw_entry": "Package: libopenfoam\nSource: openfoam (1912.200626-1)\nVersion: 1912.200626-1+b1\nInstalled-Size: 260363\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libboost-system1.74.0 (>= 1.74.0), libc6 (>= 2.33), libfftw3-double3 (>= 3.3.5), libgcc-s1 (>= 3.0), libopenmpi3 (>= 4.1.2), libptscotch-7.0 (>= 7.0.1), libscotch-7.0 (>= 7.0.1), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)\nDescription: Open source toolbox for Computational Fluid Dynamics (CFD) - libraries\nHomepage: http://openfoam.com\nDescription-md5: 03c5770cc760693bbb21400c29d6894b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/openfoam/libopenfoam_1912.200626-1+b1_amd64.deb\nSize: 43206376\nMD5sum: 282c3d2927ef512a09460b896b91b4fb\nSHA256: f804a7226daddd197924f151f08340320ecca17b71a9756703c9b58b5bdbb249"
+}

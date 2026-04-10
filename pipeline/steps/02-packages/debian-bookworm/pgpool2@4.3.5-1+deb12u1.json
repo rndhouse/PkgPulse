@@ -1,0 +1,8 @@
+{
+  "package_id": "pgpool2@4.3.5-1+deb12u1",
+  "homepage": "https://www.pgpool.net/mediawiki/index.php/Main_Page",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ef1dfec42b0f834367f8a9e71ac83241bea57d0a70b5b765464b8e32e2ec822e",
+  "raw_entry": "Package: pgpool2\nVersion: 4.3.5-1+deb12u1\nInstalled-Size: 6200\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nReplaces: pgpool\nDepends: libpgpool2 (= 4.3.5-1+deb12u1), lsb-base, postgresql-common, ucf, libc6 (>= 2.34), libldap-2.5-0 (>= 2.5.4), libmemcached11 (>= 1.1.4), libpam0g (>= 0.99.7.1), libpq5 (>= 9.1~), libssl3 (>= 3.0.0)\nPre-Depends: init-system-helpers (>= 1.54~)\nEnhances: postgresql\nConflicts: pgpool\nDescription: connection pool server and replication proxy for PostgreSQL\nHomepage: https://www.pgpool.net/mediawiki/index.php/Main_Page\nDescription-md5: db1da7136cd7647f1ce4a0a590fc0046\nTag: implemented-in::c, interface::daemon, network::load-balancing,\n network::server, protocol::db:psql, role::program, scope::application,\n suite::postgresql, use::proxying, works-with::db\nSection: database\nPriority: optional\nFilename: pool/main/p/pgpool2/pgpool2_4.3.5-1+deb12u1_amd64.deb\nSize: 1231256\nMD5sum: d3199fde375b89720641707e08745299\nSHA256: ef1dfec42b0f834367f8a9e71ac83241bea57d0a70b5b765464b8e32e2ec822e"
+}

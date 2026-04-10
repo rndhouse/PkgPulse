@@ -1,0 +1,8 @@
+{
+  "package_id": "aide@0.17.4-1",
+  "homepage": "https://aide.github.io",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Aide Maintainers <aide@packages.debian.org>",
+  "sha256": "a7cfc5e42c1cc8e5ab08c199b35adb240c528b74b1334491252e970b7bc7de43",
+  "raw_entry": "Package: aide\nArchitecture: amd64\nVersion: 0.17.4-1\nPriority: optional\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Aide Maintainers <aide@packages.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 231\nProvides: aide-binary\nDepends: libacl1 (>= 2.2.23), libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), libcap2 (>= 1:2.10), libext2fs2 (>= 1.46.2), libmhash2 (>= 0.9.9.9), libpcre3, libselinux1 (>= 3.1~), zlib1g (>= 1:1.1.4)\nRecommends: aide-common (= 0.17.4-1)\nSuggests: figlet\nReplaces: aide-dynamic, aide-xen\nFilename: pool/main/a/aide/aide_0.17.4-1_amd64.deb\nSize: 91508\nMD5sum: 5584a725d14f2a2711becab2fe62b065\nSHA1: 597e65382c3921112bbc15b1e947714f25da8017\nSHA256: a7cfc5e42c1cc8e5ab08c199b35adb240c528b74b1334491252e970b7bc7de43\nSHA512: 4c27feced172f66e5835cc57a07b19efec40f34bd85d3b8053833d98c325362041aee0254033ab83449079ec22b4b942b85ed40070e847f529cb71cbd7e775a3\nHomepage: https://aide.github.io\nDescription: Advanced Intrusion Detection Environment - dynamic binary\nDescription-md5: 1d70ba920a3b80bc791be197bf18814c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-geoip@2.1.1-6",
+  "homepage": "https://github.com/amishmm/pam_geoip",
+  "maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f5b576eb932df7dceafa11e9c64f4c617e6f589008d8ab4ae4de7d4ecb16b4bc",
+  "raw_entry": "Package: libpam-geoip\nSource: pam-geoip\nVersion: 2.1.1-6\nInstalled-Size: 55\nMaintainer: Patrick Matthäi <pmatthaei@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.29), libmaxminddb0 (>= 1.0.2), libpam0g (>= 0.99.7.1)\nSuggests: geoipupdate\nDescription: PAM module checking access of source IPs with a GeoIP2 database\nHomepage: https://github.com/amishmm/pam_geoip\nDescription-md5: f3d86399dec235aaf05ce4ff59b14f91\nSection: admin\nPriority: optional\nFilename: pool/main/p/pam-geoip/libpam-geoip_2.1.1-6_amd64.deb\nSize: 15712\nMD5sum: 08a0a82b7e4dec659d3bf89ed743af95\nSHA256: f5b576eb932df7dceafa11e9c64f4c617e6f589008d8ab4ae4de7d4ecb16b4bc"
+}

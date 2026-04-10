@@ -1,0 +1,8 @@
+{
+  "package_id": "liboping-dev@1.10.0-5+b1",
+  "homepage": "https://noping.cc",
+  "maintainer": "Sebastian Harl <tokkee@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1ac2a0d1c3dd12949524e1aee39ae11eef860e7f72886b5ad73a235f629cce16",
+  "raw_entry": "Package: liboping-dev\nSource: liboping (1.10.0-5)\nVersion: 1.10.0-5+b1\nInstalled-Size: 88\nMaintainer: Sebastian Harl <tokkee@debian.org>\nArchitecture: amd64\nReplaces: liboping0-dev\nDepends: liboping0 (= 1.10.0-5+b1)\nConflicts: liboping0-dev\nDescription: C/C++ library to generate ICMP ECHO_REQUESTs (development files)\nMulti-Arch: same\nHomepage: https://noping.cc\nDescription-md5: a26f6bd523cb990b2a189d424ccc838a\nTag: devel::lang:c, devel::library, implemented-in::c, protocol::ip,\n protocol::ipv6, role::devel-lib, role::program\nSection: libdevel\nPriority: optional\nFilename: pool/main/libo/liboping/liboping-dev_1.10.0-5+b1_amd64.deb\nSize: 44928\nMD5sum: 7b154eded194ccc4e099f4c457a58484\nSHA256: 1ac2a0d1c3dd12949524e1aee39ae11eef860e7f72886b5ad73a235f629cce16"
+}

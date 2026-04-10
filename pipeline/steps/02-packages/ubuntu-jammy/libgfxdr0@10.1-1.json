@@ -1,0 +1,8 @@
+{
+  "package_id": "libgfxdr0@10.1-1",
+  "homepage": "https://www.gluster.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "sha256": "ba6e00bc34bb296ff38183047b9f7238b2a0bae4fcb6dd6b1ad0251b2a7f84c8",
+  "raw_entry": "Package: libgfxdr0\nArchitecture: amd64\nVersion: 10.1-1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: glusterfs\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Patrick Matthäi <pmatthaei@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 113\nDepends: libc6 (>= 2.4), libtirpc3 (>= 1.1.4)\nBreaks: glusterfs-common (<< 5.2-2)\nReplaces: glusterfs-common (<< 5.2-2)\nFilename: pool/main/g/glusterfs/libgfxdr0_10.1-1_amd64.deb\nSize: 22142\nMD5sum: c46dad4fb0f3065c221fee4e10fde656\nSHA1: b8f93a81fa2607447b167017255070caa5ffb81c\nSHA256: ba6e00bc34bb296ff38183047b9f7238b2a0bae4fcb6dd6b1ad0251b2a7f84c8\nSHA512: be3a2908396db1891e2458668bd89832a8e8cf8aec51563d16b38c75f07cd7a5ad86c2f707e0e713405bfa8e921b1202af38f1bd0fe6e4a07b494f400e3076e0\nHomepage: https://www.gluster.org/\nDescription: GlusterFS libgfxdr shared library\nTask: samba-server, ubuntu-desktop-raspi, ubuntukylin-desktop\nDescription-md5: 59ddba6c67b08fc59cb4cedf967b0942"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "ros-image-proc@1.17.0-1+b2",
+  "homepage": "https://wiki.ros.org/image_pipeline",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b9117b1bac2b05a6e6a48757fac1ec2a20207224120225b1c56a05176f90270f",
+  "raw_entry": "Package: ros-image-proc\nSource: ros-image-pipeline (1.17.0-1)\nVersion: 1.17.0-1+b2\nInstalled-Size: 64\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libimage-proc-dev (<< 1.16.0-3)\nDepends: libimage-proc0d (>= 1.17.0), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libnodeletlib1d (>= 1.10.2), librosconsole3d (>= 1.14.3), libroscpp4d (>= 1.15.15+ds), libstdc++6 (>= 5.2), libxmlrpcpp3d (>= 1.15.15+ds)\nBreaks: libimage-proc-dev (<< 1.16.0-3)\nDescription: ROS image_proc node\nHomepage: https://wiki.ros.org/image_pipeline\nDescription-md5: e5dda32a265c707eefaf9fd4b6bdec79\nSection: utils\nPriority: optional\nFilename: pool/main/r/ros-image-pipeline/ros-image-proc_1.17.0-1+b2_amd64.deb\nSize: 17760\nMD5sum: ffbcf316a7cbd5683b48bb1120395150\nSHA256: b9117b1bac2b05a6e6a48757fac1ec2a20207224120225b1c56a05176f90270f"
+}

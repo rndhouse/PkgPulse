@@ -1,0 +1,8 @@
+{
+  "package_id": "ubuntu-advantage-desktop-daemon@1.8",
+  "homepage": "https://github.com/canonical/ubuntu-advantage-desktop-daemon",
+  "maintainer": "Robert Ancell <robert.ancell@canonical.com>",
+  "original_maintainer": null,
+  "sha256": "bd2bafa5dd846aab461ee40b1305516bbc02728d6d503ddcd78b10956ffe6767",
+  "raw_entry": "Package: ubuntu-advantage-desktop-daemon\nArchitecture: amd64\nVersion: 1.8\nPriority: optional\nSection: misc\nOrigin: Ubuntu\nMaintainer: Robert Ancell <robert.ancell@canonical.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 89\nProvides: ubuntu-advantage-daemon\nDepends: ubuntu-advantage-tools, libc6 (>= 2.34), libglib2.0-0 (>= 2.39.4), libjson-glib-1.0-0 (>= 1.5.2), libpolkit-gobject-1-0 (>= 0.99)\nConflicts: ubuntu-advantage-daemon\nReplaces: ubuntu-advantage-daemon\nFilename: pool/main/u/ubuntu-advantage-desktop-daemon/ubuntu-advantage-desktop-daemon_1.8_amd64.deb\nSize: 22056\nMD5sum: 88b634efe7f34ee878f443221735b0d4\nSHA1: ef8bff52d152895341b6f55a16d0f1613f73e1b3\nSHA256: bd2bafa5dd846aab461ee40b1305516bbc02728d6d503ddcd78b10956ffe6767\nSHA512: 84b02e2fc21e014080f91f04323bfd640265ace6bad16904f281a33dc14b2779e7acc2ed45e225afb9bb9f256d3f16fd9344a26e1c8fc335a965af9eb3713d87\nHomepage: https://github.com/canonical/ubuntu-advantage-desktop-daemon\nDescription: Daemon to allow access to ubuntu-advantage via D-Bus\nTask: ubuntu-desktop-minimal, ubuntu-desktop, xubuntu-core, xubuntu-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: cf40992ab6bf86b03b59e64fd283b7b6"
+}

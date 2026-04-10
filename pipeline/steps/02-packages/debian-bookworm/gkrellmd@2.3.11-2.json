@@ -1,0 +1,8 @@
+{
+  "package_id": "gkrellmd@2.3.11-2",
+  "homepage": "http://gkrellm.net/",
+  "maintainer": "Sandro Tosi <morph@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3662c00238ed53fe07f70f063607a6a90d1c7468110c5225a94902ab6cd799a2",
+  "raw_entry": "Package: gkrellmd\nSource: gkrellm\nVersion: 2.3.11-2\nInstalled-Size: 224\nMaintainer: Sandro Tosi <morph@debian.org>\nArchitecture: amd64\nReplaces: gkrellm-common (<= 2.2.7-5)\nDepends: adduser, libc6 (>= 2.15), libglib2.0-0 (>= 2.35.9), libsensors5 (>= 1:3.5.0)\nBreaks: gkrellm (<= 2.2.7-8), gkrellm-common (<= 2.2.7-5)\nDescription: GNU Krell Monitors Server\nHomepage: http://gkrellm.net/\nDescription-md5: 08607ba309948e20134f4aded447b339\nTag: interface::daemon, interface::graphical, interface::x11,\n network::server, role::program, suite::gkrellm, uitoolkit::gtk,\n use::monitor, x11::application\nSection: x11\nPriority: optional\nFilename: pool/main/g/gkrellm/gkrellmd_2.3.11-2_amd64.deb\nSize: 119408\nMD5sum: ada569be886b12945aeb97cd8d944217\nSHA256: 3662c00238ed53fe07f70f063607a6a90d1c7468110c5225a94902ab6cd799a2"
+}

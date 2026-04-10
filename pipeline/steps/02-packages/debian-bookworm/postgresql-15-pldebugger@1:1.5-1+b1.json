@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-pldebugger@1:1.5-1+b1",
+  "homepage": "https://git.postgresql.org/gitweb/?p=pldebugger.git",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fe6097008dd96593056dd317f41ee04283d1348d1cfcab6f7b158ec20b50ead7",
+  "raw_entry": "Package: postgresql-15-pldebugger\nSource: pldebugger (1:1.5-1)\nVersion: 1:1.5-1+b1\nInstalled-Size: 211\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nDepends: postgresql-15, postgresql-15-jit-llvm (>= 14), libc6 (>= 2.15)\nSuggests: pgadmin3 | pgadmin4\nDescription: PostgreSQL pl/pgsql Debugger API\nHomepage: https://git.postgresql.org/gitweb/?p=pldebugger.git\nDescription-md5: 9e75bff5cd495a23fd8c711ca4a0cbd3\nSection: database\nPriority: optional\nFilename: pool/main/p/pldebugger/postgresql-15-pldebugger_1.5-1+b1_amd64.deb\nSize: 85304\nMD5sum: ff42c401c886f786bd09b2617b5b58fe\nSHA256: fe6097008dd96593056dd317f41ee04283d1348d1cfcab6f7b158ec20b50ead7"
+}

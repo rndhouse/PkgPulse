@@ -1,0 +1,8 @@
+{
+  "package_id": "gobject-introspection@1.74.0-3",
+  "homepage": "https://wiki.gnome.org/GObjectIntrospection",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3b44eda1619b2c4484f414f68167e8b499cc8792e667bb2730ccdbdd21aef1e9",
+  "raw_entry": "Package: gobject-introspection\nVersion: 1.74.0-3\nInstalled-Size: 1634\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: dh-sequence-gir\nDepends: libc6 (>= 2.34), libffi8 (>= 3.4), libgirepository-1.0-1 (= 1.74.0-3), libgirepository-1.0-1-with-libffi8 (>= 1.62.0-4~), libglib2.0-0 (>= 2.74.0), python3 (<< 3.12), python3 (>= 3.11~), python3:any, libdpkg-perl, build-essential, python3-distutils, python3-mako, python3-markdown\nDescription: Generate interface introspection data for GObject libraries\nHomepage: https://wiki.gnome.org/GObjectIntrospection\nDescription-md5: 237f5e120c510b5b463f0799b240157e\nSection: devel\nPriority: optional\nFilename: pool/main/g/gobject-introspection/gobject-introspection_1.74.0-3_amd64.deb\nSize: 313588\nMD5sum: b7385a0aafdc71201c0aa9c0e63c7aac\nSHA256: 3b44eda1619b2c4484f414f68167e8b499cc8792e667bb2730ccdbdd21aef1e9"
+}

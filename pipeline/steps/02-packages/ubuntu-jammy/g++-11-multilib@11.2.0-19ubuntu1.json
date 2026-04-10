@@ -1,0 +1,8 @@
+{
+  "package_id": "g++-11-multilib@11.2.0-19ubuntu1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "eda4abae3200f36a1d4e77b95bceae41162649b6f4dd0e12cd6b73fb0f23f16e",
+  "raw_entry": "Package: g++-11-multilib\nArchitecture: amd64\nVersion: 11.2.0-19ubuntu1\nPriority: optional\nSection: devel\nSource: gcc-11\nOrigin: Ubuntu\nMaintainer: Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 6\nDepends: gcc-11-base (= 11.2.0-19ubuntu1), g++-11 (= 11.2.0-19ubuntu1), gcc-11-multilib (= 11.2.0-19ubuntu1), lib32stdc++-11-dev (= 11.2.0-19ubuntu1), libx32stdc++-11-dev (= 11.2.0-19ubuntu1)\nSuggests: lib32stdc++6-11-dbg (>= 11.2.0-19ubuntu1), libx32stdc++6-11-dbg (>= 11.2.0-19ubuntu1)\nFilename: pool/main/g/gcc-11/g++-11-multilib_11.2.0-19ubuntu1_amd64.deb\nSize: 882\nMD5sum: 98ddc592f37659ba35789bff247708cf\nSHA1: efbd29dd7fe7f040b5ee212440754c1dc3b98816\nSHA256: eda4abae3200f36a1d4e77b95bceae41162649b6f4dd0e12cd6b73fb0f23f16e\nSHA512: 6787609124a3a83efd8baf3bfc5d26cfe6eb2d3cb5658e05e2f75328ced9d5b934bf6fd3f272464960cfdc40d6615b929a4819998c9a2d4cc0a3b6d67b9525e3\nHomepage: http://gcc.gnu.org/\nDescription: GNU C++ compiler (multilib support)\nDescription-md5: 291f2f15035d2eb62358c5157bbae10c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "tigervnc-tools@1.12.0+dfsg-8",
+  "homepage": "http://www.tigervnc.org",
+  "maintainer": "TigerVNC Packaging Team <pkg-tigervnc-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f6220c4ce81287da0b4603c516a8dfabe109c47bc94da95cc73d80891e156790",
+  "raw_entry": "Package: tigervnc-tools\nSource: tigervnc\nVersion: 1.12.0+dfsg-8\nInstalled-Size: 70\nMaintainer: TigerVNC Packaging Team <pkg-tigervnc-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: tigervnc-common (<< 1.12)\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)\nBreaks: tigervnc-common (<< 1.12)\nDescription: Virtual network computing; Tools for both clients and servers\nHomepage: http://www.tigervnc.org\nDescription-md5: 27a7e59af8361f3a649bdf2f50f70047\nSection: x11\nPriority: optional\nFilename: pool/main/t/tigervnc/tigervnc-tools_1.12.0+dfsg-8_amd64.deb\nSize: 21656\nMD5sum: 32f3ff30ad08c21a2c0f846d7cef6453\nSHA256: f6220c4ce81287da0b4603c516a8dfabe109c47bc94da95cc73d80891e156790"
+}

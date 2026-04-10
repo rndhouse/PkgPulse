@@ -1,0 +1,8 @@
+{
+  "package_id": "minissdpd@1.6.0-1",
+  "homepage": "http://miniupnp.free.fr/minissdpd.html",
+  "maintainer": "Thomas Goirand <zigo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c08cedfcde1233fe7a301183f9011850baefb0b6249064758392a736548a2c6a",
+  "raw_entry": "Package: minissdpd\nVersion: 1.6.0-1\nInstalled-Size: 112\nMaintainer: Thomas Goirand <zigo@debian.org>\nArchitecture: amd64\nDepends: debconf, lsb-base, debconf (>= 0.5) | debconf-2.0, init-system-helpers (>= 1.51), libc6 (>= 2.34), libnfnetlink0 (>= 1.0.2)\nDescription: keep memory of all UPnP devices that announced themselves\nHomepage: http://miniupnp.free.fr/minissdpd.html\nDescription-md5: 3dd0e4ad410068e63a26f5f00889c896\nTag: implemented-in::c, interface::daemon, network::scanner,\n network::service, protocol::TODO, role::program, scope::utility\nSection: net\nPriority: optional\nFilename: pool/main/m/minissdpd/minissdpd_1.6.0-1_amd64.deb\nSize: 35308\nMD5sum: 81fb8d5acb342a3eb12ecba9ce87321a\nSHA256: c08cedfcde1233fe7a301183f9011850baefb0b6249064758392a736548a2c6a"
+}

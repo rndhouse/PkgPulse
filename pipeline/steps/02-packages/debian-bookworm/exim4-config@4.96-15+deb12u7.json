@@ -1,0 +1,8 @@
+{
+  "package_id": "exim4-config@4.96-15+deb12u7",
+  "homepage": "https://www.exim.org/",
+  "maintainer": "Exim4 Maintainers <pkg-exim4-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dfbd5e3cb6c554a090d5fee366e4f7cc44d1cdefe202e2ca20d8277a807d8088",
+  "raw_entry": "Package: exim4-config\nSource: exim4\nVersion: 4.96-15+deb12u7\nInstalled-Size: 919\nMaintainer: Exim4 Maintainers <pkg-exim4-maintainers@lists.alioth.debian.org>\nArchitecture: all\nProvides: exim4-config-2\nDepends: adduser, debconf (>= 0.5) | debconf-2.0\nRecommends: ca-certificates\nConflicts: citadel-server, courier-mta, dma, esmtp-run, exim, exim-tls, exim4-config, exim4-config-2, hula-mta, masqmail, msmtp-mta, mta-dummy, nullmailer, opensmtpd, postfix, qmail-run, sendmail-bin, smail, ssmtp, xmail, zmailer\nBreaks: exim4-daemon-heavy (<< 4.94), exim4-daemon-light (<< 4.94)\nDescription: configuration for the Exim MTA (v4)\nHomepage: https://www.exim.org/\nDescription-md5: 32395c972fcf7f5014c06bce8ee1c59a\nTag: admin::configuring, mail::delivery-agent, mail::smtp,\n mail::transport-agent, role::TODO, role::program, use::configuring,\n works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/e/exim4/exim4-config_4.96-15+deb12u7_all.deb\nSize: 255928\nMD5sum: 877c52e9f9abad3d0282b0340193cfb3\nSHA256: dfbd5e3cb6c554a090d5fee366e4f7cc44d1cdefe202e2ca20d8277a807d8088"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-sss@2.6.3-1ubuntu3",
+  "homepage": "https://github.com/SSSD/sssd",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>",
+  "sha256": "b619147a41349b8667d8d92218971082a79b92000223a9f7a8e6a22ecf6839ea",
+  "raw_entry": "Package: python3-sss\nArchitecture: amd64\nVersion: 2.6.3-1ubuntu3\nPriority: extra\nSection: python\nSource: sssd\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 209\nProvides: python3.10-sss\nDepends: python3 (<< 3.11), python3 (>= 3.10~), python3:any, libc6 (>= 2.4), libldb2 (>= 0.9.21), libpopt0 (>= 1.14), libtalloc2 (>= 2.0.4~git20101213)\nRecommends: sssd\nFilename: pool/main/s/sssd/python3-sss_2.6.3-1ubuntu3_amd64.deb\nSize: 40840\nMD5sum: b27f26725d002702d189791aa499bed6\nSHA1: fea45121d47c29398851b71bf048cbf6d4b68cad\nSHA256: b619147a41349b8667d8d92218971082a79b92000223a9f7a8e6a22ecf6839ea\nSHA512: 72b9fd289aaa114026297c8731ce4c3719b22f1f6797cef1f5902dfc2e7a353f02f1827c9d57ec7f91c7ffb99c9f85948b0bfeb23e71311e4eb29786d89c8d03\nHomepage: https://github.com/SSSD/sssd\nDescription: Python3 module for the System Security Services Daemon\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-mate-core, ubuntu-mate-desktop\nDescription-md5: 3040a9db41e78d2fed41f8d9e97229da"
+}

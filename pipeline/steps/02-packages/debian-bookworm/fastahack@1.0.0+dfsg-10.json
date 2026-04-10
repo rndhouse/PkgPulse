@@ -1,0 +1,8 @@
+{
+  "package_id": "fastahack@1.0.0+dfsg-10",
+  "homepage": "https://github.com/ekg/fastahack",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "37766aac3bbe9db80f33d02cf8b9a6b9c7c65dbddef4728312128a2d3dcede80",
+  "raw_entry": "Package: fastahack\nSource: libfastahack\nVersion: 1.0.0+dfsg-10\nInstalled-Size: 44\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libfastahack0 (<< 1.0.0+dfsg-4)\nDepends: libc6 (>= 2.14), libdisorder0 (>= 0.0.2), libfastahack0 (>= 0.0+git20160702.bbc645f), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)\nBreaks: libfastahack0 (<< 1.0.0+dfsg-4)\nDescription: utility for indexing and sequence extraction from FASTA files\nHomepage: https://github.com/ekg/fastahack\nDescription-md5: 0011500d96ead2c1c2f909a5d62c5d95\nSection: science\nPriority: optional\nFilename: pool/main/libf/libfastahack/fastahack_1.0.0+dfsg-10_amd64.deb\nSize: 12684\nMD5sum: ae9d2776ebde24f95272c5dfd869d860\nSHA256: 37766aac3bbe9db80f33d02cf8b9a6b9c7c65dbddef4728312128a2d3dcede80"
+}

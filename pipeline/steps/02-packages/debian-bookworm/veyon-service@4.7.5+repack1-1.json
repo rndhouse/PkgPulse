@@ -1,0 +1,8 @@
+{
+  "package_id": "veyon-service@4.7.5+repack1-1",
+  "homepage": "https://veyon.io/",
+  "maintainer": "Debian Edu Packaging Team <debian-edu-pkg-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4f682e75d5a89d33c69aa9f5dcebd289ee833982370f9e4b01b4d0d826990553",
+  "raw_entry": "Package: veyon-service\nSource: veyon\nVersion: 4.7.5+repack1-1\nInstalled-Size: 552\nMaintainer: Debian Edu Packaging Team <debian-edu-pkg-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libpam0g (>= 0.99.7.1), libqca-qt5-2 (>= 2.0.2), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5network5 (>= 5.0.2), libqt5widgets5 (>= 5.0.2), libssl3 (>= 3.0.0), libstdc++6 (>= 5), adduser, libveyon-core (= 4.7.5+repack1-1), x11vnc\nSuggests: veyon-configurator\nDescription: Computer Monitoring and Classroom Management Software - client service\nHomepage: https://veyon.io/\nDescription-md5: 810b4682a4c2bee9abef14b9ac630862\nTag: uitoolkit::qt\nSection: x11\nPriority: optional\nFilename: pool/main/v/veyon/veyon-service_4.7.5+repack1-1_amd64.deb\nSize: 268636\nMD5sum: 1587337904dd6a54894da96aba105181\nSHA256: 4f682e75d5a89d33c69aa9f5dcebd289ee833982370f9e4b01b4d0d826990553"
+}

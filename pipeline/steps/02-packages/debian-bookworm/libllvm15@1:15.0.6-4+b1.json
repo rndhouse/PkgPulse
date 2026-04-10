@@ -1,0 +1,8 @@
+{
+  "package_id": "libllvm15@1:15.0.6-4+b1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9f0751109ba89e65b1313a4f3e34a29977a0db6fa30ed475e2c6bd555fa9e866",
+  "raw_entry": "Package: libllvm15\nSource: llvm-toolchain-15 (1:15.0.6-4)\nVersion: 1:15.0.6-4+b1\nInstalled-Size: 114610\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.36), libedit2 (>= 2.11-20080614-0), libffi8 (>= 3.4), libgcc-s1 (>= 3.3), libstdc++6 (>= 12), libtinfo6 (>= 6), libxml2 (>= 2.7.4), libz3-4 (>= 4.8.12), zlib1g (>= 1:1.2.0)\nDescription: Modular compiler and toolchain technologies, runtime library\nMulti-Arch: same\nHomepage: https://www.llvm.org/\nDescription-md5: a8854f4edf76a8c14ce34dc209bd1d11\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-15/libllvm15_15.0.6-4+b1_amd64.deb\nSize: 23115156\nMD5sum: 9ad0e247f9ca3c9b05b755ac14ae1f7d\nSHA256: 9f0751109ba89e65b1313a4f3e34a29977a0db6fa30ed475e2c6bd555fa9e866"
+}

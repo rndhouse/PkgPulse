@@ -1,0 +1,8 @@
+{
+  "package_id": "lcdproc@0.5.9-6+b2",
+  "homepage": "http://www.lcdproc.org/",
+  "maintainer": "Dominique Dumont <dod@debian.org>",
+  "original_maintainer": null,
+  "sha256": "75369b5189390c657611bae919aeb5781b7c2bb5d7c8da3e24765307247690da",
+  "raw_entry": "Package: lcdproc\nSource: lcdproc (0.5.9-6)\nVersion: 0.5.9-6+b2\nInstalled-Size: 1271\nMaintainer: Dominique Dumont <dod@debian.org>\nArchitecture: amd64\nDepends: cme, debconf (>= 0.5) | debconf-2.0, libconfig-model-lcdproc-perl (>= 2.040), libc6 (>= 2.34), libncurses6 (>= 6), libtinfo6 (>= 6), libusb-1.0-0 (>= 2:1.0.8), libx11-6, lsb-base, udev\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: lcdproc-extra-drivers\nDescription: LCD display driver daemon and clients\nMulti-Arch: foreign\nHomepage: http://www.lcdproc.org/\nDescription-md5: 8b0e0cc1a78885d0de12e08625a86d7b\nTag: interface::daemon, network::client, network::server, role::program,\n uitoolkit::ncurses\nSection: utils\nPriority: optional\nFilename: pool/main/l/lcdproc/lcdproc_0.5.9-6+b2_amd64.deb\nSize: 277276\nMD5sum: 94580dbd0346096ed6842f4ddd0e007b\nSHA256: 75369b5189390c657611bae919aeb5781b7c2bb5d7c8da3e24765307247690da"
+}

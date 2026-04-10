@@ -1,0 +1,8 @@
+{
+  "package_id": "libesmtp6@1.1.0-3.1~deb12u1",
+  "homepage": "https://libesmtp.github.io/",
+  "maintainer": "Jeremy T. Bouse <jbouse@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7c2d0181afb382f01e8db7771282bd71dac38f1ea8312e65c4d8d2af37b0ace8",
+  "raw_entry": "Package: libesmtp6\nSource: libesmtp\nVersion: 1.1.0-3.1~deb12u1\nInstalled-Size: 191\nMaintainer: Jeremy T. Bouse <jbouse@debian.org>\nArchitecture: amd64\nReplaces: libesmtp5 (<< 1.0.6-1~)\nDepends: libc6 (>= 2.34), libssl3 (>= 3.0.0)\nBreaks: libesmtp5 (<< 1.0.6-1~)\nDescription: LibESMTP SMTP client library\nMulti-Arch: same\nHomepage: https://libesmtp.github.io/\nDescription-md5: 1355416562036733fdccb1164963edfe\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libe/libesmtp/libesmtp6_1.1.0-3.1~deb12u1_amd64.deb\nSize: 57528\nMD5sum: aa9d47542519e3af161e16de1cb219d3\nSHA256: 7c2d0181afb382f01e8db7771282bd71dac38f1ea8312e65c4d8d2af37b0ace8"
+}

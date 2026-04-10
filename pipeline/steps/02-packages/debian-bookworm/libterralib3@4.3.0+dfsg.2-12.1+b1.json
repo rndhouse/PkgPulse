@@ -1,0 +1,8 @@
+{
+  "package_id": "libterralib3@4.3.0+dfsg.2-12.1+b1",
+  "homepage": "http://www.terralib.org/",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "510845838557e2e875a98231458db33c41e76ed801bce0d4be9930963d65bed7",
+  "raw_entry": "Package: libterralib3\nSource: libterralib (4.3.0+dfsg.2-12.1)\nVersion: 4.3.0+dfsg.2-12.1+b1\nInstalled-Size: 9974\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nReplaces: libterralib (<< 4.3.0+dfsg.1-3~), libterralib1c2a\nDepends: libc6 (>= 2.35), libdxflib3 (>= 3.26.4-1+b1), libgcc-s1 (>= 3.0), libgeotiff5 (>= 1.3.0), libjpeg62-turbo (>= 1.3.1), libmariadb3 (>= 3.0.0), libpq5, libstdc++6 (>= 11), libtiff6 (>= 4.0.3), zlib1g (>= 1:1.1.4)\nSuggests: libterralib-doc\nConflicts: libterralib1c2a\nBreaks: libterralib (<< 4.3.0+dfsg.1-3~)\nDescription: C++ library for Geographical Information Systems\nMulti-Arch: same\nHomepage: http://www.terralib.org/\nDescription-md5: c1b0c585d1b23e4c76ab6688e077df49\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libt/libterralib/libterralib3_4.3.0+dfsg.2-12.1+b1_amd64.deb\nSize: 2683148\nMD5sum: f38bf36347d98e625ce713ef94359240\nSHA256: 510845838557e2e875a98231458db33c41e76ed801bce0d4be9930963d65bed7"
+}

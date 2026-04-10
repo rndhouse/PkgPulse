@@ -1,0 +1,8 @@
+{
+  "package_id": "libtelepathy-glib-dev@0.24.2-0.1",
+  "homepage": "https://telepathy.freedesktop.org/wiki/",
+  "maintainer": "Debian Telepathy maintainers <pkg-telepathy-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7a11332fae03a8d2f5b554371673344e93f262668d1dfc5195113a7e326b050b",
+  "raw_entry": "Package: libtelepathy-glib-dev\nSource: telepathy-glib\nVersion: 0.24.2-0.1\nInstalled-Size: 9206\nMaintainer: Debian Telepathy maintainers <pkg-telepathy-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libtelepathy-glib0 (= 0.24.2-0.1), gir1.2-telepathyglib-0.12 (= 0.24.2-0.1), libglib2.0-dev (>= 2.32), libdbus-1-dev (>= 0.95), libdbus-glib-1-dev (>= 0.90), pkg-config\nSuggests: libtelepathy-glib-doc\nDescription: GLib Telepathy connection manager library (headers)\nHomepage: https://telepathy.freedesktop.org/wiki/\nDescription-md5: cecc48489d9277257f3e75f69d84e5a8\nTag: devel::lang:c, devel::library, implemented-in::c, protocol::jabber,\n protocol::voip, role::devel-lib, use::chatting, works-with::im\nSection: libdevel\nPriority: optional\nFilename: pool/main/t/telepathy-glib/libtelepathy-glib-dev_0.24.2-0.1_amd64.deb\nSize: 980196\nMD5sum: b9bcc89974155556262f3be5874eed22\nSHA256: 7a11332fae03a8d2f5b554371673344e93f262668d1dfc5195113a7e326b050b"
+}

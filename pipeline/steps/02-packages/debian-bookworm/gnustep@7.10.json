@@ -1,0 +1,8 @@
+{
+  "package_id": "gnustep@7.10",
+  "homepage": "http://gnustep.org",
+  "maintainer": "Debian GNUstep maintainers <pkg-gnustep-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "20bf7935da92115408934a67a7e8bf61de90f081ec2bfc8613b86961c6a205b4",
+  "raw_entry": "Package: gnustep\nSource: meta-gnustep\nVersion: 7.10\nInstalled-Size: 13\nMaintainer: Debian GNUstep maintainers <pkg-gnustep-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: gworkspace.app, price.app | preview.app, systempreferences.app, terminal.app, textedit.app, zipper.app\nRecommends: addressmanager.app, affiche.app, agenda.app, charmap.app, cynthiune.app, dictionaryreader.app, edenmath.app, gnumail.app, grr.app, viewpdf.app, wmaker, gnustep-icons\nSuggests: aclock.app, batmon.app, camera.app, cenon.app, ftp.app, fontmanager.app, gnustep-examples, lusernet.app, lynkeos.app, mpdcon.app, paje.app, pikopixel.app, plopfolio.app, poe.app, talksoup.app, timemon.app, volumecontrol.app\nDescription: User applications for the GNUstep Environment\nHomepage: http://gnustep.org\nDescription-md5: 606c06d2bb4cf4710e41f368d083d407\nTag: devel::runtime, implemented-in::objc, interface::graphical,\n interface::x11, role::metapackage, role::program, suite::gnustep,\n uitoolkit::gnustep, x11::application\nSection: gnustep\nPriority: optional\nFilename: pool/main/m/meta-gnustep/gnustep_7.10_all.deb\nSize: 5636\nMD5sum: 79ac53abfb6c60911cabc1d836e2493d\nSHA256: 20bf7935da92115408934a67a7e8bf61de90f081ec2bfc8613b86961c6a205b4"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libhypre64-2.26.0@2.26.0-3",
+  "homepage": "https://www.llnl.gov/casc/hypre/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e0d0fa1987c60d3bd50fb7cd3753e77061070699fc0f9151bab04373a4cebbc8",
+  "raw_entry": "Package: libhypre64-2.26.0\nSource: hypre\nVersion: 2.26.0-3\nInstalled-Size: 4411\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libblas64-3 | libblas64.so.3, libc6 (>= 2.29), liblapack64-3 | liblapack64.so.3, libopenmpi3 (>= 4.1.4), libsuperlu-dist8 (>= 8.1.2+dfsg1)\nDescription: High Performance Matrix Preconditioners - 64-bit (bigint) Shared Library\nMulti-Arch: same\nHomepage: https://www.llnl.gov/casc/hypre/\nDescription-md5: eb3b32ffb2fb640c4e2c96da274ced79\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/h/hypre/libhypre64-2.26.0_2.26.0-3_amd64.deb\nSize: 1494724\nMD5sum: bb1839cf4f890f80a127db91a1363f60\nSHA256: e0d0fa1987c60d3bd50fb7cd3753e77061070699fc0f9151bab04373a4cebbc8"
+}

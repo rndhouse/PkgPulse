@@ -1,0 +1,8 @@
+{
+  "package_id": "inspircd@3.15.0-1",
+  "homepage": "https://www.inspircd.org/",
+  "maintainer": "Filippo Giunchedi <filippo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b69513f3be98e147f920a1496bbcba79942b01a6962d5f031db4698de7976cee",
+  "raw_entry": "Package: inspircd\nVersion: 3.15.0-1\nInstalled-Size: 10587\nMaintainer: Filippo Giunchedi <filippo@debian.org>\nArchitecture: amd64\nProvides: ircd\nDepends: libargon2-1 (>= 0~20171227), libc6 (>= 2.36), libgcc-s1 (>= 3.0), libgnutls30 (>= 3.7.5), libhttp-parser2.9 (>= 2.9.2), libldap-2.5-0 (>= 2.5.4), libmariadb3 (>= 3.0.0), libmaxminddb0 (>= 1.0.2), libpcre2-8-0 (>= 10.22), libpq5, libre2-9 (>= 20131024+dfsg), libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 11), libtre5, perl:any, gnutls-bin, libio-socket-ssl-perl, lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: default-mysql-server, ldap-server, postgresql, sqlite3\nDescription: Modular IRCd written in C++\nHomepage: https://www.inspircd.org/\nDescription-md5: bae820fb7f3d845ba00ff7694e0cc9b4\nTag: implemented-in::c++, interface::daemon, network::server, protocol::irc,\n role::program\nSection: net\nPriority: optional\nFilename: pool/main/i/inspircd/inspircd_3.15.0-1_amd64.deb\nSize: 1680560\nMD5sum: c70520da5aa0cff06c5ada0cf071c660\nSHA256: b69513f3be98e147f920a1496bbcba79942b01a6962d5f031db4698de7976cee"
+}

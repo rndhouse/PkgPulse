@@ -1,0 +1,8 @@
+{
+  "package_id": "adns-tools@1.6.0-2",
+  "homepage": "http://www.chiark.greenend.org.uk/~ian/adns/",
+  "maintainer": "Ian Jackson <ijackson@chiark.greenend.org.uk>",
+  "original_maintainer": null,
+  "sha256": "ef40a9e7b5dc294c32fcf4bbfd55560eb3e68ecb283a6c26408eb497edc581c0",
+  "raw_entry": "Package: adns-tools\nSource: adns\nVersion: 1.6.0-2\nInstalled-Size: 134\nMaintainer: Ian Jackson <ijackson@chiark.greenend.org.uk>\nArchitecture: amd64\nReplaces: libadns1-bin\nProvides: libadns1-bin\nDepends: libadns1 (>= 1.5.0~), libc6 (>= 2.14)\nConflicts: libadns0, libadns1-bin\nDescription: Asynchronous-capable DNS client utilities\nHomepage: http://www.chiark.greenend.org.uk/~ian/adns/\nDescription-md5: 2c567a92eb55676cb0771def0af49103\nTag: network::client, protocol::dns, role::program\nSection: net\nPriority: optional\nFilename: pool/main/a/adns/adns-tools_1.6.0-2_amd64.deb\nSize: 47212\nMD5sum: 20b13291c12013b08c1c94699fe71e06\nSHA256: ef40a9e7b5dc294c32fcf4bbfd55560eb3e68ecb283a6c26408eb497edc581c0"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "vlc-plugin-bittorrent@2.14-1+b1",
+  "homepage": "https://github.com/johang/vlc-bittorrent",
+  "maintainer": "Petter Reinholdtsen <pere@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8bd3ddd9723ea24f68892728619710184e8e6eac1d7968ceda5270b1ae7b37e6",
+  "raw_entry": "Package: vlc-plugin-bittorrent\nSource: vlc-plugin-bittorrent (2.14-1)\nVersion: 2.14-1+b1\nInstalled-Size: 178\nMaintainer: Petter Reinholdtsen <pere@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.32), libgcc-s1 (>= 3.0), libssl3 (>= 3.0.0), libstdc++6 (>= 11), libtorrent-rasterbar2.0 (>= 2.0.6), libvlccore9 (>= 3.0.0)\nEnhances: vlc\nDescription: Bittorrent plugin for VLC\nMulti-Arch: same\nHomepage: https://github.com/johang/vlc-bittorrent\nDescription-md5: db5d6209f22d25e23629083aa11da2e1\nTag: implemented-in::c++, privacy::network-traffic, privacy::tracking,\n protocol::bittorrent, role::plugin, scope::utility, use::playing,\n works-with-format::mp3, works-with-format::oggtheora,\n works-with-format::oggvorbis, works-with::audio, works-with::video\nSection: video\nPriority: optional\nFilename: pool/main/v/vlc-plugin-bittorrent/vlc-plugin-bittorrent_2.14-1+b1_amd64.deb\nSize: 49676\nMD5sum: ee8f1bc05719c688c4491d8accb7eb7c\nSHA256: 8bd3ddd9723ea24f68892728619710184e8e6eac1d7968ceda5270b1ae7b37e6"
+}

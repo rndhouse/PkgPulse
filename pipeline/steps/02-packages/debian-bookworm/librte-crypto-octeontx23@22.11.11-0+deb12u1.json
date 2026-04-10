@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-crypto-octeontx23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/cryptodevs/octeontx.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0c1889cb7c42cce767b8106e048c3be2ee27dfe0fe00aaa62e9daab535247f4a",
+  "raw_entry": "Package: librte-crypto-octeontx23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 176\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.34), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-bus-vdev23 (>= 22.11~rc2), librte-common-cpt23 (>= 20.11), librte-cryptodev23 (>= 22.11), librte-eal23 (>= 22.11), librte-ethdev23 (>= 17.11), librte-eventdev23 (>= 20.08), librte-hash23 (>= 18.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-pci23 (>= 22.11), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08), librte-timer23 (>= 19.08)\nDescription: Data Plane Development Kit (librte-crypto-octeontx runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/cryptodevs/octeontx.html\nDescription-md5: b030557f69d3b6fa7cbe5bbd8721b429\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-crypto-octeontx23_22.11.11-0+deb12u1_amd64.deb\nSize: 66924\nMD5sum: ee6d9db05fe586691f2b5ff018e0b3a5\nSHA256: 0c1889cb7c42cce767b8106e048c3be2ee27dfe0fe00aaa62e9daab535247f4a"
+}

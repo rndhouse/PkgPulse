@@ -1,0 +1,8 @@
+{
+  "package_id": "nedit@1:5.7-3",
+  "homepage": "http://sourceforge.net/projects/nedit/",
+  "maintainer": "Paul Gevers <elbrus@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a5dac30a975122f58cfcab7bbb2091042d11231e6c7611d55b60cf906fe6ab03",
+  "raw_entry": "Package: nedit\nVersion: 1:5.7-3\nInstalled-Size: 2428\nMaintainer: Paul Gevers <elbrus@debian.org>\nArchitecture: amd64\nReplaces: nedit-dmotif, nedit-smotif\nDepends: libc6 (>= 2.29), libx11-6, libxm4 (>= 2.3.4), libxt6\nRecommends: xfonts-100dpi | xfonts-75dpi | xfonts-100dpi-transcoded | xfonts-75dpi-transcoded\nSuggests: csh\nConflicts: nedit-dmotif, nedit-smotif\nDescription: powerful, customizable, Motif based text editor\nMulti-Arch: foreign\nHomepage: http://sourceforge.net/projects/nedit/\nDescription-md5: 8079f5497fe891722f4ff602bd699fbd\nTag: implemented-in::c, interface::graphical, interface::text-mode,\n interface::x11, role::program, scope::application, uitoolkit::motif,\n use::editing, works-with::text, x11::application\nSection: editors\nPriority: optional\nFilename: pool/main/n/nedit/nedit_5.7-3_amd64.deb\nSize: 780092\nMD5sum: de45dd79169eadd7d7ac5b8212ee2d22\nSHA256: a5dac30a975122f58cfcab7bbb2091042d11231e6c7611d55b60cf906fe6ab03"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "runit@2.1.2-54",
+  "homepage": "http://smarden.org/runit/",
+  "maintainer": "Lorenzo Puliti <plorenzo@disroot.org>",
+  "original_maintainer": null,
+  "sha256": "2c9a52e80d104c99d68124ea0145056fe2d8a0a2f78deca9312b50075e228e65",
+  "raw_entry": "Package: runit\nVersion: 2.1.2-54\nInstalled-Size: 552\nMaintainer: Lorenzo Puliti <plorenzo@disroot.org>\nArchitecture: amd64\nReplaces: runit-init (<< 2.1.2-29~)\nDepends: runit-helper (>= 2.14.0~), sysuser-helper (>= 1.3.3), libc6 (>= 2.34)\nRecommends: runit-run | runit-init\nSuggests: socklog, ucspi-unix, zsh, runit-services\nBreaks: runit-init (<< 2.1.2-29~)\nDescription: system-wide service supervision\nHomepage: http://smarden.org/runit/\nDescription-md5: eb15553874e0d9d776a0d1b31885eca3\nTag: admin::boot, admin::configuring, interface::daemon, role::program,\n scope::utility\nSection: admin\nPriority: optional\nFilename: pool/main/r/runit/runit_2.1.2-54_amd64.deb\nSize: 149796\nMD5sum: 65634057ebf3bc48a9a2a1f3c975daa9\nSHA256: 2c9a52e80d104c99d68124ea0145056fe2d8a0a2f78deca9312b50075e228e65"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "upower@0.99.20-2",
+  "homepage": "https://upower.freedesktop.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "904ea30e54020af21bb6600692c74d3e2f4545997f0800b1112c2055ef288f76",
+  "raw_entry": "Package: upower\nVersion: 0.99.20-2\nInstalled-Size: 274\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: dbus, udev, libupower-glib3 (= 0.99.20-2), libc6 (>= 2.34), libglib2.0-0 (>= 2.58), libgudev-1.0-0 (>= 235)\nRecommends: polkitd\nDescription: abstraction for power management\nMulti-Arch: foreign\nHomepage: https://upower.freedesktop.org/\nDescription-md5: bb90bfcb9dd3dd8821e88236bc786c59\nTag: admin::power-management, hardware::power, hardware::power:acpi,\n hardware::power:ups, implemented-in::c, interface::daemon,\n role::program\nSection: admin\nPriority: optional\nFilename: pool/main/u/upower/upower_0.99.20-2_amd64.deb\nSize: 81228\nMD5sum: 01575e8c0bb4439e82233cbde90cecbf\nSHA256: 904ea30e54020af21bb6600692c74d3e2f4545997f0800b1112c2055ef288f76"
+}

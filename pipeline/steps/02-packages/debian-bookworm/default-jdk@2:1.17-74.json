@@ -1,0 +1,8 @@
+{
+  "package_id": "default-jdk@2:1.17-74",
+  "homepage": "https://wiki.debian.org/Java/",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2e8a819d13ba186ff408777f52de8860cdad50aad63cd7100a3e4daffc06f6cd",
+  "raw_entry": "Package: default-jdk\nSource: java-common (0.74)\nVersion: 2:1.17-74\nInstalled-Size: 6\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: java-sdk, java10-sdk, java11-sdk, java12-sdk, java13-sdk, java14-sdk, java15-sdk, java16-sdk, java17-sdk, java2-sdk, java5-sdk, java6-sdk, java7-sdk, java8-sdk, java9-sdk\nDepends: default-jre (= 2:1.17-74), default-jdk-headless (= 2:1.17-74), openjdk-17-jdk\nDescription: Standard Java or Java compatible Development Kit\nHomepage: https://wiki.debian.org/Java/\nCnf-Extra-Commands: javac,javadoc,jar\nDescription-md5: 30bf8987d27a870a46b718f89e1eb700\nTag: devel::buildtools, devel::compiler, devel::lang:java, devel::library,\n devel::runtime, implemented-in::TODO, implemented-in::java,\n role::devel-lib, role::metapackage, role::program\nSection: java\nPriority: optional\nFilename: pool/main/j/java-common/default-jdk_1.17-74_amd64.deb\nSize: 1068\nMD5sum: 7d5e8027eba482310f45e3468d8a6b3e\nSHA256: 2e8a819d13ba186ff408777f52de8860cdad50aad63cd7100a3e4daffc06f6cd"
+}

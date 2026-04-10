@@ -1,0 +1,8 @@
+{
+  "package_id": "hyphen-ru@20030310-1ubuntu3",
+  "homepage": "http://scon155.phys.msu.su/~swan/hyphenation.html",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Ilyas Gasanov <torso.nafi@gmail.com>",
+  "sha256": "7c3ec92d094acc30baf81d3d7d8368e655d2ab7cfbc118e8319344b0db0d3781",
+  "raw_entry": "Package: hyphen-ru\nArchitecture: all\nVersion: 20030310-1ubuntu3\nPriority: optional\nSection: text\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Ilyas Gasanov <torso.nafi@gmail.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 73\nProvides: hyphen-hyphenation-patterns, hyphen-hyphenation-patterns-ru, openoffice.org-hyphenation-ru\nDepends: dictionaries-common (>= 0.10) | openoffice.org-updatedicts\nSuggests: libreoffice-writer | openoffice.org-writer\nBreaks: openoffice.org-hyphenation (<< 0.7)\nReplaces: openoffice.org-hyphenation (<< 0.7), openoffice.org-hyphenation-ru\nFilename: pool/main/h/hyphen-ru/hyphen-ru_20030310-1ubuntu3_all.deb\nSize: 21268\nMD5sum: c918a36590de4cc6995ddaf54f282578\nSHA1: c015bc68fb3127b31cd80975ced7870e4d86748c\nSHA256: 7c3ec92d094acc30baf81d3d7d8368e655d2ab7cfbc118e8319344b0db0d3781\nSHA512: 12d43668e681348d84482e2b8cf2878264d58605f74a4c785ce0dfc20ef11ce75ce4f410871fdd538ea682bad0fa04c814d6dda0b102a6b7b0940ef2c85f354e\nHomepage: http://scon155.phys.msu.su/~swan/hyphenation.html\nDescription: Russian hyphenation patterns for LibreOffice/OpenOffice.org\nTask: ubuntu-desktop-default-languages, ubuntu-mate-live\nDescription-md5: ba659b49955c19970596e82b98770436"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "tortoisehg-nautilus@6.3.1-1",
+  "homepage": "https://tortoisehg.bitbucket.io",
+  "maintainer": "Andrej Shadura <andrewsh@debian.org>",
+  "original_maintainer": null,
+  "sha256": "109b72fa98ab2bed6f0c1e5ec037aed1f20ed5068637f02fd1e80be3fa3838b8",
+  "raw_entry": "Package: tortoisehg-nautilus\nSource: tortoisehg\nVersion: 6.3.1-1\nInstalled-Size: 48\nMaintainer: Andrej Shadura <andrewsh@debian.org>\nArchitecture: all\nDepends: gnome-icon-theme-full | gnome-icon-theme, python3-gi, python3-nautilus (>= 1.1-2), tortoisehg (>= 6.3.1-1)\nRecommends: ssh-askpass-gnome | ssh-askpass\nDescription: Graphical tool for working with Mercurial (Nautilus extension)\nHomepage: https://tortoisehg.bitbucket.io\nDescription-md5: b9f549998795e501d5d1c3254a8ff145\nTag: devel::rcs, implemented-in::python, interface::graphical,\n interface::x11, role::plugin, role::program, uitoolkit::gtk,\n use::synchronizing, use::viewing, works-with::vcs, x11::application\nSection: vcs\nPriority: optional\nFilename: pool/main/t/tortoisehg/tortoisehg-nautilus_6.3.1-1_all.deb\nSize: 13148\nMD5sum: f95be192f46e445bf1b392710350025a\nSHA256: 109b72fa98ab2bed6f0c1e5ec037aed1f20ed5068637f02fd1e80be3fa3838b8"
+}

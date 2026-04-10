@@ -1,0 +1,8 @@
+{
+  "package_id": "ncbi-blast+@2.12.0+ds-3+b1",
+  "homepage": "https://www.ncbi.nlm.nih.gov/IEB/ToolBox/CPP_DOC/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b13b88df78836c9ea80a4ebb4c92c3cb75b3a5175258e8375b6e5851ff487caf",
+  "raw_entry": "Package: ncbi-blast+\nSource: ncbi-blast+ (2.12.0+ds-3)\nVersion: 2.12.0+ds-3+b1\nInstalled-Size: 50560\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: ncbi-data, python3, perl:any, libbz2-1.0, libc6 (>= 2.33), libgcc-s1 (>= 3.4), libgomp1 (>= 6), liblmdb0 (>= 0.9.7), libmbedcrypto7 (>= 2.28.0), libmbedtls14 (>= 2.28.0), libpcre3, libstdc++6 (>= 11), zlib1g (>= 1:1.2.11.dfsg)\nEnhances: t-coffee\nDescription: next generation suite of BLAST sequence search tools\nMulti-Arch: foreign\nHomepage: https://www.ncbi.nlm.nih.gov/IEB/ToolBox/CPP_DOC/\nDescription-md5: 395e56c55c29f8e445efe977ed605c4b\nTag: field::biology, field::biology:bioinformatics, implemented-in::c++,\n interface::commandline, role::program, use::analysing,\n works-with::biological-sequence\nSection: science\nPriority: optional\nFilename: pool/main/n/ncbi-blast+/ncbi-blast+_2.12.0+ds-3+b1_amd64.deb\nSize: 11923644\nMD5sum: a8d3353d3be008646590df54b05757e4\nSHA256: b13b88df78836c9ea80a4ebb4c92c3cb75b3a5175258e8375b6e5851ff487caf"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libwine-dev@8.0~repack-4",
+  "homepage": "https://www.winehq.org",
+  "maintainer": "Debian Wine Party <debian-wine@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7f9616b192c9c31894b5cd267704c9e4ca7688847d87d22492fd764287f695d5",
+  "raw_entry": "Package: libwine-dev\nSource: wine\nVersion: 8.0~repack-4\nInstalled-Size: 101165\nMaintainer: Debian Wine Party <debian-wine@lists.debian.org>\nArchitecture: amd64\nReplaces: libwine (= 5.22+repack-1)\nDepends: libwine (= 8.0~repack-4), libc6-dev | libc6.1-dev | libc0.3-dev | libc0.1-dev | libc-dev\nRecommends: wine64-tools (= 8.0~repack-4) | wine32-tools (= 8.0~repack-4)\nBreaks: libwine (= 5.22+repack-1)\nDescription: Windows API implementation - development files\nMulti-Arch: same\nHomepage: https://www.winehq.org\nDescription-md5: 7fb6480e82b394015397cc0a91e50ec9\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/w/wine/libwine-dev_8.0~repack-4_amd64.deb\nSize: 4922760\nMD5sum: 9e735f593c9a4249bbf5e05836e190c1\nSHA256: 7f9616b192c9c31894b5cd267704c9e4ca7688847d87d22492fd764287f695d5"
+}

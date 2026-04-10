@@ -1,0 +1,8 @@
+{
+  "package_id": "libclang-rt-16-dev@1:16.0.6-15~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c9fb412604acae2efbe95dc0e161c7cf5ac06d952d03416bc781a07cfbc8467d",
+  "raw_entry": "Package: libclang-rt-16-dev\nSource: llvm-toolchain-16\nVersion: 1:16.0.6-15~deb12u1\nInstalled-Size: 39686\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libclang-common-16-dev (<< 1:16~++20230115053056+df5fc4504b86-1~exp1)\nDepends: lib32stdc++6 (>= 4.1.1), libc6 (>= 2.34), libc6-i386 (>= 2.34), libstdc++6 (>= 4.1.1)\nBreaks: libclang-common-16-dev (<< 1:16~++20230115053056+df5fc4504b86-1~exp1)\nDescription: Compiler-rt - development package\nMulti-Arch: same\nHomepage: https://www.llvm.org/\nDescription-md5: 2aaff3e893bfd063ceaf38e310dc3055\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-16/libclang-rt-16-dev_16.0.6-15~deb12u1_amd64.deb\nSize: 3204348\nMD5sum: 3da89a299486c19aa726bdc5b7227e49\nSHA256: c9fb412604acae2efbe95dc0e161c7cf5ac06d952d03416bc781a07cfbc8467d"
+}

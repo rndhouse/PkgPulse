@@ -1,0 +1,8 @@
+{
+  "package_id": "ctsim@6.0.2-6+b2",
+  "homepage": "http://www.ctsim.org",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fd0616d47e3d15dd84293933d82a0e62ea90c189ee3dc44422c5d7edce50a978",
+  "raw_entry": "Package: ctsim\nSource: ctsim (6.0.2-6)\nVersion: 6.0.2-6+b2\nInstalled-Size: 2512\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libedit2 (>= 2.11-20080614-0), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 4.0), libgl1, libgomp1 (>= 4.9), libpng16-16 (>= 1.6.2-1), libstdc++6 (>= 11), libwxbase3.2-1 (>= 3.2.1+dfsg), libwxgtk-gl3.2-1 (>= 3.2.1+dfsg), libwxgtk3.2-1 (>= 3.2.1+dfsg-2), ctsim-help\nRecommends: ctsim-doc\nConflicts: ctsim\nDescription: Computed tomography simulator\nHomepage: http://www.ctsim.org\nDescription-md5: 995cbd5291954c3060930315b4577e07\nTag: field::biology, field::medicine, field::medicine:imaging, interface::3d,\n interface::commandline, interface::graphical, interface::x11,\n role::program, scope::application, uitoolkit::ncurses,\n uitoolkit::wxwidgets, use::viewing, works-with::3dmodel,\n x11::application\nSection: science\nPriority: optional\nFilename: pool/main/c/ctsim/ctsim_6.0.2-6+b2_amd64.deb\nSize: 512688\nMD5sum: d9741e58daddb6bdcb16be412207c1fc\nSHA256: fd0616d47e3d15dd84293933d82a0e62ea90c189ee3dc44422c5d7edce50a978"
+}

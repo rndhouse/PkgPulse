@@ -1,0 +1,8 @@
+{
+  "package_id": "libcap2-bin@1:2.44-1build3",
+  "homepage": "https://sites.google.com/site/fullycapable/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Christian Kastner <ckk@debian.org>",
+  "sha256": "1f94443b7728e8cebe5835f003ce47c3be31be6bc626421b38b80f0cf4a69897",
+  "raw_entry": "Package: libcap2-bin\nArchitecture: amd64\nVersion: 1:2.44-1build3\nMulti-Arch: foreign\nPriority: important\nSection: utils\nSource: libcap2\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Christian Kastner <ckk@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 115\nDepends: libc6 (>= 2.34), libcap2 (>= 1:2.33)\nRecommends: libpam-cap\nBreaks: libcap-bin\nReplaces: libcap-bin\nFilename: pool/main/libc/libcap2/libcap2-bin_2.44-1build3_amd64.deb\nSize: 26008\nMD5sum: 7a46365afc80480c008804f956c55424\nSHA1: 53778f18085dad9dbda0fcd522610b99973e81d5\nSHA256: 1f94443b7728e8cebe5835f003ce47c3be31be6bc626421b38b80f0cf4a69897\nSHA512: 7504cab52110698b6b6ac29ed4b1aedda149592b6bb80f050f9f0cff2f3d5f6a05bd14b11455915b7ad0f67ddafccc4ccc072fdcd3bb335cdcf0e16231584d0f\nHomepage: https://sites.google.com/site/fullycapable/\nDescription: POSIX 1003.1e capabilities (utilities)\nTask: minimal, server-minimal\nDescription-md5: f223f06c6e812dc45d4b21cbd8163d36"
+}

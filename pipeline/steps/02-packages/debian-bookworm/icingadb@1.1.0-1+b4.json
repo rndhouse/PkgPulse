@@ -1,0 +1,8 @@
+{
+  "package_id": "icingadb@1.1.0-1+b4",
+  "homepage": "https://icinga.com",
+  "maintainer": "Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "27a4b594facd1988cffd7314319f9c847a30b4f1ed7b6267289e1decb6cbddb0",
+  "raw_entry": "Package: icingadb\nSource: icingadb (1.1.0-1)\nVersion: 1.1.0-1+b4\nInstalled-Size: 20834\nMaintainer: Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: adduser, libc6 (>= 2.34)\nSuggests: redis-server, postgresql | default-mysql-server\nDescription: database connector for Icinga 2\nHomepage: https://icinga.com\nBuilt-Using: golang-1.19 (= 1.19.8-2)\nDescription-md5: a8583350d6ff968dc6c37ea9ebd51ba9\nSection: admin\nPriority: optional\nFilename: pool/main/i/icingadb/icingadb_1.1.0-1+b4_amd64.deb\nSize: 8564332\nMD5sum: d94f524c03ad9a82c6da571f8b5f1af4\nSHA256: 27a4b594facd1988cffd7314319f9c847a30b4f1ed7b6267289e1decb6cbddb0"
+}

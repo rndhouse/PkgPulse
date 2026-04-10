@@ -1,0 +1,8 @@
+{
+  "package_id": "resource-agents-base@1:4.7.0-1ubuntu7",
+  "homepage": "https://github.com/ClusterLabs/resource-agents",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian HA Maintainers <debian-ha-maintainers@alioth-lists.debian.net>",
+  "sha256": "1843ca57eb3c46ecb09def14976c9314c5a9375a62d09336ec6f8de95702be98",
+  "raw_entry": "Package: resource-agents-base\nArchitecture: all\nVersion: 1:4.7.0-1ubuntu7\nPriority: optional\nSection: admin\nSource: resource-agents\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian HA Maintainers <debian-ha-maintainers@alioth-lists.debian.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 204\nDepends: resource-agents-common (>= 1:4.7.0-1ubuntu7)\nSuggests: open-iscsi, targetcli-fb, dmsetup, lvm2\nConflicts: cluster-agents (<= 1:1.0.4-1), rgmanager (<= 3.0.12-2+b1)\nBreaks: resource-agents (<< 1:4.7.0-1ubuntu2)\nReplaces: cluster-agents (<= 1:1.0.4-1), resource-agents (<< 1:4.7.0-1ubuntu2), rgmanager (<= 3.0.12-2+b1)\nFilename: pool/main/r/resource-agents/resource-agents-base_4.7.0-1ubuntu7_all.deb\nSize: 53726\nMD5sum: 1e9ed59467f5d63ce4d480ce4a65ce61\nSHA1: 74eef2c2f96dd815d6d8816a1aa8f00a83048607\nSHA256: 1843ca57eb3c46ecb09def14976c9314c5a9375a62d09336ec6f8de95702be98\nSHA512: bab8267755c1a55df36dc4b2a7b41a1981e047752894f05c7df9f8d6e8156baca8b664c44ba7caa3b0de9638aa47514363329012f753610d2f57b61e59a22394\nHomepage: https://github.com/ClusterLabs/resource-agents\nDescription: Cluster Resource Agents curated by Ubuntu\nDescription-md5: a8e0ecf1c9448d8c07f4fd12334ab227"
+}

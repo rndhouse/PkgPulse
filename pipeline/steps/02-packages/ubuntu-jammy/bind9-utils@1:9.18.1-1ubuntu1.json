@@ -1,0 +1,8 @@
+{
+  "package_id": "bind9-utils@1:9.18.1-1ubuntu1",
+  "homepage": "https://www.isc.org/downloads/bind/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian DNS Team <team+dns@tracker.debian.org>",
+  "sha256": "f15fe0c5d510ce2eaa5f31e090b2c054b05ce180ec3abf3ab03ce414bbe21145",
+  "raw_entry": "Package: bind9-utils\nArchitecture: amd64\nVersion: 1:9.18.1-1ubuntu1\nPriority: optional\nSection: net\nSource: bind9\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian DNS Team <team+dns@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 595\nProvides: bind9utils\nDepends: bind9-libs (= 1:9.18.1-1ubuntu1), libc6 (>= 2.34)\nBreaks: bind-utils (<< 1:9.13.6~), bind9utils (<< 1:9.12.0~), freeipa\nReplaces: bind-utils (<< 1:9.13.6~), bind9utils (<< 1:9.12.0~)\nFilename: pool/main/b/bind9/bind9-utils_9.18.1-1ubuntu1_amd64.deb\nSize: 150624\nMD5sum: f066f7bf97b8bbfc3b76421d537b4756\nSHA1: 238a5c775732e5ad7496f8c9285f3ddeba45542a\nSHA256: f15fe0c5d510ce2eaa5f31e090b2c054b05ce180ec3abf3ab03ce414bbe21145\nSHA512: c733e437d42c9a4bcc6ad384a95b368a171e19386f352e8e0b3a96be77526a5777020299ac462489d8e345035dca9f54485654c56cee4b049e7f0d90f7ec56de\nHomepage: https://www.isc.org/downloads/bind/\nDescription: Utilities for BIND 9\nTask: dns-server\nDescription-md5: c30ede916daac07ed6c19887e9f7d3f2"
+}

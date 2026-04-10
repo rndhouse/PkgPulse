@@ -1,0 +1,8 @@
+{
+  "package_id": "netdata@1.37.1-2",
+  "homepage": "https://github.com/netdata/netdata",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "99ef85335333e7764bb9d57e74c93af2bdb15af36c76a2b7a20ffb4a14c636f0",
+  "raw_entry": "Package: netdata\nVersion: 1.37.1-2\nInstalled-Size: 46\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: all\nReplaces: netdata-plugins-nodejs\nDepends: netdata-core | netdata-core-no-sse, netdata-plugins-bash, netdata-web\nRecommends: netdata-plugins-python\nBreaks: netdata-plugins-nodejs\nDescription: real-time performance monitoring (metapackage)\nHomepage: https://github.com/netdata/netdata\nDescription-md5: 6843dd310958e94a27dd618821504b8e\nSection: net\nPriority: optional\nFilename: pool/main/n/netdata/netdata_1.37.1-2_all.deb\nSize: 23872\nMD5sum: ef00529269aa5d2b1429d1b231530f1d\nSHA256: 99ef85335333e7764bb9d57e74c93af2bdb15af36c76a2b7a20ffb4a14c636f0"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "erlang-p1-yaml@1.0.36-1",
+  "homepage": "https://github.com/processone/fast_yaml",
+  "maintainer": "Ejabberd Packaging Team <ejabberd@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c18753565684a5fafae66a026ba9fc429522459a82638c4354f2b5fdbcdf2a54",
+  "raw_entry": "Package: erlang-p1-yaml\nVersion: 1.0.36-1\nInstalled-Size: 52\nMaintainer: Ejabberd Packaging Team <ejabberd@packages.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libyaml-0-2, erlang-base (>= 1:25.2.2+dfsg), erlang-abi (= 17.0), erlang-p1-utils (>= 1.0.25)\nDescription: erlang wrapper for libyaml C library\nMulti-Arch: allowed\nHomepage: https://github.com/processone/fast_yaml\nDescription-md5: fe92aabf7c9d501dae99005a70c0baf6\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/erlang-p1-yaml/erlang-p1-yaml_1.0.36-1_amd64.deb\nSize: 17780\nMD5sum: 8760b54b62173a0aa63bbe5613ae944b\nSHA256: c18753565684a5fafae66a026ba9fc429522459a82638c4354f2b5fdbcdf2a54"
+}

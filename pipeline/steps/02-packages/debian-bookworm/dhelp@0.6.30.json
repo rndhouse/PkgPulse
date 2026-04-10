@@ -1,0 +1,8 @@
+{
+  "package_id": "dhelp@0.6.30",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f2cc04fef2c4b55a30768c6535fae514adbadf661716575b24f99ad659ee4a11",
+  "raw_entry": "Package: dhelp\nVersion: 0.6.30\nInstalled-Size: 276\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: doc-base, ghostscript, libcgi-pm-perl, libdata-page-perl, libhtml-parser-perl, liblocale-gettext-perl, libtemplate-perl, liburi-perl, poppler-utils, ruby, ruby-dbm (>= 1.1.0-1~), ruby-debian, ruby-gettext, sensible-utils, swish++, ucf, perl:any\nSuggests: catdvi, httpd-cgi, info2www, man2html, www-browser | html2text\nDescription: online help system\nDescription-md5: 4184dc280d7c83dc51fcec8efe70bc76\nTag: devel::doc, implemented-in::perl, implemented-in::ruby,\n interface::commandline, interface::web, network::server,\n protocol::http, role::documentation, role::program, suite::debian,\n use::browsing, web::application, web::cgi, works-with-format::dvi,\n works-with-format::html, works-with-format::pdf,\n works-with-format::plaintext, works-with-format::postscript,\n works-with::text\nSection: doc\nPriority: optional\nFilename: pool/main/d/dhelp/dhelp_0.6.30_all.deb\nSize: 57348\nMD5sum: 2f00ac51eada5aa1ce73441e6bd4120d\nSHA256: f2cc04fef2c4b55a30768c6535fae514adbadf661716575b24f99ad659ee4a11"
+}

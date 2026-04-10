@@ -1,0 +1,8 @@
+{
+  "package_id": "libkrb5-dev@1.20.1-2+deb12u4",
+  "homepage": "https://web.mit.edu/kerberos/",
+  "maintainer": "Sam Hartman <hartmans@debian.org>",
+  "original_maintainer": null,
+  "sha256": "bddcdc494477ce62ce1e007e29769b0ecc634376c6c0c107bb3966c51fdc2e4c",
+  "raw_entry": "Package: libkrb5-dev\nSource: krb5\nVersion: 1.20.1-2+deb12u4\nInstalled-Size: 148\nMaintainer: Sam Hartman <hartmans@debian.org>\nArchitecture: amd64\nReplaces: krb5-multidev (<< 1.8+dfsg~alpha1-3)\nDepends: krb5-multidev (= 1.20.1-2+deb12u4)\nSuggests: krb5-doc\nConflicts: heimdal-dev\nDescription: headers and development libraries for MIT Kerberos\nMulti-Arch: same\nHomepage: https://web.mit.edu/kerberos/\nDescription-md5: 2f88a00ff06db459d4a3aee80c1e2778\nTag: admin::login, admin::user-management, devel::lang:c, devel::library,\n implemented-in::c, network::client, protocol::kerberos,\n role::devel-lib, role::program, security::authentication,\n security::cryptography, use::login\nSection: libdevel\nPriority: optional\nFilename: pool/main/k/krb5/libkrb5-dev_1.20.1-2+deb12u4_amd64.deb\nSize: 15408\nMD5sum: c2bfc57a22f9575830994cbe8ce60011\nSHA256: bddcdc494477ce62ce1e007e29769b0ecc634376c6c0c107bb3966c51fdc2e4c"
+}

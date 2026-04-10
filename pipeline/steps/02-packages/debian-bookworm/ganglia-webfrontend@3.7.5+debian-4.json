@@ -1,0 +1,8 @@
+{
+  "package_id": "ganglia-webfrontend@3.7.5+debian-4",
+  "homepage": "http://www.ganglia.info/",
+  "maintainer": "Marcos Fouces <marcos@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1ad46df8b2b3ec06bd4c8e4b16485b1323b6a7a66ad92eb063178a57142ac701",
+  "raw_entry": "Package: ganglia-webfrontend\nSource: ganglia-web\nVersion: 3.7.5+debian-4\nInstalled-Size: 2538\nMaintainer: Marcos Fouces <marcos@debian.org>\nArchitecture: all\nDepends: apache2 | httpd-cgi, php | php-cgi | libapache2-mod-php, php-xml, rrdtool, libjs-jquery-mobile, libjs-jquery, libjs-jquery-ui, libjs-jquery-scrollto, libjs-jquery-cookie, libjs-rickshaw, libjs-d3, libjs-jquery-jstree, libjs-chosen, libjs-jstimezonedetect, libjs-moment, libjs-moment-timezone, libjs-select2.js, libjs-jquery-flot\nRecommends: gmetad, php-gd\nDescription: cluster monitoring toolkit - web front-end\nHomepage: http://www.ganglia.info/\nDescription-md5: f719aaf51aa7e3a1fb1f45be87114c1c\nSection: net\nPriority: optional\nFilename: pool/main/g/ganglia-web/ganglia-webfrontend_3.7.5+debian-4_all.deb\nSize: 536152\nMD5sum: a20949a80393d0287d185fdd8c8ff5d9\nSHA256: 1ad46df8b2b3ec06bd4c8e4b16485b1323b6a7a66ad92eb063178a57142ac701"
+}

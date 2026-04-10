@@ -1,0 +1,8 @@
+{
+  "package_id": "softhsm2@2.6.1-2.1",
+  "homepage": "https://www.opendnssec.org/softhsm/",
+  "maintainer": "Debian DNS Team <team+dns@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "10bf00517295d1da6229684a73fbf90d64841d0a8df69517dc0004586720d04e",
+  "raw_entry": "Package: softhsm2\nVersion: 2.6.1-2.1\nInstalled-Size: 601\nMaintainer: Debian DNS Team <team+dns@tracker.debian.org>\nArchitecture: amd64\nDepends: libsofthsm2, softhsm2-common, libc6 (>= 2.33), libgcc-s1 (>= 3.0), libsqlite3-0 (>= 3.5.9), libssl3 (>= 3.0.0), libstdc++6 (>= 11)\nDescription: cryptographic store accessible through a PKCS #11\nHomepage: https://www.opendnssec.org/softhsm/\nDescription-md5: 77d129851e17a16491eb5bef1e7e4011\nSection: admin\nPriority: optional\nFilename: pool/main/s/softhsm2/softhsm2_2.6.1-2.1_amd64.deb\nSize: 169480\nMD5sum: 84fa4f2bbb3c3ad1b686c0d5593b2d66\nSHA256: 10bf00517295d1da6229684a73fbf90d64841d0a8df69517dc0004586720d04e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "varnish@7.1.1-2+deb12u1",
+  "homepage": "https://www.varnish-cache.org/",
+  "maintainer": "Varnish Package Maintainers <team+varnish-team@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9050a68d677946f3ff3c79b1f13bbafdf2f2f0a6a6421716bfc11bceefa32e17",
+  "raw_entry": "Package: varnish\nVersion: 7.1.1-2+deb12u1\nInstalled-Size: 2899\nMaintainer: Varnish Package Maintainers <team+varnish-team@tracker.debian.org>\nArchitecture: amd64\nProvides: varnishabi-15.0, varnishabi-strict-7cee1c581bead20e88d101ab3d72afb29f14d87a\nDepends: libc6 (>= 2.34), libedit2 (>= 2.11-20080614-0), libjemalloc2 (>= 2.1.1), libncursesw6 (>= 6), libpcre2-8-0 (>= 10.32), libtinfo6 (>= 6), libvarnishapi3 (>= 7.1.0), adduser, gcc, libc6-dev | libc6.1-dev | libc-dev, lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: varnish-doc\nDescription: state of the art, high-performance web accelerator\nHomepage: https://www.varnish-cache.org/\nDescription-md5: ebbadfc1a0485abd58ba563250510a25\nTag: implemented-in::c, interface::daemon, network::server, protocol::http,\n role::program, uitoolkit::ncurses, use::proxying\nSection: web\nPriority: optional\nFilename: pool/main/v/varnish/varnish_7.1.1-2+deb12u1_amd64.deb\nSize: 1038780\nMD5sum: a496ff60c79d0ca8b8c475d1d1c92512\nSHA256: 9050a68d677946f3ff3c79b1f13bbafdf2f2f0a6a6421716bfc11bceefa32e17"
+}

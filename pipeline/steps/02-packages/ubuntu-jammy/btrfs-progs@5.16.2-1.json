@@ -1,0 +1,8 @@
+{
+  "package_id": "btrfs-progs@5.16.2-1",
+  "homepage": "http://btrfs.wiki.kernel.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Adam Borowski <kilobyte@angband.pl>",
+  "sha256": "6e1a831ad8e7e1cdf5ada9d6404c529ef288a262f3ec0f2910a85089eb235758",
+  "raw_entry": "Package: btrfs-progs\nArchitecture: amd64\nVersion: 5.16.2-1\nMulti-Arch: foreign\nPriority: optional\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Adam Borowski <kilobyte@angband.pl>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 4190\nDepends: libblkid1 (>= 2.17.2), libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libext2fs2 (>= 1.42), liblzo2-2 (>= 2.02), libudev1 (>= 183), libuuid1 (>= 2.16), libzstd1 (>= 1.4.0), zlib1g (>= 1:1.2.0)\nSuggests: duperemove\nBreaks: initramfs-tools (<< 0.137~), libgcc-s1 (<< 10-20200211)\nFilename: pool/main/b/btrfs-progs/btrfs-progs_5.16.2-1_amd64.deb\nSize: 824242\nMD5sum: 0f3541825a1ce541ac992efae97e59f9\nSHA1: 59749f7f057d8f415f3c4f1a20396fd74a66b931\nSHA256: 6e1a831ad8e7e1cdf5ada9d6404c529ef288a262f3ec0f2910a85089eb235758\nSHA512: da3b451c59f24eac8cf506e6b1f6fcb82b6bb50fcb9923b2632c4ef0d6f13f14345228e3e239c5a3ffd30dda58b102da01a7c5bbeedafca0059ced281bb267d2\nHomepage: http://btrfs.wiki.kernel.org/\nDescription: Checksumming Copy on Write Filesystem utilities\nTask: server-minimal, cloud-image, ubuntu-live, server, ubuntu-server-raspi, kubuntu-live, xubuntu-live, lubuntu-live, ubuntustudio-dvd-live, ubuntukylin-live, ubuntu-mate-live, ubuntu-budgie-live\nDescription-md5: df6e8f26b97f7706fc62b4566261d179"
+}

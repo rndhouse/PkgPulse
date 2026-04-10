@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-crypto-openssl23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/guides/cryptodevs/openssl.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "12e9b085677d6043b2d3af7abf82d477a9be2deaf3649515275075a07cfb1a9e",
+  "raw_entry": "Package: librte-crypto-openssl23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 92\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-vdev23 (>= 22.11), librte-cryptodev23 (>= 21.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11), librte-telemetry23 (>= 21.08), libssl3 (>= 3.0.0)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-crypto-openssl runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/guides/cryptodevs/openssl.html\nDescription-md5: 3c7cce51bd2cdee0bb3fc55841ef2816\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-crypto-openssl23_22.11.11-0+deb12u1_amd64.deb\nSize: 30944\nMD5sum: 9e4a2b25926a6e4372c46688975d20ee\nSHA256: 12e9b085677d6043b2d3af7abf82d477a9be2deaf3649515275075a07cfb1a9e"
+}

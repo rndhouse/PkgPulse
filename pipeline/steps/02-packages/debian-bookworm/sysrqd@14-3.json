@@ -1,0 +1,8 @@
+{
+  "package_id": "sysrqd@14-3",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "29de48b542d9589b9c1729750924eb577a81fb4614300f1df21799e155fea377",
+  "raw_entry": "Package: sysrqd\nVersion: 14-3\nInstalled-Size: 36\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: small daemon intended to manage Linux SysRq over network\nDescription-md5: 4315934805063646d2f44b304b9cbef5\nTag: implemented-in::c, interface::daemon, network::server, role::program,\n scope::utility\nSection: admin\nPriority: optional\nFilename: pool/main/s/sysrqd/sysrqd_14-3_amd64.deb\nSize: 8256\nMD5sum: f1ce8e3e0039766b90c8e5aa7861600f\nSHA256: 29de48b542d9589b9c1729750924eb577a81fb4614300f1df21799e155fea377"
+}

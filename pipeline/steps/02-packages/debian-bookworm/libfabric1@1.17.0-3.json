@@ -1,0 +1,8 @@
+{
+  "package_id": "libfabric1@1.17.0-3",
+  "homepage": "https://ofiwg.github.io/libfabric/",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1df0b3acb9a55e43152621015f941457fe63cb9866868f2c2df2c20d34604a22",
+  "raw_entry": "Package: libfabric1\nSource: libfabric\nVersion: 1.17.0-3\nInstalled-Size: 1722\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nReplaces: libfabric-dev (<< 1.6.1-4)\nDepends: ibverbs-providers (>= 43), libatomic1 (>= 4.8), libc6 (>= 2.34), libibverbs1 (>= 35), libpsm-infinipath1 (>= 3.3+7.gec1d6d2), libpsm2-2 (>= 11.2.68), librdmacm1 (>= 23)\nBreaks: libfabric-dev (<< 1.6.1-4)\nDescription: libfabric communication library\nMulti-Arch: same\nHomepage: https://ofiwg.github.io/libfabric/\nDescription-md5: 23efe94450e753061e8395ccfd5a60a0\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libf/libfabric/libfabric1_1.17.0-3_amd64.deb\nSize: 626652\nMD5sum: 7d6a1e387df0fbf2dea367e6eb392a9a\nSHA256: 1df0b3acb9a55e43152621015f941457fe63cb9866868f2c2df2c20d34604a22"
+}

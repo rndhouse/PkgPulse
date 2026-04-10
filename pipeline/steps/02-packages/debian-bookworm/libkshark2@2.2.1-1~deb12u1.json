@@ -1,0 +1,8 @@
+{
+  "package_id": "libkshark2@2.2.1-1~deb12u1",
+  "homepage": "https://kernelshark.org/",
+  "maintainer": "Sudip Mukherjee <sudipm.mukherjee@gmail.com>",
+  "original_maintainer": null,
+  "sha256": "b0e15fdc78986f635fd1e8478b083c5de46a80442f97b82866b0c42eaf1cbee9",
+  "raw_entry": "Package: libkshark2\nSource: kernelshark\nVersion: 2.2.1-1~deb12u1\nInstalled-Size: 1132\nMaintainer: Sudip Mukherjee <sudipm.mukherjee@gmail.com>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgl1, libglu1-mesa | libglu1, libglut3.12 (>= 3.4.0), libjson-c5 (>= 0.15), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5network5 (>= 5.0.2), libqt5widgets5 (>= 5.15.1), libstdc++6 (>= 12), libtracecmd1 (>= 3.0.3), libtraceevent1 (>= 5.9~rc1), libtracefs1 (>= 0.0~git20201221.74d7273)\nDescription: Library for accessing ftrace file system (shared library)\nHomepage: https://kernelshark.org/\nDescription-md5: 08f8fbe73b08d5e690a65c97cde941d7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/kernelshark/libkshark2_2.2.1-1~deb12u1_amd64.deb\nSize: 319816\nMD5sum: 0dc531793020fbdd82589d6e832085f6\nSHA256: b0e15fdc78986f635fd1e8478b083c5de46a80442f97b82866b0c42eaf1cbee9"
+}

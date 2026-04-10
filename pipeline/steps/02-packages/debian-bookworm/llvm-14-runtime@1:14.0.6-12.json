@@ -1,0 +1,8 @@
+{
+  "package_id": "llvm-14-runtime@1:14.0.6-12",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d9284f6434963a5d338c0851967adfb383182f513f0b1c8135b26cd7af5b2834",
+  "raw_entry": "Package: llvm-14-runtime\nSource: llvm-toolchain-14\nVersion: 1:14.0.6-12\nInstalled-Size: 1409\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.36), libgcc-s1 (>= 3.3), libllvm14, libstdc++6 (>= 12), libtinfo6 (>= 6), libz3-4 (>= 4.8.12), zlib1g (>= 1:1.1.4)\nRecommends: binfmt-support | systemd\nDescription: Modular compiler and toolchain technologies, IR interpreter\nHomepage: https://www.llvm.org/\nDescription-md5: a2e425ebfc2fcd56b539f44a28559b4a\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-14/llvm-14-runtime_14.0.6-12_amd64.deb\nSize: 477208\nMD5sum: 3a47d2e0600e6153e70278b01e862f69\nSHA256: d9284f6434963a5d338c0851967adfb383182f513f0b1c8135b26cd7af5b2834"
+}

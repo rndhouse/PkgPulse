@@ -1,0 +1,8 @@
+{
+  "package_id": "jack-keyboard@2.7.2-1",
+  "homepage": "http://jack-keyboard.sourceforge.net",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d31ee74915debb2d45f6d3b9ce2ae6011a0d6961924340439479ced8371e633f",
+  "raw_entry": "Package: jack-keyboard\nVersion: 2.7.2-1\nInstalled-Size: 98\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nDepends: jackd, libc6 (>= 2.14), libcairo2 (>= 1.2.4), libglib2.0-0 (>= 2.12.0), libgtk2.0-0 (>= 2.24.0), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, libx11-6\nRecommends: a2jmidid\nSuggests: ghostess, qjackctl, whysynth\nDescription: Virtual MIDI keyboard for JACK MIDI\nHomepage: http://jack-keyboard.sourceforge.net\nDescription-md5: ed3c688be88fcb780286c4223b8340c1\nTag: interface::graphical, interface::x11, role::program, sound::midi,\n uitoolkit::gtk, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/j/jack-keyboard/jack-keyboard_2.7.2-1_amd64.deb\nSize: 35440\nMD5sum: 28edebab7647e3e8dd3af2e735399cbc\nSHA256: d31ee74915debb2d45f6d3b9ce2ae6011a0d6961924340439479ced8371e633f"
+}

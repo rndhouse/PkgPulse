@@ -1,0 +1,8 @@
+{
+  "package_id": "clang-tidy-19@1:19.1.7-3~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3b3d1f0e7c139c6b58feaa86bd7ff0d58b6d34a16f5f6d9a3c3a93e342cf2a7f",
+  "raw_entry": "Package: clang-tidy-19\nSource: llvm-toolchain-19\nVersion: 1:19.1.7-3~deb12u1\nInstalled-Size: 11689\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libclang-cpp19 (>= 1:19.1.7), libgcc-s1 (>= 3.0), libllvm19 (= 1:19.1.7-3~deb12u1), libstdc++6 (>= 11), python3, libclang-common-19-dev (= 1:19.1.7-3~deb12u1), clang-tools-19, python3-yaml\nDescription: clang-based C++ linter tool\nHomepage: https://www.llvm.org/\nDescription-md5: 239d974b460ce0b6a914aa94c05888ad\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-19/clang-tidy-19_19.1.7-3~deb12u1_amd64.deb\nSize: 1876504\nMD5sum: 580a20eceb5745617005829cb4d720c8\nSHA256: 3b3d1f0e7c139c6b58feaa86bd7ff0d58b6d34a16f5f6d9a3c3a93e342cf2a7f"
+}

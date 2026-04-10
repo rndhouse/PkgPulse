@@ -1,0 +1,8 @@
+{
+  "package_id": "stubby@1.6.0-3+b1",
+  "homepage": "https://getdnsapi.net/",
+  "maintainer": "getdns packagers <getdns@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "710bdffb320fe31c0ed82e4361da8cd6db075fd0fedbcd598df829d4a6552408",
+  "raw_entry": "Package: stubby\nSource: getdns (1.6.0-3)\nVersion: 1.6.0-3+b1\nInstalled-Size: 586\nMaintainer: getdns packagers <getdns@packages.debian.org>\nArchitecture: amd64\nReplaces: getdns-utils (<< 1.2.1-1~)\nDepends: libgetdns10 (= 1.6.0-3+b1), libbsd0 (>= 0.2.0), libc6 (>= 2.34), libidn2-0 (>= 2.0.0), libssl3 (>= 3.0.0), libunbound8 (>= 1.8.0), libyaml-0-2\nBreaks: getdns-utils (<< 1.2.1-1~)\nDescription: modern asynchronous DNS API (stub resolver)\nHomepage: https://getdnsapi.net/\nDescription-md5: bc98f2b43cb916f83d10bc959a8bf9b0\nSection: net\nPriority: optional\nFilename: pool/main/g/getdns/stubby_1.6.0-3+b1_amd64.deb\nSize: 210888\nMD5sum: 56d93c1bff643a5745e69be152a83482\nSHA256: 710bdffb320fe31c0ed82e4361da8cd6db075fd0fedbcd598df829d4a6552408"
+}

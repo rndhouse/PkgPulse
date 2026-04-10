@@ -1,0 +1,8 @@
+{
+  "package_id": "bidentd@1.1.4-1.2",
+  "homepage": "http://bisqwit.iki.fi/source/bidentd.html",
+  "maintainer": "Wesley W. Terpstra (Debian) <terpstra@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d89b7a2fd442ea4d990b3dd9963d0d7ae4e6af5f63722f5bbe6087cc1c47bd84",
+  "raw_entry": "Package: bidentd\nVersion: 1.1.4-1.2\nInstalled-Size: 68\nMaintainer: Wesley W. Terpstra (Debian) <terpstra@debian.org>\nArchitecture: amd64\nProvides: ident-server\nDepends: libc6 (>= 2.7), libstdc++6 (>= 5.2), debconf (>= 0.5) | debconf-2.0, netbase, debconf, openbsd-inetd | inet-superserver\nConflicts: ident-server\nDescription: Bisqwit's identd for NAT proxying\nHomepage: http://bisqwit.iki.fi/source/bidentd.html\nDescription-md5: 7f34879b45166f71dd4f835dec65a655\nTag: interface::daemon, network::server, network::service, protocol::ident,\n role::program\nSection: net\nPriority: optional\nFilename: pool/main/b/bidentd/bidentd_1.1.4-1.2_amd64.deb\nSize: 21672\nMD5sum: 051da1577fccc5f539df2aa5af904c30\nSHA256: d89b7a2fd442ea4d990b3dd9963d0d7ae4e6af5f63722f5bbe6087cc1c47bd84"
+}

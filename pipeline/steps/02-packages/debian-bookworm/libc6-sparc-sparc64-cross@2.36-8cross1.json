@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-sparc-sparc64-cross@2.36-8cross1",
+  "homepage": null,
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b4dd5ebba6c196f1a79201ed3f3210b61b1edd41a5958b9b40c9ab67eea646b0",
+  "raw_entry": "Package: libc6-sparc-sparc64-cross\nSource: cross-toolchain-base-ports (62)\nVersion: 2.36-8cross1\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: all\nProvides: libc6-sparc-sparc64-dcv1\nDepends: libc6-sparc64-cross (= 2.36-8cross1)\nDescription: GNU C Library: 32bit Shared libraries for SPARC (for cross-compiling)\nMulti-Arch: foreign\nBuilt-Using: binutils (= 2.40-2), linux (= 6.1.4-1), gcc-12 (= 12.2.0-14), glibc (= 2.36-8)\nDescription-md5: 8e87d2da5c41e50953de58852b489e1f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/cross-toolchain-base-ports/libc6-sparc-sparc64-cross_2.36-8cross1_all.deb\nSize: 1049712\nMD5sum: 465499483dfee4ccfa4d4b365660eea4\nSHA256: b4dd5ebba6c196f1a79201ed3f3210b61b1edd41a5958b9b40c9ab67eea646b0"
+}

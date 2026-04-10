@@ -1,0 +1,8 @@
+{
+  "package_id": "libotr5-dev@4.1.1-5",
+  "homepage": "https://otr.cypherpunks.ca/",
+  "maintainer": "Debian Privacy Tools Maintainers <pkg-privacy-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "38f3c11e0014be84688df9f5b5a97a3394903e12f45f8607ebe481ea33f70d6c",
+  "raw_entry": "Package: libotr5-dev\nSource: libotr\nVersion: 4.1.1-5\nInstalled-Size: 275\nMaintainer: Debian Privacy Tools Maintainers <pkg-privacy-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libotr-dev, libotr0-dev, libotr1-dev, libotr2-dev\nDepends: libotr5 (= 4.1.1-5), libgcrypt20-dev\nSuggests: pkg-config\nConflicts: libotr1-dev, libotr2-dev\nDescription: Off-the-Record Messaging library development files\nMulti-Arch: same\nHomepage: https://otr.cypherpunks.ca/\nDescription-md5: 85b3a9c1be0562fd955915c46ecca1ff\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libo/libotr/libotr5-dev_4.1.1-5_amd64.deb\nSize: 71608\nMD5sum: 270178faf2384774dc0e1bef0bae91e0\nSHA256: 38f3c11e0014be84688df9f5b5a97a3394903e12f45f8607ebe481ea33f70d6c"
+}

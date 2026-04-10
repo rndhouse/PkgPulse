@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-dev-s390-s390x-cross@2.36-8cross1",
+  "homepage": null,
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3e637b7c49b5bc28dc2c2b306c4d30d5d39d9b37250c3bd6bfab6d5679b845bb",
+  "raw_entry": "Package: libc6-dev-s390-s390x-cross\nSource: cross-toolchain-base (66)\nVersion: 2.36-8cross1\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: all\nProvides: lib32c-dev-s390x-cross, libc6-dev-s390-s390x-dcv1\nDepends: libc6-s390-s390x-cross (= 2.36-8cross1), libc6-dev-s390x-cross (= 2.36-8cross1)\nDescription: GNU C Library: 32bit Development Libraries for IBM zSeries (for cross-compiling)\nMulti-Arch: foreign\nBuilt-Using: binutils (= 2.40-2), linux (= 6.1.4-1), gcc-12 (= 12.2.0-14), glibc (= 2.36-8)\nDescription-md5: 1999184c3b8e147a69695ffb273dc650\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/cross-toolchain-base/libc6-dev-s390-s390x-cross_2.36-8cross1_all.deb\nSize: 1028076\nMD5sum: 4a3d6491f51b4b025498098c9cbf3e64\nSHA256: 3e637b7c49b5bc28dc2c2b306c4d30d5d39d9b37250c3bd6bfab6d5679b845bb"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "pciutils@1:3.9.0-4",
+  "homepage": "https://mj.ucw.cz/sw/pciutils/",
+  "maintainer": "Guillem Jover <guillem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "6085d289984c35c7c16bcf6b46600e731622a1c18068e887b0a89981385b49d1",
+  "raw_entry": "Package: pciutils\nVersion: 1:3.9.0-4\nInstalled-Size: 210\nMaintainer: Guillem Jover <guillem@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libkmod2 (>= 5~), libpci3 (= 1:3.9.0-4)\nSuggests: bzip2, wget | curl | lynx\nDescription: PCI utilities\nMulti-Arch: foreign\nHomepage: https://mj.ucw.cz/sw/pciutils/\nDescription-md5: 2bcf99ab1ff1c7c9d93e8d7b4b480e4b\nTag: admin::configuring, admin::hardware, hardware::detection,\n interface::commandline, role::program, scope::utility\nSection: admin\nPriority: standard\nFilename: pool/main/p/pciutils/pciutils_3.9.0-4_amd64.deb\nSize: 104436\nMD5sum: d149ff4e6cb5236b0bfbfa430cf4cef8\nSHA256: 6085d289984c35c7c16bcf6b46600e731622a1c18068e887b0a89981385b49d1"
+}

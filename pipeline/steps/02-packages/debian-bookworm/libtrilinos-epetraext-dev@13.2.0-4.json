@@ -1,0 +1,8 @@
+{
+  "package_id": "libtrilinos-epetraext-dev@13.2.0-4",
+  "homepage": "https://trilinos.github.io/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "812eb644d1721e775f1281ec45407edc5847c57b9e0156dcb2661bf6de4c863c",
+  "raw_entry": "Package: libtrilinos-epetraext-dev\nSource: trilinos\nVersion: 13.2.0-4\nInstalled-Size: 576\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libhdf5-openmpi-dev, libtrilinos-epetraext-13.2 (= 13.2.0-4), trilinos-dev\nSuggests: trilinos-doc\nDescription: extensions to the Epetra toolkit - development files\nMulti-Arch: same\nHomepage: https://trilinos.github.io/\nDescription-md5: bd85893c9b3421a8ce761dccebec6bc7\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/t/trilinos/libtrilinos-epetraext-dev_13.2.0-4_amd64.deb\nSize: 70992\nMD5sum: fc071711bb528187e597acaa0152e4ac\nSHA256: 812eb644d1721e775f1281ec45407edc5847c57b9e0156dcb2661bf6de4c863c"
+}

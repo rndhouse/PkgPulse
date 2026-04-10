@@ -1,0 +1,8 @@
+{
+  "package_id": "libotp0-heimdal@7.8.git20221117.28daf24+dfsg-2",
+  "homepage": "http://www.h5l.org/",
+  "maintainer": "Brian May <bam@debian.org>",
+  "original_maintainer": null,
+  "sha256": "84e241a1ce1839f4c5c60635f073967c88115da6771f54e9f99c055a624fd6a9",
+  "raw_entry": "Package: libotp0-heimdal\nSource: heimdal\nVersion: 7.8.git20221117.28daf24+dfsg-2\nInstalled-Size: 212\nMaintainer: Brian May <bam@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libdb5.3, libhcrypto5-heimdal (>= 1.4.0+git20110226), libroken19-heimdal (>= 1.4.0+git20110226)\nConflicts: libotp0-kerberos4kth\nDescription: Heimdal Kerberos - OTP support library\nMulti-Arch: same\nHomepage: http://www.h5l.org/\nDescription-md5: 6390958186e4638a428e5ae7c9683f6f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/h/heimdal/libotp0-heimdal_7.8.git20221117.28daf24+dfsg-2_amd64.deb\nSize: 36224\nMD5sum: 59c70f2fd07eabcbe149d298ad21059a\nSHA256: 84e241a1ce1839f4c5c60635f073967c88115da6771f54e9f99c055a624fd6a9"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-common-sfc-efx23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/nics/sfc_efx.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "69f45c41419250bec0454481ed5065a8e7b871117eb0d3c21631b731d50b3063",
+  "raw_entry": "Package: librte-common-sfc-efx23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 249\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-pci23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-common-sfc-efx runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/nics/sfc_efx.html\nDescription-md5: 3ecf4a10a476e2639b989d110832e17c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-common-sfc-efx23_22.11.11-0+deb12u1_amd64.deb\nSize: 86116\nMD5sum: 6b17012a742998e20fb7fd780c51f6e4\nSHA256: 69f45c41419250bec0454481ed5065a8e7b871117eb0d3c21631b731d50b3063"
+}

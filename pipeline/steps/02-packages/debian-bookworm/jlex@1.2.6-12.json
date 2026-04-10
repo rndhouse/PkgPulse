@@ -1,0 +1,8 @@
+{
+  "package_id": "jlex@1.2.6-12",
+  "homepage": "https://www.cs.princeton.edu/~appel/modern/java/JLex/",
+  "maintainer": "Colin Watson <cjwatson@debian.org>",
+  "original_maintainer": null,
+  "sha256": "bad94d91e833d147e847adaa2bf538b4e5603096c47986ef1930cb9740f14b55",
+  "raw_entry": "Package: jlex\nVersion: 1.2.6-12\nInstalled-Size: 132\nMaintainer: Colin Watson <cjwatson@debian.org>\nArchitecture: all\nReplaces: javalex\nDepends: default-jre | java7-runtime | java8-runtime | java9-runtime | java10-runtime | java11-runtime\nConflicts: javalex\nDescription: Lex-style lexical analyser generator for Java\nMulti-Arch: foreign\nHomepage: https://www.cs.princeton.edu/~appel/modern/java/JLex/\nDescription-md5: 42f9e8c7f031dc6088bd557e08ba56b5\nTag: devel::code-generator, devel::lang:java, implemented-in::java,\n interface::commandline, role::program, scope::utility,\n works-with::software:source\nSection: java\nPriority: optional\nFilename: pool/main/j/jlex/jlex_1.2.6-12_all.deb\nSize: 76972\nMD5sum: 10fe09df4b8bb237a9a0a3549308ff61\nSHA256: bad94d91e833d147e847adaa2bf538b4e5603096c47986ef1930cb9740f14b55"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "samtools@1.16.1-1",
+  "homepage": "https://www.htslib.org/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8e5a0d98d99a1fcacf454e13fb6d39a8db2aae9b68fd03cd4b748cf9a93e8075",
+  "raw_entry": "Package: samtools\nVersion: 1.16.1-1\nInstalled-Size: 1304\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libhts3 (>= 1.16), libncurses6 (>= 6), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4)\nSuggests: cwltool\nBreaks: bio-tradis (<= 1.4.5+dfsg-1)\nDescription: processing sequence alignments in SAM, BAM and CRAM formats\nHomepage: https://www.htslib.org/\nDescription-md5: 7ede2464ff1fbf70b3103067b7192874\nTag: field::biology, field::biology:bioinformatics, implemented-in::c,\n interface::commandline, network::client, protocol::ftp, protocol::http,\n role::program, scope::utility, uitoolkit::ncurses, use::analysing,\n use::calculating, use::filtering, works-with::biological-sequence\nSection: science\nPriority: optional\nFilename: pool/main/s/samtools/samtools_1.16.1-1_amd64.deb\nSize: 606624\nMD5sum: 293f8343aff5f445781d079f0181901e\nSHA256: 8e5a0d98d99a1fcacf454e13fb6d39a8db2aae9b68fd03cd4b748cf9a93e8075"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libnma-common@1.8.34-1ubuntu1",
+  "homepage": "https://www.gnome.org/projects/NetworkManager/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "sha256": "999bb005fdf18f1be5c09340a40acf2012b7cb444e4c97f5f9058768f69b34a0",
+  "raw_entry": "Package: libnma-common\nArchitecture: all\nVersion: 1.8.34-1ubuntu1\nMulti-Arch: foreign\nPriority: optional\nSection: libs\nSource: libnma\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 52\nDepends: dconf-gsettings-backend | gsettings-backend\nBreaks: network-manager-gnome (<< 1.18.0)\nReplaces: network-manager-gnome (<< 1.18.0)\nFilename: pool/main/libn/libnma/libnma-common_1.8.34-1ubuntu1_all.deb\nSize: 3598\nMD5sum: e3cb52475f68de5c40aadb818a65cae8\nSHA1: fee9297e6250671e6fe913cfd03e535074e6bdec\nSHA256: 999bb005fdf18f1be5c09340a40acf2012b7cb444e4c97f5f9058768f69b34a0\nSHA512: 3d76984e0bd97479fca263a4d9ed2f5a31d57b9ca863d910f1c4946cd0280e3b7de95ad3271dfc27316cc5fc62c784b5321f90a3ead753258fdff79af64fad8a\nHomepage: https://www.gnome.org/projects/NetworkManager/\nDescription: NetworkManager GUI library - translations\nTask: ubuntu-desktop-minimal, ubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 471b60863ad18ec369a59e5bdd533a5a"
+}

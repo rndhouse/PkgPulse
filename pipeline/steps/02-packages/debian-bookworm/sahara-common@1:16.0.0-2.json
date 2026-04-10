@@ -1,0 +1,8 @@
+{
+  "package_id": "sahara-common@1:16.0.0-2",
+  "homepage": "https://github.com/openstack/sahara",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3c8bd5b0606e96f98b8b3b421a2b184ce40672199886881c515ea92ec95d8a6b",
+  "raw_entry": "Package: sahara-common\nSource: sahara\nVersion: 1:16.0.0-2\nInstalled-Size: 238\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nReplaces: sahara (<< 2015.1.0-3~)\nDepends: adduser, dbconfig-common, debconf, python3-sahara (= 1:16.0.0-2), debconf (>= 0.5) | debconf-2.0, python3:any\nRecommends: python3-ldap\nBreaks: sahara (<< 2015.1.0-3~)\nDescription: OpenStack data processing cluster as a service - common files\nHomepage: https://github.com/openstack/sahara\nDescription-md5: 4f372deb7e7a306db444ad0a666d4157\nTag: admin::virtualization, implemented-in::python, role::app-data,\n suite::openstack, system::cloud, system::virtual\nSection: python\nPriority: optional\nFilename: pool/main/s/sahara/sahara-common_16.0.0-2_all.deb\nSize: 44340\nMD5sum: 51bb84e2d1f472843f2483a2e10ce1ef\nSHA256: 3c8bd5b0606e96f98b8b3b421a2b184ce40672199886881c515ea92ec95d8a6b"
+}

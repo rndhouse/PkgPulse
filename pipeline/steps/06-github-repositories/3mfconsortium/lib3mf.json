@@ -1,0 +1,160 @@
+{
+  "requested_repo_slug": "3mfconsortium/lib3mf",
+  "requested_repo_url": "https://github.com/3mfconsortium/lib3mf",
+  "package_count": 3,
+  "package_refs": [
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "lib3mf-dev@1.8.1+ds-4",
+      "homepage": "https://github.com/3MFConsortium/lib3mf",
+      "normalized_github_url": "https://github.com/3MFConsortium/lib3mf",
+      "url_kind": "repo"
+    },
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "lib3mf-doc@1.8.1+ds-4",
+      "homepage": "https://github.com/3MFConsortium/lib3mf",
+      "normalized_github_url": "https://github.com/3MFConsortium/lib3mf",
+      "url_kind": "repo"
+    },
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "lib3mf1@1.8.1+ds-4",
+      "homepage": "https://github.com/3MFConsortium/lib3mf",
+      "normalized_github_url": "https://github.com/3MFConsortium/lib3mf",
+      "url_kind": "repo"
+    }
+  ],
+  "maintenance_assessment": {
+    "status": "active",
+    "reasons": [
+      "recent_push_within_90d",
+      "recent_default_branch_commits",
+      "recent_merged_pull_requests",
+      "recent_releases"
+    ]
+  },
+  "repo_metadata": {
+    "resolved_repo_slug": "3MFConsortium/lib3mf",
+    "resolved_repo_url": "https://github.com/3MFConsortium/lib3mf",
+    "homepage_url": "http://3mf.io",
+    "is_archived": false,
+    "is_fork": false,
+    "is_private": false,
+    "created_at": "2015-04-28T10:39:43Z",
+    "updated_at": "2026-04-09T06:52:27Z",
+    "pushed_at": "2026-03-25T15:30:37Z",
+    "default_branch": "master",
+    "stargazer_count": 289,
+    "fork_count": 108
+  },
+  "recent_activity": {
+    "recent_default_branch_commit_count_90d": 14,
+    "recent_commit_author_logins_90d": [
+      "3dJan",
+      "gangatp",
+      "vijaiaeroastro"
+    ],
+    "recent_merged_pull_request_count_180d": 9,
+    "recent_merge_logins_180d": [
+      "3dJan",
+      "alexanderoster",
+      "gangatp",
+      "vijaiaeroastro"
+    ],
+    "recent_pull_request_author_logins_180d": [
+      "3dJan",
+      "gangatp",
+      "vijaiaeroastro"
+    ],
+    "recent_release_count_365d": 2,
+    "recent_release_author_logins_365d": [
+      "vijaiaeroastro"
+    ],
+    "latest_merged_pull_request_at": "2026-03-02T12:49:48Z",
+    "latest_release_at": "2026-02-24T17:23:52Z"
+  },
+  "responsiveness_signals": {
+    "open_pull_request_count": 13,
+    "oldest_open_pull_request_created_at": "2018-05-02T11:36:00Z",
+    "open_issue_count": 55,
+    "oldest_open_issue_created_at": "2017-05-16T07:36:44Z",
+    "sampled_merged_pull_requests_180d": 9,
+    "median_time_to_merge_hours_180d": 14,
+    "sampled_open_issues": 20,
+    "issues_with_non_author_response_sampled": 13,
+    "median_time_to_first_non_author_response_hours_open_issues_sampled": 504,
+    "issues_with_maintainer_response_sampled": 4,
+    "median_time_to_first_maintainer_response_hours_open_issues_sampled": 17341
+  },
+  "maintainer_signals": {
+    "explicit_maintainer_handles": [],
+    "explicit_maintainer_files": [],
+    "maintainer_candidates": [
+      "3dJan",
+      "alexanderoster",
+      "gangatp",
+      "vijaiaeroastro"
+    ]
+  },
+  "maintainer_concentration_signals": {
+    "authority_actor_count": 4,
+    "authority_actors": [
+      "3djan",
+      "alexanderoster",
+      "gangatp",
+      "vijaiaeroastro"
+    ],
+    "activity_actor_count": 4,
+    "activity_actors": [
+      "3djan",
+      "alexanderoster",
+      "gangatp",
+      "vijaiaeroastro"
+    ],
+    "effective_maintainer_actor_count": 4,
+    "effective_maintainer_actors": [
+      "3djan",
+      "alexanderoster",
+      "gangatp",
+      "vijaiaeroastro"
+    ],
+    "actor_roles": [
+      {
+        "actor": "3djan",
+        "roles": [
+          "recent_committer",
+          "recent_merger"
+        ]
+      },
+      {
+        "actor": "alexanderoster",
+        "roles": [
+          "recent_merger"
+        ]
+      },
+      {
+        "actor": "gangatp",
+        "roles": [
+          "recent_committer",
+          "recent_merger"
+        ]
+      },
+      {
+        "actor": "vijaiaeroastro",
+        "roles": [
+          "recent_committer",
+          "recent_merger",
+          "recent_releaser"
+        ]
+      }
+    ],
+    "single_active_maintainer_risk": false,
+    "risk_basis": "authority_actors"
+  },
+  "security_signals": {
+    "security_policy_files": [],
+    "security_contact_handles": [],
+    "security_contact_emails": []
+  }
+}

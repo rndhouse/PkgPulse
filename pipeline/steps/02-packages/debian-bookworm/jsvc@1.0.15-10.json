@@ -1,0 +1,8 @@
+{
+  "package_id": "jsvc@1.0.15-10",
+  "homepage": "https://commons.apache.org/proper/commons-daemon/",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "649cbb9740fe163c485768e23723ee97f2765c9964dbbfb5394570359d732a26",
+  "raw_entry": "Package: jsvc\nSource: commons-daemon\nVersion: 1.0.15-10\nInstalled-Size: 74\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libcommons-daemon-java, libc6 (>= 2.33)\nRecommends: default-jre-headless | java2-runtime-headless\nDescription: Wrapper to launch Java applications as daemons\nHomepage: https://commons.apache.org/proper/commons-daemon/\nDescription-md5: 198d12a0e3c99ced868d469d5734bf64\nTag: devel::lang:java, interface::commandline, interface::daemon,\n role::program, scope::utility\nSection: utils\nPriority: optional\nFilename: pool/main/c/commons-daemon/jsvc_1.0.15-10_amd64.deb\nSize: 27056\nMD5sum: b6194ee7cb5c6b562ef21bdda246fef5\nSHA256: 649cbb9740fe163c485768e23723ee97f2765c9964dbbfb5394570359d732a26"
+}

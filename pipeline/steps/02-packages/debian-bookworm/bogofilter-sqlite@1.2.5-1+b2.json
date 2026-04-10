@@ -1,0 +1,8 @@
+{
+  "package_id": "bogofilter-sqlite@1.2.5-1+b2",
+  "homepage": "http://bogofilter.sourceforge.net/",
+  "maintainer": "Adrian Bunk <bunk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "deafc87c9fb275f863ed7a46e72d15ed32b9d7ca04566c78a12063272a3df4c9",
+  "raw_entry": "Package: bogofilter-sqlite\nSource: bogofilter (1.2.5-1)\nVersion: 1.2.5-1+b2\nInstalled-Size: 636\nMaintainer: Adrian Bunk <bunk@debian.org>\nArchitecture: amd64\nProvides: bogofilter-db\nDepends: bogofilter-common (= 1.2.5-1+b2), libc6 (>= 2.34), libgsl27 (>= 2.7.1), libsqlite3-0 (>= 3.5.9)\nDescription: fast Bayesian spam filter (sqlite)\nHomepage: http://bogofilter.sourceforge.net/\nDescription-md5: 6eb04a1cda23db8196381fcabb2bc183\nTag: implemented-in::c, interface::commandline, mail::filters, role::program,\n scope::utility, use::filtering, works-with::db, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/b/bogofilter/bogofilter-sqlite_1.2.5-1+b2_amd64.deb\nSize: 124568\nMD5sum: b00bcd8027c1a85d48ad2082a615249d\nSHA256: deafc87c9fb275f863ed7a46e72d15ed32b9d7ca04566c78a12063272a3df4c9"
+}

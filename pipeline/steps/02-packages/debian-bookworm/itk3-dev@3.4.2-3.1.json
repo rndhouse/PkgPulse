@@ -1,0 +1,8 @@
+{
+  "package_id": "itk3-dev@3.4.2-3.1",
+  "homepage": "http://incrtcl.sourceforge.net/",
+  "maintainer": "Debian Tcl/Tk Packagers <pkg-tcltk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "86be367b36e919660b46a2cffc1c631dd95dfabff784e4688bf2cd6c4c37050b",
+  "raw_entry": "Package: itk3-dev\nSource: itk3\nVersion: 3.4.2-3.1\nInstalled-Size: 43\nMaintainer: Debian Tcl/Tk Packagers <pkg-tcltk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: tk-itk-dev\nDepends: itcl3-dev, tk-dev | tk8.6-dev, itk3 (= 3.4.2-3.1)\nSuggests: itk3-doc\nConflicts: itcl3.0-dev (<< 3.0.1), itk-dev, tk-itk-dev\nDescription: [incr Tk] OOP extension for Tk - development files\nMulti-Arch: same\nHomepage: http://incrtcl.sourceforge.net/\nDescription-md5: 1eb5b8ec2a401281e2a9e7e509f3a689\nTag: devel::lang:tcl, devel::library, role::devel-lib, uitoolkit::tk\nSection: devel\nPriority: optional\nFilename: pool/main/i/itk3/itk3-dev_3.4.2-3.1_amd64.deb\nSize: 5492\nMD5sum: dd23b570565d45a2fdbcdffee6ad5cd4\nSHA256: 86be367b36e919660b46a2cffc1c631dd95dfabff784e4688bf2cd6c4c37050b"
+}

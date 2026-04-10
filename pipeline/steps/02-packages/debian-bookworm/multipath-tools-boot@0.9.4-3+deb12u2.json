@@ -1,0 +1,8 @@
+{
+  "package_id": "multipath-tools-boot@0.9.4-3+deb12u2",
+  "homepage": "http://christophe.varoqui.free.fr/",
+  "maintainer": "Debian DM Multipath Team <team+linux-blocks@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ddd74437caf7c923c700889b797e3263e88818ad2c3f9158d44ad43cb23594e7",
+  "raw_entry": "Package: multipath-tools-boot\nSource: multipath-tools\nVersion: 0.9.4-3+deb12u2\nInstalled-Size: 35\nMaintainer: Debian DM Multipath Team <team+linux-blocks@tracker.debian.org>\nArchitecture: all\nDepends: initramfs-tools | linux-initramfs-tool, lsb-base, multipath-tools (<< 0.9.4-3+deb12u2.1~), multipath-tools (>= 0.9.4-3+deb12u2)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: Support booting from multipath devices\nHomepage: http://christophe.varoqui.free.fr/\nDescription-md5: 24b848655cff6a3dd257c2afda6cf91f\nSection: admin\nPriority: optional\nFilename: pool/main/m/multipath-tools/multipath-tools-boot_0.9.4-3+deb12u2_all.deb\nSize: 8180\nMD5sum: 7c15309f0d5cdaf6a5de36621d0052c6\nSHA256: ddd74437caf7c923c700889b797e3263e88818ad2c3f9158d44ad43cb23594e7"
+}

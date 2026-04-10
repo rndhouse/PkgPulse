@@ -1,0 +1,8 @@
+{
+  "package_id": "vboot-kernel-utils@0~R106-15054.B-1",
+  "homepage": "https://chromium.googlesource.com/chromiumos/platform/vboot_reference",
+  "maintainer": "Sophie Brun <sophie@offensive-security.com>",
+  "original_maintainer": null,
+  "sha256": "2e0689005f49fa930182c484cccf92d0fad374485eb993a4a496d167c9e7caef",
+  "raw_entry": "Package: vboot-kernel-utils\nSource: vboot-utils\nVersion: 0~R106-15054.B-1\nInstalled-Size: 1014\nMaintainer: Sophie Brun <sophie@offensive-security.com>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libflashrom1, libssl3 (>= 3.0.0), flashrom, coreboot-utils\nDescription: Chrome OS verified boot utils required to sign kernels\nHomepage: https://chromium.googlesource.com/chromiumos/platform/vboot_reference\nDescription-md5: 9ea2f9771eacc87e2ef269dd3763d6eb\nSection: admin\nPriority: optional\nFilename: pool/main/v/vboot-utils/vboot-kernel-utils_0~R106-15054.B-1_amd64.deb\nSize: 318792\nMD5sum: f5b36476025948e423f46f9695327b5f\nSHA256: 2e0689005f49fa930182c484cccf92d0fad374485eb993a4a496d167c9e7caef"
+}

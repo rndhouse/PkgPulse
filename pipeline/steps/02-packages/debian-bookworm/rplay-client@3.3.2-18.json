@@ -1,0 +1,8 @@
+{
+  "package_id": "rplay-client@3.3.2-18",
+  "homepage": "http://rplay.doit.org/",
+  "maintainer": "Thorsten Alteholz <debian@alteholz.de>",
+  "original_maintainer": null,
+  "sha256": "f1f9ae4c2efebb041c19d2e16db1291289cb14f10f62570ee33e48bb244885dd",
+  "raw_entry": "Package: rplay-client\nSource: rplay\nVersion: 3.3.2-18\nInstalled-Size: 112\nMaintainer: Thorsten Alteholz <debian@alteholz.de>\nArchitecture: amd64\nReplaces: rplay (<< 3.3.2-9)\nDepends: libc6 (>= 2.2.5), libreadline8 (>= 6.0), librplay3 (>= 3.3.2-2), dpkg (>= 1.15.4) | install-info, devrplay3\nBreaks: rplay (<< 3.3.2-9)\nDescription: rplay network audio system - basic clients\nHomepage: http://rplay.doit.org/\nDescription-md5: db7ea6eb5275fde4a4d72b177aed633a\nTag: interface::commandline, network::client, role::program, sound::player,\n use::playing, use::proxying, works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/r/rplay/rplay-client_3.3.2-18_amd64.deb\nSize: 55008\nMD5sum: 5e29cd8fecd7c69f6187a31e9cacf053\nSHA256: f1f9ae4c2efebb041c19d2e16db1291289cb14f10f62570ee33e48bb244885dd"
+}

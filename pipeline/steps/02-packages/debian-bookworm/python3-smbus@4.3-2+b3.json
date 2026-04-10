@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-smbus@4.3-2+b3",
+  "homepage": "https://www.kernel.org/pub/software/utils/i2c-tools/",
+  "maintainer": "Aurelien Jarno <aurel32@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ab4fe4ef40bd5711eb02c2022f28d528000667f72ccd6f8fa26239358ef972ba",
+  "raw_entry": "Package: python3-smbus\nSource: i2c-tools (4.3-2)\nVersion: 4.3-2+b3\nInstalled-Size: 47\nMaintainer: Aurelien Jarno <aurel32@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libi2c0 (>= 4.0), python3 (<< 3.12), python3 (>= 3.11~)\nRecommends: i2c-tools\nDescription: Python 3 bindings for Linux SMBus access through i2c-dev\nMulti-Arch: same\nHomepage: https://www.kernel.org/pub/software/utils/i2c-tools/\nDescription-md5: d071d438b1fd9be7d311228cabbc262f\nSection: python\nPriority: optional\nFilename: pool/main/i/i2c-tools/python3-smbus_4.3-2+b3_amd64.deb\nSize: 11788\nMD5sum: 13f2f1c5070b0abb1ddd19ce0d096171\nSHA256: ab4fe4ef40bd5711eb02c2022f28d528000667f72ccd6f8fa26239358ef972ba"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "hdf5-filter-plugin@0.0~git20221111.49e3b65-4",
+  "homepage": "https://github.com/nexusformat/HDF5-External-Filter-Plugins",
+  "maintainer": "Freexian Packaging Team <team+freexian@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1dc373fdc248857ada65c43dd5e46b9f70f208b19233b8ad366aeee0ab346df3",
+  "raw_entry": "Package: hdf5-filter-plugin\nVersion: 0.0~git20221111.49e3b65-4\nInstalled-Size: 55\nMaintainer: Freexian Packaging Team <team+freexian@tracker.debian.org>\nArchitecture: amd64\nProvides: hdf5-filter-plugin-bz2-serial, hdf5-filter-plugin-lz4-serial\nDepends: libbz2-1.0, libc6 (>= 2.14), libhdf5-103-1, liblz4-1 (>= 0.0~r130)\nDescription: external filters for HDF5: LZ4, BZip2, Bitshuffle\nMulti-Arch: foreign\nHomepage: https://github.com/nexusformat/HDF5-External-Filter-Plugins\nDescription-md5: a6e024b827a02d6161e6d570fc9d7d61\nSection: science\nPriority: optional\nFilename: pool/main/h/hdf5-filter-plugin/hdf5-filter-plugin_0.0~git20221111.49e3b65-4_amd64.deb\nSize: 8940\nMD5sum: b65e90d9e8bace1b272ce861870ff319\nSHA256: 1dc373fdc248857ada65c43dd5e46b9f70f208b19233b8ad366aeee0ab346df3"
+}

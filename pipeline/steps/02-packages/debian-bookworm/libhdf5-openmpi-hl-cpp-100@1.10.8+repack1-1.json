@@ -1,0 +1,8 @@
+{
+  "package_id": "libhdf5-openmpi-hl-cpp-100@1.10.8+repack1-1",
+  "homepage": "http://hdfgroup.org/HDF5/",
+  "maintainer": "Gilles Filippini <pini@debian.org>",
+  "original_maintainer": null,
+  "sha256": "fdbf6ff72a8b8cafca055b608641996f70307bc02a5803f42665fea01bf2368c",
+  "raw_entry": "Package: libhdf5-openmpi-hl-cpp-100\nSource: hdf5\nVersion: 1.10.8+repack1-1\nInstalled-Size: 67\nMaintainer: Gilles Filippini <pini@debian.org>\nArchitecture: amd64\nReplaces: libhdf5-cpp-100, libhdf5-cpp-101, libhdf5-cpp-102, libhdf5-cpp-103 (<< 1.10.5)\nDepends: libc6 (>= 2.4), libgcc-s1 (>= 3.0), libhdf5-openmpi-hl-100 (>= 1.10.0), libstdc++6 (>= 5)\nConflicts: libhdf5-cpp-100, libhdf5-cpp-101, libhdf5-cpp-102, libhdf5-cpp-103 (<< 1.10.5)\nDescription: HDF5 High Level C++ runtime files - OpenMPI version - unsupported\nMulti-Arch: same\nHomepage: http://hdfgroup.org/HDF5/\nDescription-md5: 81f0a57c6e30df8c6f3ea653aef85d9c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/h/hdf5/libhdf5-openmpi-hl-cpp-100_1.10.8+repack1-1_amd64.deb\nSize: 25516\nMD5sum: 02fe86b786997a7acef321b4a8cfba74\nSHA256: fdbf6ff72a8b8cafca055b608641996f70307bc02a5803f42665fea01bf2368c"
+}

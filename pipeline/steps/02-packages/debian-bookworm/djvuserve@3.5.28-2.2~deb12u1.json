@@ -1,0 +1,8 @@
+{
+  "package_id": "djvuserve@3.5.28-2.2~deb12u1",
+  "homepage": "http://djvu.sourceforge.net/",
+  "maintainer": "Barak A. Pearlmutter <bap@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1e20a32f20b64abd5b65e76f9f32c4ac58686ae9db29e97ca103e08a84b4832d",
+  "raw_entry": "Package: djvuserve\nSource: djvulibre\nVersion: 3.5.28-2.2~deb12u1\nInstalled-Size: 71\nMaintainer: Barak A. Pearlmutter <bap@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libdjvulibre21 (>= 3.5.28), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)\nRecommends: apache2 | apache | httpd-cgi | httpd\nConflicts: djvulibre-bin (<< 3.5.9-3)\nDescription: CGI program for unbundling DjVu files on the fly\nHomepage: http://djvu.sourceforge.net/\nDescription-md5: 1440f01db6ede771bb8636f76fcccfda\nTag: interface::commandline, interface::web, role::program, scope::utility,\n use::viewing, web::cgi, works-with-format::djvu, works-with::image,\n works-with::image:raster\nSection: web\nPriority: optional\nFilename: pool/main/d/djvulibre/djvuserve_3.5.28-2.2~deb12u1_amd64.deb\nSize: 24400\nMD5sum: b164cfd68695cb61510bb6a84d02bc27\nSHA256: 1e20a32f20b64abd5b65e76f9f32c4ac58686ae9db29e97ca103e08a84b4832d"
+}

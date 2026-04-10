@@ -1,0 +1,8 @@
+{
+  "package_id": "openhpi-plugin-snmp-bc@3.8.0-2.1+b1",
+  "homepage": "http://openhpi.org",
+  "maintainer": "Mohan Devarajulu <mohan.devarajulu@hpe.com>",
+  "original_maintainer": null,
+  "sha256": "48152010e9c4fb52549a1baa2c09692369b40aa90454f7a23f482f7d5128ddc4",
+  "raw_entry": "Package: openhpi-plugin-snmp-bc\nSource: openhpi (3.8.0-2.1)\nVersion: 3.8.0-2.1+b1\nInstalled-Size: 2021\nMaintainer: Mohan Devarajulu <mohan.devarajulu@hpe.com>\nArchitecture: amd64\nReplaces: libopenhpi, libopenhpi2, libopenhpi3 (<< 3.8.0-2~)\nDepends: libc6 (>= 2.14), libglib2.0-0 (>= 2.12.0), libopenhpi3 (= 3.8.0-2.1+b1), libsnmp40 (>= 5.9.1+dfsg), libuuid1 (>= 2.16)\nConflicts: libopenhpi, libopenhpi2\nBreaks: libopenhpi3 (<< 3.8.0-2~)\nDescription: OpenHPI plugin module for IBM's BladeCenter or RSA over SNMP\nHomepage: http://openhpi.org\nDescription-md5: 4c2634601c685b609dbfbe7486a9cb4d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/openhpi/openhpi-plugin-snmp-bc_3.8.0-2.1+b1_amd64.deb\nSize: 855504\nMD5sum: 6f3d3e4ebbfe645543a25524fcd0ee00\nSHA256: 48152010e9c4fb52549a1baa2c09692369b40aa90454f7a23f482f7d5128ddc4"
+}

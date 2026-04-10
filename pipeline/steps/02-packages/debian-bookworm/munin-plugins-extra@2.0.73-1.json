@@ -1,0 +1,8 @@
+{
+  "package_id": "munin-plugins-extra@2.0.73-1",
+  "homepage": "https://munin-monitoring.org",
+  "maintainer": "Munin Debian Maintainers <team+munin@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "28271e41ea014b3b2d45455b5396ca1112d2fc2fb862056ada51e12c91f63074",
+  "raw_entry": "Package: munin-plugins-extra\nSource: munin\nVersion: 2.0.73-1\nInstalled-Size: 403\nMaintainer: Munin Debian Maintainers <team+munin@tracker.debian.org>\nArchitecture: all\nDepends: perl:any, munin-common (>= 2.0.73-1)\nSuggests: libcache-memcached-perl, liblwp-useragent-determined-perl, libnet-ip-perl, libnet-netmask-perl, libnet-telnet-perl, libnet-snmp-perl, libtext-csv-xs-perl, libxml-libxml-perl, python3\nDescription: network-wide graphing framework (user contributed plugins for node)\nHomepage: https://munin-monitoring.org\nDescription-md5: eb78ec531b14cee1d0003a07603bedc8\nTag: implemented-in::perl, implemented-in::python, implemented-in::shell,\n role::plugin, role::program, use::monitor\nSection: net\nPriority: optional\nFilename: pool/main/m/munin/munin-plugins-extra_2.0.73-1_all.deb\nSize: 134384\nMD5sum: f937e83deff25fb7dac6cb6f61def2ca\nSHA256: 28271e41ea014b3b2d45455b5396ca1112d2fc2fb862056ada51e12c91f63074"
+}

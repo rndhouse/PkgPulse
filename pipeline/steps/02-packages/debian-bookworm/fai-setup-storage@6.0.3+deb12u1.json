@@ -1,0 +1,8 @@
+{
+  "package_id": "fai-setup-storage@6.0.3+deb12u1",
+  "homepage": "https://fai-project.org",
+  "maintainer": "Thomas Lange <lange@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b7b88137a72f372bdf81128f27e89ea07b897e13e8c2bcc71d7a2c1dfea9bd36",
+  "raw_entry": "Package: fai-setup-storage\nSource: fai\nVersion: 6.0.3+deb12u1\nInstalled-Size: 243\nMaintainer: Thomas Lange <lange@debian.org>\nArchitecture: all\nDepends: perl, e2fsprogs, libparse-recdescent-perl, liblinux-lvm-perl, parted\nRecommends: lvm2, mdadm\nSuggests: dmsetup, cryptsetup, dosfstools, jfsutils, ntfs-3g, reiserfsprogs, xfsprogs\nDescription: automatically prepare storage devices\nHomepage: https://fai-project.org\nDescription-md5: 502d77c2ec6201c8824b93be76330a6f\nSection: admin\nPriority: optional\nFilename: pool/main/f/fai/fai-setup-storage_6.0.3+deb12u1_all.deb\nSize: 55428\nMD5sum: 85660466ffd84b4f39480d9bddc1901a\nSHA256: b7b88137a72f372bdf81128f27e89ea07b897e13e8c2bcc71d7a2c1dfea9bd36"
+}

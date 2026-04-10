@@ -1,0 +1,8 @@
+{
+  "package_id": "amavisd-milter@1.7.2-1",
+  "homepage": "https://github.com/prehor/amavisd-milter",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "653a092adae9038b7a737eb32b6b7511ca9eda203e89b44f443b772027bc1625",
+  "raw_entry": "Package: amavisd-milter\nVersion: 1.7.2-1\nInstalled-Size: 85\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: amavisd-new-milter (<= 1:2.6.4-2)\nProvides: amavisd-new-milter\nDepends: libc6 (>= 2.34), libmilter1.0.1, amavisd-new, lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: sendmail | postfix\nBreaks: amavisd-new-milter (<= 1:2.6.4-2)\nDescription: amavisd-new interface for milter-capable MTAs\nHomepage: https://github.com/prehor/amavisd-milter\nDescription-md5: 5aa8c00571da46088afa733d6b6dc007\nTag: mail::filters, role::program, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/a/amavisd-milter/amavisd-milter_1.7.2-1_amd64.deb\nSize: 30168\nMD5sum: 7a74f8eca68e6a56f92c9e10a48ae777\nSHA256: 653a092adae9038b7a737eb32b6b7511ca9eda203e89b44f443b772027bc1625"
+}

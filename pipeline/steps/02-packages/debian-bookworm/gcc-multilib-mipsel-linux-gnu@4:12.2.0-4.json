@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-multilib-mipsel-linux-gnu@4:12.2.0-4",
+  "homepage": null,
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "31db8ba3dda22ae90916566eb3e8dda55c060ac04d126c56420d51c5e83dde0c",
+  "raw_entry": "Package: gcc-multilib-mipsel-linux-gnu\nSource: gcc-defaults-mipsen (1.203)\nVersion: 4:12.2.0-4\nInstalled-Size: 6\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: cpp-mipsel-linux-gnu (= 4:12.2.0-4), gcc-mipsel-linux-gnu (= 4:12.2.0-4), gcc-12-multilib-mipsel-linux-gnu (>= 12.2.0-1~)\nRecommends: libc6-dev-mipsel-cross | libc-dev-mipsel-cross\nSuggests: make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb-mipsel-linux-gnu, gcc-doc\nDescription: GNU C compiler for the mipsel architecture\nDescription-md5: 89d5822bf9c4a0f274590d1e6da9bf9b\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-defaults-mipsen/gcc-multilib-mipsel-linux-gnu_12.2.0-4_amd64.deb\nSize: 1076\nMD5sum: b5efdb54adeae5aeb524ad628ddc9524\nSHA256: 31db8ba3dda22ae90916566eb3e8dda55c060ac04d126c56420d51c5e83dde0c"
+}

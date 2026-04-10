@@ -1,0 +1,8 @@
+{
+  "package_id": "libxrdposix3@5.5.3-1",
+  "homepage": "http://xrootd.org/",
+  "maintainer": "Mattias Ellert <mattias.ellert@physics.uu.se>",
+  "original_maintainer": null,
+  "sha256": "18767919e6e3a7a907c22c690eb7c68062eae341a3acf94fd0c7c78b501a95cb",
+  "raw_entry": "Package: libxrdposix3\nSource: xrootd\nVersion: 5.5.3-1\nInstalled-Size: 276\nMaintainer: Mattias Ellert <mattias.ellert@physics.uu.se>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2), libxrdcl3 (>= 5.5.3), libxrdutils3 (>= 5.5.3)\nDescription: Posix interface library for xrootd\nMulti-Arch: same\nHomepage: http://xrootd.org/\nDescription-md5: bee902381e04d1fae4e94994d8751503\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/x/xrootd/libxrdposix3_5.5.3-1_amd64.deb\nSize: 80128\nMD5sum: 44f7fd6077721dfdbc9673bcf54199dd\nSHA256: 18767919e6e3a7a907c22c690eb7c68062eae341a3acf94fd0c7c78b501a95cb"
+}

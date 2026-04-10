@@ -1,0 +1,8 @@
+{
+  "package_id": "libosinfo-1.0-0@1.10.0-2",
+  "homepage": "https://libosinfo.org/",
+  "maintainer": "Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "61e071e444817defa517defcde4fef9e7daf686419021fca093f9c146863b350",
+  "raw_entry": "Package: libosinfo-1.0-0\nSource: libosinfo\nVersion: 1.10.0-2\nInstalled-Size: 486\nMaintainer: Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libglib2.0-0 (>= 2.43.1), libsoup-3.0-0 (>= 3.0.3), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), pci.ids, usb.ids, libosinfo-l10n (>= 1.10.0-2), osinfo-db\nBreaks: gnome-boxes (<< 42.3)\nDescription: Library for managing information about operating systems and hypervisors\nMulti-Arch: same\nHomepage: https://libosinfo.org/\nDescription-md5: f876c13a2dc71fac563bc3ec3984a9df\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libo/libosinfo/libosinfo-1.0-0_1.10.0-2_amd64.deb\nSize: 226964\nMD5sum: c0e2550d9f7250b4372fcc862c7e9ae9\nSHA256: 61e071e444817defa517defcde4fef9e7daf686419021fca093f9c146863b350"
+}

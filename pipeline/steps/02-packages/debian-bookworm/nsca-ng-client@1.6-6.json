@@ -1,0 +1,8 @@
+{
+  "package_id": "nsca-ng-client@1.6-6",
+  "homepage": "https://github.com/weiss/nsca-ng",
+  "maintainer": "Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "96a8b3633e22c16fafc1d1720459892480d370a2a4d94dad00715c9639af1d0f",
+  "raw_entry": "Package: nsca-ng-client\nSource: nsca-ng\nVersion: 1.6-6\nInstalled-Size: 115\nMaintainer: Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libev4 (>= 1:4.04), libssl3 (>= 3.0.0)\nConflicts: nsca-client\nDescription: Send monitoring commands to NSCA-ng server\nHomepage: https://github.com/weiss/nsca-ng\nDescription-md5: 892b8ee5ba536cf257e83dc0dc1955e1\nTag: admin::monitoring, implemented-in::c, network::client, role::program,\n use::monitor\nSection: net\nPriority: optional\nFilename: pool/main/n/nsca-ng/nsca-ng-client_1.6-6_amd64.deb\nSize: 40044\nMD5sum: 8189b4592bfa490c30b5fbe9927a8a82\nSHA256: 96a8b3633e22c16fafc1d1720459892480d370a2a4d94dad00715c9639af1d0f"
+}

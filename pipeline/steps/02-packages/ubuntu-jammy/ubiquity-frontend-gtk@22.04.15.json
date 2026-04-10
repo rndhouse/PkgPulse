@@ -1,0 +1,8 @@
+{
+  "package_id": "ubiquity-frontend-gtk@22.04.15",
+  "homepage": null,
+  "maintainer": "Ubuntu Installer Team <ubuntu-installer@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "e1ba402b07d9300d52a101ab54820d77922711c222256f8cbd57d04ea68020d0",
+  "raw_entry": "Package: ubiquity-frontend-gtk\nArchitecture: amd64\nVersion: 22.04.15\nPriority: optional\nSection: admin\nSource: ubiquity\nOrigin: Ubuntu\nMaintainer: Ubuntu Installer Team <ubuntu-installer@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 802\nProvides: ubiquity-frontend-22.04.15\nDepends: busybox-static | busybox, gir1.2-gtk-3.0 (>= 3.20), gir1.2-nma-1.0, gir1.2-pango-1.0, gir1.2-soup-2.4, gir1.2-timezonemap-1.0, gir1.2-vte-2.91, gir1.2-webkit2-4.0, gir1.2-xkl-1.0, iso-codes, metacity | marco | xfwm4 | matchbox-window-manager | lubuntu-default-settings | openbox | gnome-shell | budgie-core, python3-cairo, python3-dbus, python3-gi, python3-gi-cairo, ubiquity (= 22.04.15), python3:any (>= 3.1~), libglib2.0-0 (>= 2.37.3)\nSuggests: gnome-control-center | feh\nFilename: pool/main/u/ubiquity/ubiquity-frontend-gtk_22.04.15_amd64.deb\nSize: 86300\nMD5sum: 4eba56345355cbe2047ab3438fdb4045\nSHA1: e24f12fee11fed42f1f8b4cca85f0fa6a1f68dd3\nSHA256: e1ba402b07d9300d52a101ab54820d77922711c222256f8cbd57d04ea68020d0\nSHA512: 895446ef35f8dd435a89348de27fa6b6731a47bd111064a2bd26f8e45560994fdcb2a04ee0fb712ca86a78d1d880650db6ef7d86c81a9e485aef3cd50d97969c\nDescription: GTK+ frontend for Ubiquity live installer\nTask: ubuntu-live, xubuntu-live, ubuntukylin-live, ubuntu-mate-live, ubuntu-budgie-live\nDescription-md5: 44de7bf97742fb6f9f2aaa099078ef33"
+}

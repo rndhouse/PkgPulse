@@ -1,0 +1,8 @@
+{
+  "package_id": "uwsgi-app-integration-plugins@2.0.21-5.1",
+  "homepage": "http://projects.unbit.it/uwsgi/",
+  "maintainer": "uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "25cddc2354cd89315a11e196615bd64db87fd3714f9f2626433b99dc767fe0e4",
+  "raw_entry": "Package: uwsgi-app-integration-plugins\nSource: uwsgi\nVersion: 2.0.21-5.1\nInstalled-Size: 29\nMaintainer: uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: uwsgi-plugin-gccgo (= 2.0.21-5.1), uwsgi-plugin-jvm-openjdk-17 (= 2.0.21-5.1), uwsgi-plugin-jwsgi-openjdk-17 (= 2.0.21-5.1), uwsgi-plugin-lua5.1 (= 2.0.21-5.1), uwsgi-plugin-lua5.2 (= 2.0.21-5.1), uwsgi-plugin-mono (= 2.0.21-5.1), uwsgi-plugin-psgi (= 2.0.21-5.1), uwsgi-plugin-python3 (= 2.0.21-5.1), uwsgi-plugin-rack-ruby3.1 (= 2.0.21-5.1), uwsgi-plugin-ring-openjdk-17 (= 2.0.21-5.1), uwsgi-plugin-servlet-openjdk-17 (= 2.0.21-5.1)\nDescription: plugins for integration of uWSGI and application\nHomepage: http://projects.unbit.it/uwsgi/\nDescription-md5: 344e15de8b7ad401d50a602dc9b357b7\nTag: role::plugin\nSection: web\nPriority: optional\nFilename: pool/main/u/uwsgi/uwsgi-app-integration-plugins_2.0.21-5.1_amd64.deb\nSize: 19552\nMD5sum: b662b52ca5f864f95ce26cd8441b1e11\nSHA256: 25cddc2354cd89315a11e196615bd64db87fd3714f9f2626433b99dc767fe0e4"
+}

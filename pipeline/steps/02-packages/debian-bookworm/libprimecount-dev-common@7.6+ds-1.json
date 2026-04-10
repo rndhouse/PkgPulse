@@ -1,0 +1,8 @@
+{
+  "package_id": "libprimecount-dev-common@7.6+ds-1",
+  "homepage": "https://github.com/kimwalisch/primecount",
+  "maintainer": "Debian Math Team <team+math@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "89c4668bda472f7077e366958790f8b9c9fda90138cad249b8969e9c35ba83e6",
+  "raw_entry": "Package: libprimecount-dev-common\nSource: primecount\nVersion: 7.6+ds-1\nInstalled-Size: 30\nMaintainer: Debian Math Team <team+math@tracker.debian.org>\nArchitecture: all\nReplaces: libprimecount7-dev-common\nProvides: libprimecount-dev-common\nRecommends: libprimecount-dev (= 7.6+ds-1)\nBreaks: libprimecount7-dev-common\nDescription: fast prime number counter C/C++ library -- headers\nMulti-Arch: foreign\nHomepage: https://github.com/kimwalisch/primecount\nDescription-md5: e47aa2c71b43b46253ba3a0b093e82d6\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/primecount/libprimecount-dev-common_7.6+ds-1_all.deb\nSize: 16132\nMD5sum: 9e6f3af3811d11e13b6b4aab0d1d852b\nSHA256: 89c4668bda472f7077e366958790f8b9c9fda90138cad249b8969e9c35ba83e6"
+}

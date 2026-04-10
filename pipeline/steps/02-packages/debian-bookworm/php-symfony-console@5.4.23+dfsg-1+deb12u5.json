@@ -1,0 +1,8 @@
+{
+  "package_id": "php-symfony-console@5.4.23+dfsg-1+deb12u5",
+  "homepage": "https://symfony.com/doc/5.4/components/console.html",
+  "maintainer": "Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8a8c49a23146c2eff3c402f1f66ee467a456c33b2b5cf2a3bf14a51faba016b2",
+  "raw_entry": "Package: php-symfony-console\nSource: symfony\nVersion: 5.4.23+dfsg-1+deb12u5\nInstalled-Size: 599\nMaintainer: Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>\nArchitecture: all\nProvides: php-psr-log-implementation\nDepends: php-common, php-symfony-deprecation-contracts, php-mbstring, php-symfony-service-contracts, php-symfony-string\nSuggests: php-symfony-event-dispatcher, php-symfony-lock, php-symfony-process, php-psr-log\nBreaks: php-psr-log (>= 3), php-symfony-dependency-injection (<< 4.4~~), php-symfony-dotenv (<< 5.1~~), php-symfony-event-dispatcher (<< 4.4~~), php-symfony-lock (<< 4.4~~), php-symfony-process (<< 4.4~~)\nDescription: run tasks from the command line\nHomepage: https://symfony.com/doc/5.4/components/console.html\nDescription-md5: 1569b7c3031ce5cf720dddb0ed7582d9\nSection: php\nPriority: optional\nFilename: pool/main/s/symfony/php-symfony-console_5.4.23+dfsg-1+deb12u5_all.deb\nSize: 93184\nMD5sum: ca3b482765b65f76afc95facdec8f8fa\nSHA256: 8a8c49a23146c2eff3c402f1f66ee467a456c33b2b5cf2a3bf14a51faba016b2"
+}

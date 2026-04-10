@@ -1,0 +1,8 @@
+{
+  "package_id": "ceilometer-agent-ipmi@1:19.0.0-3",
+  "homepage": "http://wiki.openstack.org/Ceilometer",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5ee537d613d45debf1e35c019ed962b704e932c81203d5426d06e95f895f87d5",
+  "raw_entry": "Package: ceilometer-agent-ipmi\nSource: ceilometer\nVersion: 1:19.0.0-3\nInstalled-Size: 30\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: ceilometer-common (= 1:19.0.0-3), ipmitool, lsb-base\nDescription: OpenStack efficient metering counters system - IPMI agent\nHomepage: http://wiki.openstack.org/Ceilometer\nDescription-md5: 1f0c9d17412649e60bc6c6ddc71bfc1d\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: web\nPriority: optional\nFilename: pool/main/c/ceilometer/ceilometer-agent-ipmi_19.0.0-3_all.deb\nSize: 7212\nMD5sum: 2d62be0a7633e6b45a4fd938545f1fc0\nSHA256: 5ee537d613d45debf1e35c019ed962b704e932c81203d5426d06e95f895f87d5"
+}

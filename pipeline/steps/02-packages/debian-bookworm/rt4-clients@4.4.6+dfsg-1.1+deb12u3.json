@@ -1,0 +1,8 @@
+{
+  "package_id": "rt4-clients@4.4.6+dfsg-1.1+deb12u3",
+  "homepage": "https://bestpractical.com/rt/",
+  "maintainer": "Debian Request Tracker Group <pkg-request-tracker-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "57f2950331d2971540b636a24d9b7163e590e25326e1241076604759c354441e",
+  "raw_entry": "Package: rt4-clients\nSource: request-tracker4\nVersion: 4.4.6+dfsg-1.1+deb12u3\nInstalled-Size: 152\nMaintainer: Debian Request Tracker Group <pkg-request-tracker-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: perl:any, default-mta | mail-transport-agent, libterm-readkey-perl, libterm-readline-perl-perl | libterm-readline-gnu-perl, libwww-perl\nRecommends: libio-socket-ssl-perl\nDescription: mail gateway and command-line interface to request-tracker4\nHomepage: https://bestpractical.com/rt/\nDescription-md5: 54ed42780beb9a8f25cc3e411a11a89e\nSection: misc\nPriority: optional\nFilename: pool/main/r/request-tracker4/rt4-clients_4.4.6+dfsg-1.1+deb12u3_all.deb\nSize: 49276\nMD5sum: 083ab65f169892dccc17ff2adbe4c98e\nSHA256: 57f2950331d2971540b636a24d9b7163e590e25326e1241076604759c354441e"
+}

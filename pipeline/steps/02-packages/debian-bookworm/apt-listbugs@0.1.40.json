@@ -1,0 +1,8 @@
+{
+  "package_id": "apt-listbugs@0.1.40",
+  "homepage": "https://salsa.debian.org/frx-guest/apt-listbugs",
+  "maintainer": "Francesco Poli (wintermute) <invernomuto@paranoici.org>",
+  "original_maintainer": null,
+  "sha256": "8fcf5a369d189daaf0a2dabdd86283157dcd0168ee73e2016bd771b88f921564",
+  "raw_entry": "Package: apt-listbugs\nVersion: 0.1.40\nInstalled-Size: 475\nMaintainer: Francesco Poli (wintermute) <invernomuto@paranoici.org>\nArchitecture: all\nDepends: ruby:any, ruby-debian, apt, ruby-gettext, ruby-xmlparser, ruby-soap4r, ruby-unicode\nRecommends: ruby-httpclient\nSuggests: reportbug, w3m | www-browser, sensible-utils, xdg-utils\nBreaks: libapt-pkg4.12 (<< 0.9.11)\nDescription: tool which lists critical bugs before each APT installation\nHomepage: https://salsa.debian.org/frx-guest/apt-listbugs\nDescription-md5: 9599644a3b04285b977f7788c5a3058e\nSection: admin\nPriority: optional\nFilename: pool/main/a/apt-listbugs/apt-listbugs_0.1.40_all.deb\nSize: 83808\nMD5sum: 7141beebab0b1d409a754491febd3d74\nSHA256: 8fcf5a369d189daaf0a2dabdd86283157dcd0168ee73e2016bd771b88f921564"
+}

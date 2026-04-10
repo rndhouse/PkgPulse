@@ -1,0 +1,8 @@
+{
+  "package_id": "pimd@2.3.2-3+b2",
+  "homepage": "http://github.com/troglobit/pimd",
+  "maintainer": "Antonin Kral <A.Kral@sh.cvut.cz>",
+  "original_maintainer": null,
+  "sha256": "29e1bef57f56d1d3aeb5eb35ad0e29e8447b0487aebd610a087e986b5ce35d8f",
+  "raw_entry": "Package: pimd\nSource: pimd (2.3.2-3)\nVersion: 2.3.2-3+b2\nInstalled-Size: 250\nMaintainer: Antonin Kral <A.Kral@sh.cvut.cz>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nConflicts: mrouted, smcroute\nDescription: multicast routing daemon (PIMv2)\nHomepage: http://github.com/troglobit/pimd\nDescription-md5: 6fd27404ba342f18f1d79593fa741628\nTag: interface::daemon, network::routing, network::server, role::program,\n use::routing\nSection: net\nPriority: optional\nFilename: pool/main/p/pimd/pimd_2.3.2-3+b2_amd64.deb\nSize: 116496\nMD5sum: 67727c2cce116fb51017b1d006a28994\nSHA256: 29e1bef57f56d1d3aeb5eb35ad0e29e8447b0487aebd610a087e986b5ce35d8f"
+}

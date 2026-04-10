@@ -1,0 +1,8 @@
+{
+  "package_id": "mono-fastcgi-server@4.2-2.4",
+  "homepage": "http://www.mono-project.com/ASP.NET",
+  "maintainer": "Debian Mono Group <pkg-mono-group@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d80c3a967553257e405ed7556b141f317287a38066c12b5b2a3058cbe686dc01",
+  "raw_entry": "Package: mono-fastcgi-server\nSource: xsp\nVersion: 4.2-2.4\nInstalled-Size: 43\nMaintainer: Debian Mono Group <pkg-mono-group@lists.alioth.debian.org>\nArchitecture: all\nReplaces: mono-server\nDepends: mono-fastcgi-server4 (= 4.2-2.4)\nConflicts: mono-server\nDescription: ASP.NET backend for FastCGI webservers - default version\nHomepage: http://www.mono-project.com/ASP.NET\nDescription-md5: 84faea20bbdfe8d05e327a1cd09931f6\nSection: httpd\nPriority: optional\nFilename: pool/main/x/xsp/mono-fastcgi-server_4.2-2.4_all.deb\nSize: 31580\nMD5sum: 648b2a69f4dca2923ae239b4a500c276\nSHA256: d80c3a967553257e405ed7556b141f317287a38066c12b5b2a3058cbe686dc01"
+}

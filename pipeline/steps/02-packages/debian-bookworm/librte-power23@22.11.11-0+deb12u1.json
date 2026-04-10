@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-power23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/api/rte__power_8h.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2652cc0b2508f5e92830a349842b29a8efcbbf6f474af41b06ebc33d635e40d6",
+  "raw_entry": "Package: librte-power23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 107\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.28), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 18.05), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08), librte-timer23 (>= 19.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-power runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/api/rte__power_8h.html\nDescription-md5: 0e709de74160909e47a34c24c3ff24c3\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-power23_22.11.11-0+deb12u1_amd64.deb\nSize: 34220\nMD5sum: 4b9df54c9577b97e3e2f40668a42270e\nSHA256: 2652cc0b2508f5e92830a349842b29a8efcbbf6f474af41b06ebc33d635e40d6"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "uwsgi-plugin-lua5.1@2.0.21-5.1",
+  "homepage": "http://projects.unbit.it/uwsgi/",
+  "maintainer": "uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c6c3189c7d3325e9e27a969874ef26a1a0986558682687e82aac3d0b3afdb61e",
+  "raw_entry": "Package: uwsgi-plugin-lua5.1\nSource: uwsgi\nVersion: 2.0.21-5.1\nInstalled-Size: 90\nMaintainer: uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: uwsgi-core (= 2.0.21-5.1), libc6 (>= 2.14), liblua5.1-0\nDescription: Lua WSAPI plugin for uWSGI (Lua 5.1)\nHomepage: http://projects.unbit.it/uwsgi/\nDescription-md5: 555a2f06821ef97d5c04eb87bd090431\nTag: role::plugin\nSection: web\nPriority: optional\nFilename: pool/main/u/uwsgi/uwsgi-plugin-lua5.1_2.0.21-5.1_amd64.deb\nSize: 42368\nMD5sum: 1bbd52957221b0972244d550eb32803e\nSHA256: c6c3189c7d3325e9e27a969874ef26a1a0986558682687e82aac3d0b3afdb61e"
+}

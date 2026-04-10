@@ -1,0 +1,8 @@
+{
+  "package_id": "clang-tools-15@1:15.0.6-4+b1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a456384fe3036d600775b4c27bfdf1329a81337ab4912e512cf6c3a7bd91ebd0",
+  "raw_entry": "Package: clang-tools-15\nSource: llvm-toolchain-15 (1:15.0.6-4)\nVersion: 1:15.0.6-4+b1\nInstalled-Size: 35399\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libclang-cpp15 (>= 1:15.0.6), libclang1-15 (>= 1:15.0.6-4+b1), libgcc-s1 (>= 3.0), libllvm15, libstdc++6 (>= 11), libxml2 (>= 2.7.4), clang-15 (= 1:15.0.6-4+b1), python3\nDescription: clang-based tools for C/C++ developments\nHomepage: https://www.llvm.org/\nDescription-md5: da24a5a87f39211c1ff10f03f06e0a3c\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-15/clang-tools-15_15.0.6-4+b1_amd64.deb\nSize: 7080876\nMD5sum: 05462ad3dc7518e98d7b1c54bc061e9f\nSHA256: a456384fe3036d600775b4c27bfdf1329a81337ab4912e512cf6c3a7bd91ebd0"
+}

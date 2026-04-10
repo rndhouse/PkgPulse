@@ -1,0 +1,8 @@
+{
+  "package_id": "forensics-samples-all@1.1.4-5",
+  "homepage": "https://github.com/eribertomota/forensics-samples",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bc649de31c7ed4e4eb4c139ebdc3217912e6e9edeaf682db2dfbc8e8ad0e222e",
+  "raw_entry": "Package: forensics-samples-all\nSource: forensics-samples\nVersion: 1.1.4-5\nInstalled-Size: 53\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: all\nDepends: forensics-samples-btrfs, forensics-samples-exfat, forensics-samples-ext2, forensics-samples-ext4, forensics-samples-files, forensics-samples-multiple, forensics-samples-ntfs, forensics-samples-vfat\nDescription: Set of files to help learn/test forensics tools and techniques (metapackage)\nMulti-Arch: foreign\nHomepage: https://github.com/eribertomota/forensics-samples\nDescription-md5: 5076c744dad5f1a0ac11ea0695c64a68\nSection: metapackages\nPriority: optional\nFilename: pool/main/f/forensics-samples/forensics-samples-all_1.1.4-5_all.deb\nSize: 17484\nMD5sum: 026652aa12ec7d6c4c76b8c9fb5bf9c3\nSHA256: bc649de31c7ed4e4eb4c139ebdc3217912e6e9edeaf682db2dfbc8e8ad0e222e"
+}

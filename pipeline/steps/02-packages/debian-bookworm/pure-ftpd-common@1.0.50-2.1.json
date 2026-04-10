@@ -1,0 +1,8 @@
+{
+  "package_id": "pure-ftpd-common@1.0.50-2.1",
+  "homepage": "https://www.pureftpd.org/project/pure-ftpd/",
+  "maintainer": "Stefan Hornburg (Racke) <racke@linuxia.de>",
+  "original_maintainer": null,
+  "sha256": "2a5b05add690deb63976111637d9d8cfb4de55b56b20519fdca95fb0622e2d11",
+  "raw_entry": "Package: pure-ftpd-common\nSource: pure-ftpd\nVersion: 1.0.50-2.1\nInstalled-Size: 341\nMaintainer: Stefan Hornburg (Racke) <racke@linuxia.de>\nArchitecture: all\nReplaces: pure-ftpd (<< 1.0.0)\nDepends: debconf (>= 0.5) | debconf-2.0, libpam-modules, perl\nRecommends: pure-ftpd\nConflicts: suidmanager (<< 0.50)\nDescription: Pure-FTPd FTP server (Common Files)\nHomepage: https://www.pureftpd.org/project/pure-ftpd/\nDescription-md5: c84cd31ca1a31554d533854f08c5ebff\nTag: interface::daemon, protocol::ftp, protocol::ssl, role::app-data,\n role::program, works-with::file\nSection: net\nPriority: optional\nFilename: pool/main/p/pure-ftpd/pure-ftpd-common_1.0.50-2.1_all.deb\nSize: 192192\nMD5sum: 3da7b628100d8fa79fd43435a4bc5b79\nSHA256: 2a5b05add690deb63976111637d9d8cfb4de55b56b20519fdca95fb0622e2d11"
+}

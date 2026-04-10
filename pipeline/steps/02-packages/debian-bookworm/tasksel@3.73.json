@@ -1,0 +1,8 @@
+{
+  "package_id": "tasksel@3.73",
+  "homepage": null,
+  "maintainer": "Debian Install System Team <debian-boot@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "618679dfc90630dd0605f0079ddebd9a06a090913566f1063326e3ad21c7c55d",
+  "raw_entry": "Package: tasksel\nVersion: 3.73\nInstalled-Size: 347\nMaintainer: Debian Install System Team <debian-boot@lists.debian.org>\nArchitecture: all\nDepends: debconf (>= 0.5) | debconf-2.0, liblocale-gettext-perl, apt, tasksel-data\nPre-Depends: debconf | cdebconf\nConflicts: base-config (<< 2.32)\nDescription: tool for selecting tasks for installation on Debian systems\nDescription-md5: cbbb747708986d11ea77c80b9b038fec\nTag: admin::package-management, interface::commandline, interface::text-mode,\n role::program, scope::utility, suite::debian, use::configuring,\n works-with::software:package\nSection: admin\nPriority: optional\nFilename: pool/main/t/tasksel/tasksel_3.73_all.deb\nSize: 51208\nMD5sum: eccff65985702b297b7e6252ecb5230f\nSHA256: 618679dfc90630dd0605f0079ddebd9a06a090913566f1063326e3ad21c7c55d"
+}

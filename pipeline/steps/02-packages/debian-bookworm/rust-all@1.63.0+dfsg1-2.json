@@ -1,0 +1,8 @@
+{
+  "package_id": "rust-all@1.63.0+dfsg1-2",
+  "homepage": "http://www.rust-lang.org/",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "12ec42bcc371296d28648fc5f7ecaaada22ef5257d4eb1006ecb1713aa8d80eb",
+  "raw_entry": "Package: rust-all\nSource: rustc\nVersion: 1.63.0+dfsg1-2\nInstalled-Size: 243\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: all\nDepends: rustc (>= 1.63.0+dfsg1-2), rustfmt (>= 1.63.0+dfsg1-2), rust-clippy (>= 1.63.0+dfsg1-2), rust-gdb (>= 1.63.0+dfsg1-2) | rust-lldb (>= 1.63.0+dfsg1-2), cargo\nRecommends: cargo (>= 0.64.0~~), cargo (<< 0.65.0~~)\nSuggests: rust-doc (>= 1.63.0+dfsg1-2), rust-src (>= 1.63.0+dfsg1-2), libstd-rust-dev-wasm32 (>= 1.63.0+dfsg1-2), libstd-rust-dev-windows (>= 1.63.0+dfsg1-2)\nDescription: Rust systems programming language - all developer tools\nHomepage: http://www.rust-lang.org/\nDescription-md5: 90140e39ec4bd9741a36b3f6d4c6d053\nSection: devel\nPriority: optional\nFilename: pool/main/r/rustc/rust-all_1.63.0+dfsg1-2_all.deb\nSize: 182448\nMD5sum: 3e1fe1c87d2f8590157b3b8648e9ee14\nSHA256: 12ec42bcc371296d28648fc5f7ecaaada22ef5257d4eb1006ecb1713aa8d80eb"
+}

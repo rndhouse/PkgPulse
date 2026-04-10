@@ -1,0 +1,68 @@
+{
+  "requested_owner": "emersion",
+  "package_count": 15,
+  "canonical_repo_count": 14,
+  "sample_repo_slugs": [
+    "emersion/go-imap",
+    "emersion/go-imap-idle",
+    "emersion/go-imap-sortthread",
+    "emersion/go-maildir",
+    "emersion/go-mbox",
+    "emersion/go-message",
+    "emersion/go-milter",
+    "emersion/go-msgauth",
+    "emersion/go-pgpmail",
+    "emersion/go-sasl",
+    "emersion/go-smtp",
+    "emersion/go-textwrapper",
+    "emersion/wlr-randr",
+    "emersion/xdg-desktop-portal-wlr"
+  ],
+  "sample_package_ids": [
+    "go-msgauth@0.6.6-2+b5",
+    "golang-github-emersion-go-imap-dev@1.2.0-2",
+    "golang-github-emersion-go-imap-idle-dev@0.0~git20201224.6f42b90-2",
+    "golang-github-emersion-go-imap-sortthread-dev@1.2.0-2",
+    "golang-github-emersion-go-maildir-dev@0.2.0-2",
+    "golang-github-emersion-go-mbox-dev@1.0.3-2",
+    "golang-github-emersion-go-message-dev@0.15.0-1",
+    "golang-github-emersion-go-milter-dev@0.3.3-2",
+    "golang-github-emersion-go-msgauth-dev@0.6.6-2",
+    "golang-github-emersion-go-pgpmail-dev@0.2.0-2",
+    "golang-github-emersion-go-sasl-dev@0.0~git20191210.430746e-3",
+    "golang-github-emersion-go-smtp-dev@0.12.1-1",
+    "golang-github-emersion-go-textwrapper-dev@0.0~git20160606.d0e65e5-2",
+    "wlr-randr@0.2.0-2",
+    "xdg-desktop-portal-wlr@0.7.0-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unclear",
+      "confidence": "medium",
+      "recommended_registry_action": "unclear",
+      "responsive_steward_name": "emersion",
+      "responsive_steward_kind": "other",
+      "suggested_responsive_steward_slug": "emersion",
+      "suggested_primary_github_owner": "emersion",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Active namespace, but it is not clear whether it is a durable project org or a personal handle."
+    }
+  }
+}

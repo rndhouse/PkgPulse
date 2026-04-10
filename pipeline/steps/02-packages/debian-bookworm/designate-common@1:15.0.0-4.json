@@ -1,0 +1,8 @@
+{
+  "package_id": "designate-common@1:15.0.0-4",
+  "homepage": "https://github.com/openstack/designate",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "627006bab6bf71ddd137adf320653d06bae4bd643095a6236a425f6eae2c8d11",
+  "raw_entry": "Package: designate-common\nSource: designate\nVersion: 1:15.0.0-4\nInstalled-Size: 296\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, dbconfig-common, python3-designate (= 1:15.0.0-4), sqlite3, debconf (>= 0.5) | debconf-2.0, python3:any\nDescription: OpenStack DNS as a Service - common files\nHomepage: https://github.com/openstack/designate\nDescription-md5: 05524676aa230b8ebf21d08e6cdeff38\nTag: admin::virtualization, implemented-in::python, role::app-data,\n role::program, suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/d/designate/designate-common_15.0.0-4_all.deb\nSize: 47988\nMD5sum: 9f41f5a99d37487882278a0c66152a4a\nSHA256: 627006bab6bf71ddd137adf320653d06bae4bd643095a6236a425f6eae2c8d11"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libpublicinbox-perl@1.9.0-1",
+  "homepage": "https://public-inbox.org/",
+  "maintainer": "Uwe Kleine-König <ukleinek@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7db544241b9aa17593dd6bff52993e7e2bdc0fcb8aef2c459527b4d426fb5708",
+  "raw_entry": "Package: libpublicinbox-perl\nSource: public-inbox\nVersion: 1.9.0-1\nInstalled-Size: 1427\nMaintainer: Uwe Kleine-König <ukleinek@debian.org>\nArchitecture: all\nReplaces: public-inbox (<< 1.7.0-1~)\nDepends: perl:any, git, libdbd-sqlite3-perl, libemail-address-xs-perl, libemail-mime-perl, libinline-c-perl, libmail-imapclient-perl, libnet-server-perl, libparse-recdescent-perl, libplack-perl, libsearch-xapian-perl, libsocket-msghdr-perl, liburi-perl, xapian-tools\nBreaks: public-inbox (<< 1.7.0-1~)\nDescription: Perl libraries for public-inbox\nHomepage: https://public-inbox.org/\nDescription-md5: 55df14d2a691b9850fe3bbcf2d7501d1\nSection: mail\nPriority: optional\nFilename: pool/main/p/public-inbox/libpublicinbox-perl_1.9.0-1_all.deb\nSize: 356596\nMD5sum: c7dbf5f796c33cffaf3a8af2f383c93f\nSHA256: 7db544241b9aa17593dd6bff52993e7e2bdc0fcb8aef2c459527b4d426fb5708"
+}

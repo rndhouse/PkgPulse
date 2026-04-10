@@ -1,0 +1,8 @@
+{
+  "package_id": "libpcre2-posix3@10.42-1",
+  "homepage": "https://pcre.org/",
+  "maintainer": "Matthew Vernon <matthew@debian.org>",
+  "original_maintainer": null,
+  "sha256": "904e16de97e0b8f4b714774fa7dc566afa4b01ad6f4c5bac4cacd024d04823de",
+  "raw_entry": "Package: libpcre2-posix3\nSource: pcre2\nVersion: 10.42-1\nInstalled-Size: 82\nMaintainer: Matthew Vernon <matthew@debian.org>\nArchitecture: amd64\nReplaces: libpcre2-posix0\nDepends: libc6 (>= 2.4), libpcre2-8-0 (>= 10.22)\nConflicts: libpcre2-posix0\nDescription: New Perl Compatible Regular Expression Library - posix-compatible runtime files\nMulti-Arch: same\nHomepage: https://pcre.org/\nDescription-md5: 36d3623865b28406ab156b00d782f2f2\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/pcre2/libpcre2-posix3_10.42-1_amd64.deb\nSize: 55396\nMD5sum: 55447689e752b05287fc120bd97ea5db\nSHA256: 904e16de97e0b8f4b714774fa7dc566afa4b01ad6f4c5bac4cacd024d04823de"
+}

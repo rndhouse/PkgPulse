@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-browser-connector@42.1-3",
+  "homepage": "https://wiki.gnome.org/Projects/GnomeShellIntegration",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "27ffba8e1dd688e8118fffb5cbfc228afd7704dd7488ed19ca3c01fb59c664fa",
+  "raw_entry": "Package: gnome-browser-connector\nVersion: 42.1-3\nInstalled-Size: 85\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: chrome-gnome-shell (<< 42), firefox (<< 56), firefox-esr (<< 56)\nDepends: gnome-shell, python3, python3-gi, python3-requests\nRecommends: gnome-shell-extension-prefs\nSuggests: chromium | chromium-browser, firefox\nEnhances: chromium, chromium-browser, firefox\nBreaks: chrome-gnome-shell (<< 42), firefox (<< 56), firefox-esr (<< 56)\nDescription: GNOME Shell extensions integration for web browsers\nHomepage: https://wiki.gnome.org/Projects/GnomeShellIntegration\nDescription-md5: 43946ac811b50863f04071b7486fc93f\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gnome-browser-connector/gnome-browser-connector_42.1-3_all.deb\nSize: 14616\nMD5sum: 53f8e9b14691466e24fb47a9a0ae8b3f\nSHA256: 27ffba8e1dd688e8118fffb5cbfc228afd7704dd7488ed19ca3c01fb59c664fa"
+}

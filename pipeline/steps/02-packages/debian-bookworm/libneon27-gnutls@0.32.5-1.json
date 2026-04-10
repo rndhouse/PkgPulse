@@ -1,0 +1,8 @@
+{
+  "package_id": "libneon27-gnutls@0.32.5-1",
+  "homepage": "https://notroj.github.io/neon/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7c94a56a856202721759470da4b9989b809b418480307fc29d1eb6f206a61f68",
+  "raw_entry": "Package: libneon27-gnutls\nSource: neon27\nVersion: 0.32.5-1\nInstalled-Size: 197\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libgnutls30 (>= 3.7.5), libgssapi-krb5-2 (>= 1.17), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)\nRecommends: ca-certificates\nDescription: HTTP and WebDAV client library (GnuTLS enabled)\nMulti-Arch: same\nHomepage: https://notroj.github.io/neon/\nDescription-md5: c6fa90bf133b6a934d0ac7818b4724b5\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/n/neon27/libneon27-gnutls_0.32.5-1_amd64.deb\nSize: 69940\nMD5sum: 810f7e373261fca95067dc87505ab33d\nSHA256: 7c94a56a856202721759470da4b9989b809b418480307fc29d1eb6f206a61f68"
+}

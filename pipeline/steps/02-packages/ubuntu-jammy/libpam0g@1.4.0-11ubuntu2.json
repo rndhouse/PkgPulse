@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam0g@1.4.0-11ubuntu2",
+  "homepage": "http://www.linux-pam.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Steve Langasek <vorlon@debian.org>",
+  "sha256": "2ab4f34c75edb1c51638747fcffedc60a7342a995a24de35bfe4ad0572021d32",
+  "raw_entry": "Package: libpam0g\nArchitecture: amd64\nVersion: 1.4.0-11ubuntu2\nMulti-Arch: same\nPriority: required\nSection: libs\nSource: pam\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Steve Langasek <vorlon@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 235\nDepends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), debconf (>= 0.5) | debconf-2.0\nSuggests: libpam-doc\nReplaces: libpam0g-util\nFilename: pool/main/p/pam/libpam0g_1.4.0-11ubuntu2_amd64.deb\nSize: 60802\nMD5sum: 85ffaf384187bb2a734004df370ecc68\nSHA1: b18acd75d7f70597d6ae7e1be3bd9eed4c3bd9a6\nSHA256: 2ab4f34c75edb1c51638747fcffedc60a7342a995a24de35bfe4ad0572021d32\nSHA512: 137d44c1e50f2c7ade1b2419752d6e36d81eaee69bbaea7aab023da8cda03afc506f758d4626edba390888d69f8676b0223822cdc7a6b2553cffd8d10575433f\nHomepage: http://www.linux-pam.org/\nDescription: Pluggable Authentication Modules library\nTask: minimal, server-minimal\nDescription-md5: af00a40029e1e1d2ad04c042c3b18095"
+}

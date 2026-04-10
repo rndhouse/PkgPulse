@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-shasta@0.11.1-1+b1",
+  "homepage": "https://github.com/chanzuckerberg/shasta",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c5b8c221898fe438e0a0565545a7b29708bc188bc78324e46bbbad9af557991b",
+  "raw_entry": "Package: python3-shasta\nSource: shasta (0.11.1-1)\nVersion: 0.11.1-1+b1\nInstalled-Size: 7622\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: python3 (<< 3.12), python3 (>= 3.11~), libblas3 | libblas.so.3, libboost-program-options1.74.0 (>= 1.74.0), libc6 (>= 2.34), libgcc-s1 (>= 3.4), liblapack3 | liblapack.so.3, libpng16-16 (>= 1.6.2-1), libpython3.11 (>= 3.11.0), libspoa7.0.0 (>= 4.0.5), libstdc++6 (>= 11), ncbi-blast+\nDescription: nanopore whole genome assembly (dynamic library)\nHomepage: https://github.com/chanzuckerberg/shasta\nDescription-md5: 66742cabe829f4e59fa774519150928d\nSection: python\nPriority: optional\nFilename: pool/main/s/shasta/python3-shasta_0.11.1-1+b1_amd64.deb\nSize: 2008896\nMD5sum: bd5b80eb88eea656bd9f779fadf6d137\nSHA256: c5b8c221898fe438e0a0565545a7b29708bc188bc78324e46bbbad9af557991b"
+}

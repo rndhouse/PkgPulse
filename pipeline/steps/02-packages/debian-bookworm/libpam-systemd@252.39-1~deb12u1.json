@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-systemd@252.39-1~deb12u1",
+  "homepage": "https://www.freedesktop.org/wiki/Software/systemd",
+  "maintainer": "Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "25b481053c3d65c1c79a6faf10d6b8003ed7a7b3566035e6d43f1d4818e0a97f",
+  "raw_entry": "Package: libpam-systemd\nSource: systemd\nVersion: 252.39-1~deb12u1\nInstalled-Size: 531\nMaintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: default-logind (= 252.39-1~deb12u1), logind (= 252.39-1~deb12u1)\nDepends: libc6 (>= 2.34), libcap2 (>= 1:2.10), libpam0g (>= 0.99.7.1), systemd (= 252.39-1~deb12u1), libpam-runtime, default-dbus-system-bus | dbus-system-bus, systemd-sysv\nRecommends: dbus-user-session\nDescription: system and service manager - PAM module\nMulti-Arch: same\nHomepage: https://www.freedesktop.org/wiki/Software/systemd\nDescription-md5: 7acf141cc9da21b0ad349b6cecc40e46\nTag: admin::login, implemented-in::c, role::plugin, role::program\nSection: admin\nPriority: standard\nFilename: pool/main/s/systemd/libpam-systemd_252.39-1~deb12u1_amd64.deb\nSize: 225328\nMD5sum: 8a0014c6c5c109e45328a6e10ba1bbec\nSHA256: 25b481053c3d65c1c79a6faf10d6b8003ed7a7b3566035e6d43f1d4818e0a97f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "llvm-13-dev@1:13.0.1-2ubuntu2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "sha256": "9875928c2ea2a4598b390c118d038c928bf079cf36253900a8f5efde7e438ecb",
+  "raw_entry": "Package: llvm-13-dev\nArchitecture: amd64\nVersion: 1:13.0.1-2ubuntu2\nPriority: optional\nSection: devel\nSource: llvm-toolchain-13\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 251328\nDepends: libc6 (>= 2.2.5), libgcc-s1 (>= 3.0), libllvm13 (= 1:13.0.1-2ubuntu2), libstdc++6 (>= 4.1.1), libffi-dev, llvm-13 (= 1:13.0.1-2ubuntu2), libtinfo-dev, llvm-13-tools (= 1:13.0.1-2ubuntu2), libclang-cpp13 (= 1:13.0.1-2ubuntu2), libz3-dev, libxml2-dev\nFilename: pool/main/l/llvm-toolchain-13/llvm-13-dev_13.0.1-2ubuntu2_amd64.deb\nSize: 34971996\nMD5sum: 4e5c13afff5bb0893edf042c7028aa76\nSHA1: cdcd2c04c3d678090e64533e379d8c17ae014c6d\nSHA256: 9875928c2ea2a4598b390c118d038c928bf079cf36253900a8f5efde7e438ecb\nSHA512: 1b7d8f1c94f0e4e2be06489f4b1f4cd1f23a7691bfde3f3d846436ed1b5c5e5f8bbaa51c5f37f46e0fe6bfd49dc3a842b75de80d86e6f6574490e80a462b7ea4\nHomepage: https://www.llvm.org/\nDescription: Modular compiler and toolchain technologies, libraries and headers\nDescription-md5: 29f654aa391c01f742a2023c872d7a49"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "atheme-services@7.2.12-1+b1",
+  "homepage": "https://atheme.github.io/atheme.html",
+  "maintainer": "Antoine Beaupré <anarcat@debian.org>",
+  "original_maintainer": null,
+  "sha256": "6a616ab6c69da9189032943569dd9f45880c72aaac23b281a55dd5c005863a0e",
+  "raw_entry": "Package: atheme-services\nSource: atheme-services (7.2.12-1)\nVersion: 7.2.12-1+b1\nInstalled-Size: 7906\nMaintainer: Antoine Beaupré <anarcat@debian.org>\nArchitecture: amd64\nReplaces: libmowgli-2-0\nDepends: libc6 (>= 2.33), libcrypt1 (>= 1:4.1.0), libssl3 (>= 3.0.0), lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nEnhances: ircd\nBreaks: libmowgli-2-0\nDescription: modular IRC services daemon\nHomepage: https://atheme.github.io/atheme.html\nDescription-md5: d2e42cf829c1539e7632d45390fec88b\nSection: net\nPriority: optional\nFilename: pool/main/a/atheme-services/atheme-services_7.2.12-1+b1_amd64.deb\nSize: 1039364\nMD5sum: bd762620c59af5c0fe1759a65ef6905e\nSHA256: 6a616ab6c69da9189032943569dd9f45880c72aaac23b281a55dd5c005863a0e"
+}

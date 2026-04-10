@@ -1,0 +1,8 @@
+{
+  "package_id": "hpijs-ppds@3.22.10+dfsg0-2",
+  "homepage": "https://developers.hp.com/hp-linux-imaging-and-printing",
+  "maintainer": "Debian Printing Team <debian-printing@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ce69ec014a3f18474460e9dc91df0d275365edd9e11bc1596cb7c9960df72341",
+  "raw_entry": "Package: hpijs-ppds\nSource: hplip\nVersion: 3.22.10+dfsg0-2\nInstalled-Size: 34\nMaintainer: Debian Printing Team <debian-printing@lists.debian.org>\nArchitecture: all\nReplaces: hplip-ppds\nProvides: hplip-ppds\nDepends: cups-filters | foomatic-filters, printer-driver-hpijs (>= 3.22.10+dfsg0-2), python3:any, xz-utils\nBreaks: foomatic-filters-ppds (>> 20000101), hplip-ppds\nDescription: HP Linux Printing and Imaging - HPIJS PPD files\nHomepage: https://developers.hp.com/hp-linux-imaging-and-printing\nDescription-md5: 979d2d553e8b615deb4af0e078d0def7\nTag: hardware::printer, role::data, use::driver\nSection: utils\nPriority: optional\nFilename: pool/main/h/hplip/hpijs-ppds_3.22.10+dfsg0-2_all.deb\nSize: 14128\nMD5sum: 1272004b2b792b46221564790267882d\nSHA256: ce69ec014a3f18474460e9dc91df0d275365edd9e11bc1596cb7c9960df72341"
+}

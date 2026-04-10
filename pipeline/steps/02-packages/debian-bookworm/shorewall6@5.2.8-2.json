@@ -1,0 +1,8 @@
+{
+  "package_id": "shorewall6@5.2.8-2",
+  "homepage": "https://www.shorewall.org/",
+  "maintainer": "Debian Shorewall Team <team+shorewall@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "db89cacde08b1b2c4f7161858ec3e7b9d4359e85baa578ca9f88989c50eb1409",
+  "raw_entry": "Package: shorewall6\nSource: shorewall\nVersion: 5.2.8-2\nInstalled-Size: 1334\nMaintainer: Debian Shorewall Team <team+shorewall@tracker.debian.org>\nArchitecture: all\nDepends: iproute2, iptables, libio-socket-inet6-perl, shorewall (= 5.2.8-2), init-system-helpers (>= 1.51)\nDescription: Shoreline Firewall (IPv6 version), netfilter configurator\nHomepage: https://www.shorewall.org/\nDescription-md5: dc297ddbeac567f8ccdd4d6e755793ab\nTag: network::firewall, protocol::ipv6, role::program, security::firewall\nSection: net\nPriority: optional\nFilename: pool/main/s/shorewall/shorewall6_5.2.8-2_all.deb\nSize: 111540\nMD5sum: 79d393a3cc0de66215e1c4726356440d\nSHA256: db89cacde08b1b2c4f7161858ec3e7b9d4359e85baa578ca9f88989c50eb1409"
+}

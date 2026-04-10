@@ -1,0 +1,8 @@
+{
+  "package_id": "libprimus-vk1@1.6.2-2",
+  "homepage": "https://github.com/felixdoerre/primus_vk",
+  "maintainer": "Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0011155488e00408b2240caa8240973dfee98f5cd9750501a9e319ec4453ef7c",
+  "raw_entry": "Package: libprimus-vk1\nSource: primus-vk\nVersion: 1.6.2-2\nInstalled-Size: 143\nMaintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: primus-vk (<< 1.4-2~)\nDepends: libvulkan1 (>= 1.1.108), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 12)\nRecommends: libprimus-vk1:i386 (= 1.6.2-2)\nBreaks: primus-vk (<< 1.4-2~)\nDescription: vulkan layer library for the primus-vk layer\nMulti-Arch: same\nHomepage: https://github.com/felixdoerre/primus_vk\nDescription-md5: 9cc616059b790cb11afff2f1a5f393d2\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/primus-vk/libprimus-vk1_1.6.2-2_amd64.deb\nSize: 40572\nMD5sum: c0ae75070ab9ea6d67cda8f649a495a3\nSHA256: 0011155488e00408b2240caa8240973dfee98f5cd9750501a9e319ec4453ef7c"
+}

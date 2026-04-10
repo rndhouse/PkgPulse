@@ -1,0 +1,14 @@
+{
+  "package_id": "libnginx-mod-http-srcache-filter@0.33-1",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/openresty/srcache-nginx-module",
+  "normalized_github_url": "https://github.com/openresty/srcache-nginx-module",
+  "canonical_repo_url": "https://github.com/openresty/srcache-nginx-module",
+  "canonical_repo_slug": "openresty/srcache-nginx-module",
+  "requested_owner": "openresty",
+  "url_kind": "repo",
+  "analysis_lane": "needs_github_resolution",
+  "reason_codes": [
+    "requested_repo_owner_not_in_known_responsive_steward_registry"
+  ]
+}

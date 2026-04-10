@@ -1,0 +1,8 @@
+{
+  "package_id": "hash-slinger@3.1-1.1+deb12u1",
+  "homepage": "https://github.com/letoams/hash-slinger",
+  "maintainer": "Debian DNS Team <team+dns@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9120f83570ab954bd35f1974dd89b0c2f8ac731d2f33b0f6aa65bb7687a422ec",
+  "raw_entry": "Package: hash-slinger\nVersion: 3.1-1.1+deb12u1\nInstalled-Size: 86\nMaintainer: Debian DNS Team <team+dns@tracker.debian.org>\nArchitecture: amd64\nReplaces: sshfp\nProvides: sshfp\nDepends: ca-certificates, dns-root-data, openssh-client, python3-dnspython, python3-gnupg (>= 0.3.7), python3-m2crypto (>= 0.24.0), python3-unbound, python3:any\nConflicts: sshfp\nDescription: tools to generate special DNS records\nHomepage: https://github.com/letoams/hash-slinger\nDescription-md5: f2793a26cb717cb95473d1ce2acc3cef\nSection: utils\nPriority: optional\nFilename: pool/main/h/hash-slinger/hash-slinger_3.1-1.1+deb12u1_amd64.deb\nSize: 27664\nMD5sum: 65dc20220e11a686a977da5c2c388713\nSHA256: 9120f83570ab954bd35f1974dd89b0c2f8ac731d2f33b0f6aa65bb7687a422ec"
+}

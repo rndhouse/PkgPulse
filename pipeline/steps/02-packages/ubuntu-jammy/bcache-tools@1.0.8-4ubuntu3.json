@@ -1,0 +1,8 @@
+{
+  "package_id": "bcache-tools@1.0.8-4ubuntu3",
+  "homepage": "https://bcache.evilpiepirate.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "David Mohr <david@mcbf.net>",
+  "sha256": "741502d68233c8cc98f4475d92d94ad5fbca1cd969768b8a252be3c5027cbf3a",
+  "raw_entry": "Package: bcache-tools\nArchitecture: amd64\nVersion: 1.0.8-4ubuntu3\nPriority: optional\nSection: utils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: David Mohr <david@mcbf.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 107\nDepends: libblkid1 (>= 2.17.2), libc6 (>= 2.34), libuuid1 (>= 2.16), gawk\nRecommends: initramfs-tools | linux-initramfs-tool\nFilename: pool/main/b/bcache-tools/bcache-tools_1.0.8-4ubuntu3_amd64.deb\nSize: 20332\nMD5sum: 3efc7e383e33724351b7b392ddcbe058\nSHA1: c4e94d4a46944ed27cd4c5df1e38acb90a1c2cab\nSHA256: 741502d68233c8cc98f4475d92d94ad5fbca1cd969768b8a252be3c5027cbf3a\nSHA512: 2e9d3a181090009af25a39fdf4cfbd037c6eb849eaa3d15714ed8ad086e244a78214f4b6aa8f8713da4c03e9be94a657dca733ed96821cf0d62ed68e56ac00ce\nHomepage: https://bcache.evilpiepirate.org/\nDescription: bcache userspace tools\nTask: server-minimal, cloud-image, server, ubuntu-server-raspi\nDescription-md5: 1203f90c6b64181097588b2f04299080"
+}

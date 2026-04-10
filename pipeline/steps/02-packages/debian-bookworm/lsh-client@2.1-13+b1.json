@@ -1,0 +1,8 @@
+{
+  "package_id": "lsh-client@2.1-13+b1",
+  "homepage": "http://www.lysator.liu.se/~nisse/lsh/",
+  "maintainer": "Magnus Holmgren <holmgren@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ae638ff81e69f44490a2314bf98b4b6a0f412deb2bc6ebd3b73de02f77469dff",
+  "raw_entry": "Package: lsh-client\nSource: lsh-utils (2.1-13)\nVersion: 2.1-13+b1\nInstalled-Size: 818\nMaintainer: Magnus Holmgren <holmgren@debian.org>\nArchitecture: amd64\nReplaces: lsh-utils (<< 2.0.4-dfsg-1)\nDepends: nettle-bin, lsh-utils (= 2.1-13+b1), libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg1), libhogweed6 (>= 3.4~), libnettle8 (>= 3.4~), liboop4 (>= 1.0~), libreadline8 (>= 6.0), libwrap0 (>= 7.6-4~), libxau6 (>= 1:1.0.9), zlib1g (>= 1:1.1.4)\nSuggests: lsh-doc\nBreaks: lsh-utils (<< 2.0.4-dfsg-1)\nDescription: Secure Shell v2 (SSH2) protocol client\nHomepage: http://www.lysator.liu.se/~nisse/lsh/\nDescription-md5: d42a617f2fa72cb2207d9b87c0e72ef9\nTag: implemented-in::c, interface::commandline, network::client,\n protocol::ssh, role::program, scope::utility, security::privacy,\n suite::gnu, use::login\nSection: net\nPriority: optional\nFilename: pool/main/l/lsh-utils/lsh-client_2.1-13+b1_amd64.deb\nSize: 262628\nMD5sum: 16698a0487b29c2850bf5fe3fbb8dcaf\nSHA256: ae638ff81e69f44490a2314bf98b4b6a0f412deb2bc6ebd3b73de02f77469dff"
+}

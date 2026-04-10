@@ -1,0 +1,8 @@
+{
+  "package_id": "cron@3.0pl1-162",
+  "homepage": "https://ftp.isc.org/isc/cron/",
+  "maintainer": "Javier Fernández-Sanguino Peña <jfs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c1e12d9c993460e6396107668aa7ba79f8633decebb53aa6c38049584448be3f",
+  "raw_entry": "Package: cron\nVersion: 3.0pl1-162\nInstalled-Size: 217\nMaintainer: Javier Fernández-Sanguino Peña <jfs@debian.org>\nArchitecture: amd64\nReplaces: bcron, cronie, systemd-cron\nProvides: cron-daemon\nDepends: libc6 (>= 2.34), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), sensible-utils, libpam-runtime\nPre-Depends: init-system-helpers (>= 1.54~), cron-daemon-common\nRecommends: default-mta | mail-transport-agent\nSuggests: anacron, logrotate, checksecurity\nConflicts: bcron, cronie, systemd-cron\nDescription: process scheduling daemon\nMulti-Arch: foreign\nHomepage: https://ftp.isc.org/isc/cron/\nDescription-md5: 7384e614068d48b9ac2335cb05added3\nTag: admin::automation, implemented-in::c, interface::daemon, role::program,\n scope::utility\nSection: admin\nPriority: important\nFilename: pool/main/c/cron/cron_3.0pl1-162_amd64.deb\nSize: 73084\nMD5sum: b6d92df8eb8949b9fd3cb7f0cc151727\nSHA256: c1e12d9c993460e6396107668aa7ba79f8633decebb53aa6c38049584448be3f"
+}

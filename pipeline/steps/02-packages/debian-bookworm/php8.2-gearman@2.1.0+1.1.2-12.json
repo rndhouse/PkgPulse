@@ -1,0 +1,8 @@
+{
+  "package_id": "php8.2-gearman@2.1.0+1.1.2-12",
+  "homepage": "https://pecl.php.net/package/gearman",
+  "maintainer": "Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6993ecbf63a1c3440792d227ce16f9d19b102ffa1634d0cfa149661b0abe545a",
+  "raw_entry": "Package: php8.2-gearman\nSource: php-gearman\nVersion: 2.1.0+1.1.2-12\nInstalled-Size: 137\nMaintainer: Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>\nArchitecture: amd64\nReplaces: php-gearman (<< 2.1.0+1.1.2-12~)\nProvides: php-gearman\nDepends: php8.2-common, phpapi-20220829, libc6 (>= 2.14), libgearman8 (>= 1.1.13)\nPre-Depends: php-common (>= 2:69~)\nSuggests: gearman-server\nBreaks: php-gearman (<< 2.1.0+1.1.2-12~)\nDescription: PHP wrapper to libgearman\nHomepage: https://pecl.php.net/package/gearman\nDescription-md5: 1ef55b03e1d417f0d32c9a3f0093d948\nSection: php\nPriority: optional\nFilename: pool/main/p/php-gearman/php8.2-gearman_2.1.0+1.1.2-12_amd64.deb\nSize: 27404\nMD5sum: ec69dd7c9d92711830bec6af2f6c7b85\nSHA256: 6993ecbf63a1c3440792d227ce16f9d19b102ffa1634d0cfa149661b0abe545a"
+}

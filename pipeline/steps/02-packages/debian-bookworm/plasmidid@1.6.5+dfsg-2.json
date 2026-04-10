@@ -1,0 +1,8 @@
+{
+  "package_id": "plasmidid@1.6.5+dfsg-2",
+  "homepage": "https://github.com/BU-ISCIII/plasmidID",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e0ec3f8d2467bd4f685d0c2c32b08c57c3cf170714b522094b657a1f11f9336f",
+  "raw_entry": "Package: plasmidid\nVersion: 1.6.5+dfsg-2\nInstalled-Size: 331\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: python3:any, ncbi-blast+, bedtools, bowtie2, samtools, prokka, cd-hit, mash, circos\nRecommends: trimmomatic, spades, python3-biopython, python3-numpy, python3-pandas\nDescription: mapping-based, assembly-assisted plasmid identification tool\nHomepage: https://github.com/BU-ISCIII/plasmidID\nDescription-md5: d2e67d45c872bf3607006dab611aef29\nSection: science\nPriority: optional\nFilename: pool/main/p/plasmidid/plasmidid_1.6.5+dfsg-2_amd64.deb\nSize: 47212\nMD5sum: fa7b528e02d2aacb387b176a5356e052\nSHA256: e0ec3f8d2467bd4f685d0c2c32b08c57c3cf170714b522094b657a1f11f9336f"
+}

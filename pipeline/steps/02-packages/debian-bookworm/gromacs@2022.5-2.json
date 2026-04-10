@@ -1,0 +1,8 @@
+{
+  "package_id": "gromacs@2022.5-2",
+  "homepage": "https://www.gromacs.org/",
+  "maintainer": "Debichem Team <debichem-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "abbd33c546080a5405e153e9d5064ff557b6566fffea83885ade6d44f29fc1a0",
+  "raw_entry": "Package: gromacs\nVersion: 2022.5-2\nInstalled-Size: 727\nMaintainer: Debichem Team <debichem-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: gromacs-mpi (<< 2022~), gromacs-mpich (<< 2021.1-2), gromacs-openmpi (<< 2021.1-2)\nDepends: gromacs-data (= 2022.5-2), sse4.2-support, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgromacs7 (>= 2022.5), libopenmpi3 (>= 4.1.4), libstdc++6 (>= 11), libx11-6\nRecommends: cpp, mpi-default-bin\nSuggests: pymol\nBreaks: gromacs-mpi (<< 2022~), gromacs-mpich (<< 2021.1-2), gromacs-openmpi (<< 2021.1-2)\nDescription: Molecular dynamics simulator, with building and analysis tools\nHomepage: https://www.gromacs.org/\nDescription-md5: b2bae23de6e584a47799dd4899a2c30a\nTag: field::biology, field::biology:structural, field::chemistry,\n implemented-in::c, interface::commandline, interface::graphical,\n interface::x11, role::program, uitoolkit::xlib, x11::application\nSection: science\nPriority: optional\nFilename: pool/main/g/gromacs/gromacs_2022.5-2_amd64.deb\nSize: 140492\nMD5sum: 5fd9156a80cb62b986ad17fd7bd906d7\nSHA256: abbd33c546080a5405e153e9d5064ff557b6566fffea83885ade6d44f29fc1a0"
+}

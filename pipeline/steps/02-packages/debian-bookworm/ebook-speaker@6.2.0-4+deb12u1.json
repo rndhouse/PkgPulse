@@ -1,0 +1,8 @@
+{
+  "package_id": "ebook-speaker@6.2.0-4+deb12u1",
+  "homepage": "http://jlemmens.nl/",
+  "maintainer": "Debian Accessibility Team <pkg-a11y-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "c109461ac399b0fe1348710ff0fde33aa9621c50b9a946a789d5b01771f8a87e",
+  "raw_entry": "Package: ebook-speaker\nVersion: 6.2.0-4+deb12u1\nInstalled-Size: 394\nMaintainer: Debian Accessibility Team <pkg-a11y-devel@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: espeak, libsox-fmt-mp3, libsox-fmt-pulse, sox, unar, wget, libc6 (>= 2.34), libmagic1 (>= 5.12), libncursesw6 (>= 6), libpulse0 (>= 5.0), libsox3 (>= 14.4.2~), libtinfo6 (>= 6), libxml2 (>= 2.7.4)\nRecommends: pandoc\nSuggests: calibre, ghostscript, libreoffice-writer, man2html-base, netpbm, tesseract-ocr | cuneiform, poppler-utils, sane-utils, txt2man, unrtf\nDescription: eBook reader that reads aloud in a synthetic voice\nMulti-Arch: foreign\nHomepage: http://jlemmens.nl/\nDescription-md5: e38ac2066ae8956b8f617f3dabf43e0e\nTag: accessibility::speech, implemented-in::c, interface::commandline,\n role::program, scope::utility, sound::player, uitoolkit::ncurses,\n use::playing, works-with-format::TODO, works-with-format::chm,\n works-with-format::epub, works-with-format::html,\n works-with-format::man, works-with-format::odf, works-with-format::pdf,\n works-with-format::plaintext, works-with-format::postscript,\n works-with::audio, works-with::file, works-with::text\nSection: sound\nPriority: optional\nFilename: pool/main/e/ebook-speaker/ebook-speaker_6.2.0-4+deb12u1_amd64.deb\nSize: 159908\nMD5sum: cd165a7902ee48fc100be18caed0e194\nSHA256: c109461ac399b0fe1348710ff0fde33aa9621c50b9a946a789d5b01771f8a87e"
+}

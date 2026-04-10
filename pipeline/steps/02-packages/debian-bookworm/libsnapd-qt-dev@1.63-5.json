@@ -1,0 +1,8 @@
+{
+  "package_id": "libsnapd-qt-dev@1.63-5",
+  "homepage": "https://github.com/snapcore/snapd-glib",
+  "maintainer": "Ayatana Packagers <pkg-ayatana-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "79e495f3060ff00c752f3e6617e1ccaf7031582e56aed7f30cd1fe44ff945dfc",
+  "raw_entry": "Package: libsnapd-qt-dev\nSource: snapd-glib\nVersion: 1.63-5\nInstalled-Size: 137\nMaintainer: Ayatana Packagers <pkg-ayatana-devel@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: libsnapd-glib-dev (<< 1.46)\nDepends: libsnapd-qt-2-1 (= 1.63-5), qtbase5-dev\nBreaks: libsnapd-glib-dev (<< 1.46)\nDescription: Qt snapd library (development files)\nMulti-Arch: same\nHomepage: https://github.com/snapcore/snapd-glib\nDescription-md5: 52a4591df68465c7b093955419f9a46e\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/snapd-glib/libsnapd-qt-dev_1.63-5_amd64.deb\nSize: 14928\nMD5sum: cee9a8a0a88ae9f5bce62d3e73a0696a\nSHA256: 79e495f3060ff00c752f3e6617e1ccaf7031582e56aed7f30cd1fe44ff945dfc"
+}

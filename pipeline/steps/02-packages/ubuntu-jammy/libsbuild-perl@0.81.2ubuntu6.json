@@ -1,0 +1,8 @@
+{
+  "package_id": "libsbuild-perl@0.81.2ubuntu6",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "sbuild maintainers <sbuild@packages.debian.org>",
+  "sha256": "61a0092cb26035cd59f87f427134042810e5db6f40aff51c35976e5799d5ecec",
+  "raw_entry": "Package: libsbuild-perl\nArchitecture: all\nVersion: 0.81.2ubuntu6\nPriority: extra\nSection: perl\nSource: sbuild\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: sbuild maintainers <sbuild@packages.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 480\nDepends: apt, dpkg-dev, gnupg (>= 2.1), libdpkg-perl (>= 1.20), libexception-class-perl, libfilesys-df-perl, libmime-lite-perl, perl:any\nRecommends: autopkgtest (>= 4.0.4), schroot (>= 1.6.0)\nSuggests: default-mta | mail-transport-agent, libwww-perl\nReplaces: sbuild (<= 0.58.4-1)\nFilename: pool/main/s/sbuild/libsbuild-perl_0.81.2ubuntu6_all.deb\nSize: 82678\nMD5sum: 27f58392164f95a7010512ad7e853dc5\nSHA1: 8b166eeace6efd5887622d4d8c3cfc797cd82e03\nSHA256: 61a0092cb26035cd59f87f427134042810e5db6f40aff51c35976e5799d5ecec\nSHA512: 36464cca04ef7a96a649bb7a6843f17cc0eea1aa7d8b6d9feedea9fd3566c7219da8c81db53a308a25bc15eec86bfde79ed9358a8eadcfaf2026a9fb061e4135\nDescription: Library for building Debian binary packages from Debian sources\nDescription-md5: d52c681207ccd9d9a8f4571221ebca1f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "piper@0.7-1",
+  "homepage": "https://github.com/libratbag/piper",
+  "maintainer": "Stephan Lachnit <stephanlachnit@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7e7900e982af849e81b8799ec0dbf629bbe9aaebfede667013d047da64942b3f",
+  "raw_entry": "Package: piper\nVersion: 0.7-1\nInstalled-Size: 1829\nMaintainer: Stephan Lachnit <stephanlachnit@debian.org>\nArchitecture: all\nDepends: python3:any, python3-gi, python3-gi-cairo, python3-lxml, python3-evdev, gir1.2-rsvg-2.0, gettext, ratbagd (>= 0.14)\nDescription: GTK application to configure gaming devices\nHomepage: https://github.com/libratbag/piper\nDescription-md5: ac4f6a86f17cc4ea0c68b26f4104a579\nTag: hardware::input, hardware::input:keyboard, hardware::input:mouse,\n hardware::usb, implemented-in::python, interface::graphical,\n interface::x11, role::program, uitoolkit::gtk, use::configuring,\n x11::application\nSection: misc\nPriority: optional\nFilename: pool/main/p/piper/piper_0.7-1_all.deb\nSize: 183352\nMD5sum: 9c25dc195e9a55cc2ddbbed917e8297d\nSHA256: 7e7900e982af849e81b8799ec0dbf629bbe9aaebfede667013d047da64942b3f"
+}

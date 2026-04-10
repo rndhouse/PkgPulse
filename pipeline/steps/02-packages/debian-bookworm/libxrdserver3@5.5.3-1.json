@@ -1,0 +1,8 @@
+{
+  "package_id": "libxrdserver3@5.5.3-1",
+  "homepage": "http://xrootd.org/",
+  "maintainer": "Mattias Ellert <mattias.ellert@physics.uu.se>",
+  "original_maintainer": null,
+  "sha256": "5b65f0249d7c72e09f79be01f24ee994286ee55a59cc186717e397ac80fb649f",
+  "raw_entry": "Package: libxrdserver3\nSource: xrootd\nVersion: 5.5.3-1\nInstalled-Size: 1058\nMaintainer: Mattias Ellert <mattias.ellert@physics.uu.se>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2), libxrdutils3 (>= 5.5.3)\nRecommends: xrootd-plugins (= 5.5.3-1), xrootd-server-plugins (= 5.5.3-1)\nDescription: Server library for xrootd\nMulti-Arch: same\nHomepage: http://xrootd.org/\nDescription-md5: f88d87cef5869352de6c043c0a1e95d3\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/x/xrootd/libxrdserver3_5.5.3-1_amd64.deb\nSize: 376548\nMD5sum: 80c5614e10d2d600033dea452fc6d685\nSHA256: 5b65f0249d7c72e09f79be01f24ee994286ee55a59cc186717e397ac80fb649f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-keyring-pkcs11@42.1-1+b2",
+  "homepage": "https://wiki.gnome.org/GnomeKeyring",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9dfd8d78ef312c6a737cbf23c10d17de7d1889f3130770d94b862b759624e746",
+  "raw_entry": "Package: gnome-keyring-pkcs11\nSource: gnome-keyring (42.1-1)\nVersion: 42.1-1+b2\nInstalled-Size: 393\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: gnome-keyring (<< 3.20.1-3), libp11-kit-gnome-keyring (<< 3.27.4-2~)\nDepends: libc6 (>= 2.14)\nBreaks: gnome-keyring (<< 3.27.4-2~), libp11-kit-gnome-keyring (<< 3.27.4-2~)\nDescription: GNOME keyring module for the PKCS#11 module loading library\nMulti-Arch: same\nHomepage: https://wiki.gnome.org/GnomeKeyring\nDescription-md5: 152920d93477b7997fe4b21917dba91f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gnome-keyring/gnome-keyring-pkcs11_42.1-1+b2_amd64.deb\nSize: 314880\nMD5sum: a3b19f0fabca68c352aac4d6b64cdf56\nSHA256: 9dfd8d78ef312c6a737cbf23c10d17de7d1889f3130770d94b862b759624e746"
+}

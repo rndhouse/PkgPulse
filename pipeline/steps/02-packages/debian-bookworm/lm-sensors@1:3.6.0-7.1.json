@@ -1,0 +1,8 @@
+{
+  "package_id": "lm-sensors@1:3.6.0-7.1",
+  "homepage": "https://hwmon.wiki.kernel.org/lm_sensors",
+  "maintainer": "Aurelien Jarno <aurel32@debian.org>",
+  "original_maintainer": null,
+  "sha256": "262d192fd4671d22c7864855daa80bb3eb7ad75c62dcec68f2ee4f505c27d4d0",
+  "raw_entry": "Package: lm-sensors\nVersion: 1:3.6.0-7.1\nInstalled-Size: 386\nMaintainer: Aurelien Jarno <aurel32@debian.org>\nArchitecture: amd64\nDepends: sed (>= 4.0.5-1), lsb-base (>= 3.2-13), libc6 (>= 2.34), libsensors5 (>= 1:3.5.0), perl:any\nSuggests: fancontrol, read-edid, i2c-tools\nDescription: utilities to read temperature/voltage/fan sensors\nHomepage: https://hwmon.wiki.kernel.org/lm_sensors\nDescription-md5: 491418ae94ae096e9d6b05b0cf47c351\nTag: admin::kernel, admin::monitoring, devel::lang:c, devel::library,\n implemented-in::c, interface::commandline, role::devel-lib,\n role::program, scope::utility, use::monitor\nSection: utils\nPriority: optional\nFilename: pool/main/l/lm-sensors/lm-sensors_3.6.0-7.1_amd64.deb\nSize: 97200\nMD5sum: 130b875ca6e5e5449a1d4d4f845d8567\nSHA256: 262d192fd4671d22c7864855daa80bb3eb7ad75c62dcec68f2ee4f505c27d4d0"
+}

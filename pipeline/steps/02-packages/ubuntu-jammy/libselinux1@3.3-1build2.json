@@ -1,0 +1,8 @@
+{
+  "package_id": "libselinux1@3.3-1build2",
+  "homepage": "https://selinuxproject.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>",
+  "sha256": "b96c6b40ee2388bd51341cb11c0f1d5bcca29b9180b6e3a77a06b881f2913f7e",
+  "raw_entry": "Package: libselinux1\nArchitecture: amd64\nVersion: 3.3-1build2\nMulti-Arch: same\nPriority: required\nSection: libs\nSource: libselinux\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 207\nDepends: libc6 (>= 2.34), libpcre2-8-0 (>= 10.22)\nFilename: pool/main/libs/libselinux/libselinux1_3.3-1build2_amd64.deb\nSize: 74578\nMD5sum: 2c78315108769330d2945f0b6fd14249\nSHA1: 574c903ce9d0f00c46f4e492092c8e98b9ae00ff\nSHA256: b96c6b40ee2388bd51341cb11c0f1d5bcca29b9180b6e3a77a06b881f2913f7e\nSHA512: b7f84885da74b79e11417cf3274f4bd4a44dc1922bc087d1fb34c540c4323f88022018cc1e5b663bb8d398b4fcb83c3fa8e721fdeb276778f51bd480c4377e2b\nHomepage: https://selinuxproject.org\nDescription: SELinux runtime shared libraries\nTask: minimal, server-minimal\nDescription-md5: 90f6e1cb06c527bc3fc11ec6f969c59c"
+}

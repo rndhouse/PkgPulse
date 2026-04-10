@@ -1,0 +1,8 @@
+{
+  "package_id": "osc-plugin-dput@20220512.0-1",
+  "homepage": "https://gitlab.collabora.com/obs/osc-plugin-dput",
+  "maintainer": "Andrej Shadura <andrewsh@debian.org>",
+  "original_maintainer": null,
+  "sha256": "19879715817377b85a7e8c386d06c254f12b113699acadd19f84e733dd7eaf04",
+  "raw_entry": "Package: osc-plugin-dput\nSource: osc-plugins-dput\nVersion: 20220512.0-1\nInstalled-Size: 36\nMaintainer: Andrej Shadura <andrewsh@debian.org>\nArchitecture: all\nReplaces: osc-plugins-dput\nProvides: osc-plugins-dput\nDepends: osc (>= 0.167.1), python3-debian, python3:any\nBreaks: osc-plugins-dput (<< 20201109.0-2)\nDescription: dput plugin for OpenSUSE (buildsystem) commander\nHomepage: https://gitlab.collabora.com/obs/osc-plugin-dput\nDescription-md5: 893b0ff8e7313c359099c4ddc5f5ad93\nSection: devel\nPriority: optional\nFilename: pool/main/o/osc-plugins-dput/osc-plugin-dput_20220512.0-1_all.deb\nSize: 7872\nMD5sum: 7a0c1afb7ab87707116fa565061eeb63\nSHA256: 19879715817377b85a7e8c386d06c254f12b113699acadd19f84e733dd7eaf04"
+}

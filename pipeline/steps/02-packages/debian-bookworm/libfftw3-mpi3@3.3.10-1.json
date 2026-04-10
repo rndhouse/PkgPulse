@@ -1,0 +1,8 @@
+{
+  "package_id": "libfftw3-mpi3@3.3.10-1",
+  "homepage": "https://fftw.org",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e982eef60d5d5f7d805f03b1b16c4e8cc624f48714c2d42913ad633a5dc3eea3",
+  "raw_entry": "Package: libfftw3-mpi3\nSource: fftw3\nVersion: 3.3.10-1\nInstalled-Size: 303\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libfftw3-double3 (>= 3.3.10), libfftw3-long3 (>= 3.3.10), libfftw3-single3 (>= 3.3.10), libopenmpi3 (>= 4.1.4)\nSuggests: libfftw3-mpi-dev\nDescription: MPI Library for computing Fast Fourier Transforms\nMulti-Arch: same\nHomepage: https://fftw.org\nDescription-md5: c5bacbd678deaa87a976b8848ae7546a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/f/fftw3/libfftw3-mpi3_3.3.10-1_amd64.deb\nSize: 62048\nMD5sum: 5c1b01c328c396f81773df5b16044f80\nSHA256: e982eef60d5d5f7d805f03b1b16c4e8cc624f48714c2d42913ad633a5dc3eea3"
+}

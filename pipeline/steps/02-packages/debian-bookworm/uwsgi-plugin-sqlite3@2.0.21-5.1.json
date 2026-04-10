@@ -1,0 +1,8 @@
+{
+  "package_id": "uwsgi-plugin-sqlite3@2.0.21-5.1",
+  "homepage": "http://projects.unbit.it/uwsgi/",
+  "maintainer": "uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0b829033270c9f3408bd1b175ac32ca2cf92ae5f89a18f4ff936a840e2161a5a",
+  "raw_entry": "Package: uwsgi-plugin-sqlite3\nSource: uwsgi\nVersion: 2.0.21-5.1\nInstalled-Size: 67\nMaintainer: uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: uwsgi-core (= 2.0.21-5.1), libc6 (>= 2.4), libsqlite3-0 (>= 3.5.9)\nRecommends: sqlite3\nDescription: SQLite 3 configurations plugin for uWSGI\nHomepage: http://projects.unbit.it/uwsgi/\nDescription-md5: 8dd97dba87fb4e4d4e93b258b0ce19bc\nSection: web\nPriority: optional\nFilename: pool/main/u/uwsgi/uwsgi-plugin-sqlite3_2.0.21-5.1_amd64.deb\nSize: 35536\nMD5sum: cdbc968711660a0d374c61036a59de48\nSHA256: 0b829033270c9f3408bd1b175ac32ca2cf92ae5f89a18f4ff936a840e2161a5a"
+}

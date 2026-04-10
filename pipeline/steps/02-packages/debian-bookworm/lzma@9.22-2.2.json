@@ -1,0 +1,8 @@
+{
+  "package_id": "lzma@9.22-2.2",
+  "homepage": "http://www.7-zip.org/sdk.html",
+  "maintainer": "Mohammed Adnène Trojette <adn+deb@diwi.org>",
+  "original_maintainer": null,
+  "sha256": "276bed30a06740b9ce01b3732fbbb99af2f1b4258704fd88eb17ad1d8fee3ce4",
+  "raw_entry": "Package: lzma\nVersion: 9.22-2.2\nInstalled-Size: 149\nMaintainer: Mohammed Adnène Trojette <adn+deb@diwi.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)\nConflicts: xz-lzma (<< 5.1.1alpha+20110809-2)\nDescription: Compression and decompression in the LZMA format - command line utility\nHomepage: http://www.7-zip.org/sdk.html\nDescription-md5: 2d94f8c37f21a8d03b49ea85653fef54\nTag: implemented-in::c, interface::commandline, role::program,\n scope::utility, use::compressing, use::storing, works-with::archive,\n works-with::file\nSection: utils\nPriority: optional\nFilename: pool/main/l/lzma/lzma_9.22-2.2_amd64.deb\nSize: 49636\nMD5sum: acbb8d2bcdb395295669751eb2cda91c\nSHA256: 276bed30a06740b9ce01b3732fbbb99af2f1b4258704fd88eb17ad1d8fee3ce4"
+}

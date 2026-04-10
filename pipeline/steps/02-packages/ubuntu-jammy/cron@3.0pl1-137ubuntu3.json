@@ -1,0 +1,8 @@
+{
+  "package_id": "cron@3.0pl1-137ubuntu3",
+  "homepage": "https://ftp.isc.org/isc/cron/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Javier Fernández-Sanguino Peña <jfs@debian.org>",
+  "sha256": "5dde1799e4086cf8833b82855fe755d292c2ed1855364355daff4364ce62beab",
+  "raw_entry": "Package: cron\nArchitecture: amd64\nVersion: 3.0pl1-137ubuntu3\nMulti-Arch: foreign\nPriority: standard\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Javier Fernández-Sanguino Peña <jfs@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 255\nProvides: cron-daemon\nPre-Depends: init-system-helpers (>= 1.54~)\nDepends: libc6 (>= 2.34), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), debianutils (>= 1.7), sensible-utils, adduser, lsb-base (>= 3.0-10), libpam-runtime (>= 1.0.1-11)\nSuggests: anacron (>= 2.0-1), logrotate, checksecurity, default-mta | mail-transport-agent\nFilename: pool/main/c/cron/cron_3.0pl1-137ubuntu3_amd64.deb\nSize: 73668\nMD5sum: 9fe303b823ab09e929d2a7de61d6faf9\nSHA1: e4bfdaa572f5a46b88f21085f87e0b2f44db594f\nSHA256: 5dde1799e4086cf8833b82855fe755d292c2ed1855364355daff4364ce62beab\nSHA512: bcf115c3f1b607d9a5d05e89591bef61330476094bc9ccec86c4ddca823a4f1d2baf674240be6923828d64895d11579b4211b32996f73aa46613449f46ab97b0\nHomepage: https://ftp.isc.org/isc/cron/\nDescription: process scheduling daemon\nTask: standard\nDescription-md5: 7384e614068d48b9ac2335cb05added3"
+}

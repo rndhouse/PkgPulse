@@ -1,0 +1,8 @@
+{
+  "package_id": "libngs-c++-dev@3.0.3+dfsg-6~deb12u1",
+  "homepage": "https://github.com/ncbi/sra-tools/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a10fe5c3f73947037c654611e03d29fe218055027e40c06e12ec48a23a66d150",
+  "raw_entry": "Package: libngs-c++-dev\nSource: sra-sdk\nVersion: 3.0.3+dfsg-6~deb12u1\nInstalled-Size: 1401\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libncbi-vdb-dev (<< 3), libngs-sdk-dev (<< 3)\nDepends: libngs-c++3 (= 3.0.3+dfsg-6~deb12u1)\nBreaks: libncbi-vdb-dev (<< 3), libngs-sdk-dev (<< 3)\nDescription: Next Generation Sequencing language Bindings (C++ development)\nMulti-Arch: same\nHomepage: https://github.com/ncbi/sra-tools/\nDescription-md5: 9534a0a0250642f9581d48e416693286\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/sra-sdk/libngs-c++-dev_3.0.3+dfsg-6~deb12u1_amd64.deb\nSize: 185368\nMD5sum: f79d82256a86e102b26c1e247e1000bb\nSHA256: a10fe5c3f73947037c654611e03d29fe218055027e40c06e12ec48a23a66d150"
+}

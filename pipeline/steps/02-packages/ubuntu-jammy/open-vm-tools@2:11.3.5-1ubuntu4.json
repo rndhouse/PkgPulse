@@ -1,0 +1,8 @@
+{
+  "package_id": "open-vm-tools@2:11.3.5-1ubuntu4",
+  "homepage": "https://github.com/vmware/open-vm-tools",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Bernd Zeimetz <bzed@debian.org>",
+  "sha256": "d7e9cfd5c3d9ca2f2530ffffaeebd5e87bd8543a819789b3893a9b3e2c7e7211",
+  "raw_entry": "Package: open-vm-tools\nArchitecture: amd64\nVersion: 2:11.3.5-1ubuntu4\nPriority: extra\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Bernd Zeimetz <bzed@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 3014\nPre-Depends: init-system-helpers (>= 1.54~)\nDepends: libc6 (>= 2.34), libdrm2 (>= 2.4.3), libfuse3-3 (>= 3.2.3), libgcc-s1 (>= 3.3), libglib2.0-0 (>= 2.31.8), libmspack0 (>= 0.4), libssl3 (>= 3.0.0~~alpha1), libtirpc3 (>= 1.0.2), libudev1 (>= 183), libxml2 (>= 2.7.4), libxmlsec1 (>= 1.2.33), libxmlsec1-openssl (>= 1.2.33), pciutils, iproute2, lsb-release\nRecommends: ethtool, zerofree, fuse3\nSuggests: open-vm-tools-desktop, cloud-init\nFilename: pool/main/o/open-vm-tools/open-vm-tools_11.3.5-1ubuntu4_amd64.deb\nSize: 713826\nMD5sum: 462fc8164373493eb2af11c184fa30b5\nSHA1: 03cf9a39fdba995e53c2a8f46ea9a3d69cfe9621\nSHA256: d7e9cfd5c3d9ca2f2530ffffaeebd5e87bd8543a819789b3893a9b3e2c7e7211\nSHA512: fde6126e8019595a9d494becd28abdcc7dbc253621805da7490bfeb9f463b8f7b47ede07689cac89fbc9c087d9a94bf905ed18e3b9825c76cf077b0ab9d1b5f6\nHomepage: https://github.com/vmware/open-vm-tools\nDescription: Open VMware Tools for virtual machines hosted on VMware (CLI)\nTask: cloud-image, server, ubuntu-server-raspi\nDescription-md5: a6ea22fad449711c4296720ce1ebe6b4"
+}

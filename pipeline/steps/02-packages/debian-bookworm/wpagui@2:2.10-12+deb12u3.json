@@ -1,0 +1,8 @@
+{
+  "package_id": "wpagui@2:2.10-12+deb12u3",
+  "homepage": "https://w1.fi/wpa_supplicant/",
+  "maintainer": "Debian wpasupplicant Maintainers <wpa@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "35213ddf2559e1177da93d76cae2fc967db5755eb8653bc5814b693ac69f80c0",
+  "raw_entry": "Package: wpagui\nSource: wpa\nVersion: 2:2.10-12+deb12u3\nInstalled-Size: 759\nMaintainer: Debian wpasupplicant Maintainers <wpa@packages.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5widgets5 (>= 5.0.2), libstdc++6 (>= 5), wpasupplicant, libqt5svg5\nDescription: graphical user interface for wpa_supplicant\nMulti-Arch: foreign\nHomepage: https://w1.fi/wpa_supplicant/\nDescription-md5: ff6f6b78c6e933f8b6abafcd0fce9276\nTag: admin::configuring, implemented-in::c, implemented-in::c++,\n interface::graphical, interface::x11, network::configuration,\n network::scanner, protocol::radius, role::program,\n security::authentication, uitoolkit::qt, use::configuring,\n use::scanning, x11::application\nSection: net\nPriority: optional\nFilename: pool/main/w/wpa/wpagui_2.10-12+deb12u3_amd64.deb\nSize: 315896\nMD5sum: 64dd22f6ee85300cda6e6f1ce30480bd\nSHA256: 35213ddf2559e1177da93d76cae2fc967db5755eb8653bc5814b693ac69f80c0"
+}

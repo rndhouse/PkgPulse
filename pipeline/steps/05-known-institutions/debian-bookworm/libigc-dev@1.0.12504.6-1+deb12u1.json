@@ -1,0 +1,28 @@
+{
+  "package_id": "libigc-dev@1.0.12504.6-1+deb12u1",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/intel/intel-graphics-compiler",
+  "normalized_github_url": "https://github.com/intel/intel-graphics-compiler",
+  "canonical_repo_url": "https://github.com/intel/intel-graphics-compiler",
+  "canonical_repo_slug": "intel/intel-graphics-compiler",
+  "requested_owner": "intel",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_institution_registry"
+  ],
+  "known_institution": {
+    "institution_slug": "intel",
+    "display_name": "Intel",
+    "kind": "corporation",
+    "primary_github_owner": "intel",
+    "matched_github_owner": "intel",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "intel.com"
+    ],
+    "assumptions_applied": [
+      "known_institution_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

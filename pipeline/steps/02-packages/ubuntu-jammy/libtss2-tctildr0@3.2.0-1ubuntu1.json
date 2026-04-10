@@ -1,0 +1,8 @@
+{
+  "package_id": "libtss2-tctildr0@3.2.0-1ubuntu1",
+  "homepage": "https://github.com/tpm2-software/tpm2-tss",
+  "maintainer": "Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "16a392cd76b1f4e11d08f442d17bc958b1616430f352a026f37d95558501b095",
+  "raw_entry": "Package: libtss2-tctildr0\nArchitecture: amd64\nVersion: 3.2.0-1ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: tpm2-tss\nOrigin: Ubuntu\nMaintainer: Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 60\nDepends: libtss2-tcti-cmd0, libtss2-tcti-device0, libtss2-tcti-mssim0, libtss2-tcti-swtpm0, tpm-udev, libc6 (>= 2.34)\nBreaks: libtss2-esys0 (<< 3.0.1-2)\nReplaces: libtss2-esys0 (<< 3.0.1-2)\nFilename: pool/main/t/tpm2-tss/libtss2-tctildr0_3.2.0-1ubuntu1_amd64.deb\nSize: 16308\nMD5sum: 71337ee47bf2395a30a1d62636d59355\nSHA1: 42c2d5b2f35bd7ef1da134226a6ab2a7f576436c\nSHA256: 16a392cd76b1f4e11d08f442d17bc958b1616430f352a026f37d95558501b095\nSHA512: dd48b1681b0fd8ca66e961fdeb686fe094e0b8f790569504f5730dddbcc18709634fe83dd11091874d55e4f1b23c8db3ef8c18f8b5986a5570fb821f4d18a946\nHomepage: https://github.com/tpm2-software/tpm2-tss\nDescription: TPM2 Software stack library - TSS and TCTI libraries\nTask: kubuntu-desktop, kubuntu-full, ubuntustudio-desktop\nDescription-md5: 1b0a0b9cdbf63a03a946f463a7012b33"
+}

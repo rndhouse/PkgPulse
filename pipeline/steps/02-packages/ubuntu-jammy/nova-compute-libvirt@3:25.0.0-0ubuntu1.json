@@ -1,0 +1,8 @@
+{
+  "package_id": "nova-compute-libvirt@3:25.0.0-0ubuntu1",
+  "homepage": "https://launchpad.net/nova",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Openstack Maintainers <openstack@lists.launchpad.net>",
+  "sha256": "6f16a212e6349febd4ca3d9487410b792348d766b201aa3c807a38b9319f351d",
+  "raw_entry": "Package: nova-compute-libvirt\nArchitecture: all\nVersion: 3:25.0.0-0ubuntu1\nPriority: extra\nSection: net\nSource: nova\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Openstack Maintainers <openstack@lists.launchpad.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 42\nDepends: adduser, ebtables, genisoimage, iptables, kpartx, libvirt-daemon-system | libvirt-bin, open-iscsi, parted, python3-nova (= 3:25.0.0-0ubuntu1), qemu-utils\nSuggests: guestmount, multipath-tools, rsync, sg3-utils, sysfsutils\nFilename: pool/main/n/nova/nova-compute-libvirt_25.0.0-0ubuntu1_all.deb\nSize: 2832\nMD5sum: 88b216097046f74121f1869196dca3d7\nSHA1: 3ee9996fcdaab569de3bd6afc241438ca2044fd8\nSHA256: 6f16a212e6349febd4ca3d9487410b792348d766b201aa3c807a38b9319f351d\nSHA512: 4a66dc93ece7ee3d6f533f068585bef649234b18b9be0af3833eba7c90e4804946e5470928985f75d62d22c6eca549f96bd2216950264e151e87acfc974c2198\nHomepage: https://launchpad.net/nova\nDescription: OpenStack Compute - compute node libvirt support\nDescription-md5: 128101f3838791afe92b57c5afcef336"
+}

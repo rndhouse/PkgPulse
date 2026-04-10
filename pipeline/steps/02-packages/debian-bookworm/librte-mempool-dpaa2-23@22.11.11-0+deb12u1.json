@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-mempool-dpaa2-23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/guides/nics/dpaa2.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3925d12ef0f8453890624aacb11889ae59915da9df9592f83586e9a455a4b8f6",
+  "raw_entry": "Package: librte-mempool-dpaa2-23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 50\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-fslmc23 (>= 22.11), librte-common-dpaax23 (>= 20.08), librte-cryptodev23 (>= 18.05), librte-eal23 (>= 22.11), librte-ethdev23 (>= 17.11), librte-eventdev23 (>= 20.08), librte-hash23 (>= 18.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08), librte-timer23 (>= 19.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-mempool-dpaa2 runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/guides/nics/dpaa2.html\nDescription-md5: 8bf5b48ac893733a90aacd769d49e261\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-mempool-dpaa2-23_22.11.11-0+deb12u1_amd64.deb\nSize: 17220\nMD5sum: cd392857877b09535ca2477c8828990f\nSHA256: 3925d12ef0f8453890624aacb11889ae59915da9df9592f83586e9a455a4b8f6"
+}

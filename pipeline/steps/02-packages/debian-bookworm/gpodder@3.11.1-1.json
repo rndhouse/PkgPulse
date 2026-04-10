@@ -1,0 +1,8 @@
+{
+  "package_id": "gpodder@3.11.1-1",
+  "homepage": "https://gpodder.org/",
+  "maintainer": "Thomas Perl <m@thp.io>",
+  "original_maintainer": null,
+  "sha256": "25215e2f790d54f263d5382a8465c7c1b23aad5ae59c6a7d1ce522f9f9b5d296",
+  "raw_entry": "Package: gpodder\nVersion: 3.11.1-1\nInstalled-Size: 2662\nMaintainer: Thomas Perl <m@thp.io>\nArchitecture: all\nDepends: python3:any, default-dbus-session-bus | dbus-session-bus, gir1.2-gtk-3.0, python3-gi, python3-dbus, python3-cairo, python3-gi-cairo, python3-mygpoclient, python3-podcastparser, python3-requests (>= 2.24)\nRecommends: gir1.2-ayatanaappindicator3-0.1, libgpod4, python3-eyed3, python3-html5lib, python3-simplejson\nSuggests: mplayer, gnome-bluetooth-sendto, yt-dlp (>= 2023.02.17)\nDescription: podcast client and feed aggregator\nHomepage: https://gpodder.org/\nDescription-md5: cd41a271191560e8a42acf5dd59b12ca\nTag: implemented-in::python, interface::commandline, interface::graphical,\n interface::text-mode, interface::x11, network::client,\n protocol::bittorrent, protocol::ftp, protocol::http, role::program,\n uitoolkit::gtk, use::downloading, use::entertaining,\n use::synchronizing, works-with-format::mp3,\n works-with-format::oggvorbis, works-with-format::xml:rss,\n works-with::audio, works-with::video, x11::application\nSection: x11\nPriority: optional\nFilename: pool/main/g/gpodder/gpodder_3.11.1-1_all.deb\nSize: 480824\nMD5sum: af62ad83d9acdc999b0d05db21c1041a\nSHA256: 25215e2f790d54f263d5382a8465c7c1b23aad5ae59c6a7d1ce522f9f9b5d296"
+}

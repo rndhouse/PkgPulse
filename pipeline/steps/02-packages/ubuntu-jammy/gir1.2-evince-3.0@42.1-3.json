@@ -1,0 +1,8 @@
+{
+  "package_id": "gir1.2-evince-3.0@42.1-3",
+  "homepage": "https://wiki.gnome.org/Apps/Evince",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "sha256": "3291c166e2ef9433a9bac4b2d72413accc9dd8fb16c4675b3de250577c55f866",
+  "raw_entry": "Package: gir1.2-evince-3.0\nArchitecture: amd64\nVersion: 42.1-3\nMulti-Arch: same\nPriority: optional\nSection: introspection\nSource: evince\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 153\nProvides: gir1.2-evincedocument-3.0 (= 42.1-3), gir1.2-evinceview-3.0 (= 42.1-3)\nDepends: gir1.2-gdkpixbuf-2.0 (>= 2.40) | libgdk-pixbuf2.0-dev (>= 2.40), gir1.2-glib-2.0 (>= 1.0), gir1.2-gtk-3.0 (>= 3.22.0), libevdocument3-4 (>= 42~beta), libevview3-3 (>= 42~beta)\nFilename: pool/main/e/evince/gir1.2-evince-3.0_42.1-3_amd64.deb\nSize: 31124\nMD5sum: 3289ee12b09af5f445e8ccc1dadc2f9d\nSHA1: 43eb7a8701a74de965df4e76b12718eb1ddf113e\nSHA256: 3291c166e2ef9433a9bac4b2d72413accc9dd8fb16c4675b3de250577c55f866\nSHA512: 5bcf6b5ef6a57912bb262dd49360cceb19c406cdf027a724cdf04f6faa562365935e67cf56db08ae803ef4dacd3fa80b95841dd41c3be35b3345887455afd7da\nHomepage: https://wiki.gnome.org/Apps/Evince\nDescription: GObject introspection data for the evince libraries\nDescription-md5: 387a105dab5207d02ff3bb9de882c382"
+}

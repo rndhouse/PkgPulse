@@ -1,0 +1,66 @@
+{
+  "requested_owner": "math-comp",
+  "package_count": 17,
+  "canonical_repo_count": 10,
+  "sample_repo_slugs": [
+    "math-comp/abel",
+    "math-comp/algebra-tactics",
+    "math-comp/analysis",
+    "math-comp/bigenough",
+    "math-comp/finmap",
+    "math-comp/hierarchy-builder",
+    "math-comp/math-comp",
+    "math-comp/mczify",
+    "math-comp/multinomials",
+    "math-comp/real-closed"
+  ],
+  "sample_package_ids": [
+    "coq-hierarchy-builder@1.4.0-2+b6",
+    "libcoq-hierarchy-builder@1.4.0-2+b6",
+    "libcoq-mathcomp-abel@1.2.1-1+b5",
+    "libcoq-mathcomp-algebra-tactics@1.0.0-8+b6",
+    "libcoq-mathcomp-algebra@1.15.0-1+b4",
+    "libcoq-mathcomp-analysis@0.6.0-2+b1",
+    "libcoq-mathcomp-bigenough@1.0.1-8+b4",
+    "libcoq-mathcomp-character@1.15.0-1+b4",
+    "libcoq-mathcomp-field@1.15.0-1+b4",
+    "libcoq-mathcomp-fingroup@1.15.0-1+b4",
+    "libcoq-mathcomp-finmap@1.5.2-1+b4",
+    "libcoq-mathcomp-multinomials@1.5.5-8+b5",
+    "libcoq-mathcomp-real-closed@1.1.3-1+b4",
+    "libcoq-mathcomp-solvable@1.15.0-1+b4",
+    "libcoq-mathcomp-ssreflect@1.15.0-1+b4",
+    "libcoq-mathcomp-zify@1.2.0+1.12+8.13-6+b4",
+    "libcoq-mathcomp@1.15.0-1+b4"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "MathComp",
+      "responsive_steward_kind": "academic",
+      "suggested_responsive_steward_slug": "math-comp",
+      "suggested_primary_github_owner": "math-comp",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Long-lived academic software project with a recognizable upstream home."
+    }
+  }
+}

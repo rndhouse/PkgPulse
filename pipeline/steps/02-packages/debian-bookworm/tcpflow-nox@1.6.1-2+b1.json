@@ -1,0 +1,8 @@
+{
+  "package_id": "tcpflow-nox@1.6.1-2+b1",
+  "homepage": "https://github.com/simsong/tcpflow",
+  "maintainer": "Dima Kogan <dkogan@debian.org>",
+  "original_maintainer": null,
+  "sha256": "17b58fd8acd12ec756ea1770b08f9b8b0ea558490e25d2d994df1e8a1e48817d",
+  "raw_entry": "Package: tcpflow-nox\nSource: tcpflow (1.6.1-2)\nVersion: 1.6.1-2+b1\nInstalled-Size: 650\nMaintainer: Dima Kogan <dkogan@debian.org>\nArchitecture: amd64\nProvides: tcpflow\nDepends: libc6 (>= 2.33), libgcc-s1 (>= 3.0), libhttp-parser2.9 (>= 2.1), libpcap0.8 (>= 0.9.8), libssl3 (>= 3.0.0), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)\nSuggests: tcpdump\nConflicts: tcpflow\nDescription: TCP flow recorder - version without X11 dependencies\nMulti-Arch: foreign\nHomepage: https://github.com/simsong/tcpflow\nDescription-md5: 76da8a6b3535d01842b7329ec8415640\nSection: net\nPriority: optional\nFilename: pool/main/t/tcpflow/tcpflow-nox_1.6.1-2+b1_amd64.deb\nSize: 228720\nMD5sum: 76a3d541268a8fade12152bcfe3d78a6\nSHA256: 17b58fd8acd12ec756ea1770b08f9b8b0ea558490e25d2d994df1e8a1e48817d"
+}

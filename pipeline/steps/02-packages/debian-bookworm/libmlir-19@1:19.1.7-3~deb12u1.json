@@ -1,0 +1,8 @@
+{
+  "package_id": "libmlir-19@1:19.1.7-3~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d1861f4b83c978fb55582d95dc76d56b2cee052297676003cb3ddb579982bd0a",
+  "raw_entry": "Package: libmlir-19\nSource: llvm-toolchain-19\nVersion: 1:19.1.7-3~deb12u1\nInstalled-Size: 66132\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libmlir-x.y\nProvides: libmlir-x.y\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libllvm19, libstdc++6 (>= 12)\nConflicts: libmlir-x.y\nDescription: Multi-Level Intermediate Representation library\nMulti-Arch: same\nHomepage: https://www.llvm.org/\nDescription-md5: b2671453793175bc5bd7c93d05c96c40\nSection: libs\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-19/libmlir-19_19.1.7-3~deb12u1_amd64.deb\nSize: 10756920\nMD5sum: 29e08e01e08b279c0e6c512895b4bc9b\nSHA256: d1861f4b83c978fb55582d95dc76d56b2cee052297676003cb3ddb579982bd0a"
+}

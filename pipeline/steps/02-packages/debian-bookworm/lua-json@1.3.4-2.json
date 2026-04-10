@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-json@1.3.4-2",
+  "homepage": "http://www.eharning.us/wiki/luajson/",
+  "maintainer": "Bernd Zeimetz <bzed@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8189a99f6d27eceb602bc53fbbd770676b0682cbfd9e4a7bfb9cfbed279b7663",
+  "raw_entry": "Package: lua-json\nVersion: 1.3.4-2\nInstalled-Size: 157\nMaintainer: Bernd Zeimetz <bzed@debian.org>\nArchitecture: all\nReplaces: liblua5.1-json (<< 1.2.2-2~)\nProvides: liblua5.1-json, lua5.1-json, lua5.2-json, lua5.3-json\nDepends: lua-lpeg\nBreaks: liblua5.1-json (<< 1.2.2-2~)\nDescription: JSON decoder/encoder for Lua\nHomepage: http://www.eharning.us/wiki/luajson/\nDescription-md5: 162241f968ff409b5d7d3a97a0b55ed2\nLua-Versions: 5.1 5.2 5.3\nSection: interpreters\nPriority: optional\nFilename: pool/main/l/lua-json/lua-json_1.3.4-2_all.deb\nSize: 29356\nMD5sum: bb4d33b1a68e4d61f3687d60d9c55cd6\nSHA256: 8189a99f6d27eceb602bc53fbbd770676b0682cbfd9e4a7bfb9cfbed279b7663"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "ncurses-base@6.3-2",
+  "homepage": "https://invisible-island.net/ncurses/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Craig Small <csmall@debian.org>",
+  "sha256": "206bf4cc0728c6b944b03c14b483de3dd986aea574dd83161aa0669d028f19f0",
+  "raw_entry": "Package: ncurses-base\nArchitecture: all\nVersion: 6.3-2\nMulti-Arch: foreign\nPriority: required\nEssential: yes\nSection: utils\nSource: ncurses\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Craig Small <csmall@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 393\nProvides: ncurses-runtime\nBreaks: bash-static (<< 4.4.18-1.1), libmono-corlib4.5-cil (<< 4.6.2.7+dfsg-2), libslang2 (<< 2.3.1a-3), libtinfo5 (<< 6.1), libunibilium0 (<< 2), libunibilium4 (<< 2.0.0-3), neovim (<< 0.6.0), zsh-static (<< 5.4.2-4)\nFilename: pool/main/n/ncurses/ncurses-base_6.3-2_all.deb\nSize: 20080\nMD5sum: b01bb88df8a98b4ac450066bf053755e\nSHA1: 8097bda6b4e89c9f048bfaa000aff3c0e90f70c7\nSHA256: 206bf4cc0728c6b944b03c14b483de3dd986aea574dd83161aa0669d028f19f0\nSHA512: ff241e7a492bf5e524151ab3666c6a8dfb63653dc2c0c6a1106cedf37bfbc1cb1c6ce0b65a3eeb365abd1f66d67f8a22d47db4f71b8bfb3ae33ef9bd9c9ac5d5\nHomepage: https://invisible-island.net/ncurses/\nDescription: basic terminal type definitions\nTask: minimal\nDescription-md5: 2cbef17322c0de7f007682de54ca0d4a"
+}

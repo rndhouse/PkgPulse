@@ -1,0 +1,8 @@
+{
+  "package_id": "lldb-14@1:14.0.6-12",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7a7e45b9b998ea03a13f337589a8e9d7b1fe2db05de9abc26f21608505f319dc",
+  "raw_entry": "Package: lldb-14\nSource: llvm-toolchain-14\nVersion: 1:14.0.6-12\nInstalled-Size: 3716\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libclang-cpp14 (>= 1:14.0.6), libedit2 (>= 3.1-20140620-0), libgcc-s1 (>= 3.0), liblldb-14, libllvm14 (= 1:14.0.6-12), libncurses6 (>= 6), libstdc++6 (>= 12), libtinfo6 (>= 6), libxml2 (>= 2.6.27), zlib1g (>= 1:1.1.4), llvm-14-dev, python3-lldb-14\nDescription: Next generation, high-performance debugger\nHomepage: https://www.llvm.org/\nDescription-md5: 45d52d0209cd7953d2f2bc4d1a99170f\nTag: uitoolkit::ncurses\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-14/lldb-14_14.0.6-12_amd64.deb\nSize: 1091752\nMD5sum: 940759bfeec2c2f9e577bcac41a46b84\nSHA256: 7a7e45b9b998ea03a13f337589a8e9d7b1fe2db05de9abc26f21608505f319dc"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "flatpak-builder-tests@1.2.3-1",
+  "homepage": "https://flatpak.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1ac3282bbeda10b78b43e3ea85ae8adb356a00b7470b1cc1414991350a7d35c7",
+  "raw_entry": "Package: flatpak-builder-tests\nSource: flatpak-builder\nVersion: 1.2.3-1\nInstalled-Size: 131\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: flatpak-tests (<< 0.9.12)\nDepends: attr, ca-certificates, desktop-file-utils, flatpak-builder (= 1.2.3-1), hicolor-icon-theme, git, gtk-update-icon-cache, make, ostree (>= 2017.14), shared-mime-info\nSuggests: python2\nBreaks: flatpak-tests (<< 0.9.12)\nDescription: Application deployment framework for desktop apps (tests)\nHomepage: https://flatpak.org/\nDescription-md5: 8c55ee927d2b9992e22292e7b2c097aa\nSection: misc\nPriority: optional\nFilename: pool/main/f/flatpak-builder/flatpak-builder-tests_1.2.3-1_amd64.deb\nSize: 44292\nMD5sum: aaf3649cc0f739b23d5c464ac3096d20\nSHA256: 1ac3282bbeda10b78b43e3ea85ae8adb356a00b7470b1cc1414991350a7d35c7"
+}

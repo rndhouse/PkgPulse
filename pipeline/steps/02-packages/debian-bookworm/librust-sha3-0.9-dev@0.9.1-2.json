@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-sha3-0.9-dev@0.9.1-2",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "344d1ff443ed343bab02434ceab15f8cfa44533a7a3d9e5e6fa546e95d6bf010",
+  "raw_entry": "Package: librust-sha3-0.9-dev\nSource: rust-sha3-0.9\nVersion: 0.9.1-2\nInstalled-Size: 567\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: librust-sha3-dev (<< 0.9.2)\nProvides: librust-sha3-0-dev (= 0.9.1-2), librust-sha3-0.9.1-dev (= 0.9.1-2), librust-sha3-dev (= 0.9.1-2)\nDepends: librust-block-buffer-0.9+block-padding-dev, librust-block-buffer-0.9+default-dev, librust-digest-0.9+default-dev, librust-keccak-0.1+default-dev, librust-opaque-debug-0.3+default-dev\nRecommends: librust-sha3-0.9+std-dev (= 0.9.1-2)\nBreaks: librust-sha3-dev (<< 0.9.2)\nDescription: SHA-3 (Keccak) hash function - Rust source code\nMulti-Arch: same\nDescription-md5: ca9b0aca27a9a4937cce7e079b6ff6fb\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-sha3-0.9/librust-sha3-0.9-dev_0.9.1-2_amd64.deb\nSize: 367120\nMD5sum: 94319f40288c37f738e4af7f98f0fc46\nSHA256: 344d1ff443ed343bab02434ceab15f8cfa44533a7a3d9e5e6fa546e95d6bf010"
+}

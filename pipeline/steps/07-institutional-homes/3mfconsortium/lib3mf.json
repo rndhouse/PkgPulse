@@ -1,0 +1,38 @@
+{
+  "requested_repo_slug": "3mfconsortium/lib3mf",
+  "requested_repo_url": "https://github.com/3mfconsortium/lib3mf",
+  "resolved_repo_slug": "3MFConsortium/lib3mf",
+  "resolved_repo_url": "https://github.com/3MFConsortium/lib3mf",
+  "maintenance_status": "active",
+  "package_count": 3,
+  "package_refs": [
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "lib3mf-dev@1.8.1+ds-4"
+    },
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "lib3mf-doc@1.8.1+ds-4"
+    },
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "lib3mf1@1.8.1+ds-4"
+    }
+  ],
+  "institution_inference": {
+    "institution_slug": "3mfconsortium",
+    "owner_source": "resolved_repo_owner",
+    "requested_owner": "3mfconsortium",
+    "resolved_owner": "3mfconsortium",
+    "owner_redirected": false,
+    "owner_aliases": [],
+    "homepage_domains": [
+      "3mf.io"
+    ],
+    "security_contact_domains": [],
+    "evidence_sources": [
+      "resolved_repo_owner",
+      "homepage_domain"
+    ]
+  }
+}

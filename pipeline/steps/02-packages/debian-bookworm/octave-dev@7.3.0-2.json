@@ -1,0 +1,8 @@
+{
+  "package_id": "octave-dev@7.3.0-2",
+  "homepage": "https://www.octave.org/",
+  "maintainer": "Debian Octave Group <team+pkg-octave-team@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0c54034a93ccb7d60ec81cd63c8e7d0b2b1e684d3736eb98c0778adc16986915",
+  "raw_entry": "Package: octave-dev\nSource: octave\nVersion: 7.3.0-2\nInstalled-Size: 5168\nMaintainer: Debian Octave Group <team+pkg-octave-team@tracker.debian.org>\nArchitecture: amd64\nReplaces: liboctave-dev (<< 6.3.0-1)\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2), octave (= 7.3.0-2), libreadline-dev | libreadline-gplv2-dev, libncurses5-dev, libhdf5-dev | libhdf5-openmpi-dev | libhdf5-mpich-dev, libgl1-mesa-dev | libgl-dev, libblas-dev | libblas.so, liblapack-dev | liblapack.so, libfftw3-dev, gfortran, gcc, g++\nEnhances: octave\nBreaks: liboctave-dev (<< 6.3.0-1)\nDescription: development files for the GNU Octave language\nHomepage: https://www.octave.org/\nDescription-md5: 043714be64f3fab45c4f444484bf7bb1\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/o/octave/octave-dev_7.3.0-2_amd64.deb\nSize: 894912\nMD5sum: 8c83ef021cae798a6cc226956fc5a4f5\nSHA256: 0c54034a93ccb7d60ec81cd63c8e7d0b2b1e684d3736eb98c0778adc16986915"
+}

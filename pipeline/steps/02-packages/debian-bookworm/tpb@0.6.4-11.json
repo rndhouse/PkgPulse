@@ -1,0 +1,8 @@
+{
+  "package_id": "tpb@0.6.4-11",
+  "homepage": "http://savannah.nongnu.org/projects/tpb/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f69395fd10921cc49f379f7c47aab01cdced763be768e83935b2960dee2909c1",
+  "raw_entry": "Package: tpb\nVersion: 0.6.4-11\nInstalled-Size: 178\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: adduser, libc6 (>= 2.14), libice6 (>= 1:1.0.0), libsm6, libx11-6, libxext6, libxinerama1, libxosd2 (>= 2.2.14), debconf (>= 0.5) | debconf-2.0\nPre-Depends: debconf | debconf-2.0\nSuggests: xfonts-base-transcoded\nDescription: program to use the IBM ThinkPad(tm) special keys\nHomepage: http://savannah.nongnu.org/projects/tpb/\nDescription-md5: 389545ab073d88ef16d465fc418565e5\nTag: admin::configuring, hardware::input, hardware::laptop,\n implemented-in::c, interface::graphical, interface::x11, role::program,\n scope::utility, uitoolkit::xlib, use::configuring, x11::application\nSection: utils\nPriority: optional\nFilename: pool/main/t/tpb/tpb_0.6.4-11_amd64.deb\nSize: 53642\nMD5sum: f0141004aae505155345e98027e1c698\nSHA256: f69395fd10921cc49f379f7c47aab01cdced763be768e83935b2960dee2909c1"
+}

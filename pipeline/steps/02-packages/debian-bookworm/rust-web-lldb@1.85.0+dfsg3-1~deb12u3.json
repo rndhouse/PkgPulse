@@ -1,0 +1,8 @@
+{
+  "package_id": "rust-web-lldb@1.85.0+dfsg3-1~deb12u3",
+  "homepage": "http://www.rust-lang.org/",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "63774b00716aeb8127fe5c8c77c121539b9f879610d14ab91223c364b2b1bb62",
+  "raw_entry": "Package: rust-web-lldb\nSource: rustc-web\nVersion: 1.85.0+dfsg3-1~deb12u3\nInstalled-Size: 405\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: all\nReplaces: rust-mozilla-lldb, rustc (<< 1.1.0+dfsg1-1)\nDepends: lldb-19, python3-lldb-19\nConflicts: rust-lldb, rust-mozilla-lldb\nDescription: Rust debugger (lldb)\nHomepage: http://www.rust-lang.org/\nDescription-md5: 4da7dd4330a7b317624f536076fd1b69\nSection: devel\nPriority: optional\nFilename: pool/main/r/rustc-web/rust-web-lldb_1.85.0+dfsg3-1~deb12u3_all.deb\nSize: 251304\nMD5sum: 710dd7ea5961de3894a1908e34c3a539\nSHA256: 63774b00716aeb8127fe5c8c77c121539b9f879610d14ab91223c364b2b1bb62"
+}

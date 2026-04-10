@@ -1,0 +1,8 @@
+{
+  "package_id": "libllvmspirvlib-14-dev@14.0.0-5",
+  "homepage": "https://github.com/KhronosGroup/SPIRV-LLVM-Translator",
+  "maintainer": "Debian OpenCL team <pkg-opencl-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "99d86139d971d4edd8f48a2eeb83212722f967614bd93f49d55a3bc3dd06f61c",
+  "raw_entry": "Package: libllvmspirvlib-14-dev\nSource: spirv-llvm-translator-14\nVersion: 14.0.0-5\nInstalled-Size: 39\nMaintainer: Debian OpenCL team <pkg-opencl-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libllvmspirvlib-dev (<< 13.0.0-3~), libllvmspirvlib-x.y-dev\nProvides: libllvmspirvlib-x.y-dev\nDepends: libllvmspirvlib14 (= 14.0.0-5)\nConflicts: libllvmspirvlib-x.y-dev\nBreaks: libllvmspirvlib-dev (<< 13.0.0-3~)\nDescription: bi-directional translator for LLVM/SPIRV -- development files\nMulti-Arch: same\nHomepage: https://github.com/KhronosGroup/SPIRV-LLVM-Translator\nDescription-md5: fcddd340f01c10dfca707c1e80606070\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/spirv-llvm-translator-14/libllvmspirvlib-14-dev_14.0.0-5_amd64.deb\nSize: 8976\nMD5sum: ffcd858f026f9f70061323825ec02952\nSHA256: 99d86139d971d4edd8f48a2eeb83212722f967614bd93f49d55a3bc3dd06f61c"
+}

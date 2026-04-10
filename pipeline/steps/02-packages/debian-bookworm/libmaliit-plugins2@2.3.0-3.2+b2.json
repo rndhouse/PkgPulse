@@ -1,0 +1,8 @@
+{
+  "package_id": "libmaliit-plugins2@2.3.0-3.2+b2",
+  "homepage": "https://github.com/maliit/framework",
+  "maintainer": "Debian UBports Team <team+ubports@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "07be88e4d34f80f7147d3f9607a87d247a63afe1abb9414ea967549da59052b0",
+  "raw_entry": "Package: libmaliit-plugins2\nSource: maliit-framework (2.3.0-3.2)\nVersion: 2.3.0-3.2+b2\nInstalled-Size: 855\nMaintainer: Debian UBports Team <team+ubports@tracker.debian.org>\nArchitecture: amd64\nReplaces: libmaliit-plugins0, maliit-framework (<< 0.99)\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.2), libqt5gui5 (>= 5.8.0) | libqt5gui5-gles (>= 5.8.0), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.0.2) | libqt5quick5-gles (>= 5.0.2), libstdc++6 (>= 5), libudev1 (>= 183), libwayland-client0 (>= 1.20.0), libxcb-xfixes0, libxcb1\nBreaks: libmaliit-plugins0, maliit-framework (<< 0.99)\nDescription: Maliit Input Method Framework - Plugin Library\nHomepage: https://github.com/maliit/framework\nDescription-md5: 6015689873c0b378f8f1fe760b565141\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/maliit-framework/libmaliit-plugins2_2.3.0-3.2+b2_amd64.deb\nSize: 212200\nMD5sum: 7a4cc47decd3214502417369468194d5\nSHA256: 07be88e4d34f80f7147d3f9607a87d247a63afe1abb9414ea967549da59052b0"
+}

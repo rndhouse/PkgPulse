@@ -1,0 +1,8 @@
+{
+  "package_id": "libinput-bin@1.22.1-1",
+  "homepage": "https://www.freedesktop.org/wiki/Software/libinput/",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bf41f2d10f852c0b2046213aa47b95c487d72d3adaf691bf421cffe8b051b275",
+  "raw_entry": "Package: libinput-bin\nSource: libinput\nVersion: 1.22.1-1\nInstalled-Size: 140\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libevdev2 (>= 1.10.0), libudev1 (>= 183), libwacom9 (>= 2.0.0)\nDescription: input device management and event handling library - udev quirks\nMulti-Arch: foreign\nHomepage: https://www.freedesktop.org/wiki/Software/libinput/\nDescription-md5: 73c43f4be44104c1d21c610329934c9d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libi/libinput/libinput-bin_1.22.1-1_amd64.deb\nSize: 23184\nMD5sum: c0cfba9fd961e64acd1bd4fe9b7a97a0\nSHA256: bf41f2d10f852c0b2046213aa47b95c487d72d3adaf691bf421cffe8b051b275"
+}

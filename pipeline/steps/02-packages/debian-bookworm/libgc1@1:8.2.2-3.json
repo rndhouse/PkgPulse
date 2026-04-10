@@ -1,0 +1,8 @@
+{
+  "package_id": "libgc1@1:8.2.2-3",
+  "homepage": "https://www.hboehm.info/gc/",
+  "maintainer": "Christoph Egger <christoph@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c7fecfc533d31980e93faeb9bc529dc2d393fc066100550c0e28a760a2eab72e",
+  "raw_entry": "Package: libgc1\nSource: libgc\nVersion: 1:8.2.2-3\nInstalled-Size: 400\nMaintainer: Christoph Egger <christoph@debian.org>\nArchitecture: amd64\nReplaces: libgc1c2\nDepends: libc6 (>= 2.34), libstdc++6 (>= 4.1.1)\nConflicts: libgc1c2\nDescription: conservative garbage collector for C and C++\nMulti-Arch: same\nHomepage: https://www.hboehm.info/gc/\nDescription-md5: fb0bc4e8a25a8d1d4508437085e3f5c8\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libg/libgc/libgc1_8.2.2-3_amd64.deb\nSize: 245116\nMD5sum: 2e265730e4d3f45cd0bdf7355cfda729\nSHA256: c7fecfc533d31980e93faeb9bc529dc2d393fc066100550c0e28a760a2eab72e"
+}

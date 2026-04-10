@@ -1,0 +1,8 @@
+{
+  "package_id": "libpmix-dev@4.2.2-1+deb12u1",
+  "homepage": "https://github.com/pmix/pmix",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "82b6b320cc8ae242e62bafb53aedb0de91db9ae37818b791003186b59dc1c9a1",
+  "raw_entry": "Package: libpmix-dev\nSource: pmix\nVersion: 4.2.2-1+deb12u1\nInstalled-Size: 5607\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nReplaces: libpmix2 (<< 4.1.0~rc1-1)\nDepends: libpmix2 (= 4.2.2-1+deb12u1), libevent-dev, libhwloc-dev, zlib1g-dev\nBreaks: libpmix2 (<< 4.1.0~rc1-1)\nDescription: Development files for the PMI Exascale library\nMulti-Arch: same\nHomepage: https://github.com/pmix/pmix\nDescription-md5: 40649f4e98770885669b0326273d7233\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/pmix/libpmix-dev_4.2.2-1+deb12u1_amd64.deb\nSize: 901632\nMD5sum: ddb3710d18c21c7afaaa12bc46f458fb\nSHA256: 82b6b320cc8ae242e62bafb53aedb0de91db9ae37818b791003186b59dc1c9a1"
+}

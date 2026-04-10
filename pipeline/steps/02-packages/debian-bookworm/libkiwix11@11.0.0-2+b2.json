@@ -1,0 +1,8 @@
+{
+  "package_id": "libkiwix11@11.0.0-2+b2",
+  "homepage": "https://github.com/kiwix/libkiwix",
+  "maintainer": "Kunal Mehta <legoktm@debian.org>",
+  "original_maintainer": null,
+  "sha256": "6787a65d219a4c934f914d10669bb394bb02457534aea435393f03a72bd82e56",
+  "raw_entry": "Package: libkiwix11\nSource: libkiwix (11.0.0-2)\nVersion: 11.0.0-2+b2\nInstalled-Size: 2098\nMaintainer: Kunal Mehta <legoktm@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcurl4 (>= 7.16.2), libgcc-s1 (>= 3.0), libicu72 (>= 72.1~rc-1~), libmicrohttpd12 (>= 0.9.50), libpugixml1v5 (>= 1.6), libstdc++6 (>= 12.2.0-9), libxapian30 (>= 1.4.19~), libzim8 (>= 8.0.0), zlib1g (>= 1:1.1.4), aria2\nConflicts: libkiwix0, libkiwix10, libkiwix3, libkiwix9\nDescription: library of common code for Kiwix\nMulti-Arch: same\nHomepage: https://github.com/kiwix/libkiwix\nDescription-md5: 7319cebf5cddfbdd7ae7c2c4e5180e1c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libk/libkiwix/libkiwix11_11.0.0-2+b2_amd64.deb\nSize: 653140\nMD5sum: 66676cb821339ac3f91cd89dd3f49f59\nSHA256: 6787a65d219a4c934f914d10669bb394bb02457534aea435393f03a72bd82e56"
+}

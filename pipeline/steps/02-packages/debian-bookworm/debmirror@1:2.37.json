@@ -1,0 +1,8 @@
+{
+  "package_id": "debmirror@1:2.37",
+  "homepage": null,
+  "maintainer": "Colin Watson <cjwatson@debian.org>",
+  "original_maintainer": null,
+  "sha256": "eb3b5af232dd4f2d45134bf2d3aaddc638e2a74b4083992ca98786bbd359452d",
+  "raw_entry": "Package: debmirror\nVersion: 1:2.37\nInstalled-Size: 152\nMaintainer: Colin Watson <cjwatson@debian.org>\nArchitecture: all\nDepends: bzip2, libdigest-md5-perl, libdigest-sha-perl, liblockfile-simple-perl, libnet-perl, libwww-perl, perl, rsync, xz-utils\nRecommends: ed, gpgv, patch\nSuggests: gnupg\nDescription: Debian partial mirror script, with ftp and package pool support\nDescription-md5: 2b7436d4f5fcda5c9ebcf3fc42599f49\nTag: admin::file-distribution, implemented-in::perl, interface::commandline,\n protocol::TODO, protocol::ftp, protocol::http, role::program,\n scope::utility, suite::debian, use::downloading, use::synchronizing,\n works-with::software:package\nSection: net\nPriority: optional\nFilename: pool/main/d/debmirror/debmirror_2.37_all.deb\nSize: 56008\nMD5sum: 0f28e0d093a46a3e1027268be9b757b0\nSHA256: eb3b5af232dd4f2d45134bf2d3aaddc638e2a74b4083992ca98786bbd359452d"
+}

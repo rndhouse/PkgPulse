@@ -1,0 +1,8 @@
+{
+  "package_id": "rsnapshot@1.4.5-1",
+  "homepage": "https://www.rsnapshot.org/",
+  "maintainer": "Mark Hindley <leepen@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2913d1b96ce474abc512dd3792a73405a65d0389d23b5d80208fb0a420e38394",
+  "raw_entry": "Package: rsnapshot\nVersion: 1.4.5-1\nInstalled-Size: 461\nMaintainer: Mark Hindley <leepen@debian.org>\nArchitecture: all\nDepends: liblchown-perl, rsync, perl:any\nRecommends: cron-daemon | anacron, logrotate, openssh-client | ssh-client\nDescription: local and remote filesystem snapshot utility\nHomepage: https://www.rsnapshot.org/\nDescription-md5: 2b1db969c25bf5671e00e441a3e6a388\nTag: admin::backup, implemented-in::perl, implemented-in::shell,\n role::program, use::storing, works-with::file\nSection: utils\nPriority: optional\nFilename: pool/main/r/rsnapshot/rsnapshot_1.4.5-1_all.deb\nSize: 124132\nMD5sum: ba7a3727625284815c5b0298ee2d1d52\nSHA256: 2913d1b96ce474abc512dd3792a73405a65d0389d23b5d80208fb0a420e38394"
+}

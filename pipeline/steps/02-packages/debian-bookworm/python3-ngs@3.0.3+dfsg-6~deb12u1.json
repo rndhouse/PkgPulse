@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-ngs@3.0.3+dfsg-6~deb12u1",
+  "homepage": "https://github.com/ncbi/sra-tools/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a84b1058413c9818f15202ee283f06831af4b91caf9d457edff025828ec66247",
+  "raw_entry": "Package: python3-ngs\nSource: sra-sdk\nVersion: 3.0.3+dfsg-6~deb12u1\nInstalled-Size: 209\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nDepends: python3:any, libncbi-ngs3 (>= 3.0.3+dfsg-6~deb12u1), libncbi-ngs3 (<< 3.0.3+dfsg-6~deb12u1.1~)\nDescription: Next Generation Sequencing language Bindings (Python3 bindings)\nHomepage: https://github.com/ncbi/sra-tools/\nDescription-md5: 339536e9adbe8549aa1efd268c2ee905\nSection: python\nPriority: optional\nFilename: pool/main/s/sra-sdk/python3-ngs_3.0.3+dfsg-6~deb12u1_all.deb\nSize: 42276\nMD5sum: ef2a201c1036a9f0cfde6289b1feebde\nSHA256: a84b1058413c9818f15202ee283f06831af4b91caf9d457edff025828ec66247"
+}

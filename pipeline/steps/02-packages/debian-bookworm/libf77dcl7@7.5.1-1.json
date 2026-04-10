@@ -1,0 +1,8 @@
+{
+  "package_id": "libf77dcl7@7.5.1-1",
+  "homepage": "https://www.gfd-dennou.org/arch/dcl/",
+  "maintainer": "Youhei SASAKI <uwabami@gfd-dennou.org>",
+  "original_maintainer": null,
+  "sha256": "ecf6474be9c8fd2424525b61df8f9f3be301cc0a49572e122d8f72526da43521",
+  "raw_entry": "Package: libf77dcl7\nSource: dcl\nVersion: 7.5.1-1\nInstalled-Size: 2513\nMaintainer: Youhei SASAKI <uwabami@gfd-dennou.org>\nArchitecture: amd64\nReplaces: libf77dcl5 (<< 7), libf77dcl6 (<< 7)\nDepends: libc6 (>= 2.27), libcairo2 (>= 1.6.0), libgcc-s1 (>= 4.0), libgfortran5 (>= 10), libglib2.0-0 (>= 2.12.0), libgtk-3-0 (>= 3.2.1), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0)\nBreaks: libf77dcl5 (<< 7), libf77dcl6 (<< 7)\nDescription: GFD-DENNOU Club Library (DCL) - shared library\nHomepage: https://www.gfd-dennou.org/arch/dcl/\nDescription-md5: ee2c7761ef80d7d438389536da8877e5\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dcl/libf77dcl7_7.5.1-1_amd64.deb\nSize: 685200\nMD5sum: 9b632dfcaca4ee311db753335f6835a8\nSHA256: ecf6474be9c8fd2424525b61df8f9f3be301cc0a49572e122d8f72526da43521"
+}

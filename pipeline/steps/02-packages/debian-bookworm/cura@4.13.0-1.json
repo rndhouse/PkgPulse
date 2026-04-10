@@ -1,0 +1,8 @@
+{
+  "package_id": "cura@4.13.0-1",
+  "homepage": "https://github.com/Ultimaker/Cura",
+  "maintainer": "Debian 3-D Printing Packages <3dprinter-general@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c6e638533a9f86d0781a82a1eeff14f6bddcca2e2bd25922b2be6da2199fb102",
+  "raw_entry": "Package: cura\nVersion: 4.13.0-1\nInstalled-Size: 88215\nMaintainer: Debian 3-D Printing Packages <3dprinter-general@lists.alioth.debian.org>\nArchitecture: all\nDepends: cura-engine (>= 1:4.13), cura-engine (<< 1:4.14), fonts-open-sans, python3-certifi, python3-charon, python3-cryptography, python3-keyring, python3-pyqt5 (>= 5.10), python3-pyqt5.qtopengl (>= 5.10), python3-requests, python3-savitar (>= 4.8), python3-sentry-sdk, python3-serial, python3-shapely, python3-pynest2d (>= 4.13~), python3-uranium (>= 4.8), qml-module-qt-labs-folderlistmodel, qml-module-qt-labs-settings, qml-module-qtqml-models2, qml-module-qtquick-controls, qml-module-qtquick-controls2, qml-module-qtquick-dialogs, uranium-plugins (>= 4.8), fdm-materials, python3:any\nRecommends: python3-zeroconf (>= 0.28)\nDescription: GUI G-code generator for 3D printers\nHomepage: https://github.com/Ultimaker/Cura\nDescription-md5: 4a708042456c5606cfa99f849175f58b\nTag: field::arts, implemented-in::python, interface::3d,\n interface::graphical, interface::x11, role::program,\n science::modelling, science::visualisation, use::converting,\n use::learning, use::viewing, works-with-format::TODO,\n works-with::3dmodel, x11::application\nSection: misc\nPriority: optional\nFilename: pool/main/c/cura/cura_4.13.0-1_all.deb\nSize: 25501724\nMD5sum: 0d55385402e05795d7d681533440a545\nSHA256: c6e638533a9f86d0781a82a1eeff14f6bddcca2e2bd25922b2be6da2199fb102"
+}

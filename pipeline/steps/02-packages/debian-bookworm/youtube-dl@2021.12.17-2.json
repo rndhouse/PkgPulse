@@ -1,0 +1,8 @@
+{
+  "package_id": "youtube-dl@2021.12.17-2",
+  "homepage": "https://ytdl-org.github.io/youtube-dl/",
+  "maintainer": "Andreas Tille <tille@debian.org>",
+  "original_maintainer": null,
+  "sha256": "028d5b94b18451d2e2fe8934f7b8899002f8775883e136532de8cf6d49483866",
+  "raw_entry": "Package: youtube-dl\nVersion: 2021.12.17-2\nInstalled-Size: 76\nMaintainer: Andreas Tille <tille@debian.org>\nArchitecture: all\nDepends: yt-dlp\nRecommends: aria2 | wget | curl, ca-certificates, ffmpeg, mpv | mplayer, python3-pyxattr, rtmpdump, python3-pycryptodome\nSuggests: libfribidi-bin | bidiv, phantomjs\nDescription: download videos from YouTube and other sites (transitional package)\nHomepage: https://ytdl-org.github.io/youtube-dl/\nDescription-md5: 305415b7c8c12af3ab2e5afe809c0645\nTag: implemented-in::python, interface::commandline, network::client,\n role::program, use::downloading, works-with::video\nSection: web\nPriority: optional\nFilename: pool/main/y/youtube-dl/youtube-dl_2021.12.17-2_all.deb\nSize: 77008\nMD5sum: cce8cb5fd9508f18be7fe0f6218a5549\nSHA256: 028d5b94b18451d2e2fe8934f7b8899002f8775883e136532de8cf6d49483866"
+}

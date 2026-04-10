@@ -1,0 +1,8 @@
+{
+  "package_id": "libchipcard-tools@5.1.6-1+b1",
+  "homepage": "https://www.aquamaniac.de/rdm/projects/libchipcard",
+  "maintainer": "Micha Lenk <micha@debian.org>",
+  "original_maintainer": null,
+  "sha256": "50c3531c3e8509e8f6d5812c5e3fc68ddcb720af31abddc598d99ab36d6a79e3",
+  "raw_entry": "Package: libchipcard-tools\nSource: libchipcard (5.1.6-1)\nVersion: 5.1.6-1+b1\nInstalled-Size: 204\nMaintainer: Micha Lenk <micha@debian.org>\nArchitecture: amd64\nReplaces: libchipcardd0 (<< 4.2.7)\nDepends: libc6 (>= 2.34), libchipcard6 (>= 5.0.3beta), libgcc-s1 (>= 3.0), libgwenhywfar79 (>= 5.0.0.1), libstdc++6 (>= 5.2), libchipcard-data (>= 5.1.6-1)\nBreaks: libchipcardd0 (<< 4.2.7)\nDescription: tools for accessing chipcards\nHomepage: https://www.aquamaniac.de/rdm/projects/libchipcard\nDescription-md5: 379ae3869f80ed055356d6e6fc390d6a\nTag: admin::hardware, implemented-in::c, interface::commandline,\n role::program\nSection: misc\nPriority: optional\nFilename: pool/main/libc/libchipcard/libchipcard-tools_5.1.6-1+b1_amd64.deb\nSize: 53764\nMD5sum: 321c1e490d5e64ae3a97c261f0f96f6d\nSHA256: 50c3531c3e8509e8f6d5812c5e3fc68ddcb720af31abddc598d99ab36d6a79e3"
+}

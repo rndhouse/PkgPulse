@@ -1,0 +1,8 @@
+{
+  "package_id": "libtss2-tcti-swtpm0@3.2.1-3",
+  "homepage": "https://github.com/tpm2-software/tpm2-tss",
+  "maintainer": "Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "8a4ccaa51b472ecc0723d1f6c702cc7db3deff8b70d272d554a20f60418b087b",
+  "raw_entry": "Package: libtss2-tcti-swtpm0\nSource: tpm2-tss\nVersion: 3.2.1-3\nInstalled-Size: 68\nMaintainer: Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>\nArchitecture: amd64\nReplaces: libtss2-esys0 (<< 3.0.1-2)\nDepends: tpm-udev, libc6 (>= 2.14), libtss2-mu0 (>= 3.0.1)\nBreaks: libtss2-esys0 (<< 3.0.1-2)\nDescription: TPM2 Software stack library - TSS and TCTI libraries\nMulti-Arch: same\nHomepage: https://github.com/tpm2-software/tpm2-tss\nDescription-md5: 6a40b288a9f2a2b0500d668917ae78a5\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/t/tpm2-tss/libtss2-tcti-swtpm0_3.2.1-3_amd64.deb\nSize: 34020\nMD5sum: 3204f1d31b3817756d1d3b7d28077ab0\nSHA256: 8a4ccaa51b472ecc0723d1f6c702cc7db3deff8b70d272d554a20f60418b087b"
+}

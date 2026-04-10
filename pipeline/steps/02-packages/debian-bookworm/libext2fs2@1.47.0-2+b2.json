@@ -1,0 +1,8 @@
+{
+  "package_id": "libext2fs2@1.47.0-2+b2",
+  "homepage": "http://e2fsprogs.sourceforge.net",
+  "maintainer": "Theodore Y. Ts'o <tytso@mit.edu>",
+  "original_maintainer": null,
+  "sha256": "dff731f2318df99da4b8bf5f330f415f95b94c609bac29e7b2edba0a38f22a98",
+  "raw_entry": "Package: libext2fs2\nSource: e2fsprogs (1.47.0-2)\nVersion: 1.47.0-2+b2\nInstalled-Size: 535\nMaintainer: Theodore Y. Ts'o <tytso@mit.edu>\nArchitecture: amd64\nReplaces: e2fslibs (<< 1.43.9-1~)\nProvides: e2fslibs (= 1.47.0-2+b2)\nDepends: libc6 (>= 2.34)\nBreaks: e2fslibs (<< 1.43.9-1~)\nDescription: ext2/ext3/ext4 file system libraries\nMulti-Arch: same\nHomepage: http://e2fsprogs.sourceforge.net\nDescription-md5: ba4f61a3e0b238831f03143cbdce696e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/e2fsprogs/libext2fs2_1.47.0-2+b2_amd64.deb\nSize: 204900\nMD5sum: 82cdce663ce45b55b6c57fe59ccc4024\nSHA256: dff731f2318df99da4b8bf5f330f415f95b94c609bac29e7b2edba0a38f22a98"
+}

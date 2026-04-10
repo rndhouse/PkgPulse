@@ -1,0 +1,8 @@
+{
+  "package_id": "libclc-16-dev@1:16.0.6-15~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "77fca6cb86e8ce6a6d14848b5624fd4a298613baccee8435466853492c63da3b",
+  "raw_entry": "Package: libclc-16-dev\nSource: llvm-toolchain-16\nVersion: 1:16.0.6-15~deb12u1\nInstalled-Size: 442\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libclc-dev, libclc-x.y-dev\nProvides: libclc-x.y-dev\nConflicts: libclc-x.y-dev\nBreaks: libclc-dev\nDescription: OpenCL C language implementation - development files\nMulti-Arch: foreign\nHomepage: https://www.llvm.org/\nDescription-md5: af42cc63b204a8c47b782398389a6170\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-16/libclc-16-dev_16.0.6-15~deb12u1_all.deb\nSize: 57728\nMD5sum: 5605135303c77aa571528d4df2f1539a\nSHA256: 77fca6cb86e8ce6a6d14848b5624fd4a298613baccee8435466853492c63da3b"
+}

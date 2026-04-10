@@ -1,0 +1,8 @@
+{
+  "package_id": "clangd-16@1:16.0.6-15~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e1ae5d7494dff11a419eddcd47ec38314bdcf8b395ca9fdd459573474abc849c",
+  "raw_entry": "Package: clangd-16\nSource: llvm-toolchain-16\nVersion: 1:16.0.6-15~deb12u1\nInstalled-Size: 24212\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libabsl20220623 (>= 0~20220623.0-1), libc6 (>= 2.34), libclang-cpp16 (>= 1:16.0.6), libgcc-s1 (>= 3.0), libgrpc++1.51 (>= 1.51.1), libgrpc29 (>= 1.51.1), libllvm16, libprotobuf32 (>= 3.21.12), libstdc++6 (>= 12), libclang-common-16-dev (= 1:16.0.6-15~deb12u1)\nDescription: Language server that provides IDE-like features to editors\nHomepage: https://www.llvm.org/\nDescription-md5: 9ae9ea58c7af3228199dd96c36ecd0bb\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-16/clangd-16_16.0.6-15~deb12u1_amd64.deb\nSize: 4721980\nMD5sum: dd44917f8bec77acfc58c0ee0fbcb101\nSHA256: e1ae5d7494dff11a419eddcd47ec38314bdcf8b395ca9fdd459573474abc849c"
+}

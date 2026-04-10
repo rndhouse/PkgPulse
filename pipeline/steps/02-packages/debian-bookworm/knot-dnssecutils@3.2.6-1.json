@@ -1,0 +1,8 @@
+{
+  "package_id": "knot-dnssecutils@3.2.6-1",
+  "homepage": "https://www.knot-dns.cz/",
+  "maintainer": "knot packagers <knot@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4f11704d724300ec71857d97f05e7d07dea98cf6e75e281e757136a2bfe630b9",
+  "raw_entry": "Package: knot-dnssecutils\nSource: knot\nVersion: 3.2.6-1\nInstalled-Size: 1252\nMaintainer: knot packagers <knot@packages.debian.org>\nArchitecture: amd64\nReplaces: knot (<< 3.2.0-1), knot-dnsutils (<< 3.2.0-1)\nDepends: libdnssec9 (= 3.2.6-1), libknot13 (= 3.2.6-1), libzscanner4 (= 3.2.6-1), libc6 (>= 2.34), liblmdb0 (>= 0.9.7), libsystemd0 (>= 221), liburcu8 (>= 0.13.0)\nBreaks: knot (<< 3.2.0-1), knot-dnsutils (<< 3.2.0-1)\nDescription: DNSSEC tools provided with Knot DNS (kzonecheck, kzonesign, knsec3hash)\nHomepage: https://www.knot-dns.cz/\nDescription-md5: 438b6998f4318263fbd1d4036a45b384\nSection: net\nPriority: optional\nFilename: pool/main/k/knot/knot-dnssecutils_3.2.6-1_amd64.deb\nSize: 318100\nMD5sum: 289b58b303a974e36dc657b00353737e\nSHA256: 4f11704d724300ec71857d97f05e7d07dea98cf6e75e281e757136a2bfe630b9"
+}

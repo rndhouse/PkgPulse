@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-env-logger-0.7-dev@0.7.1-4",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "44909d6071233838d80dc52e414396c2b59ff852fcfecd0677b28f8d5aa8cdba",
+  "raw_entry": "Package: librust-env-logger-0.7-dev\nSource: rust-env-logger-0.7\nVersion: 0.7.1-4\nInstalled-Size: 167\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: librust-env-logger-dev (<< 0.7.2)\nProvides: librust-env-logger-0-dev (= 0.7.1-4), librust-env-logger-0.7.1-dev (= 0.7.1-4), librust-env-logger-dev (= 0.7.1-4)\nDepends: librust-log-0.4+default-dev (>= 0.4.8-~~), librust-log-0.4+std-dev (>= 0.4.8-~~)\nRecommends: librust-env-logger-0.7+default-dev (= 0.7.1-4)\nSuggests: librust-env-logger-0.7+atty-dev (= 0.7.1-4), librust-env-logger-0.7+humantime-dev (= 0.7.1-4), librust-env-logger-0.7+regex-dev (= 0.7.1-4), librust-env-logger-0.7+termcolor-dev (= 0.7.1-4)\nBreaks: librust-env-logger-dev (<< 0.7.2)\nDescription: Logging implementation for `log` which is configured via an environment variable - Rust source code\nMulti-Arch: same\nDescription-md5: fbda97997ef858886ec15e9806138d33\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-env-logger-0.7/librust-env-logger-0.7-dev_0.7.1-4_amd64.deb\nSize: 29936\nMD5sum: 585136fae0ec55d9680d3a7694cd4ebe\nSHA256: 44909d6071233838d80dc52e414396c2b59ff852fcfecd0677b28f8d5aa8cdba"
+}

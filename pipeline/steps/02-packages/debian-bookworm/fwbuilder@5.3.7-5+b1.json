@@ -1,0 +1,8 @@
+{
+  "package_id": "fwbuilder@5.3.7-5+b1",
+  "homepage": "https://github.com/fwbuilder/fwbuilder/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Sylvestre Ledru <sylvestre@debian.org>",
+  "sha256": "c9161e1e4a063a010913529d239eb82147ea5949820ad9a19e7ff6cd0c434520",
+  "raw_entry": "Package: fwbuilder\nSource: fwbuilder (5.3.7-5)\nVersion: 5.3.7-5+b1\nInstalled-Size: 39447\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Sylvestre Ledru <sylvestre@debian.org>\nArchitecture: amd64\nReplaces: fwbuilder-backend, fwbuilder-bsd, fwbuilder-cisco, fwbuilder-linux, libfwbuilder9\nProvides: fwbuilder-frontend\nDepends: libc6 (>= 2.33), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.8.0) | libqt5gui5-gles (>= 5.8.0), libqt5network5 (>= 5.0.2), libqt5printsupport5 (>= 5.0.2), libqt5widgets5 (>= 5.14.1), libsnmp40 (>= 5.9.1+dfsg), libstdc++6 (>= 11), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), zlib1g (>= 1:1.1.4), fwbuilder-common (= 5.3.7-5)\nRecommends: fwbuilder-doc, rcs\nDescription: Firewall administration tool GUI\nHomepage: https://github.com/fwbuilder/fwbuilder/\nDescription-md5: 73dde9e92370efbba3953188b1d6e1e9\nTag: interface::graphical, interface::x11, protocol::ssl, role::program,\n scope::utility, security::firewall, uitoolkit::gtk, uitoolkit::qt,\n use::configuring, x11::application\nSection: net\nPriority: optional\nFilename: pool/main/f/fwbuilder/fwbuilder_5.3.7-5+b1_amd64.deb\nSize: 7782156\nMD5sum: 924a522109eec5fd3aa31521a6716680\nSHA256: c9161e1e4a063a010913529d239eb82147ea5949820ad9a19e7ff6cd0c434520"
+}

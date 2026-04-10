@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-usb1@2.0.1-0.1",
+  "homepage": "https://github.com/vpelletier/python-libusb1",
+  "maintainer": "Arnaud Fontaine <arnau@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c702f69199e632622df879d7f8aae345ae399f72ae71a484c43cabc1afb6a57b",
+  "raw_entry": "Package: python3-usb1\nSource: python-libusb1\nVersion: 2.0.1-0.1\nInstalled-Size: 223\nMaintainer: Arnaud Fontaine <arnau@debian.org>\nArchitecture: all\nReplaces: python3-libusb1 (<< 1.8-1~)\nProvides: python3-libusb1\nDepends: python3:any, libusb-1.0-0\nBreaks: python3-libusb1 (<< 1.8-1~)\nDescription: Python wrapper for libusb1 (Python 3)\nHomepage: https://github.com/vpelletier/python-libusb1\nDescription-md5: e37bd47acb6bb1eee97928d8590b4fff\nSection: python\nPriority: optional\nFilename: pool/main/p/python-libusb1/python3-usb1_2.0.1-0.1_all.deb\nSize: 47344\nMD5sum: 6091f8768b76326540b6fbccd6a14391\nSHA256: c702f69199e632622df879d7f8aae345ae399f72ae71a484c43cabc1afb6a57b"
+}

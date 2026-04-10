@@ -1,0 +1,8 @@
+{
+  "package_id": "qt6-qpa-plugins@6.4.2+dfsg-10",
+  "homepage": "https://www.qt.io/developers/",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "33550a16bb849557225328639a1c4bf8c358cf7af5119f41dae5977c4b0484b7",
+  "raw_entry": "Package: qt6-qpa-plugins\nSource: qt6-base\nVersion: 6.4.2+dfsg-10\nInstalled-Size: 344\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: fontconfig, libc6 (>= 2.14), libqt6core6 (>= 6.4.0), libqt6gui6 (>= 6.3.1), libqt6network6 (>= 6.1.2), libstdc++6 (>= 5), qt6-base-abi (= 6.4.2)\nBreaks: libqt6gui6 (<< 6.3.1+dfsg-6~), libqt6network6 (<< 6.2.4+dfsg-5~), libqt6opengl6 (<< 6.3.1+dfsg-6~)\nDescription: Qt 6 QPA plugins\nMulti-Arch: same\nHomepage: https://www.qt.io/developers/\nDescription-md5: 9fe363e9294190c67fdee748c29adca2\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/q/qt6-base/qt6-qpa-plugins_6.4.2+dfsg-10_amd64.deb\nSize: 88072\nMD5sum: 1051ddc1f8ec0bc2cb5171e7b976c844\nSHA256: 33550a16bb849557225328639a1c4bf8c358cf7af5119f41dae5977c4b0484b7"
+}

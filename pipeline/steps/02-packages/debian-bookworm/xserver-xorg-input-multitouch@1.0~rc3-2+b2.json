@@ -1,0 +1,8 @@
+{
+  "package_id": "xserver-xorg-input-multitouch@1.0~rc3-2+b2",
+  "homepage": "http://bitmath.org/code/multitouch/",
+  "maintainer": "Nobuhiro Iwamatsu <iwamatsu@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3cade0ea996e9a1297fd447e6decb814b19363ae827ee9541b2834e305e0cd52",
+  "raw_entry": "Package: xserver-xorg-input-multitouch\nSource: xf86-input-multitouch (1.0~rc3-2)\nVersion: 1.0~rc3-2+b2\nInstalled-Size: 52\nMaintainer: Nobuhiro Iwamatsu <iwamatsu@debian.org>\nArchitecture: amd64\nProvides: xorg-driver-input\nDepends: libc6 (>= 2.2.5), libmtdev1 (>= 1.0.11), xorg-input-abi-24, xserver-xorg-core (>= 2:21.1.1)\nDescription: Multitouch X input driver\nHomepage: http://bitmath.org/code/multitouch/\nDescription-md5: 9c42ac3715bb2a44514c7c4afd7a2b10\nTag: hardware::input, implemented-in::c, role::shared-lib, use::driver,\n x11::library\nSection: x11\nPriority: optional\nFilename: pool/main/x/xf86-input-multitouch/xserver-xorg-input-multitouch_1.0~rc3-2+b2_amd64.deb\nSize: 13588\nMD5sum: 2db3273180505d82210bd12570aea341\nSHA256: 3cade0ea996e9a1297fd447e6decb814b19363ae827ee9541b2834e305e0cd52"
+}

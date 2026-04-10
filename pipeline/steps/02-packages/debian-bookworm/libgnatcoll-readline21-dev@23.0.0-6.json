@@ -1,0 +1,8 @@
+{
+  "package_id": "libgnatcoll-readline21-dev@23.0.0-6",
+  "homepage": "https://github.com/AdaCore/gnatcoll-bindings",
+  "maintainer": "Nicolas Boulenguez <nicolas@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d924028ac11a76529e3d451db03aed6fd694525872d6cf46b529cd95ad0d24be",
+  "raw_entry": "Package: libgnatcoll-readline21-dev\nSource: libgnatcoll-bindings\nVersion: 23.0.0-6\nInstalled-Size: 58\nMaintainer: Nicolas Boulenguez <nicolas@debian.org>\nArchitecture: amd64\nReplaces: libgnatcoll-readline17-dev, libgnatcoll-readline18-dev, libgnatcoll-readline19-dev, libgnatcoll-readline20-dev\nDepends: gnat (<< 13), gnat (>= 12), libgnatcoll-readline20 (= 23.0.0-6), libgnatcoll21-dev, libgnatprj10-dev, libxmlada-dom12-dev, libxmlada-input12-dev, libxmlada-sax12-dev, libxmlada-schema12-dev, libxmlada-unicode12-dev, libreadline-dev\nBreaks: libgnatcoll-readline17-dev, libgnatcoll-readline18-dev, libgnatcoll-readline19-dev, libgnatcoll-readline20-dev\nDescription: Ada binding for ReadLine input history (development)\nHomepage: https://github.com/AdaCore/gnatcoll-bindings\nDescription-md5: 69b7c2715b9be422d686dd128f7b432b\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libg/libgnatcoll-bindings/libgnatcoll-readline21-dev_23.0.0-6_amd64.deb\nSize: 14892\nMD5sum: 63345b2e203985ed8b2abc85a91527dc\nSHA256: d924028ac11a76529e3d451db03aed6fd694525872d6cf46b529cd95ad0d24be"
+}

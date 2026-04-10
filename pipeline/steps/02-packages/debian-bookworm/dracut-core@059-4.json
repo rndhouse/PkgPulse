@@ -1,0 +1,8 @@
+{
+  "package_id": "dracut-core@059-4",
+  "homepage": "https://github.com/dracutdevs/dracut/wiki/",
+  "maintainer": "Thomas Lange <lange@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d0598a5f7b5dcdd1172303a9da4c156a2b6df75fd85a97bc3d228bfafa5f39f9",
+  "raw_entry": "Package: dracut-core\nSource: dracut\nVersion: 059-4\nInstalled-Size: 1442\nMaintainer: Thomas Lange <lange@debian.org>\nArchitecture: amd64\nReplaces: dracut-live (<< 059-2), dracut-network (<< 057+157-2)\nDepends: cpio, kmod, udev, kpartx, libkmod2 (>= 22~), e2fsprogs, libc6 (>= 2.34)\nRecommends: cryptsetup, dmsetup, dmraid, lvm2, mdadm, console-setup, binutils, systemd, pigz, pkg-config\nBreaks: dracut-live (<< 059-2), dracut-network (<< 057+157-2)\nDescription: dracut is an event driven initramfs infrastructure (core tools)\nMulti-Arch: foreign\nHomepage: https://github.com/dracutdevs/dracut/wiki/\nDescription-md5: 5df7edfd996e6db7e65cd0435ed243c3\nSection: utils\nPriority: optional\nFilename: pool/main/d/dracut/dracut-core_059-4_amd64.deb\nSize: 323184\nMD5sum: 6053c2c23c40b5d59d56d83c78910ac4\nSHA256: d0598a5f7b5dcdd1172303a9da4c156a2b6df75fd85a97bc3d228bfafa5f39f9"
+}

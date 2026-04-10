@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-sha3+std-dev@0.10.2-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "3385311166132f96026ee074deaa44574d31f639964e5ebcd4c6ead1182721ea",
+  "raw_entry": "Package: librust-sha3+std-dev\nSource: rust-sha3\nVersion: 0.10.2-1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-sha3+default-dev (= 0.10.2-1), librust-sha3-0+default-dev (= 0.10.2-1), librust-sha3-0+std-dev (= 0.10.2-1), librust-sha3-0.10+default-dev (= 0.10.2-1), librust-sha3-0.10+std-dev (= 0.10.2-1), librust-sha3-0.10.2+default-dev (= 0.10.2-1), librust-sha3-0.10.2+std-dev (= 0.10.2-1)\nDepends: librust-sha3-dev (= 0.10.2-1), librust-digest-0.10+std-dev (>= 0.10.3-~~)\nDescription: SHA-3 (Keccak) hash function - feature \"std\" and 1 more\nMulti-Arch: same\nDescription-md5: a7f59c8292b7b85f6196b8262b84c933\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-sha3/librust-sha3+std-dev_0.10.2-1_amd64.deb\nSize: 1232\nMD5sum: c438a9b61c14c9a5c83549d2cf042338\nSHA256: 3385311166132f96026ee074deaa44574d31f639964e5ebcd4c6ead1182721ea"
+}

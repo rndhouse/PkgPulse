@@ -1,0 +1,8 @@
+{
+  "package_id": "neurodebian-archive-keyring@0.41.2+nmu1",
+  "homepage": "http://neuro.debian.net",
+  "maintainer": "NeuroDebian Team <team@neuro.debian.net>",
+  "original_maintainer": null,
+  "sha256": "cb4a8f1fe22593a6fb973f6f857ddac848c49bc3d2b17d6f805f068b06389058",
+  "raw_entry": "Package: neurodebian-archive-keyring\nSource: neurodebian\nVersion: 0.41.2+nmu1\nInstalled-Size: 20\nMaintainer: NeuroDebian Team <team@neuro.debian.net>\nArchitecture: all\nReplaces: neurodebian-keyring (<< 0.34~)\nDepends: gnupg2 | gnupg, dirmngr\nBreaks: neurodebian-keyring (<< 0.34~)\nDescription: neuroscience-oriented distribution - GnuPG archive keys\nHomepage: http://neuro.debian.net\nDescription-md5: c62b8682376884ac32d5fee25ed052b6\nSection: science\nPriority: optional\nFilename: pool/main/n/neurodebian/neurodebian-archive-keyring_0.41.2+nmu1_all.deb\nSize: 5964\nMD5sum: 829729c42699e55b7d80a225ea09deaf\nSHA256: cb4a8f1fe22593a6fb973f6f857ddac848c49bc3d2b17d6f805f068b06389058"
+}

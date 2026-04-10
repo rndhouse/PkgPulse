@@ -1,0 +1,8 @@
+{
+  "package_id": "libdbi-dev@0.9.0-6build2",
+  "homepage": "https://libdbi.sourceforge.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "sha256": "b9e40b256fc35fccb26ae5243f23663f65a1fb68e0f02a8a6b465a75cecefa12",
+  "raw_entry": "Package: libdbi-dev\nArchitecture: amd64\nVersion: 0.9.0-6build2\nPriority: optional\nSection: libdevel\nSource: libdbi\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 153\nProvides: libdbi0-dev\nDepends: libdbi1 (= 0.9.0-6build2)\nConflicts: libdbi0-dev\nReplaces: libdbi0, libdbi0-dev, libdbi1 (<< 0.8.4-2)\nFilename: pool/main/libd/libdbi/libdbi-dev_0.9.0-6build2_amd64.deb\nSize: 33750\nMD5sum: 2fb2d603a99d4a126144ec865c3118d4\nSHA1: a7ded38792afcb11486256707261b3ecd9c430b3\nSHA256: b9e40b256fc35fccb26ae5243f23663f65a1fb68e0f02a8a6b465a75cecefa12\nSHA512: 913761c62d48dcf79b3e91ef4520351d4ae1ae7c9adfe867b5c6d550561043d5e7bb8dc5f0c11829b0b41637c27d5ea2dbc6f8881ba8712c4564d5b36a814673\nHomepage: https://libdbi.sourceforge.net/\nDescription: DB Independent Abstraction Layer for C  -- development files\nDescription-md5: 98dc3b749976b17d062eeee349991034"
+}

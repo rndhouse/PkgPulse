@@ -1,0 +1,8 @@
+{
+  "package_id": "roundcube-mysql@1.6.5+dfsg-1+deb12u6",
+  "homepage": "https://www.roundcube.net/",
+  "maintainer": "Debian Roundcube Maintainers <pkg-roundcube-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "41d91b047bb7f266d6a43d584512723f3b4f024e1951d1fe4cca2e4401e4cd30",
+  "raw_entry": "Package: roundcube-mysql\nSource: roundcube\nVersion: 1.6.5+dfsg-1+deb12u6\nInstalled-Size: 124\nMaintainer: Debian Roundcube Maintainers <pkg-roundcube-maintainers@alioth-lists.debian.net>\nArchitecture: all\nDepends: mariadb-client | default-mysql-client | virtual-mysql-client, php-mysql | php-mysqlnd\nSuggests: mariadb-server | default-mysql-server\nDescription: metapackage providing MySQL dependencies for RoundCube\nHomepage: https://www.roundcube.net/\nDescription-md5: e3030807c558599393412b21babfca91\nTag: role::metapackage\nSection: web\nPriority: optional\nFilename: pool/main/r/roundcube/roundcube-mysql_1.6.5+dfsg-1+deb12u6_all.deb\nSize: 95448\nMD5sum: def9818f75bc6862c349a954a3e5522b\nSHA256: 41d91b047bb7f266d6a43d584512723f3b4f024e1951d1fe4cca2e4401e4cd30"
+}

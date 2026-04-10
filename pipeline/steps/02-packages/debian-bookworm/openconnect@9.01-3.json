@@ -1,0 +1,8 @@
+{
+  "package_id": "openconnect@9.01-3",
+  "homepage": "https://www.infradead.org/openconnect/",
+  "maintainer": "Mike Miller <mtmiller@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ba27a1eea0649b3ab394b5cad55a41ba9b60257e0c4f3e30b0b7fdbd5db95371",
+  "raw_entry": "Package: openconnect\nVersion: 9.01-3\nInstalled-Size: 3409\nMaintainer: Mike Miller <mtmiller@debian.org>\nArchitecture: amd64\nDepends: vpnc-scripts, libc6 (>= 2.34), libgnutls30 (>= 3.7.0), libopenconnect5 (>= 9.00), libproxy1v5 (>= 0.4.18), libxml2 (>= 2.7.4)\nRecommends: python3, python3-asn1crypto, python3-mechanize, python3-netifaces\nSuggests: bash-completion, xdg-utils\nDescription: open client for various network vendors SSL VPNs\nHomepage: https://www.infradead.org/openconnect/\nDescription-md5: 562198c516b1de1a9de75dba8b962f53\nTag: implemented-in::c, network::vpn, role::program\nSection: net\nPriority: optional\nFilename: pool/main/o/openconnect/openconnect_9.01-3_amd64.deb\nSize: 629824\nMD5sum: e741cf822dffeaf48269e6879e5379fb\nSHA256: ba27a1eea0649b3ab394b5cad55a41ba9b60257e0c4f3e30b0b7fdbd5db95371"
+}

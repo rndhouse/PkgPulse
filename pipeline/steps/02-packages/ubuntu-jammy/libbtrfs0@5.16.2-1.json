@@ -1,0 +1,8 @@
+{
+  "package_id": "libbtrfs0@5.16.2-1",
+  "homepage": "http://btrfs.wiki.kernel.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Adam Borowski <kilobyte@angband.pl>",
+  "sha256": "78859ba4b4066ba72f8d1b2e96342a7c1c256dc9b1d21d97dd793938cfcef51c",
+  "raw_entry": "Package: libbtrfs0\nArchitecture: amd64\nVersion: 5.16.2-1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: btrfs-progs\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Adam Borowski <kilobyte@angband.pl>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 48\nDepends: libc6 (>= 2.4)\nFilename: pool/main/b/btrfs-progs/libbtrfs0_5.16.2-1_amd64.deb\nSize: 12004\nMD5sum: 6f36922227af3bd8259ad8482a946a01\nSHA1: e8fe01055b5b0263e76eda420a82064cdc9ce33a\nSHA256: 78859ba4b4066ba72f8d1b2e96342a7c1c256dc9b1d21d97dd793938cfcef51c\nSHA512: 09bdb013bee28253835a9147394c62547eacc2cbabbbc2af10fe0c1c5cc80ade25231b21ac910f18de409097433cb11a1e45a2c39fa9f967bab8333e9f036f18\nHomepage: http://btrfs.wiki.kernel.org/\nDescription: Checksumming Copy on Write Filesystem utilities (runtime library)\nDescription-md5: e1a67114fb8d61a749db3f5cbfdaf3eb"
+}

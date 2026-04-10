@@ -1,0 +1,8 @@
+{
+  "package_id": "dconf-service@0.40.0-4",
+  "homepage": "https://wiki.gnome.org/Projects/dconf",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2650490642fb7e66da94943d381cea277cb811e3a4aadb6386fcd402a8390759",
+  "raw_entry": "Package: dconf-service\nSource: dconf\nVersion: 0.40.0-4\nInstalled-Size: 108\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: default-dbus-session-bus | dbus-session-bus, libdconf1 (= 0.40.0-4), procps, libc6 (>= 2.34), libglib2.0-0 (>= 2.55.2)\nRecommends: dconf-gsettings-backend\nDescription: simple configuration storage system - D-Bus service\nMulti-Arch: foreign\nHomepage: https://wiki.gnome.org/Projects/dconf\nDescription-md5: 8339e79de2cc17111e9f391efbb6d79f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dconf/dconf-service_0.40.0-4_amd64.deb\nSize: 31620\nMD5sum: 57aadc2ea5002fab95903cbad1419185\nSHA256: 2650490642fb7e66da94943d381cea277cb811e3a4aadb6386fcd402a8390759"
+}

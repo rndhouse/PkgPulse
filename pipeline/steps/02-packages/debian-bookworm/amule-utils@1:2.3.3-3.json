@@ -1,0 +1,8 @@
+{
+  "package_id": "amule-utils@1:2.3.3-3",
+  "homepage": "https://www.amule.org",
+  "maintainer": "Sandro Tosi <morph@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f0b9983dbd3f373193f63fc1ff48c7eea8f100a3b36eea01ac9e9db470893c0d",
+  "raw_entry": "Package: amule-utils\nSource: amule\nVersion: 1:2.3.3-3\nInstalled-Size: 1214\nMaintainer: Sandro Tosi <morph@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgd3 (>= 2.1.0~alpha~), libreadline8 (>= 6.0), libstdc++6 (>= 11), libwxbase3.2-1 (>= 3.2.2+dfsg), zlib1g (>= 1:1.1.4)\nRecommends: amule-common, fonts-dejavu-core\nSuggests: amule-gnome-support\nBreaks: xmule (<= 1.10.0b-1)\nDescription: utilities for aMule (command-line version)\nHomepage: https://www.amule.org\nDescription-md5: 3a57c98d8bce187bf65ae89385b66814\nTag: implemented-in::c, interface::commandline, protocol::TODO,\n role::program, scope::utility, use::downloading\nSection: net\nPriority: optional\nFilename: pool/main/a/amule/amule-utils_2.3.3-3_amd64.deb\nSize: 584392\nMD5sum: c896e113eedf215e58a1caf63f51b994\nSHA256: f0b9983dbd3f373193f63fc1ff48c7eea8f100a3b36eea01ac9e9db470893c0d"
+}

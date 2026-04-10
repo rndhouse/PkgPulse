@@ -1,0 +1,8 @@
+{
+  "package_id": "acpica-tools@20200925-8",
+  "homepage": "https://www.acpica.org",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1f80236e9af631b2a0ed50ae9bb74613d6970b844714aba33eb3710241494fb2",
+  "raw_entry": "Package: acpica-tools\nSource: acpica-unix\nVersion: 20200925-8\nInstalled-Size: 2469\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: acpidump (<< 20100513-4), iasl (<< 20130214-0.1)\nProvides: acpidump, iasl\nDepends: libc6 (>= 2.34)\nBreaks: acpidump (<< 20100513-4), iasl (<< 20130214-0.1)\nDescription: ACPICA tools for the development and debug of ACPI tables\nHomepage: https://www.acpica.org\nDescription-md5: 47130f63ef3687d8243fb5d20706b56e\nSection: devel\nPriority: optional\nFilename: pool/main/a/acpica-unix/acpica-tools_20200925-8_amd64.deb\nSize: 825040\nMD5sum: 47725f62e7cdd5244d23a21fab50e105\nSHA256: 1f80236e9af631b2a0ed50ae9bb74613d6970b844714aba33eb3710241494fb2"
+}

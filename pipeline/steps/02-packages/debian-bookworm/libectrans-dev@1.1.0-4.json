@@ -1,0 +1,8 @@
+{
+  "package_id": "libectrans-dev@1.1.0-4",
+  "homepage": "https://github.com/ecmwf-ifs/trans",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d12c62972ee84830fef12eb601a2010f6060f4349ae40b6a0889c1e821086175",
+  "raw_entry": "Package: libectrans-dev\nSource: ectrans\nVersion: 1.1.0-4\nInstalled-Size: 490\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nDepends: gfortran-12 | gfortran-mod-15, libectrans-0 (= 1.1.0-4), ectrans-utils (= 1.1.0-4)\nRecommends: ecbuild\nDescription: Spherical Harmonics Transforms library - development files\nMulti-Arch: same\nHomepage: https://github.com/ecmwf-ifs/trans\nDescription-md5: 68adfaa6848f13a886f401a65989e3de\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/e/ectrans/libectrans-dev_1.1.0-4_amd64.deb\nSize: 171092\nMD5sum: f90f383de14337d0af642b9c23ceb85f\nSHA256: d12c62972ee84830fef12eb601a2010f6060f4349ae40b6a0889c1e821086175"
+}

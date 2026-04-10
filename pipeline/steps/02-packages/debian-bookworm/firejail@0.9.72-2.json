@@ -1,0 +1,8 @@
+{
+  "package_id": "firejail@0.9.72-2",
+  "homepage": "https://firejail.wordpress.com",
+  "maintainer": "Reiner Herrmann <reiner@reiner-h.de>",
+  "original_maintainer": null,
+  "sha256": "cbdc60c69e7cc231e00c207e5e0375a6a460328f06194936acb71b5f27ac5dad",
+  "raw_entry": "Package: firejail\nVersion: 0.9.72-2\nInstalled-Size: 1771\nMaintainer: Reiner Herrmann <reiner@reiner-h.de>\nArchitecture: amd64\nDepends: libapparmor1 (>= 2.10.95), libc6 (>= 2.34), libselinux1 (>= 3.1~)\nRecommends: firejail-profiles, iproute2, iptables, xauth, xdg-dbus-proxy, xpra | xserver-xephyr | xvfb\nDescription: sandbox to restrict the application environment\nHomepage: https://firejail.wordpress.com\nDescription-md5: 001e4831e20916b1cb21d90a1306806f\nTag: implemented-in::c, interface::commandline, role::program,\n scope::utility, security::privacy, use::filtering,\n works-with::software:running\nSection: utils\nPriority: optional\nFilename: pool/main/f/firejail/firejail_0.9.72-2_amd64.deb\nSize: 430220\nMD5sum: 2b6899bfed130168c56919af635ba57a\nSHA256: cbdc60c69e7cc231e00c207e5e0375a6a460328f06194936acb71b5f27ac5dad"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "node-buble@0.20.0+~0.20.1-4",
+  "homepage": "https://github.com/bublejs/buble",
+  "maintainer": "Debian Javascript Maintainers <pkg-javascript-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ea964d409747d39ba35e6a73eb8caa344c468e0e7f8f5b8e4879773e71dc4cbb",
+  "raw_entry": "Package: node-buble\nVersion: 0.20.0+~0.20.1-4\nInstalled-Size: 5589\nMaintainer: Debian Javascript Maintainers <pkg-javascript-devel@lists.alioth.debian.org>\nArchitecture: all\nProvides: node-types-buble (= 0.20.1)\nDepends: node-acorn (>= 6.0~), node-chalk, node-magic-string, node-minimist, node-regexpu-core, nodejs:any\nBreaks: rollup (<< 0.68.2+ds~)\nDescription: Fast ES2015 compiler for Node.js\nHomepage: https://github.com/bublejs/buble\nDescription-md5: e4a9f069782f79ae20e81974f3cee405\nJavascript-Built-Using: mocha (= 10.1.0+ds1+~cs29.3.1-1),node-acorn (= 8.8.1+ds+~cs25.17.7-1),node-chalk (= 5.1.2-1),node-console-group (= 0.3.3-4),node-glob (= 8.0.3+~cs7.6.15-1),node-magic-string (= 0.26.2-2),node-minimist (= 1.2.7+~cs5.3.2-2),node-regexpu-core (= 5.2.1-1),node-rimraf (= 3.0.2-2),node-rollup-plugin-commonjs (= 23.0.0+ds1-1),node-rollup-plugin-json (= 5.0.0+ds1-1),node-rollup-plugin-node-resolve (= 15.0.1+ds-1),node-source-map (= 0.7.0++dfsg2+really.0.6.1-12),node-source-map-support (= 0.5.21+ds+~0.5.4-1),rollup (= 2.79.1-1)\nSection: javascript\nPriority: optional\nFilename: pool/main/n/node-buble/node-buble_0.20.0+~0.20.1-4_all.deb\nSize: 297252\nMD5sum: e4884f190a2db93c2c39b945543aed87\nSHA256: ea964d409747d39ba35e6a73eb8caa344c468e0e7f8f5b8e4879773e71dc4cbb"
+}

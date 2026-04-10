@@ -1,0 +1,8 @@
+{
+  "package_id": "tiger@1:3.2.4~rc1-3.2",
+  "homepage": "http://savannah.nongnu.org/projects/tiger/",
+  "maintainer": "Javier Fernández-Sanguino Peña <jfs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "344f1de61bc81e377e8d9d92ae1399c442de807d12f18bab70b6ea6f8a9623e9",
+  "raw_entry": "Package: tiger\nVersion: 1:3.2.4~rc1-3.2\nInstalled-Size: 7800\nMaintainer: Javier Fernández-Sanguino Peña <jfs@debian.org>\nArchitecture: amd64\nDepends: net-tools, binutils, bsdutils (>= 3.0-0), debianutils (>= 1.8), debconf (>= 0.5) | debconf-2.0, ucf, lsb-release, libc6 (>= 2.34)\nRecommends: default-mta | mail-transport-agent, john, chkrootkit, tripwire | aide\nSuggests: lsof, lynis\nDescription: security auditing and intrusion detection tools for Linux\nHomepage: http://savannah.nongnu.org/projects/tiger/\nDescription-md5: 61e93cbb8b6e92c7613b08d02af94721\nTag: admin::monitoring, implemented-in::c, implemented-in::shell,\n interface::commandline, role::program, scope::application,\n security::ids, security::integrity\nSection: admin\nPriority: optional\nFilename: pool/main/t/tiger/tiger_3.2.4~rc1-3.2_amd64.deb\nSize: 709232\nMD5sum: d81302694b4d87552dc10eec8372e2c6\nSHA256: 344f1de61bc81e377e8d9d92ae1399c442de807d12f18bab70b6ea6f8a9623e9"
+}

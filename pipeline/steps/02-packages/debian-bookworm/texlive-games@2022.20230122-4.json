@@ -1,0 +1,8 @@
+{
+  "package_id": "texlive-games@2022.20230122-4",
+  "homepage": "http://www.tug.org/texlive/",
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "151a9cfd578977f2f4e14df12760d6557e15d50eadf5965b426104c2e1ab7795",
+  "raw_entry": "Package: texlive-games\nSource: texlive-extra\nVersion: 2022.20230122-4\nInstalled-Size: 47326\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: all\nDepends: tex-common (>= 6.13), texlive-base (>= 2022.20220405), texlive-binaries (>= 2022.20220321), texlive-latex-base (>= 2022.20220405)\nBreaks: texlive-base (<< 2022.20220405)\nDescription: TeX Live: Games typesetting\nMulti-Arch: foreign\nHomepage: http://www.tug.org/texlive/\nDescription-md5: 50b88e13d92411c878b613cf0a6d2877\nTag: game::board, game::board:chess, game::puzzle, implemented-in::TODO,\n interface::graphical, interface::x11, made-of::font, made-of::tex,\n role::app-data, role::program, use::gameplaying, use::typesetting,\n works-with::graphs, works-with::image, x11::application\nSection: tex\nPriority: optional\nFilename: pool/main/t/texlive-extra/texlive-games_2022.20230122-4_all.deb\nSize: 38708612\nMD5sum: bbee91c239447b6e00e7a9954f3182f4\nSHA256: 151a9cfd578977f2f4e14df12760d6557e15d50eadf5965b426104c2e1ab7795"
+}

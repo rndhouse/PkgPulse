@@ -1,0 +1,8 @@
+{
+  "package_id": "lighttpd-modules-ldap@1.4.69-1",
+  "homepage": "https://www.lighttpd.net/",
+  "maintainer": "Debian lighttpd maintainers <team+lighttpd@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a4fabc647967703c01707b3be498f2053bee092e786e4713e9f43ee03dac37fd",
+  "raw_entry": "Package: lighttpd-modules-ldap\nSource: lighttpd\nVersion: 1.4.69-1\nInstalled-Size: 50\nMaintainer: Debian lighttpd maintainers <team+lighttpd@tracker.debian.org>\nArchitecture: amd64\nProvides: lighttpd-mod-authn-ldap, lighttpd-mod-vhostdb-ldap\nDepends: lighttpd (= 1.4.69-1), libc6 (>= 2.4), libldap-2.5-0 (>= 2.5.4)\nDescription: LDAP-based modules for lighttpd\nHomepage: https://www.lighttpd.net/\nDescription-md5: ccab7512c20ac6dd2f055dc6171e541e\nSection: httpd\nPriority: optional\nFilename: pool/main/l/lighttpd/lighttpd-modules-ldap_1.4.69-1_amd64.deb\nSize: 10596\nMD5sum: c6393926e68bd943efaf2a9f63c7c2c2\nSHA256: a4fabc647967703c01707b3be498f2053bee092e786e4713e9f43ee03dac37fd"
+}

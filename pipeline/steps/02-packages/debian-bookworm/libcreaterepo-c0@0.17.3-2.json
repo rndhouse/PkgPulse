@@ -1,0 +1,8 @@
+{
+  "package_id": "libcreaterepo-c0@0.17.3-2",
+  "homepage": "https://github.com/rpm-software-management/createrepo_c/",
+  "maintainer": "Peter Pentchev <roam@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f06c9f9332b2d31381d0a43988b4159d3680a7ce2b63cf06c3ebebfe655c369f",
+  "raw_entry": "Package: libcreaterepo-c0\nSource: createrepo-c\nVersion: 0.17.3-2\nInstalled-Size: 268\nMaintainer: Peter Pentchev <roam@debian.org>\nArchitecture: amd64\nDepends: libbz2-1.0, libc6 (>= 2.33), libcurl4 (>= 7.16.2), libdrpm0 (>= 0.4.1), libglib2.0-0 (>= 2.31.8), liblzma5 (>= 5.1.1alpha+20120614), libmagic1 (>= 5.12), libmodulemd2 (>= 2.9.4), librpm9 (>= 4.14.0+dfsg1), librpmio9 (>= 4.16), libsqlite3-0 (>= 3.5.9), libssl3 (>= 3.0.0), libxml2 (>= 2.7.4), libzck1 (>= 1.1.6), zlib1g (>= 1:1.2.6)\nDescription: library for creating RPM repository metadata\nMulti-Arch: same\nHomepage: https://github.com/rpm-software-management/createrepo_c/\nDescription-md5: 53b737afb5a7b3276397bc6f774e65d7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/createrepo-c/libcreaterepo-c0_0.17.3-2_amd64.deb\nSize: 86008\nMD5sum: b683192af3ecaf14f24104fe88367efd\nSHA256: f06c9f9332b2d31381d0a43988b4159d3680a7ce2b63cf06c3ebebfe655c369f"
+}

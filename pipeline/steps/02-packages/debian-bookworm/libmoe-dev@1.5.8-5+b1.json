@@ -1,0 +1,8 @@
+{
+  "package_id": "libmoe-dev@1.5.8-5+b1",
+  "homepage": null,
+  "maintainer": "TANIGUCHI Takaki <takaki@debian.org>",
+  "original_maintainer": null,
+  "sha256": "44ec23f73ae9843f0fd9540eae424abb523b7b413f471cebfe2a12ef4e4b296c",
+  "raw_entry": "Package: libmoe-dev\nSource: libmoe (1.5.8-5)\nVersion: 1.5.8-5+b1\nInstalled-Size: 27\nMaintainer: TANIGUCHI Takaki <takaki@debian.org>\nArchitecture: amd64\nReplaces: libiso2mb-dev, libmoe1.5 (<< 1.5.8-3)\nDepends: libmoe1.5 (= 1.5.8-5+b1), libc6-dev\nConflicts: libiso2mb-dev\nBreaks: libmoe1.5 (<< 1.5.8-3)\nDescription: library to handle multiple octets character encoding scheme (devel files)\nDescription-md5: 565fd817ce34396e6f3fb5fcf9575c6a\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libm/libmoe/libmoe-dev_1.5.8-5+b1_amd64.deb\nSize: 15632\nMD5sum: 67ef8cc5bba564334a719c61d8a20137\nSHA256: 44ec23f73ae9843f0fd9540eae424abb523b7b413f471cebfe2a12ef4e4b296c"
+}

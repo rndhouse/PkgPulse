@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-numba@0.56.4+dfsg-2",
+  "homepage": "https://numba.pydata.org/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "874bb86a48239d2207aa1c5c6cd682bdba6bd17a477a85c57fbf846ea3bf9999",
+  "raw_entry": "Package: python3-numba\nSource: numba\nVersion: 0.56.4+dfsg-2\nInstalled-Size: 10580\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: python3-llvmlite (>= 0.39~), python3-scipy, python3 (<< 3.12), python3 (>= 3.11~), python3-numpy (<< 1:1.25), python3-numpy (>= 1:1.22.0), python3-numpy-abi9, python3-pkg-resources, python3:any, libc6 (>= 2.35), libgcc-s1 (>= 3.0), libgomp1 (>= 4.9), libstdc++6 (>= 11)\nRecommends: numba-doc, python3-pip\nSuggests: nvidia-cuda-toolkit\nDescription: native machine code compiler for Python 3\nHomepage: https://numba.pydata.org/\nDescription-md5: 4171f6228d88332177aa544844f33488\nSection: python\nPriority: optional\nFilename: pool/main/n/numba/python3-numba_0.56.4+dfsg-2_amd64.deb\nSize: 1695104\nMD5sum: a6cf563333612bec54739c257d43a1de\nSHA256: 874bb86a48239d2207aa1c5c6cd682bdba6bd17a477a85c57fbf846ea3bf9999"
+}

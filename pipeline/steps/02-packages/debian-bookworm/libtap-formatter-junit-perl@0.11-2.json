@@ -1,0 +1,8 @@
+{
+  "package_id": "libtap-formatter-junit-perl@0.11-2",
+  "homepage": "http://search.cpan.org/dist/TAP-Formatter-JUnit/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a02dbfa927934309967e23e0df0b9d4b7aa8d54dba33312657074f0294654c35",
+  "raw_entry": "Package: libtap-formatter-junit-perl\nVersion: 0.11-2\nInstalled-Size: 60\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: perl:any, perl (>= 5.10), libfile-slurp-perl, libmoose-perl, libmoosex-nonmoose-perl, libtest-harness-perl (>= 3.44), libxml-generator-perl\nEnhances: hudson, jenkins\nDescription: Perl module for converting TAP output to JUnit XML output\nHomepage: http://search.cpan.org/dist/TAP-Formatter-JUnit/\nDescription-md5: 638d046f119b0c5a16202fb0128e8981\nTag: devel::lang:perl, devel::library, implemented-in::perl\nSection: perl\nPriority: optional\nFilename: pool/main/libt/libtap-formatter-junit-perl/libtap-formatter-junit-perl_0.11-2_all.deb\nSize: 23872\nMD5sum: 20b2bb14c1ee2673fe862133fbc08435\nSHA256: a02dbfa927934309967e23e0df0b9d4b7aa8d54dba33312657074f0294654c35"
+}

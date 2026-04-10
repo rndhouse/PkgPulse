@@ -1,0 +1,8 @@
+{
+  "package_id": "inetutils-inetd@2:2.4-2+deb12u1",
+  "homepage": "https://www.gnu.org/software/inetutils/",
+  "maintainer": "Guillem Jover <guillem@debian.org>",
+  "original_maintainer": null,
+  "sha256": "bf6ffa4caf4ced6fb57716419e136a35d10152a3bcad2179be2f90ddeca80424",
+  "raw_entry": "Package: inetutils-inetd\nSource: inetutils\nVersion: 2:2.4-2+deb12u1\nInstalled-Size: 153\nMaintainer: Guillem Jover <guillem@debian.org>\nArchitecture: amd64\nProvides: inet-superserver\nDepends: libc6 (>= 2.34), inetutils-syslogd | system-log-daemon, sysvinit-utils (>= 3.05-4~), tcpd, update-inetd\nPre-Depends: init-system-helpers (>= 1.54~)\nConflicts: inet-superserver\nDescription: internet super server\nHomepage: https://www.gnu.org/software/inetutils/\nDescription-md5: 4d6f447fb5156051840d637383dc72ad\nTag: implemented-in::c, interface::daemon, network::server, network::service,\n protocol::ip, protocol::ipv6, role::program, suite::gnu\nSection: net\nPriority: optional\nFilename: pool/main/i/inetutils/inetutils-inetd_2.4-2+deb12u1_amd64.deb\nSize: 80936\nMD5sum: afd8e1c741fc302d980b0485a4d6a980\nSHA256: bf6ffa4caf4ced6fb57716419e136a35d10152a3bcad2179be2f90ddeca80424"
+}

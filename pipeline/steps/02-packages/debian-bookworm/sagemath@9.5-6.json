@@ -1,0 +1,8 @@
+{
+  "package_id": "sagemath@9.5-6",
+  "homepage": "http://www.sagemath.org/",
+  "maintainer": "Debian Math Team <team+math@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5d2d79dd734875392e520daa0715bcfa5d842203019e0cff6dce014c8f5e6d8b",
+  "raw_entry": "Package: sagemath\nVersion: 9.5-6\nInstalled-Size: 243\nMaintainer: Debian Math Team <team+math@tracker.debian.org>\nArchitecture: all\nReplaces: sagemath-common (<< 9.4-1)\nDepends: python3:any, python3-sage (>= 9.5-6), python3-sage (<< 9.5-6.1~)\nRecommends: sagemath-doc (= 9.5-6), sagemath-jupyter (= 9.5-6), sagetex, texlive-latex-base\nSuggests: dot2tex, gap-design, gap-factint, gap-grape, gap-guava, gap-laguna, gap-sonata, gap-toric\nBreaks: sagemath-common (<< 9.4-1)\nDescription: Open Source Mathematical Software\nHomepage: http://www.sagemath.org/\nDescription-md5: 256abf706908b42a76741126f42111ff\nTag: field::mathematics, implemented-in::python, interface::shell,\n role::program, science::calculation, science::plotting,\n scope::application, use::calculating\nSection: math\nPriority: optional\nFilename: pool/main/s/sagemath/sagemath_9.5-6_all.deb\nSize: 60792\nMD5sum: a8535162c1112f16df477374c8db8c95\nSHA256: 5d2d79dd734875392e520daa0715bcfa5d842203019e0cff6dce014c8f5e6d8b"
+}

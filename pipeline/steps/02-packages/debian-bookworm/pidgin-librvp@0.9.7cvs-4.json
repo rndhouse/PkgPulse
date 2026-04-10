@@ -1,0 +1,8 @@
+{
+  "package_id": "pidgin-librvp@0.9.7cvs-4",
+  "homepage": "http://www.waider.ie/hacks/workshop/c/rvp/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dd69faad85c79e5c6e12e75188e0ebfaf5e8941e0008e4d07345f3f62e18ec62",
+  "raw_entry": "Package: pidgin-librvp\nVersion: 0.9.7cvs-4\nInstalled-Size: 434\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: gaim-librvp (<< 0.9.5-2)\nProvides: gaim-librvp\nDepends: pidgin (<< 3.0), pidgin (>= 2.14), libc6 (>= 2.34), libxml2 (>= 2.7.4)\nEnhances: pidgin\nConflicts: gaim-librvp (<< 0.9.5-2), pidgin (>= 3.0)\nDescription: MS Exchange RVP instant messaging plugin for Pidgin\nHomepage: http://www.waider.ie/hacks/workshop/c/rvp/\nDescription-md5: 06296c6c52e9511e7af8f9e72c1f5c50\nTag: role::plugin, uitoolkit::gtk\nSection: net\nPriority: optional\nFilename: pool/main/p/pidgin-librvp/pidgin-librvp_0.9.7cvs-4_amd64.deb\nSize: 145732\nMD5sum: ef8949f3f4f86c919d159f3e451789bd\nSHA256: dd69faad85c79e5c6e12e75188e0ebfaf5e8941e0008e4d07345f3f62e18ec62"
+}

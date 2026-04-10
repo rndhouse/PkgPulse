@@ -1,0 +1,8 @@
+{
+  "package_id": "ruby-selinux@3.4-1+b6",
+  "homepage": "https://selinuxproject.org",
+  "maintainer": "Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "46942d2cb7b07e37a4009a923ebfa53707ae03862b2e5f48ff684db5175f92f0",
+  "raw_entry": "Package: ruby-selinux\nSource: libselinux (3.4-1)\nVersion: 3.4-1+b6\nInstalled-Size: 202\nMaintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: ruby | ruby-interpreter, libc6 (>= 2.14), libselinux1 (>= 3.4), libruby3.1 (>= 3.1.2), libruby (>= 1:3.1~0), libruby (<< 1:3.2~)\nDescription: Ruby bindings to SELinux shared libraries\nMulti-Arch: same\nHomepage: https://selinuxproject.org\nDescription-md5: 71f8f453f4c0fbe591180af8da96cd36\nSection: ruby\nPriority: optional\nFilename: pool/main/libs/libselinux/ruby-selinux_3.4-1+b6_amd64.deb\nSize: 43140\nMD5sum: 20bc8d7954f8ea5ac06c180183df7bd6\nSHA256: 46942d2cb7b07e37a4009a923ebfa53707ae03862b2e5f48ff684db5175f92f0"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libpari-dev@2.15.2-1",
+  "homepage": "http://pari.math.u-bordeaux.fr",
+  "maintainer": "Bill Allombert <ballombe@debian.org>",
+  "original_maintainer": null,
+  "sha256": "436ef7ac1995c1cac4e16ee762d644d3d8c4849f64b7e3c75a2fbd598477ca89",
+  "raw_entry": "Package: libpari-dev\nSource: pari\nVersion: 2.15.2-1\nInstalled-Size: 20854\nMaintainer: Bill Allombert <ballombe@debian.org>\nArchitecture: amd64\nProvides: libpari-gmp-tls8-dev\nDepends: libpari-gmp-tls8 (= 2.15.2-1), libc-dev\nSuggests: libpari-gmp-tls8-dbgsym, pari-gp2c\nDescription: PARI/GP Computer Algebra System development files\nMulti-Arch: same\nHomepage: http://pari.math.u-bordeaux.fr\nDescription-md5: a85707baed5c7884054cdfe277a18017\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/pari/libpari-dev_2.15.2-1_amd64.deb\nSize: 4865628\nMD5sum: 987912144e228e8e4e18f990a34dad55\nSHA256: 436ef7ac1995c1cac4e16ee762d644d3d8c4849f64b7e3c75a2fbd598477ca89"
+}

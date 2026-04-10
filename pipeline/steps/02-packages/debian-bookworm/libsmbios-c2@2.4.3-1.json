@@ -1,0 +1,8 @@
+{
+  "package_id": "libsmbios-c2@2.4.3-1",
+  "homepage": "https://github.com/dell/libsmbios/",
+  "maintainer": "Debian UEFI Maintainers <debian-efi@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e9416af05eedd7b2abfd533f8be88efa16f9b82e3014b215fe222dd6f93aaa05",
+  "raw_entry": "Package: libsmbios-c2\nSource: libsmbios\nVersion: 2.4.3-1\nInstalled-Size: 300\nMaintainer: Debian UEFI Maintainers <debian-efi@lists.debian.org>\nArchitecture: amd64\nReplaces: libsmbios2, libsmbios2v5\nProvides: libsmbios2 (= 2.3.1-1), libsmbios2v5 (= 2.3.1-0ubuntu2)\nDepends: libc6 (>= 2.14)\nSuggests: libsmbios-doc\nConflicts: libsmbios2, libsmbios2v5\nDescription: Provide access to (SM)BIOS information -- dynamic library\nHomepage: https://github.com/dell/libsmbios/\nDescription-md5: a9d79a7c8482e4e00073a308b6c8d23a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libs/libsmbios/libsmbios-c2_2.4.3-1_amd64.deb\nSize: 74660\nMD5sum: 2ddd30f880c9c956c0dab5c2408c3c37\nSHA256: e9416af05eedd7b2abfd533f8be88efa16f9b82e3014b215fe222dd6f93aaa05"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-libc-dev@5.15.0-25.25",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "1b2a93020593c9e94a25f750ce442da5a6e8ff48a20f52cec92dfc3fa35336d8",
+  "raw_entry": "Package: linux-libc-dev\nArchitecture: amd64\nVersion: 5.15.0-25.25\nMulti-Arch: same\nPriority: optional\nSection: devel\nSource: linux\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 6463\nProvides: aufs-dev, linux-kernel-headers\nConflicts: linux-kernel-headers\nReplaces: linux-kernel-headers\nFilename: pool/main/l/linux/linux-libc-dev_5.15.0-25.25_amd64.deb\nSize: 1305166\nMD5sum: 5054e7ea24667e6dbb83f5a2db0811f0\nSHA1: a30af7ede9b5c57c8b00ce10f5bc0a31b05a0f4f\nSHA256: 1b2a93020593c9e94a25f750ce442da5a6e8ff48a20f52cec92dfc3fa35336d8\nSHA512: ddccc44edc8d6769a2c7e6a55d312d07d36656d82104e95b4e2e450e596610f82d90125cf9a77119a92b44749d0ae43cebc64f7f495ad5ab2aca9196fffa6d42\nDescription: Linux Kernel Headers for development\nTask: ubuntustudio-video, ubuntustudio-publishing, ubuntu-mate-core, ubuntu-mate-desktop\nDescription-md5: d5d143e6dffc891f04a85464446f9451\nBuild-Essential: yes"
+}

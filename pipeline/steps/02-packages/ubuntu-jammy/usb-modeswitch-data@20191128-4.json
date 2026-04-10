@@ -1,0 +1,8 @@
+{
+  "package_id": "usb-modeswitch-data@20191128-4",
+  "homepage": "https://www.draisberghof.de/usb_modeswitch/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "sha256": "dbaf9fe3ec54bc465a2ef76bf7f40b60a8c5355fbb4b4736d16331ee61320295",
+  "raw_entry": "Package: usb-modeswitch-data\nArchitecture: all\nVersion: 20191128-4\nPriority: extra\nSection: comm\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian QA Group <packages@qa.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 94\nProvides: usb-modeswitch-data-packed\nRecommends: udev, usb-modeswitch (>= 2.4.0)\nConflicts: usb-modeswitch-data-packed\nBreaks: usb-modeswitch (<< 2.4.0)\nReplaces: usb-modeswitch-data-packed\nFilename: pool/main/u/usb-modeswitch-data/usb-modeswitch-data_20191128-4_all.deb\nSize: 33162\nMD5sum: 990e0c2a07dab567da4eb31aa6c216a2\nSHA1: ff2044b8ecec3f4fe95d7112f95297f8e7991ea0\nSHA256: dbaf9fe3ec54bc465a2ef76bf7f40b60a8c5355fbb4b4736d16331ee61320295\nSHA512: e866c0cc7203e1640b4ddc2e9d82e5eb42dcdf49955af75b218a9bdad85883a519ec37e32fdb6eea5f8b7d60136bb91774208e4f7680e0f49db741a8134325fc\nHomepage: https://www.draisberghof.de/usb_modeswitch/\nDescription: mode switching data for usb-modeswitch\nTask: ubuntu-desktop-minimal, ubuntu-desktop, cloud-image, ubuntu-desktop-raspi, server, ubuntu-server-raspi, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 83f8894d390ffa31e34c89e43fc95bb1"
+}

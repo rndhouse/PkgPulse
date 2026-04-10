@@ -1,0 +1,8 @@
+{
+  "package_id": "libsingular4-dev@1:4.3.1-p3+ds-2",
+  "homepage": "https://www.singular.uni-kl.de/",
+  "maintainer": "Debian Math Team <team+math@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bf097c7bd82c721cfa982cc390b5cc9e53dec8153f5fec2c73fd2f054a789a1f",
+  "raw_entry": "Package: libsingular4-dev\nSource: singular\nVersion: 1:4.3.1-p3+ds-2\nInstalled-Size: 95\nMaintainer: Debian Math Team <team+math@tracker.debian.org>\nArchitecture: amd64\nProvides: libsingular-dev\nDepends: libsingular4m3n0 (= 1:4.3.1-p3+ds-2), libsingular4-dev-common (= 1:4.3.1-p3+ds-2), libgmp-dev, libflint-dev, libntl-dev, libmpfr-dev\nSuggests: pkg-config, singular-dev-doc (= 1:4.3.1-p3+ds-2)\nConflicts: libsingular-dev\nDescription: Computer Algebra System for Polynomial Computations -- development package\nMulti-Arch: same\nHomepage: https://www.singular.uni-kl.de/\nDescription-md5: 5dcd562f94e5cf8f4eb42dfbef121bb8\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/singular/libsingular4-dev_4.3.1-p3+ds-2_amd64.deb\nSize: 15372\nMD5sum: a417670b22c2f0edda35ee6dd8bf0342\nSHA256: bf097c7bd82c721cfa982cc390b5cc9e53dec8153f5fec2c73fd2f054a789a1f"
+}

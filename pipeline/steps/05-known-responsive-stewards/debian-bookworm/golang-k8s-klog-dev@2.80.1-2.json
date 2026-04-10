@@ -1,0 +1,29 @@
+{
+  "package_id": "golang-k8s-klog-dev@2.80.1-2",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/kubernetes/klog",
+  "normalized_github_url": "https://github.com/kubernetes/klog",
+  "canonical_repo_url": "https://github.com/kubernetes/klog",
+  "canonical_repo_slug": "kubernetes/klog",
+  "requested_owner": "kubernetes",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_responsive_steward_registry"
+  ],
+  "known_responsive_steward": {
+    "responsive_steward_slug": "kubernetes",
+    "display_name": "Kubernetes",
+    "kind": "foundation",
+    "primary_github_owner": "kubernetes",
+    "matched_github_owner": "kubernetes",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "cncf.io",
+      "kubernetes.io"
+    ],
+    "assumptions_applied": [
+      "known_responsive_steward_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

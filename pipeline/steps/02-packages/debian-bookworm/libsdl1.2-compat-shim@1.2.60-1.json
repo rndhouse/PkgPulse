@@ -1,0 +1,8 @@
+{
+  "package_id": "libsdl1.2-compat-shim@1.2.60-1",
+  "homepage": "https://github.com/libsdl-org/sdl12-compat",
+  "maintainer": "Debian SDL package maintainers <pkg-sdl-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5b48d01692958d9766e603b4f763681c79d32a89f30622ec9dfe226d44cff77c",
+  "raw_entry": "Package: libsdl1.2-compat-shim\nSource: sdl12-compat\nVersion: 1.2.60-1\nInstalled-Size: 32\nMaintainer: Debian SDL package maintainers <pkg-sdl-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libsdl1.2debian\nProvides: libsdl1.2debian (= 1.2.15-1)\nDepends: libsdl1.2-compat (= 1.2.60-1)\nConflicts: libsdl1.2debian\nDescription: libsdl1.2debian replacement using SDL 2.0\nMulti-Arch: same\nHomepage: https://github.com/libsdl-org/sdl12-compat\nDescription-md5: da32a2032706c405b2e39657a88beaf5\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/sdl12-compat/libsdl1.2-compat-shim_1.2.60-1_amd64.deb\nSize: 7632\nMD5sum: d08dcd23e761b1475cfb848c3ef6e776\nSHA256: 5b48d01692958d9766e603b4f763681c79d32a89f30622ec9dfe226d44cff77c"
+}

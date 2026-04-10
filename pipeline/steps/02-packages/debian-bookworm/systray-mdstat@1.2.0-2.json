@@ -1,0 +1,8 @@
+{
+  "package_id": "systray-mdstat@1.2.0-2",
+  "homepage": "https://github.com/xtaran/systray-mdstat#readme",
+  "maintainer": "Axel Beckert <abe@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a9fac0895e96d9b07c87d23734bdcc846e9bc60306857a3eaa50c643b537c594",
+  "raw_entry": "Package: systray-mdstat\nVersion: 1.2.0-2\nInstalled-Size: 58\nMaintainer: Axel Beckert <abe@debian.org>\nArchitecture: all\nDepends: libdesktop-notify-perl, libfile-sharedir-perl, libgtk3-perl, libtry-tiny-perl, notification-daemon, perl:any\nSuggests: perlpanel | stalonetray | trayer | cairo-dock-systray-plug-in | wmdocker | libgtk2-traymanager-perl | taffybar | tint2 | wmsystemtray | fspanel | fbpanel | lxqt-panel | lxpanel | mate-panel | xfce4-panel | jwm | i3-wm | awesome | fvwm, smart-notifier\nEnhances: mdadm\nDescription: Notifies about Linux Software RAID changes in system tray\nHomepage: https://github.com/xtaran/systray-mdstat#readme\nDescription-md5: 2c4f1da9cebb7dcab7fcdf1c0f7378fb\nTag: uitoolkit::gtk\nSection: utils\nPriority: optional\nFilename: pool/main/s/systray-mdstat/systray-mdstat_1.2.0-2_all.deb\nSize: 30460\nMD5sum: e017c7f6f0f7e761de8fa9d9d03e997d\nSHA256: a9fac0895e96d9b07c87d23734bdcc846e9bc60306857a3eaa50c643b537c594"
+}

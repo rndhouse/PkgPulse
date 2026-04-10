@@ -1,0 +1,8 @@
+{
+  "package_id": "grub-ieee1275@2.06-2ubuntu7",
+  "homepage": "https://www.gnu.org/software/grub/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "GRUB Maintainers <pkg-grub-devel@alioth-lists.debian.net>",
+  "sha256": "f7c05b97d64da3d2b7446d9aec31322f0967899999c5fc118a8033605a24b3a0",
+  "raw_entry": "Package: grub-ieee1275\nArchitecture: amd64\nVersion: 2.06-2ubuntu7\nMulti-Arch: foreign\nPriority: extra\nSection: admin\nSource: grub2\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: GRUB Maintainers <pkg-grub-devel@alioth-lists.debian.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 187\nDepends: debconf (>= 0.5) | debconf-2.0, grub-common (= 2.06-2ubuntu7), grub2-common (= 2.06-2ubuntu7), grub-ieee1275-bin (= 2.06-2ubuntu7), ucf\nConflicts: grub (<< 0.97-54), grub-coreboot, grub-efi-amd64, grub-efi-ia32, grub-legacy, grub-pc, grub-xen\nReplaces: grub-common (<= 1.97~beta2-1), grub-coreboot, grub-efi-amd64, grub-efi-ia32, grub-legacy, grub-pc, grub2 (<< 2.06-2ubuntu7)\nFilename: pool/main/g/grub2/grub-ieee1275_2.06-2ubuntu7_amd64.deb\nSize: 50008\nMD5sum: 19e2b94d08a074560ac72ea8173802c6\nSHA1: ccf4c81f1e28624de85f945fc92a02e5729176bb\nSHA256: f7c05b97d64da3d2b7446d9aec31322f0967899999c5fc118a8033605a24b3a0\nSHA512: 5efeede9f5f61250278e00cd3b0c630bf8f787984dc04ee7fd1d3ee127be24189b78cfffb80f00b025ac11758a9f238adf61119d54cac03944904c247192b3f1\nHomepage: https://www.gnu.org/software/grub/\nDescription: GRand Unified Bootloader, version 2 (Open Firmware version)\nDescription-md5: 4182e3a83ecc589a21da82d455a9182d"
+}

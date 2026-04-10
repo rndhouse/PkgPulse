@@ -1,0 +1,8 @@
+{
+  "package_id": "liblld-15@1:15.0.6-4+b1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8a83efcd870aab7072f39bfe0e48f6552ba1a86bb540d38ba60ef962250229a5",
+  "raw_entry": "Package: liblld-15\nSource: llvm-toolchain-15 (1:15.0.6-4)\nVersion: 1:15.0.6-4+b1\nInstalled-Size: 12474\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libllvm15 (= 1:15.0.6-4+b1)\nDescription: LLVM-based linker, library\nHomepage: https://www.llvm.org/\nDescription-md5: edabea654ba7a6bd671515adc0fffdd2\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-15/liblld-15_15.0.6-4+b1_amd64.deb\nSize: 1544148\nMD5sum: 46812418f12f473d7bab8bb88b5d090b\nSHA256: 8a83efcd870aab7072f39bfe0e48f6552ba1a86bb540d38ba60ef962250229a5"
+}

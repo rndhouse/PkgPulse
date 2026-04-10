@@ -1,0 +1,8 @@
+{
+  "package_id": "xserver-xorg-video-dummy@1:0.4.0-1",
+  "homepage": null,
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4a91e5851e872a0de4ea0137d835d97c68191c760053ddfc0c5809370d8568dc",
+  "raw_entry": "Package: xserver-xorg-video-dummy\nVersion: 1:0.4.0-1\nInstalled-Size: 50\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nProvides: xorg-driver-video\nDepends: libc6 (>= 2.4), xorg-video-abi-25, xserver-xorg-core (>= 2:21.1.1)\nDescription: X.Org X server -- dummy display driver\nDescription-md5: 43e4fd7aaa94ac5f196f6eb508f1969c\nTag: admin::hardware, hardware::video, implemented-in::c, role::shared-lib,\n use::driver, x11::library\nSection: x11\nPriority: optional\nFilename: pool/main/x/xserver-xorg-video-dummy/xserver-xorg-video-dummy_0.4.0-1_amd64.deb\nSize: 20704\nMD5sum: 17da9f90e47fe5562c790e0b7b380d61\nSHA256: 4a91e5851e872a0de4ea0137d835d97c68191c760053ddfc0c5809370d8568dc"
+}

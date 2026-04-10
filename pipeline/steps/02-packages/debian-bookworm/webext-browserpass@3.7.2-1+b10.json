@@ -1,0 +1,8 @@
+{
+  "package_id": "webext-browserpass@3.7.2-1+b10",
+  "homepage": "https://github.com/browserpass",
+  "maintainer": "Debian Mozilla Extension Maintainers <pkg-mozext-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "00a5be15502df959c6f51c03e53371ee59f9c63dfad1b2a330a196598f2e7769",
+  "raw_entry": "Package: webext-browserpass\nSource: browserpass (3.7.2-1)\nVersion: 3.7.2-1+b10\nInstalled-Size: 5430\nMaintainer: Debian Mozilla Extension Maintainers <pkg-mozext-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: fonts-open-sans, libc6 (>= 2.34)\nRecommends: firefox (>= 50) | firefox-esr (>= 50) | chromium\nDescription: web extension for the password manager pass\nHomepage: https://github.com/browserpass\nBuilt-Using: golang-1.19 (= 1.19.8-2), golang-github-mattn-go-zglob (= 0.0~git20171230.4959821-1.1), golang-golang-x-sys (= 0.3.0-1), golang-logrus (= 1.9.0-1)\nDescription-md5: 9c24e9dd6ded727cba7fcb15ccd7e9d0\nSection: web\nPriority: optional\nFilename: pool/main/b/browserpass/webext-browserpass_3.7.2-1+b10_amd64.deb\nSize: 1379828\nMD5sum: 3dbc3601963d81cf368a876ecf283e81\nSHA256: 00a5be15502df959c6f51c03e53371ee59f9c63dfad1b2a330a196598f2e7769"
+}

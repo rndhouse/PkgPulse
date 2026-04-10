@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-dictionary@40.0-3",
+  "homepage": "https://wiki.gnome.org/Apps/Dictionary",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "428344ad24333010f81c3d6c9a6d77566cc12858603637551b38e622c8223f9d",
+  "raw_entry": "Package: gnome-dictionary\nVersion: 40.0-3\nInstalled-Size: 3369\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libgdict-common\nProvides: dict-client\nDepends: libc6 (>= 2.33), libcairo2 (>= 1.2.4), libglib2.0-0 (>= 2.55.2), libgtk-3-0 (>= 3.21.6), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), dconf-gsettings-backend | gsettings-backend\nRecommends: yelp\nConflicts: libgdict-common\nDescription: GNOME dictionary application\nHomepage: https://wiki.gnome.org/Apps/Dictionary\nDescription-md5: a1c2d24db9e410967b65da6e70e9eddc\nTag: interface::graphical, interface::x11, role::program, suite::gnome,\n uitoolkit::gtk, x11::applet, x11::application\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gnome-dictionary/gnome-dictionary_40.0-3_amd64.deb\nSize: 408120\nMD5sum: 5bd9fe93fae700094b864d85250c00d8\nSHA256: 428344ad24333010f81c3d6c9a6d77566cc12858603637551b38e622c8223f9d"
+}

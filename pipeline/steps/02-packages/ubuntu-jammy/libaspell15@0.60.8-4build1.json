@@ -1,0 +1,8 @@
+{
+  "package_id": "libaspell15@0.60.8-4build1",
+  "homepage": "http://aspell.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Agustin Martin Domingo <agmartin@debian.org>",
+  "sha256": "5a2b380553ea70cc67c5e1664c1402bea535d2ec8db544d87a081f772c72142f",
+  "raw_entry": "Package: libaspell15\nArchitecture: amd64\nVersion: 0.60.8-4build1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: aspell\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Agustin Martin Domingo <agmartin@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2148\nDepends: libc6 (>= 2.34), libstdc++6 (>= 11)\nRecommends: aspell-en | aspell-dictionary | aspell6a-dictionary\nSuggests: aspell\nConflicts: aspell6-dictionary\nBreaks: aspell-bin (<< 0.60.3-2)\nFilename: pool/main/a/aspell/libaspell15_0.60.8-4build1_amd64.deb\nSize: 325220\nMD5sum: 119b75a2347032ed51c31dc37b4a3ede\nSHA1: 486bb321031c9100a42bb5e7a7f3eca97f3718d5\nSHA256: 5a2b380553ea70cc67c5e1664c1402bea535d2ec8db544d87a081f772c72142f\nSHA512: 07c65869a763f0d5c919d0bc0944e81b74070b5d9b91479c5ece58fca8270fef4c6fb74fc7cf9fa2e22383799aef5b8c8e792999e27770ecaa0cb7c627609162\nHomepage: http://aspell.net/\nDescription: GNU Aspell spell-checker runtime library\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-desktop-raspi, kubuntu-desktop, xubuntu-core, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 6b1b157cf893a6b279b08af6c2efbd71"
+}

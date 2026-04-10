@@ -1,0 +1,8 @@
+{
+  "package_id": "libapache2-mod-log-sql-dbi@1.100-16.3+b1",
+  "homepage": "http://www.outoforder.cc/projects/apache/mod_log_sql/",
+  "maintainer": "Thomas Goirand <zigo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2545d3f7b110e1fbdde986bd8436d2ca89af75964750e35cf3733fb87ae31a76",
+  "raw_entry": "Package: libapache2-mod-log-sql-dbi\nSource: libapache-mod-log-sql (1.100-16.3)\nVersion: 1.100-16.3+b1\nInstalled-Size: 51\nMaintainer: Thomas Goirand <zigo@debian.org>\nArchitecture: amd64\nDepends: libapache2-mod-log-sql (= 1.100-16.3+b1), apache2-api-20120211, apache2-bin (>= 2.4.16), libc6 (>= 2.4), libdbi1 (>= 0.8.4)\nRecommends: libapache2-mod-log-sql-ssl\nDescription: Use SQL to store/write your Apache queries logs - DBI interface\nHomepage: http://www.outoforder.cc/projects/apache/mod_log_sql/\nDescription-md5: 245473d514cc1c723ec85dafae3a747f\nTag: role::shared-lib, suite::apache\nSection: httpd\nPriority: optional\nFilename: pool/main/liba/libapache-mod-log-sql/libapache2-mod-log-sql-dbi_1.100-16.3+b1_amd64.deb\nSize: 19208\nMD5sum: 2a12a2ffd71b2c454630402791a70ad8\nSHA256: 2545d3f7b110e1fbdde986bd8436d2ca89af75964750e35cf3733fb87ae31a76"
+}

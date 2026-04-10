@@ -1,0 +1,79 @@
+{
+  "requested_owner": "azure",
+  "package_count": 28,
+  "canonical_repo_count": 21,
+  "sample_repo_slugs": [
+    "Azure/WALinuxAgent",
+    "Azure/azure-cli",
+    "Azure/azure-cosmos-python",
+    "Azure/azure-cosmos-table-python",
+    "Azure/azure-data-lake-store-python",
+    "Azure/azure-devops-cli-extension",
+    "Azure/azure-functions-devops-build",
+    "Azure/azure-kusto-python",
+    "Azure/azure-multiapi-storage-python",
+    "Azure/azure-pipeline-go",
+    "Azure/azure-python-devtools",
+    "Azure/azure-sdk-for-go",
+    "Azure/azure-sdk-for-python",
+    "Azure/azure-storage-blob-go",
+    "Azure/azure-uamqp-python",
+    "Azure/go-ansiterm",
+    "Azure/go-autorest",
+    "Azure/go-ntlmssp",
+    "Azure/msrest-for-python",
+    "Azure/msrestazure-for-python"
+  ],
+  "sample_package_ids": [
+    "azure-cli@2.45.0-1",
+    "golang-github-azure-azure-pipeline-go-dev@0.2.3-1",
+    "golang-github-azure-azure-sdk-for-go-dev@68.0.0-2",
+    "golang-github-azure-azure-storage-blob-go-dev@0.15.0-1",
+    "golang-github-azure-go-ansiterm-dev@0.0~git20210617.d185dfc-2",
+    "golang-github-azure-go-autorest-dev@14.2.0+git20220726.711dde1-1",
+    "golang-github-azure-go-ntlmssp-dev@0.0~git20220621.cb9428e-1",
+    "python-azure-doc@20230112+git-1",
+    "python3-azext-devops@0.26.0-1",
+    "python3-azure-cli-core@2.45.0-1",
+    "python3-azure-cli-telemetry@2.45.0-1",
+    "python3-azure-cli-testsdk@2.45.0-1",
+    "python3-azure-cli@2.45.0-1",
+    "python3-azure-cosmos@3.1.1-5",
+    "python3-azure-cosmosdb-table@1.0.5+git20191025-6",
+    "python3-azure-datalake-store@0.0.52-2",
+    "python3-azure-devtools@1.2.0-4",
+    "python3-azure-functions-devops-build@0.0.22-6",
+    "python3-azure-kusto-data@4.1.1-1",
+    "python3-azure-multiapi-storage@1.0.0-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-prompt.txt",
+  "registry_path": "pipeline/institutions.json",
+  "result_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-result.json",
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "likely_institutional_owner": true,
+      "confidence": "high",
+      "recommended_registry_action": "add_alias_to_existing_institution",
+      "institution_name": "Microsoft",
+      "institution_kind": "corporation",
+      "suggested_institution_slug": "microsoft",
+      "suggested_primary_github_owner": "microsoft",
+      "suggested_github_owner_aliases": [
+        "azure"
+      ],
+      "suggested_domains": [
+        "microsoft.com"
+      ],
+      "existing_registry_institution_slug": "microsoft",
+      "rationale": "`azure` is Microsoft's GitHub organization for Azure-related software and should be treated as an alias of the existing Microsoft registry entry."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gstreamer1.0-gtk3@1.22.0-5+deb12u3",
+  "homepage": "https://gstreamer.freedesktop.org",
+  "maintainer": "Maintainers of GStreamer packages <gst-plugins-good1.0@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7ad741f8314d8bd51f3efa7a39eb40c856844f9ca2c640e04af99762dd57040c",
+  "raw_entry": "Package: gstreamer1.0-gtk3\nSource: gst-plugins-good1.0\nVersion: 1.22.0-5+deb12u3\nInstalled-Size: 189\nMaintainer: Maintainers of GStreamer packages <gst-plugins-good1.0@packages.debian.org>\nArchitecture: amd64\nReplaces: gstreamer1.0-plugins-bad (<< 1.13.1)\nProvides: gstreamer1.0-videosink\nDepends: libc6 (>= 2.4), libcairo2 (>= 1.10.0), libglib2.0-0 (>= 2.62), libgstreamer-gl1.0-0 (>= 1.22.0), libgstreamer-plugins-base1.0-0 (>= 1.22.0), libgstreamer1.0-0 (>= 1.22.0), libgtk-3-0 (>= 3.16.2)\nBreaks: gstreamer1.0-plugins-bad (<< 1.13.1)\nDescription: GStreamer plugin for GTK+3\nMulti-Arch: same\nHomepage: https://gstreamer.freedesktop.org\nDescription-md5: c79f4ede217ec8cc138bb67e7e775fde\nGstreamer-Elements: gtkglsink, gtksink\nGstreamer-Version: 1.22\nTag: uitoolkit::gtk\nSection: graphics\nPriority: optional\nFilename: pool/main/g/gst-plugins-good1.0/gstreamer1.0-gtk3_1.22.0-5+deb12u3_amd64.deb\nSize: 92868\nMD5sum: 599e081c841d813a360544786a47c900\nSHA256: 7ad741f8314d8bd51f3efa7a39eb40c856844f9ca2c640e04af99762dd57040c"
+}

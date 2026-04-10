@@ -1,0 +1,8 @@
+{
+  "package_id": "gnubg@1.07.001-1+b1",
+  "homepage": "https://www.gnu.org/software/gnubg/",
+  "maintainer": "Russ Allbery <rra@debian.org>",
+  "original_maintainer": null,
+  "sha256": "270f94c93e2548b8804723e98b15f3675d61fdab02e9d35125c0d660fc2d47b2",
+  "raw_entry": "Package: gnubg\nSource: gnubg (1.07.001-1)\nVersion: 1.07.001-1+b1\nInstalled-Size: 2711\nMaintainer: Russ Allbery <rra@debian.org>\nArchitecture: amd64\nReplaces: gnubg-data (<< 0.90+20120127-1~)\nDepends: gnubg-data (= 1.07.001-1), debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34), libcairo2 (>= 1.2.4), libcanberra-gtk0 (>= 0.2), libcanberra0 (>= 0.2), libcurl4 (>= 7.16.2), libfreetype6 (>= 2.2.1), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0 (>= 2.37.3), libgmp10 (>= 2:6.2.1+dfsg1), libgtk2.0-0 (>= 2.24.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libpng16-16 (>= 1.6.2-1), libpython3.11 (>= 3.11.0), libreadline8 (>= 6.0), libsqlite3-0 (>= 3.5.9)\nSuggests: sensible-utils\nDescription: graphical or console backgammon program with analysis\nHomepage: https://www.gnu.org/software/gnubg/\nDescription-md5: b33dfee3416c204f55eea43bc48fd18c\nTag: game::board, implemented-in::c, interface::3d, interface::graphical,\n interface::text-mode, interface::x11, junior::games-gl, role::program,\n suite::gnu, uitoolkit::gtk, uitoolkit::ncurses, use::gameplaying,\n x11::application\nSection: games\nPriority: optional\nFilename: pool/main/g/gnubg/gnubg_1.07.001-1+b1_amd64.deb\nSize: 1084096\nMD5sum: 36e256502cb38578db12a6be8fbabbda\nSHA256: 270f94c93e2548b8804723e98b15f3675d61fdab02e9d35125c0d660fc2d47b2"
+}

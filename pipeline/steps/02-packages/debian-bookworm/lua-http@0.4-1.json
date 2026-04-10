@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-http@0.4-1",
+  "homepage": "https://github.com/daurnimator/lua-http",
+  "maintainer": "Ondřej Surý <ondrej@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a574f84929c66390be24ff09e8c6ec70b853b12fe347a0b654f08393eda116ff",
+  "raw_entry": "Package: lua-http\nVersion: 0.4-1\nInstalled-Size: 405\nMaintainer: Ondřej Surý <ondrej@debian.org>\nArchitecture: all\nProvides: lua5.1-http, lua5.2-http, lua5.3-http\nDepends: lua-basexx (>= 0.2), lua-binaryheap, lua-bit32, lua-compat53 (>= 0.3), lua-cqueues (>= 20161214), lua-fifo, lua-lpeg-patterns (>= 0.3), lua-luaossl (>= 20161208)\nBreaks: knot-resolver-module-http (<< 1.2.0~)\nDescription: HTTP library for Lua\nHomepage: https://github.com/daurnimator/lua-http\nDescription-md5: ba8fe4f7f3eb454bb2f9442f66e88048\nLua-Versions: 5.1 5.2 5.3\nSection: interpreters\nPriority: optional\nFilename: pool/main/l/lua-http/lua-http_0.4-1_all.deb\nSize: 67180\nMD5sum: ce22e77536e67d4e8dfe574b1fdbdc3b\nSHA256: a574f84929c66390be24ff09e8c6ec70b853b12fe347a0b654f08393eda116ff"
+}

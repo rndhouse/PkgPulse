@@ -1,0 +1,8 @@
+{
+  "package_id": "php8.1-ldap@8.1.2-1ubuntu2",
+  "homepage": "http://www.php.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian PHP Maintainers <team+pkg-php@tracker.debian.org>",
+  "sha256": "94221dde0db055051355df236999eae2fea8239b5fc9e53f077938440b7a3889",
+  "raw_entry": "Package: php8.1-ldap\nArchitecture: amd64\nVersion: 8.1.2-1ubuntu2\nPriority: optional\nSection: php\nSource: php8.1\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 128\nProvides: php-ldap\nDepends: php-common (>= 1:81~), ucf, php8.1-common (= 8.1.2-1ubuntu2), libc6 (>= 2.14), libldap-2.5-0 (>= 2.5.4)\nFilename: pool/main/p/php8.1/php8.1-ldap_8.1.2-1ubuntu2_amd64.deb\nSize: 34156\nMD5sum: 3139b848b1ce743fcaf81065497ed6b9\nSHA1: 2aef0b12b10abdf523990539917a44934a03b352\nSHA256: 94221dde0db055051355df236999eae2fea8239b5fc9e53f077938440b7a3889\nSHA512: 890da3e87940d168ae49a4c36b6cdbc05d0869319fa4145f2a4772db9325946345c93fa54af7d734525344d4fa1293643707a35846697198efc640c801126fd0\nHomepage: http://www.php.net/\nDescription: LDAP module for PHP\nDescription-md5: 674f8027ec3be9f3e378dd49ab62750a"
+}

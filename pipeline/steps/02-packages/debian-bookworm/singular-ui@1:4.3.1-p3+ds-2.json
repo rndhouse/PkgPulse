@@ -1,0 +1,8 @@
+{
+  "package_id": "singular-ui@1:4.3.1-p3+ds-2",
+  "homepage": "https://www.singular.uni-kl.de/",
+  "maintainer": "Debian Math Team <team+math@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ed2ccfd3a78421114a3bd8b77718a5e97a1e13c5beba41469ccfa66a8001eafd",
+  "raw_entry": "Package: singular-ui\nSource: singular\nVersion: 1:4.3.1-p3+ds-2\nInstalled-Size: 44\nMaintainer: Debian Math Team <team+math@tracker.debian.org>\nArchitecture: amd64\nReplaces: singular (<< 4)\nDepends: libsingular4m3n0 (= 1:4.3.1-p3+ds-2), singular-data (= 1:4.3.1-p3+ds-2), libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg1)\nRecommends: singular-modules (= 1:4.3.1-p3+ds-2)\nSuggests: singular-doc (= 1:4.3.1-p3+ds-2)\nBreaks: singular (<< 4)\nDescription: Computer Algebra System for Polynomial Computations -- console user interface\nMulti-Arch: foreign\nHomepage: https://www.singular.uni-kl.de/\nDescription-md5: 46649e114a9802aedbdad7c903583222\nTag: uitoolkit::ncurses\nSection: math\nPriority: optional\nFilename: pool/main/s/singular/singular-ui_4.3.1-p3+ds-2_amd64.deb\nSize: 12680\nMD5sum: e2208e494f0c65a32b26029de3893f08\nSHA256: ed2ccfd3a78421114a3bd8b77718a5e97a1e13c5beba41469ccfa66a8001eafd"
+}

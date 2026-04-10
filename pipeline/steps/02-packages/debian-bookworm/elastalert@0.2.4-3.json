@@ -1,0 +1,8 @@
+{
+  "package_id": "elastalert@0.2.4-3",
+  "homepage": "https://github.com/Yelp/elastalert",
+  "maintainer": "Freexian Packaging Team <team+freexian@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2a0bc8d34a195337a1c04a8bac1e1bc4f8ea986d9b246ee795d6277f50368344",
+  "raw_entry": "Package: elastalert\nVersion: 0.2.4-3\nInstalled-Size: 441\nMaintainer: Freexian Packaging Team <team+freexian@tracker.debian.org>\nArchitecture: all\nDepends: python3-apscheduler, python3-aws-requests-auth, python3-boto3, python3-cffi-backend-api-min (<= 9729), python3-cffi-backend-api-max (>= 9729), python3-croniter, python3-dateutil, python3-elasticsearch, python3-envparse, python3-exotel, python3-jira, python3-jsonschema (>= 3.0.2), python3-magic, python3-mock, python3-prison (>= 0.1.2), python3-requests, python3-sortedcontainers, python3-staticconf, python3-stomp (>= 5.0.0), python3-texttable, python3-twilio, python3-yaml, python3:any\nSuggests: elastalert-doc\nDescription: easy and flexible alerting with Elasticsearch\nHomepage: https://github.com/Yelp/elastalert\nDescription-md5: 6e1d8da554d197d21ba60240b63fc9d6\nSection: python\nPriority: optional\nFilename: pool/main/e/elastalert/elastalert_0.2.4-3_all.deb\nSize: 85300\nMD5sum: 125ed1b46e439713fcefbead415a6561\nSHA256: 2a0bc8d34a195337a1c04a8bac1e1bc4f8ea986d9b246ee795d6277f50368344"
+}

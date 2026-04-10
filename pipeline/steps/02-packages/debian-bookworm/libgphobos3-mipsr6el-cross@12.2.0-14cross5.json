@@ -1,0 +1,8 @@
+{
+  "package_id": "libgphobos3-mipsr6el-cross@12.2.0-14cross5",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "52fb912cde405deb7c2102492470861e232021ad5857018c7cd1aaef701345ca",
+  "raw_entry": "Package: libgphobos3-mipsr6el-cross\nSource: gcc-12-cross-mipsen (3+c3)\nVersion: 12.2.0-14cross5\nInstalled-Size: 12365\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nReplaces: libgphobos68-mipsr6el-cross\nDepends: gcc-12-cross-base-mipsen (= 12.2.0-14cross5), libc6-mipsr6el-cross (>= 2.36), libgcc-s1-mipsr6el-cross (>= 4.2)\nBreaks: dub (<< 1.16.0-1~)\nDescription: Phobos D standard library (runtime library)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: 2086a0c7f5831c82fec492e812bdd6c1\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-mipsen/libgphobos3-mipsr6el-cross_12.2.0-14cross5_all.deb\nSize: 1523192\nMD5sum: 6f917b74c5f6eb53ceaaedebd0d2f6e2\nSHA256: 52fb912cde405deb7c2102492470861e232021ad5857018c7cd1aaef701345ca"
+}

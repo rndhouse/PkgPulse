@@ -1,0 +1,8 @@
+{
+  "package_id": "initscripts@3.06-4",
+  "homepage": "https://github.com/slicer69/sysvinit",
+  "maintainer": "Debian sysvinit maintainers <debian-init-diversity@chiark.greenend.org.uk>",
+  "original_maintainer": null,
+  "sha256": "a83b40eb46250597d315531cdf82d774227cc1c9b03966737de08602a6af02ef",
+  "raw_entry": "Package: initscripts\nSource: sysvinit\nVersion: 3.06-4\nInstalled-Size: 177\nMaintainer: Debian sysvinit maintainers <debian-init-diversity@chiark.greenend.org.uk>\nArchitecture: all\nDepends: sysvinit-utils (>= 3.05-1), sysv-rc | file-rc | openrc\nRecommends: e2fsprogs, psmisc\nDescription: scripts for initializing and shutting down the system\nMulti-Arch: foreign\nHomepage: https://github.com/slicer69/sysvinit\nDescription-md5: db9003c179cd2a623493209da58ea2ea\nTag: admin::boot, implemented-in::shell, interface::commandline,\n interface::daemon, role::program, scope::utility, use::configuring\nSection: admin\nPriority: optional\nFilename: pool/main/s/sysvinit/initscripts_3.06-4_all.deb\nSize: 61396\nMD5sum: 3c52e04deb27e19c435159ebd6a885d5\nSHA256: a83b40eb46250597d315531cdf82d774227cc1c9b03966737de08602a6af02ef"
+}

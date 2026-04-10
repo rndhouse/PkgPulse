@@ -1,0 +1,8 @@
+{
+  "package_id": "libhdf5-hl-100@1.10.8+repack1-1",
+  "homepage": "http://hdfgroup.org/HDF5/",
+  "maintainer": "Gilles Filippini <pini@debian.org>",
+  "original_maintainer": null,
+  "sha256": "537517ed259bb6178454530f9c54ea06279acc9d80c1760572dfb9603d6e747d",
+  "raw_entry": "Package: libhdf5-hl-100\nSource: hdf5\nVersion: 1.10.8+repack1-1\nInstalled-Size: 184\nMaintainer: Gilles Filippini <pini@debian.org>\nArchitecture: amd64\nReplaces: libhdf5-100, libhdf5-101, libhdf5-102, libhdf5-103 (<< 1.10.5)\nDepends: libc6 (>= 2.14), libhdf5-103-1\nConflicts: libhdf5-100, libhdf5-101, libhdf5-102, libhdf5-103 (<< 1.10.5)\nDescription: HDF5 High Level runtime files - serial version\nMulti-Arch: same\nHomepage: http://hdfgroup.org/HDF5/\nDescription-md5: c9045d102978306f9b038586e565d46d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/h/hdf5/libhdf5-hl-100_1.10.8+repack1-1_amd64.deb\nSize: 67788\nMD5sum: 16fd3bf27d8e53d8f65f5fe2b4585dbb\nSHA256: 537517ed259bb6178454530f9c54ea06279acc9d80c1760572dfb9603d6e747d"
+}

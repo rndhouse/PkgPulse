@@ -1,0 +1,8 @@
+{
+  "package_id": "cloudflare-ddns@2.0.0-4",
+  "homepage": "https://github.com/Tachi107/cloudflare-ddns",
+  "maintainer": "Andrea Pappacoda <andrea@pappacoda.it>",
+  "original_maintainer": null,
+  "sha256": "c97eb8a5ff810fe65fca7dcea72f3e690463a0c2e213eb1ec8c54313bd64c3c1",
+  "raw_entry": "Package: cloudflare-ddns\nVersion: 2.0.0-4\nInstalled-Size: 96\nMaintainer: Andrea Pappacoda <andrea@pappacoda.it>\nArchitecture: amd64\nDepends: systemd | systemd-standalone-sysusers | systemd-sysusers, libc6 (>= 2.34), libcloudflare-ddns2 (>= 2.0.0), libcurl4 (>= 7.16.2), libgcc-s1 (>= 3.0), libinireader0 (>= 48), libsimdjson14 (>= 2.0.1), libstdc++6 (>= 5.2)\nRecommends: systemd | systemd-standalone-sysusers | opensysusers\nDescription: dynamically update a DNS record using Cloudflare\nMulti-Arch: foreign\nHomepage: https://github.com/Tachi107/cloudflare-ddns\nDescription-md5: cd908e7e249f9606ba9f2c2355b19720\nTag: implemented-in::c++, interface::daemon, role::program\nSection: admin\nPriority: optional\nFilename: pool/main/c/cloudflare-ddns/cloudflare-ddns_2.0.0-4_amd64.deb\nSize: 25636\nMD5sum: e16fbef54d35b1822adc17ae75431e7d\nSHA256: c97eb8a5ff810fe65fca7dcea72f3e690463a0c2e213eb1ec8c54313bd64c3c1"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-online-accounts@3.46.0-1",
+  "homepage": "https://wiki.gnome.org/Projects/GnomeOnlineAccounts",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "36b0136075adc070eb4f59d90f34a8dd80e4d5871a51c9aa0a8b44af65fbb821",
+  "raw_entry": "Package: gnome-online-accounts\nVersion: 3.46.0-1\nInstalled-Size: 314\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libgoa-1.0-0b (= 3.46.0-1), libgoa-backend-1.0-1 (= 3.46.0-1), libc6 (>= 2.34), libgcr-base-3-1 (>= 3.8.0), libglib2.0-0 (>= 2.67.4), libkrb5-3 (>= 1.9+dfsg~beta1), librest-1.0-0 (>= 0.9.1-2), libwebkit2gtk-4.1-0 (>= 2.33.1)\nRecommends: gnome-control-center (>= 3.6.1) | budgie-control-center | unity-control-center\nBreaks: evolution-data-server (<< 3.22.3)\nDescription: service to manage online accounts for the GNOME desktop\nHomepage: https://wiki.gnome.org/Projects/GnomeOnlineAccounts\nDescription-md5: 2a3412e9db58c2b690fa29b5010f0199\nTag: interface::daemon, interface::graphical, interface::x11, role::program,\n suite::gnome, uitoolkit::gtk\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gnome-online-accounts/gnome-online-accounts_3.46.0-1_amd64.deb\nSize: 89668\nMD5sum: 523be7d4e2c0dd4c2dac111d386d20cb\nSHA256: 36b0136075adc070eb4f59d90f34a8dd80e4d5871a51c9aa0a8b44af65fbb821"
+}

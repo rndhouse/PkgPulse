@@ -1,0 +1,8 @@
+{
+  "package_id": "libvips-dev@8.14.1-3+deb12u2",
+  "homepage": "https://libvips.github.io/libvips/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2cda99fadf18991cf44a3f4f2027f023de0f5f805155a1a6c3895939c6c4843d",
+  "raw_entry": "Package: libvips-dev\nSource: vips\nVersion: 8.14.1-3+deb12u2\nInstalled-Size: 2365\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nDepends: libvips42 (= 8.14.1-3+deb12u2), gir1.2-vips-8.0 (= 8.14.1-3+deb12u2), libjpeg-dev, libtiff-dev, zlib1g-dev, libfftw3-dev | fftw3-dev, liblcms2-dev, libpng-dev, libmagickcore-dev, libmagickwand-dev, libfreetype-dev, libpango1.0-dev, libfontconfig-dev, libglib2.0-dev, libice-dev, gettext, pkgconf, liborc-0.4-dev, libopenexr-dev, libmatio-dev, libexpat1-dev, libcfitsio-dev, libopenslide-dev, libwebp-dev, libgsf-1-dev, libcgif-dev, libpoppler-glib-dev, librsvg2-dev, libjxl-dev, libimagequant-dev, libheif-dev\nRecommends: libvips-doc, libvips-tools\nSuggests: nip2\nDescription: image processing system good for very large ones (dev)\nHomepage: https://libvips.github.io/libvips/\nDescription-md5: fdedcdb493e10121cc5a689301c664e1\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/v/vips/libvips-dev_8.14.1-3+deb12u2_amd64.deb\nSize: 269264\nMD5sum: eda58a20ef426f2368ec109e3e501908\nSHA256: 2cda99fadf18991cf44a3f4f2027f023de0f5f805155a1a6c3895939c6c4843d"
+}

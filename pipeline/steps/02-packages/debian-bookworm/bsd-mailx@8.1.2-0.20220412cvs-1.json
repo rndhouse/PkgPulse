@@ -1,0 +1,8 @@
+{
+  "package_id": "bsd-mailx@8.1.2-0.20220412cvs-1",
+  "homepage": null,
+  "maintainer": "Robert Luberda <robert@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c7e69517fefd7b086d6e8f7a7c4cc24318fe48e42f1da5ee13210a716eb912af",
+  "raw_entry": "Package: bsd-mailx\nVersion: 8.1.2-0.20220412cvs-1\nInstalled-Size: 175\nMaintainer: Robert Luberda <robert@debian.org>\nArchitecture: amd64\nProvides: mail-reader, mailx\nDepends: default-mta | mail-transport-agent, libbsd0 (>= 0.11.0), libc6 (>= 2.33), liblockfile1 (>= 1.0)\nDescription: simple mail user agent\nDescription-md5: e80062c2ba1e87064c776affd111f9bb\nTag: implemented-in::c, interface::commandline, mail::smtp, mail::user-agent,\n network::client, protocol::smtp, role::program, suite::bsd,\n works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/b/bsd-mailx/bsd-mailx_8.1.2-0.20220412cvs-1_amd64.deb\nSize: 90364\nMD5sum: 1fecec48dae36a9fa33445d68c3ba849\nSHA256: c7e69517fefd7b086d6e8f7a7c4cc24318fe48e42f1da5ee13210a716eb912af"
+}

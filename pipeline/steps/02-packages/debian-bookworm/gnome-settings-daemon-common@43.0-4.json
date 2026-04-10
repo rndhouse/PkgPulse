@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-settings-daemon-common@43.0-4",
+  "homepage": null,
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5ce49712de82e10d77c60908738c8786c586840acc8b7601313b455c9cff8726",
+  "raw_entry": "Package: gnome-settings-daemon-common\nSource: gnome-settings-daemon\nVersion: 43.0-4\nInstalled-Size: 4938\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: gnome-settings-daemon (<< 3.30.1.2-2~), gnome-settings-daemon-schemas (<< 3.30.1.2-2~)\nProvides: gnome-settings-daemon-schemas (= 43.0-4)\nDepends: dconf-gsettings-backend | gsettings-backend\nBreaks: gnome-settings-daemon (<< 3.30.1.2-2~), gnome-settings-daemon-schemas (<< 3.30.1.2-2~)\nDescription: daemon handling the GNOME session settings - common files\nDescription-md5: 24223ecc2ddfc19859537b1014c3f5c3\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gnome-settings-daemon/gnome-settings-daemon-common_43.0-4_all.deb\nSize: 614536\nMD5sum: ac295983de2ec5f928e35f4c75f2ca03\nSHA256: 5ce49712de82e10d77c60908738c8786c586840acc8b7601313b455c9cff8726"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "cyrus-pop3d@3.6.1-4+deb12u4",
+  "homepage": "https://www.cyrusimap.org/",
+  "maintainer": "Debian Cyrus Team <team+cyrus@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "43e2cf5df7da05962ca5b3f8e5d0881e6a9012583cbaf3d1be41522e0b246916",
+  "raw_entry": "Package: cyrus-pop3d\nSource: cyrus-imapd\nVersion: 3.6.1-4+deb12u4\nInstalled-Size: 257\nMaintainer: Debian Cyrus Team <team+cyrus@tracker.debian.org>\nArchitecture: amd64\nProvides: pop3-server\nDepends: cyrus-common (= 3.6.1-4+deb12u4), libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libsasl2-2 (>= 2.1.28+dfsg), libwrap0 (>= 7.6-4~)\nConflicts: pop3-server\nDescription: Cyrus mail system - POP3 support\nHomepage: https://www.cyrusimap.org/\nDescription-md5: 70c2ae7050e6313a16eb7cb9d9341a7f\nTag: interface::daemon, network::server, protocol::pop3, role::metapackage,\n role::program, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/c/cyrus-imapd/cyrus-pop3d_3.6.1-4+deb12u4_amd64.deb\nSize: 121196\nMD5sum: f5957b03092634d5a421e08c163b43d0\nSHA256: 43e2cf5df7da05962ca5b3f8e5d0881e6a9012583cbaf3d1be41522e0b246916"
+}

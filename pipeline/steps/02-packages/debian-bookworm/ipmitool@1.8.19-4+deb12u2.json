@@ -1,0 +1,8 @@
+{
+  "package_id": "ipmitool@1.8.19-4+deb12u2",
+  "homepage": "https://github.com/ipmitool/ipmitool",
+  "maintainer": "Jörg Frings-Fürst <debian@jff.email>",
+  "original_maintainer": null,
+  "sha256": "62fb8c6aa6b27315458ae621e1c80468e5fc513b806617f7247a602369bb8e63",
+  "raw_entry": "Package: ipmitool\nVersion: 1.8.19-4+deb12u2\nInstalled-Size: 6290\nMaintainer: Jörg Frings-Fürst <debian@jff.email>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libfreeipmi17 (>= 1.1.5), libreadline8 (>= 6.0), libssl3 (>= 3.0.0)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: openipmi\nDescription: utility for IPMI control with kernel driver or LAN interface (daemon)\nHomepage: https://github.com/ipmitool/ipmitool\nDescription-md5: 25a9e9b297f6cb408542afe642c815cb\nTag: admin::hardware, implemented-in::c, interface::commandline,\n role::program, scope::utility, uitoolkit::ncurses, use::configuring\nSection: utils\nPriority: optional\nFilename: pool/main/i/ipmitool/ipmitool_1.8.19-4+deb12u2_amd64.deb\nSize: 2003168\nMD5sum: bc3fc676da4098f38afa02626e91dbce\nSHA256: 62fb8c6aa6b27315458ae621e1c80468e5fc513b806617f7247a602369bb8e63"
+}

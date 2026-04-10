@@ -1,0 +1,8 @@
+{
+  "package_id": "snd@23.1-1",
+  "homepage": "https://ccrma.stanford.edu/software/snd/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2699c52e0a0687c04c2b80de7b2b4a01de51124e8c11acc948e63dccee9e9f08",
+  "raw_entry": "Package: snd\nVersion: 23.1-1\nInstalled-Size: 81\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: all\nDepends: snd-common, snd-gui-jack | snd-gui-pulse | snd-nox\nRecommends: snd-doc\nDescription: Sound file editor (metapackage)\nHomepage: https://ccrma.stanford.edu/software/snd/\nDescription-md5: e498de17d7f99331ed10cc3dbdc2ec8b\nTag: devel::lang:scheme, interface::graphical, interface::x11,\n role::metapackage, role::program, uitoolkit::gtk, use::editing,\n use::viewing, works-with::audio, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/s/snd/snd_23.1-1_all.deb\nSize: 67184\nMD5sum: 6ca7c69c587518ade8899bdd494cda7c\nSHA256: 2699c52e0a0687c04c2b80de7b2b4a01de51124e8c11acc948e63dccee9e9f08"
+}

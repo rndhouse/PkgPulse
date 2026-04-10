@@ -1,0 +1,8 @@
+{
+  "package_id": "pdns-backend-tinydns@4.7.3-2",
+  "homepage": "https://www.powerdns.com/",
+  "maintainer": "pdns packagers <pdns@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a85de9a902a4cc84dddf28159c6ec21a4f44d406a5747e02cb2b275783662346",
+  "raw_entry": "Package: pdns-backend-tinydns\nSource: pdns\nVersion: 4.7.3-2\nInstalled-Size: 151\nMaintainer: pdns packagers <pdns@packages.debian.org>\nArchitecture: amd64\nProvides: pdns-backend\nDepends: pdns-server (= 4.7.3-2), libc6 (>= 2.32), libcdb1, libgcc-s1 (>= 3.0), libstdc++6 (>= 11)\nDescription: tinydns compatibility backend for PowerDNS\nHomepage: https://www.powerdns.com/\nDescription-md5: 30cea6209a213c57e7a1c02415b6f86b\nSection: net\nPriority: optional\nFilename: pool/main/p/pdns/pdns-backend-tinydns_4.7.3-2_amd64.deb\nSize: 49404\nMD5sum: d6dbf09036a4780c9c369823af1dbb47\nSHA256: a85de9a902a4cc84dddf28159c6ec21a4f44d406a5747e02cb2b275783662346"
+}

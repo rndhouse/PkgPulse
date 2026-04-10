@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-sha-1-0.9-dev@0.9.8-1+b1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "fbe479aa83bc669259abdd9d144214161c53586c37235ffa827dcf6903d93f48",
+  "raw_entry": "Package: librust-sha-1-0.9-dev\nSource: rust-sha-1-0.9 (0.9.8-1)\nVersion: 0.9.8-1+b1\nInstalled-Size: 69\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: librust-sha-1-0.9.8-dev\nProvides: librust-sha-1+compress-dev (= 0.9.8-1+b1), librust-sha-1+force-soft-dev (= 0.9.8-1+b1), librust-sha-1-0+compress-dev (= 0.9.8-1+b1), librust-sha-1-0+force-soft-dev (= 0.9.8-1+b1), librust-sha-1-0-dev (= 0.9.8-1+b1), librust-sha-1-0.9+compress-dev (= 0.9.8-1+b1), librust-sha-1-0.9+force-soft-dev (= 0.9.8-1+b1), librust-sha-1-0.9.8+compress-dev (= 0.9.8-1+b1), librust-sha-1-0.9.8+force-soft-dev (= 0.9.8-1+b1), librust-sha-1-0.9.8-dev (= 0.9.8-1+b1), librust-sha-1-dev (= 0.9.8-1+b1)\nDepends: librust-block-buffer-0.9+default-dev, librust-cfg-if-1+default-dev, librust-cpufeatures-0.2+default-dev, librust-digest-0.9+default-dev, librust-opaque-debug-0.3+default-dev\nRecommends: librust-sha-1-0.9+std-dev (= 0.9.8-1+b1)\nSuggests: librust-sha-1-0.9+sha1-asm-dev (= 0.9.8-1+b1)\nBreaks: librust-sha-1-0.9.8-dev\nDescription: SHA-1 hash function - Rust source code\nMulti-Arch: same\nDescription-md5: 5b9164e37fc31d029aecd98b73df775d\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-sha-1-0.9/librust-sha-1-0.9-dev_0.9.8-1+b1_amd64.deb\nSize: 15364\nMD5sum: 45209a8638bb7dd61897b3fc68c3b486\nSHA256: fbe479aa83bc669259abdd9d144214161c53586c37235ffa827dcf6903d93f48"
+}

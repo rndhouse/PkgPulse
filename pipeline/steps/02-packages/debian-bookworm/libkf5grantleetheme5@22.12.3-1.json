@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5grantleetheme5@22.12.3-1",
+  "homepage": "https://invent.kde.org/pim/grantleetheme",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8b706b99a175ea7849d06dba00a616109b872b619c669ff1cf238a7f6c48386d",
+  "raw_entry": "Package: libkf5grantleetheme5\nSource: libkf5grantleetheme\nVersion: 22.12.3-1\nInstalled-Size: 256\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: libkf5libkdepim5 (<= 4:16.04)\nProvides: libkf5grantleetheme5-22.12\nDepends: libc6 (>= 2.14), libgrantlee-templates5 (>= 5.2~), libkf5configcore5 (>= 4.97.0), libkf5coreaddons5 (>= 4.97.0), libkf5i18n5 (>= 5.99.0~), libkf5newstuffwidgets5 (>= 5.99.0~), libkf5widgetsaddons5 (>= 4.96.0), libkf5xmlgui5 (>= 4.96.0), libqt5core5a (>= 5.15.2~), libqt5widgets5 (>= 5.15.2~), libstdc++6 (>= 5)\nRecommends: libkf5grantleetheme-plugins (= 22.12.3-1)\nBreaks: libkf5libkdepim5 (<= 4:16.04)\nDescription: KDE PIM grantlee theme support - library\nMulti-Arch: same\nHomepage: https://invent.kde.org/pim/grantleetheme\nDescription-md5: 1f5691859f111ae0c61fc219d811ab53\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libk/libkf5grantleetheme/libkf5grantleetheme5_22.12.3-1_amd64.deb\nSize: 38092\nMD5sum: b7d38997704df4b70413c5d32888ab64\nSHA256: 8b706b99a175ea7849d06dba00a616109b872b619c669ff1cf238a7f6c48386d"
+}

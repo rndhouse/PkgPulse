@@ -1,0 +1,8 @@
+{
+  "package_id": "g++@4:11.2.0-1ubuntu1",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "693080e6d1648f521183c1fa5fcfdd2d357a87f5872511ec12792d9dfe1effdb",
+  "raw_entry": "Package: g++\nArchitecture: amd64\nVersion: 4:11.2.0-1ubuntu1\nPriority: optional\nSection: devel\nSource: gcc-defaults (1.193ubuntu1)\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 16\nProvides: c++-compiler, g++-x86-64-linux-gnu (= 4:11.2.0-1ubuntu1)\nDepends: cpp (= 4:11.2.0-1ubuntu1), gcc (= 4:11.2.0-1ubuntu1), g++-11 (>= 11.2.0-1~), gcc-11 (>= 11.2.0-1~)\nSuggests: g++-multilib\nFilename: pool/main/g/gcc-defaults/g++_11.2.0-1ubuntu1_amd64.deb\nSize: 1412\nMD5sum: 127337edec010d07a97edc6e40d99fee\nSHA1: 882f7a2a389a829715aad77774b752fa4feb92c1\nSHA256: 693080e6d1648f521183c1fa5fcfdd2d357a87f5872511ec12792d9dfe1effdb\nSHA512: a5153251990f554fd7891fe974ea602cf00f0a800542bedc2db1386122112d009d0d2b664103fdc7ce90651b9450b423bd7de82ee2ffd1c6b20864276c19e85a\nDescription: GNU C++ compiler\nTask: ubuntustudio-video, ubuntustudio-publishing, ubuntu-mate-core, ubuntu-mate-desktop\nDescription-md5: 4d44b18774ae5123b7c3f70d940cf655\nBuild-Essential: yes"
+}

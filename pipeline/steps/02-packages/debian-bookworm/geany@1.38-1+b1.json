@@ -1,0 +1,8 @@
+{
+  "package_id": "geany@1.38-1+b1",
+  "homepage": "http://www.geany.org",
+  "maintainer": "Geany Packaging Team <pkg-geany-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c4f5c4bf9aa91fdc3625752fd3f6904223e04eda72f8cf2a51f9701eb80ce583",
+  "raw_entry": "Package: geany\nSource: geany (1.38-1)\nVersion: 1.38-1+b1\nInstalled-Size: 4063\nMaintainer: Geany Packaging Team <pkg-geany-team@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: geany-abi-18432, geany-api-240\nDepends: libatk1.0-0 (>= 1.12.4), libc6 (>= 2.34), libcairo2 (>= 1.8.0), libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.63.1), libgtk-3-0 (>= 3.21.5), libpango-1.0-0 (>= 1.20.0), libpangocairo-1.0-0 (>= 1.14.0), libstdc++6 (>= 11), geany-common (= 1.38-1)\nRecommends: sensible-utils\nSuggests: libvte9, doc-base\nBreaks: geany-plugins-common (<< 0.21)\nDescription: fast and lightweight IDE\nHomepage: http://www.geany.org\nDescription-md5: c0d5bdfd9932e3c9874301db29cfafa1\nTag: devel::editor, devel::ide, implemented-in::c, interface::graphical,\n interface::x11, role::program, uitoolkit::gtk, use::editing,\n works-with::software:source, works-with::text, works-with::unicode,\n x11::application\nSection: devel\nPriority: optional\nFilename: pool/main/g/geany/geany_1.38-1+b1_amd64.deb\nSize: 1721584\nMD5sum: 4e55819b8c3fb9a9cf27a3c620404ba0\nSHA256: c4f5c4bf9aa91fdc3625752fd3f6904223e04eda72f8cf2a51f9701eb80ce583"
+}

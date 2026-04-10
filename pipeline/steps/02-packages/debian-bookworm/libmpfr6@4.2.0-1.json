@@ -1,0 +1,8 @@
+{
+  "package_id": "libmpfr6@4.2.0-1",
+  "homepage": "https://www.mpfr.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "37b7a2b4e78890b6a074777f27b96c84f58e81558ba08410c2b6c0ca4a4ad77b",
+  "raw_entry": "Package: libmpfr6\nSource: mpfr4\nVersion: 4.2.0-1\nInstalled-Size: 1177\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libgmp10 (>= 2:6.2.1+dfsg1)\nBreaks: libcgal13 (<< 4.11-2+b1), libflint-2.5.2 (<< 2.5.2-17+b2), libgiac0 (<< 1.2.3.57+dfsg1-2+b4), libgmp3 (<< 4.1.4-3), libmpc3 (<< 1.1.0-1~), libnormaliz3 (<< 3.5.1+ds-4), sagemath (<< 8.1-2+b2)\nDescription: multiple precision floating-point computation\nMulti-Arch: same\nHomepage: https://www.mpfr.org/\nDescription-md5: 97d2af3ed9ac83dc3fdaf77a6b27a294\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/mpfr4/libmpfr6_4.2.0-1_amd64.deb\nSize: 700900\nMD5sum: 123b9bedbbff443884957045b7228f83\nSHA256: 37b7a2b4e78890b6a074777f27b96c84f58e81558ba08410c2b6c0ca4a4ad77b"
+}

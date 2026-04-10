@@ -1,0 +1,8 @@
+{
+  "package_id": "libopenal1@1:1.19.1-2",
+  "homepage": "http://kcat.strangesoft.net/openal.html",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b027d29d37786e4dacb21a7268e911566efb09f5a20facc66c57dd22a7c31e83",
+  "raw_entry": "Package: libopenal1\nSource: openal-soft\nVersion: 1:1.19.1-2\nInstalled-Size: 963\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libopenal-data (= 1:1.19.1-2), libc6 (>= 2.27), libsndio7.0 (>= 1.1.0)\nRecommends: libasound2 (>= 1.0.16), libpulse0 (>= 0.99.1)\nSuggests: libportaudio2 (>= 19+svn20101113)\nDescription: Software implementation of the OpenAL audio API (shared library)\nMulti-Arch: same\nHomepage: http://kcat.strangesoft.net/openal.html\nDescription-md5: 6c583bdfdc4c7b37bbd96c94be753ea6\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/openal-soft/libopenal1_1.19.1-2_amd64.deb\nSize: 500936\nMD5sum: bd9c3a4f4839ce83d6f26274142059d4\nSHA256: b027d29d37786e4dacb21a7268e911566efb09f5a20facc66c57dd22a7c31e83"
+}

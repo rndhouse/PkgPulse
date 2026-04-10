@@ -1,0 +1,8 @@
+{
+  "package_id": "systemd-sysv@249.11-0ubuntu3",
+  "homepage": "https://www.freedesktop.org/wiki/Software/systemd",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "sha256": "d17e3a74a2c40f1f0d97c1ec00e747ac280b611bef73f955884ceaf084f9d958",
+  "raw_entry": "Package: systemd-sysv\nArchitecture: amd64\nVersion: 249.11-0ubuntu3\nMulti-Arch: foreign\nPriority: important\nSection: admin\nSource: systemd\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 194\nPre-Depends: systemd\nDepends: systemd (= 249.11-0ubuntu3)\nRecommends: libpam-systemd, libnss-systemd\nConflicts: file-rc, systemd-shim, sysvinit-core\nReplaces: sysvinit-core\nFilename: pool/main/s/systemd/systemd-sysv_249.11-0ubuntu3_amd64.deb\nSize: 10460\nMD5sum: 9516eea015cfd15b1d4d3a273c151e54\nSHA1: 6e9078fff3512800713734d05876b57b506a7c10\nSHA256: d17e3a74a2c40f1f0d97c1ec00e747ac280b611bef73f955884ceaf084f9d958\nSHA512: 50d812bc4a5f6ed11e229d074795b9305a277e97c84e3aa8553df4851e863973e58fdccecc3ebb11321b16a06a89888d769aa5d93f3e88e6932c66428cb0845b\nHomepage: https://www.freedesktop.org/wiki/Software/systemd\nDescription: system and service manager - SysV links\nTask: minimal, server-minimal\nDescription-md5: b0c2db4da8d807aa3f83a2977e491907"
+}

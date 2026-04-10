@@ -1,0 +1,8 @@
+{
+  "package_id": "ariba@2.14.6+ds-5+b1",
+  "homepage": "https://github.com/sanger-pathogens/ariba",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8088fc561585993547cc7b1c332ed34e72e75390d566486c1b9fc7e378a4beb6",
+  "raw_entry": "Package: ariba\nSource: ariba (2.14.6+ds-5)\nVersion: 2.14.6+ds-5+b1\nInstalled-Size: 20451\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: fastaq, python3 (<< 3.12), python3 (>= 3.11~), python3-biopython, python3-bs4, python3-dendropy, python3-matplotlib, python3-pymummer, python3-pysam, python3:any, libc6 (>= 2.14), libfml0 (>= 0.1), libgcc-s1 (>= 3.0), libminimap0 (>= 0.2), libstdc++6 (>= 5.2), zlib1g (>= 1:1.1.4), bowtie2, cd-hit, mash, mummer, python3-tk\nSuggests: spades\nDescription: Antibiotic Resistance Identification By Assembly\nHomepage: https://github.com/sanger-pathogens/ariba\nDescription-md5: 4d8147ab9fb44c5b4617a970175bc18d\nTag: biology::nucleic-acids, field::biology, field::biology:bioinformatics,\n implemented-in::python, interface::commandline, role::program,\n scope::application, use::analysing\nSection: science\nPriority: optional\nFilename: pool/main/a/ariba/ariba_2.14.6+ds-5+b1_amd64.deb\nSize: 1955700\nMD5sum: 88294a49bef761bf606351ec157c8106\nSHA256: 8088fc561585993547cc7b1c332ed34e72e75390d566486c1b9fc7e378a4beb6"
+}

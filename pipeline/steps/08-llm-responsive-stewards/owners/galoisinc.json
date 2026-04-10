@@ -1,0 +1,66 @@
+{
+  "requested_owner": "galoisinc",
+  "package_count": 19,
+  "canonical_repo_count": 6,
+  "sample_repo_slugs": [
+    "GaloisInc/bv-sized",
+    "GaloisInc/cereal",
+    "GaloisInc/lumberjack",
+    "GaloisInc/mime",
+    "GaloisInc/parameterized-utils",
+    "GaloisInc/what4"
+  ],
+  "sample_package_ids": [
+    "haskell-what4-utils@1.3-4+b3",
+    "libghc-bv-sized-dev@1.0.4-2+b4",
+    "libghc-bv-sized-doc@1.0.4-2",
+    "libghc-bv-sized-prof@1.0.4-2+b4",
+    "libghc-cereal-dev@0.5.8.3-1",
+    "libghc-cereal-doc@0.5.8.3-1",
+    "libghc-cereal-prof@0.5.8.3-1",
+    "libghc-lumberjack-dev@1.0.1.0-2+b1",
+    "libghc-lumberjack-doc@1.0.1.0-2",
+    "libghc-lumberjack-prof@1.0.1.0-2+b1",
+    "libghc-mime-dev@0.4.0.2-9+b2",
+    "libghc-mime-doc@0.4.0.2-9",
+    "libghc-mime-prof@0.4.0.2-9+b2",
+    "libghc-parameterized-utils-dev@2.1.5.0-2+b4",
+    "libghc-parameterized-utils-doc@2.1.5.0-2",
+    "libghc-parameterized-utils-prof@2.1.5.0-2+b4",
+    "libghc-what4-dev@1.3-4+b3",
+    "libghc-what4-doc@1.3-4",
+    "libghc-what4-prof@1.3-4+b3"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0002",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stderr.txt",
+  "batch_elapsed_ms": 211855,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "GaloisInc",
+      "responsive_steward_kind": "corporation",
+      "suggested_responsive_steward_slug": "galoisinc",
+      "suggested_primary_github_owner": "galoisinc",
+      "suggested_github_owner_aliases": [
+        "galoisinc"
+      ],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": ""
+    }
+  }
+}

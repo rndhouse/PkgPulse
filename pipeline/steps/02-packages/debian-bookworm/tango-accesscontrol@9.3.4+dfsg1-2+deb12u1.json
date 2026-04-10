@@ -1,0 +1,8 @@
+{
+  "package_id": "tango-accesscontrol@9.3.4+dfsg1-2+deb12u1",
+  "homepage": "https://www.tango-controls.org",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e1eb00568d9588e44918471eb00ec4217983ae46b4316d389a37792e8de5a9c1",
+  "raw_entry": "Package: tango-accesscontrol\nSource: tango\nVersion: 9.3.4+dfsg1-2+deb12u1\nInstalled-Size: 381\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libtango-tools, lsb-base, tango-db, tango-starter, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libmariadb3 (>= 3.0.0), libomniorb4-2 (>= 4.2.5+ds1), libomnithread4 (>= 4.2.5+ds1), libstdc++6 (>= 11), libtango9 (>= 9.3.4+dfsg1)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: TANGO distributed control system - accesscontrol server\nHomepage: https://www.tango-controls.org\nDescription-md5: 03721f413a8fb2f906b89e11ef7b6c90\nTag: network::server, role::program\nSection: net\nPriority: optional\nFilename: pool/main/t/tango/tango-accesscontrol_9.3.4+dfsg1-2+deb12u1_amd64.deb\nSize: 76056\nMD5sum: 7d33a74cfb1905b6c30271435620adcf\nSHA256: e1eb00568d9588e44918471eb00ec4217983ae46b4316d389a37792e8de5a9c1"
+}

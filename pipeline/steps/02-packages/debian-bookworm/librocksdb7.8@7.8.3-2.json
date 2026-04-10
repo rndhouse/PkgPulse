@@ -1,0 +1,8 @@
+{
+  "package_id": "librocksdb7.8@7.8.3-2",
+  "homepage": "https://rocksdb.org/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4cb7fe0c53dc15ca02ff6d077f72c0e8e0f2f3d91b725c03cccc6f5121184503",
+  "raw_entry": "Package: librocksdb7.8\nSource: rocksdb\nVersion: 7.8.3-2\nInstalled-Size: 11250\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nDepends: libbz2-1.0, libc6 (>= 2.34), libgcc-s1 (>= 3.4), libgflags2.2 (>= 2.2.2), liblz4-1 (>= 0.0~r130), libsnappy1v5 (>= 1.1.9), libstdc++6 (>= 12), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.2.0)\nDescription: persistent Key-Value Store for Flash and RAM Storage\nHomepage: https://rocksdb.org/\nDescription-md5: d178a472e7f7b49538d13b54a710cbdb\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/r/rocksdb/librocksdb7.8_7.8.3-2_amd64.deb\nSize: 3155372\nMD5sum: ed175d00bf95861752e068e563c85df2\nSHA256: 4cb7fe0c53dc15ca02ff6d077f72c0e8e0f2f3d91b725c03cccc6f5121184503"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-mipsn32r6el-cross@2.36-8cross2",
+  "homepage": null,
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "caf55778cf83e2de6db083d918dc8a0348b43e4522f3cb9db6dd6ceaa0269e17",
+  "raw_entry": "Package: libc6-mipsn32r6el-cross\nSource: cross-toolchain-base-mipsen (24)\nVersion: 2.36-8cross2\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: all\nProvides: libc6-mipsn32r6el-dcv1\nDescription: GNU C Library: Shared libraries (for cross-compiling)\nMulti-Arch: foreign\nBuilt-Using: binutils (= 2.40-2), linux (= 6.1.8-1), gcc-12 (= 12.2.0-14), glibc (= 2.36-8)\nDescription-md5: b266351f0a5ff19b39a85a1e2ab438d7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/cross-toolchain-base-mipsen/libc6-mipsn32r6el-cross_2.36-8cross2_all.deb\nSize: 1008852\nMD5sum: 01b592b43c80d7476ee5a3719a02e359\nSHA256: caf55778cf83e2de6db083d918dc8a0348b43e4522f3cb9db6dd6ceaa0269e17"
+}

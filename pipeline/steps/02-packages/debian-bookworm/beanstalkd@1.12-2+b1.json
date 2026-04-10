@@ -1,0 +1,8 @@
+{
+  "package_id": "beanstalkd@1.12-2+b1",
+  "homepage": "https://github.com/beanstalkd/beanstalkd",
+  "maintainer": "Gregory Potamianos <greg.potamianos@gmail.com>",
+  "original_maintainer": null,
+  "sha256": "4e304a28e87d0dc7581d213c6994b940b3d7a92056920a3107ef894e554ce44a",
+  "raw_entry": "Package: beanstalkd\nSource: beanstalkd (1.12-2)\nVersion: 1.12-2+b1\nInstalled-Size: 130\nMaintainer: Gregory Potamianos <greg.potamianos@gmail.com>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libsystemd0, adduser, netbase, lsb-base (>= 3.0-6)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: doc-base\nDescription: simple, in-memory, workqueue service\nHomepage: https://github.com/beanstalkd/beanstalkd\nDescription-md5: c5918527026b57dc76d8a8c9e30ecf13\nTag: implemented-in::c, interface::daemon, network::server, network::service,\n role::program, works-with::software:running\nSection: net\nPriority: optional\nFilename: pool/main/b/beanstalkd/beanstalkd_1.12-2+b1_amd64.deb\nSize: 47372\nMD5sum: 10ae5a7c9a91e639647bcc2e97b91c41\nSHA256: 4e304a28e87d0dc7581d213c6994b940b3d7a92056920a3107ef894e554ce44a"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "rheolef@7.2-2+b1",
+  "homepage": "http://ljk.imag.fr/membres/Pierre.Saramito/rheolef",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1440a192ab30a18021f8885552d86b1b61b358f2aa44021186173f264bc5fc95",
+  "raw_entry": "Package: rheolef\nSource: rheolef (7.2-2)\nVersion: 7.2-2+b1\nInstalled-Size: 2794\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: librheolef-dev (<< 7.1-7~)\nDepends: libboost-iostreams1.74.0 (>= 1.74.0), libboost-mpi1.74.0 (>= 1.74.0), libc6 (>= 2.34), libcholmod3 (>= 1:4.5.2), libgcc-s1 (>= 3.0), libgmp10 (>= 2:6.2.1+dfsg1), libmumps-ptscotch-5.5 (>= 5.5.1), libopenmpi3 (>= 4.1.4), libptscotch-7.0 (>= 7.0.1), librheolef1 (>= 7.2), libstdc++6 (>= 5.2), libumfpack5 (>= 1:4.5.2), librheolef-dev (= 7.2-2+b1), rheolef-doc (= 7.2-2)\nRecommends: gmsh, gnuplot, paraview, python3-paraview | paraview-python\nBreaks: librheolef-dev (<< 7.1-7~)\nDescription: efficient Finite Element environment\nHomepage: http://ljk.imag.fr/membres/Pierre.Saramito/rheolef\nDescription-md5: 9a98070bd1b6efef2dd49e84533fc36e\nTag: field::mathematics, role::program\nSection: math\nPriority: optional\nFilename: pool/main/r/rheolef/rheolef_7.2-2+b1_amd64.deb\nSize: 787556\nMD5sum: b0ed8b17bf46fcb5cfef549588a186ba\nSHA256: 1440a192ab30a18021f8885552d86b1b61b358f2aa44021186173f264bc5fc95"
+}

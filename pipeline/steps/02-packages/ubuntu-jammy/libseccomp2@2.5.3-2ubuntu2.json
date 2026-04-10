@@ -1,0 +1,8 @@
+{
+  "package_id": "libseccomp2@2.5.3-2ubuntu2",
+  "homepage": "https://github.com/seccomp/libseccomp",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Kees Cook <kees@debian.org>",
+  "sha256": "684ebb02924935f6c176eea7d42ac367fcd8f019450e4782c79e5abb349d6aab",
+  "raw_entry": "Package: libseccomp2\nArchitecture: amd64\nVersion: 2.5.3-2ubuntu2\nMulti-Arch: same\nPriority: important\nSection: libs\nSource: libseccomp\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Kees Cook <kees@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 145\nDepends: libc6 (>= 2.4)\nFilename: pool/main/libs/libseccomp/libseccomp2_2.5.3-2ubuntu2_amd64.deb\nSize: 47424\nMD5sum: 86100618dc37a3c838dc60b252b31e11\nSHA1: 91084f7fda57f8689ab70bcaee6439c679d568ed\nSHA256: 684ebb02924935f6c176eea7d42ac367fcd8f019450e4782c79e5abb349d6aab\nSHA512: cea6170c15a4ecff95f46fe00e5ef31162f2c848e0183e5c7fbcec7c3ccfeb65f7eb4dc95aa0bdca4ef206636071ec292d448a06d94789bf1253a8e0d8acee63\nHomepage: https://github.com/seccomp/libseccomp\nDescription: high level interface to Linux seccomp filter\nTask: minimal, server-minimal\nDescription-md5: 7ee97a8161e83bfebc75870eb92bde51\nBuild-Essential: yes"
+}

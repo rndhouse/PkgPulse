@@ -1,0 +1,8 @@
+{
+  "package_id": "education-ltsp-server@2.12.15",
+  "homepage": "https://blends.debian.org/edu",
+  "maintainer": "Debian Edu Developers <debian-edu@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a995dfaccfe11cdf148127118c44bc3c3c50a0c048b89ea1b64ddc5f610ad9a5",
+  "raw_entry": "Package: education-ltsp-server\nSource: debian-edu\nVersion: 2.12.15\nInstalled-Size: 29\nMaintainer: Debian Edu Developers <debian-edu@lists.debian.org>\nArchitecture: amd64\nDepends: education-tasks (= 2.12.15), tftpd-hpa\nRecommends: debootstrap, education-workstation, iptables, ipxe, isc-dhcp-server-ldap, ltsp, monitoring-plugins-standard, nagios-nrpe-server, net-tools, nfs-kernel-server, rdiff-backup, squashfs-tools, tightvncserver, x2goserver, xrdp\nDescription: Debian Edu LTSP server packages\nHomepage: https://blends.debian.org/edu\nDescription-md5: a1a398a8f78dfce5b72ccd70706341cc\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-edu/education-ltsp-server_2.12.15_amd64.deb\nSize: 10780\nMD5sum: ad445651d9ff80f19a2ead96ecae3da7\nSHA256: a995dfaccfe11cdf148127118c44bc3c3c50a0c048b89ea1b64ddc5f610ad9a5"
+}

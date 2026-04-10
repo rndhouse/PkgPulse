@@ -1,0 +1,8 @@
+{
+  "package_id": "rauc@1.8-2",
+  "homepage": "https://github.com/rauc/rauc",
+  "maintainer": "Uwe Kleine-König <ukleinek@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7720d163c16f1c082cbd0a3b56c3c7e520fa8ced17936ec1d4449bb995980fbd",
+  "raw_entry": "Package: rauc\nVersion: 1.8-2\nInstalled-Size: 381\nMaintainer: Uwe Kleine-König <ukleinek@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcurl3-gnutls (>= 7.16.2), libfdisk1 (>= 2.31.1), libglib2.0-0 (>= 2.67.1), libjson-glib-1.0-0 (>= 1.5.2), libssl3 (>= 3.0.0), dbus, systemd\nSuggests: casync, cryptsetup-bin, dosfstools, e2fsprogs, efibootmgr, grub-common, mtd-utils, squashfs-tools, u-boot-tools\nDescription: Robust Auto-Update Controller - binary\nHomepage: https://github.com/rauc/rauc\nDescription-md5: 42bbfd20b0670b3ef9f68a12d6fe68d6\nSection: admin\nPriority: optional\nFilename: pool/main/r/rauc/rauc_1.8-2_amd64.deb\nSize: 142868\nMD5sum: c84607a348d95c32b44402a526bca1aa\nSHA256: 7720d163c16f1c082cbd0a3b56c3c7e520fa8ced17936ec1d4449bb995980fbd"
+}

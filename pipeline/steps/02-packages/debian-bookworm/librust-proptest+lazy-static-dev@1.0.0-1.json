@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-proptest+lazy-static-dev@1.0.0-1",
+  "homepage": "https://altsysrq.github.io/proptest-book/proptest/index.html",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "99227fa1936fb3d560c17b84daed8f03b5ffe481e24cf38242b46cba0ce5b906",
+  "raw_entry": "Package: librust-proptest+lazy-static-dev\nSource: rust-proptest\nVersion: 1.0.0-1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-proptest-1+lazy-static-dev (= 1.0.0-1), librust-proptest-1.0+lazy-static-dev (= 1.0.0-1), librust-proptest-1.0.0+lazy-static-dev (= 1.0.0-1)\nDepends: librust-proptest-dev (= 1.0.0-1), librust-lazy-static-1+default-dev (>= 1.2-~~)\nDescription: Hypothesis-like property-based testing and shrinking - feature \"lazy_static\"\nMulti-Arch: same\nHomepage: https://altsysrq.github.io/proptest-book/proptest/index.html\nDescription-md5: 9636ecbe25590fd35703d6e16ba31842\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-proptest/librust-proptest+lazy-static-dev_1.0.0-1_amd64.deb\nSize: 1252\nMD5sum: f93c13952f959e30eba8d2feaeace15a\nSHA256: 99227fa1936fb3d560c17b84daed8f03b5ffe481e24cf38242b46cba0ce5b906"
+}

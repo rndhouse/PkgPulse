@@ -1,0 +1,8 @@
+{
+  "package_id": "firewall-config@1.3.3-1~deb12u1",
+  "homepage": "https://www.firewalld.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1d0b3ebe591aa9d5ff58f2e936ef62f2e79e3892c5ea27dcf1b9c28a4a14846b",
+  "raw_entry": "Package: firewall-config\nSource: firewalld\nVersion: 1.3.3-1~deb12u1\nInstalled-Size: 1164\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: firewalld (= 1.3.3-1~deb12u1), gir1.2-glib-2.0, gir1.2-gtk-3.0, gir1.2-nm-1.0, gir1.2-pango-1.0, python3-dbus, python3-gi, python3-firewall (= 1.3.3-1~deb12u1), dconf-gsettings-backend | gsettings-backend, python3:any\nDescription: graphical configuration tool to change the firewall settings\nHomepage: https://www.firewalld.org/\nDescription-md5: fdfc2fe07040bda2da06003e744fea18\nSection: net\nPriority: optional\nFilename: pool/main/f/firewalld/firewall-config_1.3.3-1~deb12u1_all.deb\nSize: 79112\nMD5sum: 73e58e6c401358d4c56d2f8ee49abd80\nSHA256: 1d0b3ebe591aa9d5ff58f2e936ef62f2e79e3892c5ea27dcf1b9c28a4a14846b"
+}

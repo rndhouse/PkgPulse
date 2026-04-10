@@ -1,0 +1,8 @@
+{
+  "package_id": "nfdump@1.7.1-2+deb12u1",
+  "homepage": "https://github.com/phaag/nfdump/",
+  "maintainer": "Erik Wenzel <erik@debian.org>",
+  "original_maintainer": null,
+  "sha256": "fdee4b0fe7fc85b9b6f5586be648aa57c10f4ce328e7d2f810f3cfd506fd3bfd",
+  "raw_entry": "Package: nfdump\nVersion: 1.7.1-2+deb12u1\nInstalled-Size: 1741\nMaintainer: Erik Wenzel <erik@debian.org>\nArchitecture: amd64\nDepends: lsb-base (>= 3.0-6), libbz2-1.0, libc6 (>= 2.34), libpcap0.8 (>= 1.7.3), librrd8 (>= 1.3.0)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: netflow capture daemon\nHomepage: https://github.com/phaag/nfdump/\nDescription-md5: 4fa77d0d490891adcde185fa1cc34138\nTag: admin::accounting, implemented-in::c, interface::commandline,\n interface::daemon, network::TODO, network::server, protocol::ip,\n protocol::ipv6, protocol::tcp, protocol::udp, role::program,\n use::analysing, use::checking, use::filtering, use::monitor,\n use::viewing\nSection: net\nPriority: optional\nFilename: pool/main/n/nfdump/nfdump_1.7.1-2+deb12u1_amd64.deb\nSize: 369656\nMD5sum: fc8f05b696cd4e60f673bb89c22e50cf\nSHA256: fdee4b0fe7fc85b9b6f5586be648aa57c10f4ce328e7d2f810f3cfd506fd3bfd"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "nut-client@2.7.4-14ubuntu2",
+  "homepage": "https://networkupstools.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Laurent Bigonville <bigon@debian.org>",
+  "sha256": "a77b2bcf702073dbac121e88dcee743efa64e12dda74f36431e99264a8fe2793",
+  "raw_entry": "Package: nut-client\nArchitecture: amd64\nVersion: 2.7.4-14ubuntu2\nPriority: optional\nSection: admin\nSource: nut\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Laurent Bigonville <bigon@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 440\nProvides: ups-monitor\nPre-Depends: init-system-helpers (>= 1.54~)\nDepends: adduser, lsb-base (>= 3.0-6), libc6 (>= 2.34), libupsclient4 (>= 2.7.2)\nRecommends: bash-completion\nSuggests: nut-monitor\nConflicts: ups-monitor\nReplaces: ups-monitor\nFilename: pool/main/n/nut/nut-client_2.7.4-14ubuntu2_amd64.deb\nSize: 95830\nMD5sum: f72977430a4f8a20bea28988690caafb\nSHA1: 331154b626a68527be4e977a90c9bb52a8c07a6b\nSHA256: a77b2bcf702073dbac121e88dcee743efa64e12dda74f36431e99264a8fe2793\nSHA512: dc69dbf4ed4b11eb992a1c7ac5b8838916bceff57db17bd9ea96c3caa8985445483750df462a641f6105096f1d8365746652d9a2be3790867bf60ec8d49f2598\nHomepage: https://networkupstools.org/\nDescription: network UPS tools - clients\nDescription-md5: 30f1061db3258a7a5c46e18466afa6c0"
+}

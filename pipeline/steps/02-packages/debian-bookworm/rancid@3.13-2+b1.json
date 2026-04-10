@@ -1,0 +1,8 @@
+{
+  "package_id": "rancid@3.13-2+b1",
+  "homepage": "https://www.shrubbery.net/rancid/",
+  "maintainer": "Roland Rosenfeld <roland@debian.org>",
+  "original_maintainer": null,
+  "sha256": "fa81fadb80554067a084637bd6d05b5af8956248f4dde7fa3c82e30a9e24c193",
+  "raw_entry": "Package: rancid\nSource: rancid (3.13-2)\nVersion: 3.13-2+b1\nInstalled-Size: 1980\nMaintainer: Roland Rosenfeld <roland@debian.org>\nArchitecture: amd64\nReplaces: rancid-core (<< 2.3.2-1), rancid-util (<< 2.3.2-1)\nProvides: rancid-core, rancid-util\nDepends: adduser, cvs | subversion | git, debconf (>= 0.5) | debconf-2.0, expect, iputils-ping | ping, libperl4-corelibs-perl, openssh-client | ssh, passwd, perl, perl:any, libc6 (>= 2.34)\nSuggests: diffstat\nBreaks: rancid-core (<< 2.3.2-1), rancid-util (<< 2.3.2-1)\nDescription: Really Awesome New Cisco confIg Differ\nHomepage: https://www.shrubbery.net/rancid/\nDescription-md5: c3d1e662df232fbb8fd7d78a39f154c4\nTag: admin::backup, implemented-in::perl, network::configuration,\n protocol::ip, protocol::ssh, protocol::telnet, role::program,\n use::comparing, use::configuring, works-with::vcs\nSection: net\nPriority: optional\nFilename: pool/main/r/rancid/rancid_3.13-2+b1_amd64.deb\nSize: 234808\nMD5sum: f3209f7d2a5a8df3fd84b27949625b50\nSHA256: fa81fadb80554067a084637bd6d05b5af8956248f4dde7fa3c82e30a9e24c193"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "bolt-15@1:15.0.6-4+b1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ef4ccb970ecd53886a1bcfddcf608c79b8149c3d2aecf8228677675892c230a1",
+  "raw_entry": "Package: bolt-15\nSource: llvm-toolchain-15 (1:15.0.6-4)\nVersion: 1:15.0.6-4+b1\nInstalled-Size: 179131\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.36), libgcc-s1 (>= 3.3), libstdc++6 (>= 12), libtinfo6 (>= 6), libz3-4 (>= 4.8.12), zlib1g (>= 1:1.2.0), libbolt-15-dev (= 1:15.0.6-4+b1)\nDescription: Post-link optimizer\nHomepage: https://www.llvm.org/\nDescription-md5: a5816535f62942b4fcded9b86fb66840\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-15/bolt-15_15.0.6-4+b1_amd64.deb\nSize: 32769792\nMD5sum: eefc63faaee8cdf1f9189229e63aad29\nSHA256: ef4ccb970ecd53886a1bcfddcf608c79b8149c3d2aecf8228677675892c230a1"
+}

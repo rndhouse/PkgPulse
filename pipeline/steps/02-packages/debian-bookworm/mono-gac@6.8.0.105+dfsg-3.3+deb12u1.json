@@ -1,0 +1,8 @@
+{
+  "package_id": "mono-gac@6.8.0.105+dfsg-3.3+deb12u1",
+  "homepage": "http://www.mono-project.com/",
+  "maintainer": "Debian Mono Group <pkg-mono-group@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e6fa49909be4227022a3c8ca4e9fbfc757d796f28a53d0b9aa813582fa355751",
+  "raw_entry": "Package: mono-gac\nSource: mono\nVersion: 6.8.0.105+dfsg-3.3+deb12u1\nInstalled-Size: 78\nMaintainer: Debian Mono Group <pkg-mono-group@lists.alioth.debian.org>\nArchitecture: all\nProvides: global-assembly-cache-tool\nDepends: mono-4.0-gac (= 6.8.0.105+dfsg-3.3+deb12u1)\nPre-Depends: mono-runtime-common (>= 5.20)\nDescription: Mono GAC tool\nHomepage: http://www.mono-project.com/\nDescription-md5: c2a755c0e15dc47388d889b42eb894b6\nTag: devel::ecma-cli, devel::lang:c-sharp, devel::library, devel::runtime,\n implemented-in::c-sharp, interface::commandline, role::program\nSection: cli-mono\nPriority: optional\nFilename: pool/main/m/mono/mono-gac_6.8.0.105+dfsg-3.3+deb12u1_all.deb\nSize: 21252\nMD5sum: 030cab9587f6bedb15326f85e913e702\nSHA256: e6fa49909be4227022a3c8ca4e9fbfc757d796f28a53d0b9aa813582fa355751"
+}

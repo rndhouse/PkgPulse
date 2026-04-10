@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-github-sirupsen-logrus-dev@1.9.0-1",
+  "homepage": "https://github.com/sirupsen/logrus",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "51fb87b05452e96be38b97c03d5f997f6ce3a144421f911338d6c4ea2e8aa118",
+  "raw_entry": "Package: golang-github-sirupsen-logrus-dev\nSource: golang-logrus\nVersion: 1.9.0-1\nInstalled-Size: 213\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: all\nReplaces: golang-logrus-dev (<< 0.7.3-2~)\nProvides: golang-logrus-dev\nDepends: golang-golang-x-sys-dev\nPre-Depends: dpkg (>= 1.17.14)\nBreaks: golang-logrus-dev (<< 0.7.3-2~)\nDescription: Logrus: a logging library for Go\nMulti-Arch: foreign\nHomepage: https://github.com/sirupsen/logrus\nDescription-md5: d0bab94cbcdddab9b6e98159c6fceaba\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-logrus/golang-github-sirupsen-logrus-dev_1.9.0-1_all.deb\nSize: 46100\nMD5sum: 5362c9b37eeb9920f453e28bc3059e7f\nSHA256: 51fb87b05452e96be38b97c03d5f997f6ce3a144421f911338d6c4ea2e8aa118"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "ejabberd-mod-isolation@0.2023.01.25~dfsg0-1",
+  "homepage": "https://github.com/processone/ejabberd-contrib",
+  "maintainer": "Ejabberd Packaging Team <ejabberd@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "71bf78811a40076f8a1f023b7445a1a1b37f1673a230a4577039a793b7ec46db",
+  "raw_entry": "Package: ejabberd-mod-isolation\nSource: ejabberd-contrib\nVersion: 0.2023.01.25~dfsg0-1\nInstalled-Size: 22\nMaintainer: Ejabberd Packaging Team <ejabberd@packages.debian.org>\nArchitecture: amd64\nDepends: erlang-base (>= 1:25.2.2+dfsg), erlang-abi (= 17.0), ejabberd (= 23.01-1)\nDescription: ejabberd module to block communication of users between different virtual hosts\nMulti-Arch: allowed\nHomepage: https://github.com/processone/ejabberd-contrib\nDescription-md5: b08c14c85f1698bd1d5078fb0a32efdc\nSection: net\nPriority: optional\nFilename: pool/main/e/ejabberd-contrib/ejabberd-mod-isolation_0.2023.01.25~dfsg0-1_amd64.deb\nSize: 5888\nMD5sum: 693ab0e65f390fa37366e5ac5e78701f\nSHA256: 71bf78811a40076f8a1f023b7445a1a1b37f1673a230a4577039a793b7ec46db"
+}

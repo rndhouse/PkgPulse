@@ -1,0 +1,8 @@
+{
+  "package_id": "libsuitesparse-dev@1:5.12.0+dfsg-2",
+  "homepage": "http://suitesparse.com",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "41124e3c9578bde340f8d54b241a4ee8945db0d3174fb5eb6a12d5a8252e397d",
+  "raw_entry": "Package: libsuitesparse-dev\nSource: suitesparse\nVersion: 1:5.12.0+dfsg-2\nInstalled-Size: 5073\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libsuitesparse-metis-dev\nDepends: libamd2 (= 1:5.12.0+dfsg-2), libcamd2 (= 1:5.12.0+dfsg-2), libbtf1 (= 1:5.12.0+dfsg-2), libcolamd2 (= 1:5.12.0+dfsg-2), libccolamd2 (= 1:5.12.0+dfsg-2), libcholmod3 (= 1:5.12.0+dfsg-2), libcxsparse3 (= 1:5.12.0+dfsg-2), libklu1 (= 1:5.12.0+dfsg-2), libldl2 (= 1:5.12.0+dfsg-2), libmongoose2 (= 1:5.12.0+dfsg-2), libumfpack5 (= 1:5.12.0+dfsg-2), librbio2 (= 1:5.12.0+dfsg-2), libspqr2 (= 1:5.12.0+dfsg-2), libsliplu1 (= 1:5.12.0+dfsg-2), libsuitesparseconfig5 (= 1:5.12.0+dfsg-2), libblas-dev | libblas.so, liblapack-dev | liblapack.so\nRecommends: libgraphblas-dev\nConflicts: libsuitesparse-metis-dev\nDescription: libraries for sparse matrices computations (development files)\nMulti-Arch: same\nHomepage: http://suitesparse.com\nDescription-md5: a8325c666cf4f5b5cc195e55aaffd2d5\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/suitesparse/libsuitesparse-dev_5.12.0+dfsg-2_amd64.deb\nSize: 983264\nMD5sum: ac565ec44576121a88d12dbcd3b83ffa\nSHA256: 41124e3c9578bde340f8d54b241a4ee8945db0d3174fb5eb6a12d5a8252e397d"
+}

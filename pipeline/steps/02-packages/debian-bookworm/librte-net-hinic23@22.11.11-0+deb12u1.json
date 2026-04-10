@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-hinic23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/nics/hinic.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4cf58b57c971ef3db7c035f5427956a491b2f6bf5ff4a5c131d581604a741f8c",
+  "raw_entry": "Package: librte-net-hinic23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 240\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.34), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-bus-vdev23 (>= 22.11~rc2), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-hash23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 22.11), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-pci23 (>= 22.11~rc2), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-hinic runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/nics/hinic.html\nDescription-md5: 66236e31563b141d225645c94580871f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-hinic23_22.11.11-0+deb12u1_amd64.deb\nSize: 85572\nMD5sum: c32c0e0d93659d79c06613154c6250a6\nSHA256: 4cf58b57c971ef3db7c035f5427956a491b2f6bf5ff4a5c131d581604a741f8c"
+}

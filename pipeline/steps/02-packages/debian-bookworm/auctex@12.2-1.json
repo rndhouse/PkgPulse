@@ -1,0 +1,8 @@
+{
+  "package_id": "auctex@12.2-1",
+  "homepage": "https://www.gnu.org/software/auctex/",
+  "maintainer": "Davide G. M. Salvetti <salve@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9c9e8207852a807b6c8b6f9124b17a3256edb6d4313d5a33e7bdbf113c77b2e9",
+  "raw_entry": "Package: auctex\nVersion: 12.2-1\nInstalled-Size: 4645\nMaintainer: Davide G. M. Salvetti <salve@debian.org>\nArchitecture: all\nReplaces: preview-latex\nProvides: preview-latex\nDepends: emacs, emacsen-common (>= 3.0.0), preview-latex-style, procps, debconf (>= 0.5) | debconf-2.0\nRecommends: ghostscript, texlive-latex-recommended, xpdf | evince | okular\nSuggests: catdvi, dvipng, lacheck\nConflicts: preview-latex\nBreaks: emacspeak (<= 17.0-1)\nDescription: integrated document editing environment for TeX etc.\nHomepage: https://www.gnu.org/software/auctex/\nDescription-md5: 25baf0e24237a5e428db3cee78559130\nTag: implemented-in::lisp, interface::text-mode, role::plugin, role::program,\n suite::emacs, suite::gnu, use::editing, works-with-format::tex,\n works-with::text\nSection: tex\nPriority: optional\nFilename: pool/main/a/auctex/auctex_12.2-1_all.deb\nSize: 1240824\nMD5sum: d09f93390f49e6da810bb1485e441825\nSHA256: 9c9e8207852a807b6c8b6f9124b17a3256edb6d4313d5a33e7bdbf113c77b2e9"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libsqliteodbc@0.9998-3+b1",
+  "homepage": "http://www.ch-werner.de/sqliteodbc/",
+  "maintainer": "Chris Hofstaedtler <zeha@debian.org>",
+  "original_maintainer": null,
+  "sha256": "fddcea8766eea1bb8e434420b6db3b90036b79ed40feb3b3bb3c1870a94b8e66",
+  "raw_entry": "Package: libsqliteodbc\nSource: sqliteodbc (0.9998-3)\nVersion: 0.9998-3+b1\nInstalled-Size: 233\nMaintainer: Chris Hofstaedtler <zeha@debian.org>\nArchitecture: amd64\nDepends: odbcinst, libc6 (>= 2.34), libsqlite3-0 (>= 3.7.14)\nSuggests: unixodbc-bin\nEnhances: unixodbc\nDescription: ODBC driver for SQLite embedded database\nMulti-Arch: same\nHomepage: http://www.ch-werner.de/sqliteodbc/\nDescription-md5: 1fff7d8c657082b3609777c781262da0\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/sqliteodbc/libsqliteodbc_0.9998-3+b1_amd64.deb\nSize: 87676\nMD5sum: 8f1e9cc57e77f340f0d17166cd1fcc37\nSHA256: fddcea8766eea1bb8e434420b6db3b90036b79ed40feb3b3bb3c1870a94b8e66"
+}

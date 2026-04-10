@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-dirtyread@2.5-1+b1",
+  "homepage": null,
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f8d71301aadce7ad4c24fd6c882c401624f47b5c2e395c06c79f706893238681",
+  "raw_entry": "Package: postgresql-15-dirtyread\nSource: pg-dirtyread (2.5-1)\nVersion: 2.5-1+b1\nInstalled-Size: 72\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nDepends: postgresql-15, postgresql-15-jit-llvm (>= 14), libc6 (>= 2.4)\nDescription: Read dead but unvacuumed tuples from a PostgreSQL relation\nDescription-md5: 39ad00b580d7bff9552d041959a7cfe6\nSection: database\nPriority: optional\nFilename: pool/main/p/pg-dirtyread/postgresql-15-dirtyread_2.5-1+b1_amd64.deb\nSize: 25588\nMD5sum: 78e0ca19432356f8d48f38c2277c990c\nSHA256: f8d71301aadce7ad4c24fd6c882c401624f47b5c2e395c06c79f706893238681"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "valac-bin@0.56.3-1",
+  "homepage": "https://wiki.gnome.org/Projects/Vala/",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "751490af38116eacaa90f474f08b5d7312bcfeda5b484612f2940660dc5257f3",
+  "raw_entry": "Package: valac-bin\nSource: vala\nVersion: 0.56.3-1\nInstalled-Size: 402\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: valac (<< 0.46.5-1.1~)\nDepends: libc6 (>= 2.34), libglib2.0-0 (>= 2.48), libvala-0.56-0 (= 0.56.3-1), libvalacodegen-0.56-0 (= 0.56.3-1)\nConflicts: valac-0.12, valac-0.14, valac-0.16, valac-0.18, valac-0.20, valac-0.22, valac-0.24, valac-0.26, valac-0.28, valac-0.30\nBreaks: valac (<< 0.46.5-1.1~)\nDescription: internal package for C# like language for the GObject system\nMulti-Arch: foreign\nHomepage: https://wiki.gnome.org/Projects/Vala/\nDescription-md5: 1f3b65eadc24355b9310b1ca8be2a2e4\nSection: devel\nPriority: optional\nFilename: pool/main/v/vala/valac-bin_0.56.3-1_amd64.deb\nSize: 335248\nMD5sum: 15e3b31fbb11d848d429abb8868c2917\nSHA256: 751490af38116eacaa90f474f08b5d7312bcfeda5b484612f2940660dc5257f3"
+}

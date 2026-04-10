@@ -1,0 +1,8 @@
+{
+  "package_id": "binutils-powerpc64le-linux-gnu@2.40-2",
+  "homepage": "https://www.gnu.org/software/binutils/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "86ee9063c65141841d8a15f961bd5e2e6a969003edff1123e1730310f65c6597",
+  "raw_entry": "Package: binutils-powerpc64le-linux-gnu\nSource: binutils\nVersion: 2.40-2\nInstalled-Size: 16062\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nDepends: binutils-common (= 2.40-2), libbinutils (>= 2.39.50), libc6 (>= 2.36), libgcc-s1 (>= 4.2), libjansson4 (>= 2.14), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: binutils-doc (= 2.40-2)\nBreaks: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nDescription: GNU binary utilities, for powerpc64le-linux-gnu target\nMulti-Arch: allowed\nHomepage: https://www.gnu.org/software/binutils/\nDescription-md5: c65dba51692dd255ce1abab3809046c4\nSection: devel\nPriority: optional\nFilename: pool/main/b/binutils/binutils-powerpc64le-linux-gnu_2.40-2_amd64.deb\nSize: 2756984\nMD5sum: 272b22c1124fbf08e07c46bf50d96c63\nSHA256: 86ee9063c65141841d8a15f961bd5e2e6a969003edff1123e1730310f65c6597"
+}

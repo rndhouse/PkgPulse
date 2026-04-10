@@ -1,0 +1,8 @@
+{
+  "package_id": "libapache2-mod-python@3.5.0+git20211031.e6458ec-1+deb12u1",
+  "homepage": "http://www.modpython.org/",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7449098ef01c67c210f2789e80eb7e06e8dee3fe953f09922eae45e966250e4d",
+  "raw_entry": "Package: libapache2-mod-python\nVersion: 3.5.0+git20211031.e6458ec-1+deb12u1\nInstalled-Size: 422\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: amd64\nDepends: apache2-api-20120211, apache2-bin (>= 2.4.16), python3 (<< 3.12), python3 (>= 3.11~), python3:any, libc6 (>= 2.14), libpython3.11 (>= 3.11.0)\nSuggests: libapache2-mod-python-doc\nDescription: Python-embedding module for Apache 2\nHomepage: http://www.modpython.org/\nDescription-md5: bde005b62de762b201504653675e48e6\nTag: devel::lang:python, devel::library, role::plugin, suite::apache,\n web::cgi\nSection: httpd\nPriority: optional\nFilename: pool/main/liba/libapache2-mod-python/libapache2-mod-python_3.5.0+git20211031.e6458ec-1+deb12u1_amd64.deb\nSize: 106560\nMD5sum: 73c5401789889792471084adfa80da0c\nSHA256: 7449098ef01c67c210f2789e80eb7e06e8dee3fe953f09922eae45e966250e4d"
+}

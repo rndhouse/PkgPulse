@@ -1,0 +1,8 @@
+{
+  "package_id": "openssh-tests@1:9.2p1-2+deb12u7",
+  "homepage": "https://www.openssh.com/",
+  "maintainer": "Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "058b3f0a7f335021d540ba2046b40b1885921af4142689b710870670b0c4d389",
+  "raw_entry": "Package: openssh-tests\nSource: openssh\nVersion: 1:9.2p1-2+deb12u7\nInstalled-Size: 7666\nMaintainer: Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>\nArchitecture: amd64\nDepends: openssh-client (= 1:9.2p1-2+deb12u7), openssh-server (= 1:9.2p1-2+deb12u7), openssh-sftp-server (= 1:9.2p1-2+deb12u7), openssl, putty-tools (>= 0.67-2), python3-twisted, libc6 (>= 2.36), libmd0 (>= 0.0.0), libselinux1 (>= 3.1~), libssl3 (>= 3.0.0), zlib1g (>= 1:1.1.4)\nDescription: OpenSSH regression tests\nMulti-Arch: foreign\nHomepage: https://www.openssh.com/\nDescription-md5: bb7db5bf0b75d064182f67ac05d849c9\nSection: net\nPriority: optional\nFilename: pool/main/o/openssh/openssh-tests_9.2p1-2+deb12u7_amd64.deb\nSize: 1051956\nMD5sum: 83ef03cf28c0dded223f5e702fd8fab3\nSHA256: 058b3f0a7f335021d540ba2046b40b1885921af4142689b710870670b0c4d389"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "xzdec@5.4.1-1",
+  "homepage": "https://tukaani.org/xz/",
+  "maintainer": "Sebastian Andrzej Siewior <sebastian@breakpoint.cc>",
+  "original_maintainer": null,
+  "sha256": "31b3534eae906adaba201444a5cc1e8b621d29fa42b8355240a023c1200e8e43",
+  "raw_entry": "Package: xzdec\nSource: xz-utils\nVersion: 5.4.1-1\nInstalled-Size: 246\nMaintainer: Sebastian Andrzej Siewior <sebastian@breakpoint.cc>\nArchitecture: amd64\nReplaces: xz-lzma (<< 4.999.9beta+20091004-1)\nDepends: libc6 (>= 2.34)\nSuggests: xz-utils\nBreaks: xz-lzma (<< 4.999.9beta+20091004-1)\nDescription: XZ-format compression utilities - tiny decompressors\nMulti-Arch: foreign\nHomepage: https://tukaani.org/xz/\nDescription-md5: 30227ffce3f42144b3b624776f996bbf\nTag: implemented-in::c, role::program, works-with::archive\nSection: utils\nPriority: optional\nFilename: pool/main/x/xz-utils/xzdec_5.4.1-1_amd64.deb\nSize: 158096\nMD5sum: bde261117427a4ae757e7c6d41b9b35f\nSHA256: 31b3534eae906adaba201444a5cc1e8b621d29fa42b8355240a023c1200e8e43"
+}

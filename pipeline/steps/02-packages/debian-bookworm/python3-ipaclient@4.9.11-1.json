@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-ipaclient@4.9.11-1",
+  "homepage": "http://www.freeipa.org",
+  "maintainer": "Debian FreeIPA Team <pkg-freeipa-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "26d99bf8fb4398cea1038058e061c50e868ec0e5ef8d950c00b133e9e20a3e3e",
+  "raw_entry": "Package: python3-ipaclient\nSource: freeipa\nVersion: 4.9.11-1\nInstalled-Size: 4556\nMaintainer: Debian FreeIPA Team <pkg-freeipa-devel@alioth-lists.debian.net>\nArchitecture: all\nReplaces: freeipa-client (<< 4.3.0-1)\nDepends: freeipa-common (= 4.9.11-1), python3-augeas, python3-dnspython, python3-ipalib (>= 4.9.11-1), python3-jinja2, python3-cryptography (>= 1.6), python3-qrcode (>= 5.0.0), python3-six, python3:any\nBreaks: freeipa-client (<< 4.3.0-1)\nDescription: FreeIPA centralized identity framework -- Python3 modules for ipaclient\nHomepage: http://www.freeipa.org\nDescription-md5: 1a622f82f4ba13245475896690d7fdca\nSection: python\nPriority: optional\nFilename: pool/main/f/freeipa/python3-ipaclient_4.9.11-1_all.deb\nSize: 164176\nMD5sum: 040a470e38d00b8b00b3325a6f4da79b\nSHA256: 26d99bf8fb4398cea1038058e061c50e868ec0e5ef8d950c00b133e9e20a3e3e"
+}

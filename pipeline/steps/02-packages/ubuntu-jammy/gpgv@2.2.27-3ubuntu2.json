@@ -1,0 +1,8 @@
+{
+  "package_id": "gpgv@2.2.27-3ubuntu2",
+  "homepage": "https://www.gnupg.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>",
+  "sha256": "0fcf296b1b63872b99b80191ff748a40a765a90bc615b3d43274f065247fce63",
+  "raw_entry": "Package: gpgv\nArchitecture: amd64\nVersion: 2.2.27-3ubuntu2\nMulti-Arch: foreign\nPriority: important\nSection: utils\nSource: gnupg2\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 324\nDepends: libbz2-1.0, libc6 (>= 2.34), libgcrypt20 (>= 1.9.0), libgpg-error0 (>= 1.42), zlib1g (>= 1:1.1.4)\nSuggests: gnupg\nBreaks: gnupg2 (<< 2.0.21-2), gpgv2 (<< 2.1.11-7+exp1), python-debian (<< 0.1.29)\nReplaces: gnupg2 (<< 2.0.21-2), gpgv2 (<< 2.1.11-7+exp1)\nFilename: pool/main/g/gnupg2/gpgv_2.2.27-3ubuntu2_amd64.deb\nSize: 136750\nMD5sum: 9074d89e0ef35311cdce8f1cf2ecd58a\nSHA1: b3b4858b02d976cb9023bb5ae9541c2ed0a89232\nSHA256: 0fcf296b1b63872b99b80191ff748a40a765a90bc615b3d43274f065247fce63\nSHA512: 05b75f0a367e3eb6cb24f27c06bd702733aa02a6feb1ca354ed3d13ebc414ba39fb56eaae221871f885a53a8442e7ed80e0977eaba76c9dd8abfd7948afa91e2\nHomepage: https://www.gnupg.org/\nDescription: GNU privacy guard - signature verification tool\nTask: minimal, server-minimal\nDescription-md5: 4ea8f4f4d6a0a387a4a3aeba3e6cc888\nBuild-Essential: yes"
+}

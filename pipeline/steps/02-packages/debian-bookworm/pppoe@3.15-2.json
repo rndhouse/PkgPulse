@@ -1,0 +1,8 @@
+{
+  "package_id": "pppoe@3.15-2",
+  "homepage": "https://dianne.skoll.ca/projects/rp-pppoe/",
+  "maintainer": "Lee Garrett <debian@rocketjump.eu>",
+  "original_maintainer": null,
+  "sha256": "bcac0176d6934f986af618dee85b69636c310ddd0a2eac290409d6c32d229ec9",
+  "raw_entry": "Package: pppoe\nSource: rp-pppoe\nVersion: 3.15-2\nInstalled-Size: 236\nMaintainer: Lee Garrett <debian@rocketjump.eu>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), ppp (>= 2.3.10-1)\nDescription: PPP over Ethernet driver\nHomepage: https://dianne.skoll.ca/projects/rp-pppoe/\nDescription-md5: b3d04783084fc7cdb649ce3379a14704\nTag: hardware::modem, hardware::modem:dsl, implemented-in::c,\n protocol::ethernet, protocol::ip, role::program, use::dialing\nSection: net\nPriority: optional\nFilename: pool/main/r/rp-pppoe/pppoe_3.15-2_amd64.deb\nSize: 76992\nMD5sum: 177d1380fe860e0ac0eff776470ef2bc\nSHA256: bcac0176d6934f986af618dee85b69636c310ddd0a2eac290409d6c32d229ec9"
+}

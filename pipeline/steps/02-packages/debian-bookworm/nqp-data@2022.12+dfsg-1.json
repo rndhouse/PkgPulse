@@ -1,0 +1,8 @@
+{
+  "package_id": "nqp-data@2022.12+dfsg-1",
+  "homepage": "https://github.com/perl6/nqp",
+  "maintainer": "Debian Rakudo Maintainers <pkg-rakudo-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3eb86eead70b1eefbcbbfdeec8c84d869367fcc81992c82f7f9e25766321fa05",
+  "raw_entry": "Package: nqp-data\nSource: nqp\nVersion: 2022.12+dfsg-1\nInstalled-Size: 3860\nMaintainer: Debian Rakudo Maintainers <pkg-rakudo-devel@lists.alioth.debian.org>\nArchitecture: all\nReplaces: nqp (<< 2020.07+dfsg-1)\nDepends: libjs-angularjs, libjs-bootstrap, moarvm (>= 2022.12), moarvm (<< 2023.01)\nBreaks: nqp (<< 2020.07+dfsg-1)\nDescription: Data files for NQP compiler\nHomepage: https://github.com/perl6/nqp\nDescription-md5: d69022c18b5e99bcff3ac8c201ee04c8\nSection: interpreters\nPriority: optional\nFilename: pool/main/n/nqp/nqp-data_2022.12+dfsg-1_all.deb\nSize: 534244\nMD5sum: 20aab2fca13ca76a77b37bd796ddd441\nSHA256: 3eb86eead70b1eefbcbbfdeec8c84d869367fcc81992c82f7f9e25766321fa05"
+}

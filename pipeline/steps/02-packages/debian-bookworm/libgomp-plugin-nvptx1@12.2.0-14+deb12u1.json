@@ -1,0 +1,8 @@
+{
+  "package_id": "libgomp-plugin-nvptx1@12.2.0-14+deb12u1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9571ff971078b900abf11b2f89df7ca4a1f2a58e502e6935020a8296e3884a02",
+  "raw_entry": "Package: libgomp-plugin-nvptx1\nSource: gcc-12\nVersion: 12.2.0-14+deb12u1\nInstalled-Size: 49\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-12-base (= 12.2.0-14+deb12u1), libgomp1 (>= 10), libc6 (>= 2.34)\nSuggests: libcuda1 | libnvidia-tesla-cuda1 | libcuda1-any\nDescription: GCC OpenMP v4.5 plugin for offloading to NVPTX\nMulti-Arch: same\nHomepage: http://gcc.gnu.org/\nDescription-md5: f9c2e1e8b9ed7ce64aa263f868e92b29\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gcc-12/libgomp-plugin-nvptx1_12.2.0-14+deb12u1_amd64.deb\nSize: 13668\nMD5sum: 05ac45a4f365054153c6f815dfb4a4ef\nSHA256: 9571ff971078b900abf11b2f89df7ca4a1f2a58e502e6935020a8296e3884a02"
+}

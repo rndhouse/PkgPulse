@@ -1,0 +1,8 @@
+{
+  "package_id": "samba-libs@2:4.17.12+dfsg-0+deb12u3",
+  "homepage": "https://www.samba.org",
+  "maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8f142b7a613f468b0a2d999a39f29b47b19ce8ce82b80eb6ce5819b9274a372b",
+  "raw_entry": "Package: samba-libs\nSource: samba\nVersion: 2:4.17.12+dfsg-0+deb12u3\nInstalled-Size: 24612\nMaintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libwbclient0 (<< 2:4.16.1+dfsg-7~), samba (<< 2:4.17.0+dfsg-2~)\nDepends: libacl1 (>= 2.2.23), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libbsd0 (>= 0.5.0), libc6 (>= 2.34), libcap2 (>= 1:2.10), libgnutls30 (>= 3.7.5), libicu72 (>= 72.1~rc-1~), libjansson4 (>= 2.14), libkeyutils1 (>= 1.5.9), libldap-2.5-0 (>= 2.5.4), libldb2 (>= 2:2.6.2), libpam0g (>= 0.99.7.1), libpopt0 (>= 1.14), libsystemd0, libtalloc2 (>= 2.3.4~), libtdb1 (>= 1.4.7~), libtevent0 (>= 0.13.0), libtirpc3 (>= 1.0.2), libwbclient0 (>= 2:4.5.0+dfsg), zlib1g (>= 1:1.1.4)\nBreaks: libwbclient0 (<< 2:4.16.1+dfsg-7~), samba (<< 2:4.17.0+dfsg-2~)\nDescription: Samba core libraries\nMulti-Arch: same\nHomepage: https://www.samba.org\nDescription-md5: 306caa16a8faeb0f0052382f8854cd17\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/samba/samba-libs_4.17.12+dfsg-0+deb12u3_amd64.deb\nSize: 5657144\nMD5sum: 853c0cec919a4dbe758cd224d23a7e51\nSHA256: 8f142b7a613f468b0a2d999a39f29b47b19ce8ce82b80eb6ce5819b9274a372b"
+}

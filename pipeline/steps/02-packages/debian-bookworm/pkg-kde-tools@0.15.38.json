@@ -1,0 +1,8 @@
+{
+  "package_id": "pkg-kde-tools@0.15.38",
+  "homepage": null,
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3a468d20c509bbb88d181078de4cdc86aa9f87b612606fdf00779ef81f568644",
+  "raw_entry": "Package: pkg-kde-tools\nVersion: 0.15.38\nInstalled-Size: 394\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: all\nProvides: dh-sequence-kf5, dh-sequence-pkgkde-symbolshelper, dh-sequence-qmlcdeps, dh-sequence-sodeps\nDepends: libdpkg-perl (>= 1.19.0~), python3:any (>= 3.3.2-2~), perl:any\nRecommends: dpkg-dev (>= 1.15.6~), libwww-perl\nSuggests: cdbs, debhelper (>= 7.3.16)\nBreaks: kdelibs5-dev (<< 4:4.2.2)\nDescription: various packaging tools and scripts for KDE Applications\nMulti-Arch: foreign\nDescription-md5: b6ae52452f91fb06c346329be5550d5c\nTag: devel::buildtools, devel::debian, devel::packaging,\n implemented-in::perl, implemented-in::shell, interface::commandline,\n role::program, role::source, scope::utility\nSection: devel\nPriority: optional\nFilename: pool/main/p/pkg-kde-tools/pkg-kde-tools_0.15.38_all.deb\nSize: 97828\nMD5sum: 3726d1a8515cdccb668675dfd1551057\nSHA256: 3a468d20c509bbb88d181078de4cdc86aa9f87b612606fdf00779ef81f568644"
+}

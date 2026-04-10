@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-pyverbs@44.0-2",
+  "homepage": "https://github.com/linux-rdma/rdma-core",
+  "maintainer": "Benjamin Drung <bdrung@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "92cc7388a134837a89ebe3f231203ff4d4d863be1db7ba112b06e0a0af3fd263",
+  "raw_entry": "Package: python3-pyverbs\nSource: rdma-core\nVersion: 44.0-2\nInstalled-Size: 4900\nMaintainer: Benjamin Drung <bdrung@ubuntu.com>\nArchitecture: amd64\nDepends: rdma-core (>= 21), python3 (<< 3.12), python3 (>= 3.11~), python3:any, ibverbs-providers (>= 43), libc6 (>= 2.14), libibverbs1 (>= 36), libpython3.11 (>= 3.11.0), librdmacm1 (>= 31)\nDescription: Python bindings for rdma-core\nHomepage: https://github.com/linux-rdma/rdma-core\nDescription-md5: eb366711c1e35a95c13ceb7184ab8fd3\nSection: python\nPriority: optional\nFilename: pool/main/r/rdma-core/python3-pyverbs_44.0-2_amd64.deb\nSize: 1139256\nMD5sum: c3f4785024e5d09d27b09057bf19f1ff\nSHA256: 92cc7388a134837a89ebe3f231203ff4d4d863be1db7ba112b06e0a0af3fd263"
+}

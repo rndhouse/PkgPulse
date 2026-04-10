@@ -1,0 +1,8 @@
+{
+  "package_id": "sleuthkit@4.11.1+dfsg-1+b1",
+  "homepage": "http://www.sleuthkit.org/sleuthkit",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1f1e770774d2deba4cec557b35fbecc789d28ef48b2e80f7a071314d93d71d17",
+  "raw_entry": "Package: sleuthkit\nSource: sleuthkit (4.11.1+dfsg-1)\nVersion: 4.11.1+dfsg-1+b1\nInstalled-Size: 1607\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nDepends: file, libdate-manip-perl, perl:any, libafflib0v5 (>= 3.7.6), libc6 (>= 2.34), libewf2 (>= 20130416), libgcc-s1 (>= 4.2), libstdc++6 (>= 11), libtsk19 (>= 4.11.1+dfsg), libvhdi1 (>= 20150110), libvmdk1 (>= 20150516)\nSuggests: autopsy, mac-robber\nConflicts: tct\nDescription: tools for forensics analysis on volume and filesystem data\nHomepage: http://www.sleuthkit.org/sleuthkit\nDescription-md5: aca4cf399f20d5cd832f48c7e7f247bd\nTag: admin::forensics, admin::recovery, interface::commandline,\n role::program, scope::utility\nSection: admin\nPriority: optional\nFilename: pool/main/s/sleuthkit/sleuthkit_4.11.1+dfsg-1+b1_amd64.deb\nSize: 349412\nMD5sum: b381a4f4d2fb124447caf403ae818621\nSHA256: 1f1e770774d2deba4cec557b35fbecc789d28ef48b2e80f7a071314d93d71d17"
+}

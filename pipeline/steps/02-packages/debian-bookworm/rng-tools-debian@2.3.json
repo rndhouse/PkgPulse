@@ -1,0 +1,8 @@
+{
+  "package_id": "rng-tools-debian@2.3",
+  "homepage": null,
+  "maintainer": "Thorsten Glaser <tg@mirbsd.de>",
+  "original_maintainer": null,
+  "sha256": "61b4e5a9098f691010720e3cc1ac112305da5efd1fa65aee693a47cb650c8de2",
+  "raw_entry": "Package: rng-tools-debian\nVersion: 2.3\nInstalled-Size: 127\nMaintainer: Thorsten Glaser <tg@mirbsd.de>\nArchitecture: amd64\nReplaces: intel-rng-tools, rng-tools\nProvides: intel-rng-tools, rng-tools (= 2.3)\nDepends: libc6 (>= 2.14), lsb-base, udev (>= 0.053) | makedev (>= 2.3.1-77)\nPre-Depends: init-system-helpers (>= 1.54~)\nConflicts: intel-rng-tools\nBreaks: rng-tools (>= 5migratf), rng-tools (<< 5migrate)\nDescription: daemon to use a Hardware RNG (classic version)\nDescription-md5: 79886e724d12d4e9ccd765b7cd54dd0d\nSection: utils\nPriority: optional\nFilename: pool/main/r/rng-tools-debian/rng-tools-debian_2.3_amd64.deb\nSize: 48292\nMD5sum: 25bd3f29ceec6b1626cf4567f82ca73d\nSHA256: 61b4e5a9098f691010720e3cc1ac112305da5efd1fa65aee693a47cb650c8de2"
+}

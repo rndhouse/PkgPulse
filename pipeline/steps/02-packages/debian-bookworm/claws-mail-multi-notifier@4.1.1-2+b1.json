@@ -1,0 +1,8 @@
+{
+  "package_id": "claws-mail-multi-notifier@4.1.1-2+b1",
+  "homepage": "https://www.claws-mail.org",
+  "maintainer": "Ricardo Mones <mones@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b92a097bea0f0e0ccf275ec0c4f6155f448409f0afca547726f222cb87e3de8a",
+  "raw_entry": "Package: claws-mail-multi-notifier\nSource: claws-mail (4.1.1-2)\nVersion: 4.1.1-2+b1\nInstalled-Size: 464\nMaintainer: Ricardo Mones <mones@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libcanberra-gtk3-0 (>= 0.25), libcanberra0 (>= 0.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.37.3), libgtk-3-0 (>= 3.21.5), libnotify4 (>= 0.7.0), libx11-6, claws-mail (= 4.1.1-2+b1)\nRecommends: notification-daemon\nSuggests: libnotify-bin, xosd-bin, lcdproc\nDescription: Various new mail notifiers for Claws Mail\nMulti-Arch: same\nHomepage: https://www.claws-mail.org\nDescription-md5: 4afbd30463edcbea413b068e8dcea0de\nTag: implemented-in::c, interface::graphical, interface::x11,\n mail::notification, role::plugin, role::program, scope::utility,\n uitoolkit::gtk, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/c/claws-mail/claws-mail-multi-notifier_4.1.1-2+b1_amd64.deb\nSize: 334020\nMD5sum: 06567e54ec78c0c5311d7ec97690627c\nSHA256: b92a097bea0f0e0ccf275ec0c4f6155f448409f0afca547726f222cb87e3de8a"
+}

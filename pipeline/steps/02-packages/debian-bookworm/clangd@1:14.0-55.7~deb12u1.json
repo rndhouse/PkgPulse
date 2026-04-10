@@ -1,0 +1,8 @@
+{
+  "package_id": "clangd@1:14.0-55.7~deb12u1",
+  "homepage": null,
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e4171583a90e13733cc86d7d35a69b9d10d9e46a67138b16ec7b57c498868ae1",
+  "raw_entry": "Package: clangd\nSource: llvm-defaults (0.55.7~deb12u1)\nVersion: 1:14.0-55.7~deb12u1\nInstalled-Size: 16\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: clang-tools (<< 1:9.0-48)\nDepends: clangd-14 (>= 14~)\nBreaks: clang-tools (<< 1:9.0-48)\nDescription: Language server that provides IDE-like features to editors\nMulti-Arch: same\nDescription-md5: 3b7cb01eb87cc13d9033aca5bf9d0f1d\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-defaults/clangd_14.0-55.7~deb12u1_amd64.deb\nSize: 4844\nMD5sum: 511f079677f158e45fe41f895816c60d\nSHA256: e4171583a90e13733cc86d7d35a69b9d10d9e46a67138b16ec7b57c498868ae1"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "kconfig-frontends@4.11.0.1+dfsg-6",
+  "homepage": "http://ymorin.is-a-geek.org/projects/kconfig-frontends",
+  "maintainer": "Philippe Thierry <philou@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e402e82335ec15837da0b410cf2e12149e9f9ff7225e750fa8401425ad49b170",
+  "raw_entry": "Package: kconfig-frontends\nVersion: 4.11.0.1+dfsg-6\nInstalled-Size: 519\nMaintainer: Philippe Thierry <philou@debian.org>\nArchitecture: amd64\nReplaces: kconfig-frontends-nox\nProvides: kconfig-frontends-nox\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libncursesw6 (>= 6), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5widgets5 (>= 5.14.1), libstdc++6 (>= 4.1.1), libtinfo6 (>= 6), python3, libncurses-dev\nRecommends: qtbase5-dev\nBreaks: kconfig-frontends-nox\nDescription: Standalone implementation of the Linux Kconfig parser and frontend\nHomepage: http://ymorin.is-a-geek.org/projects/kconfig-frontends\nDescription-md5: 71d98910429ac98f96fb655a713fa6f6\nTag: uitoolkit::gtk, uitoolkit::ncurses, uitoolkit::qt\nSection: devel\nPriority: optional\nFilename: pool/main/k/kconfig-frontends/kconfig-frontends_4.11.0.1+dfsg-6_amd64.deb\nSize: 164648\nMD5sum: bbe78f431bfe73d961547ed38b5dd816\nSHA256: e402e82335ec15837da0b410cf2e12149e9f9ff7225e750fa8401425ad49b170"
+}

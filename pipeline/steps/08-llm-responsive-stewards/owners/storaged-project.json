@@ -1,0 +1,62 @@
+{
+  "requested_owner": "storaged-project",
+  "package_count": 66,
+  "canonical_repo_count": 2,
+  "sample_repo_slugs": [
+    "storaged-project/libblockdev",
+    "storaged-project/libbytesize"
+  ],
+  "sample_package_ids": [
+    "gir1.2-blockdev-2.0@2.26-1",
+    "gir1.2-blockdev-2.0@2.28-2+deb12u1",
+    "libblockdev-btrfs-dev@2.28-2+deb12u1",
+    "libblockdev-btrfs2@2.28-2+deb12u1",
+    "libblockdev-crypto-dev@2.26-1",
+    "libblockdev-crypto-dev@2.28-2+deb12u1",
+    "libblockdev-crypto2@2.26-1",
+    "libblockdev-crypto2@2.28-2+deb12u1",
+    "libblockdev-dev@2.26-1",
+    "libblockdev-dev@2.28-2+deb12u1",
+    "libblockdev-dm-dev@2.26-1",
+    "libblockdev-dm-dev@2.28-2+deb12u1",
+    "libblockdev-dm2@2.26-1",
+    "libblockdev-dm2@2.28-2+deb12u1",
+    "libblockdev-fs-dev@2.26-1",
+    "libblockdev-fs-dev@2.28-2+deb12u1",
+    "libblockdev-fs2@2.26-1",
+    "libblockdev-fs2@2.28-2+deb12u1",
+    "libblockdev-kbd-dev@2.28-2+deb12u1",
+    "libblockdev-kbd2@2.28-2+deb12u1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stderr.txt",
+  "batch_elapsed_ms": 283289,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "Storaged Project",
+      "responsive_steward_kind": "project_org",
+      "suggested_responsive_steward_slug": "storaged-project",
+      "suggested_primary_github_owner": "storaged-project",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Official storage project namespace with a stable upstream home."
+    }
+  }
+}

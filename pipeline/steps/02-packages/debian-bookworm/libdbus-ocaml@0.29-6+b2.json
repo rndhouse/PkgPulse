@@ -1,0 +1,8 @@
+{
+  "package_id": "libdbus-ocaml@0.29-6+b2",
+  "homepage": "https://projects.snarc.org/ocaml-dbus/",
+  "maintainer": "Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9335662f80fa6847bba15aa31e37a4569afc63e1f6d80cbc573ac4a07e0bbff3",
+  "raw_entry": "Package: libdbus-ocaml\nSource: ocaml-dbus (0.29-6)\nVersion: 0.29-6+b2\nInstalled-Size: 97\nMaintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>\nArchitecture: amd64\nReplaces: libdbus-ocaml-dev (<< 0.29-4)\nProvides: libdbus-ocaml-zv221\nDepends: ocaml-base-4.13.1, libc6 (>= 2.14), libdbus-1-3 (>= 1.9.14)\nBreaks: libdbus-ocaml-dev (<< 0.29-4)\nDescription: OCaml bindings for the D-Bus API (runtime)\nHomepage: https://projects.snarc.org/ocaml-dbus/\nDescription-md5: 29ea1204a88f7e0d06d0bb4d6bfafa2e\nTag: devel::library, role::devel-lib, role::shared-lib\nSection: ocaml\nPriority: optional\nFilename: pool/main/o/ocaml-dbus/libdbus-ocaml_0.29-6+b2_amd64.deb\nSize: 20692\nMD5sum: 38f06d83ada1cd2ec6a2167332a87381\nSHA256: 9335662f80fa6847bba15aa31e37a4569afc63e1f6d80cbc573ac4a07e0bbff3"
+}

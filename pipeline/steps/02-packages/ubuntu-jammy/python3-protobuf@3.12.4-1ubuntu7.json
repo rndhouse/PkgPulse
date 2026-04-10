@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-protobuf@3.12.4-1ubuntu7",
+  "homepage": "https://github.com/google/protobuf/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "sha256": "e60a9cdc81466bb48fd0dd2eec9a3347b670d4074c49432d2a8202176370fbae",
+  "raw_entry": "Package: python3-protobuf\nArchitecture: amd64\nVersion: 3.12.4-1ubuntu7\nPriority: optional\nSection: python\nSource: protobuf\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 3380\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libprotobuf23 (>= 3.12.4), libstdc++6 (>= 11), python3 (<< 3.11), python3 (>= 3.10~), python3-pkg-resources, python3-six (>= 1.9), python3:any\nFilename: pool/main/p/protobuf/python3-protobuf_3.12.4-1ubuntu7_amd64.deb\nSize: 356910\nMD5sum: 7d88092346f2675ceb0263fb58c084ea\nSHA1: 5dec5a646698ac59f3152b30544a54f99c57e16f\nSHA256: e60a9cdc81466bb48fd0dd2eec9a3347b670d4074c49432d2a8202176370fbae\nSHA512: ba5a07be4f91146c85d1d0c322aef8fc344b726064efd08bbc4f0983fba472161af5571102a3a33df5846a0fe70abc835bddc25c3d9d1a7ad988429bd4d44496\nHomepage: https://github.com/google/protobuf/\nDescription: Python 3 bindings for protocol buffers\nTask: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: ba8b2ff5479f775cf8451dd587d3fee9"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "intel-opencl-icd@22.43.24595.41-1",
+  "homepage": "https://github.com/intel/compute-runtime",
+  "maintainer": "Debian OpenCL Maintainers <pkg-opencl-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "698b08ffaec1da7821daad3965e78b1667a5e6f268fa7ccfaae24fb35c30dd08",
+  "raw_entry": "Package: intel-opencl-icd\nSource: intel-compute-runtime\nVersion: 22.43.24595.41-1\nInstalled-Size: 22209\nMaintainer: Debian OpenCL Maintainers <pkg-opencl-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: intel-opencl\nProvides: opencl-icd\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.4), libigdgmm12 (>= 22.3.2+ds1), libstdc++6 (>= 12), libigc1 (>= 1.0.12504.6), libigc1 (<< 1.0.12504.6+~), libigc1+llvm14, libigdfcl1 (>= 1.0.12504.6), libigdfcl1 (<< 1.0.12504.6+~), libigdfcl1+llvm14, ocl-icd-libopencl1\nBreaks: intel-opencl\nDescription: Intel graphics compute runtime for OpenCL\nHomepage: https://github.com/intel/compute-runtime\nDescription-md5: f32be0be82cf119cc00913d59d0ffba0\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/i/intel-compute-runtime/intel-opencl-icd_22.43.24595.41-1_amd64.deb\nSize: 3711452\nMD5sum: 4f845cf45acd201352a222c02c68ee9c\nSHA256: 698b08ffaec1da7821daad3965e78b1667a5e6f268fa7ccfaae24fb35c30dd08"
+}

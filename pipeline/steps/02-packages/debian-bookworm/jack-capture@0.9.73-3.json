@@ -1,0 +1,8 @@
+{
+  "package_id": "jack-capture@0.9.73-3",
+  "homepage": "https://github.com/kmatheussen/jack_capture",
+  "maintainer": "Debian Multimedia Maintainers <pkg-multimedia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "98e389f54460f969b148a5cbcc5f98047b15d2b448a469fe726f34ffbae7ca70",
+  "raw_entry": "Package: jack-capture\nVersion: 0.9.73-3\nInstalled-Size: 107\nMaintainer: Debian Multimedia Maintainers <pkg-multimedia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, liblo7 (>= 0.26~repack), libmp3lame0, libsndfile1 (>= 1.0.20)\nRecommends: meterbridge\nSuggests: zenity\nDescription: program for recording soundfiles with jack\nHomepage: https://github.com/kmatheussen/jack_capture\nDescription-md5: b3b58df63e6c2b01e188e5f599426eae\nTag: interface::graphical, interface::x11, role::program, uitoolkit::gtk,\n works-with::audio, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/j/jack-capture/jack-capture_0.9.73-3_amd64.deb\nSize: 49702\nMD5sum: acfc6bc92200b4e048828f64f44dff74\nSHA256: 98e389f54460f969b148a5cbcc5f98047b15d2b448a469fe726f34ffbae7ca70"
+}

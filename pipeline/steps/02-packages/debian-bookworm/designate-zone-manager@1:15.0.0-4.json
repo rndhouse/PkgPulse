@@ -1,0 +1,8 @@
+{
+  "package_id": "designate-zone-manager@1:15.0.0-4",
+  "homepage": "https://github.com/openstack/designate",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dbaf224e0ca44636f09988b2b5ab0f14a76287c2203e7b2e7a6243ad01a9c434",
+  "raw_entry": "Package: designate-zone-manager\nSource: designate\nVersion: 1:15.0.0-4\nInstalled-Size: 31\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: designate-common (= 1:15.0.0-4), python3-designate (= 1:15.0.0-4), lsb-base (>= 3.0.6)\nDescription: OpenStack DNS as a Service - zone manager\nHomepage: https://github.com/openstack/designate\nDescription-md5: 4d10d7c0b809be038f8edbb5fa363b84\nTag: admin::virtualization, implemented-in::python, role::program,\n suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/d/designate/designate-zone-manager_15.0.0-4_all.deb\nSize: 7936\nMD5sum: 951aa5b32948e7ded75e3b1ff9355160\nSHA256: dbaf224e0ca44636f09988b2b5ab0f14a76287c2203e7b2e7a6243ad01a9c434"
+}

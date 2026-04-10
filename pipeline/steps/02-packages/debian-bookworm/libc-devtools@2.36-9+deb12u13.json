@@ -1,0 +1,8 @@
+{
+  "package_id": "libc-devtools@2.36-9+deb12u13",
+  "homepage": "https://www.gnu.org/software/libc/libc.html",
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5bf1984b705d13871e24f7f7d06598e9849faed981aa149302bed75e5627ef21",
+  "raw_entry": "Package: libc-devtools\nSource: glibc\nVersion: 2.36-9+deb12u13\nInstalled-Size: 137\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: amd64\nReplaces: libc-dev-bin (<< 2.31-8)\nDepends: libc6 (>= 2.34), libgd3 (>= 2.1.0~alpha~)\nRecommends: manpages, manpages-dev\nBreaks: libc-dev-bin (<< 2.31-8)\nDescription: GNU C Library: Development tools\nMulti-Arch: foreign\nHomepage: https://www.gnu.org/software/libc/libc.html\nDescription-md5: 20d92638e9360ec19e7290046eb0d8f7\nSection: devel\nPriority: optional\nFilename: pool/main/g/glibc/libc-devtools_2.36-9+deb12u13_amd64.deb\nSize: 54976\nMD5sum: 2255581fdfaecc21082ee7b591df0305\nSHA256: 5bf1984b705d13871e24f7f7d06598e9849faed981aa149302bed75e5627ef21"
+}

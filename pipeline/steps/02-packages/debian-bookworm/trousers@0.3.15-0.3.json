@@ -1,0 +1,8 @@
+{
+  "package_id": "trousers@0.3.15-0.3",
+  "homepage": "http://trousers.sourceforge.net/",
+  "maintainer": "Pierre Chifflier <pollux@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b2f68c7b6b8b4bb04853bb72a402d5813e8e0ef3a0bca65decfbe2ecdddc0836",
+  "raw_entry": "Package: trousers\nVersion: 0.3.15-0.3\nInstalled-Size: 368\nMaintainer: Pierre Chifflier <pollux@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libssl3 (>= 3.0.0), lsb-base (>= 3.0-6), tpm-udev\nPre-Depends: init-system-helpers (>= 1.54~)\nBreaks: udev (<< 136-1)\nDescription: open-source TCG Software Stack (daemon)\nHomepage: http://trousers.sourceforge.net/\nDescription-md5: 1a853869dc86f41f4c57847cbf703eba\nTag: implemented-in::c, role::program\nSection: admin\nPriority: optional\nFilename: pool/main/t/trousers/trousers_0.3.15-0.3_amd64.deb\nSize: 131452\nMD5sum: 225e50607ec52d8373761f12286a30cd\nSHA256: b2f68c7b6b8b4bb04853bb72a402d5813e8e0ef3a0bca65decfbe2ecdddc0836"
+}

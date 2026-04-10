@@ -1,0 +1,8 @@
+{
+  "package_id": "clang-tools@1:14.0-55.7~deb12u1",
+  "homepage": null,
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e8b2bbea411954f4d1ae76bc3ac5c09454695a17953b75c6c91ce052be0a053b",
+  "raw_entry": "Package: clang-tools\nSource: llvm-defaults (0.55.7~deb12u1)\nVersion: 1:14.0-55.7~deb12u1\nInstalled-Size: 27\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: clang (<< 1:4.0-42)\nDepends: clang-tools-14 (>= 14~)\nBreaks: clang (<< 1:4.0-42)\nDescription: clang-based tools\nMulti-Arch: same\nDescription-md5: 35e3559feb87e5ef96dd76ef6e569cfd\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-defaults/clang-tools_14.0-55.7~deb12u1_amd64.deb\nSize: 5036\nMD5sum: 3cf6974bf78ee7fc46fc361c2f4c1fe8\nSHA256: e8b2bbea411954f4d1ae76bc3ac5c09454695a17953b75c6c91ce052be0a053b"
+}

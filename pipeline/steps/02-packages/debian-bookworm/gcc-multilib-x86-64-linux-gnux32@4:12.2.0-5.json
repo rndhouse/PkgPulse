@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-multilib-x86-64-linux-gnux32@4:12.2.0-5",
+  "homepage": null,
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "50af7f71beefe73afaa58c482d2480c09dbe795c559df31a34503e309ac94fac",
+  "raw_entry": "Package: gcc-multilib-x86-64-linux-gnux32\nSource: gcc-defaults-ports (1.204)\nVersion: 4:12.2.0-5\nInstalled-Size: 6\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: cpp-x86-64-linux-gnux32 (= 4:12.2.0-5), gcc-x86-64-linux-gnux32 (= 4:12.2.0-5), gcc-12-multilib-x86-64-linux-gnux32 (>= 12.2.0-1~)\nRecommends: libc6-dev-x32-cross | libc-dev-x32-cross\nSuggests: make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb-x86-64-linux-gnux32, gcc-doc\nDescription: GNU C compiler for the x32 architecture\nDescription-md5: b4211c1f0ee569d26c5442d9627cb0ed\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-defaults-ports/gcc-multilib-x86-64-linux-gnux32_12.2.0-5_amd64.deb\nSize: 1084\nMD5sum: a20e351f3c29173661540d8d9f3f1a24\nSHA256: 50af7f71beefe73afaa58c482d2480c09dbe795c559df31a34503e309ac94fac"
+}

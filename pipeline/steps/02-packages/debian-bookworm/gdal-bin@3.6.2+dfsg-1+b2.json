@@ -1,0 +1,8 @@
+{
+  "package_id": "gdal-bin@3.6.2+dfsg-1+b2",
+  "homepage": "http://www.gdal.org/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "177d664df24ede40aac98ba77d25922eb09524f0c41d42df3e665c79f8cf7da2",
+  "raw_entry": "Package: gdal-bin\nSource: gdal (3.6.2+dfsg-1)\nVersion: 3.6.2+dfsg-1+b2\nInstalled-Size: 1177\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: python-gdal (<< 2.4.3~)\nDepends: python3-gdal (= 3.6.2+dfsg-1+b2), python3-numpy (>= 1:1.22.0), python3-numpy-abi9, python3:any, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgdal32 (>= 3.5.0), libstdc++6 (>= 11)\nSuggests: libgdal-grass\nBreaks: gdal-bin (<< 1.10.0-0~), python-gdal (<< 2.4.3~)\nDescription: Geospatial Data Abstraction Library - Utility programs\nHomepage: http://www.gdal.org/\nDescription-md5: 9b991dff688fb509bc873ba688a660b5\nTag: field::geography, implemented-in::c, implemented-in::c++,\n interface::commandline, role::program, scope::utility, use::checking,\n use::converting, works-with::image, works-with::image:raster,\n works-with::image:vector\nSection: science\nPriority: optional\nFilename: pool/main/g/gdal/gdal-bin_3.6.2+dfsg-1+b2_amd64.deb\nSize: 531424\nMD5sum: ac0acb987e453b01d102db984014bffe\nSHA256: 177d664df24ede40aac98ba77d25922eb09524f0c41d42df3e665c79f8cf7da2"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "uucp@1.07-27+b2",
+  "homepage": "http://airs.com/ian/uucp.html",
+  "maintainer": "Thorsten Alteholz <debian@alteholz.de>",
+  "original_maintainer": null,
+  "sha256": "eeae4e3aa1f7125c068ac41e1e64601af57cc663b00f349ae36dcd803367033f",
+  "raw_entry": "Package: uucp\nSource: uucp (1.07-27)\nVersion: 1.07-27+b2\nInstalled-Size: 1822\nMaintainer: Thorsten Alteholz <debian@alteholz.de>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libpam0g (>= 0.99.7.1), cron | cron-daemon, bsd-mailx | mailx, libpam-runtime (>= 0.76-13.1), netbase\nRecommends: postfix | exim4 | smail | courier-mta | zmailer | rmail, logrotate, openbsd-inetd | inet-superserver, cu (= 1.07-27+b2)\nDescription: Unix to Unix Copy Program\nHomepage: http://airs.com/ian/uucp.html\nDescription-md5: e32a21cc3608590f8b15aa418cc347f7\nTag: implemented-in::c, interface::commandline, interface::daemon,\n network::client, network::server, protocol::ipv6, role::program,\n suite::gnu, use::transmission, works-with::file, works-with::mail\nSection: comm\nPriority: optional\nFilename: pool/main/u/uucp/uucp_1.07-27+b2_amd64.deb\nSize: 661036\nMD5sum: a70fc01a7fc9f9a1108f961983b7a9ed\nSHA256: eeae4e3aa1f7125c068ac41e1e64601af57cc663b00f349ae36dcd803367033f"
+}

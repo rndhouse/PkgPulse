@@ -1,0 +1,8 @@
+{
+  "package_id": "libnma-common@1.10.6-1",
+  "homepage": "https://www.gnome.org/projects/NetworkManager/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c977e0387a14f22d1dc7fe3c0fc96204fba07a028417d64767a06137e69fe06e",
+  "raw_entry": "Package: libnma-common\nSource: libnma\nVersion: 1.10.6-1\nInstalled-Size: 976\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: dconf-gsettings-backend | gsettings-backend\nBreaks: network-manager-gnome (<< 1.30.0)\nDescription: NetworkManager GUI library - translations\nMulti-Arch: foreign\nHomepage: https://www.gnome.org/projects/NetworkManager/\nDescription-md5: 471b60863ad18ec369a59e5bdd533a5a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libn/libnma/libnma-common_1.10.6-1_all.deb\nSize: 135464\nMD5sum: 296090c22fb17e283686bacb19e1751b\nSHA256: c977e0387a14f22d1dc7fe3c0fc96204fba07a028417d64767a06137e69fe06e"
+}

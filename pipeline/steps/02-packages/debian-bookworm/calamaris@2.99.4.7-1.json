@@ -1,0 +1,8 @@
+{
+  "package_id": "calamaris@2.99.4.7-1",
+  "homepage": "http://cord.de/tools/squid/calamaris/",
+  "maintainer": "Daniel Echeverri <epsilon@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d4624b1e7c2901def7d1a3573163fad1b7186342726a4b3f0999145f54a7a51e",
+  "raw_entry": "Package: calamaris\nVersion: 2.99.4.7-1\nInstalled-Size: 504\nMaintainer: Daniel Echeverri <epsilon@debian.org>\nArchitecture: all\nDepends: bc, debconf (>= 0.5) | debconf-2.0, perl:any\nSuggests: libgd-graph-perl, libnetaddr-ip-perl, squid (>= 1.1.0) | squid\nDescription: log analyzer for Squid or Oops proxy log files\nHomepage: http://cord.de/tools/squid/calamaris/\nDescription-md5: b387541da1be01ea1d0ddbeba04aa274\nTag: admin::monitoring, implemented-in::perl, interface::commandline,\n interface::text-mode, interface::web, role::program,\n security::log-analyzer, use::checking, use::monitor,\n works-with::logfile, works-with::mail\nSection: utils\nPriority: optional\nFilename: pool/main/c/calamaris/calamaris_2.99.4.7-1_all.deb\nSize: 120360\nMD5sum: e05b5a0206a5c5ec97690357691028b2\nSHA256: d4624b1e7c2901def7d1a3573163fad1b7186342726a4b3f0999145f54a7a51e"
+}

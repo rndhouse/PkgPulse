@@ -1,0 +1,8 @@
+{
+  "package_id": "wgerman-medical@20220425-1",
+  "homepage": "https://github.com/toddy15/medicalterms",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f70aa5642711b3066be9088df7e5c627b6a64bda265b9afbb402b2947583f2d6",
+  "raw_entry": "Package: wgerman-medical\nSource: medicalterms\nVersion: 20220425-1\nInstalled-Size: 280\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nProvides: wordlist\nDepends: debconf (>= 0.5) | debconf-2.0, dictionaries-common\nDescription: German medical dictionary words for /usr/share/dict\nHomepage: https://github.com/toddy15/medicalterms\nDescription-md5: 6b74726ca12e91644d399642848f5349\nTag: culture::german, made-of::dictionary, role::app-data, use::checking\nSection: text\nPriority: optional\nFilename: pool/main/m/medicalterms/wgerman-medical_20220425-1_all.deb\nSize: 56992\nMD5sum: 3a3b8aacc815c08a60073a3aac397885\nSHA256: f70aa5642711b3066be9088df7e5c627b6a64bda265b9afbb402b2947583f2d6"
+}

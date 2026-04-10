@@ -1,0 +1,8 @@
+{
+  "package_id": "syncplay-server@1.6.9+repack1-7",
+  "homepage": "https://syncplay.pl/",
+  "maintainer": "Bruno Kleinert <fuddl@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3673f313eaa0854cc9264b90738d89218de4157941d538a71942f6fd2f5c4c25",
+  "raw_entry": "Package: syncplay-server\nSource: syncplay\nVersion: 1.6.9+repack1-7\nInstalled-Size: 81\nMaintainer: Bruno Kleinert <fuddl@debian.org>\nArchitecture: all\nReplaces: syncplay (<< 1.6.7+repack1-7)\nDepends: python3:any, syncplay-common, python3-twisted, python3-certifi\nRecommends: certbot\nSuggests: dehydrated | acme-tiny\nBreaks: syncplay (<< 1.6.7+repack1-7)\nDescription: Synchronize playback of various video players via internet (Server)\nHomepage: https://syncplay.pl/\nDescription-md5: 3ac285f81d0d1d174bf5fad42e59dd99\nSection: net\nPriority: optional\nFilename: pool/main/s/syncplay/syncplay-server_1.6.9+repack1-7_all.deb\nSize: 17336\nMD5sum: 82d56c9f1d68a392e4cc904457e258fd\nSHA256: 3673f313eaa0854cc9264b90738d89218de4157941d538a71942f6fd2f5c4c25"
+}

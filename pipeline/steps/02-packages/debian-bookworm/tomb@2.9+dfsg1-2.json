@@ -1,0 +1,8 @@
+{
+  "package_id": "tomb@2.9+dfsg1-2",
+  "homepage": "https://www.dyne.org/software/tomb/",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0be02f9c154dfecdde8cba092545bc28c03985ed45d11c53ce32b000abc31c4f",
+  "raw_entry": "Package: tomb\nVersion: 2.9+dfsg1-2\nInstalled-Size: 182\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcrypt20 (>= 1.10.0), cryptsetup-bin, e2fsprogs, file, gettext-base, gnupg, pinentry-curses | pinentry, sudo, zsh\nRecommends: lsof\nSuggests: btrfs-progs, dcfldd, qrencode, unoconv, steghide, swish-e\nDescription: crypto undertaker\nHomepage: https://www.dyne.org/software/tomb/\nDescription-md5: 9bd3b09373006a6371c1cc303641ecc1\nSection: utils\nPriority: optional\nFilename: pool/main/t/tomb/tomb_2.9+dfsg1-2_amd64.deb\nSize: 53376\nMD5sum: a6d12962ca87e893dda28cd668e41e61\nSHA256: 0be02f9c154dfecdde8cba092545bc28c03985ed45d11c53ce32b000abc31c4f"
+}

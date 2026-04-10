@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-linux-perf-data-dev@0.6.0-1+b1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "d7e47ae80ba2566b5d63c92ecfe4406b426156e3ef9bfd8a07eaa7a0b095bbea",
+  "raw_entry": "Package: librust-linux-perf-data-dev\nSource: rust-linux-perf-data (0.6.0-1)\nVersion: 0.6.0-1+b1\nInstalled-Size: 118\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-linux-perf-data+default-dev (= 0.6.0-1+b1), librust-linux-perf-data-0+default-dev (= 0.6.0-1+b1), librust-linux-perf-data-0-dev (= 0.6.0-1+b1), librust-linux-perf-data-0.6+default-dev (= 0.6.0-1+b1), librust-linux-perf-data-0.6-dev (= 0.6.0-1+b1), librust-linux-perf-data-0.6.0+default-dev (= 0.6.0-1+b1), librust-linux-perf-data-0.6.0-dev (= 0.6.0-1+b1)\nDepends: librust-byteorder-1+default-dev (>= 1.4.3-~~), librust-linear-map-1+default-dev (>= 1.2.0-~~), librust-linux-perf-event-reader-0.8+default-dev, librust-memchr-2+default-dev (>= 2.4.1-~~), librust-thiserror-1+default-dev (>= 1.0.30-~~)\nDescription: Parser for the perf.data format - Rust source code\nMulti-Arch: same\nDescription-md5: dc14be32a97d22558d28748c22243b15\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-linux-perf-data/librust-linux-perf-data-dev_0.6.0-1+b1_amd64.deb\nSize: 24656\nMD5sum: 355cd4bcf8f0c0071f3fb5ec74716157\nSHA256: d7e47ae80ba2566b5d63c92ecfe4406b426156e3ef9bfd8a07eaa7a0b095bbea"
+}

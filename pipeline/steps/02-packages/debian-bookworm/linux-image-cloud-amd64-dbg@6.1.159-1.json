@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-cloud-amd64-dbg@6.1.159-1",
+  "homepage": "https://www.kernel.org/",
+  "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5c3840de29f671b54ab42a7d943c69ab33faa1d6b9d490677323936c8632fe1d",
+  "raw_entry": "Package: linux-image-cloud-amd64-dbg\nSource: linux\nVersion: 6.1.159-1\nInstalled-Size: 13\nMaintainer: Debian Kernel Team <debian-kernel@lists.debian.org>\nArchitecture: amd64\nProvides: linux-latest-image-dbg\nDepends: linux-image-6.1.0-42-cloud-amd64-dbg (= 6.1.159-1)\nDescription: Debugging symbols for Linux cloud-amd64 configuration (meta-package)\nHomepage: https://www.kernel.org/\nDescription-md5: 5480348a5b148364715ed73b4b7d00ea\nSection: kernel\nPriority: optional\nFilename: pool/main/l/linux/linux-image-cloud-amd64-dbg_6.1.159-1_amd64.deb\nSize: 1320\nMD5sum: 6ef7559380a1e7bbfafd1efbd1492207\nSHA256: 5c3840de29f671b54ab42a7d943c69ab33faa1d6b9d490677323936c8632fe1d"
+}

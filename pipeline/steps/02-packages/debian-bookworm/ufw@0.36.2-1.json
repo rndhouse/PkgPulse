@@ -1,0 +1,8 @@
+{
+  "package_id": "ufw@0.36.2-1",
+  "homepage": "https://launchpad.net/ufw",
+  "maintainer": "Jamie Strandboge <jdstrand@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "8c49b7e010b046717eb9a910d14ba2185bc1342be7a2201dd63bfb536676426c",
+  "raw_entry": "Package: ufw\nVersion: 0.36.2-1\nInstalled-Size: 857\nMaintainer: Jamie Strandboge <jdstrand@ubuntu.com>\nArchitecture: all\nDepends: iptables, ucf, python3:any, debconf (>= 0.5) | debconf-2.0\nSuggests: rsyslog\nBreaks: iptables-persistent, netfilter-persistent\nDescription: program for managing a Netfilter firewall\nHomepage: https://launchpad.net/ufw\nDescription-md5: 90e09f8ba6c08a5698b47f5da441b4a7\nTag: admin::configuring, implemented-in::python, interface::commandline,\n network::firewall, role::program, scope::utility, security::firewall\nSection: admin\nPriority: optional\nFilename: pool/main/u/ufw/ufw_0.36.2-1_all.deb\nSize: 167940\nMD5sum: 94fc6321a84b611c669703a875c5b760\nSHA256: 8c49b7e010b046717eb9a910d14ba2185bc1342be7a2201dd63bfb536676426c"
+}

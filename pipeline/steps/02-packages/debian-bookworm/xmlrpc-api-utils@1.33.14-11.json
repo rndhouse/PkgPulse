@@ -1,0 +1,8 @@
+{
+  "package_id": "xmlrpc-api-utils@1.33.14-11",
+  "homepage": "http://xmlrpc-c.sourceforge.net",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1e09f43d13c238aac480cb1be0cadee2cc7be43d628ab9e15a0f0ff90fac739b",
+  "raw_entry": "Package: xmlrpc-api-utils\nSource: xmlrpc-c\nVersion: 1.33.14-11\nInstalled-Size: 86\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: xml-rpc-api2cpp, xml-rpc-api2txt\nProvides: xml-rpc-api2cpp, xml-rpc-api2txt\nDepends: libc6-dev, libfrontier-rpc-perl, libxmlrpc-c++8v5 (= 1.33.14-11), libxmlrpc-core-c3 (= 1.33.14-11), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)\nConflicts: xml-rpc-api2cpp, xml-rpc-api2txt\nDescription: Generate C++ wrapper classes for XML-RPC servers\nHomepage: http://xmlrpc-c.sourceforge.net\nDescription-md5: 1389f2e2e1188c4e475252cb0576ebff\nTag: role::program\nSection: devel\nPriority: optional\nFilename: pool/main/x/xmlrpc-c/xmlrpc-api-utils_1.33.14-11_amd64.deb\nSize: 29308\nMD5sum: 48e111bf3e69699bd38c8d38a85e69df\nSHA256: 1e09f43d13c238aac480cb1be0cadee2cc7be43d628ab9e15a0f0ff90fac739b"
+}

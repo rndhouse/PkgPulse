@@ -1,0 +1,8 @@
+{
+  "package_id": "vdr-plugin-svdrposd@1.0.0-11",
+  "homepage": "http://vdr.schmirler.de",
+  "maintainer": "Debian VDR Team <pkg-vdr-dvb-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2bc17ca18eb80e53308af961dc4d0dc0e27c2bfd7ca1433d9780f387574fcce5",
+  "raw_entry": "Package: vdr-plugin-svdrposd\nVersion: 1.0.0-11\nInstalled-Size: 56\nMaintainer: Debian VDR Team <pkg-vdr-dvb-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: vdr-plugin-svdrpext (<< 0.1.0-1)\nProvides: vdr-plugin-svdrpext\nDepends: libc6 (>= 2.4), libgcc-s1 (>= 3.0), libstdc++6 (>= 5), vdr-abi-2.6.0-debian\nConflicts: vdr-plugin-svdrpext (<< 0.1.0-1)\nDescription: VDR plugin that extends the SVDRP command set of VDR\nHomepage: http://vdr.schmirler.de\nDescription-md5: 85266a5eae3dc390b64c8b309226b36e\nTag: role::plugin\nSection: video\nPriority: optional\nFilename: pool/main/v/vdr-plugin-svdrposd/vdr-plugin-svdrposd_1.0.0-11_amd64.deb\nSize: 13040\nMD5sum: e342dddd381136fbb361260c635ad0c8\nSHA256: 2bc17ca18eb80e53308af961dc4d0dc0e27c2bfd7ca1433d9780f387574fcce5"
+}

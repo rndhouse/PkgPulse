@@ -1,0 +1,8 @@
+{
+  "package_id": "liblapacke64@3.11.0-2",
+  "homepage": "https://www.netlib.org/lapack/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "00af5a4f4af049bbc68ec78ad7b1f50357a6181c4c1a2993ba5a3a794bf83a9c",
+  "raw_entry": "Package: liblapacke64\nSource: lapack\nVersion: 3.11.0-2\nInstalled-Size: 2508\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: liblapacke64.so.3\nDepends: libblas64-3 | libblas64.so.3, libc6 (>= 2.14), liblapack64-3 | liblapack64.so.3, libtmglib64-3 (>= 3.11.0)\nDescription: Library of linear algebra routines 3 - C lib shared version (64bit-index)\nMulti-Arch: same\nHomepage: https://www.netlib.org/lapack/\nDescription-md5: 597170862f45b8f592deb1b7a4b119a1\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/lapack/liblapacke64_3.11.0-2_amd64.deb\nSize: 371432\nMD5sum: 21ef8be307537cd0cb00ab1088feb7e8\nSHA256: 00af5a4f4af049bbc68ec78ad7b1f50357a6181c4c1a2993ba5a3a794bf83a9c"
+}

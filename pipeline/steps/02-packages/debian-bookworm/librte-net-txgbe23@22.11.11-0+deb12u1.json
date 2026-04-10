@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-txgbe23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/nics/txgbe.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8f26603cfb12f846a6adc7ea09e31dca213dafb35d2d73f56305176e0209e3bb",
+  "raw_entry": "Package: librte-net-txgbe23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 332\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-bus-vdev23 (>= 22.11~rc2), librte-cryptodev23 (>= 18.05), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-hash23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 22.11), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11), librte-pci23 (>= 22.11~rc2), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-security23 (>= 21.11), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-txgbe runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/nics/txgbe.html\nDescription-md5: 33b125d4482012cad409972f973edd69\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-txgbe23_22.11.11-0+deb12u1_amd64.deb\nSize: 128160\nMD5sum: 5156100f109069127b59caa4509ad011\nSHA256: 8f26603cfb12f846a6adc7ea09e31dca213dafb35d2d73f56305176e0209e3bb"
+}

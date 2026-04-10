@@ -1,0 +1,8 @@
+{
+  "package_id": "kwartz-client@2.1-2",
+  "homepage": "https://usb.freeduc.org",
+  "maintainer": "Georges Khaznadar <georgesk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9d3e3d729fe46b5fda4ec2817369aea63ef0cc3b771018ea5723e428547ccdd0",
+  "raw_entry": "Package: kwartz-client\nVersion: 2.1-2\nInstalled-Size: 103\nMaintainer: Georges Khaznadar <georgesk@debian.org>\nArchitecture: all\nDepends: debconf (>= 0.5) | debconf-2.0, cifs-utils, smbclient, winbind, libpam-mount-bin, oidentd, hxtools, zenity\nPre-Depends: libpam-ldapd, libnss-ldapd, libpam-modules, inetutils-inetd\nRecommends: nemo, gvfs-backends, gvfs-fuse\nDescription: Configuration of a Kwartz client\nHomepage: https://usb.freeduc.org\nDescription-md5: 4d5fefdc84fd9d4c992d27e8c683cb0f\nTag: admin::configuring, implemented-in::shell, interface::commandline,\n role::app-data, role::program\nSection: admin\nPriority: optional\nFilename: pool/main/k/kwartz-client/kwartz-client_2.1-2_all.deb\nSize: 37212\nMD5sum: c0ff22d3285c0e6571257c9dcac9d78b\nSHA256: 9d3e3d729fe46b5fda4ec2817369aea63ef0cc3b771018ea5723e428547ccdd0"
+}

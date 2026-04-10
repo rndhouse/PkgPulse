@@ -1,0 +1,8 @@
+{
+  "package_id": "libldap-dev@2.5.13+dfsg-5",
+  "homepage": "https://www.openldap.org/",
+  "maintainer": "Debian OpenLDAP Maintainers <pkg-openldap-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8ffade80f355bff555db98c39c40a51837a491f358d52a558520bfe02b1ec4f3",
+  "raw_entry": "Package: libldap-dev\nSource: openldap\nVersion: 2.5.13+dfsg-5\nInstalled-Size: 1536\nMaintainer: Debian OpenLDAP Maintainers <pkg-openldap-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libldap2-dev (<< 2.5.4+dfsg-1~)\nProvides: libldap2-dev\nDepends: libldap-2.5-0 (= 2.5.13+dfsg-5)\nBreaks: libldap2-dev (<< 2.5.4+dfsg-1~)\nDescription: OpenLDAP development libraries\nMulti-Arch: same\nHomepage: https://www.openldap.org/\nDescription-md5: 2359036e8e1bd2b4b5d49233c1509ecf\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/o/openldap/libldap-dev_2.5.13+dfsg-5_amd64.deb\nSize: 298168\nMD5sum: b0d0f6904dbcfc829547ce932770e112\nSHA256: 8ffade80f355bff555db98c39c40a51837a491f358d52a558520bfe02b1ec4f3"
+}

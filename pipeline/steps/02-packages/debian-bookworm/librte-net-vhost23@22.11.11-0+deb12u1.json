@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-vhost23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/guides/nics/vhost.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "103f1f01154e4473363e1bc397e24013ee63c05a1267907f2cbfe2fb67a46837",
+  "raw_entry": "Package: librte-net-vhost23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 68\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.9), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 20.11), librte-bus-vdev23 (>= 22.11), librte-cryptodev23 (>= 18.05), librte-dmadev23 (>= 21.11), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-hash23 (>= 18.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11), librte-pci23 (>= 22.11~rc2), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08), librte-vhost23 (>= 22.11)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-vhost runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/guides/nics/vhost.html\nDescription-md5: 1553435c32c39cf08a3670ed955b14aa\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-vhost23_22.11.11-0+deb12u1_amd64.deb\nSize: 25268\nMD5sum: c8294cdf47ea53b67035b5bf3240d4ea\nSHA256: 103f1f01154e4473363e1bc397e24013ee63c05a1267907f2cbfe2fb67a46837"
+}

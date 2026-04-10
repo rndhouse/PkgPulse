@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-meta-bus@22.11.11-0+deb12u1",
+  "homepage": "https://www.dpdk.org",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ed86491a9f843d2e004de41af468baeeef0e3f06101ec4eb386f592306544a83",
+  "raw_entry": "Package: librte-meta-bus\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 21\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: librte-bus-auxiliary23 (= 22.11.11-0+deb12u1), librte-bus-dpaa23 (= 22.11.11-0+deb12u1), librte-bus-fslmc23 (= 22.11.11-0+deb12u1), librte-bus-ifpga23 (= 22.11.11-0+deb12u1), librte-bus-pci23 (= 22.11.11-0+deb12u1), librte-bus-vdev23 (= 22.11.11-0+deb12u1), librte-bus-vmbus23 (= 22.11.11-0+deb12u1)\nDescription: Data Plane Development Kit (bus libraries)\nMulti-Arch: same\nHomepage: https://www.dpdk.org\nDescription-md5: 258638de2a320f6076b1f490e30e8b97\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-meta-bus_22.11.11-0+deb12u1_amd64.deb\nSize: 11672\nMD5sum: be700661587e36caa18e71a4df4e7614\nSHA256: ed86491a9f843d2e004de41af468baeeef0e3f06101ec4eb386f592306544a83"
+}

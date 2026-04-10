@@ -1,0 +1,8 @@
+{
+  "package_id": "ntfs2btrfs@20220812-1",
+  "homepage": "https://github.com/maharmstone/ntfs2btrfs",
+  "maintainer": "Gürkan Myczko <tar@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9bfa07615334c1a6783014415b7fb0f35b44c973b0890948b521d089e8befb8c",
+  "raw_entry": "Package: ntfs2btrfs\nVersion: 20220812-1\nInstalled-Size: 401\nMaintainer: Gürkan Myczko <tar@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), liblzo2-2 (>= 2.02), libstdc++6 (>= 11), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nRecommends: btrfs-progs\nDescription: converts NTFS filesystem to BTRFS\nHomepage: https://github.com/maharmstone/ntfs2btrfs\nDescription-md5: 48a99b85b522c09e59b13f4bc74aef9c\nTag: admin::filesystem, implemented-in::c, interface::commandline,\n role::program, use::converting\nSection: utils\nPriority: optional\nFilename: pool/main/n/ntfs2btrfs/ntfs2btrfs_20220812-1_amd64.deb\nSize: 163268\nMD5sum: 6dd6da1d2f113c21efdbd86e3bbf7a28\nSHA256: 9bfa07615334c1a6783014415b7fb0f35b44c973b0890948b521d089e8befb8c"
+}

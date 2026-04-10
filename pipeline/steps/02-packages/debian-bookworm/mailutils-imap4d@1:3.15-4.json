@@ -1,0 +1,8 @@
+{
+  "package_id": "mailutils-imap4d@1:3.15-4",
+  "homepage": "https://www.gnu.org/software/mailutils/",
+  "maintainer": "Jordi Mallach <jordi@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e4f3a0a06226b48c8ad04fc6403ce0a5d1ae143c213e72d63f6c06015880e13a",
+  "raw_entry": "Package: mailutils-imap4d\nSource: mailutils\nVersion: 1:3.15-4\nInstalled-Size: 635\nMaintainer: Jordi Mallach <jordi@debian.org>\nArchitecture: amd64\nProvides: imap-server\nDepends: mailutils-common (= 1:3.15-4), netbase, libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libcrypt1 (>= 1:4.1.0), libgnutls30 (>= 3.7.0), libgsasl18 (>= 1.1), libgssapi-krb5-2 (>= 1.17), libk5crypto3 (>= 1.6.dfsg.2), libkrb5-3 (>= 1.6.dfsg.2), libldap-2.5-0 (>= 2.5.4), libmailutils9, libnsl2 (>= 1.0), libpam0g (>= 0.99.7.1), libunistring2 (>= 0.9.7), libwrap0 (>= 7.6-4~)\nSuggests: mailutils-mda\nDescription: GNU mailutils-based IMAP4 Daemon\nHomepage: https://www.gnu.org/software/mailutils/\nDescription-md5: 0a14c1d07a9fd4c50e2b4d888c7b1972\nTag: interface::daemon, mail::imap, network::server, protocol::imap,\n protocol::ssl, role::program, suite::gnu, works-with::mail\nSection: net\nPriority: optional\nFilename: pool/main/m/mailutils/mailutils-imap4d_3.15-4_amd64.deb\nSize: 502176\nMD5sum: 8dee6be422836b57500c606ea4e85f9d\nSHA256: e4f3a0a06226b48c8ad04fc6403ce0a5d1ae143c213e72d63f6c06015880e13a"
+}

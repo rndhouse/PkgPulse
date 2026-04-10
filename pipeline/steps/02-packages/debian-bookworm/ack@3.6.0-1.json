@@ -1,0 +1,8 @@
+{
+  "package_id": "ack@3.6.0-1",
+  "homepage": "https://beyondgrep.com/",
+  "maintainer": "Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8b44af55a2d0b9c5cdae0caa69f8fef0156d928829fa1391abf8e673f67dcb46",
+  "raw_entry": "Package: ack\nVersion: 3.6.0-1\nInstalled-Size: 231\nMaintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: ack-grep (<= 2.14-5~)\nProvides: ack-grep\nDepends: libfile-next-perl (>= 1.18), perl:any\nBreaks: ack-grep (<= 2.14-5~)\nDescription: grep-like program specifically for large source trees\nHomepage: https://beyondgrep.com/\nDescription-md5: e50a48f3af6e02593eb6155b28aaed6e\nTag: implemented-in::perl, interface::commandline, role::program,\n scope::utility, use::searching, works-with-format::plaintext,\n works-with::software:source, works-with::text\nSection: utils\nPriority: optional\nFilename: pool/main/a/ack/ack_3.6.0-1_all.deb\nSize: 77744\nMD5sum: 6b045bd76debbb0c34a633aafc6a89f5\nSHA256: 8b44af55a2d0b9c5cdae0caa69f8fef0156d928829fa1391abf8e673f67dcb46"
+}

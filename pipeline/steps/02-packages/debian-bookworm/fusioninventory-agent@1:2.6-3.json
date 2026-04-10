@@ -1,0 +1,8 @@
+{
+  "package_id": "fusioninventory-agent@1:2.6-3",
+  "homepage": "https://fusioninventory.org/",
+  "maintainer": "Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3e96927d289aa1b682f2d65fc06e859aad130632a033d93454452a7c7f0cc379",
+  "raw_entry": "Package: fusioninventory-agent\nVersion: 1:2.6-3\nInstalled-Size: 1848\nMaintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: perl:any, ucf, lsb-base, libnet-cups-perl, libnet-ip-perl, libwww-perl, libparse-edid-perl, libproc-daemon-perl, libuniversal-require-perl, libfile-which-perl, libxml-treepp-perl, libxml-xpath-perl, libyaml-perl, libtext-template-perl, libjson-pp-perl, pciutils, pci.ids, usbutils, usb.ids, libhttp-daemon-perl, libyaml-tiny-perl, libsocket-getaddrinfo-perl\nRecommends: libio-socket-ssl-perl, dmidecode, hdparm, fdisk | util-linux (<< 2.29.2-3~), net-tools\nSuggests: smartmontools, read-edid\nDescription: hardware and software inventory tool (client)\nHomepage: https://fusioninventory.org/\nDescription-md5: 3809bb6cd3b5308ad770093abffee62f\nTag: role::program, scope::utility\nSection: net\nPriority: optional\nFilename: pool/main/f/fusioninventory-agent/fusioninventory-agent_2.6-3_all.deb\nSize: 367804\nMD5sum: 8a4248549417a33fd417f077995e7015\nSHA256: 3e96927d289aa1b682f2d65fc06e859aad130632a033d93454452a7c7f0cc379"
+}

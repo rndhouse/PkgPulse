@@ -1,0 +1,8 @@
+{
+  "package_id": "vitrage-api@9.0.0-3.1",
+  "homepage": "https://github.com/openstack/vitrage.git",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1de67e8f8eca05c20c5c58d66bd301a4d516e6c62d6ddadbe774734b9e2b31e6",
+  "raw_entry": "Package: vitrage-api\nSource: vitrage\nVersion: 9.0.0-3.1\nInstalled-Size: 147\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, python3-vitrage (= 9.0.0-3.1), vitrage-common (= 9.0.0-3.1), debconf (>= 0.5) | debconf-2.0, lsb-base (>= 3.0-6)\nDescription: OpenStack RCA as a Service - API server\nHomepage: https://github.com/openstack/vitrage.git\nDescription-md5: 1fc725f8f65ddf0e26717231e7b38049\nSection: net\nPriority: optional\nFilename: pool/main/v/vitrage/vitrage-api_9.0.0-3.1_all.deb\nSize: 22432\nMD5sum: 0f4142fde696df1c72908558fe632bd4\nSHA256: 1de67e8f8eca05c20c5c58d66bd301a4d516e6c62d6ddadbe774734b9e2b31e6"
+}

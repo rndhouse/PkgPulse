@@ -1,0 +1,8 @@
+{
+  "package_id": "policykit-1@122-3",
+  "homepage": "https://www.freedesktop.org/wiki/Software/polkit/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4f143e175107944f8e6190f55e211a3374e2d309198c00f07ebceaf2ef9bd819",
+  "raw_entry": "Package: policykit-1\nVersion: 122-3\nInstalled-Size: 32\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: pkexec (= 122-3), polkitd (= 122-3)\nRecommends: polkitd-pkla (>= 121+compat0.1)\nDescription: transitional package for polkitd and pkexec\nMulti-Arch: foreign\nHomepage: https://www.freedesktop.org/wiki/Software/polkit/\nDescription-md5: 2d49933e7dd6c9f9c8a34acc21cd4eb8\nTag: implemented-in::c, role::program, security::authentication\nSection: admin\nPriority: optional\nFilename: pool/main/p/policykit-1/policykit-1_122-3_amd64.deb\nSize: 11752\nMD5sum: aaccb779c7573bc02250181f9f62ef49\nSHA256: 4f143e175107944f8e6190f55e211a3374e2d309198c00f07ebceaf2ef9bd819"
+}

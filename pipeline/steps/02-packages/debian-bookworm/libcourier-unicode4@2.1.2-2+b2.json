@@ -1,0 +1,8 @@
+{
+  "package_id": "libcourier-unicode4@2.1.2-2+b2",
+  "homepage": "https://www.courier-mta.org/",
+  "maintainer": "Markus Wanner <markus@bluegap.ch>",
+  "original_maintainer": null,
+  "sha256": "eb6035a7573dec240db48ddc6805389720dd06f3741d3aab53536ca85cbb3317",
+  "raw_entry": "Package: libcourier-unicode4\nSource: courier-unicode (2.1.2-2)\nVersion: 2.1.2-2+b2\nInstalled-Size: 307\nMaintainer: Markus Wanner <markus@bluegap.ch>\nArchitecture: amd64\nReplaces: libcourier-unicode1 (<< 1.4-4)\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)\nBreaks: libcourier-unicode1 (<< 1.4-4)\nDescription: Courier Unicode library (shared runtime library)\nMulti-Arch: same\nHomepage: https://www.courier-mta.org/\nBuilt-Using: unicode-data (= 15.0.0-1), w3c-sgml-lib (= 1.3-3)\nDescription-md5: 550220e9e8944087bcba9ab32c1d15e7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/courier-unicode/libcourier-unicode4_2.1.2-2+b2_amd64.deb\nSize: 44124\nMD5sum: 31b6dc288de6abed8b1e545932545246\nSHA256: eb6035a7573dec240db48ddc6805389720dd06f3741d3aab53536ca85cbb3317"
+}

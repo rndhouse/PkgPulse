@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-meta-crypto@22.11.11-0+deb12u1",
+  "homepage": "https://www.dpdk.org",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3f05a32ea6c1164cc4d166359690f135317024456bc2fe75eca7272c5b953e04",
+  "raw_entry": "Package: librte-meta-crypto\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 21\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: librte-crypto-bcmfs23 (= 22.11.11-0+deb12u1), librte-crypto-caam-jr23 (= 22.11.11-0+deb12u1), librte-crypto-ccp23 (= 22.11.11-0+deb12u1), librte-crypto-cnxk23 (= 22.11.11-0+deb12u1), librte-crypto-dpaa-sec23 (= 22.11.11-0+deb12u1), librte-crypto-dpaa2-sec23 (= 22.11.11-0+deb12u1), librte-crypto-ipsec-mb23 (= 22.11.11-0+deb12u1), librte-crypto-mlx5-23 (= 22.11.11-0+deb12u1), librte-crypto-nitrox23 (= 22.11.11-0+deb12u1), librte-crypto-null23 (= 22.11.11-0+deb12u1), librte-crypto-octeontx23 (= 22.11.11-0+deb12u1), librte-crypto-openssl23 (= 22.11.11-0+deb12u1), librte-crypto-scheduler23 (= 22.11.11-0+deb12u1), librte-crypto-virtio23 (= 22.11.11-0+deb12u1)\nDescription: Data Plane Development Kit (crypto libraries)\nMulti-Arch: same\nHomepage: https://www.dpdk.org\nDescription-md5: 7a90e0af829627c97ff04ced1ca4e0b4\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-meta-crypto_22.11.11-0+deb12u1_amd64.deb\nSize: 11724\nMD5sum: 556ffd5d3b4c3fc15388e8e11135e3e5\nSHA256: 3f05a32ea6c1164cc4d166359690f135317024456bc2fe75eca7272c5b953e04"
+}

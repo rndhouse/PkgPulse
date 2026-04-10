@@ -1,0 +1,8 @@
+{
+  "package_id": "libcheese-dev@43.0-1",
+  "homepage": "https://wiki.gnome.org/Apps/Cheese",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "aa31b7659cd02a5f31cf2792424b2c43b9fae96f108b357ba0254f1a834ec774",
+  "raw_entry": "Package: libcheese-dev\nSource: cheese\nVersion: 43.0-1\nInstalled-Size: 142\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libcheese8 (= 43.0-1), gir1.2-cheese-3.0 (= 43.0-1), libglib2.0-dev (>= 2.28.0), libclutter-1.0-dev (>= 1.10.0), libgstreamer1.0-dev (>= 0.11.0), libgstreamer-plugins-bad1.0-dev (>= 1.4), libgstreamer-plugins-base1.0-dev (>= 0.11.0), libclutter-gst-3.0-dev, libgdk-pixbuf-2.0-dev\nSuggests: libcheese-doc\nDescription: tool to take pictures and videos from your webcam - base dev\nMulti-Arch: same\nHomepage: https://wiki.gnome.org/Apps/Cheese\nDescription-md5: 97bf1923e096fe62cf8744df6670dd07\nTag: devel::doc, devel::library, role::devel-lib, role::documentation\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/cheese/libcheese-dev_43.0-1_amd64.deb\nSize: 21452\nMD5sum: f1a46adab91780d441a814fc1195f175\nSHA256: aa31b7659cd02a5f31cf2792424b2c43b9fae96f108b357ba0254f1a834ec774"
+}

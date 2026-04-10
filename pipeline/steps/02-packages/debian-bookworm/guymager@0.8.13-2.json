@@ -1,0 +1,8 @@
+{
+  "package_id": "guymager@0.8.13-2",
+  "homepage": "https://guymager.sourceforge.net/",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "10dbb8d7097c3e02a1f6175787c5614451f42de1af208e70c062870db38a351f",
+  "raw_entry": "Package: guymager\nVersion: 0.8.13-2\nInstalled-Size: 1021\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nDepends: hdparm, libparted0 | libparted, smartmontools, libc6 (>= 2.34), libewf2 (>= 20121209), libgcc-s1 (>= 3.3.1), libguytools2 (>= 2.1.0), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.0.2), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5widgets5 (>= 5.11.0~rc1), libstdc++6 (>= 5), zlib1g (>= 1:1.1.4)\nRecommends: pkexec | policykit-1\nDescription: Forensic imaging tool based on Qt\nHomepage: https://guymager.sourceforge.net/\nDescription-md5: 2419b9caa872ca2f2755a677279d2daf\nTag: admin::recovery, hardware::storage, implemented-in::c++,\n interface::graphical, interface::x11, role::program, scope::utility,\n security::forensics, uitoolkit::qt, x11::application\nSection: utils\nPriority: optional\nFilename: pool/main/g/guymager/guymager_0.8.13-2_amd64.deb\nSize: 328408\nMD5sum: dc7a09cdf51e19613dc6961fbdf9fdd3\nSHA256: 10dbb8d7097c3e02a1f6175787c5614451f42de1af208e70c062870db38a351f"
+}

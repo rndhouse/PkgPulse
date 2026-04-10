@@ -1,0 +1,8 @@
+{
+  "package_id": "statcvs@1:0.7.0.dfsg-9",
+  "homepage": "http://statcvs.sourceforge.net/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b61247ca98e303ccf3a4f04ca86d82ff99b61324936d907894cd223ab028a356",
+  "raw_entry": "Package: statcvs\nVersion: 1:0.7.0.dfsg-9\nInstalled-Size: 5061\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: default-jre | java7-runtime, java-wrappers (>= 0.1.22), libjfreechart-java (>= 1.0.19), libjcommon-java, libjdom1-java\nRecommends: cvs\nConflicts: statsvn (<< 0.5.0)\nBreaks: statsvn (<< 0.5.0)\nDescription: CVS Repository statistic analysis tool, written in Java\nHomepage: http://statcvs.sourceforge.net/\nDescription-md5: c28081c860d320ebb698d3b1905cc6af\nTag: devel::rcs, implemented-in::java, works-with-format::html,\n works-with::text\nSection: vcs\nPriority: optional\nFilename: pool/main/s/statcvs/statcvs_0.7.0.dfsg-9_all.deb\nSize: 483156\nMD5sum: a44c09dbb01f2b536af6f11fb8291024\nSHA256: b61247ca98e303ccf3a4f04ca86d82ff99b61324936d907894cd223ab028a356"
+}

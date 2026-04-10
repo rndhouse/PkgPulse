@@ -1,0 +1,8 @@
+{
+  "package_id": "foomatic-filters@4.0.17-16",
+  "homepage": "https://wiki.linuxfoundation.org/openprinting/start",
+  "maintainer": "Jörg Frings-Fürst <debian@jff.email>",
+  "original_maintainer": null,
+  "sha256": "814e8283f24159a1b3f5d92e9fe9b4910baf16837314e8f463ae2b30b9de5b4c",
+  "raw_entry": "Package: foomatic-filters\nVersion: 4.0.17-16\nInstalled-Size: 1417\nMaintainer: Jörg Frings-Fürst <debian@jff.email>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libdbus-1-3 (>= 1.9.14), debconf (>= 0.5) | debconf-2.0, ucf (>= 0.30)\nPre-Depends: bash (>= 2.05)\nRecommends: cups-client | lpr | lprng | rlpr, ghostscript, paps | cups | enscript | a2ps, poppler-utils (>= 0.11.2), colord\nDescription: OpenPrinting printer support - filters\nHomepage: https://wiki.linuxfoundation.org/openprinting/start\nDescription-md5: efd71d9a23140772a4ce729460e7553a\nTag: hardware::printer, role::app-data, role::program, use::driver,\n use::printing, works-with-format::postscript, works-with::text\nSection: text\nPriority: optional\nFilename: pool/main/f/foomatic-filters/foomatic-filters_4.0.17-16_amd64.deb\nSize: 142424\nMD5sum: ceb7a301750bca6a689cfb7394be948e\nSHA256: 814e8283f24159a1b3f5d92e9fe9b4910baf16837314e8f463ae2b30b9de5b4c"
+}

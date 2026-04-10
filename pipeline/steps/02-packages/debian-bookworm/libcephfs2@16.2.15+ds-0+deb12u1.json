@@ -1,0 +1,8 @@
+{
+  "package_id": "libcephfs2@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "66e7a60b12a8b7f91a7f2a3fd88e4d15d8ad3c5ccfc4773d9c4deea1e5de0e8b",
+  "raw_entry": "Package: libcephfs2\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 2242\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nReplaces: libceph, libceph1, libcephfs\nDepends: libc6 (>= 2.34), libfmt9 (>= 9.1.0+ds1), libgcc-s1 (>= 3.0), librados2 (>= 16.2.15+ds), libstdc++6 (>= 12)\nConflicts: libceph, libceph1, libcephfs\nDescription: Ceph distributed file system client library\nHomepage: http://ceph.com/\nDescription-md5: 02d5e7983127037e5b5e5e07dea2a6e4\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/ceph/libcephfs2_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 720284\nMD5sum: 45d1fd8d38dfe8f21dcb15dddfe9bda6\nSHA256: 66e7a60b12a8b7f91a7f2a3fd88e4d15d8ad3c5ccfc4773d9c4deea1e5de0e8b"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "kpackagelauncherqml@5.103.0-1",
+  "homepage": "https://invent.kde.org/frameworks/kdeclarative",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ab72fda1b035a24fc361515a594999a7d12d3be35047f3f4b4988af5180523ed",
+  "raw_entry": "Package: kpackagelauncherqml\nSource: kdeclarative\nVersion: 5.103.0-1\nInstalled-Size: 63\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: kpackagetool5, libc6 (>= 2.34), libkf5coreaddons5 (>= 5.16.0), libkf5declarative5 (= 5.103.0-1), libkf5i18n5 (>= 5.103.0~), libkf5package5 (>= 5.103.0~), libqt5core5a (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~), libqt5qml5 (>= 5.15.2~), libqt5quick5 (>= 5.15.2~) | libqt5quick5-gles (>= 5.15.2~), libqt5widgets5 (>= 5.15.2~), libstdc++6 (>= 5)\nBreaks: kirigami-gallery (<< 5.49)\nDescription: commandline tool for launching kpackage QML application\nHomepage: https://invent.kde.org/frameworks/kdeclarative\nDescription-md5: ba5d0000ce09c84fc0e0959e1a71c7c5\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/kdeclarative/kpackagelauncherqml_5.103.0-1_amd64.deb\nSize: 15840\nMD5sum: 0576729f28537533e37749e284977ab3\nSHA256: ab72fda1b035a24fc361515a594999a7d12d3be35047f3f4b4988af5180523ed"
+}

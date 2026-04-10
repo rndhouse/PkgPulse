@@ -1,0 +1,8 @@
+{
+  "package_id": "pdl@1:2.081-2",
+  "homepage": "https://pdl.perl.org/",
+  "maintainer": "Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "393c6959b8ac67ba224efadaf0e48d0cfa4ed125eceff00d1f7ec0d1e34ca54c",
+  "raw_entry": "Package: pdl\nVersion: 1:2.081-2\nInstalled-Size: 19979\nMaintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libpdl-stats-perl (<< 0.77), r-pdl\nProvides: dh-sequence-pdl, pdlapi-20\nDepends: libfile-which-perl, libterm-readkey-perl, libtext-balanced-perl (>= 2.05), libpod-parser-perl, sensible-utils, perl (>= 5.36.0-7), perlapi-5.36.0, libc6 (>= 2.35), libgd3 (>= 2.1.0~alpha~), libgfortran5 (>= 8), libgsl27 (>= 2.7.1), libhdf4-0-alt (>= 4.2r4), libncurses6 (>= 6), libproj25 (>= 5.1.0), libtinfo6 (>= 6)\nRecommends: libterm-readline-gnu-perl | libterm-readline-perl-perl\nSuggests: doc-base, libastro-fits-header-perl, libdevel-repl-perl, libextutils-f77-perl, libfile-map-perl, libgl1-mesa-glx | libgl1, libinline-perl, libinline-c-perl, libmodule-compile-perl, libopengl-perl, libpgplot-perl, netpbm | imagemagick, proj-bin\nConflicts: r-pdl\nBreaks: libpdl-stats-perl (<< 0.77)\nDescription: perl data language: Perl extensions for numerics\nHomepage: https://pdl.perl.org/\nDescription-md5: 7ef15f0d151a92db7b679c164361028e\nTag: field::mathematics, implemented-in::fortran, implemented-in::perl,\n interface::commandline, interface::shell, role::program,\n scope::utility, uitoolkit::ncurses\nSection: math\nPriority: optional\nFilename: pool/main/p/pdl/pdl_2.081-2_amd64.deb\nSize: 4409272\nMD5sum: 2c683d7be0a02d97bfc6c91b572e2947\nSHA256: 393c6959b8ac67ba224efadaf0e48d0cfa4ed125eceff00d1f7ec0d1e34ca54c"
+}

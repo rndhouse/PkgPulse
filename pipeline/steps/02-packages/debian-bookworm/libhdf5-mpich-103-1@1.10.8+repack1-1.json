@@ -1,0 +1,8 @@
+{
+  "package_id": "libhdf5-mpich-103-1@1.10.8+repack1-1",
+  "homepage": "http://hdfgroup.org/HDF5/",
+  "maintainer": "Gilles Filippini <pini@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ec547b92187cf6b7f1e4b294b2f47b0c7bb49042290680dca8a406918d78502a",
+  "raw_entry": "Package: libhdf5-mpich-103-1\nSource: hdf5\nVersion: 1.10.8+repack1-1\nInstalled-Size: 4070\nMaintainer: Gilles Filippini <pini@debian.org>\nArchitecture: amd64\nReplaces: libhdf5-mpich-103 (<< 1.10.5)\nDepends: libc6 (>= 2.34), libcurl4 (>= 7.16.2), libmpich12 (>= 4.0.2-2), libssl3 (>= 3.0.0), libsz2 (>= 1.0.6), zlib1g (>= 1:1.1.4)\nBreaks: libhdf5-mpich-103 (<< 1.10.5)\nDescription: HDF5 - C runtime files - MPICH2 version\nMulti-Arch: same\nHomepage: http://hdfgroup.org/HDF5/\nDescription-md5: bdf0e47395047577a6e5b69535d59c8d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/h/hdf5/libhdf5-mpich-103-1_1.10.8+repack1-1_amd64.deb\nSize: 1282012\nMD5sum: b24a40575b893466032fb2129c511e9c\nSHA256: ec547b92187cf6b7f1e4b294b2f47b0c7bb49042290680dca8a406918d78502a"
+}

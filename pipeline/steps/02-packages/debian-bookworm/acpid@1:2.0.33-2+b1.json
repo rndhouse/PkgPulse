@@ -1,0 +1,8 @@
+{
+  "package_id": "acpid@1:2.0.33-2+b1",
+  "homepage": "http://sourceforge.net/projects/acpid2/",
+  "maintainer": "Josue Ortega <josue@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3a7d7dc329af106b99da6cf4c553a09d564070cd97e9975df14e8438c0da8941",
+  "raw_entry": "Package: acpid\nSource: acpid (1:2.0.33-2)\nVersion: 1:2.0.33-2+b1\nInstalled-Size: 154\nMaintainer: Josue Ortega <josue@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), runit-helper (>= 2.14.0~), lsb-base (>= 3.2-14), kmod\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: acpi-support-base (>= 0.114-1)\nBreaks: runit (<< 2.1.2-46~)\nDescription: Advanced Configuration and Power Interface event daemon\nHomepage: http://sourceforge.net/projects/acpid2/\nDescription-md5: 6a7c4e4695f570d8fbcaec667cdcfcfe\nTag: admin::power-management, hardware::power, hardware::power:acpi,\n implemented-in::c, interface::daemon, role::program\nSection: admin\nPriority: optional\nFilename: pool/main/a/acpid/acpid_2.0.33-2+b1_amd64.deb\nSize: 45864\nMD5sum: 1e62035b55a44c232c4c66ad85f7626d\nSHA256: 3a7d7dc329af106b99da6cf4c553a09d564070cd97e9975df14e8438c0da8941"
+}

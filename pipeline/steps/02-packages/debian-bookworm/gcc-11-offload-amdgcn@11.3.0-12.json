@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-11-offload-amdgcn@11.3.0-12",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9dc2e5cc9847d965a4abd648b1c82b708ce0b68336391d1fd9d12c80d8396156",
+  "raw_entry": "Package: gcc-11-offload-amdgcn\nSource: gcc-11\nVersion: 11.3.0-12\nInstalled-Size: 119373\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-11-base (= 11.3.0-12), gcc-11 (= 11.3.0-12), libc6-dev (>= 2.23-1~), libgomp-plugin-amdgcn1 (>= 11.3.0-12), amdgcn-tools, libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg1), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nDescription: GCC offloading compiler to GCN\nHomepage: http://gcc.gnu.org/\nDescription-md5: e96e628ccd58c5a2bf9ff080281b9496\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-11/gcc-11-offload-amdgcn_11.3.0-12_amd64.deb\nSize: 15376704\nMD5sum: 03600268737d1a74d96e7063dc4b34b2\nSHA256: 9dc2e5cc9847d965a4abd648b1c82b708ce0b68336391d1fd9d12c80d8396156"
+}

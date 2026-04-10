@@ -1,0 +1,8 @@
+{
+  "package_id": "libgupnp-1.2-dev@1.4.3-1",
+  "homepage": "https://wiki.gnome.org/Projects/GUPnP",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "sha256": "1daa4fe2656781c7ef711c8be754eb947089fe80fef8cd764c0b57746d01be3f",
+  "raw_entry": "Package: libgupnp-1.2-dev\nArchitecture: amd64\nVersion: 1.4.3-1\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: gupnp\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 564\nDepends: libgupnp-1.2-1 (= 1.4.3-1), gir1.2-gupnp-1.2 (= 1.4.3-1), libglib2.0-dev (>= 2.58), libgssdp-1.2-dev, libsoup2.4-dev, libxml2-dev, uuid-dev, python3:any\nSuggests: libgupnp-doc\nBreaks: gir-repository-dev (<= 0.6.5-5), gupnp-vala (<< 0.10.5)\nReplaces: gir-repository-dev (<= 0.6.5-5), gupnp-vala (<< 0.10.5)\nFilename: pool/main/g/gupnp/libgupnp-1.2-dev_1.4.3-1_amd64.deb\nSize: 51092\nMD5sum: 3ecf35030803cc60eb363d0207e0e5c0\nSHA1: 40dba13dfe5252bae85438cd8e3233c94a109cf0\nSHA256: 1daa4fe2656781c7ef711c8be754eb947089fe80fef8cd764c0b57746d01be3f\nSHA512: 9f00b2a138a963c0f5ee11a2545efd59033e904356b1d2578d9260c6630d7ed4ced8b24983205d78782a28d1d815cdedfead31982b30ac93c4f024b258da40bf\nHomepage: https://wiki.gnome.org/Projects/GUPnP\nDescription: GObject-based library for UPnP (development files)\nDescription-md5: 9c718c86c32a941db80bc691b1180e2f"
+}

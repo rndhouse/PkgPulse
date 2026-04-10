@@ -1,0 +1,8 @@
+{
+  "package_id": "texlive-lang-japanese@2022.20230122-1",
+  "homepage": "http://www.tug.org/texlive/",
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "15e022f10db2a0682546d55875af91846a2f26f3811ac4e690d89bf617b9d928",
+  "raw_entry": "Package: texlive-lang-japanese\nSource: texlive-lang\nVersion: 2022.20230122-1\nInstalled-Size: 331238\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: all\nReplaces: mendexk\nProvides: okumura-clsfiles, ptex-jisfonts, vfdata-morisawa5\nDepends: tex-common (>= 6.13), ruby, texlive-base (>= 2022.20220405), texlive-binaries (>= 2022.20220321), texlive-lang-cjk (>= 2022.20220405)\nRecommends: texlive-latex-recommended\nSuggests: fonts-ipaexfont-gothic, fonts-ipaexfont-mincho, fonts-ipafont-gothic, fonts-ipafont-mincho, fonts-noto-cjk-extra\nConflicts: ptex-jisfonts\nBreaks: texlive-base (<< 2022.20220405)\nDescription: TeX Live: Japanese\nMulti-Arch: foreign\nHomepage: http://www.tug.org/texlive/\nDescription-md5: f6e443911389fd99a269cb37616056d4\nSection: tex\nPriority: optional\nFilename: pool/main/t/texlive-lang/texlive-lang-japanese_2022.20230122-1_all.deb\nSize: 78125748\nMD5sum: bf7300d2695e2189ab8e4cb1f72db9aa\nSHA256: 15e022f10db2a0682546d55875af91846a2f26f3811ac4e690d89bf617b9d928"
+}

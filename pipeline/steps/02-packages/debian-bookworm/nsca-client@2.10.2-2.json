@@ -1,0 +1,8 @@
+{
+  "package_id": "nsca-client@2.10.2-2",
+  "homepage": "https://github.com/NagiosEnterprises/nsca",
+  "maintainer": "Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a274fb5256eb9ece06832eea0700e20b456f6fbb9e858a5ed4d103a8b3d7723d",
+  "raw_entry": "Package: nsca-client\nSource: nsca\nVersion: 2.10.2-2\nInstalled-Size: 62\nMaintainer: Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libmcrypt4 (>= 2.5.8)\nDescription: Nagios service monitor agent - client package\nHomepage: https://github.com/NagiosEnterprises/nsca\nDescription-md5: b339e21c7e30cccff85552c8baf5ba64\nTag: admin::monitoring, implemented-in::c, interface::commandline,\n network::client, role::program, use::monitor\nSection: net\nPriority: optional\nFilename: pool/main/n/nsca/nsca-client_2.10.2-2_amd64.deb\nSize: 22684\nMD5sum: fa334b7b501b69da4322c67de64e514e\nSHA256: a274fb5256eb9ece06832eea0700e20b456f6fbb9e858a5ed4d103a8b3d7723d"
+}

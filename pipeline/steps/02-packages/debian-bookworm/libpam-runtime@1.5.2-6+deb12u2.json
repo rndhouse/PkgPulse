@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-runtime@1.5.2-6+deb12u2",
+  "homepage": "http://www.linux-pam.org/",
+  "maintainer": "Sam Hartman <hartmans@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7a4f26d54c1e3ee8c68095f9d9013d13dd89a33ff78ef87330d21f21235fc278",
+  "raw_entry": "Package: libpam-runtime\nSource: pam\nVersion: 1.5.2-6+deb12u2\nInstalled-Size: 876\nMaintainer: Sam Hartman <hartmans@debian.org>\nArchitecture: all\nReplaces: libpam0g-dev, libpam0g-util\nDepends: debconf (>= 0.5) | debconf-2.0, debconf (>= 1.5.19) | cdebconf, libpam-modules (>= 1.0.1-6)\nConflicts: libpam0g-util\nDescription: Runtime support for the PAM library\nMulti-Arch: foreign\nHomepage: http://www.linux-pam.org/\nDescription-md5: bc15ddbf92ee7965a8588141c54bb5a1\nTag: implemented-in::c, role::app-data, role::program,\n security::authentication, use::configuring\nSection: admin\nPriority: required\nFilename: pool/main/p/pam/libpam-runtime_1.5.2-6+deb12u2_all.deb\nSize: 160936\nMD5sum: 7457b0755f4bbb0c119488c34bc8c159\nSHA256: 7a4f26d54c1e3ee8c68095f9d9013d13dd89a33ff78ef87330d21f21235fc278"
+}

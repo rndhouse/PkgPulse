@@ -1,0 +1,8 @@
+{
+  "package_id": "systraq@20201231-1",
+  "homepage": "http://mdcc.cx/systraq/",
+  "maintainer": "Joost van Baal-Ilić <joostvb@debian.org>",
+  "original_maintainer": null,
+  "sha256": "6ea8d16c910e155b2651e6f95c195633abf428c3e73f13a58dccfbf6d18dc37e",
+  "raw_entry": "Package: systraq\nVersion: 20201231-1\nInstalled-Size: 339\nMaintainer: Joost van Baal-Ilić <joostvb@debian.org>\nArchitecture: all\nDepends: default-mta | mail-transport-agent, adduser, filetraq (>= 0.2-10), procps, net-tools, debsums, make, bsd-mailx | heirloom-mailx\nDescription: monitor your system and warn when system files change\nHomepage: http://mdcc.cx/systraq/\nDescription-md5: a11228639b32659dfe7e1bd42ad0e2c0\nTag: admin::monitoring, implemented-in::shell, interface::daemon,\n network::server, role::program, security::integrity, use::monitor,\n works-with::mail\nSection: admin\nPriority: optional\nFilename: pool/main/s/systraq/systraq_20201231-1_all.deb\nSize: 251640\nMD5sum: 3487cb62509ce6a4c320ca65e8a244b6\nSHA256: 6ea8d16c910e155b2651e6f95c195633abf428c3e73f13a58dccfbf6d18dc37e"
+}

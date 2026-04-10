@@ -1,0 +1,55 @@
+{
+  "requested_owner": "linux-rdma",
+  "package_count": 40,
+  "canonical_repo_count": 5,
+  "sample_repo_slugs": [
+    "linux-rdma/ibsim",
+    "linux-rdma/opensm",
+    "linux-rdma/perftest",
+    "linux-rdma/qperf",
+    "linux-rdma/rdma-core"
+  ],
+  "sample_package_ids": [
+    "ibacm@44.0-2",
+    "ibsim-utils@0.10-2",
+    "ibverbs-providers@39.0-1",
+    "ibverbs-providers@44.0-2",
+    "ibverbs-utils@44.0-2",
+    "infiniband-diags@44.0-2",
+    "libibmad-dev@39.0-1",
+    "libibmad-dev@44.0-2",
+    "libibmad5@39.0-1",
+    "libibmad5@44.0-2",
+    "libibnetdisc-dev@39.0-1",
+    "libibnetdisc-dev@44.0-2",
+    "libibnetdisc5@39.0-1",
+    "libibnetdisc5@44.0-2",
+    "libibumad-dev@39.0-1",
+    "libibumad-dev@44.0-2",
+    "libibumad3@39.0-1",
+    "libibumad3@44.0-2",
+    "libibverbs-dev@39.0-1",
+    "libibverbs-dev@44.0-2"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "source_batch_id": "batch-0001",
+  "source_record_path": "pipeline/steps/08-llm-responsive-stewards/owners/linux-rdma.json",
+  "profile": {
+    "status": "completed",
+    "owner_type": "organization",
+    "login": "linux-rdma",
+    "profile_url": "https://github.com/linux-rdma",
+    "public_email": "linux-rdma@vger.kernel.org",
+    "website_url": "https://patchwork.kernel.org/project/linux-rdma/list/",
+    "bio": "Linux RDMA",
+    "public_repo_count": 7,
+    "followers": 364,
+    "following": 0,
+    "site_admin": false,
+    "created_at": "2016-09-13T19:28:13Z",
+    "updated_at": "2026-03-13T11:51:50Z"
+  }
+}

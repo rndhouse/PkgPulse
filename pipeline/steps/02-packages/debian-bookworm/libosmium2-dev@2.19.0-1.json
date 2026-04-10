@@ -1,0 +1,8 @@
+{
+  "package_id": "libosmium2-dev@2.19.0-1",
+  "homepage": "https://osmcode.org/libosmium/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "55e209b68758ba0fb065d05aaa3ef7e0752fae37d88aa4a17f3544b16415901f",
+  "raw_entry": "Package: libosmium2-dev\nSource: libosmium\nVersion: 2.19.0-1\nInstalled-Size: 1881\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libosmium-dev\nProvides: libgdalcpp-dev, libosmium-dev\nDepends: libboost-dev, libbz2-dev, libexpat1-dev, liblz4-dev, libprotozero-dev (>= 1.6.3), zlib1g-dev\nSuggests: libosmium2-doc\nConflicts: libosmium-dev\nDescription: C++ framework for working with OSM data files\nHomepage: https://osmcode.org/libosmium/\nDescription-md5: 1d96312841d12988a3b703331a930111\nTag: devel::lang:c++, devel::library, implemented-in::c++, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libo/libosmium/libosmium2-dev_2.19.0-1_amd64.deb\nSize: 219564\nMD5sum: 9b8c4e26d5e7d0313daf678730d62514\nSHA256: 55e209b68758ba0fb065d05aaa3ef7e0752fae37d88aa4a17f3544b16415901f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-clang-16@1:16.0.6-15~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a4a0a24bfcc1f1c6e624092a1b74591bc6b629e59e021844dd0356f086aad2c7",
+  "raw_entry": "Package: python3-clang-16\nSource: llvm-toolchain-16\nVersion: 1:16.0.6-15~deb12u1\nInstalled-Size: 178\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: python-clang-x.y\nProvides: python-clang-x.y\nDepends: python3, libclang-16-dev\nConflicts: python-clang-x.y\nDescription: Clang Python Bindings\nHomepage: https://www.llvm.org/\nDescription-md5: 2c9b6237594ba364f2afb9b0458f2f14\nSection: python\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-16/python3-clang-16_16.0.6-15~deb12u1_amd64.deb\nSize: 61592\nMD5sum: 92a642a7d7d404975f97936ea34c5673\nSHA256: a4a0a24bfcc1f1c6e624092a1b74591bc6b629e59e021844dd0356f086aad2c7"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libatlas-ecmwf-0@0.31.1-3",
+  "homepage": "https://github.com/ecmwf/atlas",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "59822b2a31ad1ebebd6c71ff6977c5ba2724042af7d17043ab622a9e9cba7237",
+  "raw_entry": "Package: libatlas-ecmwf-0\nSource: atlas-ecmwf\nVersion: 0.31.1-3\nInstalled-Size: 9964\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nReplaces: libmetview0d (<< 5.7.4-2)\nDepends: libc6 (>= 2.34), libeckit0d (>= 1.20.2), libectrans-0 (>= 1.1.0), libfckit0d (>= 0.9.5), libfftw3-double3 (>= 3.3.5), libgcc-s1 (>= 3.0), libgfortran5 (>= 10), libgmp10 (>= 2:6.2.1+dfsg1), libgomp1 (>= 6), libproj25 (>= 6.1.0), libstdc++6 (>= 11)\nBreaks: libmetview0d (<< 5.7.4-2)\nDescription: Numerical weather prediction and climate modelling library\nMulti-Arch: same\nHomepage: https://github.com/ecmwf/atlas\nDescription-md5: 3f3d1da0cfaae3a94da83cac725356fe\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/a/atlas-ecmwf/libatlas-ecmwf-0_0.31.1-3_amd64.deb\nSize: 2472312\nMD5sum: ac6029b1e16c6ca810fe948442637b3a\nSHA256: 59822b2a31ad1ebebd6c71ff6977c5ba2724042af7d17043ab622a9e9cba7237"
+}

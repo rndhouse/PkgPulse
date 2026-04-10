@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-metrics23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/prog_guide/metrics_lib.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b08189b988c6198e8292d15b3c2647fa855b85391abdf6813022d09cf69d410d",
+  "raw_entry": "Package: librte-metrics23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 52\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libjansson4 (>= 2.14), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 18.05), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-metrics runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/prog_guide/metrics_lib.html\nDescription-md5: 12637f259119e227b7395f9f586b5117\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-metrics23_22.11.11-0+deb12u1_amd64.deb\nSize: 19560\nMD5sum: 52d04d69bdd986c7678b1b2123658396\nSHA256: b08189b988c6198e8292d15b3c2647fa855b85391abdf6813022d09cf69d410d"
+}

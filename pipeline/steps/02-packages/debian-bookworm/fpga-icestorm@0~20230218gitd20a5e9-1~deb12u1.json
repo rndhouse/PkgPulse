@@ -1,0 +1,8 @@
+{
+  "package_id": "fpga-icestorm@0~20230218gitd20a5e9-1~deb12u1",
+  "homepage": "http://bygone.clairexen.net/icestorm/",
+  "maintainer": "Debian Electronics Team <pkg-electronics-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "084b7b633e7c44572095b34a7ea3701f53a4af3de95ff51ce5b32c0703c317a4",
+  "raw_entry": "Package: fpga-icestorm\nVersion: 0~20230218gitd20a5e9-1~deb12u1\nInstalled-Size: 3007\nMaintainer: Debian Electronics Team <pkg-electronics-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libftdi1, libgcc-s1 (>= 3.0), libstdc++6 (>= 11), python3\nRecommends: yosys, fpga-icestorm-chipdb\nSuggests: nextpnr-ice40 | nextpnr-ice40-qt\nDescription: Tools to handle the bitstream format of Lattice iCE40 FPGAs\nHomepage: http://bygone.clairexen.net/icestorm/\nDescription-md5: 0b16f798ed622e5848a34d36b359f6ee\nSection: electronics\nPriority: optional\nFilename: pool/main/f/fpga-icestorm/fpga-icestorm_0~20230218gitd20a5e9-1~deb12u1_amd64.deb\nSize: 412440\nMD5sum: becf80f9071dfe5d5470b67762b00cf0\nSHA256: 084b7b633e7c44572095b34a7ea3701f53a4af3de95ff51ce5b32c0703c317a4"
+}

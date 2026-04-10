@@ -1,0 +1,8 @@
+{
+  "package_id": "abcde@2.9.3-1",
+  "homepage": "https://abcde.einval.com/",
+  "maintainer": "Steve McIntyre <93sam@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e89b6ad571196de93df6311570f10e5b325323b171f4ed26857859cd4be3c0df",
+  "raw_entry": "Package: abcde\nVersion: 2.9.3-1\nInstalled-Size: 333\nMaintainer: Steve McIntyre <93sam@debian.org>\nArchitecture: all\nDepends: cd-discid, wget, cdparanoia | icedax, vorbis-tools (>= 1.0beta4-1) | lame | flac | speex | musepack-tools | opus-tools, libmusicbrainz-discid-perl, libwebservice-musicbrainz-perl (>= 1.0.4-1.1), sensible-utils\nRecommends: vorbis-tools, libdigest-sha-perl, bsd-mailx, glyrc, imagemagick\nSuggests: eject, distmp3, id3 (>= 0.12), id3v2, eyed3 (<< 0.7~), normalize-audio, vorbisgain, mkcue, mp3gain, atomicparsley\nDescription: A Better CD Encoder\nHomepage: https://abcde.einval.com/\nDescription-md5: da35113f2508604b50014e0ccf6a31ac\nTag: hardware::storage, hardware::storage:cd, interface::commandline,\n role::program, scope::utility, use::converting, use::storing,\n works-with-format::mp3, works-with-format::oggvorbis,\n works-with-format::wav, works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/a/abcde/abcde_2.9.3-1_all.deb\nSize: 148572\nMD5sum: bb90f4c4aed18633f6aa4ca8d681fa88\nSHA256: e89b6ad571196de93df6311570f10e5b325323b171f4ed26857859cd4be3c0df"
+}

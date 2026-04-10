@@ -1,0 +1,8 @@
+{
+  "package_id": "neutron-ovn-metadata-agent@2:20.0.0-0ubuntu3",
+  "homepage": "https://opendev.org/openstack/neutron",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Chuck Short <zulcss@ubuntu.com>",
+  "sha256": "e560f7da40cb265b41aeac9cc720a26c0fa1636e3934cbbb87db8dec6488ff2e",
+  "raw_entry": "Package: neutron-ovn-metadata-agent\nArchitecture: all\nVersion: 2:20.0.0-0ubuntu3\nPriority: optional\nSection: net\nSource: neutron\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Chuck Short <zulcss@ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 52\nDepends: haproxy, openvswitch-switch, python3-neutron (= 2:20.0.0-0ubuntu3)\nFilename: pool/main/n/neutron/neutron-ovn-metadata-agent_20.0.0-0ubuntu3_all.deb\nSize: 5596\nMD5sum: 90c4dab2c58c69be62e12c1812544518\nSHA1: 0ec44c82e3aa5746b9f59a29fb1431a0d2c2abc5\nSHA256: e560f7da40cb265b41aeac9cc720a26c0fa1636e3934cbbb87db8dec6488ff2e\nSHA512: d5012e3d981e584c443b3068de1a6ff5f2000be6c5238b77aeddf567fff9359bd05e630b78435dea32d23c6221721b12242ddcdef70f40296d832ec9e6448b72\nHomepage: https://opendev.org/openstack/neutron\nDescription: Neutron is a virtual network service for Openstack - OVN metadata agent\nDescription-md5: 9c287729e427a4938c8a3c0e30c6c165"
+}

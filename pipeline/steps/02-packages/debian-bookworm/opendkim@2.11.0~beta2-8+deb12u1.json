@@ -1,0 +1,8 @@
+{
+  "package_id": "opendkim@2.11.0~beta2-8+deb12u1",
+  "homepage": "http://www.opendkim.org/",
+  "maintainer": "David Bürgin <dbuergin@gluet.ch>",
+  "original_maintainer": null,
+  "sha256": "2ba284065c9f08e86f780ce8ed2bfee2551df782feefbe69714366e4280f7791",
+  "raw_entry": "Package: opendkim\nVersion: 2.11.0~beta2-8+deb12u1\nInstalled-Size: 447\nMaintainer: David Bürgin <dbuergin@gluet.ch>\nArchitecture: amd64\nDepends: libopendkim11 (= 2.11.0~beta2-8+deb12u1), libbsd0 (>= 0.0), libc6 (>= 2.34), libdb5.3, libldap-2.5-0 (>= 2.5.4), liblua5.3-0, libmemcached11 (>= 1.1.4), libmilter1.0.1 (>= 8.14.1), libopendbx1 (>= 1.4.6), librbl1 (>= 2.7.2), libssl3 (>= 3.0.0), libunbound8 (>= 1.8.0), libvbr2 (>= 2.7.2), adduser, lsb-base, dns-root-data\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: opendkim-tools\nDescription: DomainKeys Identified Mail (DKIM) signing and verifying milter\nHomepage: http://www.opendkim.org/\nDescription-md5: 882aafa9ace1e957a7791e001e5251c3\nSection: mail\nPriority: optional\nFilename: pool/main/o/opendkim/opendkim_2.11.0~beta2-8+deb12u1_amd64.deb\nSize: 204672\nMD5sum: 991ee1fe0ba6f78116f858fdfcc65c8b\nSHA256: 2ba284065c9f08e86f780ce8ed2bfee2551df782feefbe69714366e4280f7791"
+}

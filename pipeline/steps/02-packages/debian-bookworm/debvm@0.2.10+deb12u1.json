@@ -1,0 +1,8 @@
+{
+  "package_id": "debvm@0.2.10+deb12u1",
+  "homepage": "https://salsa.debian.org/helmutg/debvm/",
+  "maintainer": "Helmut Grohne <helmut@subdivi.de>",
+  "original_maintainer": null,
+  "sha256": "02c787c2c867fc463248c8b656d02495162e15f3e7cf9347286cfd0c0e88c57a",
+  "raw_entry": "Package: debvm\nVersion: 0.2.10+deb12u1\nInstalled-Size: 76\nMaintainer: Helmut Grohne <helmut@subdivi.de>\nArchitecture: all\nDepends: e2fsprogs, genext2fs, mmdebstrap (>= 1.3.0), passwd, qemu-kvm | qemu-system-arm | qemu-system-mips | qemu-system-misc | qemu-system-ppc | qemu-system-sparc | qemu-system-x86, ipxe-qemu\nRecommends: arch-test, file, systemd | binfmt-support, openssh-client, qemu-system, qemu-user-static, seabios, uidmap | fakeroot, uidmap | fakechroot\nSuggests: qemu-system-gui\nDescription: create and run virtual machines for various Debian releases and architectures\nHomepage: https://salsa.debian.org/helmutg/debvm/\nDescription-md5: 69eb9e07cd67454187b7bcecdcfc7511\nSection: admin\nPriority: optional\nFilename: pool/main/d/debvm/debvm_0.2.10+deb12u1_all.deb\nSize: 27108\nMD5sum: 3c3d7150d36d48aaabffc91c9c6d2662\nSHA256: 02c787c2c867fc463248c8b656d02495162e15f3e7cf9347286cfd0c0e88c57a"
+}

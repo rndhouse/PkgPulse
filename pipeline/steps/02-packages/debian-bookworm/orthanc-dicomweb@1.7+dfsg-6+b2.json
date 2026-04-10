@@ -1,0 +1,8 @@
+{
+  "package_id": "orthanc-dicomweb@1.7+dfsg-6+b2",
+  "homepage": "https://www.orthanc-server.com/static.php?page=dicomweb",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "66298dfe6a62caeeeac1f5b188ec687445a5fb69827641fbd2b61a002de74591",
+  "raw_entry": "Package: orthanc-dicomweb\nSource: orthanc-dicomweb (1.7+dfsg-6)\nVersion: 1.7+dfsg-6+b2\nInstalled-Size: 4518\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libboost-filesystem1.74.0 (>= 1.74.0+ds1), libboost-iostreams1.74.0 (>= 1.74.0+ds1), libboost-locale1.74.0 (>= 1.74.0+ds1), libboost-regex1.74.0-icu72, libboost-thread1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libdcmtk17 (>= 3.6.7), libgcc-s1 (>= 3.0), libjsoncpp25 (>= 1.9.5), libpugixml1v5 (>= 1.4), libstdc++6 (>= 11), libuuid1 (>= 2.16), orthanc (>= 1.9.7+dfsg-6)\nDescription: Plugin to extend Orthanc with support of WADO and DICOMweb\nHomepage: https://www.orthanc-server.com/static.php?page=dicomweb\nBuilt-Using: orthanc (= 1.10.1+dfsg-2+deb12u1)\nDescription-md5: 008eee1651074d2383236573398105da\nSection: science\nPriority: optional\nFilename: pool/main/o/orthanc-dicomweb/orthanc-dicomweb_1.7+dfsg-6+b2_amd64.deb\nSize: 1341924\nMD5sum: 32bb7f5257ab49f5ce9fc91702a3c5e5\nSHA256: 66298dfe6a62caeeeac1f5b188ec687445a5fb69827641fbd2b61a002de74591"
+}

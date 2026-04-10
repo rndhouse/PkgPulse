@@ -1,0 +1,8 @@
+{
+  "package_id": "dnsmasq-utils@2.90-4~deb12u1",
+  "homepage": "https://www.thekelleys.org.uk/dnsmasq/doc.html",
+  "maintainer": "Simon Kelley <simon@thekelleys.org.uk>",
+  "original_maintainer": null,
+  "sha256": "03a836ef44b5bb6495ea12a21ac11fbcc3344a34940394d2a25da9d29ba68eae",
+  "raw_entry": "Package: dnsmasq-utils\nSource: dnsmasq\nVersion: 2.90-4~deb12u1\nInstalled-Size: 111\nMaintainer: Simon Kelley <simon@thekelleys.org.uk>\nArchitecture: amd64\nDepends: libc6 (>= 2.34)\nConflicts: dnsmasq (<< 2.40)\nDescription: Utilities for manipulating DHCP leases\nHomepage: https://www.thekelleys.org.uk/dnsmasq/doc.html\nDescription-md5: c01626c0b1b5fea18d3a8d04fbe44ea7\nTag: protocol::dhcp, role::program, scope::utility\nSection: net\nPriority: optional\nFilename: pool/main/d/dnsmasq/dnsmasq-utils_2.90-4~deb12u1_amd64.deb\nSize: 59312\nMD5sum: 663fe1c30b08104e60c49218181ff3fe\nSHA256: 03a836ef44b5bb6495ea12a21ac11fbcc3344a34940394d2a25da9d29ba68eae"
+}

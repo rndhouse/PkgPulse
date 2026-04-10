@@ -1,0 +1,8 @@
+{
+  "package_id": "junior-games-net@1.30",
+  "homepage": "http://blends.debian.org/junior/tasks/",
+  "maintainer": "Debian Junior <debian-jr@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e35928b52acdb57de6c1beb86fe757b3f87173802c6ffc89c6aad25b923d2133",
+  "raw_entry": "Package: junior-games-net\nSource: debian-junior\nVersion: 1.30\nInstalled-Size: 24\nMaintainer: Debian Junior <debian-jr@lists.debian.org>\nArchitecture: all\nDepends: junior-config (= 1.30), junior-tasks (= 1.30)\nRecommends: gtetrinet | tetrinet-client, minetest, openttd, xblast-tnt, xblast-tnt-levels, xblast-tnt-musics, xblast-tnt-sounds\nSuggests: bubbros, gcompris, xpilot-ng\nDescription: Debian Jr. Network Games\nHomepage: http://blends.debian.org/junior/tasks/\nDescription-md5: fbea975370ee387561e411086a9c0991\nTag: interface::graphical, interface::x11, junior::meta, network::service,\n role::dummy, role::metapackage, role::program, use::gameplaying,\n x11::application\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-junior/junior-games-net_1.30_all.deb\nSize: 8216\nMD5sum: 908c2d128efdf2e4acb667a89d77b7fb\nSHA256: e35928b52acdb57de6c1beb86fe757b3f87173802c6ffc89c6aad25b923d2133"
+}

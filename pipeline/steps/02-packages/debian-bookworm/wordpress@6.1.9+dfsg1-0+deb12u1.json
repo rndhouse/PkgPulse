@@ -1,0 +1,8 @@
+{
+  "package_id": "wordpress@6.1.9+dfsg1-0+deb12u1",
+  "homepage": "https://wordpress.org",
+  "maintainer": "Craig Small <csmall@debian.org>",
+  "original_maintainer": null,
+  "sha256": "506283af0a6194efeb39f2fb19e6131d59142a20b81e280b8e9f331385c54937",
+  "raw_entry": "Package: wordpress\nVersion: 6.1.9+dfsg1-0+deb12u1\nInstalled-Size: 51689\nMaintainer: Craig Small <csmall@debian.org>\nArchitecture: all\nDepends: apache2 | httpd, libapache2-mod-php | php, ca-certificates, default-mysql-client | virtual-mysql-client, php-gd, php-mysql | php-mysqlnd, libjs-cropper (>= 1.2.2), libjs-underscore (>= 1.13.4~dfsg+~1.11.4), php-getid3 (>= 1.9.22+dfsg)\nRecommends: wordpress-l10n, wordpress-theme-twentytwentythree\nSuggests: default-mysql-server | virtual-mysql-server, php-curl, php-xml, php-imagick, php-mbstring, php-ssh2, php-zip\nDescription: weblog manager\nHomepage: https://wordpress.org\nDescription-md5: 3558d680fa97c6a3f32c5c5e9f4a182a\nTag: implemented-in::php, interface::web, role::program, web::blog\nSection: web\nPriority: optional\nFilename: pool/main/w/wordpress/wordpress_6.1.9+dfsg1-0+deb12u1_all.deb\nSize: 7851924\nMD5sum: 61ca1b12d2e5e55cd4d8bc2714dbcc66\nSHA256: 506283af0a6194efeb39f2fb19e6131d59142a20b81e280b8e9f331385c54937"
+}

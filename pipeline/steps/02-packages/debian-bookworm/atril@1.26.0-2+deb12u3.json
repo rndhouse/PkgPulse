@@ -1,0 +1,8 @@
+{
+  "package_id": "atril@1.26.0-2+deb12u3",
+  "homepage": "https://mate-desktop.org/",
+  "maintainer": "Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9bb821025bb24c04cce5dc18933ffba479bcc51f3360b1c08ed52bb127f68c85",
+  "raw_entry": "Package: atril\nVersion: 1.26.0-2+deb12u3\nInstalled-Size: 690\nMaintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>\nArchitecture: amd64\nReplaces: libatrildocument3 (<< 1.13.0)\nProvides: djvu-viewer, pdf-viewer, postscript-viewer\nDepends: atril-common (>= 1.26.0-2+deb12u3), libatrildocument3 (= 1.26.0-2+deb12u3), libatrilview3 (= 1.26.0-2+deb12u3), shared-mime-info, dconf-gsettings-backend | gsettings-backend, libatk1.0-0 (>= 1.12.4), libc6 (>= 2.34), libcaja-extension1 (>= 1.18), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.61.2), libgtk-3-0 (>= 3.21.5), libice6 (>= 1:1.0.0), libsecret-1-0 (>= 0.7), libsm6, libxml2 (>= 2.7.4)\nRecommends: default-dbus-session-bus | dbus-session-bus, gvfs\nSuggests: caja, poppler-data, unrar\nBreaks: libatrildocument3 (<< 1.13.0)\nDescription: MATE document viewer\nHomepage: https://mate-desktop.org/\nDescription-md5: 4812dcf2412de5e958d1caec1a41bcc7\nTag: interface::graphical, interface::x11, role::program, uitoolkit::gtk\nSection: x11\nPriority: optional\nFilename: pool/main/a/atril/atril_1.26.0-2+deb12u3_amd64.deb\nSize: 184580\nMD5sum: f6ac246a12b95e741f53814c8a1de941\nSHA256: 9bb821025bb24c04cce5dc18933ffba479bcc51f3360b1c08ed52bb127f68c85"
+}

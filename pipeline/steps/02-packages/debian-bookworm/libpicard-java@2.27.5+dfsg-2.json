@@ -1,0 +1,8 @@
+{
+  "package_id": "libpicard-java@2.27.5+dfsg-2",
+  "homepage": "https://broadinstitute.github.io/picard/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "35636e3bd6dc61739a884037834db37f14ff0c62caec5c4129f3cc3679bc154d",
+  "raw_entry": "Package: libpicard-java\nSource: picard-tools\nVersion: 2.27.5+dfsg-2\nInstalled-Size: 1822\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nDepends: libhtsjdk-java (>= 3.0.2+dfsg), libbarclay-java, libgkl-java, libcommons-lang3-java, libcommons-math3-java, libgatk-native-bindings-java\nRecommends: r-base-core\nSuggests: picard-tools\nDescription: Java library to manipulate SAM and BAM files\nHomepage: https://broadinstitute.github.io/picard/\nDescription-md5: fd011bcd3681f58c02bb5072a25e58bc\nSection: java\nPriority: optional\nFilename: pool/main/p/picard-tools/libpicard-java_2.27.5+dfsg-2_all.deb\nSize: 1724632\nMD5sum: ac04cd30453cb042d83700d561eb02d1\nSHA256: 35636e3bd6dc61739a884037834db37f14ff0c62caec5c4129f3cc3679bc154d"
+}

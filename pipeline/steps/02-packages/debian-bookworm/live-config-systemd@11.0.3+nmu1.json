@@ -1,0 +1,8 @@
+{
+  "package_id": "live-config-systemd@11.0.3+nmu1",
+  "homepage": "https://salsa.debian.org/live-team/live-config",
+  "maintainer": "Debian Live Maintainers <debian-live@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7be72d7e778991923d5934096393d2e7c19e801029eba1591fe6dbd63709c5a9",
+  "raw_entry": "Package: live-config-systemd\nSource: live-config\nVersion: 11.0.3+nmu1\nInstalled-Size: 23\nMaintainer: Debian Live Maintainers <debian-live@lists.debian.org>\nArchitecture: all\nReplaces: live-config-backend\nProvides: live-config-backend\nDepends: systemd\nRecommends: dbus\nConflicts: live-config-backend\nDescription: Live System Configuration Components (systemd backend)\nHomepage: https://salsa.debian.org/live-team/live-config\nDescription-md5: f2d2d0b5c8de2d7c617277e53095eedd\nSection: misc\nPriority: optional\nFilename: pool/main/l/live-config/live-config-systemd_11.0.3+nmu1_all.deb\nSize: 4932\nMD5sum: daecdc67a70f3cff0d2c12b9b3529f4a\nSHA256: 7be72d7e778991923d5934096393d2e7c19e801029eba1591fe6dbd63709c5a9"
+}

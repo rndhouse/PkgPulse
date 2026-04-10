@@ -1,0 +1,8 @@
+{
+  "package_id": "fprobe@1.1-8",
+  "homepage": "http://fprobe.sourceforge.net",
+  "maintainer": "Bernhard Schmidt <berni@debian.org>",
+  "original_maintainer": null,
+  "sha256": "0a36359cb9892b663420a75048ccfccb19f7b854e369e2c9e2bdc7e225195b41",
+  "raw_entry": "Package: fprobe\nVersion: 1.1-8\nInstalled-Size: 79\nMaintainer: Bernhard Schmidt <berni@debian.org>\nArchitecture: amd64\nDepends: debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.7), libpcap0.8 (>= 0.9.8), lsb-base (>= 3.0-6)\nDescription: export captured traffic to remote NetFlow Collector\nHomepage: http://fprobe.sourceforge.net\nDescription-md5: 1ce21ac0268ad425b991cbf6d2f12148\nTag: interface::daemon, network::routing, network::server, role::program,\n use::transmission\nSection: net\nPriority: optional\nFilename: pool/main/f/fprobe/fprobe_1.1-8_amd64.deb\nSize: 29216\nMD5sum: a64a9af799dcf3eaae9ebc4e9c2b05ff\nSHA256: 0a36359cb9892b663420a75048ccfccb19f7b854e369e2c9e2bdc7e225195b41"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "homer-api-postgresql@5.0.6+dfsg2-3.2",
+  "homepage": "http://sipcapture.org",
+  "maintainer": "Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b0c9cd5b02cc619eebe343425c7cfda2c37afc357f7d8cf368c394bb5cd89d8b",
+  "raw_entry": "Package: homer-api-postgresql\nSource: homer-api\nVersion: 5.0.6+dfsg2-3.2\nInstalled-Size: 80\nMaintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: homer-api-datastore\nDepends: homer-api (= 5.0.6+dfsg2-3.2), php-pgsql | php5-pgsql, kamailio-postgres-modules (>= 4.3.0), libdbd-pg-perl\nSuggests: postgresql, postgresql-contrib\nConflicts: homer-api-mysql\nDescription: HOMER Capture Node REST API\nHomepage: http://sipcapture.org\nDescription-md5: 3c07dd386e116970ba48ce8e760ceac7\nSection: net\nPriority: optional\nFilename: pool/main/h/homer-api/homer-api-postgresql_5.0.6+dfsg2-3.2_amd64.deb\nSize: 14884\nMD5sum: 89845dab8c800cba7e4e6622ebb58d38\nSHA256: b0c9cd5b02cc619eebe343425c7cfda2c37afc357f7d8cf368c394bb5cd89d8b"
+}

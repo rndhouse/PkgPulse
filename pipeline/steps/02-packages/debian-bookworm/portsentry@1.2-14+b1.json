@@ -1,0 +1,8 @@
+{
+  "package_id": "portsentry@1.2-14+b1",
+  "homepage": "http://sentrytools.sourceforge.net/",
+  "maintainer": "Dario Minnucci <midget@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b99f3709a4894d8f3340ef03dfddcf3946cebcf1a931219e6bf2ef32c9d27b7a",
+  "raw_entry": "Package: portsentry\nSource: portsentry (1.2-14)\nVersion: 1.2-14+b1\nInstalled-Size: 175\nMaintainer: Dario Minnucci <midget@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.15), debconf (>= 1.2.9) | debconf-2.0, net-tools, procps, libfile-temp-perl\nRecommends: tcpd\nSuggests: logcheck\nDescription: Portscan detection daemon\nHomepage: http://sentrytools.sourceforge.net/\nDescription-md5: ff8ecc87ed516a7095261180d5556efa\nTag: implemented-in::c, interface::daemon, network::server, network::service,\n role::program, security::ids, use::monitor\nSection: net\nPriority: optional\nFilename: pool/main/p/portsentry/portsentry_1.2-14+b1_amd64.deb\nSize: 70976\nMD5sum: cddab7d92dda7d81ab8f243ed71b591c\nSHA256: b99f3709a4894d8f3340ef03dfddcf3946cebcf1a931219e6bf2ef32c9d27b7a"
+}

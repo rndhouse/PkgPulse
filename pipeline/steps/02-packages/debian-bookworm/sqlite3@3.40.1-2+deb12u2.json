@@ -1,0 +1,8 @@
+{
+  "package_id": "sqlite3@3.40.1-2+deb12u2",
+  "homepage": "https://www.sqlite.org/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "58e59f7db8a88f87333c3f9896b98146fdf4dc33eda75a1f79d9100d1b819909",
+  "raw_entry": "Package: sqlite3\nVersion: 3.40.1-2+deb12u2\nInstalled-Size: 533\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libreadline8 (>= 6.0), libsqlite3-0 (= 3.40.1-2+deb12u2), zlib1g (>= 1:1.2.0)\nSuggests: sqlite3-doc\nDescription: Command line interface for SQLite 3\nMulti-Arch: foreign\nHomepage: https://www.sqlite.org/\nDescription-md5: 60cd5a660be500525f955c43bd7981cf\nTag: devel::lang:sql, devel::library, implemented-in::c,\n interface::commandline, network::client, role::devel-lib,\n role::program, works-with::db\nSection: database\nPriority: optional\nFilename: pool/main/s/sqlite3/sqlite3_3.40.1-2+deb12u2_amd64.deb\nSize: 353348\nMD5sum: 9739732d3cb8b7719d11ea9e3acf4adc\nSHA256: 58e59f7db8a88f87333c3f9896b98146fdf4dc33eda75a1f79d9100d1b819909"
+}

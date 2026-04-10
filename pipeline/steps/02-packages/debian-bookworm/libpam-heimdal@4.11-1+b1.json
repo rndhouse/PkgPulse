@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-heimdal@4.11-1+b1",
+  "homepage": "https://www.eyrie.org/~eagle/software/pam-krb5/",
+  "maintainer": "Russ Allbery <rra@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3d40d5596178c0fb74e89224f5ae6c0ccc5d5a11173ac33d4e16f22c4471ddf7",
+  "raw_entry": "Package: libpam-heimdal\nSource: libpam-krb5 (4.11-1)\nVersion: 4.11-1+b1\nInstalled-Size: 162\nMaintainer: Russ Allbery <rra@debian.org>\nArchitecture: amd64\nDepends: krb5-config, libpam-runtime, libpam0g (>= 0.99.7.1), libc6 (>= 2.33), libkrb5-26-heimdal (>= 1.7~git20161112)\nConflicts: libpam-krb5\nDescription: PAM module for Heimdal Kerberos\nMulti-Arch: same\nHomepage: https://www.eyrie.org/~eagle/software/pam-krb5/\nDescription-md5: 66e4a509213fb644555c0cb0d4c1efd6\nTag: admin::login, implemented-in::c, network::client, protocol::kerberos,\n role::plugin, role::program, security::authentication, use::login\nSection: admin\nPriority: optional\nFilename: pool/main/libp/libpam-krb5/libpam-heimdal_4.11-1+b1_amd64.deb\nSize: 89712\nMD5sum: df0704754f0e16b4b390df31704d5552\nSHA256: 3d40d5596178c0fb74e89224f5ae6c0ccc5d5a11173ac33d4e16f22c4471ddf7"
+}

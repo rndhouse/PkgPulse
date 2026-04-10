@@ -1,0 +1,8 @@
+{
+  "package_id": "oci-seccomp-bpf-hook@1.2.8+ds-1+b5",
+  "homepage": "https://github.com/containers/oci-seccomp-bpf-hook",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "863c48bf401389d937ba3c6d75b382f333bfde0a6b05b9cc436df81ec5442ca6",
+  "raw_entry": "Package: oci-seccomp-bpf-hook\nSource: oci-seccomp-bpf-hook (1.2.8+ds-1)\nVersion: 1.2.8+ds-1+b5\nInstalled-Size: 2601\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: amd64\nDepends: libbpfcc (>= 0.26.0+ds), libc6 (>= 2.34), libseccomp2 (>= 2.5.0)\nDescription: OCI hook to trace syscalls and generate a seccomp profile\nHomepage: https://github.com/containers/oci-seccomp-bpf-hook\nBuilt-Using: golang-1.19 (= 1.19.8-2), golang-github-containers-common (= 0.50.1+ds1-4), golang-github-iovisor-gobpf (= 0.2.0-5), golang-github-opencontainers-specs (= 1.0.2.118.g5cfc4c3-1), golang-github-seccomp-libseccomp-golang (= 0.10.0-3), golang-golang-x-sys (= 0.3.0-1), golang-logrus (= 1.9.0-1)\nDescription-md5: 46d2f5d72e14834b01cf6b7668c3c85a\nSection: golang\nPriority: optional\nFilename: pool/main/o/oci-seccomp-bpf-hook/oci-seccomp-bpf-hook_1.2.8+ds-1+b5_amd64.deb\nSize: 924096\nMD5sum: d80bf1f78eaebd93a2b3d4d8573a05d5\nSHA256: 863c48bf401389d937ba3c6d75b382f333bfde0a6b05b9cc436df81ec5442ca6"
+}

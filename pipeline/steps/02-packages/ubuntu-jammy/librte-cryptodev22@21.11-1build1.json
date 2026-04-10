@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-cryptodev22@21.11-1build1",
+  "homepage": "https://dpdk.org/doc/api/rte__cryptodev_8h.html",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "sha256": "45ac9559d6d5af965bbd0040b1bada6c5926935134446054719c6b86e92c6171",
+  "raw_entry": "Package: librte-cryptodev22\nArchitecture: amd64\nVersion: 21.11-1build1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: dpdk\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 122\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal22 (>= 21.11), librte-kvargs22 (>= 21.11), librte-mbuf22 (>= 19.08), librte-mempool22 (>= 21.11), librte-rcu22 (>= 21.11), librte-ring22 (>= 21.11), librte-telemetry22 (>= 21.11)\nConflicts: libdpdk0\nFilename: pool/main/d/dpdk/librte-cryptodev22_21.11-1build1_amd64.deb\nSize: 29536\nMD5sum: 78c349cc10e25de306ab0a6ef1f3d01f\nSHA1: d631abdc5621818c2fa5cefe6ed19f5f6900f741\nSHA256: 45ac9559d6d5af965bbd0040b1bada6c5926935134446054719c6b86e92c6171\nSHA512: bbf8ccafe23fb8ccb6b7b22d3306c23b95a5a283811b917b3952a266997fe84ea411041a61e3c9e229f7a70bf631ce038717d214c928d16f65d0ee994786cabe\nHomepage: https://dpdk.org/doc/api/rte__cryptodev_8h.html\nDescription: Data Plane Development Kit (librte-cryptodev runtime library)\nDescription-md5: 2b01f140bb10c064b58bd875fd4d39c6"
+}

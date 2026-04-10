@@ -1,0 +1,8 @@
+{
+  "package_id": "mailman3-web@0+20200530-2.1",
+  "homepage": "https://gitlab.com/mailman/mailman-suite",
+  "maintainer": "Debian Mailman Team <pkg-mailman-hackers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d5a26856ef00c56b4f2692db94a50f24caf5dc3282cf4ff6d11c1714ac76a38f",
+  "raw_entry": "Package: mailman3-web\nSource: mailman-suite\nVersion: 0+20200530-2.1\nInstalled-Size: 120\nMaintainer: Debian Mailman Team <pkg-mailman-hackers@lists.alioth.debian.org>\nArchitecture: all\nDepends: dbconfig-sqlite3 | dbconfig-pgsql | dbconfig-mysql | dbconfig-no-thanks, lsb-base, python3, python3-django-hyperkitty (>= 1.2.2-2~), python3-django-postorius, python3-psycopg2 | python3-mysqldb, python3-whoosh, ucf, uwsgi-core, uwsgi-plugin-python3, debconf (>= 0.5) | debconf-2.0\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: libapache2-mod-proxy-uwsgi | nginx\nSuggests: postgresql | default-mysql-server | virtual-mysql-server\nDescription: Django project integrating Mailman3 Postorius and HyperKitty\nHomepage: https://gitlab.com/mailman/mailman-suite\nDescription-md5: 2c9dd59652cc6eb67d540ac788c9a9fe\nSection: web\nPriority: optional\nFilename: pool/main/m/mailman-suite/mailman3-web_0+20200530-2.1_all.deb\nSize: 25172\nMD5sum: f630aca5c6cd84ae4825efb52a5e0379\nSHA256: d5a26856ef00c56b4f2692db94a50f24caf5dc3282cf4ff6d11c1714ac76a38f"
+}

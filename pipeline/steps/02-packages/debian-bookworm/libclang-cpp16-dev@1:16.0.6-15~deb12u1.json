@@ -1,0 +1,8 @@
+{
+  "package_id": "libclang-cpp16-dev@1:16.0.6-15~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "62ac00a3201b83e14783be9ec7a2976e75cad123b77b894ec6bcd2e830d306da",
+  "raw_entry": "Package: libclang-cpp16-dev\nSource: llvm-toolchain-16\nVersion: 1:16.0.6-15~deb12u1\nInstalled-Size: 52\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libstdc++-12-dev, libgcc-12-dev, libclang-cpp16 (= 1:16.0.6-15~deb12u1)\nDescription: C++ interface to the Clang library\nHomepage: https://www.llvm.org/\nDescription-md5: f5afea2f6b71ba0705e995aaab21eef9\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-16/libclang-cpp16-dev_16.0.6-15~deb12u1_amd64.deb\nSize: 36492\nMD5sum: 2eaccdde90557f7944f51db9e545cbd8\nSHA256: 62ac00a3201b83e14783be9ec7a2976e75cad123b77b894ec6bcd2e830d306da"
+}

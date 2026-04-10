@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-i386@2.36-9+deb12u13",
+  "homepage": "https://www.gnu.org/software/libc/libc.html",
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c1e1bb295f2a85062fbb24d08c9e0f2e0c904f74b66a8cdc3ea4a6007120348f",
+  "raw_entry": "Package: libc6-i386\nSource: glibc\nVersion: 2.36-9+deb12u13\nInstalled-Size: 11898\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: amd64\nReplaces: libc6-dev-i386\nDepends: libc6 (= 2.36-9+deb12u13)\nConflicts: libc0.1-i386, libc6-amd64, libc6-i386:x32, libc6-mips32, libc6-mips64, libc6-mipsn32, libc6-powerpc, libc6-ppc64, libc6-s390, libc6-sparc, libc6-sparc64, libc6-x32:i386\nDescription: GNU C Library: 32-bit shared libraries for AMD64\nHomepage: https://www.gnu.org/software/libc/libc.html\nDescription-md5: 126bea51eae6ba3832096d4d56bfd9d2\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/glibc/libc6-i386_2.36-9+deb12u13_amd64.deb\nSize: 2458944\nMD5sum: dc6bbcfb99ef3cd9a8ad2f57ab738b1d\nSHA256: c1e1bb295f2a85062fbb24d08c9e0f2e0c904f74b66a8cdc3ea4a6007120348f"
+}

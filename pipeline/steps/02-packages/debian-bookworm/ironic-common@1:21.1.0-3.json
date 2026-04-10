@@ -1,0 +1,8 @@
+{
+  "package_id": "ironic-common@1:21.1.0-3",
+  "homepage": "https://github.com/openstack/ironic",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "222b293fe8d145b8661ab223944330487f58e81dd31f21330b4459e805884327",
+  "raw_entry": "Package: ironic-common\nSource: ironic\nVersion: 1:21.1.0-3\nInstalled-Size: 395\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, dbconfig-common, ipmitool, python3-ironic (= 1:21.1.0-3), sqlite3, sudo, debconf (>= 0.5) | debconf-2.0, lsb-base (>= 3.0.6), python3:any\nDescription: bare metal hypervisor API for OpenStack - common files\nHomepage: https://github.com/openstack/ironic\nDescription-md5: d19392ba04cd41c030e7f63a59b6c2a0\nTag: admin::virtualization, implemented-in::python, role::app-data,\n suite::openstack, system::cloud, system::virtual\nSection: net\nPriority: optional\nFilename: pool/main/i/ironic/ironic-common_21.1.0-3_all.deb\nSize: 59564\nMD5sum: 9399f37ee751cfe680d9b36e29089c84\nSHA256: 222b293fe8d145b8661ab223944330487f58e81dd31f21330b4459e805884327"
+}

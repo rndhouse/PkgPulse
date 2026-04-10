@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-osc-placement@3.1.1-0ubuntu1",
+  "homepage": "https://github.com/openstack/osc-placement",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "sha256": "9462d4d574ba62329bb27319789f93fde0c6351bebc05b36fc25b5524518c6c0",
+  "raw_entry": "Package: python3-osc-placement\nArchitecture: all\nVersion: 3.1.1-0ubuntu1\nPriority: optional\nSection: python\nSource: python-osc-placement\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 248\nDepends: python3-keystoneauth1 (>= 3.3.0), python3-osc-lib (>= 1.2.0), python3-oslo.utils (>= 3.37.0), python3-pbr (>= 2.0.0), python3-simplejson (>= 3.16.0), python3-six (>= 1.10.0), python3:any\nSuggests: python-osc-placement-doc\nFilename: pool/main/p/python-osc-placement/python3-osc-placement_3.1.1-0ubuntu1_all.deb\nSize: 33956\nMD5sum: c06a73f8ddc3f0242fa42f3d6a654d78\nSHA1: c3425c63edcd5d9d68838131b482f2a35dccdd1e\nSHA256: 9462d4d574ba62329bb27319789f93fde0c6351bebc05b36fc25b5524518c6c0\nSHA512: a6717f588957c35362244d6671b3acde4e7a49fa465ec5a07c5718cd1abc355048b648b729af9d4aae83966d3081ddc42f668448baf7685b388d4e7090e261e5\nHomepage: https://github.com/openstack/osc-placement\nDescription: OpenStackClient plugin for the Placement service - Python 3.x\nDescription-md5: 3f4bbe2c7274aef3a8eb86498a81057e"
+}

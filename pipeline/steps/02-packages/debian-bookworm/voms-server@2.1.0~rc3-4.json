@@ -1,0 +1,8 @@
+{
+  "package_id": "voms-server@2.1.0~rc3-4",
+  "homepage": "https://italiangrid.github.io/voms/",
+  "maintainer": "Mattias Ellert <mattias.ellert@physics.uu.se>",
+  "original_maintainer": null,
+  "sha256": "90c0b1953760c2ce269e9d86844b8aca211f9be8467c7e90fd5d90a40f710fe5",
+  "raw_entry": "Package: voms-server\nSource: voms\nVersion: 2.1.0~rc3-4\nInstalled-Size: 456\nMaintainer: Mattias Ellert <mattias.ellert@physics.uu.se>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.0), libgsoap-2.8.124 (>= 2.8.124), libssl3 (>= 3.0.0), libstdc++6 (>= 11), libvomsapi1v5 (>= 2.1.0~rc3), adduser\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: voms-mysql-plugin\nDescription: Virtual Organization Membership Service Server\nMulti-Arch: foreign\nHomepage: https://italiangrid.github.io/voms/\nDescription-md5: 0671120c04669fa8fdad74b013f2bf63\nTag: implemented-in::c++, network::server, network::service, role::program\nSection: net\nPriority: optional\nFilename: pool/main/v/voms/voms-server_2.1.0~rc3-4_amd64.deb\nSize: 156768\nMD5sum: b1c39cd391b98708c3c1f9066253fb64\nSHA256: 90c0b1953760c2ce269e9d86844b8aca211f9be8467c7e90fd5d90a40f710fe5"
+}

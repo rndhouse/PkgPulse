@@ -1,0 +1,8 @@
+{
+  "package_id": "octavia-api@11.0.0-2",
+  "homepage": "https://github.com/openstack/octavia",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "03ab8d04dc3b68c7e933080eef3c3232915a59a273da59b3980ae5bc5d253d45",
+  "raw_entry": "Package: octavia-api\nSource: octavia\nVersion: 11.0.0-2\nInstalled-Size: 140\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: adduser, octavia-common (= 11.0.0-2), python3-openstackclient, q-text-as-data, debconf (>= 0.5) | debconf-2.0, lsb-base (>= 3.0-6)\nDescription: OpenStack Load Balancer as a Service - API frontend\nHomepage: https://github.com/openstack/octavia\nDescription-md5: 216d364c07acdb3ae22930fc8080c323\nSection: python\nPriority: optional\nFilename: pool/main/o/octavia/octavia-api_11.0.0-2_all.deb\nSize: 21856\nMD5sum: 3d1ca97b557a26712da285290ad733f7\nSHA256: 03ab8d04dc3b68c7e933080eef3c3232915a59a273da59b3980ae5bc5d253d45"
+}

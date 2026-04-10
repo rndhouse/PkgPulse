@@ -1,0 +1,8 @@
+{
+  "package_id": "printcore@2.0.0~rc8-2+b1",
+  "homepage": "https://www.pronterface.com",
+  "maintainer": "Debian 3-D Printing Packages <3dprinter-general@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7e91707c45e61076d33d34d2edd2590f6955d64e84e77cbfac93a533a39c93c6",
+  "raw_entry": "Package: printcore\nSource: printrun (2.0.0~rc8-2)\nVersion: 2.0.0~rc8-2+b1\nInstalled-Size: 83\nMaintainer: Debian 3-D Printing Packages <3dprinter-general@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: printrun (<< 2)\nDepends: printrun-common (= 2.0.0~rc8-2), python3-dbus, python3-psutil, python3-serial, python3 (<< 3.12), python3 (>= 3.11~), python3:any, libc6 (>= 2.4)\nBreaks: printrun (<< 2)\nDescription: 3D printer host core commands\nHomepage: https://www.pronterface.com\nDescription-md5: 92c40cd52fe490cc44206756ee99d8e7\nSection: misc\nPriority: optional\nFilename: pool/main/p/printrun/printcore_2.0.0~rc8-2+b1_amd64.deb\nSize: 24220\nMD5sum: 6a4ef994d2cec616ec9aaf3d789d63f8\nSHA256: 7e91707c45e61076d33d34d2edd2590f6955d64e84e77cbfac93a533a39c93c6"
+}

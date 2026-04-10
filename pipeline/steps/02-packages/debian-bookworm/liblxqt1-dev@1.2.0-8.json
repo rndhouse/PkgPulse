@@ -1,0 +1,8 @@
+{
+  "package_id": "liblxqt1-dev@1.2.0-8",
+  "homepage": "https://github.com/lxqt/liblxqt",
+  "maintainer": "LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "32fc3ed5bc99ccd13bb368b276abcf18ef85810e6962daa532c9c06466c5f6e2",
+  "raw_entry": "Package: liblxqt1-dev\nSource: liblxqt\nVersion: 1.2.0-8\nInstalled-Size: 131\nMaintainer: LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: liblxqt0-dev (<< 0.99)\nDepends: liblxqt1 (= 1.2.0-8), libqt5xdg-dev (>= 3.10.0~), libqt5xdgiconloader-dev (>= 3.10.0~), lxqt-build-tools (>= 0.12.0~)\nBreaks: liblxqt0-dev (<< 0.99)\nDescription: Shared libraries for LXQt desktop environment (dev)\nHomepage: https://github.com/lxqt/liblxqt\nDescription-md5: 8175aaaa9c67f299c849c26ae002a0e3\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libl/liblxqt/liblxqt1-dev_1.2.0-8_amd64.deb\nSize: 31192\nMD5sum: e150390f7e3e44c700428b65c7fb3aab\nSHA256: 32fc3ed5bc99ccd13bb368b276abcf18ef85810e6962daa532c9c06466c5f6e2"
+}

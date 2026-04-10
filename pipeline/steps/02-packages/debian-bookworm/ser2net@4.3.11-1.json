@@ -1,0 +1,8 @@
+{
+  "package_id": "ser2net@4.3.11-1",
+  "homepage": "https://github.com/cminyard/ser2net",
+  "maintainer": "Marc Haber <ser2net@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "31af6f0c74194ab157e2d49cf6b998437808aeae940426df08fa92e5fea04873",
+  "raw_entry": "Package: ser2net\nVersion: 4.3.11-1\nInstalled-Size: 223\nMaintainer: Marc Haber <ser2net@packages.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgensio4 (>= 2.6.2), libyaml-0-2\nPre-Depends: init-system-helpers (>= 1.58)\nSuggests: telnet | telnet-client\nDescription: Serial port to network proxy\nHomepage: https://github.com/cminyard/ser2net\nDescription-md5: 7f918b13b22cf169dd85a386cbf2fa59\nTag: interface::daemon, network::server, role::program, use::proxying,\n use::transmission\nSection: utils\nPriority: optional\nFilename: pool/main/s/ser2net/ser2net_4.3.11-1_amd64.deb\nSize: 89020\nMD5sum: c02cc85889f2ce361a821c05a9136615\nSHA256: 31af6f0c74194ab157e2d49cf6b998437808aeae940426df08fa92e5fea04873"
+}

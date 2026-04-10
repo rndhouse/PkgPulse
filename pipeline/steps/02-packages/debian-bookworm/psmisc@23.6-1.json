@@ -1,0 +1,8 @@
+{
+  "package_id": "psmisc@23.6-1",
+  "homepage": "http://psmisc.sf.net/",
+  "maintainer": "Craig Small <csmall@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9d02f654bdf280a6622a9b1371f7a1fa44546702d11991e438558bc259df7b69",
+  "raw_entry": "Package: psmisc\nVersion: 23.6-1\nInstalled-Size: 909\nMaintainer: Craig Small <csmall@debian.org>\nArchitecture: amd64\nReplaces: manpages-de (<< 4.9.1-1)\nDepends: libc6 (>= 2.34), libtinfo6 (>= 6)\nBreaks: manpages-de (<< 4.9.1-1)\nDescription: utilities that use the proc file system\nMulti-Arch: foreign\nHomepage: http://psmisc.sf.net/\nDescription-md5: f223601d881677b6b3cc176c4915b053\nTag: admin::monitoring, implemented-in::c, interface::commandline,\n interface::text-mode, role::program, scope::utility,\n uitoolkit::ncurses, use::checking, use::monitor,\n works-with::software:running\nSection: admin\nPriority: optional\nFilename: pool/main/p/psmisc/psmisc_23.6-1_amd64.deb\nSize: 258696\nMD5sum: 2a758475a05809ab3080de96f9478401\nSHA256: 9d02f654bdf280a6622a9b1371f7a1fa44546702d11991e438558bc259df7b69"
+}

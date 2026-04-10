@@ -1,0 +1,8 @@
+{
+  "package_id": "rkhunter@1.4.6-11",
+  "homepage": "https://rkhunter.sourceforge.net",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "acaa78997cc3787383651ff7dc95f0fce3f86682b08ecdbddf4209e32591ae05",
+  "raw_entry": "Package: rkhunter\nVersion: 1.4.6-11\nInstalled-Size: 1072\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: all\nDepends: binutils, file, lsof, net-tools, ucf (>= 3.0040), debconf (>= 0.5) | debconf-2.0, perl:any\nPre-Depends: debconf | debconf-2.0\nRecommends: bsd-mailx | mailutils | s-nail | mailx, default-mta | mail-transport-agent, e2fsprogs, iproute2, unhide, unhide.rb, wget | curl\nSuggests: liburi-perl, libwww-perl, powermgmt-base\nDescription: rootkit, backdoor, sniffer and exploit scanner\nHomepage: https://rkhunter.sourceforge.net\nDescription-md5: 7a6d48ddb1caefe15280ce7ca3d33e31\nTag: implemented-in::shell, interface::commandline, role::program,\n scope::utility, security::ids, security::integrity, use::checking,\n use::scanning\nSection: admin\nPriority: optional\nFilename: pool/main/r/rkhunter/rkhunter_1.4.6-11_all.deb\nSize: 246052\nMD5sum: 99201fac464b5e83ebfdd947ddbef24e\nSHA256: acaa78997cc3787383651ff7dc95f0fce3f86682b08ecdbddf4209e32591ae05"
+}

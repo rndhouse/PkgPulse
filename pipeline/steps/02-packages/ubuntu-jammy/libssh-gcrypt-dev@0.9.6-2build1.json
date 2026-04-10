@@ -1,0 +1,8 @@
+{
+  "package_id": "libssh-gcrypt-dev@0.9.6-2build1",
+  "homepage": "https://www.libssh.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Laurent Bigonville <bigon@debian.org>",
+  "sha256": "ca02a68192d5b62f998e4464cbdf9f7c20412be341809b7f61c18bd7c47dfd95",
+  "raw_entry": "Package: libssh-gcrypt-dev\nArchitecture: amd64\nVersion: 0.9.6-2build1\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: libssh\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Laurent Bigonville <bigon@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1250\nDepends: libgcrypt-dev, libssh-gcrypt-4 (= 0.9.6-2build1), zlib1g-dev\nSuggests: libssh-doc\nConflicts: libssh-dev\nFilename: pool/main/libs/libssh/libssh-gcrypt-dev_0.9.6-2build1_amd64.deb\nSize: 281580\nMD5sum: 414b4e55fe56eb1a8f3648daeb48eae3\nSHA1: 1e2b36a986c7377f183e85254fc0c907e539a54c\nSHA256: ca02a68192d5b62f998e4464cbdf9f7c20412be341809b7f61c18bd7c47dfd95\nSHA512: bf999d1e4eafccdfac0201bb2f443fbbd3f31dc3dd92bddfbeaf63efe964f4da5823001b297b452e7f194b3cd49153417b74640fa4c13a45f8f1524ce99618e8\nHomepage: https://www.libssh.org/\nDescription: tiny C SSH library - Development files (gcrypt flavor)\nDescription-md5: a45f9394c6174b1fdef3eef4aa9b72c0"
+}

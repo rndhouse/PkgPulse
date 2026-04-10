@@ -1,0 +1,8 @@
+{
+  "package_id": "runit-run@2.1.2-54",
+  "homepage": "http://smarden.org/runit/",
+  "maintainer": "Lorenzo Puliti <plorenzo@disroot.org>",
+  "original_maintainer": null,
+  "sha256": "7068a76ca029f2600f99e26b4219e9d09dc6b87b678dac0a974695e54eb36ee5",
+  "raw_entry": "Package: runit-run\nSource: runit\nVersion: 2.1.2-54\nInstalled-Size: 32\nMaintainer: Lorenzo Puliti <plorenzo@disroot.org>\nArchitecture: all\nReplaces: runit (<< 2.1.2-4), runit-systemd (<= 2.1.2-36), runit-sysv (<= 2.1.2-36)\nDepends: runit\nConflicts: runit-init\nBreaks: runit (<< 2.1.2-4), runit-systemd (<= 2.1.2-36), runit-sysv (<= 2.1.2-36)\nDescription: service supervision (systemd and sysv integration)\nHomepage: http://smarden.org/runit/\nDescription-md5: 4cbcc1c788c687f0b2196617c39dff9c\nSection: admin\nPriority: optional\nFilename: pool/main/r/runit/runit-run_2.1.2-54_all.deb\nSize: 12968\nMD5sum: dd659b96a1531fac6c1c494b36820c5c\nSHA256: 7068a76ca029f2600f99e26b4219e9d09dc6b87b678dac0a974695e54eb36ee5"
+}

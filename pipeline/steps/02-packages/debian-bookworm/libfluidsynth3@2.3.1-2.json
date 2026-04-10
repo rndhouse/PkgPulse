@@ -1,0 +1,8 @@
+{
+  "package_id": "libfluidsynth3@2.3.1-2",
+  "homepage": "https://github.com/Fluidsynth/fluidsynth",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e6fd48a7b2d61c0f9ceb8964f1d4039def209ae9c24b4f27bcc4f6a6f33885ed",
+  "raw_entry": "Package: libfluidsynth3\nSource: fluidsynth\nVersion: 2.3.1-2\nInstalled-Size: 593\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nDepends: libasound2 (>= 1.0.16), libc6 (>= 2.33), libdbus-1-3 (>= 1.9.14), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.31.8), libgomp1 (>= 4.9), libinstpatch-1.0-2 (>= 1.1.2), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, libpulse0 (>= 0.99.1), libreadline8 (>= 6.0), libsdl2-2.0-0 (>= 2.0.12), libsndfile1 (>= 1.0.20), libstdc++6 (>= 11), timgm6mb-soundfont (>= 1.3-3~) | sf3-soundfont-gm\nBreaks: fluidr3mono-gm-soundfont (<< 2.315-6~), musescore-general-soundfont (<< 0.1.7-2~), musescore-general-soundfont-lossless (<< 0.1.7-2~), musescore-general-soundfont-small (<< 0.1.6-2~)\nDescription: Real-time MIDI software synthesizer (runtime library)\nMulti-Arch: same\nHomepage: https://github.com/Fluidsynth/fluidsynth\nDescription-md5: 14e0cd0618b8e41b072bf1535bde2e64\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/f/fluidsynth/libfluidsynth3_2.3.1-2_amd64.deb\nSize: 241444\nMD5sum: 35abe0b77dfd7b9b7a39bb76bf8d988b\nSHA256: e6fd48a7b2d61c0f9ceb8964f1d4039def209ae9c24b4f27bcc4f6a6f33885ed"
+}

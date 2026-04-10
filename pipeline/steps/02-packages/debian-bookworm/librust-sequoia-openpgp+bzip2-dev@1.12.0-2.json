@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-sequoia-openpgp+bzip2-dev@1.12.0-2",
+  "homepage": "https://sequoia-pgp.org/",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "3e534fbba6d6c34919280cc048161985dc9162feaaeb6ef7e20d24e3d148f912",
+  "raw_entry": "Package: librust-sequoia-openpgp+bzip2-dev\nSource: rust-sequoia-openpgp\nVersion: 1.12.0-2\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-sequoia-openpgp-1+bzip2-dev (= 1.12.0-2), librust-sequoia-openpgp-1.12+bzip2-dev (= 1.12.0-2), librust-sequoia-openpgp-1.12.0+bzip2-dev (= 1.12.0-2)\nDepends: librust-sequoia-openpgp-dev (= 1.12.0-2), librust-bzip2-0.4+default-dev\nDescription: OpenPGP data types and associated machinery - feature \"bzip2\"\nMulti-Arch: same\nHomepage: https://sequoia-pgp.org/\nDescription-md5: 946a45fb4470c98fecfaac215db0201c\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-sequoia-openpgp/librust-sequoia-openpgp+bzip2-dev_1.12.0-2_amd64.deb\nSize: 1220\nMD5sum: 111bde0dea1966a94cc8e04d2cb1fb68\nSHA256: 3e534fbba6d6c34919280cc048161985dc9162feaaeb6ef7e20d24e3d148f912"
+}

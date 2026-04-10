@@ -1,0 +1,8 @@
+{
+  "package_id": "iptables-persistent@1.0.20",
+  "homepage": null,
+  "maintainer": "gustavo panizzo <gfa@zumbi.com.ar>",
+  "original_maintainer": null,
+  "sha256": "55ccb902ec4852c0daacc072b6c17b122bf048997328c7052411606cfe617cc6",
+  "raw_entry": "Package: iptables-persistent\nVersion: 1.0.20\nInstalled-Size: 47\nMaintainer: gustavo panizzo <gfa@zumbi.com.ar>\nArchitecture: all\nDepends: netfilter-persistent (= 1.0.20), debconf (>= 0.5) | debconf-2.0\nPre-Depends: iptables\nDescription: boot-time loader for netfilter rules, iptables plugin\nDescription-md5: 1cde2713365aeda7fa3bba00e9a06380\nTag: admin::configuring, implemented-in::shell, interface::commandline,\n network::configuration, network::firewall, protocol::ip,\n protocol::ipv6, role::plugin, role::program, scope::utility,\n security::firewall, use::configuring, works-with-format::plaintext\nSection: admin\nPriority: optional\nFilename: pool/main/i/iptables-persistent/iptables-persistent_1.0.20_all.deb\nSize: 9000\nMD5sum: fd3959a3de3c08936b9ba86ca6af68a2\nSHA256: 55ccb902ec4852c0daacc072b6c17b122bf048997328c7052411606cfe617cc6"
+}

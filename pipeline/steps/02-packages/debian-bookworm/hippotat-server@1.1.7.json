@@ -1,0 +1,8 @@
+{
+  "package_id": "hippotat-server@1.1.7",
+  "homepage": "https://www.chiark.greenend.org.uk/~ianmdlvl/hippotat/current/docs/",
+  "maintainer": "Ian Jackson <ijackson@chiark.greenend.org.uk>",
+  "original_maintainer": null,
+  "sha256": "b71b2a4a9caab12c19a9d53fa8470890f5adb3a6b6ee625d37b55ba26d05ec42",
+  "raw_entry": "Package: hippotat-server\nSource: hippotat\nVersion: 1.1.7\nInstalled-Size: 4982\nMaintainer: Ian Jackson <ijackson@chiark.greenend.org.uk>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), hippotat-common, lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: hippotat-doc, userv, userv-utils (>= 0.6.0~~iwj4), libnetaddr-ip-perl, net-tools, iptables, rsyslog | system-log-daemon\nSuggests: authbind\nDescription: IP Over HTTP (Asinine) - server\nHomepage: https://www.chiark.greenend.org.uk/~ianmdlvl/hippotat/current/docs/\nDescription-md5: a12d963b533d5fdb3ed7417da439aff7\nSection: net\nPriority: optional\nFilename: pool/main/h/hippotat/hippotat-server_1.1.7_amd64.deb\nSize: 1310848\nMD5sum: b1d4a110c89e37f9b8d3a114d9a47ac9\nSHA256: b71b2a4a9caab12c19a9d53fa8470890f5adb3a6b6ee625d37b55ba26d05ec42"
+}

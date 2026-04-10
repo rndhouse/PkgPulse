@@ -1,0 +1,8 @@
+{
+  "package_id": "fwsnort@1.6.8-1",
+  "homepage": "https://www.cipherdyne.org/fwsnort",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8153df9ce1bf9e992fc4dc6a17265a1ff2bf0bda6d38caf64eefa5586cabd7fc",
+  "raw_entry": "Package: fwsnort\nVersion: 1.6.8-1\nInstalled-Size: 234\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: perl:any, debconf (>= 0.5) | debconf-2.0, iptables, libnetaddr-ip-perl, libiptables-parse-perl, libnet-rawip-perl\nRecommends: snort-rules-default\nDescription: Snort-to-iptables rule translator\nHomepage: https://www.cipherdyne.org/fwsnort\nDescription-md5: 3f77207b07b2a015a7e47d90389b17d0\nTag: implemented-in::perl, interface::commandline, network::firewall,\n role::program, security::ids\nSection: admin\nPriority: optional\nFilename: pool/main/f/fwsnort/fwsnort_1.6.8-1_all.deb\nSize: 63896\nMD5sum: cf6802b8c3b4ed76c828b18c0e7549b1\nSHA256: 8153df9ce1bf9e992fc4dc6a17265a1ff2bf0bda6d38caf64eefa5586cabd7fc"
+}

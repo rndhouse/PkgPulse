@@ -1,0 +1,8 @@
+{
+  "package_id": "php-seclib@1.0.20-1+deb12u2",
+  "homepage": "http://phpseclib.sourceforge.net/",
+  "maintainer": "Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1bae9d264bb95a1d81e40e31807e7ca8f5a631ec34ad94bb1231f2345117037e",
+  "raw_entry": "Package: php-seclib\nSource: phpseclib\nVersion: 1.0.20-1+deb12u2\nInstalled-Size: 1358\nMaintainer: Debian PHP PEAR Maintainers <pkg-php-pear@lists.alioth.debian.org>\nArchitecture: all\nReplaces: php-crypt-blowfish, php-math-biginteger\nProvides: php-math-biginteger (= 1.0.2+phpseclib), php-phpseclib, php-phpseclib-crypt-aes, php-phpseclib-crypt-base, php-phpseclib-crypt-blowfish, php-phpseclib-crypt-des, php-phpseclib-crypt-hash, php-phpseclib-crypt-random, php-phpseclib-crypt-rc4, php-phpseclib-crypt-rijndael, php-phpseclib-crypt-rsa, php-phpseclib-crypt-tripledes, php-phpseclib-crypt-twofish, php-phpseclib-file-ansi, php-phpseclib-file-asn1, php-phpseclib-file-x509, php-phpseclib-math-biginteger, php-phpseclib-net-sftp, php-phpseclib-net-ssh1, php-phpseclib-net-ssh2, php-phpseclib-system-ssh-agent\nDepends: php-common\nSuggests: php-mcrypt, php-gmp, php-compat\nConflicts: php-math-biginteger\nBreaks: php-crypt-blowfish\nDescription: implementations of an arbitrary-precision integer arithmetic library\nHomepage: http://phpseclib.sourceforge.net/\nDescription-md5: 10e7f76b4666e87ee17d51c011b757e1\nSection: php\nPriority: optional\nFilename: pool/main/p/phpseclib/php-seclib_1.0.20-1+deb12u2_all.deb\nSize: 195732\nMD5sum: b2aaa16b1912136a55d15a759b243c70\nSHA256: 1bae9d264bb95a1d81e40e31807e7ca8f5a631ec34ad94bb1231f2345117037e"
+}

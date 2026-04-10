@@ -1,0 +1,8 @@
+{
+  "package_id": "libssh-4@0.10.6-0+deb12u2",
+  "homepage": "https://www.libssh.org/",
+  "maintainer": "Laurent Bigonville <bigon@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2158d90ac21364655fe0372b23341fa3f871146bf3525f7dffef6dfa8f28448a",
+  "raw_entry": "Package: libssh-4\nSource: libssh\nVersion: 0.10.6-0+deb12u2\nInstalled-Size: 522\nMaintainer: Laurent Bigonville <bigon@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libgssapi-krb5-2 (>= 1.17), libssl3 (>= 3.0.0), zlib1g (>= 1:1.1.4)\nBreaks: remmina (<< 1.2.31.2+dfsg-1+), remmina-plugin-nx (<< 1.2.31.2+dfsg-1+), x2goclient (<< 4.1.2.1-1+)\nDescription: tiny C SSH library (OpenSSL flavor)\nMulti-Arch: same\nHomepage: https://www.libssh.org/\nDescription-md5: e2c4e41cba7b73a9a5447f06ce36e8a6\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libs/libssh/libssh-4_0.10.6-0+deb12u2_amd64.deb\nSize: 189436\nMD5sum: 06af2620e5385ce0bac5866cdb90e957\nSHA256: 2158d90ac21364655fe0372b23341fa3f871146bf3525f7dffef6dfa8f28448a"
+}

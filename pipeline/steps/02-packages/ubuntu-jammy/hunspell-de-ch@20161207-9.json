@@ -1,0 +1,8 @@
+{
+  "package_id": "hunspell-de-ch@20161207-9",
+  "homepage": "https://www.j3e.de/ispell/igerman98/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Roland Rosenfeld <roland@debian.org>",
+  "sha256": "35157a741d4ebcc9d78ead3ba0d661c47ef838431207fdd7bc6fed03c999dd21",
+  "raw_entry": "Package: hunspell-de-ch\nArchitecture: all\nVersion: 20161207-9\nMulti-Arch: foreign\nPriority: optional\nSection: text\nSource: igerman98\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Roland Rosenfeld <roland@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1148\nProvides: hunspell-dictionary, hunspell-dictionary-de\nDepends: dictionaries-common\nSuggests: hunspell, libreoffice-writer\nConflicts: openoffice.org-spellcheck-de-ch\nBreaks: firefox (<< 2.0.0.3-2), iceape-browser (<< 1.1.1-2), icedove (<< 2.0.0.0-4), iceweasel (<< 2.0.0.3-2), libxul0d (= 1.8.0.11-3), mozilla-browser (<< 1.8+1.1.1-2), myspell-de-ch (<< 20161207-2~), openoffice.org (<= 1.0.3-2), thunderbird (<< 2.0.0.1+0dfsg-0)\nReplaces: myspell-de-ch (<< 20161207-2~), openoffice.org-spellcheck-de-ch\nFilename: pool/main/i/igerman98/hunspell-de-ch_20161207-9_all.deb\nSize: 286156\nMD5sum: 161becdf7ff3e52da56f87baf6ce6d8b\nSHA1: e77dda147f424c2344f3940eec7d975aa903b009\nSHA256: 35157a741d4ebcc9d78ead3ba0d661c47ef838431207fdd7bc6fed03c999dd21\nSHA512: 0d31b054002efbacf96501ecaa49c3f21f931ac4664090555993803e9c8cd122f4b9caab2523fc0cd1d6ac111398cdb4848c3592827277baadfffeb01f869844\nHomepage: https://www.j3e.de/ispell/igerman98/\nDescription: Swiss (German) dictionary for hunspell\nTask: ubuntu-mate-live\nDescription-md5: 8f40e09672c403023d3799fb87d5b50c"
+}

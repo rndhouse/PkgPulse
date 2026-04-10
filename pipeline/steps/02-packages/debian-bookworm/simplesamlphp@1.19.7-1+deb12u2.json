@@ -1,0 +1,8 @@
+{
+  "package_id": "simplesamlphp@1.19.7-1+deb12u2",
+  "homepage": "https://simplesamlphp.org/",
+  "maintainer": "Thijs Kinkhorst <thijs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2162aa3d124df3ce4ccef27c3b2127ff4f019482f3aac6e162e59a577ee6235d",
+  "raw_entry": "Package: simplesamlphp\nVersion: 1.19.7-1+deb12u2\nInstalled-Size: 26496\nMaintainer: Thijs Kinkhorst <thijs@debian.org>\nArchitecture: all\nDepends: php (>= 7.1.9), apache2 | httpd, perl:any\nRecommends: php-cli, php-json\nSuggests: php-ldap, php-radius, php-mysql\nDescription: Authentication and federation application supporting several protocols\nHomepage: https://simplesamlphp.org/\nDescription-md5: 2b0e1d1a5c3223659eaa56f68ba80662\nTag: admin::login, devel::web, implemented-in::php, interface::web,\n network::service, protocol::TODO, protocol::http, role::program,\n security::authentication, use::login, web::application,\n works-with::people\nSection: web\nPriority: optional\nFilename: pool/main/s/simplesamlphp/simplesamlphp_1.19.7-1+deb12u2_all.deb\nSize: 4515164\nMD5sum: b702a29be05c2264ce99195d51618c3e\nSHA256: 2162aa3d124df3ce4ccef27c3b2127ff4f019482f3aac6e162e59a577ee6235d"
+}

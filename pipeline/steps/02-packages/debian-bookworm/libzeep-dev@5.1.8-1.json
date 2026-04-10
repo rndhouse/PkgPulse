@@ -1,0 +1,8 @@
+{
+  "package_id": "libzeep-dev@5.1.8-1",
+  "homepage": "https://github.com/mhekkel/libzeep",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3f0148c79267783dae2ef958a0a3eda40bcc1ccab1363e4901c1ea9a2001c951",
+  "raw_entry": "Package: libzeep-dev\nSource: libzeep\nVersion: 5.1.8-1\nInstalled-Size: 441\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libzeep5.1 (= 5.1.8-1), libboost-dev, libboost-program-options-dev, libboost-date-time-dev, libboost-system-dev, pkg-config\nSuggests: libzeep-doc, mrc\nDescription: Development files for libzeep\nHomepage: https://github.com/mhekkel/libzeep\nDescription-md5: 1d6a0b5935373147c167957e1d1ebdf0\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libz/libzeep/libzeep-dev_5.1.8-1_amd64.deb\nSize: 78084\nMD5sum: 775cf57ff26bacd51554a09cc1385b64\nSHA256: 3f0148c79267783dae2ef958a0a3eda40bcc1ccab1363e4901c1ea9a2001c951"
+}

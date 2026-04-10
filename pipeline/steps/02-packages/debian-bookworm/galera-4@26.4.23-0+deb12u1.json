@@ -1,0 +1,8 @@
+{
+  "package_id": "galera-4@26.4.23-0+deb12u1",
+  "homepage": "https://www.galeracluster.com/",
+  "maintainer": "Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b5049888c439d867d1054e64913f41c1488ee514c500da99242b27cc90ab6279",
+  "raw_entry": "Package: galera-4\nVersion: 26.4.23-0+deb12u1\nInstalled-Size: 2352\nMaintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: galera-3 (<< 26.4)\nProvides: galera4, percona-xtradb-cluster-galera-26, wsrep\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libssl3 (>= 3.0.0), libstdc++6 (>= 11)\nConflicts: garbd-2, garbd-3, garbd2, garbd3, percona-galera-3, percona-galera-4, percona-xtradb-cluster-galera, percona-xtradb-cluster-galera-2.x, percona-xtradb-cluster-galera-3.x, percona-xtradb-cluster-galera-4.x, percona-xtradb-cluster-garbd-2.x, percona-xtradb-cluster-garbd-3.x\nBreaks: galera-3 (<< 26.4)\nDescription: Replication framework for transactional applications\nHomepage: https://www.galeracluster.com/\nDescription-md5: fe238c5e6ce783e128515e8bc966eacf\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/galera-4/galera-4_26.4.23-0+deb12u1_amd64.deb\nSize: 842592\nMD5sum: 735c2243fbee4381dfddf16f5cad65d7\nSHA256: b5049888c439d867d1054e64913f41c1488ee514c500da99242b27cc90ab6279"
+}

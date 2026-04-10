@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-timerfd-dev@1.1.1-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "04c0b58bef40ec8d370a96aa9b8dde459ae79f53ad7be00ed56761ad74ced442",
+  "raw_entry": "Package: librust-timerfd-dev\nSource: rust-timerfd\nVersion: 1.1.1-1\nInstalled-Size: 36\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-timerfd+default-dev (= 1.1.1-1), librust-timerfd-1+default-dev (= 1.1.1-1), librust-timerfd-1-dev (= 1.1.1-1), librust-timerfd-1.1+default-dev (= 1.1.1-1), librust-timerfd-1.1-dev (= 1.1.1-1), librust-timerfd-1.1.1+default-dev (= 1.1.1-1), librust-timerfd-1.1.1-dev (= 1.1.1-1)\nDepends: librust-libc-0.2+default-dev (>= 0.2.31-~~)\nDescription: Rust interface to the Linux kernel's timerfd API - Rust source code\nMulti-Arch: same\nDescription-md5: de233e364179352db7e722e62736dd16\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-timerfd/librust-timerfd-dev_1.1.1-1_amd64.deb\nSize: 7864\nMD5sum: 1f15656996f8680051b34839628e5760\nSHA256: 04c0b58bef40ec8d370a96aa9b8dde459ae79f53ad7be00ed56761ad74ced442"
+}

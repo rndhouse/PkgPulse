@@ -1,0 +1,8 @@
+{
+  "package_id": "charon-systemd@5.9.8-5+deb12u2",
+  "homepage": "http://www.strongswan.org",
+  "maintainer": "strongSwan Maintainers <pkg-swan-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "00880ae29189373fe8a8b47bed804f302dbb73be2e62f65f79c2ac000791324a",
+  "raw_entry": "Package: charon-systemd\nSource: strongswan\nVersion: 5.9.8-5+deb12u2\nInstalled-Size: 193\nMaintainer: strongSwan Maintainers <pkg-swan-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libstrongswan (= 5.9.8-5+deb12u2), strongswan-swanctl, libc6 (>= 2.34), libsystemd0, strongswan-libcharon (>= 5.9.8)\nDescription: strongSwan IPsec client, systemd support\nHomepage: http://www.strongswan.org\nDescription-md5: aa65f07fc27272b7f25aed8a94e96770\nSection: net\nPriority: optional\nFilename: pool/main/s/strongswan/charon-systemd_5.9.8-5+deb12u2_amd64.deb\nSize: 84728\nMD5sum: 048335e1473da639e1c91dff8cb102ae\nSHA256: 00880ae29189373fe8a8b47bed804f302dbb73be2e62f65f79c2ac000791324a"
+}

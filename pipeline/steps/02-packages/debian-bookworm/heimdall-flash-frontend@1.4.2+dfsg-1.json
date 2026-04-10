@@ -1,0 +1,8 @@
+{
+  "package_id": "heimdall-flash-frontend@1.4.2+dfsg-1",
+  "homepage": "http://www.glassechidna.com.au/products/heimdall/",
+  "maintainer": "Nicholas D Steeves <nsteeves@gmail.com>",
+  "original_maintainer": null,
+  "sha256": "9b14efc375391d129cd3ee3622b86edfa4b39cef9e885e08efd4ac216c16ce4f",
+  "raw_entry": "Package: heimdall-flash-frontend\nSource: heimdall-flash\nVersion: 1.4.2+dfsg-1\nInstalled-Size: 256\nMaintainer: Nicholas D Steeves <nsteeves@gmail.com>\nArchitecture: amd64\nReplaces: heimdall-frontend\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.12.2), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5widgets5 (>= 5.0.2), libstdc++6 (>= 5.2), zlib1g (>= 1:1.1.4), heimdall-flash\nConflicts: heimdall-frontend\nDescription: tool for flashing firmware on Samsung Galaxy S devices - Qt GUI\nHomepage: http://www.glassechidna.com.au/products/heimdall/\nDescription-md5: f1bdd32b87ba24df7b0b5ff4f5194f70\nTag: hardware::TODO, implemented-in::c++, interface::graphical,\n interface::x11, role::program, system::mobile, uitoolkit::qt,\n use::TODO, x11::application\nSection: devel\nPriority: optional\nFilename: pool/main/h/heimdall-flash/heimdall-flash-frontend_1.4.2+dfsg-1_amd64.deb\nSize: 74780\nMD5sum: f9900491d3c4956468a769a4d96ef69e\nSHA256: 9b14efc375391d129cd3ee3622b86edfa4b39cef9e885e08efd4ac216c16ce4f"
+}

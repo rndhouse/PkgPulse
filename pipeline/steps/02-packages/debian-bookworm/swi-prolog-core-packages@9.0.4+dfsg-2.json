@@ -1,0 +1,8 @@
+{
+  "package_id": "swi-prolog-core-packages@9.0.4+dfsg-2",
+  "homepage": "https://www.swi-prolog.org",
+  "maintainer": "Lev Lamberov <dogsleg@debian.org>",
+  "original_maintainer": null,
+  "sha256": "1e0aa2fc58d9b348df2dcbf1ba77e8e7f7a77d976abc21106d60c7a07fa82c98",
+  "raw_entry": "Package: swi-prolog-core-packages\nSource: swi-prolog\nVersion: 9.0.4+dfsg-2\nInstalled-Size: 8368\nMaintainer: Lev Lamberov <dogsleg@debian.org>\nArchitecture: amd64\nReplaces: swi-prolog-nox (<< 8.1.30+dfsg-1)\nDepends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libgcc-s1 (>= 3.0), libossp-uuid16, libstdc++6 (>= 5.2), zlib1g (>= 1:1.2.2), swi-prolog-core (= 9.0.4+dfsg-2)\nRecommends: libjs-jquery\nSuggests: elpa-ediprolog, swi-prolog-doc, swi-prolog-java (= 9.0.4+dfsg-2), swi-prolog-odbc (= 9.0.4+dfsg-2), swi-prolog-bdb (= 9.0.4+dfsg-2)\nBreaks: swi-prolog-nox (<< 8.1.30+dfsg-1)\nDescription: ISO/Edinburgh-style Prolog interpreter - core packages\nHomepage: https://www.swi-prolog.org\nDescription-md5: 3e552c304e4894c203d6dfc0d7d74261\nSection: interpreters\nPriority: optional\nFilename: pool/main/s/swi-prolog/swi-prolog-core-packages_9.0.4+dfsg-2_amd64.deb\nSize: 1336360\nMD5sum: e80a4319528c19901d3de2af92857951\nSHA256: 1e0aa2fc58d9b348df2dcbf1ba77e8e7f7a77d976abc21106d60c7a07fa82c98"
+}

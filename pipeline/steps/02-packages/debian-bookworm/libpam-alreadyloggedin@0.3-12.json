@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-alreadyloggedin@0.3-12",
+  "homepage": "http://ilya-evseev.narod.ru/posix/pam_alreadyloggedin/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7e2f4e81de061db66927097ed842a94c8cd5ab35e227c56f2f44cad459db7714",
+  "raw_entry": "Package: libpam-alreadyloggedin\nVersion: 0.3-12\nInstalled-Size: 37\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33)\nDescription: PAM module to skip password authentication for logged users\nMulti-Arch: same\nHomepage: http://ilya-evseev.narod.ru/posix/pam_alreadyloggedin/\nDescription-md5: 3446f8f2cdfb9d65f42219f1c0ba1dff\nTag: admin::login, implemented-in::c, role::plugin, role::program,\n security::authentication, use::login\nSection: admin\nPriority: optional\nFilename: pool/main/libp/libpam-alreadyloggedin/libpam-alreadyloggedin_0.3-12_amd64.deb\nSize: 10064\nMD5sum: 5462c9b73a370595f80b64598959f362\nSHA256: 7e2f4e81de061db66927097ed842a94c8cd5ab35e227c56f2f44cad459db7714"
+}

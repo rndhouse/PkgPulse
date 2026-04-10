@@ -1,0 +1,8 @@
+{
+  "package_id": "libnetcdf19@1:4.9.0-3+b1",
+  "homepage": "http://www.unidata.ucar.edu/software/netcdf/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2c56049b6b3f643cba49cee7a3d96643a7f30c710db1b284039e34972ef55d4b",
+  "raw_entry": "Package: libnetcdf19\nSource: netcdf (1:4.9.0-3)\nVersion: 1:4.9.0-3+b1\nInstalled-Size: 1555\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libnetcdf6 (<< 1:4.1.1-7~), libnetcdfc7 (<= 4.2.0)\nDepends: libc6 (>= 2.34), libcurl3-gnutls (>= 7.16.2), libhdf5-103-1, libhdf5-hl-100, libxml2 (>= 2.7.4)\nBreaks: libnetcdf6 (<< 1:4.1.1-7~), libnetcdfc7 (<= 4.2.0)\nDescription: Interface for scientific data access to large binary data\nMulti-Arch: same\nHomepage: http://www.unidata.ucar.edu/software/netcdf/\nDescription-md5: 544d5abff5d8ffd3a09189e30430026f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/n/netcdf/libnetcdf19_4.9.0-3+b1_amd64.deb\nSize: 476208\nMD5sum: e73d40a2b2af5352e4451c844229c121\nSHA256: 2c56049b6b3f643cba49cee7a3d96643a7f30c710db1b284039e34972ef55d4b"
+}

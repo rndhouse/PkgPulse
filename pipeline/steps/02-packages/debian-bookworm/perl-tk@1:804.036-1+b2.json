@@ -1,0 +1,8 @@
+{
+  "package_id": "perl-tk@1:804.036-1+b2",
+  "homepage": "http://search.cpan.org/dist/Tk/",
+  "maintainer": "Georges Khaznadar <georgesk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a55b556e7e9e7db5320a298219805c748083634042985180607c3040f332ba82",
+  "raw_entry": "Package: perl-tk\nSource: perl-tk (1:804.036-1)\nVersion: 1:804.036-1+b2\nInstalled-Size: 7335\nMaintainer: Georges Khaznadar <georgesk@debian.org>\nArchitecture: amd64\nReplaces: libtk-png-perl\nProvides: libtk-perl, libtk-png-perl\nDepends: libc6 (>= 2.35), libfontconfig1 (>= 2.12.6), libjpeg62-turbo (>= 1.3.1), libpng16-16 (>= 1.6.2-1), libx11-6, libxft2 (>> 2.1.1), perl (>= 5.36.0-7), perlapi-5.36.0\nConflicts: libtk-png-perl\nDescription: Perl module providing the Tk graphics library\nHomepage: http://search.cpan.org/dist/Tk/\nDescription-md5: 4b85d3a774205640dd14fdee9cb4f6e9\nTag: devel::interpreter, devel::lang:perl, devel::library,\n implemented-in::perl, interface::graphical, interface::x11,\n role::app-data, role::devel-lib, role::program, role::shared-lib,\n uitoolkit::tk, x11::application\nSection: perl\nPriority: optional\nFilename: pool/main/p/perl-tk/perl-tk_804.036-1+b2_amd64.deb\nSize: 2008508\nMD5sum: a8475b5425e90e4b421bba4902df874c\nSHA256: a55b556e7e9e7db5320a298219805c748083634042985180607c3040f332ba82"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libbabeltrace1@1.5.11-1+b2",
+  "homepage": "https://www.efficios.com/babeltrace",
+  "maintainer": "Jon Bernard <jbernard@debian.org>",
+  "original_maintainer": null,
+  "sha256": "07d384fe6a2d83b0e98774af0adc2222b2550454a7ea9a19d40f942fe3c49576",
+  "raw_entry": "Package: libbabeltrace1\nSource: babeltrace (1.5.11-1)\nVersion: 1.5.11-1+b2\nInstalled-Size: 547\nMaintainer: Jon Bernard <jbernard@debian.org>\nArchitecture: amd64\nReplaces: libbabeltrace-ctf1 (<< 1.5.3-2~)\nProvides: libbabeltrace-ctf1 (= 1.5.11-1+b2)\nDepends: libc6 (>= 2.34), libdw1 (>= 0.126), libelf1 (>= 0.131), libglib2.0-0 (>= 2.31.8), libuuid1 (>= 2.16)\nBreaks: libbabeltrace-ctf1 (<< 1.5.3-2~)\nDescription: Babeltrace conversion libraries\nMulti-Arch: same\nHomepage: https://www.efficios.com/babeltrace\nDescription-md5: 422a6c421290d39831a22eacf4b25760\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/b/babeltrace/libbabeltrace1_1.5.11-1+b2_amd64.deb\nSize: 172356\nMD5sum: 7c94aa9088f06bf13107cc6104e0d258\nSHA256: 07d384fe6a2d83b0e98774af0adc2222b2550454a7ea9a19d40f942fe3c49576"
+}

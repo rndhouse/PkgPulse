@@ -1,0 +1,8 @@
+{
+  "package_id": "cinnamon-screensaver@5.6.3-1",
+  "homepage": "http://cinnamon.linuxmint.com/",
+  "maintainer": "Debian Cinnamon Team <debian-cinnamon@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "35811c10c436d965a97611d107e2c22893c46483981ff44de709c56053b83355",
+  "raw_entry": "Package: cinnamon-screensaver\nVersion: 5.6.3-1\nInstalled-Size: 372\nMaintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>\nArchitecture: amd64\nReplaces: cinnamon-screensaver-pam-helper (<< 3.8), cinnamon-screensaver-webkit-plugin (<< 3.9), cinnamon-screensaver-x-plugin (<< 3.9)\nDepends: cinnamon-desktop-data (>= 5.2), gir1.2-accountsservice-1.0, gir1.2-cinnamondesktop-3.0 (>= 5.2), gir1.2-cscreensaver-1.0 (= 5.6.3-1), gir1.2-gkbd-3.0, gir1.2-glib-2.0, gir1.2-gtk-3.0, gir1.2-xapp-1.0, iso-flags-png-320x240, libcscreensaver0 (= 5.6.3-1), python3-gi, python3-gi-cairo, python3-setproctitle, python3-xapp, python3-xlib, python3:any, libc6 (>= 2.34), libcairo2 (>= 1.2.4), libglib2.0-0 (>= 2.39.4), libgtk-3-0 (>= 3.21.4), libpango-1.0-0 (>= 1.14.0)\nRecommends: libpam-gnome-keyring\nBreaks: cinnamon (<< 5.2~), cinnamon-core (<< 5.2~), cinnamon-screensaver-pam-helper (<< 3.8), cinnamon-screensaver-webkit-plugin (<< 3.9), cinnamon-screensaver-x-plugin (<< 3.9)\nDescription: Cinnamon screen saver and locker\nHomepage: http://cinnamon.linuxmint.com/\nDescription-md5: 8b61f0d92305f37fe8e1fd511f0a23f5\nTag: uitoolkit::gtk\nSection: x11\nPriority: optional\nFilename: pool/main/c/cinnamon-screensaver/cinnamon-screensaver_5.6.3-1_amd64.deb\nSize: 66260\nMD5sum: 11e23038da120d5f4825bde12020d884\nSHA256: 35811c10c436d965a97611d107e2c22893c46483981ff44de709c56053b83355"
+}

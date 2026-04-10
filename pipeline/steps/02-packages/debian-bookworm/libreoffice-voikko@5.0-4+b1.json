@@ -1,0 +1,8 @@
+{
+  "package_id": "libreoffice-voikko@5.0-4+b1",
+  "homepage": "http://voikko.sourceforge.net/",
+  "maintainer": "Timo Jyrinki <timo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "738a1c559880e1fe11aeb9e199e4170aef2aa25143b1d8dec36dc0d46211a271",
+  "raw_entry": "Package: libreoffice-voikko\nSource: libreoffice-voikko (5.0-4)\nVersion: 5.0-4+b1\nInstalled-Size: 100\nMaintainer: Timo Jyrinki <timo@debian.org>\nArchitecture: amd64\nProvides: libreoffice-grammarcheck-fi, libreoffice-hyphenation-fi, libreoffice-spellcheck-fi\nDepends: libreoffice-core, python3-libvoikko (>= 4.0), python3-uno, voikko-fi\nRecommends: libreoffice | libreoffice-writer | libreoffice-calc | libreoffice-impress | libreoffice-draw\nEnhances: libreoffice\nDescription: Spellchecker, grammar checker and hyphenator for LibreOffice\nHomepage: http://voikko.sourceforge.net/\nDescription-md5: 35322c6ea2a519660d5284a6e2a4e188\nTag: culture::finnish, made-of::dictionary, role::app-data, suite::TODO,\n use::checking\nSection: text\nPriority: optional\nFilename: pool/main/libr/libreoffice-voikko/libreoffice-voikko_5.0-4+b1_amd64.deb\nSize: 23592\nMD5sum: 3f40975063b9e4a1f1f4e41bbc3b318b\nSHA256: 738a1c559880e1fe11aeb9e199e4170aef2aa25143b1d8dec36dc0d46211a271"
+}

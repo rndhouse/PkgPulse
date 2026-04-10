@@ -1,0 +1,8 @@
+{
+  "package_id": "libselinux1-dev@3.4-1+b6",
+  "homepage": "https://selinuxproject.org",
+  "maintainer": "Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "efd67cd1c09a19bb1f33a53bfa30e703cecee0345f66ba727a7cc64c34656206",
+  "raw_entry": "Package: libselinux1-dev\nSource: libselinux (3.4-1)\nVersion: 3.4-1+b6\nInstalled-Size: 702\nMaintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libselinux-dev\nDepends: libselinux1 (= 3.4-1+b6), libsepol-dev (>= 3.4), libpcre2-dev\nConflicts: libselinux-dev\nDescription: SELinux development headers\nMulti-Arch: same\nHomepage: https://selinuxproject.org\nDescription-md5: ca6eeba78d95ecb95827216f2b16ab42\nTag: devel::lang:c, devel::library, implemented-in::c, role::devel-lib,\n security::authentication\nSection: libdevel\nPriority: optional\nFilename: pool/main/libs/libselinux/libselinux1-dev_3.4-1+b6_amd64.deb\nSize: 156780\nMD5sum: 1a5a7e2de2e05cff61fcaff868dee53d\nSHA256: efd67cd1c09a19bb1f33a53bfa30e703cecee0345f66ba727a7cc64c34656206"
+}

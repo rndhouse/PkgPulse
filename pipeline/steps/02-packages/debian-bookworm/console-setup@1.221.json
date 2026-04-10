@@ -1,0 +1,8 @@
+{
+  "package_id": "console-setup@1.221",
+  "homepage": null,
+  "maintainer": "Debian Install System Team <debian-boot@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2041b0f9c6b2d3dc2d0ca458854bdb1fc392f39ec1422c1580f2176d3378ce42",
+  "raw_entry": "Package: console-setup\nVersion: 1.221\nInstalled-Size: 428\nMaintainer: Debian Install System Team <debian-boot@lists.debian.org>\nArchitecture: all\nDepends: console-setup-linux | console-setup-freebsd | hurd, xkb-data (>= 0.9), keyboard-configuration (= 1.221), debconf (>= 0.5) | debconf-2.0\nPre-Depends: debconf | debconf-2.0\nSuggests: lsb-base (>= 3.0-6), locales\nConflicts: console-setup-mini\nBreaks: lsb (<< 2.0-6), lsb-base (<< 3.0-6), lsb-core (<< 2.0-6)\nDescription: console font and keymap setup program\nMulti-Arch: foreign\nDescription-md5: 68ace576871ee78c34a9c31d6c6d6bf9\nTag: admin::configuring, hardware::input:keyboard, implemented-in::shell,\n interface::commandline, role::program, scope::utility,\n use::configuring, works-with::font\nSection: utils\nPriority: optional\nFilename: pool/main/c/console-setup/console-setup_1.221_all.deb\nSize: 101732\nMD5sum: 41bad81d226246f73cc4b9e20c303d25\nSHA256: 2041b0f9c6b2d3dc2d0ca458854bdb1fc392f39ec1422c1580f2176d3378ce42"
+}

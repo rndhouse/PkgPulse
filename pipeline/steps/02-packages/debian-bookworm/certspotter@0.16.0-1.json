@@ -1,0 +1,8 @@
+{
+  "package_id": "certspotter@0.16.0-1",
+  "homepage": "https://github.com/SSLMate/certspotter",
+  "maintainer": "Debian Go Packaging Team <pkg-go-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8bc1b0bb5b1b12e86852ffebc0c77b9a0ffb1ed2db3b6ee1fd74fdba6a8da062",
+  "raw_entry": "Package: certspotter\nVersion: 0.16.0-1\nInstalled-Size: 5290\nMaintainer: Debian Go Packaging Team <pkg-go-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), systemd | systemd-standalone-sysusers | systemd-sysusers, ca-certificates\nDescription: Certificate Transparency Log Monitor\nHomepage: https://github.com/SSLMate/certspotter\nDescription-md5: ee49d3ade971aafc0de8c11dfe612d7c\nStatic-Built-Using: golang-1.19 (= 1.19.6-2), golang-golang-x-exp (= 0.0~git20221028.83b7d23-2), golang-golang-x-net (= 1:0.7.0+dfsg-1), golang-golang-x-sync (= 0.1.0-1), golang-golang-x-text (= 0.5.0-1)\nSection: devel\nPriority: optional\nFilename: pool/main/c/certspotter/certspotter_0.16.0-1_amd64.deb\nSize: 1821920\nMD5sum: 2c3d3eac5e2b33375a2891665696de09\nSHA256: 8bc1b0bb5b1b12e86852ffebc0c77b9a0ffb1ed2db3b6ee1fd74fdba6a8da062"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "ceph-mon@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bde0e2727077ae0d0da87fdf1efdbe8ebe343c0362031d33e474fc3fdee1e630",
+  "raw_entry": "Package: ceph-mon\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 15541\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: ceph-base (= 16.2.15+ds-0+deb12u1), libboost-program-options1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libleveldb1d (>= 1.23), liblz4-1 (>= 0.0~r130), librados2 (>= 16.2.15+ds), libsnappy1v5 (>= 1.1.9), libstdc++6 (>= 12), zlib1g (>= 1:1.1.4)\nDescription: monitor server for the ceph storage system\nHomepage: http://ceph.com/\nDescription-md5: aa343322863ec9d4c967e6b512da062d\nSection: admin\nPriority: optional\nFilename: pool/main/c/ceph/ceph-mon_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 3663068\nMD5sum: 68410dffbce193de166998456f0c00c4\nSHA256: bde0e2727077ae0d0da87fdf1efdbe8ebe343c0362031d33e474fc3fdee1e630"
+}

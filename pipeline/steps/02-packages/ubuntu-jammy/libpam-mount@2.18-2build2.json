@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-mount@2.18-2build2",
+  "homepage": "http://pam-mount.sourceforge.net/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Jochen Sprickerhof <jspricke@debian.org>",
+  "sha256": "2c0ce4283ccda9f58114853633ec2768136d7723a6d0e1c5bb770873849e9744",
+  "raw_entry": "Package: libpam-mount\nArchitecture: amd64\nVersion: 2.18-2build2\nMulti-Arch: same\nPriority: extra\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Jochen Sprickerhof <jspricke@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 208\nDepends: libpam-runtime, libc6 (>= 2.33), libcryptsetup12 (>= 2:2.4), libhx32 (>= 3.25), libmount1 (>= 2.19.1), libpam0g (>= 0.99.7.1), libpcre2-8-0 (>= 10.22), libssl3 (>= 3.0.0~~alpha1), libxml2 (>= 2.7.4)\nRecommends: libpam-mount-bin\nSuggests: cifs-utils, davfs2, fuse, lsof, openssl, psmisc, sshfs, xfsprogs, hxtools\nFilename: pool/main/libp/libpam-mount/libpam-mount_2.18-2build2_amd64.deb\nSize: 61696\nMD5sum: 7a3ee874e8396d709993f7dac51f2855\nSHA1: a09ade5c601c678d224bbd31a3187e3be12ba5e3\nSHA256: 2c0ce4283ccda9f58114853633ec2768136d7723a6d0e1c5bb770873849e9744\nSHA512: dce834d9549a930cca879e1eee06792431a0bcfe9eaef9d644c80561aaf07cd6b671b10a68bbd7c6be85ffa743aab3b1ed0caf1408304441f62c179ab180925b\nHomepage: http://pam-mount.sourceforge.net/\nDescription: PAM module that can mount volumes for a user session\nDescription-md5: 104628c783f5ce09f73179478f9d2431"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "muttprint@0.73-11",
+  "homepage": "http://muttprint.sourceforge.net/",
+  "maintainer": "Rene Engelhard <rene@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7bf5d9cb400a869f9f5dda83679042edf60924142770def63f4fd857f6e584fb",
+  "raw_entry": "Package: muttprint\nVersion: 0.73-11\nInstalled-Size: 214\nMaintainer: Rene Engelhard <rene@debian.org>\nArchitecture: all\nDepends: perl:any (>= 5.8.0-16), texlive-latex-recommended, texlive-fonts-recommended, texlive-latex-extra, libtext-iconv-perl\nRecommends: mutt | sylpheed | gnus | xfmail | exmh | mail-reader, libtimedate-perl\nSuggests: ospics, compface, imagemagick, psutils, muttprint-manual, dialog, slrn | news-reader, texlive-fonts-extra\nEnhances: mail-reader, news-reader\nDescription: Pretty printing of mails\nHomepage: http://muttprint.sourceforge.net/\nDescription-md5: ff1b7f608788878b2c11058981e226de\nTag: devel::prettyprint, implemented-in::perl, interface::commandline,\n network::client, role::program, use::printing, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/m/muttprint/muttprint_0.73-11_all.deb\nSize: 77964\nMD5sum: fcff5bc6da21e0d8e2ec8cb1a45f5ce5\nSHA256: 7bf5d9cb400a869f9f5dda83679042edf60924142770def63f4fd857f6e584fb"
+}

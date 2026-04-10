@@ -1,0 +1,8 @@
+{
+  "package_id": "astro-radioastronomy@4.0",
+  "homepage": "https://blends.debian.org/astro/",
+  "maintainer": "Debian Astro Team <debian-astro-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "36dca833e909a534ab2fce4b7dd90974b56055aa41771feadd378c02c81e0046",
+  "raw_entry": "Package: astro-radioastronomy\nSource: debian-astro\nVersion: 4.0\nInstalled-Size: 41\nMaintainer: Debian Astro Team <debian-astro-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: astro-tasks (= 4.0)\nRecommends: aoflagger, aoflagger-dev, casacore-data, casacore-dev, cassbeam, openvlbi, python3-casacore, python3-radio-beam, python3-spectral-cube, wsclean, wsclean-dev\nSuggests: casarest, casasynthesis-dev, libpurify-dev, meqtrees-timba, nusolve, oskar, purify, python-meqtrees-cattery, python-meqtrees-timba, python3-bdsf, sagecal\nDescription: Radio Astronomy Software\nHomepage: https://blends.debian.org/astro/\nDescription-md5: 8f6b1987a3fae4fd8cc448e7acfb277a\nTag: devel::library, field::astronomy, hardware::hamradio, role::devel-lib,\n role::metapackage\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-astro/astro-radioastronomy_4.0_all.deb\nSize: 11360\nMD5sum: 8671de1fccd1d50d0e0ae73f6ef1061d\nSHA256: 36dca833e909a534ab2fce4b7dd90974b56055aa41771feadd378c02c81e0046"
+}

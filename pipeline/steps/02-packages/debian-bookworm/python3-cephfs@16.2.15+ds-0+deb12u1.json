@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-cephfs@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "39c0fa82687a3e1fe6006df4ad5a520427d622aa23b07a7f041616dc7f2ae9e6",
+  "raw_entry": "Package: python3-cephfs\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 585\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: libcephfs2 (= 16.2.15+ds-0+deb12u1), python3-ceph-argparse (= 16.2.15+ds-0+deb12u1), python3-rados (= 16.2.15+ds-0+deb12u1), python3 (<< 3.12), python3 (>= 3.11~), python3:any, libc6 (>= 2.14)\nDescription: Python 3 libraries for the Ceph libcephfs library\nHomepage: http://ceph.com/\nDescription-md5: 7fc3f2adf5750a736d0cd3a1c2717e93\nSection: python\nPriority: optional\nFilename: pool/main/c/ceph/python3-cephfs_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 177620\nMD5sum: 34d23e70c0f7674f6b89a0de948c52cc\nSHA256: 39c0fa82687a3e1fe6006df4ad5a520427d622aa23b07a7f041616dc7f2ae9e6"
+}

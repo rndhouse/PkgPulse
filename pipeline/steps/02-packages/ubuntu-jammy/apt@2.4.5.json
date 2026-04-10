@@ -1,0 +1,8 @@
+{
+  "package_id": "apt@2.4.5",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "APT Development Team <deity@lists.debian.org>",
+  "sha256": "89b093ec665072b3400881120aa3f4460222caa6a5d6c6ccb3d016beb18e7a00",
+  "raw_entry": "Package: apt\nArchitecture: amd64\nVersion: 2.4.5\nPriority: important\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: APT Development Team <deity@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 4156\nProvides: apt-transport-https (= 2.4.5)\nDepends: adduser, gpgv | gpgv2 | gpgv1, libapt-pkg6.0 (>= 2.4.5), ubuntu-keyring, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libgnutls30 (>= 3.7.0), libseccomp2 (>= 2.4.2), libstdc++6 (>= 11), libsystemd0\nRecommends: ca-certificates\nSuggests: apt-doc, aptitude | synaptic | wajig, dpkg-dev (>= 1.17.2), gnupg | gnupg2 | gnupg1, powermgmt-base\nBreaks: apt-transport-https (<< 1.5~alpha4~), apt-utils (<< 1.3~exp2~), aptitude (<< 0.8.10)\nReplaces: apt-transport-https (<< 1.5~alpha4~), apt-utils (<< 1.3~exp2~)\nFilename: pool/main/a/apt/apt_2.4.5_amd64.deb\nSize: 1379030\nMD5sum: d376f3b95d73f7b9ace2dc9364d876fd\nSHA1: 2a85f2cb8fbd3f51932e9fb43c3a031c60bf2c95\nSHA256: 89b093ec665072b3400881120aa3f4460222caa6a5d6c6ccb3d016beb18e7a00\nSHA512: 5d4e2b80ed0262dcfa9cbc3ca45e663e8e3e080691603eb464c035ad3785c595ca8915b2436ee43242b6cc904c2fd0c0a81ddd902cc2e04fb56f5afa9c1fc2b0\nDescription: commandline package manager\nTask: minimal, server-minimal\nDescription-md5: 9fb97a88cb7383934ef963352b53b4a7\nBuild-Essential: yes"
+}

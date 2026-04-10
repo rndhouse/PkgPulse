@@ -1,0 +1,8 @@
+{
+  "package_id": "qemu-guest-agent@1:7.2+dfsg-7+deb12u18",
+  "homepage": "http://www.qemu.org/",
+  "maintainer": "Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "461ca8fbb29c2f39299edf89b3a737dbe270e46c8cb9452a391207d0ffdac04e",
+  "raw_entry": "Package: qemu-guest-agent\nSource: qemu\nVersion: 1:7.2+dfsg-7+deb12u18\nInstalled-Size: 1122\nMaintainer: Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libglib2.0-0 (>= 2.63.3), libnuma1 (>= 2.0.11), libudev1 (>= 183), liburing2 (>= 2.3)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: Guest-side qemu-system agent\nMulti-Arch: foreign\nHomepage: http://www.qemu.org/\nDescription-md5: c2bc281a0e5a8e6c2185b336580fd595\nSection: otherosfs\nPriority: optional\nFilename: pool/main/q/qemu/qemu-guest-agent_7.2+dfsg-7+deb12u18_amd64.deb\nSize: 345820\nMD5sum: 1e83f7d52f40971fe8e6a99efac094f8\nSHA256: 461ca8fbb29c2f39299edf89b3a737dbe270e46c8cb9452a391207d0ffdac04e"
+}

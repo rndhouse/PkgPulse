@@ -1,0 +1,8 @@
+{
+  "package_id": "kea-dhcp-ddns-server@2.2.0-6",
+  "homepage": "http://kea.isc.org/",
+  "maintainer": "Kea <isc-kea@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7a8de15d66f738d1d3818d3062b1ea60d8ecf48e8f83fe85dc8760800e4cf35e",
+  "raw_entry": "Package: kea-dhcp-ddns-server\nSource: isc-kea\nVersion: 2.2.0-6\nInstalled-Size: 797\nMaintainer: Kea <isc-kea@packages.debian.org>\nArchitecture: amd64\nDepends: kea-common (= 2.2.0-6), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: kea-doc\nDescription: DHCP Dynamic DNS service\nHomepage: http://kea.isc.org/\nDescription-md5: c4d6ed49c68fe3b01b02ecf43ced7560\nSection: net\nPriority: optional\nFilename: pool/main/i/isc-kea/kea-dhcp-ddns-server_2.2.0-6_amd64.deb\nSize: 365592\nMD5sum: aa80568545a81e9dec542b0096978452\nSHA256: 7a8de15d66f738d1d3818d3062b1ea60d8ecf48e8f83fe85dc8760800e4cf35e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libssh-dev@0.10.6-0+deb12u2",
+  "homepage": "https://www.libssh.org/",
+  "maintainer": "Laurent Bigonville <bigon@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c5dff9b2b855677e6451e35ab6f7e9a467c4c36a3d76c30526f9f66b0f978df7",
+  "raw_entry": "Package: libssh-dev\nSource: libssh\nVersion: 0.10.6-0+deb12u2\nInstalled-Size: 1154\nMaintainer: Laurent Bigonville <bigon@debian.org>\nArchitecture: amd64\nDepends: libssh-4 (= 0.10.6-0+deb12u2), libssl-dev, zlib1g-dev\nSuggests: libssh-doc\nConflicts: libssh-gcrypt-dev\nDescription: tiny C SSH library - Development files (OpenSSL flavor)\nMulti-Arch: same\nHomepage: https://www.libssh.org/\nDescription-md5: 8bc2b35aa9045e1356b9f5fab5b5210e\nTag: devel::lang:c, devel::library, implemented-in::c, protocol::ssh,\n role::devel-lib, security::authentication\nSection: libdevel\nPriority: optional\nFilename: pool/main/libs/libssh/libssh-dev_0.10.6-0+deb12u2_amd64.deb\nSize: 241400\nMD5sum: b36f452b24462f57ec78c68f00b8dcec\nSHA256: c5dff9b2b855677e6451e35ab6f7e9a467c4c36a3d76c30526f9f66b0f978df7"
+}

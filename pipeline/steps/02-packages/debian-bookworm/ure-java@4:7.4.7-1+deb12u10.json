@@ -1,0 +1,8 @@
+{
+  "package_id": "ure-java@4:7.4.7-1+deb12u10",
+  "homepage": "http://www.libreoffice.org",
+  "maintainer": "Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f9c199c4ef961f0374127709b3ac53416bfac13d1516cfde870c861467bcb695",
+  "raw_entry": "Package: ure-java\nSource: libreoffice\nVersion: 4:7.4.7-1+deb12u10\nInstalled-Size: 296\nMaintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>\nArchitecture: amd64\nReplaces: ure (<< 1:7.1.0~)\nDepends: libunoloader-java, uno-libs-private (= 4:7.4.7-1+deb12u10), ure (= 4:7.4.7-1+deb12u10), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), libuno-cppu3 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3 (>= 1.4.0), libuno-sal3 (>= 5.1.0~alpha), libuno-salhelpergcc3-3 (>= 1.4.0)\nRecommends: liblibreoffice-java, default-jre (>= 2:1.8) | java-runtime (>= 8) | java8-runtime | jre\nBreaks: ure (<< 1:7.1.0~)\nDescription: LibreOffice UNO runtime environment -- Java support\nHomepage: http://www.libreoffice.org\nDescription-md5: 3780fd4c22acb15e52acba392035d968\nSection: java\nPriority: optional\nFilename: pool/main/libr/libreoffice/ure-java_7.4.7-1+deb12u10_amd64.deb\nSize: 97832\nMD5sum: a26fa45a352721c3d85973b318897ec4\nSHA256: f9c199c4ef961f0374127709b3ac53416bfac13d1516cfde870c861467bcb695"
+}

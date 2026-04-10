@@ -1,0 +1,8 @@
+{
+  "package_id": "runit-services@0.5.5~deb12u2",
+  "homepage": null,
+  "maintainer": "Lorenzo Puliti <plorenzo@disroot.org>",
+  "original_maintainer": null,
+  "sha256": "32b363824121ed323e090611c80a3e1546661e5585ad1b49869067775438e17c",
+  "raw_entry": "Package: runit-services\nVersion: 0.5.5~deb12u2\nInstalled-Size: 283\nMaintainer: Lorenzo Puliti <plorenzo@disroot.org>\nArchitecture: all\nDepends: runit-helper (>= 2.14.0~), runit (>= 2.1.2-51)\nRecommends: runit-run | runit-init\nSuggests: socklog\nBreaks: runit (<< 2.1.2-51~)\nDescription: UNIX init scheme with service supervision (services)\nDescription-md5: 0b6b94e39ac5487a81b9eeb5eae44905\nSection: admin\nPriority: optional\nFilename: pool/main/r/runit-services/runit-services_0.5.5~deb12u2_all.deb\nSize: 17536\nMD5sum: 8e03782db62c79d53b31e0e237759eb9\nSHA256: 32b363824121ed323e090611c80a3e1546661e5585ad1b49869067775438e17c"
+}

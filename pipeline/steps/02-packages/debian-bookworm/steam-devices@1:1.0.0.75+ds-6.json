@@ -1,0 +1,8 @@
+{
+  "package_id": "steam-devices@1:1.0.0.75+ds-6",
+  "homepage": "https://steamcommunity.com/linux",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "00747f478800d4106899d1f45451d06b8f9a5e2a21ee069092879c6b5378ad1e",
+  "raw_entry": "Package: steam-devices\nSource: steam-installer\nVersion: 1:1.0.0.75+ds-6\nInstalled-Size: 52\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: all\nReplaces: steam (<< 1.0.0.51-1~), steam-launcher\nSuggests: steam-installer\nConflicts: steam-launcher\nBreaks: steam (<< 1.0.0.51-1~)\nDescription: Device support for Steam-related hardware\nMulti-Arch: foreign\nHomepage: https://steamcommunity.com/linux\nDescription-md5: f9b7ac135061c71ccbe81df2a894fb55\nSection: games\nPriority: optional\nFilename: pool/main/s/steam-installer/steam-devices_1.0.0.75+ds-6_all.deb\nSize: 19336\nMD5sum: cb7147f7011416e908943efff51bacaf\nSHA256: 00747f478800d4106899d1f45451d06b8f9a5e2a21ee069092879c6b5378ad1e"
+}

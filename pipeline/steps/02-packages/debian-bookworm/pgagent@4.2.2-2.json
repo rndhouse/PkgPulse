@@ -1,0 +1,8 @@
+{
+  "package_id": "pgagent@4.2.2-2",
+  "homepage": "http://www.pgadmin.org/docs/dev/pgagent.html",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9e164adb7f6385c4f31137bf7ef4e62527429098db0d22405470fe044d398e16",
+  "raw_entry": "Package: pgagent\nVersion: 4.2.2-2\nInstalled-Size: 445\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nProvides: postgresql-15-pgagent\nDepends: libboost-filesystem1.74.0 (>= 1.74.0), libboost-thread1.74.0 (>= 1.74.0), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpq5 (>= 8.4~), libstdc++6 (>= 11)\nRecommends: postgresql-15\nSuggests: pgadmin3 | pgadmin4\nDescription: job scheduling engine for PostgreSQL\nHomepage: http://www.pgadmin.org/docs/dev/pgagent.html\nDescription-md5: aef7af89f4b17e7465fbb2df1a2b8e47\nTag: role::program, works-with::db\nSection: database\nPriority: optional\nFilename: pool/main/p/pgagent/pgagent_4.2.2-2_amd64.deb\nSize: 109908\nMD5sum: bd922d5ea27e338e9411881fce2422b9\nSHA256: 9e164adb7f6385c4f31137bf7ef4e62527429098db0d22405470fe044d398e16"
+}

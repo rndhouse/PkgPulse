@@ -1,0 +1,8 @@
+{
+  "package_id": "svxlink-server@19.09.2-1",
+  "homepage": "http://www.svxlink.org",
+  "maintainer": "Debian Hamradio Maintainers <debian-hams@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4e838189b7d13c0c9db97a71dc8c597b438aefbbd82c8509a7d37624f3405ec4",
+  "raw_entry": "Package: svxlink-server\nSource: svxlink\nVersion: 19.09.2-1\nInstalled-Size: 2245\nMaintainer: Debian Hamradio Maintainers <debian-hams@lists.debian.org>\nArchitecture: amd64\nDepends: libasyncaudio1.6 (>= 19.09.2), libasynccore1.6 (>= 19.09.2), libasynccpp1.6 (>= 19.09.2), libc6 (>= 2.34), libcurl3-gnutls (>= 7.16.2), libecholib1.3 (>= 19.09.2), libgcc-s1 (>= 4.0), libgcrypt20 (>= 1.10.0), libgsm1 (>= 1.0.18), libpopt0 (>= 1.14), librtlsdr0 (>= 0.6.0), libsigc++-2.0-0v5 (>= 2.8.0), libstdc++6 (>= 11), libtcl8.6 (>= 8.6.0), svxlink-gpio (= 19.09.2-1), adduser, lsb-base (>= 3.0-6)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: remotetrx (= 19.09.2-1), svxlink-calibration-tools (= 19.09.2-1)\nDescription: Voice-over-IP server for ham radio operators\nHomepage: http://www.svxlink.org\nDescription-md5: 055c55fbe6bb5443f174bd98a81e8085\nSection: hamradio\nPriority: optional\nFilename: pool/main/s/svxlink/svxlink-server_19.09.2-1_amd64.deb\nSize: 645792\nMD5sum: f27c42fd6f306d684b22fc52d03ca28f\nSHA256: 4e838189b7d13c0c9db97a71dc8c597b438aefbbd82c8509a7d37624f3405ec4"
+}

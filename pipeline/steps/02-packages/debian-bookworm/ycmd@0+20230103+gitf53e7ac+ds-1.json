@@ -1,0 +1,8 @@
+{
+  "package_id": "ycmd@0+20230103+gitf53e7ac+ds-1",
+  "homepage": "https://ycm-core.github.io/ycmd/",
+  "maintainer": "David Kalnischkies <donkult@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5ebf7f05e579341119036e9476f615efd571c8f1a08b0ace6330a3d63569e2ba",
+  "raw_entry": "Package: ycmd\nVersion: 0+20230103+gitf53e7ac+ds-1\nInstalled-Size: 8316\nMaintainer: David Kalnischkies <donkult@debian.org>\nArchitecture: amd64\nProvides: ycmd-core-version (= 45), ycmd-core-version (= 47)\nDepends: python3-bottle, python3-frozendict, python3-future, python3-jedi (>= 0.16.0), python3-watchdog, python3 (<< 3.12), python3 (>= 3.11~), python3:any, libabsl20220623 (>= 0~20220623.0-1), libc6 (>= 2.34), libclang1-14 (>= 1:7~svn334604-1~+0~), libgcc-s1 (>= 3.0), libpython3.11 (>= 3.11.0), libstdc++6 (>= 11)\nRecommends: libclang-common-14-dev, vim-youcompleteme\nSuggests: ccls, clangd, fortran-language-server, gopls, node-typescript\nDescription: code-completion & comprehension server\nHomepage: https://ycm-core.github.io/ycmd/\nDescription-md5: fab24b0f47f39c8116507023923cf782\nSection: devel\nPriority: optional\nFilename: pool/main/y/ycmd/ycmd_0+20230103+gitf53e7ac+ds-1_amd64.deb\nSize: 453248\nMD5sum: d716fda1f4fd29328ee3681de1f748b1\nSHA256: 5ebf7f05e579341119036e9476f615efd571c8f1a08b0ace6330a3d63569e2ba"
+}

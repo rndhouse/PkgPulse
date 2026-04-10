@@ -1,0 +1,8 @@
+{
+  "package_id": "libglusterfs0@10.3-5",
+  "homepage": "https://www.gluster.org/",
+  "maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "original_maintainer": null,
+  "sha256": "eca3e24b0e04e262a1240faca637ed642a7ebb952131dc5ef562739b451e2b2d",
+  "raw_entry": "Package: libglusterfs0\nSource: glusterfs\nVersion: 10.3-5\nInstalled-Size: 3957\nMaintainer: Patrick Matthäi <pmatthaei@debian.org>\nArchitecture: amd64\nReplaces: glusterfs-common (<< 5.2-2)\nDepends: libc6 (>= 2.34), libssl3 (>= 3.0.0), libuuid1 (>= 2.16), zlib1g (>= 1:1.1.4)\nBreaks: glusterfs-common (<< 5.2-2)\nDescription: GlusterFS shared library\nMulti-Arch: same\nHomepage: https://www.gluster.org/\nDescription-md5: e193712a1326598b9106f58e985f3ef9\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/glusterfs/libglusterfs0_10.3-5_amd64.deb\nSize: 3346816\nMD5sum: c50b6135dd4c2074c6da9d4df6d872a5\nSHA256: eca3e24b0e04e262a1240faca637ed642a7ebb952131dc5ef562739b451e2b2d"
+}

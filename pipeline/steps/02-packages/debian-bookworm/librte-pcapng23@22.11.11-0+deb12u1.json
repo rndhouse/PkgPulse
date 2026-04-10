@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-pcapng23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/prog_guide/pcapng_lib.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bb1b337d01de9e57e3d3835890c1d7d14c77716ed297c967b374330f91e9f522",
+  "raw_entry": "Package: librte-pcapng23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 44\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.17), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 22.11), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-pcapng runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/prog_guide/pcapng_lib.html\nDescription-md5: f586c935d788adaca0fc4abeb1876213\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-pcapng23_22.11.11-0+deb12u1_amd64.deb\nSize: 18424\nMD5sum: 2b483c89918a135ae4790aa59d34d436\nSHA256: bb1b337d01de9e57e3d3835890c1d7d14c77716ed297c967b374330f91e9f522"
+}

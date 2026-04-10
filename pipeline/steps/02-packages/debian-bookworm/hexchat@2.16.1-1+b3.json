@@ -1,0 +1,8 @@
+{
+  "package_id": "hexchat@2.16.1-1+b3",
+  "homepage": "https://hexchat.github.io",
+  "maintainer": "Mattia Rizzolo <mattia@debian.org>",
+  "original_maintainer": null,
+  "sha256": "66bc99a54d5a21e9f35c0f9e6064ebc79241d9c433fb91e8d5017546105e22d3",
+  "raw_entry": "Package: hexchat\nSource: hexchat (2.16.1-1)\nVersion: 2.16.1-1+b3\nInstalled-Size: 1000\nMaintainer: Mattia Rizzolo <mattia@debian.org>\nArchitecture: amd64\nProvides: irc\nDepends: hexchat-common (= 2.16.1-1), libc6 (>= 2.34), libcanberra0 (>= 0.2), libdbus-glib-1-2 (>= 0.88), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0 (>= 2.51.0), libgtk2.0-0 (>= 2.24.0), libpango-1.0-0 (>= 1.44.3), libssl3 (>= 3.0.0), libx11-6\nRecommends: ca-certificates, hexchat-lua, hexchat-perl, hexchat-plugins, hexchat-python3, libglib2.0-bin\nSuggests: hexchat-otr, unifont\nDescription: IRC client for X based on X-Chat 2\nHomepage: https://hexchat.github.io\nDescription-md5: 3bfe3ea667431d0fee42197cdaa40f2c\nTag: implemented-in::c, interface::graphical, interface::x11, protocol::irc,\n role::program, uitoolkit::gtk, use::chatting\nSection: net\nPriority: optional\nFilename: pool/main/h/hexchat/hexchat_2.16.1-1+b3_amd64.deb\nSize: 339848\nMD5sum: 6ff677e1caa581dd168eab5aba55ee6d\nSHA256: 66bc99a54d5a21e9f35c0f9e6064ebc79241d9c433fb91e8d5017546105e22d3"
+}

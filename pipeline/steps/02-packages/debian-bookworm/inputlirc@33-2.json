@@ -1,0 +1,8 @@
+{
+  "package_id": "inputlirc@33-2",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4686547ee36cca96166f0fc6c84dcb41932a2383ba4c70aca64667340f57f522",
+  "raw_entry": "Package: inputlirc\nVersion: 33-2\nInstalled-Size: 83\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: lirc, input-utils\nDescription: Zeroconf LIRC daemon using input event devices\nDescription-md5: 879aafca1b08356534451c0277fdcb8b\nTag: hardware::input, implemented-in::c, interface::daemon, role::program,\n scope::utility\nSection: utils\nPriority: optional\nFilename: pool/main/i/inputlirc/inputlirc_33-2_amd64.deb\nSize: 18652\nMD5sum: b4584d7cb309dc2f5e60466961787444\nSHA256: 4686547ee36cca96166f0fc6c84dcb41932a2383ba4c70aca64667340f57f522"
+}

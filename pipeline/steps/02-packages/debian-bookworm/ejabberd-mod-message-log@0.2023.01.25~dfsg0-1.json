@@ -1,0 +1,8 @@
+{
+  "package_id": "ejabberd-mod-message-log@0.2023.01.25~dfsg0-1",
+  "homepage": "https://github.com/processone/ejabberd-contrib",
+  "maintainer": "Ejabberd Packaging Team <ejabberd@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "905f6dec26435cf2d56ace07e29ad6f5a13fb0fec20f6c36dd923a586532ac69",
+  "raw_entry": "Package: ejabberd-mod-message-log\nSource: ejabberd-contrib\nVersion: 0.2023.01.25~dfsg0-1\nInstalled-Size: 28\nMaintainer: Ejabberd Packaging Team <ejabberd@packages.debian.org>\nArchitecture: amd64\nDepends: erlang-base (>= 1:25.2.2+dfsg), erlang-abi (= 17.0), ejabberd (= 23.01-1)\nDescription: ejabberd module to write a line for each message to a log file\nMulti-Arch: allowed\nHomepage: https://github.com/processone/ejabberd-contrib\nDescription-md5: 5ceea4a48bd540c1337e1a71fdb5f182\nSection: net\nPriority: optional\nFilename: pool/main/e/ejabberd-contrib/ejabberd-mod-message-log_0.2023.01.25~dfsg0-1_amd64.deb\nSize: 7816\nMD5sum: 5423632dbf73be82998d7e34efee9ca6\nSHA256: 905f6dec26435cf2d56ace07e29ad6f5a13fb0fec20f6c36dd923a586532ac69"
+}

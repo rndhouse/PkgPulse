@@ -1,0 +1,8 @@
+{
+  "package_id": "gfortran-powerpc-linux-gnu@4:12.2.0-5",
+  "homepage": null,
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e18fcdd0e901630e8a9d390700fbaf59297a11cef5ca4e3dc6adfcd8d6a80636",
+  "raw_entry": "Package: gfortran-powerpc-linux-gnu\nSource: gcc-defaults-ports (1.204)\nVersion: 4:12.2.0-5\nInstalled-Size: 11\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: cpp-powerpc-linux-gnu (= 4:12.2.0-5), gcc-powerpc-linux-gnu (= 4:12.2.0-5), gfortran-12-powerpc-linux-gnu (>= 12.2.0-1~)\nSuggests: gfortran-doc\nDescription: GNU Fortran 95 compiler for the powerpc architecture\nMulti-Arch: foreign\nDescription-md5: 3003b6a78f1d31c9fc5376219a9df124\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-defaults-ports/gfortran-powerpc-linux-gnu_12.2.0-5_amd64.deb\nSize: 1240\nMD5sum: 54af8a1de6199d374f4689a7ebed1f69\nSHA256: e18fcdd0e901630e8a9d390700fbaf59297a11cef5ca4e3dc6adfcd8d6a80636"
+}

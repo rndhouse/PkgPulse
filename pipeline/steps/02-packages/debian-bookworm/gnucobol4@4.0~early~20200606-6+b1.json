@@ -1,0 +1,8 @@
+{
+  "package_id": "gnucobol4@4.0~early~20200606-6+b1",
+  "homepage": "https://www.gnu.org/software/gnucobol/",
+  "maintainer": "Thorsten Alteholz <debian@alteholz.de>",
+  "original_maintainer": null,
+  "sha256": "5165b6d8f3279bf5d4b8b7021c52afeef3ebf9061f36a99640e8f6ebfe5f91d3",
+  "raw_entry": "Package: gnucobol4\nSource: gnucobol4 (4.0~early~20200606-6)\nVersion: 4.0~early~20200606-6+b1\nInstalled-Size: 2565\nMaintainer: Thorsten Alteholz <debian@alteholz.de>\nArchitecture: amd64\nReplaces: gnucobol3, open-cobol (<< 2.2)\nDepends: libc6 (>= 2.34), libcob5 (>= 4.0~early~20200606), libcob5-dev (= 4.0~early~20200606-6+b1), libgmp-dev, libncurses5-dev, gcc\nBreaks: gnucobol3, open-cobol (<< 2.2)\nDescription: COBOL compiler\nHomepage: https://www.gnu.org/software/gnucobol/\nDescription-md5: 016552c489a10f013a7e5e8f61311014\nTag: uitoolkit::ncurses\nSection: devel\nPriority: optional\nFilename: pool/main/g/gnucobol4/gnucobol4_4.0~early~20200606-6+b1_amd64.deb\nSize: 923304\nMD5sum: 2be6cd4f3b6bd88745f8fd3884f0e392\nSHA256: 5165b6d8f3279bf5d4b8b7021c52afeef3ebf9061f36a99640e8f6ebfe5f91d3"
+}

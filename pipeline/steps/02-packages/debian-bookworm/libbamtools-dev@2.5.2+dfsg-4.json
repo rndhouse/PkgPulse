@@ -1,0 +1,8 @@
+{
+  "package_id": "libbamtools-dev@2.5.2+dfsg-4",
+  "homepage": "https://github.com/pezmaster31/bamtools/wiki",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e6bfb7632685ff165996f4f5673f5697541978f455343f8a8924c73b94fb8a37",
+  "raw_entry": "Package: libbamtools-dev\nSource: bamtools\nVersion: 2.5.2+dfsg-4\nInstalled-Size: 1412\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libbamtools2.5.1\nDepends: libbamtools2.5.2 (= 2.5.2+dfsg-4), zlib1g-dev\nSuggests: libbamtools-doc (= 2.5.2+dfsg-4)\nBreaks: libbamtools2.5.1\nDescription: C++ API for manipulating BAM (genome alignment) files\nMulti-Arch: same\nHomepage: https://github.com/pezmaster31/bamtools/wiki\nDescription-md5: 071b9c0ea5e1e93a613add87519c2ca9\nTag: devel::lang:c++, devel::library, implemented-in::c++, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/b/bamtools/libbamtools-dev_2.5.2+dfsg-4_amd64.deb\nSize: 213732\nMD5sum: fdb65d55a787801fb074fb2bb54a3890\nSHA256: e6bfb7632685ff165996f4f5673f5697541978f455343f8a8924c73b94fb8a37"
+}

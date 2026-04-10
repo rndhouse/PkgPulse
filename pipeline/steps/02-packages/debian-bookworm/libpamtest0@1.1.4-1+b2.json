@@ -1,0 +1,8 @@
+{
+  "package_id": "libpamtest0@1.1.4-1+b2",
+  "homepage": "https://cwrap.org/pam_wrapper.html",
+  "maintainer": "Debian SSSD Team <pkg-sssd-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7362946c180c679a86067dd926f4bd10d71f7f602dc2bad2a4ca1f60cc467779",
+  "raw_entry": "Package: libpamtest0\nSource: pam-wrapper (1.1.4-1)\nVersion: 1.1.4-1+b2\nInstalled-Size: 31\nMaintainer: Debian SSSD Team <pkg-sssd-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libpam-wrapper (<< 1.0.7-3)\nDepends: libc6 (>= 2.14), libpam0g (>= 0.99.7.1)\nBreaks: libpam-wrapper (<< 1.0.7-3)\nDescription: Library to test PAM modules\nMulti-Arch: same\nHomepage: https://cwrap.org/pam_wrapper.html\nDescription-md5: 3d061ba3aa377ff4beb8d88ee52e3bd6\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/pam-wrapper/libpamtest0_1.1.4-1+b2_amd64.deb\nSize: 7752\nMD5sum: e407616e51c964cf1a777df4291dc35c\nSHA256: 7362946c180c679a86067dd926f4bd10d71f7f602dc2bad2a4ca1f60cc467779"
+}

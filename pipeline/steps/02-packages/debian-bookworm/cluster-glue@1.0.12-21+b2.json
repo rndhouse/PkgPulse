@@ -1,0 +1,8 @@
+{
+  "package_id": "cluster-glue@1.0.12-21+b2",
+  "homepage": "https://github.com/ClusterLabs/cluster-glue",
+  "maintainer": "Debian HA Maintainers <debian-ha-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "82e93576cd4ccb0afeb0ef24207cdf7272b85269611eb41c500f5c27a3bfa345",
+  "raw_entry": "Package: cluster-glue\nSource: cluster-glue (1.0.12-21)\nVersion: 1.0.12-21+b2\nInstalled-Size: 1254\nMaintainer: Debian HA Maintainers <debian-ha-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: libbz2-1.0, libc6 (>= 2.34), libcurl4 (>= 7.16.2), libglib2.0-0 (>= 2.16.0), liblrm2 (>= 1.0.12-21+b2), libopenhpi3, libopenipmi0 (>= 2.0.33), libpils2 (>= 1.0.12-21+b2), libplumb2 (>= 1.0.12-21+b2), libplumbgpl2 (>= 1.0.12-21+b2), libsnmp40 (>= 5.9.3+dfsg), libstonith1 (>= 1.0.12-21+b2), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4), init-system-helpers (>= 1.51), perl:any, python3.11, python3:any, adduser, bzip2, libtimedate-perl, lsb-base (>= 3.0-6)\nSuggests: ipmitool\nDescription: Reusable cluster components for Linux HA\nHomepage: https://github.com/ClusterLabs/cluster-glue\nDescription-md5: b224bfdbec28f0e3f30f2e5b00db9ec3\nTag: admin::cluster\nSection: admin\nPriority: optional\nFilename: pool/main/c/cluster-glue/cluster-glue_1.0.12-21+b2_amd64.deb\nSize: 258456\nMD5sum: 69ff06c176780991878d3f81a05eb308\nSHA256: 82e93576cd4ccb0afeb0ef24207cdf7272b85269611eb41c500f5c27a3bfa345"
+}

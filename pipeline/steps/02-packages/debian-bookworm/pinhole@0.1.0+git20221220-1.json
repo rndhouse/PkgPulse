@@ -1,0 +1,8 @@
+{
+  "package_id": "pinhole@0.1.0+git20221220-1",
+  "homepage": "https://gitlab.gnome.org/jwestman/camera",
+  "maintainer": "DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "1214561e99b9e8bcd90e6f3a9c3f36a6c668c1a8edb0af557542d00f10681f2f",
+  "raw_entry": "Package: pinhole\nVersion: 0.1.0+git20221220-1\nInstalled-Size: 192\nMaintainer: DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: gnome-camera\nDepends: dconf-gsettings-backend | gsettings-backend, libaperture-0-0 (>= 0.1.0+git20200908), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.23.0), libglib2.0-0 (>= 2.43.92), libgtk-3-0 (>= 3.21.5), libhandy-1-0 (>= 0.82.0)\nConflicts: gnome-camera\nDescription: Simple camera application for the GNOME desktop\nHomepage: https://gitlab.gnome.org/jwestman/camera\nDescription-md5: 7e4fd8d8458dccd145ec4dfc3a4c5550\nTag: uitoolkit::gtk\nSection: gnome\nPriority: optional\nFilename: pool/main/p/pinhole/pinhole_0.1.0+git20221220-1_amd64.deb\nSize: 46836\nMD5sum: f13963e39795fad6b5971b94aa709688\nSHA256: 1214561e99b9e8bcd90e6f3a9c3f36a6c668c1a8edb0af557542d00f10681f2f"
+}

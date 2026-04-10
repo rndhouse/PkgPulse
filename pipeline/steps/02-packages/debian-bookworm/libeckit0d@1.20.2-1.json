@@ -1,0 +1,8 @@
+{
+  "package_id": "libeckit0d@1.20.2-1",
+  "homepage": "https://github.com/ecmwf/eckit",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3c06a88498e7e8d083f334050d04d2f7ee8dee891b2360e82c5464074217093f",
+  "raw_entry": "Package: libeckit0d\nSource: eckit\nVersion: 1.20.2-1\nInstalled-Size: 5090\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nReplaces: libodb-api-0d (<< 0.18.1-8)\nDepends: libaec0 (>= 1.0.6), libbz2-1.0, libc6 (>= 2.34), libcurl3-gnutls (>= 7.20), libgcc-s1 (>= 3.0), libgomp1 (>= 6), liblz4-1 (>= 0.0~r130), libopenblas0, libopenmpi3 (>= 4.1.4), librsync2 (>= 1.0.0), libsnappy1v5 (>= 1.1.9), libssl3 (>= 3.0.0), libstdc++6 (>= 11), libtinfo6 (>= 6)\nBreaks: libodb-api-0d (<< 0.18.1-8)\nDescription: C++ toolkit for ECMWF tools and applications\nMulti-Arch: same\nHomepage: https://github.com/ecmwf/eckit\nDescription-md5: 10e695bcc9686cd92584d7bff379ddbc\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/eckit/libeckit0d_1.20.2-1_amd64.deb\nSize: 1199948\nMD5sum: cf25cbeed8761ac3dc98793d820cb24b\nSHA256: 3c06a88498e7e8d083f334050d04d2f7ee8dee891b2360e82c5464074217093f"
+}

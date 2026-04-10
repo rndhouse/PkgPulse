@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-pynvim@0.4.2-2",
+  "homepage": "https://github.com/neovim/python-client",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8ed2da63bf99a8bff0b272fe26a1d7664a7058ebd4866b886364e55a92591989",
+  "raw_entry": "Package: python3-pynvim\nSource: python-pynvim\nVersion: 0.4.2-2\nInstalled-Size: 149\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nReplaces: python3-neovim (<< 0.4.0~)\nProvides: python3-neovim (= 0.4.2-2), vim-python3\nDepends: python3-greenlet, python3-msgpack (>= 0.5.0), python3:any\nRecommends: neovim\nBreaks: neovim (<< 0.2.1), python3-neovim (<< 0.4.0~)\nDescription: Python3 library for scripting Neovim processes through its msgpack-rpc API\nHomepage: https://github.com/neovim/python-client\nDescription-md5: d64cbd82327bf37a58cf12a96261f8bb\nSection: python\nPriority: optional\nFilename: pool/main/p/python-pynvim/python3-pynvim_0.4.2-2_all.deb\nSize: 32492\nMD5sum: 640ba8261c6403ddc8f758954ec7edb5\nSHA256: 8ed2da63bf99a8bff0b272fe26a1d7664a7058ebd4866b886364e55a92591989"
+}

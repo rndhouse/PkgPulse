@@ -1,0 +1,8 @@
+{
+  "package_id": "dnsmasq-utils@2.86-1.1",
+  "homepage": "http://www.thekelleys.org.uk/dnsmasq/doc.html",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Simon Kelley <simon@thekelleys.org.uk>",
+  "sha256": "350663a1a1263460d446476b5410c3b959285940d57c38cb0b406160160158b7",
+  "raw_entry": "Package: dnsmasq-utils\nArchitecture: amd64\nVersion: 2.86-1.1\nPriority: optional\nSection: net\nSource: dnsmasq\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Simon Kelley <simon@thekelleys.org.uk>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 73\nDepends: libc6 (>= 2.34)\nConflicts: dnsmasq (<< 2.40)\nFilename: pool/main/d/dnsmasq/dnsmasq-utils_2.86-1.1_amd64.deb\nSize: 12378\nMD5sum: 58d658474417bce475105fb9698b298d\nSHA1: 90d026b73f649dbc5dd1f8812ac20e5118e203b6\nSHA256: 350663a1a1263460d446476b5410c3b959285940d57c38cb0b406160160158b7\nSHA512: d6f67906cb9c76ed8f8b0df1e326477e784d98f073bb79f8d1aa6ed68c17fdbc9c130da93ca11120c6df685b4c55d5f7d5f637bcbdec2e14627715f082ce07fc\nHomepage: http://www.thekelleys.org.uk/dnsmasq/doc.html\nDescription: Utilities for manipulating DHCP leases\nDescription-md5: c01626c0b1b5fea18d3a8d04fbe44ea7"
+}

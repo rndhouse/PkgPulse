@@ -1,0 +1,8 @@
+{
+  "package_id": "jwm@2.4.3-1",
+  "homepage": "https://joewing.net/projects/jwm/",
+  "maintainer": "Samuel Henrique <samueloph@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5751e03e513063c3cf3a163082cc8f0af04670c589978a2c2d3908205b2f9fa5",
+  "raw_entry": "Package: jwm\nVersion: 2.4.3-1\nInstalled-Size: 476\nMaintainer: Samuel Henrique <samueloph@debian.org>\nArchitecture: amd64\nProvides: x-window-manager\nDepends: rxvt-unicode | gnome-terminal | konsole | x-terminal-emulator, libc6 (>= 2.34), libcairo2 (>= 1.6.0), libglib2.0-0 (>= 2.12.0), libjpeg62-turbo (>= 1.3.1), libpango-1.0-0 (>= 1.22.0), libpangoft2-1.0-0 (>= 1.14.0), libpangoxft-1.0-0 (>= 1.14.0), libpng16-16 (>= 1.6.2-1), librsvg2-2 (>= 2.52.5), libx11-6, libxext6, libxft2 (>> 2.1.1), libxinerama1 (>= 2:1.1.4), libxmu6 (>= 2:1.1.3), libxpm4, libxrender1\nRecommends: menu\nSuggests: x11-apps\nDescription: very small lightweight pure X11 window manager with tray and menus\nHomepage: https://joewing.net/projects/jwm/\nDescription-md5: f62d272b894d06cae5f995079c0e89c8\nTag: implemented-in::c, interface::graphical, interface::x11, role::program,\n scope::utility, uitoolkit::athena, x11::application,\n x11::window-manager\nSection: x11\nPriority: optional\nFilename: pool/main/j/jwm/jwm_2.4.3-1_amd64.deb\nSize: 146076\nMD5sum: 6b5b6fa8b5bbdc1099aa583ff2dbda75\nSHA256: 5751e03e513063c3cf3a163082cc8f0af04670c589978a2c2d3908205b2f9fa5"
+}

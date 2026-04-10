@@ -1,0 +1,8 @@
+{
+  "package_id": "bfh-host@20211009-20",
+  "homepage": "https://bfh.science",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "40acfd906157352282b251df893bf17880fd0dd4518d357c1493245b41dd404e",
+  "raw_entry": "Package: bfh-host\nSource: bfh-metapackages\nVersion: 20211009-20\nInstalled-Size: 11\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: amd64\nDepends: bfh-base-system, cryptsetup-bin, keyutils, plymouth, firmware-linux-free, knot-resolver, socat, spectre-meltdown-checker, dmidecode, ethtool, gpm, hdparm, nvme-cli, parted, smartmontools, systemd-timesyncd\nSuggests: fonts-powerline-extra, firmware-linux-nonfree, firmware-misc-nonfree, firmware-ast, iucode-tool, amd64-microcode, intel-microcode, supermicro-ipmicfg\nEnhances: bfh-base-system\nDescription: BFH - Host Metapackage\nHomepage: https://bfh.science\nDescription-md5: b01e9a078303ede3587adcb3da110d29\nSection: metapackages\nPriority: optional\nFilename: pool/main/b/bfh-metapackages/bfh-host_20211009-20_amd64.deb\nSize: 4196\nMD5sum: c38ab0c6b3e2a856e2b88a4136d33b03\nSHA256: 40acfd906157352282b251df893bf17880fd0dd4518d357c1493245b41dd404e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "asp.net-examples@4.2-2.4",
+  "homepage": "http://www.mono-project.com/ASP.NET",
+  "maintainer": "Debian Mono Group <pkg-mono-group@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ba91e6a6a777571390a517ccd842a8c947b6c73b9b05d52aa3cb8364cf1e6935",
+  "raw_entry": "Package: asp.net-examples\nSource: xsp\nVersion: 4.2-2.4\nInstalled-Size: 372\nMaintainer: Debian Mono Group <pkg-mono-group@lists.alioth.debian.org>\nArchitecture: all\nReplaces: asp.net2-examples\nDepends: mono-runtime (>= 3.0~), libmono-corlib4.5-cil (>= 5.18.0.240), libmono-system-web-services4.0-cil (>= 4.2.0), libmono-system-web4.0-cil (>= 2.10.3), libmono-system-xml4.0-cil (>= 4.6.1.3), libmono-system4.0-cil (>= 5.18.0.240), mono-xsp4 | mono-apache-server4 | mono-fastcgi-server4\nConflicts: asp.net2-examples\nDescription: demo pages for ASP.NET infrastructure\nHomepage: http://www.mono-project.com/ASP.NET\nDescription-md5: 9b6e54aa6774e23ee538540eca78eda5\nTag: devel::examples, implemented-in::c-sharp, interface::web,\n role::app-data, role::program, web::application\nSection: web\nPriority: optional\nFilename: pool/main/x/xsp/asp.net-examples_4.2-2.4_all.deb\nSize: 92020\nMD5sum: 49dd79c7c780e9fa9791726d80dafc89\nSHA256: ba91e6a6a777571390a517ccd842a8c947b6c73b9b05d52aa3cb8364cf1e6935"
+}

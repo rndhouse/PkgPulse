@@ -1,0 +1,8 @@
+{
+  "package_id": "waagent@2.7.3.0-4.1",
+  "homepage": "https://github.com/Azure/WALinuxAgent",
+  "maintainer": "Bastian Blank <bastian.blank@credativ.de>",
+  "original_maintainer": null,
+  "sha256": "728b84bf2f676461d25d2c495ea8db3fac2ff0fe29a21f17a23fce20e9c33e42",
+  "raw_entry": "Package: waagent\nVersion: 2.7.3.0-4.1\nInstalled-Size: 1235\nMaintainer: Bastian Blank <bastian.blank@credativ.de>\nArchitecture: all\nDepends: python3-distro, python3:any, python3-pkg-resources, ca-certificates, openssl\nSuggests: cloud-init, eject, fdisk | util-linux (<< 2.29.2-3~), iptables, openssh-server, parted, sudo\nConflicts: network-manager, walinuxagent\nDescription: Windows Azure Linux Agent\nHomepage: https://github.com/Azure/WALinuxAgent\nDescription-md5: 52a64514caa9835c9c54226deb712964\nSection: admin\nPriority: optional\nFilename: pool/main/w/waagent/waagent_2.7.3.0-4.1_all.deb\nSize: 206860\nMD5sum: f4731112e24c4c8fe005e678c7d72d81\nSHA256: 728b84bf2f676461d25d2c495ea8db3fac2ff0fe29a21f17a23fce20e9c33e42"
+}

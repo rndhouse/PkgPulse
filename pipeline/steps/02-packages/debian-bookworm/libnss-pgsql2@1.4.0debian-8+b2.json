@@ -1,0 +1,8 @@
+{
+  "package_id": "libnss-pgsql2@1.4.0debian-8+b2",
+  "homepage": "http://pgfoundry.org/projects/sysauth/",
+  "maintainer": "Jan Dittberner <jandd@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2bcae11dc69a057f1d5442f3cb3c862c5bc1112faf179cdbd548d38a28881f98",
+  "raw_entry": "Package: libnss-pgsql2\nSource: libnss-pgsql (1.4.0debian-8)\nVersion: 1.4.0debian-8+b2\nInstalled-Size: 101\nMaintainer: Jan Dittberner <jandd@debian.org>\nArchitecture: amd64\nReplaces: libnss-pgsql1\nProvides: libnss-pgsql1\nDepends: libc6 (>= 2.7), libpq5\nSuggests: libpam-pgsql, nscd\nConflicts: libnss-pgsql1\nDescription: NSS module for using PostgreSQL as a naming service\nHomepage: http://pgfoundry.org/projects/sysauth/\nDescription-md5: 2be1d717de98e4794c5ffabd2a116752\nTag: devel::lang:sql, implemented-in::c, role::plugin, works-with::db\nSection: admin\nPriority: optional\nFilename: pool/main/libn/libnss-pgsql/libnss-pgsql2_1.4.0debian-8+b2_amd64.deb\nSize: 28088\nMD5sum: 875767f21e044dec94bc03f9feaa3c49\nSHA256: 2bcae11dc69a057f1d5442f3cb3c862c5bc1112faf179cdbd548d38a28881f98"
+}

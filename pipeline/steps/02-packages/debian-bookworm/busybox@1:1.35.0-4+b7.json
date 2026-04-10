@@ -1,0 +1,8 @@
+{
+  "package_id": "busybox@1:1.35.0-4+b7",
+  "homepage": "http://www.busybox.net",
+  "maintainer": "Debian Install System Team <debian-boot@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b5b4aaf330c61d5ae4a527761dfa5fd1e730ed1a442171fce95551e67d23ee5d",
+  "raw_entry": "Package: busybox\nSource: busybox (1:1.35.0-4)\nVersion: 1:1.35.0-4+b7\nInstalled-Size: 817\nMaintainer: Debian Install System Team <debian-boot@lists.debian.org>\nArchitecture: amd64\nReplaces: busybox-static\nDepends: libc6 (>= 2.34)\nConflicts: busybox-static\nDescription: Tiny utilities for small and embedded systems\nHomepage: http://www.busybox.net\nDescription-md5: b7707908219c331294f3f9e8d926a9dc\nTag: admin::filesystem, admin::recovery, implemented-in::c,\n interface::commandline, interface::shell, role::program,\n scope::utility, works-with::archive, works-with::file, works-with::text\nSection: utils\nPriority: optional\nFilename: pool/main/b/busybox/busybox_1.35.0-4+b7_amd64.deb\nSize: 451764\nMD5sum: 77c093bcbbc3050bfc3214d924181461\nSHA256: b5b4aaf330c61d5ae4a527761dfa5fd1e730ed1a442171fce95551e67d23ee5d"
+}

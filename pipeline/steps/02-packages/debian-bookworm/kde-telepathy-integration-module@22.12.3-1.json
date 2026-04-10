@@ -1,0 +1,8 @@
+{
+  "package_id": "kde-telepathy-integration-module@22.12.3-1",
+  "homepage": "https://projects.kde.org/projects/kde/kdenetwork/ktp-kded-module",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3933fbbe727e4979bfce83ca54f078830f9dd441a110b243a3ee5ba5e3581a08",
+  "raw_entry": "Package: kde-telepathy-integration-module\nSource: ktp-kded-integration-module\nVersion: 22.12.3-1\nInstalled-Size: 885\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: kde-telepathy-data (>= 0.8.1), kio, libc6 (>= 2.14), libkf5activities5 (>= 4.96.0), libkf5configcore5 (>= 4.97.0), libkf5configwidgets5 (>= 4.96.0), libkf5coreaddons5 (>= 4.99.0), libkf5dbusaddons5 (>= 4.97.0), libkf5i18n5 (>= 4.97.0), libkf5idletime5 (>= 4.96.0), libkf5kiowidgets5 (>= 5.69.0), libkf5notifications5 (>= 4.96.0), libktpcommoninternals9abi1 (>= 21.04.0~), libktpwidgets9 (>= 21.04.0~), libqt5concurrent5 (>= 5.6.0~rc), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.14.1), libqt5gui5 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5 (>= 5.4), libqt5sql5 (>= 5.4), libqt5widgets5 (>= 5.4), libstdc++6 (>= 4.1.1), libtelepathy-qt5-0 (>= 0.9.7~)\nRecommends: kde-telepathy\nDescription: Telepathy integration module for the KDE Workspace\nHomepage: https://projects.kde.org/projects/kde/kdenetwork/ktp-kded-module\nDescription-md5: 93946587a725063a97d08022767c30a1\nTag: uitoolkit::qt\nSection: kde\nPriority: optional\nFilename: pool/main/k/ktp-kded-integration-module/kde-telepathy-integration-module_22.12.3-1_amd64.deb\nSize: 161540\nMD5sum: 6147632aa9f9674f0a5746de75bc9335\nSHA256: 3933fbbe727e4979bfce83ca54f078830f9dd441a110b243a3ee5ba5e3581a08"
+}

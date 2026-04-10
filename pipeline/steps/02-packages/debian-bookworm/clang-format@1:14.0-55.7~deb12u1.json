@@ -1,0 +1,8 @@
+{
+  "package_id": "clang-format@1:14.0-55.7~deb12u1",
+  "homepage": null,
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cf7fe6008f25d3abdb607abb90d07d7615e1c8bdc74943a0cde4e5ce3b65de68",
+  "raw_entry": "Package: clang-format\nSource: llvm-defaults (0.55.7~deb12u1)\nVersion: 1:14.0-55.7~deb12u1\nInstalled-Size: 29\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: clang (<< 1:3.6-28)\nDepends: clang-format-14 (>= 14~)\nBreaks: clang (<< 1:3.6-28)\nDescription: Tool to format C/C++/Obj-C code\nMulti-Arch: same\nDescription-md5: b50362fb3abbe4fca65017f3e1c209b3\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-defaults/clang-format_14.0-55.7~deb12u1_amd64.deb\nSize: 5256\nMD5sum: 8f28de6e8da60b5a3a43583d1368de51\nSHA256: cf7fe6008f25d3abdb607abb90d07d7615e1c8bdc74943a0cde4e5ce3b65de68"
+}

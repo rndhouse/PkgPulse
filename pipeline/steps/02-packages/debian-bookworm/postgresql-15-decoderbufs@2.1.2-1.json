@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-decoderbufs@2.1.2-1",
+  "homepage": "https://github.com/debezium/postgres-decoderbufs",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "be36635e05fc0fe9d2ffb905e9f01d0344fed92c5a107876f10e416a0b957e51",
+  "raw_entry": "Package: postgresql-15-decoderbufs\nSource: postgres-decoderbufs\nVersion: 2.1.2-1\nInstalled-Size: 119\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nDepends: postgresql-15, postgresql-15-jit-llvm (>= 14), libc6 (>= 2.14), libprotobuf-c1 (>= 1.0.1)\nDescription: logical decoder output plugin to deliver data as Protocol Buffers\nHomepage: https://github.com/debezium/postgres-decoderbufs\nDescription-md5: 9994d34c045767ef7444a79dad7fb4f5\nSection: database\nPriority: optional\nFilename: pool/main/p/postgres-decoderbufs/postgresql-15-decoderbufs_2.1.2-1_amd64.deb\nSize: 45316\nMD5sum: 342775dd3064e32ee64c79103d07955a\nSHA256: be36635e05fc0fe9d2ffb905e9f01d0344fed92c5a107876f10e416a0b957e51"
+}

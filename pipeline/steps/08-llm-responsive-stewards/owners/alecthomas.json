@@ -1,0 +1,71 @@
+{
+  "requested_owner": "alecthomas",
+  "package_count": 18,
+  "canonical_repo_count": 14,
+  "sample_repo_slugs": [
+    "alecthomas/assert",
+    "alecthomas/binary",
+    "alecthomas/chroma",
+    "alecthomas/colour",
+    "alecthomas/importmagic",
+    "alecthomas/injector",
+    "alecthomas/jsonschema",
+    "alecthomas/kingpin",
+    "alecthomas/kong",
+    "alecthomas/kong-hcl",
+    "alecthomas/participle",
+    "alecthomas/repr",
+    "alecthomas/units",
+    "alecthomas/voluptuous"
+  ],
+  "sample_package_ids": [
+    "golang-chroma-v2@2.5.0-1",
+    "golang-chroma@0.10.0-3",
+    "golang-github-alecthomas-assert-dev@2.2.1-1",
+    "golang-github-alecthomas-binary-dev@0.0~git20221018.7487181-1",
+    "golang-github-alecthomas-chroma-dev@0.10.0-3",
+    "golang-github-alecthomas-chroma-v2-dev@2.5.0-1",
+    "golang-github-alecthomas-colour-dev@0.0~git20160524.60882d9-1.1",
+    "golang-github-alecthomas-jsonschema-dev@0.0~git20210127.19bc6f2-2",
+    "golang-github-alecthomas-kong-dev@0.7.1-1",
+    "golang-github-alecthomas-kong-hcl-dev@1.0.1-1",
+    "golang-github-alecthomas-participle-dev@0.7.1-2",
+    "golang-github-alecthomas-repr-dev@0.2.0-1",
+    "golang-github-alecthomas-units-dev@0.0~git20211218.b94a6e3-1",
+    "golang-gopkg-alecthomas-kingpin.v2-dev@2.2.6-4",
+    "python3-importmagic@0.1.7-4",
+    "python3-injector@0.20.1-1",
+    "python3-voluptuous@0.12.2-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm",
+    "ubuntu-jammy"
+  ],
+  "batch_id": "batch-0002",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stderr.txt",
+  "batch_elapsed_ms": 211855,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unlikely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "no_registry_change",
+      "responsive_steward_name": "alecthomas",
+      "responsive_steward_kind": "other",
+      "suggested_responsive_steward_slug": "alecthomas",
+      "suggested_primary_github_owner": "alecthomas",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": ""
+    }
+  }
+}

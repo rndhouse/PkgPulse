@@ -1,0 +1,29 @@
+{
+  "package_id": "python-stevedore-doc@1:3.5.0-0ubuntu1",
+  "input_name": "ubuntu-jammy",
+  "homepage": "https://github.com/openstack/stevedore",
+  "normalized_github_url": "https://github.com/openstack/stevedore",
+  "canonical_repo_url": "https://github.com/openstack/stevedore",
+  "canonical_repo_slug": "openstack/stevedore",
+  "requested_owner": "openstack",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_responsive_steward_registry"
+  ],
+  "known_responsive_steward": {
+    "responsive_steward_slug": "openinfra-foundation",
+    "display_name": "OpenInfra Foundation",
+    "kind": "foundation",
+    "primary_github_owner": "openstack",
+    "matched_github_owner": "openstack",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "openinfra.org",
+      "openstack.org"
+    ],
+    "assumptions_applied": [
+      "known_responsive_steward_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

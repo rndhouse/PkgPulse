@@ -1,0 +1,8 @@
+{
+  "package_id": "kgendesignerplugin-bin@5.103.0-1",
+  "homepage": "https://invent.kde.org/frameworks/kdesignerplugin",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "800919d0b4f1315aee983896c9c4c58f052684273eecf3b2e3625799348943b1",
+  "raw_entry": "Package: kgendesignerplugin-bin\nSource: kdesignerplugin\nVersion: 5.103.0-1\nInstalled-Size: 124\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: kgendesignerplugin (<< 5.45~)\nDepends: kdesignerplugin-data (= 5.103.0-1), libc6 (>= 2.34), libkf5configcore5 (>= 5.103.0~), libkf5coreaddons5 (>= 5.103.0~), libqt5core5a (>= 5.15.2~), libstdc++6 (>= 5)\nBreaks: kgendesignerplugin (<< 5.45~)\nDescription: Integration of KF5 widgets in Qt Designer/Creator (bin files)\nMulti-Arch: foreign\nHomepage: https://invent.kde.org/frameworks/kdesignerplugin\nDescription-md5: 64379c9f8d222abfd03445b56e07e2ea\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/k/kdesignerplugin/kgendesignerplugin-bin_5.103.0-1_amd64.deb\nSize: 57324\nMD5sum: 912c0569c5515aac7f7352ddf38f9460\nSHA256: 800919d0b4f1315aee983896c9c4c58f052684273eecf3b2e3625799348943b1"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libostree-1-1@2022.7-2+deb12u1",
+  "homepage": "https://github.com/ostreedev/ostree/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b446fb83eca5dc311891992f3d7b8a512a937445edf2afe7d57f39cf627791b0",
+  "raw_entry": "Package: libostree-1-1\nSource: ostree\nVersion: 2022.7-2+deb12u1\nInstalled-Size: 880\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libarchive13 (>= 3.0.4), libavahi-client3 (>= 0.6.31), libavahi-common3 (>= 0.6.16), libavahi-glib1 (>= 0.6.31), libc6 (>= 2.33), libcurl3-gnutls (>= 7.16.3), libglib2.0-0 (>= 2.67.3), libgpgme11 (>= 1.2.0), liblzma5 (>= 5.1.1alpha+20120614), libselinux1 (>= 3.1~), libsystemd0, zlib1g (>= 1:1.1.4)\nBreaks: flatpak (<< 0.8.7-2~)\nDescription: content-addressed filesystem for operating system binaries (library)\nMulti-Arch: same\nHomepage: https://github.com/ostreedev/ostree/\nDescription-md5: 7f070d279b2cc988d078b2a019548640\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/ostree/libostree-1-1_2022.7-2+deb12u1_amd64.deb\nSize: 321140\nMD5sum: 6b13689e9407b3964fe129dca9e0fc27\nSHA256: b446fb83eca5dc311891992f3d7b8a512a937445edf2afe7d57f39cf627791b0"
+}

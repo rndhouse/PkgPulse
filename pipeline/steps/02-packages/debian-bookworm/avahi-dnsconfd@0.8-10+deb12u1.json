@@ -1,0 +1,8 @@
+{
+  "package_id": "avahi-dnsconfd@0.8-10+deb12u1",
+  "homepage": "https://avahi.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "004bef1cbf2bd95039c3c423a0f9a86c1f499be64495a118ace5b35bb55e742e",
+  "raw_entry": "Package: avahi-dnsconfd\nSource: avahi\nVersion: 0.8-10+deb12u1\nInstalled-Size: 81\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libavahi-common3 (= 0.8-10+deb12u1), libc6 (>= 2.34), libdaemon0 (>= 0.10), avahi-daemon (= 0.8-10+deb12u1)\nSuggests: resolvconf\nDescription: Avahi DNS configuration tool\nHomepage: https://avahi.org/\nDescription-md5: 116a8cc3e8edfd55e1444b8100a0bf7f\nTag: implemented-in::c, interface::daemon, network::client, network::scanner,\n protocol::dns, role::program, scope::utility\nSection: net\nPriority: optional\nFilename: pool/main/a/avahi/avahi-dnsconfd_0.8-10+deb12u1_amd64.deb\nSize: 33336\nMD5sum: 24fa6367b912c09a0a4328eb12ff717a\nSHA256: 004bef1cbf2bd95039c3c423a0f9a86c1f499be64495a118ace5b35bb55e742e"
+}

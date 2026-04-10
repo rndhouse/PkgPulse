@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-google-authenticator@20191231-2",
+  "homepage": "https://github.com/google/google-authenticator/",
+  "maintainer": "Janos Lenart <ocsi@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b5b2e3782a2e5fa7d36b51a54b3d75b761f72b6e75861716076179f6ac7a5e20",
+  "raw_entry": "Package: libpam-google-authenticator\nSource: google-authenticator\nVersion: 20191231-2\nInstalled-Size: 135\nMaintainer: Janos Lenart <ocsi@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.25), libpam0g (>= 0.99.7.1), libqrencode4\nDescription: Two-step verification\nHomepage: https://github.com/google/google-authenticator/\nDescription-md5: 33f93312ce7d14b36ca1c90e19dbd5ac\nTag: role::shared-lib, security::authentication\nSection: admin\nPriority: optional\nFilename: pool/main/g/google-authenticator/libpam-google-authenticator_20191231-2_amd64.deb\nSize: 45488\nMD5sum: 7bb76ff9b5fef7c0cfd10b0328b7ec7e\nSHA256: b5b2e3782a2e5fa7d36b51a54b3d75b761f72b6e75861716076179f6ac7a5e20"
+}

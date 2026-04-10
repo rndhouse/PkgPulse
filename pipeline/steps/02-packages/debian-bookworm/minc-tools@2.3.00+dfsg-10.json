@@ -1,0 +1,8 @@
+{
+  "package_id": "minc-tools@2.3.00+dfsg-10",
+  "homepage": "https://www.bic.mni.mcgill.ca/ServicesSoftware/HomePage",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5ba9e948d9b8a7dfbfdcbec551340681196117ad1a91e8599bf0ed67ef76514f",
+  "raw_entry": "Package: minc-tools\nVersion: 2.3.00+dfsg-10\nInstalled-Size: 1544\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libminc2-5.3.0 (>= 2.4.05), libnetcdf19 (>= 3.6.1), libniftiio2 (>= 3.0.1), netcdf-bin, libgetopt-tabular-perl, libtext-format-perl, imagemagick, sensible-utils\nDescription: MNI medical image format tools\nHomepage: https://www.bic.mni.mcgill.ca/ServicesSoftware/HomePage\nDescription-md5: bbd6eb8bd554e81904fc50647e0dacca\nTag: field::medicine, field::medicine:imaging, implemented-in::c,\n interface::commandline, role::program, scope::utility, use::analysing,\n use::converting, works-with::image, works-with::image:raster\nSection: science\nPriority: optional\nFilename: pool/main/m/minc-tools/minc-tools_2.3.00+dfsg-10_amd64.deb\nSize: 401964\nMD5sum: fbd0450b6259d853da03f8d9a53b3c93\nSHA256: 5ba9e948d9b8a7dfbfdcbec551340681196117ad1a91e8599bf0ed67ef76514f"
+}

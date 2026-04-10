@@ -1,0 +1,8 @@
+{
+  "package_id": "lib32asan8@12-20220319-1ubuntu1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "f6730466e1dce352a74e67fc39aa566b7e394f36b85f8a7bfc10ee02771bc657",
+  "raw_entry": "Package: lib32asan8\nArchitecture: amd64\nVersion: 12-20220319-1ubuntu1\nPriority: optional\nSection: libs\nSource: gcc-12\nOrigin: Ubuntu\nMaintainer: Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 7220\nDepends: gcc-12-base (= 12-20220319-1ubuntu1), lib32gcc-s1 (>= 3.3), libc6-i386 (>= 2.34)\nFilename: pool/main/g/gcc-12/lib32asan8_12-20220319-1ubuntu1_amd64.deb\nSize: 2336764\nMD5sum: 48a6200169c081d235b51daee730dc2b\nSHA1: 2049f7b2bcf4e452ac4368443cb2660b855f2013\nSHA256: f6730466e1dce352a74e67fc39aa566b7e394f36b85f8a7bfc10ee02771bc657\nSHA512: a4caee74d7fa10421b9371384be921f173be678df2e8f09e385305ea976ab1578959fec2e8fb6404054c2c7a123b0a0c4b055d9fb3db51733a52976e304268fd\nHomepage: http://gcc.gnu.org/\nDescription: AddressSanitizer -- a fast memory error detector (32bit)\nDescription-md5: 21a3c42c398c2fff43ee9449787256e4"
+}

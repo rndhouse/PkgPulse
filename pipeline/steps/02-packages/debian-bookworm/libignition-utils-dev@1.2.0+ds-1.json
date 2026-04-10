@@ -1,0 +1,8 @@
+{
+  "package_id": "libignition-utils-dev@1.2.0+ds-1",
+  "homepage": "http://ignitionrobotics.org/libs/utils",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "29c48c113f94f2db052ebf7f55a6a6ccbcc5b3fc9d9e1463e04a8703dae1113c",
+  "raw_entry": "Package: libignition-utils-dev\nSource: ignition-utils\nVersion: 1.2.0+ds-1\nInstalled-Size: 160\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libignition-utils-cli-dev (<< 1.1.0+ds-3)\nDepends: libcli11-dev, libignition-cmake-dev\nBreaks: libignition-utils-cli-dev (<< 1.1.0+ds-3)\nDescription: Ignition Utils Library - Development files\nMulti-Arch: same\nHomepage: http://ignitionrobotics.org/libs/utils\nDescription-md5: 971f3bb24ce398a00657fb34e1c4ce53\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/i/ignition-utils/libignition-utils-dev_1.2.0+ds-1_amd64.deb\nSize: 24240\nMD5sum: 73c9e9573724eec6cf6f096fa70b2385\nSHA256: 29c48c113f94f2db052ebf7f55a6a6ccbcc5b3fc9d9e1463e04a8703dae1113c"
+}

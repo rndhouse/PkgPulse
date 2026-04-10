@@ -1,0 +1,8 @@
+{
+  "package_id": "libdlmcontrol-dev@4.1.1-1build1",
+  "homepage": "https://pagure.io/dlm",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>",
+  "sha256": "7258ad5e17a76ad28b113400bdafbed2840e934006ba9425a382757ae79fe8dc",
+  "raw_entry": "Package: libdlmcontrol-dev\nArchitecture: amd64\nVersion: 4.1.1-1build1\nMulti-Arch: same\nPriority: optional\nSection: libdevel\nSource: dlm\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 23\nDepends: libdlmcontrol3 (= 4.1.1-1build1)\nBreaks: libdlm-dev (<< 4.0.9-1)\nReplaces: libdlm-dev (<< 4.0.9-1)\nFilename: pool/main/d/dlm/libdlmcontrol-dev_4.1.1-1build1_amd64.deb\nSize: 3762\nMD5sum: cfc1bc0aca18b250bae01afaa37df4ec\nSHA1: 578e47ef4bd643ffd6db5c730b6fc434f35844f9\nSHA256: 7258ad5e17a76ad28b113400bdafbed2840e934006ba9425a382757ae79fe8dc\nSHA512: 1043d030e6668a8fb6b649a7a0e1fdb9ec852becf644117466c1db7478597a09e053ef8c3c7044626d3d2ff9c2f3f7b31a0979317c1f3bb2f8644b2d32fb1529\nHomepage: https://pagure.io/dlm\nDescription: Distributed Lock Manager control library development\nDescription-md5: a2e50531c0f1032bf2f647694fa737a4"
+}

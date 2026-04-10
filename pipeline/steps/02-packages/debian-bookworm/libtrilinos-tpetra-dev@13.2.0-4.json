@@ -1,0 +1,8 @@
+{
+  "package_id": "libtrilinos-tpetra-dev@13.2.0-4",
+  "homepage": "https://trilinos.github.io/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "faa14b086721b8b5e0a2a9371b3dbf10ff6021f01dda5c3d8e7e6d5cda30ac13",
+  "raw_entry": "Package: libtrilinos-tpetra-dev\nSource: trilinos\nVersion: 13.2.0-4\nInstalled-Size: 6318\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libtrilinos-teuchos-dev (<< 13)\nDepends: liblapack-dev, libtrilinos-tpetra-13.2 (= 13.2.0-4), trilinos-dev\nSuggests: trilinos-doc\nBreaks: libtrilinos-teuchos-dev (<< 13)\nDescription: templated numerical linear algebra package - development files\nMulti-Arch: same\nHomepage: https://trilinos.github.io/\nDescription-md5: 6cd5b85e2ad9cd2e56cec22fd4411426\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/t/trilinos/libtrilinos-tpetra-dev_13.2.0-4_amd64.deb\nSize: 711736\nMD5sum: ecfe0dc395ccc2907bf0aa38c9255b98\nSHA256: faa14b086721b8b5e0a2a9371b3dbf10ff6021f01dda5c3d8e7e6d5cda30ac13"
+}

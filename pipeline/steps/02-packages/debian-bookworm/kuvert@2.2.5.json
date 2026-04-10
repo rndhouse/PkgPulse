@@ -1,0 +1,8 @@
+{
+  "package_id": "kuvert@2.2.5",
+  "homepage": "http://www.snafu.priv.at/mystuff/kuvert/",
+  "maintainer": "Alexander Zangerl <az@debian.org>",
+  "original_maintainer": null,
+  "sha256": "997618aac6f95cd77fd2645adeb53df838f8d0d28062569026fd1b83697d4e52",
+  "raw_entry": "Package: kuvert\nVersion: 2.2.5\nInstalled-Size: 134\nMaintainer: Alexander Zangerl <az@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), gnupg | gnupg1, sendmail | mail-transport-agent, libnet-smtps-perl, perl (>= 5.24), libmailtools-perl, libmime-tools-perl, libfile-slurp-perl, libnet-server-mail-perl, libauthen-sasl-perl, libproc-processtable-perl, libencode-locale-perl, libio-socket-ssl-perl\nSuggests: keyutils\nDescription: wrapper that encrypts or signs outgoing mail\nHomepage: http://www.snafu.priv.at/mystuff/kuvert/\nDescription-md5: 7384cd5a6328c537a7336c301053cc57\nTag: interface::commandline, mail::filters, role::program, scope::utility,\n security::cryptography, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/k/kuvert/kuvert_2.2.5_amd64.deb\nSize: 49652\nMD5sum: 14b8160ff76f9b1413b2dc32e7fd48a9\nSHA256: 997618aac6f95cd77fd2645adeb53df838f8d0d28062569026fd1b83697d4e52"
+}

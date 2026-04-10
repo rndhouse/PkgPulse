@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-channels-redis@4.0.0-1+deb12u1",
+  "homepage": "https://github.com/django/channels_redis/",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d5b87a4d2a0d5a080bb52b6610756f5f8b03b167ca816c2ca9c976a39445698d",
+  "raw_entry": "Package: python3-channels-redis\nSource: python-channels-redis\nVersion: 4.0.0-1+deb12u1\nInstalled-Size: 83\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nDepends: python3-aioredis, python3-cryptography, python3-django-channels (>= 3~), python3-msgpack, python3-asgiref, python3-redis, python3:any\nDescription: Redis channel layer backend for Django Channels (Python3 version)\nHomepage: https://github.com/django/channels_redis/\nDescription-md5: 5ed689f59028f135ec53ece7920b048b\nSection: python\nPriority: optional\nFilename: pool/main/p/python-channels-redis/python3-channels-redis_4.0.0-1+deb12u1_all.deb\nSize: 25096\nMD5sum: e1ae9851f211e882f06e126d37099295\nSHA256: d5b87a4d2a0d5a080bb52b6610756f5f8b03b167ca816c2ca9c976a39445698d"
+}

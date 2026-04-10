@@ -1,0 +1,8 @@
+{
+  "package_id": "ispell@3.4.05-1",
+  "homepage": "https://www.cs.hmc.edu/~geoff/ispell.html",
+  "maintainer": "Robert Luberda <robert@debian.org>",
+  "original_maintainer": null,
+  "sha256": "82b118e77f0eb549709bffa2d5e3fcad32aed688d5a7049b94b38c01ebdcaa3b",
+  "raw_entry": "Package: ispell\nVersion: 3.4.05-1\nInstalled-Size: 381\nMaintainer: Robert Luberda <robert@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libtinfo6 (>= 6)\nRecommends: iamerican | ispell-dictionary, wamerican | wordlist\nSuggests: spell\nBreaks: ifinnish (<= 0.7-17.3), ifinnish-large (<= 0.7-17.3)\nDescription: International Ispell (an interactive spelling corrector)\nMulti-Arch: foreign\nHomepage: https://www.cs.hmc.edu/~geoff/ispell.html\nDescription-md5: 577e95b1fdc6375f1bcda985b53bef21\nTag: interface::text-mode, role::program, scope::utility, uitoolkit::ncurses,\n use::checking, works-with::dictionary, works-with::text\nSection: text\nPriority: optional\nFilename: pool/main/i/ispell/ispell_3.4.05-1_amd64.deb\nSize: 148792\nMD5sum: 8a8c0c8f77af575a1f52c40ff0b0e9d5\nSHA256: 82b118e77f0eb549709bffa2d5e3fcad32aed688d5a7049b94b38c01ebdcaa3b"
+}

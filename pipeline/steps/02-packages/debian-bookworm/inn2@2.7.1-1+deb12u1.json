@@ -1,0 +1,8 @@
+{
+  "package_id": "inn2@2.7.1-1+deb12u1",
+  "homepage": "https://www.eyrie.org/~eagle/software/inn/",
+  "maintainer": "Marco d'Itri <md@linux.it>",
+  "original_maintainer": null,
+  "sha256": "a933dc630a9ef1255c25f1ebf381c091c636a7a04facd910959a8a3db8595c23",
+  "raw_entry": "Package: inn2\nVersion: 2.7.1-1+deb12u1\nInstalled-Size: 3637\nMaintainer: Marco d'Itri <md@linux.it>\nArchitecture: amd64\nReplaces: inn, inn2-dev, inn2-lfs, innfeed\nProvides: news-transport-system\nDepends: libc6 (>= 2.34), libcanlock3 (>= 3.3.0), libcrypt1 (>= 1:4.1.0), libdb5.3, libpam0g (>= 0.99.7.1), libperl5.36 (>= 5.36.0), libpython3.11 (>= 3.11.0), libsasl2-2 (>= 2.1.28+dfsg), libsqlite3-0 (>= 3.20.0), libssl3 (>= 3.0.0), libsystemd0, zlib1g (>= 1:1.1.4), perl:any, perlapi-5.36.0, cron | cron-daemon, default-mta | mail-transport-agent, time, procps, libencode-perl, libmime-tools-perl, lsb-base\nPre-Depends: inn2-inews (= 2.7.1-1+deb12u1)\nSuggests: gnupg1, wget, libgd-perl, libkrb5-3 (>= 1.6.dfsg.2)\nConflicts: inn, innfeed\nDescription: 'InterNetNews' news server\nHomepage: https://www.eyrie.org/~eagle/software/inn/\nDescription-md5: 63e9cfa94e4a7e41032459586c02d0fb\nTag: implemented-in::c, interface::daemon, network::server, protocol::nntp,\n role::program\nSection: news\nPriority: optional\nFilename: pool/main/i/inn2/inn2_2.7.1-1+deb12u1_amd64.deb\nSize: 1293616\nMD5sum: 586a8439fbd571bf4867a884967d5349\nSHA256: a933dc630a9ef1255c25f1ebf381c091c636a7a04facd910959a8a3db8595c23"
+}

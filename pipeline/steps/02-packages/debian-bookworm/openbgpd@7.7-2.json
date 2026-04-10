@@ -1,0 +1,8 @@
+{
+  "package_id": "openbgpd@7.7-2",
+  "homepage": "https://www.openbgpd.org/",
+  "maintainer": "Marco d'Itri <md@linux.it>",
+  "original_maintainer": null,
+  "sha256": "976d1ab9bcae964febabf630540bff94c1c223994343ef07072268d726a694c4",
+  "raw_entry": "Package: openbgpd\nVersion: 7.7-2\nInstalled-Size: 623\nMaintainer: Marco d'Itri <md@linux.it>\nArchitecture: amd64\nDepends: libc6 (>= 2.36), libevent-2.1-7 (>= 2.1.8-stable), systemd | systemd-standalone-sysusers | systemd-sysusers\nRecommends: rpki-client\nDescription: OpenBSD BGP daemon\nHomepage: https://www.openbgpd.org/\nDescription-md5: acc92ba0ca3821ff82802f79fe7a1874\nSection: net\nPriority: optional\nFilename: pool/main/o/openbgpd/openbgpd_7.7-2_amd64.deb\nSize: 238920\nMD5sum: d78c57ed2ed291628cbfec5621392db2\nSHA256: 976d1ab9bcae964febabf630540bff94c1c223994343ef07072268d726a694c4"
+}

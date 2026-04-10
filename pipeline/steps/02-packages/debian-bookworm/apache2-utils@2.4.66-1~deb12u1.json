@@ -1,0 +1,8 @@
+{
+  "package_id": "apache2-utils@2.4.66-1~deb12u1",
+  "homepage": "https://httpd.apache.org/",
+  "maintainer": "Debian Apache Maintainers <debian-apache@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ccc67d380c33e605ddd308c335c94661698c21a46db8ea5f370026ea1a9b04cf",
+  "raw_entry": "Package: apache2-utils\nSource: apache2\nVersion: 2.4.66-1~deb12u1\nInstalled-Size: 444\nMaintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>\nArchitecture: amd64\nDepends: libapr1 (>= 1.4.8-2~), libaprutil1 (>= 1.5.0), libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libssl3 (>= 3.0.0)\nDescription: Apache HTTP Server (utility programs for web servers)\nMulti-Arch: foreign\nHomepage: https://httpd.apache.org/\nDescription-md5: f1e2440381fa90571f125990da6a52fc\nTag: admin::configuring, devel::lang:perl, devel::library, implemented-in::c,\n implemented-in::perl, interface::commandline, network::service,\n protocol::http, protocol::ipv6, role::devel-lib, role::program,\n scope::utility, security::authentication, suite::apache,\n works-with-format::html, works-with::text\nSection: httpd\nPriority: optional\nFilename: pool/main/a/apache2/apache2-utils_2.4.66-1~deb12u1_amd64.deb\nSize: 215064\nMD5sum: 3172409a0633f143955fb77981c07bfe\nSHA256: ccc67d380c33e605ddd308c335c94661698c21a46db8ea5f370026ea1a9b04cf"
+}

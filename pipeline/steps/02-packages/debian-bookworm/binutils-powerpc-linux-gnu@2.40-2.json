@@ -1,0 +1,8 @@
+{
+  "package_id": "binutils-powerpc-linux-gnu@2.40-2",
+  "homepage": "https://www.gnu.org/software/binutils/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a16b5faa374f374c248e573f938875aa96049e7d6539a54b0bc07bafdc4bcce4",
+  "raw_entry": "Package: binutils-powerpc-linux-gnu\nSource: binutils\nVersion: 2.40-2\nInstalled-Size: 16062\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nDepends: binutils-common (= 2.40-2), libbinutils (>= 2.39.50), libc6 (>= 2.36), libgcc-s1 (>= 4.2), libjansson4 (>= 2.14), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: binutils-doc (= 2.40-2)\nBreaks: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)\nDescription: GNU binary utilities, for powerpc-linux-gnu target\nMulti-Arch: allowed\nHomepage: https://www.gnu.org/software/binutils/\nDescription-md5: f0417ecd95c7f4ab28ad14a2f1eaeb09\nSection: devel\nPriority: optional\nFilename: pool/main/b/binutils/binutils-powerpc-linux-gnu_2.40-2_amd64.deb\nSize: 2756916\nMD5sum: 7c835f541b958388ae7dd0ea04a70b76\nSHA256: a16b5faa374f374c248e573f938875aa96049e7d6539a54b0bc07bafdc4bcce4"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "ircd-ircu@2.10.12.10.dfsg1-3+b2",
+  "homepage": null,
+  "maintainer": "Martin Gerhard Loschwitz <madkiss@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ae616ad2d09314851be71648aeddc6f1d281dfc16df87e06f0582559923ea576",
+  "raw_entry": "Package: ircd-ircu\nSource: ircd-ircu (2.10.12.10.dfsg1-3)\nVersion: 2.10.12.10.dfsg1-3+b2\nInstalled-Size: 1252\nMaintainer: Martin Gerhard Loschwitz <madkiss@debian.org>\nArchitecture: amd64\nReplaces: ircd (>= 2.10.10.pl18-4), ircd-dalnet\nProvides: ircd\nDepends: libc6 (>= 2.14), libcrypt1 (>= 1:4.1.0), lsb-base (>= 3.0-6)\nConflicts: ircd-irc2\nDescription: Undernet IRC Server daemon\nDescription-md5: 46649cd4aa0a970dced331baa01922d5\nTag: implemented-in::c, interface::daemon, network::server, protocol::dcc,\n protocol::irc, role::program, use::chatting\nSection: net\nPriority: optional\nFilename: pool/main/i/ircd-ircu/ircd-ircu_2.10.12.10.dfsg1-3+b2_amd64.deb\nSize: 480812\nMD5sum: 8750279438c15e9efdf091c37f9883f6\nSHA256: ae616ad2d09314851be71648aeddc6f1d281dfc16df87e06f0582559923ea576"
+}

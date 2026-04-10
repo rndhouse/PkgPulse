@@ -1,0 +1,8 @@
+{
+  "package_id": "shellcheck@0.9.0-1",
+  "homepage": "https://www.shellcheck.net/",
+  "maintainer": "Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8c40f8a4ecccf3d746b933853972f1cd1be6df84fc5977d0137269d4debefa4f",
+  "raw_entry": "Package: shellcheck\nVersion: 0.9.0-1\nInstalled-Size: 18987\nMaintainer: Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libffi8 (>= 3.4), libgmp10 (>= 2:6.2.1+dfsg1)\nDescription: lint tool for shell scripts\nMulti-Arch: foreign\nHomepage: https://www.shellcheck.net/\nDescription-md5: 7c996daa2907e3b071f909a6e67eef77\nTag: devel::lang:posix-shell, devel::testing-qa, implemented-in::haskell,\n interface::commandline, role::program, scope::application,\n use::checking\nSection: devel\nPriority: optional\nFilename: pool/main/s/shellcheck/shellcheck_0.9.0-1_amd64.deb\nSize: 2621160\nMD5sum: 3162fa69fb009cd0130427d634c61e3c\nSHA256: 8c40f8a4ecccf3d746b933853972f1cd1be6df84fc5977d0137269d4debefa4f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libmono-zeroconf1.0-cil@0.9.0-6.1",
+  "homepage": "http://mono-project.com/Mono_Zeroconf",
+  "maintainer": "Debian CLI Libraries Team <pkg-cli-libs-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c05a04533d1938c20cf859d3e2c8afd83d3d05c294ae568591a4672f7beae2a8",
+  "raw_entry": "Package: libmono-zeroconf1.0-cil\nSource: mono-zeroconf\nVersion: 0.9.0-6.1\nInstalled-Size: 152\nMaintainer: Debian CLI Libraries Team <pkg-cli-libs-team@lists.alioth.debian.org>\nArchitecture: all\nDepends: cli-common (>= 0.5.1), libc6 (>= 2.31) | libc6.1 (>= 2.31) | libc0.1 (>= 2.31), libmono-corlib4.5-cil (>= 5.18.0.240), libmono-posix4.0-cil (>= 4.6.1.3), libmono-system-xml4.0-cil (>= 4.6.1.3), libmono-system4.0-cil (>= 5.18.0.240)\nRecommends: avahi-daemon\nDescription: CLI library for multicast DNS service discovery\nHomepage: http://mono-project.com/Mono_Zeroconf\nDescription-md5: b64bd1d189ac0c64a87a77cd01456d98\nTag: devel::ecma-cli, devel::library, protocol::zeroconf, role::shared-lib\nSection: cli-mono\nPriority: optional\nFilename: pool/main/m/mono-zeroconf/libmono-zeroconf1.0-cil_0.9.0-6.1_all.deb\nSize: 52072\nMD5sum: 62d14bc8f88342206f3bd18654bad2e0\nSHA256: c05a04533d1938c20cf859d3e2c8afd83d3d05c294ae568591a4672f7beae2a8"
+}

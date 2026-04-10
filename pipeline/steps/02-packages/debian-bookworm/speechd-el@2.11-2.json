@@ -1,0 +1,8 @@
+{
+  "package_id": "speechd-el@2.11-2",
+  "homepage": "https://github.com/brailcom/speechd-el",
+  "maintainer": "Milan Zamazal <pdm@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b832ef5fb4d34e4842fe89c8cf9c3aa308aa5f6a8da4333357f7948cd595cf43",
+  "raw_entry": "Package: speechd-el\nVersion: 2.11-2\nInstalled-Size: 329\nMaintainer: Milan Zamazal <pdm@debian.org>\nArchitecture: all\nDepends: emacs | emacs-gtk | emacs-lucid | emacs-nox | emacsen, make, base-files (>= 4.0.1), emacsen-common (>= 2.0.8)\nRecommends: sharutils\nSuggests: speech-dispatcher, speechd-el-doc-cs, brltty (>= 3.7.2)\nDescription: Emacs speech client using Speech Dispatcher\nHomepage: https://github.com/brailcom/speechd-el\nDescription-md5: 7e9c1cc884fad772ced98806b0732f5f\nTag: accessibility::screen-reader, accessibility::speech, devel::lang:lisp,\n devel::library, implemented-in::lisp, role::documentation,\n role::plugin, role::program, suite::emacs, use::playing,\n works-with::audio\nSection: editors\nPriority: optional\nFilename: pool/main/s/speechd-el/speechd-el_2.11-2_all.deb\nSize: 113188\nMD5sum: a40512db3bce9ba1c93100123f7ce95a\nSHA256: b832ef5fb4d34e4842fe89c8cf9c3aa308aa5f6a8da4333357f7948cd595cf43"
+}

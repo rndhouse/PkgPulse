@@ -1,0 +1,8 @@
+{
+  "package_id": "klog@2.3-1",
+  "homepage": "https://www.klog.xyz",
+  "maintainer": "Jaime Robles <jaime@debian.org>",
+  "original_maintainer": null,
+  "sha256": "810825b916cae73a334766b2d6b80892d6157facfd4dd52360390c0478350238",
+  "raw_entry": "Package: klog\nVersion: 2.3-1\nInstalled-Size: 4110\nMaintainer: Jaime Robles <jaime@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libhamlib4, libqt5charts5 (>= 5.7.1), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.8.0) | libqt5gui5-gles (>= 5.8.0), libqt5network5 (>= 5.14.1), libqt5positioning5 (>= 5.6.0), libqt5printsupport5 (>= 5.0.2), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.0.2) | libqt5quick5-gles (>= 5.0.2), libqt5serialport5 (>= 5.6.0), libqt5sql5 (>= 5.10.0), libqt5widgets5 (>= 5.2.0~alpha1), libstdc++6 (>= 4.1.1), libqt5sql5-sqlite, qml-module-qtquick-window2, qml-module-qtlocation, qml-module-qtpositioning, qml-module-qtquick2, qml-module-qtquick-controls2\nDescription: Multiplatform ham radio logging program\nHomepage: https://www.klog.xyz\nDescription-md5: 4f4be88e77b8e6c797859dd3859eefc9\nTag: hardware::hamradio, implemented-in::c++, interface::graphical,\n interface::x11, role::program, scope::utility, suite::kde,\n uitoolkit::qt, works-with::logfile, x11::application\nSection: hamradio\nPriority: optional\nFilename: pool/main/k/klog/klog_2.3-1_amd64.deb\nSize: 1295576\nMD5sum: b3f1b130e0ba54ecb6e3fa9137c19c75\nSHA256: 810825b916cae73a334766b2d6b80892d6157facfd4dd52360390c0478350238"
+}

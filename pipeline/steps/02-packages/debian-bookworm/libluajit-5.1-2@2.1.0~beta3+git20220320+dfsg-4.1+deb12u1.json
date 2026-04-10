@@ -1,0 +1,8 @@
+{
+  "package_id": "libluajit-5.1-2@2.1.0~beta3+git20220320+dfsg-4.1+deb12u1",
+  "homepage": "http://luajit.org",
+  "maintainer": "Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1f0ea919d09d47420993aca0102ec0aed46338b2bf7e072a4b4566c5616f09d2",
+  "raw_entry": "Package: libluajit-5.1-2\nSource: luajit\nVersion: 2.1.0~beta3+git20220320+dfsg-4.1+deb12u1\nInstalled-Size: 579\nMaintainer: Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libluajit2-5.1-2\nDepends: libluajit-5.1-common (= 2.1.0~beta3+git20220320+dfsg-4.1+deb12u1), libc6 (>= 2.34), libgcc-s1 (>= 3.3)\nConflicts: libluajit2-5.1-2\nDescription: Just in time compiler for Lua - library version\nMulti-Arch: same\nHomepage: http://luajit.org\nDescription-md5: 0e3967cc6a80ad8e644afcbfb38fdf19\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/luajit/libluajit-5.1-2_2.1.0~beta3+git20220320+dfsg-4.1+deb12u1_amd64.deb\nSize: 255276\nMD5sum: cb46c5bb44595eb0f96e614e744eb784\nSHA256: 1f0ea919d09d47420993aca0102ec0aed46338b2bf7e072a4b4566c5616f09d2"
+}

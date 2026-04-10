@@ -1,0 +1,8 @@
+{
+  "package_id": "frr-rpki-rtrlib@8.4.4-1.1~deb12u1",
+  "homepage": "https://www.frrouting.org/",
+  "maintainer": "David Lamparter <equinox-debian@diac24.net>",
+  "original_maintainer": null,
+  "sha256": "827e6377fff630f99c8100a2cb6b0c20e0b291303540ee9eba030d0af1d2f30b",
+  "raw_entry": "Package: frr-rpki-rtrlib\nSource: frr\nVersion: 8.4.4-1.1~deb12u1\nInstalled-Size: 99\nMaintainer: David Lamparter <equinox-debian@diac24.net>\nArchitecture: amd64\nDepends: frr (= 8.4.4-1.1~deb12u1), libc6 (>= 2.4), libjson-c5 (>= 0.15), librtr0 (>= 0.8.0~)\nDescription: FRRouting suite - BGP RPKI support (rtrlib)\nHomepage: https://www.frrouting.org/\nDescription-md5: 30bfd5814687806732d4fe41102d1c00\nSection: net\nPriority: optional\nFilename: pool/main/f/frr/frr-rpki-rtrlib_8.4.4-1.1~deb12u1_amd64.deb\nSize: 24604\nMD5sum: 3301f0622eab11eb49cd224bc8f363d6\nSHA256: 827e6377fff630f99c8100a2cb6b0c20e0b291303540ee9eba030d0af1d2f30b"
+}

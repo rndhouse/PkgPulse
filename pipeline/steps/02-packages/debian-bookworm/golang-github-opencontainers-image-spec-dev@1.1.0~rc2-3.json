@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-github-opencontainers-image-spec-dev@1.1.0~rc2-3",
+  "homepage": "https://github.com/opencontainers/image-spec",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b02ce6618caf35b52693021bc4d17ce6b4240df4d9d958c75766fef443eab5e2",
+  "raw_entry": "Package: golang-github-opencontainers-image-spec-dev\nSource: golang-github-opencontainers-image-spec\nVersion: 1.1.0~rc2-3\nInstalled-Size: 188\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: all\nDepends: golang-github-opencontainers-go-digest-dev, golang-github-pkg-errors-dev, golang-github-xeipuuv-gojsonschema-dev (>= 1.2.0~)\nBreaks: golang-github-containerd-containerd-dev (<< 1.5.8~ds1-2~), golang-github-containers-image-dev (<< 5.23.1-4~)\nDescription: Open Container Initiative (OCI) Image Format Specification\nMulti-Arch: foreign\nHomepage: https://github.com/opencontainers/image-spec\nDescription-md5: b839d58a6d79f6f38cc998da885dc1b3\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-github-opencontainers-image-spec/golang-github-opencontainers-image-spec-dev_1.1.0~rc2-3_all.deb\nSize: 33612\nMD5sum: c0547fc1ff68f25718d0e26d6eac57bf\nSHA256: b02ce6618caf35b52693021bc4d17ce6b4240df4d9d958c75766fef443eab5e2"
+}

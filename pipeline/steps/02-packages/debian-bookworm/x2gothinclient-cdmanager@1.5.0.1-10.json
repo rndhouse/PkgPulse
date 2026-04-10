@@ -1,0 +1,8 @@
+{
+  "package_id": "x2gothinclient-cdmanager@1.5.0.1-10",
+  "homepage": "https://code.x2go.org/releases/source/x2gothinclient",
+  "maintainer": "Debian Remote Maintainers <debian-remote@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b63d9c9dfd3080cd4fd41d1b741c00f6fd62f6a9086854a6772d59b0fd8edd01",
+  "raw_entry": "Package: x2gothinclient-cdmanager\nSource: x2gothinclient\nVersion: 1.5.0.1-10\nInstalled-Size: 78\nMaintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>\nArchitecture: amd64\nReplaces: x2gocdmanager (<< 1.5.0.0)\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5widgets5 (>= 5.15.1), libstdc++6 (>= 5), lsscsi, eject, libfile-path-expand-perl\nPre-Depends: init-system-helpers (>= 1.54~)\nBreaks: x2gocdmanager (<< 1.5.0.0)\nDescription: clientside daemon enabling automatic CD-Rom mounting\nHomepage: https://code.x2go.org/releases/source/x2gothinclient\nDescription-md5: 86dc6826559fc6107768c2fb1f5f5876\nTag: uitoolkit::qt\nSection: admin\nPriority: optional\nFilename: pool/main/x/x2gothinclient/x2gothinclient-cdmanager_1.5.0.1-10_amd64.deb\nSize: 26920\nMD5sum: 87a4f632dce4dda8fb97ffee6c434501\nSHA256: b63d9c9dfd3080cd4fd41d1b741c00f6fd62f6a9086854a6772d59b0fd8edd01"
+}

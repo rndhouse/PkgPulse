@@ -1,0 +1,8 @@
+{
+  "package_id": "swi-prolog-odbc@9.0.4+dfsg-2",
+  "homepage": "https://www.swi-prolog.org",
+  "maintainer": "Lev Lamberov <dogsleg@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f013d38f2449bd75305d852c3baea504538c771e84368408bbf1cb3cce5db3f3",
+  "raw_entry": "Package: swi-prolog-odbc\nSource: swi-prolog\nVersion: 9.0.4+dfsg-2\nInstalled-Size: 693\nMaintainer: Lev Lamberov <dogsleg@debian.org>\nArchitecture: amd64\nReplaces: swi-prolog-nox (<< 7.7.25+dfsg-1)\nDepends: libc6 (>= 2.14), libodbc2 (>= 2.3.1), swi-prolog-nox (= 9.0.4+dfsg-2)\nBreaks: swi-prolog-nox (<< 7.7.25+dfsg-1)\nDescription: ODBC library for SWI-Prolog\nHomepage: https://www.swi-prolog.org\nDescription-md5: 85939e38f96ef3179ed6910db98d7c8e\nTag: devel::interpreter, devel::lang:prolog, devel::library,\n implemented-in::TODO, implemented-in::c, interface::commandline,\n role::devel-lib, role::shared-lib, works-with::db,\n works-with::software:source\nSection: interpreters\nPriority: optional\nFilename: pool/main/s/swi-prolog/swi-prolog-odbc_9.0.4+dfsg-2_amd64.deb\nSize: 121916\nMD5sum: 6b7280a734886c1bd400f1ada745aba4\nSHA256: f013d38f2449bd75305d852c3baea504538c771e84368408bbf1cb3cce5db3f3"
+}

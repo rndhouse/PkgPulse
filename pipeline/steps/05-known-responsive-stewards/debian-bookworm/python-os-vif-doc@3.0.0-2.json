@@ -1,0 +1,29 @@
+{
+  "package_id": "python-os-vif-doc@3.0.0-2",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/openstack/os-vif",
+  "normalized_github_url": "https://github.com/openstack/os-vif",
+  "canonical_repo_url": "https://github.com/openstack/os-vif",
+  "canonical_repo_slug": "openstack/os-vif",
+  "requested_owner": "openstack",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_responsive_steward_registry"
+  ],
+  "known_responsive_steward": {
+    "responsive_steward_slug": "openinfra-foundation",
+    "display_name": "OpenInfra Foundation",
+    "kind": "foundation",
+    "primary_github_owner": "openstack",
+    "matched_github_owner": "openstack",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "openinfra.org",
+      "openstack.org"
+    ],
+    "assumptions_applied": [
+      "known_responsive_steward_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

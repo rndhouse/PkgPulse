@@ -1,0 +1,8 @@
+{
+  "package_id": "bup@0.33.7-1~deb12u1",
+  "homepage": "https://github.com/bup/bup",
+  "maintainer": "Robert Edmonds <edmonds@debian.org>",
+  "original_maintainer": null,
+  "sha256": "861272aa3fc03d20ea56b0bcff979d1100db87c56e33ceb1fdf5a6458ff01db6",
+  "raw_entry": "Package: bup\nVersion: 0.33.7-1~deb12u1\nInstalled-Size: 703\nMaintainer: Robert Edmonds <edmonds@debian.org>\nArchitecture: amd64\nDepends: git, par2, python3 (<< 3.12), python3-pylibacl, python3-pyxattr, python3 (>= 3.11~), python3:any, libacl1 (>= 2.2.23), libc6 (>= 2.34), libpython3.11 (>= 3.11.0), libreadline8 (>= 6.0)\nRecommends: bup-doc, python3-fuse, python3-tornado\nDescription: highly efficient file backup system based on git\nHomepage: https://github.com/bup/bup\nDescription-md5: 133f590390ff3f9833c73d37acf01b4b\nTag: admin::backup, admin::filesystem, implemented-in::c,\n implemented-in::python, interface::commandline, interface::daemon,\n network::server, role::program, scope::application, use::storing,\n works-with::file\nSection: admin\nPriority: optional\nFilename: pool/main/b/bup/bup_0.33.7-1~deb12u1_amd64.deb\nSize: 164372\nMD5sum: 9c135a6497f5a6cf733a16ede4a26445\nSHA256: 861272aa3fc03d20ea56b0bcff979d1100db87c56e33ceb1fdf5a6458ff01db6"
+}

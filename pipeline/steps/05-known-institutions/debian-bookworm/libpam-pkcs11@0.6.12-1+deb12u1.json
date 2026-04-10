@@ -1,0 +1,14 @@
+{
+  "package_id": "libpam-pkcs11@0.6.12-1+deb12u1",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/OpenSC/pam_pkcs11/wiki",
+  "normalized_github_url": "https://github.com/OpenSC/pam_pkcs11",
+  "canonical_repo_url": "https://github.com/OpenSC/pam_pkcs11",
+  "canonical_repo_slug": "OpenSC/pam_pkcs11",
+  "requested_owner": "opensc",
+  "url_kind": "repo",
+  "analysis_lane": "needs_github_resolution",
+  "reason_codes": [
+    "requested_repo_owner_not_in_known_institution_registry"
+  ]
+}

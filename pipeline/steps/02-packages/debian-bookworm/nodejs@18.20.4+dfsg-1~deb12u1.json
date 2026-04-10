@@ -1,0 +1,8 @@
+{
+  "package_id": "nodejs@18.20.4+dfsg-1~deb12u1",
+  "homepage": "https://nodejs.org/",
+  "maintainer": "Debian Javascript Maintainers <pkg-javascript-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "30571c0188b04916112205268ac0b2740f02abac0a4e807b1730ea7df81a650f",
+  "raw_entry": "Package: nodejs\nVersion: 18.20.4+dfsg-1~deb12u1\nInstalled-Size: 3932\nMaintainer: Debian Javascript Maintainers <pkg-javascript-devel@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: libnode72 (<< 13), libnode83 (<< 16.13.2+really14.19.1~dfsg~), nodejs-legacy\nProvides: node-types-node (= 18.18.14~18.20.4+dfsg-1~deb12u1)\nDepends: libc6 (>= 2.34), libnode108 (= 18.20.4+dfsg-1~deb12u1)\nRecommends: ca-certificates, nodejs-doc\nSuggests: npm\nConflicts: nodejs-legacy\nBreaks: libnode72 (<< 13), libnode83 (<< 16.13.2+really14.19.1~dfsg~), node-babel-runtime (<< 7), node-jest (<< 29~), node-typescript-types (<< 20210110~)\nDescription: evented I/O for V8 javascript - runtime executable\nMulti-Arch: allowed\nHomepage: https://nodejs.org/\nDescription-md5: 0d0bbaed314d7d26588d112ee4ede074\nTag: devel::interpreter, devel::lang:ecmascript, devel::runtime, devel::web,\n implemented-in::c++, implemented-in::ecmascript,\n interface::commandline, interface::shell, protocol::dns,\n protocol::http, protocol::tcp, role::program, scope::application,\n works-with-format::json\nSection: web\nPriority: optional\nFilename: pool/main/n/nodejs/nodejs_18.20.4+dfsg-1~deb12u1_amd64.deb\nSize: 319312\nMD5sum: 1e3bafbcaa5373d15fc73826cbe35483\nSHA256: 30571c0188b04916112205268ac0b2740f02abac0a4e807b1730ea7df81a650f"
+}

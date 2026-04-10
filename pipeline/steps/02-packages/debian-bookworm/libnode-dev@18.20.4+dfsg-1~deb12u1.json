@@ -1,0 +1,8 @@
+{
+  "package_id": "libnode-dev@18.20.4+dfsg-1~deb12u1",
+  "homepage": "https://nodejs.org/",
+  "maintainer": "Debian Javascript Maintainers <pkg-javascript-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "b88033e2e6ea9d151f43c2f161c29989e09d8cbe6b8b8707b9c8a2bcb53f5674",
+  "raw_entry": "Package: libnode-dev\nSource: nodejs\nVersion: 18.20.4+dfsg-1~deb12u1\nInstalled-Size: 3275\nMaintainer: Debian Javascript Maintainers <pkg-javascript-devel@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: libv8-dev, nodejs-dev (<< 10.0.0~dfsg1-3)\nProvides: libv8-dev\nDepends: libssl-dev (>= 1.1.1~), libuv1-dev (>= 1.33.0~), libnode108 (= 18.20.4+dfsg-1~deb12u1)\nConflicts: libv8-dev (<= 3.14.5.8-11)\nBreaks: nodejs-dev (<< 10.0.0~dfsg1-3)\nDescription: evented I/O for V8 javascript (development files)\nHomepage: https://nodejs.org/\nDescription-md5: a609f4284dac20cce4338d050225c226\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/n/nodejs/libnode-dev_18.20.4+dfsg-1~deb12u1_amd64.deb\nSize: 511368\nMD5sum: 88989532bbf115aad8ee46e271f522cb\nSHA256: b88033e2e6ea9d151f43c2f161c29989e09d8cbe6b8b8707b9c8a2bcb53f5674"
+}

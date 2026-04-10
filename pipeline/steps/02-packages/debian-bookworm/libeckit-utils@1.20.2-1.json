@@ -1,0 +1,8 @@
+{
+  "package_id": "libeckit-utils@1.20.2-1",
+  "homepage": "https://github.com/ecmwf/eckit",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f317112367c94a9e6ae1c7db6519693e89bb029ed41fa6135c3cd64e36c7d83a",
+  "raw_entry": "Package: libeckit-utils\nSource: eckit\nVersion: 1.20.2-1\nInstalled-Size: 55\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nReplaces: libodb-api-bin (<< 0.18.1-8)\nDepends: libeckit0d (= 1.20.2-1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)\nRecommends: libeckit-dev\nBreaks: libodb-api-bin (<< 0.18.1-8)\nDescription: C++ toolkit for ECMWF tools and applications - development files\nMulti-Arch: foreign\nHomepage: https://github.com/ecmwf/eckit\nDescription-md5: 74553e3d8a8ef58d97b5f0140444ed11\nSection: science\nPriority: optional\nFilename: pool/main/e/eckit/libeckit-utils_1.20.2-1_amd64.deb\nSize: 13972\nMD5sum: 3985458e48de923cd8985a638f6aada9\nSHA256: f317112367c94a9e6ae1c7db6519693e89bb029ed41fa6135c3cd64e36c7d83a"
+}

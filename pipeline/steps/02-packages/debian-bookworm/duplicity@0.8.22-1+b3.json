@@ -1,0 +1,8 @@
+{
+  "package_id": "duplicity@0.8.22-1+b3",
+  "homepage": "http://duplicity.nongnu.org/",
+  "maintainer": "Alexander Zangerl <az@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9c2a9a3b03481167ff063729956ccb4e036923aab49bae328bbead794833fd78",
+  "raw_entry": "Package: duplicity\nSource: duplicity (0.8.22-1)\nVersion: 0.8.22-1+b3\nInstalled-Size: 1859\nMaintainer: Alexander Zangerl <az@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), librsync2 (>= 1.0.0), python3 (<< 3.12), python3 (>= 3.11~), python3-fasteners, python3-future, python3.11:any, python3:any (>= 3.7~), python3-lockfile, gnupg | gnupg1\nRecommends: rsync, python3-paramiko, python3-pexpect, python3-urllib3, python3-oauthlib\nSuggests: python3-boto, ncftp, lftp, tahoe-lafs, python3-swiftclient, python3-pip, par2\nDescription: encrypted bandwidth-efficient backup\nHomepage: http://duplicity.nongnu.org/\nDescription-md5: 4d1078d59b01217b0f9070c1c5c93a05\nTag: admin::backup, implemented-in::python, interface::commandline,\n role::program, scope::utility, security::cryptography,\n works-with-format::tar, works-with::archive\nSection: utils\nPriority: optional\nFilename: pool/main/d/duplicity/duplicity_0.8.22-1+b3_amd64.deb\nSize: 358736\nMD5sum: f93fc64bd7dab4037af87f26a7e1e7ab\nSHA256: 9c2a9a3b03481167ff063729956ccb4e036923aab49bae328bbead794833fd78"
+}

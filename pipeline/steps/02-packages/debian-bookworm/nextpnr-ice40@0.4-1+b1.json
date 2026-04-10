@@ -1,0 +1,8 @@
+{
+  "package_id": "nextpnr-ice40@0.4-1+b1",
+  "homepage": "https://github.com/YosysHQ/nextpnr",
+  "maintainer": "Debian Electronics Team <pkg-electronics-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b67e01488eb5d7da1146b5e1309a4796c71731f83c88efe8de0811778ebf7186",
+  "raw_entry": "Package: nextpnr-ice40\nSource: nextpnr (0.4-1)\nVersion: 0.4-1+b1\nInstalled-Size: 226949\nMaintainer: Debian Electronics Team <pkg-electronics-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: nextpnr-ice40-qt\nDepends: libboost-filesystem1.74.0 (>= 1.74.0), libboost-program-options1.74.0 (>= 1.74.0), libboost-thread1.74.0 (>= 1.74.0), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libpython3.11 (>= 3.11.0), libstdc++6 (>= 11)\nSuggests: yosys, fpga-icestorm\nConflicts: nextpnr-ice40-qt\nDescription: FPGA place and route tool for Lattice iCE40\nHomepage: https://github.com/YosysHQ/nextpnr\nDescription-md5: 8b64976de3a1515ee79f0c7d57c774de\nSection: electronics\nPriority: optional\nFilename: pool/main/n/nextpnr/nextpnr-ice40_0.4-1+b1_amd64.deb\nSize: 32198008\nMD5sum: 33a0b11cb83da6ff2c64998264153ac9\nSHA256: b67e01488eb5d7da1146b5e1309a4796c71731f83c88efe8de0811778ebf7186"
+}

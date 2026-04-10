@@ -1,0 +1,8 @@
+{
+  "package_id": "iverilog@11.0-1.1+b1",
+  "homepage": "http://iverilog.icarus.com",
+  "maintainer": "Debian Electronics Team <pkg-electronics-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "14d9d14dc8256fd89667fb68c3bd93f1c57310b9c95b33fb0d4b7719c887ae2f",
+  "raw_entry": "Package: iverilog\nSource: iverilog (11.0-1.1)\nVersion: 11.0-1.1+b1\nInstalled-Size: 6857\nMaintainer: Debian Electronics Team <pkg-electronics-devel@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: verilog (<< 10.2-1.1~)\nProvides: verilog\nDepends: libbz2-1.0, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libreadline8 (>= 6.0), libstdc++6 (>= 11), zlib1g (>= 1:1.2.0)\nSuggests: gtkwave\nBreaks: verilog (<< 10.2-1.1~)\nDescription: Icarus verilog compiler\nHomepage: http://iverilog.icarus.com\nDescription-md5: 8d6c25d1601b4e55eb201717e035adb9\nTag: field::electronics, implemented-in::c++, interface::commandline,\n role::program\nSection: electronics\nPriority: optional\nFilename: pool/main/i/iverilog/iverilog_11.0-1.1+b1_amd64.deb\nSize: 2023324\nMD5sum: e7c3af22bd281914b4ee77cc265e73bc\nSHA256: 14d9d14dc8256fd89667fb68c3bd93f1c57310b9c95b33fb0d4b7719c887ae2f"
+}

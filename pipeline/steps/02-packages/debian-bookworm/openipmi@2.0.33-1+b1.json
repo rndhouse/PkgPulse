@@ -1,0 +1,8 @@
+{
+  "package_id": "openipmi@2.0.33-1+b1",
+  "homepage": "https://openipmi.sourceforge.io/",
+  "maintainer": "Noël Köthe <noel@debian.org>",
+  "original_maintainer": null,
+  "sha256": "42f79dfdde7ce1a734b76ec51d8821dfffd48cae0125477273d5f9a3a0541395",
+  "raw_entry": "Package: openipmi\nSource: openipmi (2.0.33-1)\nVersion: 2.0.33-1+b1\nInstalled-Size: 580\nMaintainer: Noël Köthe <noel@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libopenipmi0 (>= 2.0.33), libpopt0 (>= 1.14), libreadline8 (>= 6.0), libsnmp40 (>= 5.9.3+dfsg), lsb-base\nRecommends: kmod\nDescription: Intelligent Platform Management Interface (for servers)\nHomepage: https://openipmi.sourceforge.io/\nDescription-md5: 9b1b5291e9ca77ee91bd3c03cdad0f3e\nTag: admin::monitoring, interface::graphical, interface::text-mode,\n interface::x11, protocol::ssl, role::program, scope::utility,\n uitoolkit::ncurses, x11::application\nSection: admin\nPriority: optional\nFilename: pool/main/o/openipmi/openipmi_2.0.33-1+b1_amd64.deb\nSize: 248500\nMD5sum: 5a55842f9f4d9af5b2200ef795ea6e77\nSHA256: 42f79dfdde7ce1a734b76ec51d8821dfffd48cae0125477273d5f9a3a0541395"
+}

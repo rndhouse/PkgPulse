@@ -1,0 +1,8 @@
+{
+  "package_id": "e2fsprogs@1.47.0-2+b2",
+  "homepage": "http://e2fsprogs.sourceforge.net",
+  "maintainer": "Theodore Y. Ts'o <tytso@mit.edu>",
+  "original_maintainer": null,
+  "sha256": "fedd424691c08ef0739729026be298e7be8236337bf8e031b3c7ec66794e6fc2",
+  "raw_entry": "Package: e2fsprogs\nSource: e2fsprogs (1.47.0-2)\nVersion: 1.47.0-2+b2\nInstalled-Size: 1497\nMaintainer: Theodore Y. Ts'o <tytso@mit.edu>\nArchitecture: amd64\nDepends: logsave\nPre-Depends: libblkid1 (>= 2.36), libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libext2fs2 (= 1.47.0-2+b2), libss2 (>= 1.38), libuuid1 (>= 2.16)\nRecommends: e2fsprogs-l10n\nSuggests: gpart, parted, fuse2fs, e2fsck-static\nDescription: ext2/ext3/ext4 file system utilities\nMulti-Arch: foreign\nHomepage: http://e2fsprogs.sourceforge.net\nDescription-md5: 92d0fdf684262bbfa702eaea3f50b97e\nImportant: yes\nTag: admin::configuring, admin::filesystem, hardware::storage,\n implemented-in::c, interface::commandline, role::program,\n scope::utility, security::integrity, use::checking, use::configuring\nSection: admin\nPriority: required\nFilename: pool/main/e/e2fsprogs/e2fsprogs_1.47.0-2+b2_amd64.deb\nSize: 571920\nMD5sum: 81764bea86d791607392c2df050f0cec\nSHA256: fedd424691c08ef0739729026be298e7be8236337bf8e031b3c7ec66794e6fc2"
+}

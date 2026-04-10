@@ -1,0 +1,8 @@
+{
+  "package_id": "libscalapack-openmpi2.2@2.2.1-2+b1",
+  "homepage": "http://www.netlib.org/scalapack/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "659dbac6aa63a828893ac318b06f9cd846260fb2b1d60f66639939c3bc568c19",
+  "raw_entry": "Package: libscalapack-openmpi2.2\nSource: scalapack (2.2.1-2)\nVersion: 2.2.1-2+b1\nInstalled-Size: 5722\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libscalapack-mpi1 (<< 1.8.0-9.1), scalapack1-mpich\nDepends: mpi-default-bin, libblas3 | libblas.so.3, libc6 (>= 2.29), libgcc-s1 (>= 4.0), libgfortran5 (>= 8), liblapack3 | liblapack.so.3, libopenmpi3 (>= 4.1.4)\nSuggests: scalapack-doc\nConflicts: scalapack2-mpich\nBreaks: libscalapack-mpi1 (<< 1.8.0-9.1)\nDescription: Scalable Linear Algebra Package - Shared libs for OpenMPI\nMulti-Arch: same\nHomepage: http://www.netlib.org/scalapack/\nDescription-md5: 7c18c337c3e81530905d6854815666c8\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/scalapack/libscalapack-openmpi2.2_2.2.1-2+b1_amd64.deb\nSize: 1554300\nMD5sum: e07383a093cd18d0ecc8a103e5ee2bba\nSHA256: 659dbac6aa63a828893ac318b06f9cd846260fb2b1d60f66639939c3bc568c19"
+}

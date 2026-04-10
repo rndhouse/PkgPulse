@@ -1,0 +1,8 @@
+{
+  "package_id": "librdkit1@202209.3-1",
+  "homepage": "http://www.rdkit.org",
+  "maintainer": "Debichem Team <debichem-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "12866f1fdfe5103952e9d6670460115fcc9b191043129627527e9955569852c7",
+  "raw_entry": "Package: librdkit1\nSource: rdkit\nVersion: 202209.3-1\nInstalled-Size: 18559\nMaintainer: Debichem Team <debichem-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libboost-iostreams1.74.0 (>= 1.74.0), libboost-python1.74.0 (>= 1.74.0), libboost-python1.74.0-py311, libboost-serialization1.74.0 (>= 1.74.0), libc6 (>= 2.34), libcairo2 (>= 1.4.10), libcoordgen3 (>= 3.0.1), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 3.4), libmaeparser1 (>= 1.3.0), libpython3.11 (>= 3.11.0), libstdc++6 (>= 12)\nDescription: Collection of cheminformatics and machine-learning software (shared libraries)\nHomepage: http://www.rdkit.org\nDescription-md5: f3b5688fc64de582110322df8c0d19da\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/r/rdkit/librdkit1_202209.3-1_amd64.deb\nSize: 4292340\nMD5sum: 51e1a3ac43c4c4f0fb0d9babf9278b12\nSHA256: 12866f1fdfe5103952e9d6670460115fcc9b191043129627527e9955569852c7"
+}

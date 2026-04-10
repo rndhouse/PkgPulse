@@ -1,0 +1,8 @@
+{
+  "package_id": "libquazip5-dev@0.9.1-3",
+  "homepage": "https://github.com/stachenov/quazip",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2ccb7e3a1bf0ef3376af96fae35aacdb282f2ec5bb17265dbcd20cf0304ae682",
+  "raw_entry": "Package: libquazip5-dev\nSource: libquazip\nVersion: 0.9.1-3\nInstalled-Size: 573\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: libquazip-qt5-1-dev, libquazip-qt5-dev, libquazip5-headers\nDepends: libquazip5-1 (= 0.9.1-3), zlib1g-dev\nBreaks: libquazip-qt5-1-dev (<= 0.7-2), libquazip-qt5-dev, libquazip5-headers\nDescription: C++ wrapper for ZIP/UNZIP (development files)\nMulti-Arch: same\nHomepage: https://github.com/stachenov/quazip\nDescription-md5: 90f03f0ef7b0288d2a8b723cf04f7e86\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libq/libquazip/libquazip5-dev_0.9.1-3_amd64.deb\nSize: 110716\nMD5sum: 3ef11372539d2d4c0a67dac911a804dc\nSHA256: 2ccb7e3a1bf0ef3376af96fae35aacdb282f2ec5bb17265dbcd20cf0304ae682"
+}

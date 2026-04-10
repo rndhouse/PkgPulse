@@ -1,0 +1,8 @@
+{
+  "package_id": "portaudio19-dev@19.6.0-1.2",
+  "homepage": "http://www.portaudio.com/",
+  "maintainer": "Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d588657db0b17a065962c6fe58684fefef84fe42f994fed25c5cbd727e31d411",
+  "raw_entry": "Package: portaudio19-dev\nSource: portaudio19\nVersion: 19.6.0-1.2\nInstalled-Size: 595\nMaintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libportaudio-19-dev, libportaudio19-dev\nDepends: libasound2-dev, libjack-jackd2-dev | libjack-dev, libportaudio2 (= 19.6.0-1.2), libportaudiocpp0 (= 19.6.0-1.2)\nSuggests: portaudio19-doc\nConflicts: libportaudio-19-dev, libportaudio-dev, libportaudio19-dev\nDescription: Portable audio I/O - development files\nMulti-Arch: same\nHomepage: http://www.portaudio.com/\nDescription-md5: 040df2bde13015a2b8b419ac2975c974\nTag: devel::library, role::devel-lib\nSection: devel\nPriority: optional\nFilename: pool/main/p/portaudio19/portaudio19-dev_19.6.0-1.2_amd64.deb\nSize: 107992\nMD5sum: 8383b6aa5dfff45e2e0f0aead49ae053\nSHA256: d588657db0b17a065962c6fe58684fefef84fe42f994fed25c5cbd727e31d411"
+}

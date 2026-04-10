@@ -1,0 +1,8 @@
+{
+  "package_id": "gcc-11-arm-linux-gnueabihf@11.3.0-11cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "738e230341260471b4eb9bb22c62b85a287bbe2f7d8d70e80ff7df355a2d6262",
+  "raw_entry": "Package: gcc-11-arm-linux-gnueabihf\nSource: gcc-11-cross (17)\nVersion: 11.3.0-11cross1\nInstalled-Size: 50823\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nReplaces: cpp-11-arm-linux-gnueabihf (<< 7.1.1-8)\nProvides: c-compiler-arm-linux-gnueabihf\nDepends: cpp-11-arm-linux-gnueabihf (= 11.3.0-11cross1), gcc-11-arm-linux-gnueabihf-base (= 11.3.0-11cross1), libcc1-0 (>= 11), binutils-arm-linux-gnueabihf (>= 2.40), libgcc-11-dev-armhf-cross (>= 11.3.0-11cross1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgmp10 (>= 2:6.2.1+dfsg1), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libstdc++6 (>= 5), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nRecommends: libc6-dev-armhf-cross (>= 2.23-1~)\nSuggests: gcc-11-doc (>= 11), gcc-11-locales (>= 11)\nConflicts: gcc-multilib\nDescription: GNU C compiler (cross compiler for armhf architecture)\nMulti-Arch: foreign\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-11 (= 11.3.0-11)\nDescription-md5: 81e320f4fe3cb20f4878142f5988397e\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-11-cross/gcc-11-arm-linux-gnueabihf_11.3.0-11cross1_amd64.deb\nSize: 15946328\nMD5sum: 315970570f3b7b53d3f6460808e9924b\nSHA256: 738e230341260471b4eb9bb22c62b85a287bbe2f7d8d70e80ff7df355a2d6262"
+}

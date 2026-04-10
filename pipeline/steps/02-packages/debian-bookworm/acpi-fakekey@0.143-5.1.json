@@ -1,0 +1,8 @@
+{
+  "package_id": "acpi-fakekey@0.143-5.1",
+  "homepage": null,
+  "maintainer": "Josue Ortega <josue@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2d442847c5dbb317d27970177595b8d2ad9faf7fa6c0dfa611a1a2c27d83c62e",
+  "raw_entry": "Package: acpi-fakekey\nSource: acpi-support\nVersion: 0.143-5.1\nInstalled-Size: 61\nMaintainer: Josue Ortega <josue@debian.org>\nArchitecture: amd64\nReplaces: acpi-support (<< 0.136-1)\nDepends: libc6 (>= 2.34), libsystemd0\nBreaks: acpi-support (<< 0.136-1)\nDescription: tool to generate fake key events\nDescription-md5: 98c328b971bb36f7391aa56959f5b7b6\nTag: implemented-in::c, role::program\nSection: admin\nPriority: optional\nFilename: pool/main/a/acpi-support/acpi-fakekey_0.143-5.1_amd64.deb\nSize: 9056\nMD5sum: d5f6627bba0f09377c96c6a079c88d74\nSHA256: 2d442847c5dbb317d27970177595b8d2ad9faf7fa6c0dfa611a1a2c27d83c62e"
+}

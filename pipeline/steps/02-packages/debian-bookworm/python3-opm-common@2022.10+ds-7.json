@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-opm-common@2022.10+ds-7",
+  "homepage": "http://opm-project.org",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "701ed5f9db99762e899c7dbf9b3bbb9daa254a60f965592bfdb628a3f7be2f08",
+  "raw_entry": "Package: python3-opm-common\nSource: opm-common\nVersion: 2022.10+ds-7\nInstalled-Size: 1460\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.32), libfmt9 (>= 9.1.0+ds1), libgcc-s1 (>= 3.0), libopm-common-2022.10+ds, libstdc++6 (>= 11), python3 (<< 3.12), python3 (>= 3.11~), python3:any, libopm-common, python3-numpy, python3-decorator\nDescription: Tools for Eclipse reservoir simulation files -- Python wrappers\nHomepage: http://opm-project.org\nDescription-md5: 0527a9a9f3d04e95c08b52c8459d7d2d\nTag: devel::lang:python, devel::library, field::geology, implemented-in::c++,\n implemented-in::python, role::devel-lib\nSection: python\nPriority: optional\nFilename: pool/main/o/opm-common/python3-opm-common_2022.10+ds-7_amd64.deb\nSize: 349404\nMD5sum: 25df566e504092a3e308409d3be06906\nSHA256: 701ed5f9db99762e899c7dbf9b3bbb9daa254a60f965592bfdb628a3f7be2f08"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "a2ps@1:4.14-8",
+  "homepage": "https://www.gnu.org/software/a2ps/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9aa42f0b14647a5033f371918ec7c421d8c17cb274a0f3a96ae9a1f73394ed8b",
+  "raw_entry": "Package: a2ps\nVersion: 1:4.14-8\nInstalled-Size: 3644\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: file, psutils, libc6 (>= 2.34), libpaper1\nRecommends: bzip2, lpr | rlpr | cups-client, wdiff\nSuggests: emacsen-common, ghostscript, graphicsmagick-imagemagick-compat | imagemagick, groff, gv, html2ps, t1-cyrillic, texlive-base-bin\nDescription: GNU a2ps - 'Anything to PostScript' converter and pretty-printer\nHomepage: https://www.gnu.org/software/a2ps/\nDescription-md5: 732bd45324c6fce1aa914b7b0167c68a\nTag: devel::prettyprint, interface::commandline, role::program,\n scope::utility, suite::gnu, use::converting, use::printing,\n works-with-format::postscript, works-with::text\nSection: text\nPriority: optional\nFilename: pool/main/a/a2ps/a2ps_4.14-8_amd64.deb\nSize: 641620\nMD5sum: 586d2d4c8688fcaa737d9677a5204ffb\nSHA256: 9aa42f0b14647a5033f371918ec7c421d8c17cb274a0f3a96ae9a1f73394ed8b"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libgnatcoll-syslog5-dev@23.0.0-6",
+  "homepage": "https://github.com/AdaCore/gnatcoll-bindings",
+  "maintainer": "Nicolas Boulenguez <nicolas@debian.org>",
+  "original_maintainer": null,
+  "sha256": "98388f403597d0664ed79dc185596a704a3a345e2723904de9f5f9c6b2061010",
+  "raw_entry": "Package: libgnatcoll-syslog5-dev\nSource: libgnatcoll-bindings\nVersion: 23.0.0-6\nInstalled-Size: 84\nMaintainer: Nicolas Boulenguez <nicolas@debian.org>\nArchitecture: amd64\nReplaces: libgnatcoll-syslog1-dev, libgnatcoll-syslog2-dev, libgnatcoll-syslog3-dev, libgnatcoll-syslog4-dev\nDepends: gnat (<< 13), gnat (>= 12), libgnatcoll-syslog3 (= 23.0.0-6), libgnatcoll21-dev, libgnatprj10-dev, libxmlada-dom12-dev, libxmlada-input12-dev, libxmlada-sax12-dev, libxmlada-schema12-dev, libxmlada-unicode12-dev\nBreaks: libgnatcoll-syslog1-dev, libgnatcoll-syslog2-dev, libgnatcoll-syslog3-dev, libgnatcoll-syslog4-dev\nDescription: Ada binding for syslog journals (development)\nHomepage: https://github.com/AdaCore/gnatcoll-bindings\nDescription-md5: a9a845ef4a74b38d3296883f2734ce61\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libg/libgnatcoll-bindings/libgnatcoll-syslog5-dev_23.0.0-6_amd64.deb\nSize: 20564\nMD5sum: d342e0aaf32b8b40bb01756f3f4e4315\nSHA256: 98388f403597d0664ed79dc185596a704a3a345e2723904de9f5f9c6b2061010"
+}

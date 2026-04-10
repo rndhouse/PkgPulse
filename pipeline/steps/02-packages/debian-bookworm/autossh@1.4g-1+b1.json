@@ -1,0 +1,8 @@
+{
+  "package_id": "autossh@1.4g-1+b1",
+  "homepage": "https://www.harding.motd.ca/autossh/",
+  "maintainer": "Axel Beckert <abe@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3e890599832cce5e6c8c858119995695f0ec859afe2bbe31ec306af769162474",
+  "raw_entry": "Package: autossh\nSource: autossh (1.4g-1)\nVersion: 1.4g-1+b1\nInstalled-Size: 92\nMaintainer: Axel Beckert <abe@debian.org>\nArchitecture: amd64\nDepends: openssh-client | ssh-client, libc6 (>= 2.14)\nEnhances: openssh-client, ssh-client\nDescription: Automatically restart SSH sessions and tunnels\nHomepage: https://www.harding.motd.ca/autossh/\nDescription-md5: afc4e3df7fe4354ae0619b353327cc51\nTag: implemented-in::c, interface::daemon, network::hiavailability,\n network::server, protocol::ssh, role::program, use::login, use::monitor\nSection: net\nPriority: optional\nFilename: pool/main/a/autossh/autossh_1.4g-1+b1_amd64.deb\nSize: 35356\nMD5sum: c69faa35fc0e71c817c149266fe137af\nSHA256: 3e890599832cce5e6c8c858119995695f0ec859afe2bbe31ec306af769162474"
+}

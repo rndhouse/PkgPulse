@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-translate@3.8.4-1",
+  "homepage": "https://toolkit.translatehouse.org/",
+  "maintainer": "Debian l10n developers <debian-l10n-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8d6d6f9c46a34536ae495e2952d632cf820ed0d805ed0f0a5723bad8839760d3",
+  "raw_entry": "Package: python3-translate\nSource: translate-toolkit\nVersion: 3.8.4-1\nInstalled-Size: 3354\nMaintainer: Debian l10n developers <debian-l10n-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: gettext, libexttextcat-data, python3, python3-lxml, python3:any\nRecommends: python3-aeidon, python3-bs4, python3-chardet, python3-diff-match-patch, python3-enchant, python3-iniparse, python3-levenshtein, python3-phply, python3-pycountry, python3-pyparsing (>> 3), python3-ruamel.yaml, python3-simplejson, python3-vobject, python3-xapian\nSuggests: python3-cheroot, python3-subversion, translate-toolkit-doc\nDescription: Toolkit assisting in the localization of software (Python 3)\nHomepage: https://toolkit.translatehouse.org/\nDescription-md5: 174f8d439e4944ab2397601afcd4acec\nTag: devel::i18n, devel::lang:python, devel::library, implemented-in::python,\n role::devel-lib, role::program, role::shared-lib, use::converting,\n use::text-formatting, works-with-format::po, works-with::text\nSection: python\nPriority: optional\nFilename: pool/main/t/translate-toolkit/python3-translate_3.8.4-1_all.deb\nSize: 514996\nMD5sum: 346dba43169c38aae3ff93741c9942c6\nSHA256: 8d6d6f9c46a34536ae495e2952d632cf820ed0d805ed0f0a5723bad8839760d3"
+}

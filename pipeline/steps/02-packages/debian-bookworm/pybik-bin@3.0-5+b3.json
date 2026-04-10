@@ -1,0 +1,8 @@
+{
+  "package_id": "pybik-bin@3.0-5+b3",
+  "homepage": "https://launchpad.net/pybik/",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d045df84876671a20d26ba1e77e1a29729edbebdad38a898f45848dec87780f9",
+  "raw_entry": "Package: pybik-bin\nSource: pybik (3.0-5)\nVersion: 3.0-5+b3\nInstalled-Size: 846\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: amd64\nReplaces: pybik (<< 3.0-5)\nDepends: python3 (<< 3.12), python3 (>= 3.11~), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libgl1, libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5widgets5 (>= 5.11.0~rc1), libstdc++6 (>= 5.2)\nRecommends: pybik\nBreaks: pybik (<< 3.0-5)\nDescription: Rubik's cube game - architecture dependent files\nMulti-Arch: same\nHomepage: https://launchpad.net/pybik/\nDescription-md5: cd85affb658b8a9d6aa1af2d8f00e861\nTag: implemented-in::python, interface::graphical, interface::x11,\n role::app-data, role::program, uitoolkit::qt, x11::application\nSection: games\nPriority: optional\nFilename: pool/main/p/pybik/pybik-bin_3.0-5+b3_amd64.deb\nSize: 230088\nMD5sum: a0457e7c99fe587d934a1f09c3ce7c84\nSHA256: d045df84876671a20d26ba1e77e1a29729edbebdad38a898f45848dec87780f9"
+}

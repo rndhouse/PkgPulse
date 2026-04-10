@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-trust-dns-server+rusqlite-dev@0.22.0-2",
+  "homepage": "http://www.trust-dns.org/index.html",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "3a408e63e84d73be1a53bb5b25e12340beb8845e443faa79cc904a1166c49b65",
+  "raw_entry": "Package: librust-trust-dns-server+rusqlite-dev\nSource: rust-trust-dns-server\nVersion: 0.22.0-2\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-trust-dns-server+sqlite-dev (= 0.22.0-2), librust-trust-dns-server-0+rusqlite-dev (= 0.22.0-2), librust-trust-dns-server-0+sqlite-dev (= 0.22.0-2), librust-trust-dns-server-0.22+rusqlite-dev (= 0.22.0-2), librust-trust-dns-server-0.22+sqlite-dev (= 0.22.0-2), librust-trust-dns-server-0.22.0+rusqlite-dev (= 0.22.0-2), librust-trust-dns-server-0.22.0+sqlite-dev (= 0.22.0-2)\nDepends: librust-trust-dns-server-dev (= 0.22.0-2), librust-rusqlite-0.28+buildtime-bindgen-dev, librust-rusqlite-0.28+default-dev, librust-rusqlite-0.28+time-dev\nDescription: Trust-DNS is a safe and secure DNS server with DNSSec support - feature \"rusqlite\" and 1 more\nMulti-Arch: same\nHomepage: http://www.trust-dns.org/index.html\nDescription-md5: 0aa0033e3963bf9fa3eb3786fcd69be8\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-trust-dns-server/librust-trust-dns-server+rusqlite-dev_0.22.0-2_amd64.deb\nSize: 1520\nMD5sum: 1946b8b187f8a8852f6e2abd194bc39c\nSHA256: 3a408e63e84d73be1a53bb5b25e12340beb8845e443faa79cc904a1166c49b65"
+}

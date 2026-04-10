@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-regex-cn9k23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/regexdevs/cn9k.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d742d2cd3a116732ec1dd10143c6d758345555aa7e45faa2e19204685d5f1ee7",
+  "raw_entry": "Package: librte-regex-cn9k23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 60\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.34), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-common-cnxk23 (>= 22.11), librte-cryptodev23 (>= 18.05), librte-eal23 (>= 22.11), librte-ethdev23 (>= 17.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool-cnxk23 (>= 22.11), librte-mempool23 (>= 18.05), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-pci23 (>= 22.11), librte-rcu23 (>= 19.11), librte-regexdev23 (>= 22.11), librte-ring23 (>= 22.11~rc2), librte-security23 (>= 18.11), librte-telemetry23 (>= 21.08)\nDescription: Data Plane Development Kit (librte-regex-cn9k runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/regexdevs/cn9k.html\nDescription-md5: faa88c118ff31cbf9b03b7fa853b5a6b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-regex-cn9k23_22.11.11-0+deb12u1_amd64.deb\nSize: 19252\nMD5sum: 37655985e63fb5c72f17976888eb5e0c\nSHA256: d742d2cd3a116732ec1dd10143c6d758345555aa7e45faa2e19204685d5f1ee7"
+}

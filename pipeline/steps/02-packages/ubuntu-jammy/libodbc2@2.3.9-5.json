@@ -1,0 +1,8 @@
+{
+  "package_id": "libodbc2@2.3.9-5",
+  "homepage": "http://www.unixodbc.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Hugh McMaster <hugh.mcmaster@outlook.com>",
+  "sha256": "0989b1025380179bbcfd4f11a8d30b31484b1e953cfde4837a7f2547e8fc5665",
+  "raw_entry": "Package: libodbc2\nArchitecture: amd64\nVersion: 2.3.9-5\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: unixodbc\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Hugh McMaster <hugh.mcmaster@outlook.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 460\nDepends: libc6 (>= 2.14), libltdl7 (>= 2.4.6)\nSuggests: odbc-postgresql, tdsodbc\nBreaks: libodbc1 (<< 2.3.9-1~)\nReplaces: libodbc1 (<< 2.3.9-1~)\nFilename: pool/main/u/unixodbc/libodbc2_2.3.9-5_amd64.deb\nSize: 159148\nMD5sum: ba94dfbbde5343937a5c6a3e20b7e385\nSHA1: 4eb5e950711bc0fa523aa4ded819a6967b77fc4c\nSHA256: 0989b1025380179bbcfd4f11a8d30b31484b1e953cfde4837a7f2547e8fc5665\nSHA512: 38eaffead4ee43d1617721550ead620e623cf675951de9ea70ca44f19a94cf8e57d711bef30a4c4b8f2fd672699519559c89c5ed787cef32f9996d885a5b01fe\nHomepage: http://www.unixodbc.org/\nDescription: ODBC Driver Manager library for Unix\nTask: ubuntustudio-video, ubuntustudio-photography, ubuntustudio-graphics, ubuntustudio-publishing, ubuntukylin-desktop\nDescription-md5: 90f65e1ce9ca75cf5973c8778c1615b5"
+}

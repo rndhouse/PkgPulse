@@ -1,0 +1,8 @@
+{
+  "package_id": "crmsh@4.3.1-1ubuntu2",
+  "homepage": "https://crmsh.github.io/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>",
+  "sha256": "38408639c50d8be0eaa47f1893c11884abd27da60985631f580b304c9755685a",
+  "raw_entry": "Package: crmsh\nArchitecture: all\nVersion: 4.3.1-1ubuntu2\nPriority: extra\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 3103\nDepends: gawk, pacemaker-cli-utils, python3-dateutil, python3-lxml, python3-parallax, python3-yaml, python3:any\nRecommends: pacemaker (>= 1.1.12)\nSuggests: bash-completion, csync2, dmidecode, fdisk | util-linux (<< 2.29.2-3~), ocfs2-tools, openssh-server, parted, sbd, ufw, vim-addon-manager\nBreaks: pacemaker (<< 1.1.12)\nReplaces: pacemaker (<< 1.1.12)\nFilename: pool/main/c/crmsh/crmsh_4.3.1-1ubuntu2_all.deb\nSize: 559336\nMD5sum: d4301cdb207bdc26c31536bd2e888fec\nSHA1: 9cfb9b632248f72952fc25a741185d304dbd710f\nSHA256: 38408639c50d8be0eaa47f1893c11884abd27da60985631f580b304c9755685a\nSHA512: 28fbd5a225f1a09a5706509ac1129fd1c4d3be8db7347ce7b09474b788fb59e29411984fb9396fdf94176b2687a731ee0da3ef46dbb0e9535d452b8e3c801bb5\nHomepage: https://crmsh.github.io/\nDescription: CRM shell for the pacemaker cluster manager\nDescription-md5: c5a831ffb32f166ac7366e6706833b86"
+}

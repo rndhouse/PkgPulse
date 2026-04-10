@@ -1,0 +1,8 @@
+{
+  "package_id": "nftables@1.0.6-2+deb12u2",
+  "homepage": "https://www.netfilter.org/",
+  "maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "966ff20ce58c17163a771c02ddbca264291408f94c512bd85dd18da0ebdbe88c",
+  "raw_entry": "Package: nftables\nVersion: 1.0.6-2+deb12u2\nInstalled-Size: 176\nMaintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libnftables1 (= 1.0.6-2+deb12u2), libc6 (>= 2.34), libedit2 (>= 3.1-20130611-0)\nRecommends: netbase\nSuggests: firewalld\nDescription: Program to control packet filtering rules by Netfilter project\nHomepage: https://www.netfilter.org/\nDescription-md5: 24bc0867cd246ced705663120fd62b92\nSection: net\nPriority: important\nFilename: pool/main/n/nftables/nftables_1.0.6-2+deb12u2_amd64.deb\nSize: 70292\nMD5sum: 79577befa1f8df7ecbbebad5a0440cde\nSHA256: 966ff20ce58c17163a771c02ddbca264291408f94c512bd85dd18da0ebdbe88c"
+}

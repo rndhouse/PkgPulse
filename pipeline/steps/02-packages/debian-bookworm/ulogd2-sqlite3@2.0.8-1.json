@@ -1,0 +1,8 @@
+{
+  "package_id": "ulogd2-sqlite3@2.0.8-1",
+  "homepage": "https://www.netfilter.org/projects/ulogd/",
+  "maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ce60a8638f5d685dbf433e1276a2f43e70e9cbd37d22bb699c45e931f69bfa2c",
+  "raw_entry": "Package: ulogd2-sqlite3\nSource: ulogd2\nVersion: 2.0.8-1\nInstalled-Size: 32\nMaintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: ulogd2 (= 2.0.8-1), libc6 (>= 2.34), libsqlite3-0 (>= 3.5.9)\nDescription: SQLite 3 extension to ulogd\nHomepage: https://www.netfilter.org/projects/ulogd/\nDescription-md5: 74d5bdd07aea19a3c1a30cc805e63522\nSection: net\nPriority: optional\nFilename: pool/main/u/ulogd2/ulogd2-sqlite3_2.0.8-1_amd64.deb\nSize: 8552\nMD5sum: 53d59ab8453ce69d809b28692cd9750c\nSHA256: ce60a8638f5d685dbf433e1276a2f43e70e9cbd37d22bb699c45e931f69bfa2c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "dokuwiki@0.0.20220731.a-2",
+  "homepage": "https://www.dokuwiki.org/",
+  "maintainer": "Debian DokuWiki Team <team+dokuwiki@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7c96577fdbb0045efbe47be3f68390fb7302dd938fb9ae3f4c79103be4743f32",
+  "raw_entry": "Package: dokuwiki\nVersion: 0.0.20220731.a-2\nInstalled-Size: 12073\nMaintainer: Debian DokuWiki Team <team+dokuwiki@tracker.debian.org>\nArchitecture: all\nDepends: javascript-common, libjs-jquery, libjs-jquery-cookie, libjs-jquery-ui, libphp-simplepie, php (>= 1:7.2), php-geshi, php-phpseclib (>= 2), php-random-compat, php-xml, ucf, debconf (>= 0.5) | debconf-2.0, perl:any\nRecommends: imagemagick | php-gd, php-cli, php-ldap | php-mysql | php-pgsql, wget\nSuggests: libapache2-mod-xsendfile\nDescription: standards compliant simple to use wiki\nHomepage: https://www.dokuwiki.org/\nDescription-md5: 9be110fceaa730acc784dd3b3fd4abdb\nTag: implemented-in::php, interface::web, protocol::http, role::program,\n web::application, web::wiki, works-with-format::html,\n works-with-format::plaintext, works-with::text\nSection: web\nPriority: optional\nFilename: pool/main/d/dokuwiki/dokuwiki_0.0.20220731.a-2_all.deb\nSize: 1877336\nMD5sum: 02458e3cec2ff18430882b7651ca81bb\nSHA256: 7c96577fdbb0045efbe47be3f68390fb7302dd938fb9ae3f4c79103be4743f32"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "iodine@0.7.0-10+b1",
+  "homepage": "https://code.kryo.se/iodine",
+  "maintainer": "gregor herrmann <gregoa@debian.org>",
+  "original_maintainer": null,
+  "sha256": "54fea8e39f91f41d67e49461b0a8c68f963cab0726a14b020f34a426f90be04a",
+  "raw_entry": "Package: iodine\nSource: iodine (0.7.0-10)\nVersion: 0.7.0-10+b1\nInstalled-Size: 243\nMaintainer: gregor herrmann <gregoa@debian.org>\nArchitecture: amd64\nDepends: debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34), libsystemd0, zlib1g (>= 1:1.1.4), adduser, lsb-base, net-tools, udev | makedev\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: dnsutils, fping | oping, gawk, ipcalc, iproute2, network-manager-iodine, network-manager-iodine-gnome\nDescription: tool for tunneling IPv4 data through a DNS server\nHomepage: https://code.kryo.se/iodine\nDescription-md5: 90270d5a178f538a10192a5f9d79098d\nTag: implemented-in::c, interface::commandline, interface::daemon,\n network::client, network::server, network::vpn, protocol::dns,\n protocol::ip, role::program, scope::utility,\n works-with::network-traffic\nSection: net\nPriority: optional\nFilename: pool/main/i/iodine/iodine_0.7.0-10+b1_amd64.deb\nSize: 84048\nMD5sum: 05f8255ec62e6b52a515e8a6c9466d79\nSHA256: 54fea8e39f91f41d67e49461b0a8c68f963cab0726a14b020f34a426f90be04a"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-all@248+deb12u1",
+  "homepage": null,
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e7681f46341317532b42208b77c56053b929de9f865ffcf836de2827a2246373",
+  "raw_entry": "Package: postgresql-all\nSource: postgresql-common\nVersion: 248+deb12u1\nInstalled-Size: 16\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: all\nDepends: libecpg-dev, libpq-dev, postgresql-common (= 248+deb12u1), postgresql-server-dev-all, postgresql-contrib-15, postgresql-plperl-15, postgresql-plpython3-15, postgresql-pltcl-15\nDescription: metapackage depending on all PostgreSQL server packages\nDescription-md5: 9a0aaba975f82ef14ff2e821d8683975\nSection: database\nPriority: optional\nFilename: pool/main/p/postgresql-common/postgresql-all_248+deb12u1_all.deb\nSize: 10316\nMD5sum: 6c0876dc8432445290b2a06c310d538f\nSHA256: e7681f46341317532b42208b77c56053b929de9f865ffcf836de2827a2246373"
+}

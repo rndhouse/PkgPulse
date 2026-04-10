@@ -1,0 +1,8 @@
+{
+  "package_id": "libvolpack1-dev@1.0b3-9",
+  "homepage": "https://graphics.stanford.edu/software/volpack/",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4a44a0b82e73bc9bcc9b1de70cb0ab8411b3fa2b48ddb11a0b1f5d326ed86c08",
+  "raw_entry": "Package: libvolpack1-dev\nSource: volpack\nVersion: 1.0b3-9\nInstalled-Size: 1912\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libvolpack-dev\nDepends: libvolpack1 (= 1.0b3-9), grap\nConflicts: libvolpack-dev\nDescription: fast volume rendering library (development package)\nHomepage: https://graphics.stanford.edu/software/volpack/\nDescription-md5: 83dadf1197da620bc3f04a05dfe55f8b\nTag: devel::library, field::medicine:imaging, implemented-in::c,\n role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/v/volpack/libvolpack1-dev_1.0b3-9_amd64.deb\nSize: 723464\nMD5sum: 229e9294826a703806b1264d31c0f602\nSHA256: 4a44a0b82e73bc9bcc9b1de70cb0ab8411b3fa2b48ddb11a0b1f5d326ed86c08"
+}

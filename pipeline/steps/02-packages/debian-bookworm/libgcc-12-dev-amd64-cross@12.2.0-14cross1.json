@@ -1,0 +1,8 @@
+{
+  "package_id": "libgcc-12-dev-amd64-cross@12.2.0-14cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "51934acb03f4345c98da94c6b759e6e3246b809f343f2d07795a132c072541ca",
+  "raw_entry": "Package: libgcc-12-dev-amd64-cross\nSource: gcc-12-cross (15)\nVersion: 12.2.0-14cross1\nInstalled-Size: 14284\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nReplaces: libtsan2-amd64-cross (<< 12-20211113-2~)\nDepends: gcc-12-cross-base (>= 12.2.0-14), libgcc-s1-amd64-cross (>= 12.2.0-14cross1), libgomp1-amd64-cross (>= 12.2.0-14cross1), libitm1-amd64-cross (>= 12.2.0-14cross1), libatomic1-amd64-cross (>= 12.2.0-14cross1), libasan8-amd64-cross (>= 12.2.0-14cross1), liblsan0-amd64-cross (>= 12.2.0-14cross1), libtsan2-amd64-cross (>= 12.2.0-14cross1), libubsan1-amd64-cross (>= 12.2.0-14cross1), libquadmath0-amd64-cross (>= 12.2.0-14cross1)\nRecommends: libc6-dev-amd64-cross (>= 2.23-1~)\nBreaks: libtsan2-amd64-cross (<< 12-20211113-2~)\nDescription: GCC support library (development files)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: 4ab7cb439b47e1d0796fbaf8447229ac\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross/libgcc-12-dev-amd64-cross_12.2.0-14cross1_all.deb\nSize: 2436652\nMD5sum: 31f0f665b63003765c0a9a22beb1e089\nSHA256: 51934acb03f4345c98da94c6b759e6e3246b809f343f2d07795a132c072541ca"
+}

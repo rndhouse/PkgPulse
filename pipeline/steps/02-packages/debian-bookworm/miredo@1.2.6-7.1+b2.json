@@ -1,0 +1,8 @@
+{
+  "package_id": "miredo@1.2.6-7.1+b2",
+  "homepage": "http://www.remlab.net/miredo/",
+  "maintainer": "Tomasz Buchert <tomasz@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ad8d4792d9c27271976ef51fbb01cd5f21ba2c3deb1705092feac61970e73532",
+  "raw_entry": "Package: miredo\nSource: miredo (1.2.6-7.1)\nVersion: 1.2.6-7.1+b2\nInstalled-Size: 389\nMaintainer: Tomasz Buchert <tomasz@debian.org>\nArchitecture: amd64\nDepends: iproute2, lsb-base, libc6 (>= 2.34), libcap2 (>= 1:2.10), libjudydebian1\nPre-Depends: adduser, udev | makedev, init-system-helpers (>= 1.54~)\nDescription: Teredo IPv6 tunneling through NATs\nHomepage: http://www.remlab.net/miredo/\nDescription-md5: d7cc95ff4950e05ed1b41e6607fe2698\nTag: implemented-in::c, interface::commandline, interface::daemon,\n network::server, network::vpn, protocol::ipv6, role::program,\n scope::utility, use::routing\nSection: net\nPriority: optional\nFilename: pool/main/m/miredo/miredo_1.2.6-7.1+b2_amd64.deb\nSize: 202568\nMD5sum: 7d31443161dadeec80a187dedda03cdb\nSHA256: ad8d4792d9c27271976ef51fbb01cd5f21ba2c3deb1705092feac61970e73532"
+}

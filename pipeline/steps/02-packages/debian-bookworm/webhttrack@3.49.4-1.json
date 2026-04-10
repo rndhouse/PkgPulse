@@ -1,0 +1,8 @@
+{
+  "package_id": "webhttrack@3.49.4-1",
+  "homepage": "http://www.httrack.com",
+  "maintainer": "Xavier Roche <roche@httrack.com>",
+  "original_maintainer": null,
+  "sha256": "911c6d1a3073166ad275628b015270a0e73de869de288c2a1de281a31968989b",
+  "raw_entry": "Package: webhttrack\nSource: httrack\nVersion: 3.49.4-1\nInstalled-Size: 129\nMaintainer: Xavier Roche <roche@httrack.com>\nArchitecture: amd64\nReplaces: webhttrack-common (<< 3.43.9-2)\nDepends: libc6 (>= 2.34), libhttrack2 (>= 3.49.4), webhttrack-common, iceape-browser | iceweasel | icecat | mozilla | firefox | mozilla-firefox | www-browser | sensible-utils\nSuggests: httrack, httrack-doc\nEnhances: httrack\nBreaks: webhttrack-common (<< 3.43.9-2)\nDescription: Copy websites to your computer, httrack with a Web interface\nMulti-Arch: foreign\nHomepage: http://www.httrack.com\nDescription-md5: f7c1c11c1bf49544d2f00c20bf8c4157\nTag: implemented-in::c, implemented-in::shell, interface::daemon,\n network::server, protocol::http, protocol::ip, protocol::ipv6,\n role::program, use::browsing, use::downloading, use::synchronizing,\n works-with-format::html, works-with::text\nSection: web\nPriority: optional\nFilename: pool/main/h/httrack/webhttrack_3.49.4-1_amd64.deb\nSize: 57516\nMD5sum: 63e5f6a3fbd762fdb3b8dbff8970adc7\nSHA256: 911c6d1a3073166ad275628b015270a0e73de869de288c2a1de281a31968989b"
+}

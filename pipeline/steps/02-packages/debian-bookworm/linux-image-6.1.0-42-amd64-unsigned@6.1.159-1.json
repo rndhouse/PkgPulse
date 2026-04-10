@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-6.1.0-42-amd64-unsigned@6.1.159-1",
+  "homepage": "https://www.kernel.org/",
+  "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dbb9360d4dcee5fa4a5cef18ea1819b93fedf060b979d52c2b2ee9ade6a76084",
+  "raw_entry": "Package: linux-image-6.1.0-42-amd64-unsigned\nSource: linux\nVersion: 6.1.159-1\nInstalled-Size: 399652\nMaintainer: Debian Kernel Team <debian-kernel@lists.debian.org>\nArchitecture: amd64\nReplaces: linux-image-6.1.0-42-amd64\nDepends: kmod, linux-base (>= 4.3~), initramfs-tools (>= 0.120+deb8u2) | linux-initramfs-tool\nRecommends: firmware-linux-free, apparmor\nSuggests: linux-doc-6.1, debian-kernel-handbook, grub-pc | grub-efi-amd64 | extlinux\nConflicts: linux-image-6.1.0-42-amd64\nBreaks: fwupdate (<< 12-7), initramfs-tools (<< 0.120+deb8u2), wireless-regdb (<< 2019.06.03-1~)\nDescription: Linux 6.1 for 64-bit PCs\nHomepage: https://www.kernel.org/\nDescription-md5: 0aa9928538ff7ff0f28e8072ac8b130d\nSection: kernel\nPriority: optional\nFilename: pool/main/l/linux/linux-image-6.1.0-42-amd64-unsigned_6.1.159-1_amd64.deb\nSize: 70142392\nMD5sum: 5cbe76a8527c23c517b5ca2d6a484478\nSHA256: dbb9360d4dcee5fa4a5cef18ea1819b93fedf060b979d52c2b2ee9ade6a76084"
+}

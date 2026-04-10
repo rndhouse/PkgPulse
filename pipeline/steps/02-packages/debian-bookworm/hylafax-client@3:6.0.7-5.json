@@ -1,0 +1,8 @@
+{
+  "package_id": "hylafax-client@3:6.0.7-5",
+  "homepage": "http://www.hylafax.org",
+  "maintainer": "Giuseppe Sacco <eppesuig@debian.org>",
+  "original_maintainer": null,
+  "sha256": "cd684a3f2303dd58166f63bf044c5172b17d8ad56d706c088c627938750bf8b7",
+  "raw_entry": "Package: hylafax-client\nSource: hylafax\nVersion: 3:6.0.7-5\nInstalled-Size: 842\nMaintainer: Giuseppe Sacco <eppesuig@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 5), libtiff6 (>= 4.0.3), zlib1g (>= 1:1.1.4), enscript | libgnomeprint-data, ucf, gsfonts, ghostscript\nPre-Depends: libpaper-utils\nRecommends: netpbm, transfig\nSuggests: mgetty-viewfax\nConflicts: mgetty-fax\nDescription: Flexible client/server fax software - client utilities\nHomepage: http://www.hylafax.org\nDescription-md5: 39c86a73a8f4a79750b1313eb4030112\nTag: hardware::modem, interface::commandline, interface::graphical,\n interface::x11, network::client, role::program, use::transmission,\n works-with::fax, x11::application\nSection: comm\nPriority: optional\nFilename: pool/main/h/hylafax/hylafax-client_6.0.7-5_amd64.deb\nSize: 278220\nMD5sum: 0fe0aa8e6d8c628fbac4314b7afca024\nSHA256: cd684a3f2303dd58166f63bf044c5172b17d8ad56d706c088c627938750bf8b7"
+}

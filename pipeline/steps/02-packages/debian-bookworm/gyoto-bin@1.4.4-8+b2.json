@@ -1,0 +1,8 @@
+{
+  "package_id": "gyoto-bin@1.4.4-8+b2",
+  "homepage": "http://gyoto.obspm.fr",
+  "maintainer": "Debian Astronomy Maintainers <debian-astro-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1e6740324c16beea98c16668582e34a2909e58c3b79ff4c7d54c8782be15873a",
+  "raw_entry": "Package: gyoto-bin\nSource: gyoto (1.4.4-8)\nVersion: 1.4.4-8+b2\nInstalled-Size: 207\nMaintainer: Debian Astronomy Maintainers <debian-astro-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: gyoto (<< 1.1.0~)\nDepends: libboost-mpi1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libcfitsio10 (>= 4.2.0~), libgcc-s1 (>= 3.0), libgyoto8 (>= 1.4.4), libopenmpi3 (>= 4.1.4), libstdc++6 (>= 5.2), libxerces-c3.2\nRecommends: mpi-default-bin, python3-gyoto, python3-opencv\nBreaks: gyoto (<< 1.1.0~)\nDescription: General relativistic ray-tracing command-line interface\nMulti-Arch: allowed\nHomepage: http://gyoto.obspm.fr\nDescription-md5: fb9e88c91468d7e196d13f4494bd0a42\nSection: science\nPriority: optional\nFilename: pool/main/g/gyoto/gyoto-bin_1.4.4-8+b2_amd64.deb\nSize: 126500\nMD5sum: f998328c8a0889a879f8f4482fdbd3df\nSHA256: 1e6740324c16beea98c16668582e34a2909e58c3b79ff4c7d54c8782be15873a"
+}

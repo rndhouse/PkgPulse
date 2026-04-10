@@ -1,0 +1,8 @@
+{
+  "package_id": "libbinutils@2.40-2",
+  "homepage": "https://www.gnu.org/software/binutils/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "fcf55b99e5f8a78f3c8ce9b6957f1024f394cf20c196b100d308a57e43547710",
+  "raw_entry": "Package: libbinutils\nSource: binutils\nVersion: 2.40-2\nInstalled-Size: 2469\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: binutils (<< 2.29-6)\nDepends: libc6 (>= 2.34), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.2.0), binutils-common (= 2.40-2)\nBreaks: binutils (<< 2.29-6)\nDescription: GNU binary utilities (private shared library)\nMulti-Arch: same\nHomepage: https://www.gnu.org/software/binutils/\nDescription-md5: 4b87c5b499514b3b039e5d7ef54f2682\nSection: devel\nPriority: optional\nFilename: pool/main/b/binutils/libbinutils_2.40-2_amd64.deb\nSize: 572104\nMD5sum: 2f1821e05bfa6a85d5132706b622b088\nSHA256: fcf55b99e5f8a78f3c8ce9b6957f1024f394cf20c196b100d308a57e43547710"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-sql-postgres@2.6.0-2",
+  "homepage": "https://github.com/keplerproject/luasql",
+  "maintainer": "Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a06c099cffcc4c364ef1d665052c7cf3573992051ec4413efbafa28870920fa7",
+  "raw_entry": "Package: lua-sql-postgres\nSource: lua-sql\nVersion: 2.6.0-2\nInstalled-Size: 122\nMaintainer: Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: lua5.1-sql-postgres, lua5.2-sql-postgres, lua5.3-sql-postgres, lua5.4-sql-postgres\nDepends: libc6 (>= 2.4), libpq5\nDescription: luasql library for the Lua language\nMulti-Arch: same\nHomepage: https://github.com/keplerproject/luasql\nDescription-md5: fc45b5660e83a34000c49958be933f0b\nLua-Versions: 5.1 5.2 5.3 5.4\nSection: interpreters\nPriority: optional\nFilename: pool/main/l/lua-sql/lua-sql-postgres_2.6.0-2_amd64.deb\nSize: 13216\nMD5sum: 52fa0e845b7fafad5e6abb3d67e319b7\nSHA256: a06c099cffcc4c364ef1d665052c7cf3573992051ec4413efbafa28870920fa7"
+}

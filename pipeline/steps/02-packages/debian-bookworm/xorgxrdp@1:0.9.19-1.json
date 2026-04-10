@@ -1,0 +1,8 @@
+{
+  "package_id": "xorgxrdp@1:0.9.19-1",
+  "homepage": "http://xrdp.sourceforge.net",
+  "maintainer": "Debian Remote Maintainers <debian-remote@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ee4937ae7ee9d8eb0453b0724ee98bb7b62c9e42aec872d7e24f9635a194b9ad",
+  "raw_entry": "Package: xorgxrdp\nVersion: 1:0.9.19-1\nInstalled-Size: 216\nMaintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>\nArchitecture: amd64\nProvides: xorg-driver-input, xorg-driver-video\nDepends: libc6 (>= 2.33), libepoxy0 (>= 1.0), xorg-input-abi-24, xorg-video-abi-25, xserver-xorg-core (>= 2:21.1.1)\nRecommends: xorg\nDescription: Remote Desktop Protocol (RDP) modules for X.org\nHomepage: http://xrdp.sourceforge.net\nDescription-md5: 56d1a375c74aae2447ed22baec7b766a\nSection: net\nPriority: optional\nFilename: pool/main/x/xorgxrdp/xorgxrdp_0.9.19-1_amd64.deb\nSize: 61944\nMD5sum: 07c142c445f3b7405a2d8b866dfb678e\nSHA256: ee4937ae7ee9d8eb0453b0724ee98bb7b62c9e42aec872d7e24f9635a194b9ad"
+}

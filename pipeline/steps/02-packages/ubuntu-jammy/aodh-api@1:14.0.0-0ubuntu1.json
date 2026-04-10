@@ -1,0 +1,8 @@
+{
+  "package_id": "aodh-api@1:14.0.0-0ubuntu1",
+  "homepage": "https://github.com/openstack/aodh",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "PKG OpenStack <openstack-devel@lists.alioth.debian.org>",
+  "sha256": "244391eb355d9985c103de057ed01693373a36aa15c9044ef017c56ba0dd0597",
+  "raw_entry": "Package: aodh-api\nArchitecture: all\nVersion: 1:14.0.0-0ubuntu1\nPriority: optional\nSection: web\nSource: aodh\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: PKG OpenStack <openstack-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 23\nDepends: adduser, apache2 | httpd, libapache2-mod-wsgi-py3, lsb-base, python3-aodh (= 1:14.0.0-0ubuntu1)\nFilename: pool/main/a/aodh/aodh-api_14.0.0-0ubuntu1_all.deb\nSize: 2580\nMD5sum: 5173b78d9dda8d5d9c57b2f4d3394238\nSHA1: 596f83deb1e8ae0c80f60bfece0911954a125637\nSHA256: 244391eb355d9985c103de057ed01693373a36aa15c9044ef017c56ba0dd0597\nSHA512: c2d7be01ae53f884ee807ec6cfd59861a1415a968fd6182d73f90312af26b942ebb205f5e66d2095a6be6e50f7c3623ca83eacd52e867352341f1f3b98d33be3\nHomepage: https://github.com/openstack/aodh\nDescription: OpenStack Telemetry (Ceilometer) Alarming - API server\nDescription-md5: 6b8d05cc8a7eaa3240864a08b5d1cd55"
+}

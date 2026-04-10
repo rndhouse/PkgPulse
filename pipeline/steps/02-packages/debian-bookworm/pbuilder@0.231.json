@@ -1,0 +1,8 @@
+{
+  "package_id": "pbuilder@0.231",
+  "homepage": "https://pbuilder-team.pages.debian.net/pbuilder",
+  "maintainer": "Debian pbuilder maintenance team <team+pbuilder@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ae552ca2d700e0faa04cc1ed29e3b770b4040f06d4b2a7828401372fbec16e0c",
+  "raw_entry": "Package: pbuilder\nVersion: 0.231\nInstalled-Size: 977\nMaintainer: Debian pbuilder maintenance team <team+pbuilder@tracker.debian.org>\nArchitecture: all\nDepends: debootstrap (>= 1.0.97) | cdebootstrap, dpkg-dev (>= 1.17.0), debconf (>= 0.5) | debconf-2.0\nRecommends: devscripts, eatmydata, fakeroot, net-tools | iproute2, sudo\nSuggests: cowdancer, gdebi-core\nDescription: personal package builder for Debian packages\nMulti-Arch: foreign\nHomepage: https://pbuilder-team.pages.debian.net/pbuilder\nDescription-md5: a8198b8566f5ca30b1c95b4df04af8ce\nTag: devel::packaging, interface::commandline, role::program, scope::utility,\n suite::debian, works-with::software:source\nSection: devel\nPriority: optional\nFilename: pool/main/p/pbuilder/pbuilder_0.231_all.deb\nSize: 359812\nMD5sum: e8133d51dcb267f49f4cb66df4f7490a\nSHA256: ae552ca2d700e0faa04cc1ed29e3b770b4040f06d4b2a7828401372fbec16e0c"
+}

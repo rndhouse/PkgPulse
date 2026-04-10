@@ -1,0 +1,8 @@
+{
+  "package_id": "libnum-ocaml-dev@1.4-2",
+  "homepage": "https://github.com/ocaml/num",
+  "maintainer": "Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8460ae70816b2bc5350f94eeccbead34b7b27450c662948692c644a390bc5128",
+  "raw_entry": "Package: libnum-ocaml-dev\nSource: ocaml-num\nVersion: 1.4-2\nInstalled-Size: 588\nMaintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>\nArchitecture: amd64\nReplaces: ocaml-nox (<< 4.08)\nProvides: libnum-ocaml-dev-bq435\nDepends: libnum-ocaml-bq435, ocaml-4.13.1\nRecommends: ocaml-findlib\nBreaks: ocaml-nox (<< 4.08)\nDescription: library for arbitrary-precision and rational arithmetic (development)\nHomepage: https://github.com/ocaml/num\nDescription-md5: 8762f0ab01f1b1ec32e62aa775f7fd59\nSection: ocaml\nPriority: optional\nFilename: pool/main/o/ocaml-num/libnum-ocaml-dev_1.4-2_amd64.deb\nSize: 107176\nMD5sum: a6bc8e089066418b24d2815661544a02\nSHA256: 8460ae70816b2bc5350f94eeccbead34b7b27450c662948692c644a390bc5128"
+}

@@ -1,0 +1,63 @@
+{
+  "requested_owner": "ncbi",
+  "package_count": 18,
+  "canonical_repo_count": 4,
+  "sample_repo_slugs": [
+    "ncbi/SKESA",
+    "ncbi/igblast",
+    "ncbi/ncbi-vdb",
+    "ncbi/sra-tools"
+  ],
+  "sample_package_ids": [
+    "igblast@1.19.0-1+b1",
+    "libncbi-ngs-dev@3.0.3+dfsg-6~deb12u1",
+    "libncbi-ngs3@3.0.3+dfsg-6~deb12u1",
+    "libncbi-vdb-dev@3.0.2+dfsg-2",
+    "libncbi-vdb3@3.0.2+dfsg-2",
+    "libncbi-wvdb-dev@3.0.2+dfsg-2",
+    "libncbi-wvdb3@3.0.2+dfsg-2",
+    "libngs-c++-dev@3.0.3+dfsg-6~deb12u1",
+    "libngs-c++3@3.0.3+dfsg-6~deb12u1",
+    "libngs-java-doc@3.0.3+dfsg-6~deb12u1",
+    "libngs-java@3.0.3+dfsg-6~deb12u1",
+    "libngs-jni@3.0.3+dfsg-6~deb12u1",
+    "libsam-extract-dev@3.0.2+dfsg-2",
+    "libsam-extract3@3.0.2+dfsg-2",
+    "ncbi-vdb-data@3.0.2+dfsg-2",
+    "python3-ngs@3.0.3+dfsg-6~deb12u1",
+    "skesa@2.4.0-6+b1",
+    "sra-toolkit@3.0.3+dfsg-6~deb12u1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "likely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "add_new_responsive_steward",
+      "responsive_steward_name": "NCBI",
+      "responsive_steward_kind": "government",
+      "suggested_responsive_steward_slug": "ncbi",
+      "suggested_primary_github_owner": "ncbi",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [
+        "ncbi.nlm.nih.gov"
+      ],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "US government biomedical institution with a long-lived upstream home."
+    }
+  }
+}

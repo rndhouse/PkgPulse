@@ -1,0 +1,8 @@
+{
+  "package_id": "libmatekbd-dev@1.26.0-1+deb12u1",
+  "homepage": "http://www.mate-desktop.org/",
+  "maintainer": "Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "15cb48cb08dc71cbcf4a6c31eaeff33d194545c1ba619aa06dcb8eb6335c2837",
+  "raw_entry": "Package: libmatekbd-dev\nSource: libmatekbd\nVersion: 1.26.0-1+deb12u1\nInstalled-Size: 117\nMaintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>\nArchitecture: amd64\nReplaces: gir1.2-matekbd (<< 1.18.2-2~)\nDepends: gir1.2-matekbd-1.0 (= 1.26.0-1+deb12u1), libglib2.0-dev, libgtk-3-dev, libmatekbd4 (= 1.26.0-1+deb12u1), libx11-dev, libxklavier-dev\nBreaks: gir1.2-matekbd (<< 1.18.2-2~)\nDescription: MATE library to manage keyboard configuration (development files)\nMulti-Arch: same\nHomepage: http://www.mate-desktop.org/\nDescription-md5: e93ff714a09bcc1f566662d5ddbcdc7a\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libm/libmatekbd/libmatekbd-dev_1.26.0-1+deb12u1_amd64.deb\nSize: 11996\nMD5sum: 61c8a915360dab6d7fc9f6cbc10e2a27\nSHA256: 15cb48cb08dc71cbcf4a6c31eaeff33d194545c1ba619aa06dcb8eb6335c2837"
+}

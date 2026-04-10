@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-azure-storage@20230112+git-1",
+  "homepage": "https://github.com/Azure/azure-sdk-for-python",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e6a04e5dece33dd8ef388887834ac772d9bf254740641c70122b27e8809bebf9",
+  "raw_entry": "Package: python3-azure-storage\nSource: python-azure\nVersion: 20230112+git-1\nInstalled-Size: 6162\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nReplaces: python3-azure (<< 20200130+git-3~)\nDepends: python3-cryptography (>= 2.1.4), python3-azure, python3-isodate, python3-typing-extensions (>= 3.10~), python3:any\nBreaks: python3-azure (<< 20200130+git-3~)\nDescription: Microsoft Azure Storage Library for Python 3.x\nHomepage: https://github.com/Azure/azure-sdk-for-python\nDescription-md5: d4ce158c5633ec1b55eaba006411d3c5\nSection: python\nPriority: optional\nFilename: pool/main/p/python-azure/python3-azure-storage_20230112+git-1_all.deb\nSize: 280324\nMD5sum: b4688d6a9ce416df2194c319759e24c9\nSHA256: e6a04e5dece33dd8ef388887834ac772d9bf254740641c70122b27e8809bebf9"
+}

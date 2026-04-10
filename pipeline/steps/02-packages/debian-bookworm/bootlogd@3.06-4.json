@@ -1,0 +1,8 @@
+{
+  "package_id": "bootlogd@3.06-4",
+  "homepage": "https://github.com/slicer69/sysvinit",
+  "maintainer": "Debian sysvinit maintainers <debian-init-diversity@chiark.greenend.org.uk>",
+  "original_maintainer": null,
+  "sha256": "befab4113055833e2ec324b7f3c19d4808f0fc344e97ad4de0de90d7220a8263",
+  "raw_entry": "Package: bootlogd\nSource: sysvinit\nVersion: 3.06-4\nInstalled-Size: 147\nMaintainer: Debian sysvinit maintainers <debian-init-diversity@chiark.greenend.org.uk>\nArchitecture: amd64\nReplaces: manpages-fr (<< 4.15.0-9~)\nDepends: sysvinit-utils (>= 3.05-1), libc6 (>= 2.34)\nBreaks: manpages-fr (<< 4.15.0-9~)\nDescription: daemon to log boot messages\nHomepage: https://github.com/slicer69/sysvinit\nDescription-md5: bc80b2f9f6a02a2c03f43c25ee93d161\nSection: admin\nPriority: optional\nFilename: pool/main/s/sysvinit/bootlogd_3.06-4_amd64.deb\nSize: 64136\nMD5sum: 6f91417eee990f5ba7a51a03791e7daa\nSHA256: befab4113055833e2ec324b7f3c19d4808f0fc344e97ad4de0de90d7220a8263"
+}

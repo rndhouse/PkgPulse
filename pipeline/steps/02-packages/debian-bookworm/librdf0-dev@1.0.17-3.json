@@ -1,0 +1,8 @@
+{
+  "package_id": "librdf0-dev@1.0.17-3",
+  "homepage": "http://librdf.org/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a91a2dde255560b3c1c9dbf7ba1cd93c37ee16cb5181e866c45dfe452c7ae299",
+  "raw_entry": "Package: librdf0-dev\nSource: redland\nVersion: 1.0.17-3\nInstalled-Size: 2125\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nProvides: librdf-dev\nDepends: libraptor2-dev, librasqal3-dev, librdf0 (= 1.0.17-3)\nRecommends: redland-utils\nSuggests: librdf-perl, librdf-ruby, python-librdf\nConflicts: librdf-dev\nDescription: Redland RDF library development libraries and headers\nHomepage: http://librdf.org/\nDescription-md5: 14505384499a79491ef37cbc367fe9a3\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/r/redland/librdf0-dev_1.0.17-3_amd64.deb\nSize: 237204\nMD5sum: b0a61b9e843e2d9375b0a49bdd3edc6e\nSHA256: a91a2dde255560b3c1c9dbf7ba1cd93c37ee16cb5181e866c45dfe452c7ae299"
+}

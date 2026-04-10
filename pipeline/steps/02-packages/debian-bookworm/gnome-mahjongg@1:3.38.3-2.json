@@ -1,0 +1,8 @@
+{
+  "package_id": "gnome-mahjongg@1:3.38.3-2",
+  "homepage": "https://wiki.gnome.org/Apps/Mahjongg",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "de3bb63136799832ad8f1b21e91b0822464a867466d8112b4de9db8f49a83546",
+  "raw_entry": "Package: gnome-mahjongg\nVersion: 1:3.38.3-2\nInstalled-Size: 4592\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: mahjongg (<< 1:3.7.2)\nDepends: libc6 (>= 2.4), libcairo2 (>= 1.4.10), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.39.90), libgtk-3-0 (>= 3.13.2), librsvg2-2 (>= 2.32.0), dconf-gsettings-backend | gsettings-backend\nRecommends: yelp\nBreaks: mahjongg (<< 1:3.7.2)\nDescription: classic Eastern tile game for GNOME\nHomepage: https://wiki.gnome.org/Apps/Mahjongg\nDescription-md5: adc178a2d2b4ff75c015f3907a755657\nTag: game::board, game::card, implemented-in::vala, interface::graphical,\n interface::x11, role::program, suite::gnome, uitoolkit::gtk,\n use::gameplaying, x11::application\nSection: games\nPriority: optional\nFilename: pool/main/g/gnome-mahjongg/gnome-mahjongg_3.38.3-2_amd64.deb\nSize: 2680304\nMD5sum: dd5527b598a26eec16099bee61a894dc\nSHA256: de3bb63136799832ad8f1b21e91b0822464a867466d8112b4de9db8f49a83546"
+}

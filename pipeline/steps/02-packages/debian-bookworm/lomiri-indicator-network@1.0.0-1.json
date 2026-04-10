@@ -1,0 +1,8 @@
+{
+  "package_id": "lomiri-indicator-network@1.0.0-1",
+  "homepage": "https://gitlab.com/ubports/development/core/lomiri-indicator-network",
+  "maintainer": "Debian UBports Team <team+ubports@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "613b484be944ca9d06e6d4cb9c68696e1d62cd15ec682a0c138a64ffb75d0e85",
+  "raw_entry": "Package: lomiri-indicator-network\nVersion: 1.0.0-1\nInstalled-Size: 2775\nMaintainer: Debian UBports Team <team+ubports@tracker.debian.org>\nArchitecture: amd64\nReplaces: indicator-network-autopilot, indicator-network-tools\nProvides: indicator-network-autopilot, indicator-network-tools\nDepends: dconf-gsettings-backend | gsettings-backend, init-system-helpers (>= 1.52), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.37.0), liblomiri-url-dispatcher0 (>= 0.1.0), libqofono-qt5-0 (>= 0.103), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.14.1), libsecret-1-0 (>= 0.7), libstdc++6 (>= 11), ayatana-indicator-common, network-manager, network-manager-openvpn, network-manager-pptp, suru-icon-theme\nSuggests: ofono, urfkill\nConflicts: chewie, indicator-network-autopilot, indicator-network-tools, indicators-client-plugin-network\nDescription: Systems settings menu service - Network indicator\nMulti-Arch: foreign\nHomepage: https://gitlab.com/ubports/development/core/lomiri-indicator-network\nDescription-md5: 7301689df354816adc5fab7b077ac494\nTag: uitoolkit::qt\nSection: misc\nPriority: optional\nFilename: pool/main/l/lomiri-indicator-network/lomiri-indicator-network_1.0.0-1_amd64.deb\nSize: 624400\nMD5sum: 7aba96b50070765fb2a5d30516ea95ac\nSHA256: 613b484be944ca9d06e6d4cb9c68696e1d62cd15ec682a0c138a64ffb75d0e85"
+}

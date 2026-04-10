@@ -1,0 +1,8 @@
+{
+  "package_id": "bmake@20200710-15+b1",
+  "homepage": "http://www.crufty.net/help/sjg/bmake.html",
+  "maintainer": "Andrej Shadura <andrewsh@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2d553e6519ef00f60121bf975eb576bca67e538bbd6d1a09308e2ccec6957f9d",
+  "raw_entry": "Package: bmake\nSource: bmake (20200710-15)\nVersion: 20200710-15+b1\nInstalled-Size: 931\nMaintainer: Andrej Shadura <andrewsh@debian.org>\nArchitecture: amd64\nReplaces: pmake\nProvides: pmake\nDepends: libc6 (>= 2.34)\nBreaks: pmake (<< 20200710-2)\nDescription: NetBSD make\nMulti-Arch: foreign\nHomepage: http://www.crufty.net/help/sjg/bmake.html\nDescription-md5: 04fe1b256f4b44d75c60c782dc07956b\nTag: devel::buildtools, implemented-in::c, interface::commandline,\n role::program, scope::utility, suite::bsd\nSection: devel\nPriority: optional\nFilename: pool/main/b/bmake/bmake_20200710-15+b1_amd64.deb\nSize: 382652\nMD5sum: b3e563b8504e9ee3190384185638b258\nSHA256: 2d553e6519ef00f60121bf975eb576bca67e538bbd6d1a09308e2ccec6957f9d"
+}

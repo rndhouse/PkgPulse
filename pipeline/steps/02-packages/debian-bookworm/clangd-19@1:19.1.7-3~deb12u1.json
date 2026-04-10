@@ -1,0 +1,8 @@
+{
+  "package_id": "clangd-19@1:19.1.7-3~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b7a95aaf210496bcea38d2729c030343e4f35f26c1a4927ac44c0821dbd9c4a0",
+  "raw_entry": "Package: clangd-19\nSource: llvm-toolchain-19\nVersion: 1:19.1.7-3~deb12u1\nInstalled-Size: 16771\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libabsl20220623 (>= 0~20220623.0-1), libc6 (>= 2.34), libclang-cpp19 (>= 1:19.1.7), libgcc-s1 (>= 3.0), libgrpc++1.51 (>= 1.51.1), libgrpc29 (>= 1.51.1), libllvm19 (= 1:19.1.7-3~deb12u1), libprotobuf32 (>= 3.21.12), libstdc++6 (>= 12), libclang-common-19-dev (= 1:19.1.7-3~deb12u1)\nDescription: Language server that provides IDE-like features to editors\nHomepage: https://www.llvm.org/\nDescription-md5: 9ae9ea58c7af3228199dd96c36ecd0bb\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-19/clangd-19_19.1.7-3~deb12u1_amd64.deb\nSize: 3197528\nMD5sum: a70085cebd294ac33e67ad990ae887b7\nSHA256: b7a95aaf210496bcea38d2729c030343e4f35f26c1a4927ac44c0821dbd9c4a0"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "kde-config-sddm@4:5.27.5-2",
+  "homepage": "https://invent.kde.org/plasma/sddm-kcm",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7e32dd38354aa5d13e7aeb190d1a72de2f1ed522f9dcf64edea5107a031f5f4a",
+  "raw_entry": "Package: kde-config-sddm\nSource: sddm-kcm\nVersion: 4:5.27.5-2\nInstalled-Size: 650\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: qml-module-qtquick-layouts, qml-module-qtquick2, systemsettings, libc6 (>= 2.34), libkf5archive5 (>= 5.102.0~), libkf5authcore5 (>= 5.102.0~), libkf5configcore5 (>= 4.98.0), libkf5configgui5 (>= 4.97.0), libkf5coreaddons5 (>= 5.102.0~), libkf5i18n5 (>= 5.102.0~), libkf5kcmutils5 (>= 5.102.0~), libkf5kiogui5 (>= 5.102.0~), libkf5quickaddons5 (>= 5.102.0~), libkf5service-bin, libkf5service5 (>= 4.96.0), libkf5widgetsaddons5 (>= 4.96.0), libqt5core5a (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~), libqt5qml5 (>= 5.15.2~), libqt5widgets5 (>= 5.15.2~), libstdc++6 (>= 4.1.1)\nDescription: KCM module for SDDM\nHomepage: https://invent.kde.org/plasma/sddm-kcm\nDescription-md5: c4d0e4cd0506a50301b0cbabb884d63f\nTag: admin::configuring, admin::login, implemented-in::c++,\n interface::graphical, interface::x11, role::plugin, scope::utility,\n suite::kde, uitoolkit::qt, use::configuring, x11::application\nSection: kde\nPriority: optional\nFilename: pool/main/s/sddm-kcm/kde-config-sddm_5.27.5-2_amd64.deb\nSize: 106728\nMD5sum: a617005a3b0d7645ca5543ef9e710dc1\nSHA256: 7e32dd38354aa5d13e7aeb190d1a72de2f1ed522f9dcf64edea5107a031f5f4a"
+}

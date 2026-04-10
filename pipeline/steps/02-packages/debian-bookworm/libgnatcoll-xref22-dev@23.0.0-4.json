@@ -1,0 +1,8 @@
+{
+  "package_id": "libgnatcoll-xref22-dev@23.0.0-4",
+  "homepage": "https://github.com/AdaCore/gnatcoll-db",
+  "maintainer": "Nicolas Boulenguez <nicolas@debian.org>",
+  "original_maintainer": null,
+  "sha256": "0e040e06d7bdc35e52aabf27b47a24e9a4dd3a0d5ec08980da02b4ecbefe80ce",
+  "raw_entry": "Package: libgnatcoll-xref22-dev\nSource: libgnatcoll-db\nVersion: 23.0.0-4\nInstalled-Size: 4314\nMaintainer: Nicolas Boulenguez <nicolas@debian.org>\nArchitecture: amd64\nReplaces: libgnatcoll-xref18-dev, libgnatcoll-xref19-dev, libgnatcoll-xref20-dev, libgnatcoll-xref21-dev\nDepends: gnat (<< 13), gnat (>= 12), libgnatcoll-iconv21-dev, libgnatcoll-sql5-dev (= 23.0.0-4), libgnatcoll-sqlite21-dev (= 23.0.0-4), libgnatcoll-xref20 (= 23.0.0-4), libgnatcoll21-dev, libgnatprj10-dev, libxmlada-dom12-dev, libxmlada-input12-dev, libxmlada-sax12-dev, libxmlada-schema12-dev, libxmlada-unicode12-dev\nSuggests: libgnatcoll-db-bin, libgnatcoll-db-doc\nBreaks: libgnatcoll-xref18-dev, libgnatcoll-xref19-dev, libgnatcoll-xref20-dev, libgnatcoll-xref21-dev\nDescription: Ada library for manipulation of Ada cross references\nHomepage: https://github.com/AdaCore/gnatcoll-db\nDescription-md5: 5753a05157f6976a3430d758e30cf37f\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libg/libgnatcoll-db/libgnatcoll-xref22-dev_23.0.0-4_amd64.deb\nSize: 558284\nMD5sum: fa45c31c7ec521a346288b03c0d1420b\nSHA256: 0e040e06d7bdc35e52aabf27b47a24e9a4dd3a0d5ec08980da02b4ecbefe80ce"
+}

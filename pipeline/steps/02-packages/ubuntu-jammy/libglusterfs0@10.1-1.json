@@ -1,0 +1,8 @@
+{
+  "package_id": "libglusterfs0@10.1-1",
+  "homepage": "https://www.gluster.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "sha256": "d23d8b526ff63772c619c2c0a24bfa3e30f1b1e3e5c8653f467c506ee5dfca27",
+  "raw_entry": "Package: libglusterfs0\nArchitecture: amd64\nVersion: 10.1-1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: glusterfs\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Patrick Matthäi <pmatthaei@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 945\nDepends: libc6 (>= 2.34), libssl3 (>= 3.0.0~~alpha1), libuuid1 (>= 2.16), zlib1g (>= 1:1.1.4)\nBreaks: glusterfs-common (<< 5.2-2)\nReplaces: glusterfs-common (<< 5.2-2)\nFilename: pool/main/g/glusterfs/libglusterfs0_10.1-1_amd64.deb\nSize: 287966\nMD5sum: 22bcebd10c821ff7c817f757909756a7\nSHA1: 0ebfff7b9deb9c3b38b6a21b6dc4d0359e7185fd\nSHA256: d23d8b526ff63772c619c2c0a24bfa3e30f1b1e3e5c8653f467c506ee5dfca27\nSHA512: 2c72ecdeb1b27c063f5eca9a887e422ff1a559ef7a916ce6d36952709cd361e7ffceccb8e5546f6cbab2dd2e98bfacde6b592e017e3bad8e795627c9c5ebd338\nHomepage: https://www.gluster.org/\nDescription: GlusterFS shared library\nTask: samba-server, ubuntu-desktop-raspi, ubuntukylin-desktop\nDescription-md5: e193712a1326598b9106f58e985f3ef9"
+}

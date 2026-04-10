@@ -1,0 +1,8 @@
+{
+  "package_id": "libwinpr2-2@2.6.1+dfsg1-3ubuntu1",
+  "homepage": "https://www.freerdp.com/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Remote Maintainers <debian-remote@lists.debian.org>",
+  "sha256": "67e70061bb932024be779c19a2d5fb9910cf96359bd2adebc746f31625c021a8",
+  "raw_entry": "Package: libwinpr2-2\nArchitecture: amd64\nVersion: 2.6.1+dfsg1-3ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: freerdp2\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1226\nDepends: libc6 (>= 2.34), libicu70 (>= 70.1-1~), libssl3 (>= 3.0.0~~alpha1), libsystemd0\nSuggests: freerdp2-x11\nBreaks: libwinpr2 (<< 2.0.0~git20170725.1.1648deb+dfsg1-1~)\nReplaces: libwinpr2 (<< 2.0.0~git20170725.1.1648deb+dfsg1-1~)\nFilename: pool/main/f/freerdp2/libwinpr2-2_2.6.1+dfsg1-3ubuntu1_amd64.deb\nSize: 353690\nMD5sum: 390fb9d70637b9858dde19f52dc67ba9\nSHA1: 021d0fe0f12eb572e1a770712e4c3e701535952d\nSHA256: 67e70061bb932024be779c19a2d5fb9910cf96359bd2adebc746f31625c021a8\nSHA512: 63b9ec05bfd99f86d19716a6b6e532d215900c17b4135e3194b333908eb2a6ae4d0fcd6819e922b3a2209d14085c4dcd41c3f990b40f6bf7c526bfa5cda1dddf\nHomepage: https://www.freerdp.com/\nDescription: Windows Portable Runtime library\nTask: ubuntu-desktop-minimal, ubuntu-desktop, kubuntu-desktop, kubuntu-full, ubuntukylin-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: ba24d72be04c6d8ac64c08c50d43caaf"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libmaven-resolver-transport-http-java@1.6.3-1",
+  "homepage": "https://maven.apache.org/resolver/index.html",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cbff61bb5519cfb5abbf672af21f1486682058566f82d1109185efca7abed137",
+  "raw_entry": "Package: libmaven-resolver-transport-http-java\nSource: maven-resolver\nVersion: 1.6.3-1\nInstalled-Size: 66\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libmaven-resolver-java (<< 1.1.0-3~)\nDepends: libhttpclient-java, libmaven-resolver-java, libslf4j-java\nBreaks: libmaven-resolver-java (<< 1.1.0-3~)\nDescription: Library to handle Java artifact repositories (HTTP transport)\nHomepage: https://maven.apache.org/resolver/index.html\nDescription-md5: 9ead610d3acd350162a6e699972c9a52\nSection: java\nPriority: optional\nFilename: pool/main/m/maven-resolver/libmaven-resolver-transport-http-java_1.6.3-1_all.deb\nSize: 35948\nMD5sum: e2dcac38f745fb408cf20c587e44b231\nSHA256: cbff61bb5519cfb5abbf672af21f1486682058566f82d1109185efca7abed137"
+}

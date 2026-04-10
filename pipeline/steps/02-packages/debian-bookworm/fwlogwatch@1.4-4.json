@@ -1,0 +1,8 @@
+{
+  "package_id": "fwlogwatch@1.4-4",
+  "homepage": "http://fwlogwatch.inside-security.de/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "483ea4c2a10b1615af7ca24824ffcbf28afcef894c227b008b07496b65746523",
+  "raw_entry": "Package: fwlogwatch\nVersion: 1.4-4\nInstalled-Size: 480\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: debconf (>= 1.2.0) | debconf-2.0, default-mta | mail-transport-agent, rsyslog | system-log-daemon, libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), zlib1g (>= 1:1.1.4), lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: Firewall log analyzer\nHomepage: http://fwlogwatch.inside-security.de/\nDescription-md5: 9fb0eca840377b5b84c214320b65b9ff\nTag: interface::daemon, network::server, role::program,\n security::log-analyzer, use::scanning, works-with::logfile\nSection: net\nPriority: optional\nFilename: pool/main/f/fwlogwatch/fwlogwatch_1.4-4_amd64.deb\nSize: 152548\nMD5sum: 2f5304be6bdfb34cd9eeae32b22cdec8\nSHA256: 483ea4c2a10b1615af7ca24824ffcbf28afcef894c227b008b07496b65746523"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "audacious@4.2-1",
+  "homepage": "https://www.audacious-media-player.org/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6058f166d1e9f53984e94d9f06c63694824e213ecbc249d2d6eeb02351c6f220",
+  "raw_entry": "Package: audacious\nVersion: 4.2-1\nInstalled-Size: 1485\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nDepends: audacious-plugins (>= 4.2), default-dbus-session-bus | dbus-session-bus | dbus-x11, gtk2-engines-pixbuf, libaudcore5 (= 4.2-1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.37.3), libstdc++6 (>= 12)\nRecommends: unzip\nDescription: small and fast audio player which supports lots of formats\nHomepage: https://www.audacious-media-player.org/\nDescription-md5: 2448b9b8910f8d08dd29bbbac89d54cd\nTag: field::arts, implemented-in::c, interface::graphical, interface::x11,\n role::program, scope::application, sound::player, uitoolkit::gtk,\n use::learning, use::playing, works-with-format::mp3,\n works-with-format::oggvorbis, works-with::audio, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/a/audacious/audacious_4.2-1_amd64.deb\nSize: 245552\nMD5sum: 3260fe1b46072b2eab4125de31724e94\nSHA256: 6058f166d1e9f53984e94d9f06c63694824e213ecbc249d2d6eeb02351c6f220"
+}

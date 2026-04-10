@@ -1,0 +1,8 @@
+{
+  "package_id": "texlive-publishers@2022.20230122-4",
+  "homepage": "http://www.tug.org/texlive/",
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b58dad3a25c55c9347c51a8b384c47194f2b2e37a5f3dca893d9794396813610",
+  "raw_entry": "Package: texlive-publishers\nSource: texlive-extra\nVersion: 2022.20230122-4\nInstalled-Size: 60787\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: all\nDepends: tex-common (>= 6.13), texlive-base (>= 2022.20220405), texlive-latex-base (>= 2022.20220405), texlive-latex-recommended (>= 2022.20220405)\nRecommends: texlive-latex-extra\nSuggests: texlive-publishers-doc\nBreaks: texlive-base (<< 2022.20220405), texlive-latex-extra (<< 2018.20181213)\nDescription: TeX Live: Publisher styles, theses, etc.\nMulti-Arch: foreign\nHomepage: http://www.tug.org/texlive/\nDescription-md5: b5ecb9804d7ceac9cd3024389927f254\nTag: role::plugin, use::typesetting, works-with-format::tex, works-with::text\nSection: tex\nPriority: optional\nFilename: pool/main/t/texlive-extra/texlive-publishers_2022.20230122-4_all.deb\nSize: 21142928\nMD5sum: 861c58a7a1e0d8802b6ac950dd7170bc\nSHA256: b58dad3a25c55c9347c51a8b384c47194f2b2e37a5f3dca893d9794396813610"
+}

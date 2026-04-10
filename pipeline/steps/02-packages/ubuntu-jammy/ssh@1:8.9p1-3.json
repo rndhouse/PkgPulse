@@ -1,0 +1,8 @@
+{
+  "package_id": "ssh@1:8.9p1-3",
+  "homepage": "http://www.openssh.com/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>",
+  "sha256": "ef197ca4ecca6fc67105cbd0b4a22ce061a719a28a8064c6fe3e05e7dd73342a",
+  "raw_entry": "Package: ssh\nArchitecture: all\nVersion: 1:8.9p1-3\nMulti-Arch: foreign\nPriority: optional\nSection: net\nSource: openssh\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian OpenSSH Maintainers <debian-ssh@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 130\nPre-Depends: dpkg (>= 1.17.5)\nDepends: openssh-client (>= 1:8.9p1-3), openssh-server (>= 1:8.9p1-3)\nFilename: pool/main/o/openssh/ssh_8.9p1-3_all.deb\nSize: 4834\nMD5sum: ce81f794b44e36f1825767124af9bf85\nSHA1: e7c7f11d867465e563c4e779c8a2cfe27d462ae4\nSHA256: ef197ca4ecca6fc67105cbd0b4a22ce061a719a28a8064c6fe3e05e7dd73342a\nSHA512: 5e31d33f147c398fc9fd848c935c831b50faad900c6d4efcedd467799607a98741345e7003512e2c6b1d406e61840cf476fa2f1b4f31cb43670ed706115a9f10\nHomepage: http://www.openssh.com/\nDescription: secure shell client and server (metapackage)\nDescription-md5: b00e309365895c14a10af55945efb136"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libcod-tools-perl@3.7.0+dfsg-1+b3",
+  "homepage": "https://wiki.crystallography.net/cod-tools",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "656fcd41ae4e17d69b2478811543af642bcc193c1f28d0d6ffebbb7e3e37f468",
+  "raw_entry": "Package: libcod-tools-perl\nSource: cod-tools (3.7.0+dfsg-1)\nVersion: 3.7.0+dfsg-1+b3\nInstalled-Size: 2184\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: cod-tools (<< 3), libcod-cif-parser-bison-perl, libcod-cif-parser-yapp-perl, libcod-precision-perl, libcod-usermessage-perl\nDepends: libclone-perl, libdata-compare-perl, libdate-calc-perl, libdatetime-format-rfc3339-perl, libdbi-perl, libdigest-sha-perl, libhtml-parser-perl, libjson-perl, liblist-moreutils-perl, libparse-yapp-perl, libtext-unidecode-perl, perl (>= 5.36.0-7), perlapi-5.36.0, libc6 (>= 2.22), libsymspg1 (>= 2.0.2-1+b2)\nBreaks: cod-tools (<< 3), libcod-cif-parser-bison-perl, libcod-cif-parser-yapp-perl, libcod-precision-perl, libcod-usermessage-perl\nDescription: tools for manipulating CIF format files - Perl modules\nHomepage: https://wiki.crystallography.net/cod-tools\nDescription-md5: 18b46b5acdfc59ac95d255c0eac56623\nTag: devel::lang:perl, devel::library, implemented-in::c,\n implemented-in::perl, role::devel-lib\nSection: perl\nPriority: optional\nFilename: pool/main/c/cod-tools/libcod-tools-perl_3.7.0+dfsg-1+b3_amd64.deb\nSize: 289388\nMD5sum: 5e1a45132dffc073ce3eff53777b667e\nSHA256: 656fcd41ae4e17d69b2478811543af642bcc193c1f28d0d6ffebbb7e3e37f468"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libc-bin@2.35-0ubuntu3",
+  "homepage": "https://www.gnu.org/software/libc/libc.html",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "sha256": "0fbbb920bb9b3b24c357cca9035671fcfee5f9ed49175f6145db979406dbc532",
+  "raw_entry": "Package: libc-bin\nArchitecture: amd64\nVersion: 2.35-0ubuntu3\nMulti-Arch: foreign\nPriority: required\nEssential: yes\nSection: libs\nSource: glibc\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2537\nDepends: libc6 (>> 2.35), libc6 (<< 2.36)\nSuggests: manpages\nFilename: pool/main/g/glibc/libc-bin_2.35-0ubuntu3_amd64.deb\nSize: 705896\nMD5sum: 08720b976ac1f0d69d1200107412e3c2\nSHA1: b4f20861769289d486ff18d4725d99e98e30d57f\nSHA256: 0fbbb920bb9b3b24c357cca9035671fcfee5f9ed49175f6145db979406dbc532\nSHA512: 93f7b4ddde5fc3e725157ffb1029620c84d09b4cbae50c2f0010073209e9485afd264819e6c4576d28d23769c69b2da189e30d3003050b7f023668005f86be75\nHomepage: https://www.gnu.org/software/libc/libc.html\nDescription: GNU C Library: Binaries\nTask: minimal\nOriginal-Vcs-Browser: https://salsa.debian.org/glibc-team/glibc\nOriginal-Vcs-Git: https://salsa.debian.org/glibc-team/glibc.git\nDescription-md5: 23bffd7c48b5ed8394d07f8132ceb64c"
+}

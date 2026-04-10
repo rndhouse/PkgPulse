@@ -1,0 +1,8 @@
+{
+  "package_id": "gap-core@4.12.1-2",
+  "homepage": "https://www.gap-system.org/",
+  "maintainer": "Bill Allombert <ballombe@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d775cc6468b749da98460da7aaeda7cc83c26a9d77540ec0d30f87b7438d50bb",
+  "raw_entry": "Package: gap-core\nSource: gap\nVersion: 4.12.1-2\nInstalled-Size: 2330\nMaintainer: Bill Allombert <ballombe@debian.org>\nArchitecture: amd64\nProvides: gap-kernel-8\nDepends: libc6 (>= 2.35), libgmp10 (>= 2:6.2.1+dfsg1), libreadline8 (>= 6.0), zlib1g (>= 1:1.2.3.4), gap-libs (= 4.12.1-2)\nRecommends: gap-online-help\nSuggests: gap-doc, gap-dev, gap-transgrp, gap-primgrp, gap-smallgrp\nBreaks: gap-float (<< 0.9.1+ds-6), gap-guava-bin (<< 3.15+ds-2), gap-io (<< 4.7.0+ds-2), gap-openmath (<< 11.5.0+ds-1), gap-scscp (<< 2.3.1+ds-1)\nDescription: GAP computer algebra system, core components\nHomepage: https://www.gap-system.org/\nDescription-md5: e04fbbf7954e09ea6fad5540f2ec8378\nTag: field::mathematics, interface::commandline, role::program,\n scope::utility\nSection: math\nPriority: optional\nFilename: pool/main/g/gap/gap-core_4.12.1-2_amd64.deb\nSize: 790088\nMD5sum: 2651de48dd5c5a0a2819d52680ca9dc8\nSHA256: d775cc6468b749da98460da7aaeda7cc83c26a9d77540ec0d30f87b7438d50bb"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "shim-signed-common@1.44~1+deb12u1+15.8-1~deb12u1",
+  "homepage": null,
+  "maintainer": "Debian EFI Team <debian-efi@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7f7be3b25d27af154e5c83961d0b7b11d6a2188f048ba7fafd932c802facf843",
+  "raw_entry": "Package: shim-signed-common\nSource: shim-signed (1.44~1+deb12u1)\nVersion: 1.44~1+deb12u1+15.8-1~deb12u1\nInstalled-Size: 50\nMaintainer: Debian EFI Team <debian-efi@lists.debian.org>\nArchitecture: all\nReplaces: shim-signed (<< 1.32+15+1533136590.3beb971-5)\nDepends: debconf (>= 0.5) | debconf-2.0, mokutil\nBreaks: shim-signed (<< 1.32+15+1533136590.3beb971-5)\nDescription: Secure Boot chain-loading bootloader (common helper scripts)\nMulti-Arch: foreign\nDescription-md5: fc04b9aecb14375faab7936bb3877fa3\nSection: utils\nPriority: optional\nFilename: pool/main/s/shim-signed/shim-signed-common_1.44~1+deb12u1+15.8-1~deb12u1_all.deb\nSize: 13636\nMD5sum: 9c086c95cc42d5f500a50320c317d9de\nSHA256: 7f7be3b25d27af154e5c83961d0b7b11d6a2188f048ba7fafd932c802facf843"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-modules-bin@1.4.0-11ubuntu2",
+  "homepage": "http://www.linux-pam.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Steve Langasek <vorlon@debian.org>",
+  "sha256": "f31c5367f9cceae3e469ae8c14bf1737c2b250b66189bf2ff5aa55d3d2d92ac3",
+  "raw_entry": "Package: libpam-modules-bin\nArchitecture: amd64\nVersion: 1.4.0-11ubuntu2\nMulti-Arch: foreign\nPriority: required\nSection: admin\nSource: pam\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Steve Langasek <vorlon@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 248\nDepends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), libcrypt1 (>= 1:4.3.0), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~)\nReplaces: libpam-modules (<< 1.1.3-8)\nFilename: pool/main/p/pam/libpam-modules-bin_1.4.0-11ubuntu2_amd64.deb\nSize: 37600\nMD5sum: 42121c8b336b97545530a9146b3740c3\nSHA1: 24b9a693b5da81608528ab80a7e5c6fc35a8a936\nSHA256: f31c5367f9cceae3e469ae8c14bf1737c2b250b66189bf2ff5aa55d3d2d92ac3\nSHA512: 0aa6ca57a5e004458f17a99059aca443d4e7aa18191606710f7bd5c838bd83f4785d2464d3a0c47788320fb87181228e1634b4cfb31a8d9922ac712b673655e1\nHomepage: http://www.linux-pam.org/\nDescription: Pluggable Authentication Modules for PAM - helper binaries\nTask: minimal, server-minimal\nDescription-md5: 25d278fc7450d5202a9a137f71302e58"
+}

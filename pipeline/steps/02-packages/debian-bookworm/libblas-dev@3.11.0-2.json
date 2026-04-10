@@ -1,0 +1,8 @@
+{
+  "package_id": "libblas-dev@3.11.0-2",
+  "homepage": "https://www.netlib.org/lapack/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2092339c55a2dcaff498754cb40076862fbd737aef756f2d6c10eca0c021dee3",
+  "raw_entry": "Package: libblas-dev\nSource: lapack\nVersion: 3.11.0-2\nInstalled-Size: 1040\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libblas.so\nDepends: libblas3 (= 3.11.0-2)\nSuggests: liblapack-doc\nDescription: Basic Linear Algebra Subroutines 3, static library\nMulti-Arch: same\nHomepage: https://www.netlib.org/lapack/\nDescription-md5: da562eb21b2bf3e5296ce3e18fbf8cf4\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/lapack/libblas-dev_3.11.0-2_amd64.deb\nSize: 157716\nMD5sum: 5782bd01a30e9ca75f7e66a07ce6c663\nSHA256: 2092339c55a2dcaff498754cb40076862fbd737aef756f2d6c10eca0c021dee3"
+}

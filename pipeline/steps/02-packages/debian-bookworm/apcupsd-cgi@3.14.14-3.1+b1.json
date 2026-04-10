@@ -1,0 +1,8 @@
+{
+  "package_id": "apcupsd-cgi@3.14.14-3.1+b1",
+  "homepage": "http://www.apcupsd.org/",
+  "maintainer": "Thorsten Alteholz <debian@alteholz.de>",
+  "original_maintainer": null,
+  "sha256": "898b9a907d3119290d339dbed4d0022440a1974a491d1000a08822d02923b0a9",
+  "raw_entry": "Package: apcupsd-cgi\nSource: apcupsd (3.14.14-3.1)\nVersion: 3.14.14-3.1+b1\nInstalled-Size: 222\nMaintainer: Thorsten Alteholz <debian@alteholz.de>\nArchitecture: amd64\nDepends: apcupsd (= 3.14.14-3.1+b1), libc6 (>= 2.34), libgd3 (>= 2.1.0~alpha~)\nSuggests: apache2 | httpd\nDescription: APC UPS Power Management (web interface)\nHomepage: http://www.apcupsd.org/\nDescription-md5: 0288cffcc7dcb455848bf077dd6b3995\nTag: admin::power-management, hardware::power, hardware::power:ups,\n interface::web, network::server, role::program, use::monitor, web::cgi\nSection: web\nPriority: optional\nFilename: pool/main/a/apcupsd/apcupsd-cgi_3.14.14-3.1+b1_amd64.deb\nSize: 85124\nMD5sum: 45e1d6729c2780b3da1fb0a19f2c5747\nSHA256: 898b9a907d3119290d339dbed4d0022440a1974a491d1000a08822d02923b0a9"
+}

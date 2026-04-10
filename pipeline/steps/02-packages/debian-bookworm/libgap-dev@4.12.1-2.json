@@ -1,0 +1,8 @@
+{
+  "package_id": "libgap-dev@4.12.1-2",
+  "homepage": "https://www.gap-system.org/",
+  "maintainer": "Bill Allombert <ballombe@debian.org>",
+  "original_maintainer": null,
+  "sha256": "35521264abf278d4e92061d2b2a460b8b08a471bd16b799e880fe819c4f75e05",
+  "raw_entry": "Package: libgap-dev\nSource: gap\nVersion: 4.12.1-2\nInstalled-Size: 4322\nMaintainer: Bill Allombert <ballombe@debian.org>\nArchitecture: amd64\nReplaces: gap-dev (<< 4.11.0)\nProvides: libgap8-dev\nDepends: libgap8 (= 4.12.1-2), libc-dev\nDescription: GAP computer algebra system, compiler and development files\nMulti-Arch: same\nHomepage: https://www.gap-system.org/\nDescription-md5: 22a6044c4e26a0c625d55ddefa39fbb4\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gap/libgap-dev_4.12.1-2_amd64.deb\nSize: 913968\nMD5sum: c38955a5ff5a69f8f661f235bf5b0352\nSHA256: 35521264abf278d4e92061d2b2a460b8b08a471bd16b799e880fe819c4f75e05"
+}

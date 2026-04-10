@@ -1,0 +1,8 @@
+{
+  "package_id": "policyd-rate-limit@1.0.1.1-2.1+deb12u1",
+  "homepage": "https://pypi.python.org/pypi/policyd-rate-limit",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e5a57b154e510cae6dd1426e616dc1354ca59ab91d7cce2792b4c5c02e66743d",
+  "raw_entry": "Package: policyd-rate-limit\nVersion: 1.0.1.1-2.1+deb12u1\nInstalled-Size: 131\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nDepends: python3-yaml, python3:any, adduser\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: python3-mysqldb, python3-psycopg2\nEnhances: postfix\nDescription: postfix policy daemon limiting the number of mails a user can send\nHomepage: https://pypi.python.org/pypi/policyd-rate-limit\nDescription-md5: edaace419c4f777b1e95c28a134021dd\nSection: mail\nPriority: optional\nFilename: pool/main/p/policyd-rate-limit/policyd-rate-limit_1.0.1.1-2.1+deb12u1_all.deb\nSize: 28228\nMD5sum: dda4a352c246cd902eb3cfe568584133\nSHA256: e5a57b154e510cae6dd1426e616dc1354ca59ab91d7cce2792b4c5c02e66743d"
+}

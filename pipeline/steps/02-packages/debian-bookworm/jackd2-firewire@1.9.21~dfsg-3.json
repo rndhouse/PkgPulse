@@ -1,0 +1,8 @@
+{
+  "package_id": "jackd2-firewire@1.9.21~dfsg-3",
+  "homepage": "https://jackaudio.org/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "137af95e8c95c4e0dede30b3aa37c6251f25e8c12ae8c9bc2c5d1602bc43f9d0",
+  "raw_entry": "Package: jackd2-firewire\nSource: jackd2\nVersion: 1.9.21~dfsg-3\nInstalled-Size: 97\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nReplaces: jackd-firewire\nProvides: jackd-firewire\nDepends: jackd2 (= 1.9.21~dfsg-3), libc6 (>= 2.4), libffado2 (>= 2.4.7), libgcc-s1 (>= 3.0), libjack-jackd2-0 (>= 1.9.10+20150825git1ed50c92~dfsg-5), libstdc++6 (>= 4.6)\nConflicts: jackd-firewire\nDescription: JACK Audio Connection Kit (FFADO backend)\nHomepage: https://jackaudio.org/\nDescription-md5: 28c1415de75be3baea2d78f62a778011\nTag: role::shared-lib\nSection: sound\nPriority: optional\nFilename: pool/main/j/jackd2/jackd2-firewire_1.9.21~dfsg-3_amd64.deb\nSize: 36356\nMD5sum: 50c4a158b01c6433c891d5e26224fc64\nSHA256: 137af95e8c95c4e0dede30b3aa37c6251f25e8c12ae8c9bc2c5d1602bc43f9d0"
+}

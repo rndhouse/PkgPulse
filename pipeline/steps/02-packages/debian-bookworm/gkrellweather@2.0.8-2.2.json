@@ -1,0 +1,8 @@
+{
+  "package_id": "gkrellweather@2.0.8-2.2",
+  "homepage": null,
+  "maintainer": "Norbert Veber <nveber@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f423c8fddb47b7a7f779d6e62d495ae0f6ca51197d08709e699ff9d902bd2d71",
+  "raw_entry": "Package: gkrellweather\nVersion: 2.0.8-2.2\nInstalled-Size: 54\nMaintainer: Norbert Veber <nveber@debian.org>\nArchitecture: amd64\nDepends: gkrellm (>= 1.0.2), perl, wget | libwww-perl, libc6 (>= 2.7), libglib2.0-0 (>= 2.12.0), libgtk2.0-0 (>= 2.8.0)\nDescription: A weather monitor plugin for GKrellM\nDescription-md5: 5b63b846dbf6e0aa1f0b634255ed22bc\nTag: interface::graphical, interface::x11, role::plugin, role::program,\n role::shared-lib, suite::gkrellm, uitoolkit::gtk, use::monitor,\n x11::application\nSection: x11\nPriority: optional\nFilename: pool/main/g/gkrellweather/gkrellweather_2.0.8-2.2_amd64.deb\nSize: 17292\nMD5sum: b3b0105084654c82a5c0d226d013d694\nSHA256: f423c8fddb47b7a7f779d6e62d495ae0f6ca51197d08709e699ff9d902bd2d71"
+}

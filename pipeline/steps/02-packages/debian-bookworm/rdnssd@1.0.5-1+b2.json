@@ -1,0 +1,8 @@
+{
+  "package_id": "rdnssd@1.0.5-1+b2",
+  "homepage": "https://www.remlab.net/ndisc6/",
+  "maintainer": "Bernhard Schmidt <berni@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2095017fd50367dbc5310d758b5bd3255a9685a4ad1c2f9ecf9835c3c9b5df6e",
+  "raw_entry": "Package: rdnssd\nSource: ndisc6 (1.0.5-1)\nVersion: 1.0.5-1+b2\nInstalled-Size: 98\nMaintainer: Bernhard Schmidt <berni@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), lsb-base (>= 3.0-6)\nPre-Depends: adduser, init-system-helpers (>= 1.54~)\nRecommends: resolvconf\nSuggests: ndisc6\nConflicts: network-manager\nDescription: IPv6 recursive DNS server discovery daemon\nHomepage: https://www.remlab.net/ndisc6/\nDescription-md5: 7f6af1fa6e3e8a6e206f1e1d3aa62701\nTag: implemented-in::c, interface::daemon, network::server, protocol::dns,\n role::program\nSection: net\nPriority: optional\nFilename: pool/main/n/ndisc6/rdnssd_1.0.5-1+b2_amd64.deb\nSize: 55872\nMD5sum: 471e2c893790070aafd762e840ea1615\nSHA256: 2095017fd50367dbc5310d758b5bd3255a9685a4ad1c2f9ecf9835c3c9b5df6e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "bind9-dnsutils@1:9.18.41-1~deb12u1",
+  "homepage": "https://www.isc.org/downloads/bind/",
+  "maintainer": "Debian DNS Team <team+dns@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "911a2f67e9554d194f4f84b2a5203047e4de35de885d95d52ee49ae3b0af7157",
+  "raw_entry": "Package: bind9-dnsutils\nSource: bind9\nVersion: 1:9.18.41-1~deb12u1\nInstalled-Size: 502\nMaintainer: Debian DNS Team <team+dns@tracker.debian.org>\nArchitecture: amd64\nProvides: dnsutils\nDepends: bind9-host | host, bind9-libs (= 1:9.18.41-1~deb12u1), libc6 (>= 2.34), libedit2 (>= 2.11-20080614-0), libidn2-0 (>= 2.0.0), libjemalloc2 (>= 3.5.0), libkrb5-3 (>= 1.6.dfsg.2), libprotobuf-c1 (>= 1.0.0)\nConflicts: bind-dnsutils (<< 1:9.13.6~), dnsutils (<< 1:9.13.6~)\nBreaks: bind-dnsutils (<< 1:9.13.6~), dnsutils (<< 1:9.13.6~)\nDescription: Clients provided with BIND 9\nHomepage: https://www.isc.org/downloads/bind/\nDescription-md5: 41cc23046dad427af742ed10a4568530\nSection: net\nPriority: standard\nFilename: pool/main/b/bind9/bind9-dnsutils_9.18.41-1~deb12u1_amd64.deb\nSize: 155444\nMD5sum: fffd2b22803e1976364fe7d61c54b06f\nSHA256: 911a2f67e9554d194f4f84b2a5203047e4de35de885d95d52ee49ae3b0af7157"
+}

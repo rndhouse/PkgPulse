@@ -1,0 +1,8 @@
+{
+  "package_id": "shishi-kdc@1.0.3-1+b1",
+  "homepage": "https://www.gnu.org/software/shishi/",
+  "maintainer": "Debian Shishi Team <help-shishi@gnu.org>",
+  "original_maintainer": null,
+  "sha256": "7be876be22cb268d5641145f65862287239f1244ed7055776ca7e28dd64d0d67",
+  "raw_entry": "Package: shishi-kdc\nSource: shishi (1.0.3-1)\nVersion: 1.0.3-1+b1\nInstalled-Size: 136\nMaintainer: Debian Shishi Team <help-shishi@gnu.org>\nArchitecture: amd64\nDepends: lsb-base, sgml-base (>= 1.28), libc6 (>= 2.34), libgnutls30 (>= 3.7.5), libshisa0 (>= 0.0.39), libshishi0 (>= 0.0.30)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: shisa, shishi-doc\nDescription: Kerberos v5 Key Distribution Center (KDC) Shishi server daemon\nHomepage: https://www.gnu.org/software/shishi/\nDescription-md5: d6a62b2d8a487ef1bfe216e22414f8f0\nTag: admin::login, admin::user-management, implemented-in::c,\n interface::daemon, network::server, protocol::kerberos, role::program,\n security::authentication, suite::gnu, use::login\nSection: net\nPriority: optional\nFilename: pool/main/s/shishi/shishi-kdc_1.0.3-1+b1_amd64.deb\nSize: 65908\nMD5sum: 49561ebcd7a11932c9a01acc20621c81\nSHA256: 7be876be22cb268d5641145f65862287239f1244ed7055776ca7e28dd64d0d67"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-pydevd@2.9.5+ds-4",
+  "homepage": "https://github.com/fabioz/PyDev.Debugger/",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d6f518e0b36df4c050e3ce4e9cd9e7ef78c353dec7bbad04e3670a0383750835",
+  "raw_entry": "Package: python3-pydevd\nSource: pydevd\nVersion: 2.9.5+ds-4\nInstalled-Size: 2881\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: amd64\nReplaces: python3-omegaconf (<< 2.2.2-1)\nDepends: gdb, python3-bytecode (>= 0.14.0-2), python3-coverage, python3 (<< 3.12), python3 (>= 3~), python3:any, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 4.1.1)\nSuggests: pydevd\nBreaks: python3-debugpy (<< 1.6.3+git20221103.a2a3328+ds), python3-omegaconf (<< 2.2.2-1)\nDescription: Debugger used by debugpy (command line script)\nHomepage: https://github.com/fabioz/PyDev.Debugger/\nDescription-md5: 5d329861498dfdf4ba0a0f2a43c87b35\nSection: python\nPriority: optional\nFilename: pool/main/p/pydevd/python3-pydevd_2.9.5+ds-4_amd64.deb\nSize: 476088\nMD5sum: eadfb828087a6191a7cd40369fef0b36\nSHA256: d6f518e0b36df4c050e3ce4e9cd9e7ef78c353dec7bbad04e3670a0383750835"
+}

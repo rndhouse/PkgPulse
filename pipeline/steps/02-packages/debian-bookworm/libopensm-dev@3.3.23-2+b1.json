@@ -1,0 +1,8 @@
+{
+  "package_id": "libopensm-dev@3.3.23-2+b1",
+  "homepage": "https://github.com/linux-rdma/opensm",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "16e4bfd3e2e112bae0e5620635d4529e261b26d63d82e0a6f7f8a00e25ffd45f",
+  "raw_entry": "Package: libopensm-dev\nSource: opensm (3.3.23-2)\nVersion: 3.3.23-2+b1\nInstalled-Size: 1522\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nReplaces: libopensm2-dev\nDepends: libopensm9 (= 3.3.23-2+b1), libosmcomp5 (= 3.3.23-2+b1), libosmvendor5 (= 3.3.23-2+b1)\nConflicts: libopensm2-dev\nDescription: Header files for compiling against libopensm\nHomepage: https://github.com/linux-rdma/opensm\nDescription-md5: 5d0feea0f32be89cc048f5044cb99c7a\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/o/opensm/libopensm-dev_3.3.23-2+b1_amd64.deb\nSize: 210508\nMD5sum: a03d6c908426a3cb4d53927d99018dd3\nSHA256: 16e4bfd3e2e112bae0e5620635d4529e261b26d63d82e0a6f7f8a00e25ffd45f"
+}

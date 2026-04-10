@@ -1,0 +1,8 @@
+{
+  "package_id": "qpdfview@0.5.0+ds-2",
+  "homepage": "https://launchpad.net/qpdfview",
+  "maintainer": "Louis-Philippe Véronneau <pollo@debian.org>",
+  "original_maintainer": null,
+  "sha256": "009b4653a984317082569c0c8627799165b5aae0ea9b78ead26d8eacceeb6958",
+  "raw_entry": "Package: qpdfview\nVersion: 0.5.0+ds-2\nInstalled-Size: 1221\nMaintainer: Louis-Philippe Véronneau <pollo@debian.org>\nArchitecture: amd64\nProvides: pdf-viewer\nDepends: libc6 (>= 2.34), libcups2 (>= 1.4.0), libgcc-s1 (>= 3.0), libqt5concurrent5 (>= 5.6.0~rc), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.14.1), libqt5gui5 (>= 5.12.2) | libqt5gui5-gles (>= 5.12.2), libqt5printsupport5 (>= 5.0.2), libqt5sql5 (>= 5.0.2), libqt5widgets5 (>= 5.11.0~rc1), libstdc++6 (>= 4.1.1), libsynctex2 (>= 2022.20220321.62855), hicolor-icon-theme, libqt5sql5-sqlite, libqt5svg5, qpdfview-pdf-poppler-plugin\nRecommends: qpdfview-djvu-plugin (= 0.5.0+ds-2), qpdfview-ps-plugin (= 0.5.0+ds-2), qpdfview-translations (= 0.5.0+ds-2)\nDescription: tabbed document viewer\nHomepage: https://launchpad.net/qpdfview\nDescription-md5: a7669513c45a48c399bf2ea24373c5aa\nTag: uitoolkit::qt\nSection: graphics\nPriority: optional\nFilename: pool/main/q/qpdfview/qpdfview_0.5.0+ds-2_amd64.deb\nSize: 347660\nMD5sum: 71d956196f514c1b85aeb2a59a01169d\nSHA256: 009b4653a984317082569c0c8627799165b5aae0ea9b78ead26d8eacceeb6958"
+}

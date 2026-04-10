@@ -1,0 +1,8 @@
+{
+  "package_id": "pgqd@3.5-1",
+  "homepage": "https://github.com/pgq/pgqd",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "da6dbe18e2af78dc3aa68f6b02fcaae7fe72904d74ba5401de75b09e55df8172",
+  "raw_entry": "Package: pgqd\nVersion: 3.5-1\nInstalled-Size: 106\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nReplaces: skytools3-ticker\nDepends: lsb-base, postgresql-common, libc6 (>= 2.34), libevent-2.1-7 (>= 2.1.8-stable), libpq5\nConflicts: skytools3-ticker (<< 3.3)\nDescription: Queue maintenance daemon for PgQ\nHomepage: https://github.com/pgq/pgqd\nDescription-md5: 84f5c20928790b58bdde69e97e9b84ec\nSection: database\nPriority: optional\nFilename: pool/main/p/pgqd/pgqd_3.5-1_amd64.deb\nSize: 31720\nMD5sum: 52eebdb6e903efc07406ca8f8c803afe\nSHA256: da6dbe18e2af78dc3aa68f6b02fcaae7fe72904d74ba5401de75b09e55df8172"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libaccountsservice0@22.08.8-6",
+  "homepage": "https://www.freedesktop.org/wiki/Software/AccountsService/",
+  "maintainer": "Debian freedesktop.org maintainers <pkg-freedesktop-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b8ae60fe5bece85e21ef4ecba5758fa0c5b2c8852e0ab2461e2c4e6ad4a322b6",
+  "raw_entry": "Package: libaccountsservice0\nSource: accountsservice\nVersion: 22.08.8-6\nInstalled-Size: 224\nMaintainer: Debian freedesktop.org maintainers <pkg-freedesktop-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libcrypt1 (>= 1:4.1.0), libglib2.0-0 (>= 2.63.5), libsystemd0 (>= 209)\nBreaks: accountsservice (<< 0.6.5)\nDescription: query and manipulate user account information - shared libraries\nMulti-Arch: same\nHomepage: https://www.freedesktop.org/wiki/Software/AccountsService/\nDescription-md5: d536aa425d73c3ead2f37bd9a771e648\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/a/accountsservice/libaccountsservice0_22.08.8-6_amd64.deb\nSize: 54268\nMD5sum: f31c754728634f4603ecb57fb1d5bc6e\nSHA256: b8ae60fe5bece85e21ef4ecba5758fa0c5b2c8852e0ab2461e2c4e6ad4a322b6"
+}

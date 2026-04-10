@@ -1,0 +1,8 @@
+{
+  "package_id": "xen-utils-4.17@4.17.5+72-g01140da4e8-1",
+  "homepage": "https://xenproject.org/",
+  "maintainer": "Debian Xen Team <pkg-xen-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2e0dc8bf6f08bd655b58ed1150ff97790637b641c79f9c8331ee242d651ae935",
+  "raw_entry": "Package: xen-utils-4.17\nSource: xen\nVersion: 4.17.5+72-g01140da4e8-1\nInstalled-Size: 9686\nMaintainer: Debian Xen Team <pkg-xen-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: xen-utils\nDepends: libc6 (>= 2.35), libncurses6 (>= 6), libtinfo6 (>= 6), libxencall1 (>= 4.17.5+72-g01140da4e8), libxenevtchn1 (>= 4.17.5+72-g01140da4e8), libxenforeignmemory1 (>= 4.17.5+72-g01140da4e8), libxengnttab1 (>= 4.17.5+72-g01140da4e8), libxenmisc4.17 (>= 4.17.5+72-g01140da4e8), libxenstore4 (>= 4.16.0), libxentoollog1 (>= 4.17.5+72-g01140da4e8), libyajl2 (>= 2.0.4), python3:any, python3 (<< 3.12), python3 (>= 3.11~), xen-utils-common (>= 4.17.5+72-g01140da4e8-1)\nRecommends: bridge-utils, xen-hypervisor-4.17, qemu-system-xen (>> 1:7.0+dfsg-6~), grub-xen-host\nSuggests: qemu-utils, seabios, ovmf\nDescription: Xen administrative tools\nHomepage: https://xenproject.org/\nDescription-md5: b44459d6cc56c07cbe6b5cb86d00a952\nTag: uitoolkit::ncurses\nSection: admin\nPriority: optional\nFilename: pool/main/x/xen/xen-utils-4.17_4.17.5+72-g01140da4e8-1_amd64.deb\nSize: 1371184\nMD5sum: 05ec7df14d097f6c3e6a4186d8b6dc35\nSHA256: 2e0dc8bf6f08bd655b58ed1150ff97790637b641c79f9c8331ee242d651ae935"
+}

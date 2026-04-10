@@ -1,0 +1,8 @@
+{
+  "package_id": "libgmock-dev@1.12.1-0.2",
+  "homepage": "https://github.com/google/googletest",
+  "maintainer": "Steve M. Robbins <smr@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ffe5958a13f30657cb5e5af4e24bfa6ab6b633391f1a945607799192b52b4530",
+  "raw_entry": "Package: libgmock-dev\nSource: googletest\nVersion: 1.12.1-0.2\nInstalled-Size: 746\nMaintainer: Steve M. Robbins <smr@debian.org>\nArchitecture: amd64\nReplaces: googletest (<= 1.8.0-8)\nDepends: libgtest-dev (= 1.12.1-0.2)\nConflicts: googletest (<= 1.8.0-8)\nDescription: Google's framework for writing C++ tests\nMulti-Arch: same\nHomepage: https://github.com/google/googletest\nDescription-md5: 802e748703d8cf2b5fa2f078623e1006\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/googletest/libgmock-dev_1.12.1-0.2_amd64.deb\nSize: 131088\nMD5sum: 146b7d726223232355fb2b0484b1aea3\nSHA256: ffe5958a13f30657cb5e5af4e24bfa6ab6b633391f1a945607799192b52b4530"
+}

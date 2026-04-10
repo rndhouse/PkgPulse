@@ -1,0 +1,8 @@
+{
+  "package_id": "cpp-11-mips64-linux-gnuabi64@11.3.0-8cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1284dca71639c6ddea98dac456e8f86007d2c2cfe32d8fd0f9b08e7d2ead3d96",
+  "raw_entry": "Package: cpp-11-mips64-linux-gnuabi64\nSource: gcc-11-cross-mipsen (5+c3)\nVersion: 11.3.0-8cross1\nInstalled-Size: 22201\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nDepends: gcc-11-mips64-linux-gnuabi64-base (= 11.3.0-8cross1), libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg1), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nSuggests: gcc-11-locales (>= 11)\nBreaks: libmagics++-dev (<< 2.28.0-4)\nDescription: GNU C preprocessor\nMulti-Arch: foreign\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-11 (= 11.3.0-8)\nDescription-md5: 64eeeaa44acc99c1667d4babb452b4db\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-11-cross-mipsen/cpp-11-mips64-linux-gnuabi64_11.3.0-8cross1_amd64.deb\nSize: 7502600\nMD5sum: 6333337f94256ee1dcc363091c6c1976\nSHA256: 1284dca71639c6ddea98dac456e8f86007d2c2cfe32d8fd0f9b08e7d2ead3d96"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "barbican-api@2:14.0.0-0ubuntu1",
+  "homepage": "https://github.com/openstack/barbican",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "PKG OpenStack <openstack-devel@lists.alioth.debian.org>",
+  "sha256": "ce51871afcab41ff9317dfc18a849828d8d250579e2b55e720a9e33f060080a8",
+  "raw_entry": "Package: barbican-api\nArchitecture: all\nVersion: 2:14.0.0-0ubuntu1\nPriority: extra\nSection: net\nSource: barbican\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: PKG OpenStack <openstack-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 23\nDepends: apache2 | httpd, libapache2-mod-wsgi-py3, python3-barbican (= 2:14.0.0-0ubuntu1)\nRecommends: apache2 (>= 2.4.6-4~) | httpd\nFilename: pool/main/b/barbican/barbican-api_14.0.0-0ubuntu1_all.deb\nSize: 2332\nMD5sum: 0b864223e8ccd8fe7b40b18aec024c1f\nSHA1: b06b4c9cfe89243258fb39c0f80d8a20de1da42a\nSHA256: ce51871afcab41ff9317dfc18a849828d8d250579e2b55e720a9e33f060080a8\nSHA512: 143da3708e739c38bea2e1b3711d732eb8a5e5c6261c1915afdc9aa445f7cb3f8f7c33a9b16120dfa4fdbfbc226f66352eaa284d9050468c931b59b9cf43d0a0\nHomepage: https://github.com/openstack/barbican\nDescription: OpenStack Key Management Service - API Server\nDescription-md5: 45ee5de8cade7fd161a6c84705a5ef87"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libuwac0-0@2.11.7+dfsg1-6~deb12u1",
+  "homepage": "https://www.freerdp.com/",
+  "maintainer": "Debian Remote Maintainers <debian-remote@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3a48a564349c386dd393582128308efd2a7c44ed0eeb608ebe717760ccb62f79",
+  "raw_entry": "Package: libuwac0-0\nSource: freerdp2\nVersion: 2.11.7+dfsg1-6~deb12u1\nInstalled-Size: 204\nMaintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>\nArchitecture: amd64\nReplaces: libuwac0 (<< 2.0.0~git20170725.1.1648deb+dfsg1-1~), libuwac0-0\nDepends: libc6 (>= 2.34), libfreerdp2-2 (= 2.11.7+dfsg1-6~deb12u1), libwayland-client0 (>= 1.20.0), libwayland-cursor0 (>= 1.0.2), libxkbcommon0 (>= 0.5.0)\nBreaks: libuwac0 (<< 2.0.0~git20170725.1.1648deb+dfsg1-1~), libuwac0-0 (<< 2.11.7+dfsg1-6~deb12u1)\nDescription: Using wayland as a client library\nMulti-Arch: same\nHomepage: https://www.freerdp.com/\nDescription-md5: d2612800bc2de77664aac0c37914b9a6\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/f/freerdp2/libuwac0-0_2.11.7+dfsg1-6~deb12u1_amd64.deb\nSize: 53212\nMD5sum: 2550fdc234da5c6c5b2d053450f9f11a\nSHA256: 3a48a564349c386dd393582128308efd2a7c44ed0eeb608ebe717760ccb62f79"
+}

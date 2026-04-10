@@ -1,0 +1,8 @@
+{
+  "package_id": "hobbit-plugins@20230301",
+  "homepage": "https://salsa.debian.org/debian/hobbit-plugins#readme",
+  "maintainer": "Christoph Berg <myon@debian.org>",
+  "original_maintainer": null,
+  "sha256": "78a334d71f066afe4034eae6f460c4cf8e118d904af8646fd31cae067843079a",
+  "raw_entry": "Package: hobbit-plugins\nVersion: 20230301\nInstalled-Size: 304\nMaintainer: Christoph Berg <myon@debian.org>\nArchitecture: all\nDepends: xymon-client\nRecommends: binutils, dctrl-tools, libfile-slurp-perl, libsort-naturally-perl, libyaml-tiny-perl, lsb-release, lsof, sudo\nSuggests: apt-config-auto-update, bzr, cciss-vol-status, debsums, ethtool, fping, git, ipmitool, iproute2 | net-tools, libdbd-pg-perl, libfile-which-perl, libipc-run-perl, liblist-moreutils-perl, libmojolicious-perl, libnet-dns-perl, libnet-tftp-perl, libpoe-component-irc-perl, libpoe-component-sslify-perl, libtimedate-perl, libxml-twig-perl, megaclisas-status, mercurial, ntp, nvidia-smi, smartmontools, subversion\nEnhances: aptitude, backuppc, dphys-config, mailman, postfix\nDescription: plugins for the Xymon network monitor\nHomepage: https://salsa.debian.org/debian/hobbit-plugins#readme\nDescription-md5: 3d52cc1acc447a5348b7f3b11287e156\nTag: admin::monitoring, hardware::storage, implemented-in::perl,\n implemented-in::shell, protocol::ipv6, protocol::irc, role::plugin,\n role::program, use::monitor, works-with::db, works-with::logfile,\n works-with::mail, works-with::software:package,\n works-with::software:running, works-with::vcs\nSection: net\nPriority: optional\nFilename: pool/main/h/hobbit-plugins/hobbit-plugins_20230301_all.deb\nSize: 69244\nMD5sum: e7dd18f72edfa4136c767f2851c18470\nSHA256: 78a334d71f066afe4034eae6f460c4cf8e118d904af8646fd31cae067843079a"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libext2fs-dev@1.46.5-2ubuntu1",
+  "homepage": "http://e2fsprogs.sourceforge.net",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Theodore Y. Ts'o <tytso@mit.edu>",
+  "sha256": "1fec039e886d0e2157fdba43bc529749c3bf7527dc6f0dcd62b0d8730a6ee9da",
+  "raw_entry": "Package: libext2fs-dev\nArchitecture: amd64\nVersion: 1.46.5-2ubuntu1\nPriority: optional\nSection: libdevel\nSource: e2fsprogs\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Theodore Y. Ts'o <tytso@mit.edu>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1168\nProvides: e2fslibs-dev (= 1.46.5-2ubuntu1)\nDepends: libc6-dev | libc-dev, comerr-dev, libext2fs2 (= 1.46.5-2ubuntu1)\nSuggests: doc-base\nBreaks: e2fslibs-dev (<< 1.43.9-1~)\nReplaces: e2fslibs-dev (<< 1.43.9-1~)\nFilename: pool/main/e/e2fsprogs/libext2fs-dev_1.46.5-2ubuntu1_amd64.deb\nSize: 294092\nMD5sum: faae31de4b353302473774b33a8e8b2e\nSHA1: 1ec2257d5df1e9bee4a10e86780b3dd423cc63cc\nSHA256: 1fec039e886d0e2157fdba43bc529749c3bf7527dc6f0dcd62b0d8730a6ee9da\nSHA512: ea7d52cb76c97d0604e9dfc8690adae023d064283309d3e8a0fc539e145dcc6bfc8f5b773454cedd9f0fbdbb66f0f729e10feed7628d766a525d7279cf41e1e0\nHomepage: http://e2fsprogs.sourceforge.net\nDescription: ext2/ext3/ext4 file system libraries - headers and static libraries\nDescription-md5: 6c413fbf2fbe007c87112b744560fc94"
+}

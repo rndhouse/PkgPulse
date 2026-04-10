@@ -1,0 +1,8 @@
+{
+  "package_id": "fcgiwrap@1.1.0-14+deb12u1",
+  "homepage": "https://github.com/gnosek/fcgiwrap",
+  "maintainer": "Debian fcgiwrap Maintainers <team+fcgiwrap@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "547416e3cce9f51d1f6b3dbedc42028b8f842bfaf068d355102db0058ff02e26",
+  "raw_entry": "Package: fcgiwrap\nVersion: 1.1.0-14+deb12u1\nInstalled-Size: 66\nMaintainer: Debian fcgiwrap Maintainers <team+fcgiwrap@tracker.debian.org>\nArchitecture: amd64\nDepends: lsb-base (>= 3.0-6), systemd | spawn-fcgi (>= 1.6.1), libc6 (>= 2.34), libfcgi0ldbl (>= 2.4.2), libsystemd0\nPre-Depends: init-system-helpers (>= 1.54~)\nEnhances: nginx\nDescription: simple server to run CGI applications over FastCGI\nHomepage: https://github.com/gnosek/fcgiwrap\nDescription-md5: 881efc149d864275058657a87469a456\nSection: web\nPriority: optional\nFilename: pool/main/f/fcgiwrap/fcgiwrap_1.1.0-14+deb12u1_amd64.deb\nSize: 16884\nMD5sum: 1ebbd3ad4737d894fbe906860586fede\nSHA256: 547416e3cce9f51d1f6b3dbedc42028b8f842bfaf068d355102db0058ff02e26"
+}

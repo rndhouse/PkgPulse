@@ -1,0 +1,8 @@
+{
+  "package_id": "jetty9@9.4.57-1.1~deb12u1",
+  "homepage": "http://www.eclipse.org/jetty/",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a9fad50df842e38fb04ad8247c03900f2bd0221bca5a15de95676a5dc2b36d97",
+  "raw_entry": "Package: jetty9\nVersion: 9.4.57-1.1~deb12u1\nInstalled-Size: 748\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: adduser, apache2-utils, default-jre-headless (>= 2:1.8) | java8-runtime-headless, libeclipse-jdt-core-java, libjetty9-extra-java (>= 9.4.57-1.1~deb12u1), libjetty9-java (>= 9.4.57-1.1~deb12u1), sysvinit-utils (>= 3.05-4~)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: authbind\nDescription: Java servlet engine and webserver\nHomepage: http://www.eclipse.org/jetty/\nDescription-md5: 6145995b8766cbb4600d50bf0658018e\nSection: java\nPriority: optional\nFilename: pool/main/j/jetty9/jetty9_9.4.57-1.1~deb12u1_all.deb\nSize: 272780\nMD5sum: bdc50dccf68f1fcdf6e97df33a92565f\nSHA256: a9fad50df842e38fb04ad8247c03900f2bd0221bca5a15de95676a5dc2b36d97"
+}

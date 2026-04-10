@@ -1,0 +1,8 @@
+{
+  "package_id": "zabbix-web-service@1:6.0.14+dfsg-1+b1",
+  "homepage": "http://zabbix.com",
+  "maintainer": "Dmitry Smirnov <onlyjob@debian.org>",
+  "original_maintainer": null,
+  "sha256": "6a14bc6f0393191b380a3da2e2b4f097943f203bcccb665b9ff3f9df6b0f4260",
+  "raw_entry": "Package: zabbix-web-service\nSource: zabbix (1:6.0.14+dfsg-1)\nVersion: 1:6.0.14+dfsg-1+b1\nInstalled-Size: 8902\nMaintainer: Dmitry Smirnov <onlyjob@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), adduser, lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: chromium\nSuggests: logrotate\nDescription: Zabbix network monitoring solution - web-service\nHomepage: http://zabbix.com\nBuilt-Using: golang-1.19 (= 1.19.8-2)\nDescription-md5: e515f8d54ba8245ba999e61f9af910f6\nSection: net\nPriority: optional\nFilename: pool/main/z/zabbix/zabbix-web-service_6.0.14+dfsg-1+b1_amd64.deb\nSize: 2817364\nMD5sum: 01875a8d4d0a427208058461f87c1544\nSHA256: 6a14bc6f0393191b380a3da2e2b4f097943f203bcccb665b9ff3f9df6b0f4260"
+}

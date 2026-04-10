@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-distutils@3.11.2-3",
+  "homepage": null,
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a620b555f301860a08e30534c7e6f7d79818e5e1977bfec39a612e7003074318",
+  "raw_entry": "Package: python3-distutils\nSource: python3-stdlib-extensions\nVersion: 3.11.2-3\nInstalled-Size: 638\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: all\nReplaces: libpython3.6-stdlib (<< 3.6.4~rc1-2), libpython3.7-stdlib (<< 3.7.0~a3-2)\nProvides: python3.11-distutils\nDepends: python3:any (>= 3.10.8-0~), python3:any (<< 3.12), python3-lib2to3 (= 3.11.2-3)\nBreaks: libpython3.10-stdlib (<< 3.10.0~b1), libpython3.6-stdlib (<< 3.6.5~rc1-3), libpython3.7-stdlib (<< 3.7.0~b2-2), libpython3.8-stdlib (<< 3.8.0~b2-5)\nDescription: distutils package for Python 3.x\nMulti-Arch: foreign\nDescription-md5: 5c4d15af3278d80c67612e780bc236c4\nSection: python\nPriority: optional\nFilename: pool/main/p/python3-stdlib-extensions/python3-distutils_3.11.2-3_all.deb\nSize: 130936\nMD5sum: 725a2c5ecc62b45561f7cb22f180e1f8\nSHA256: a620b555f301860a08e30534c7e6f7d79818e5e1977bfec39a612e7003074318"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libvirt-login-shell@9.0.0-4+deb12u2",
+  "homepage": "https://libvirt.org/",
+  "maintainer": "Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f685ca8a3c233805656bf08e9593a295e0b113c8c0d02045097d88255222f389",
+  "raw_entry": "Package: libvirt-login-shell\nSource: libvirt\nVersion: 9.0.0-4+deb12u2\nInstalled-Size: 150\nMaintainer: Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libvirt-clients (<< 6.9.0-2~)\nDepends: libvirt-clients (= 9.0.0-4+deb12u2), libvirt-daemon-driver-lxc (= 9.0.0-4+deb12u2), libvirt0 (= 9.0.0-4+deb12u2), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libglib2.0-0 (>= 2.12.0)\nBreaks: libvirt-clients (<< 6.9.0-2~)\nDescription: Isolate user sessions using LXC containers\nHomepage: https://libvirt.org/\nDescription-md5: b5e830e5771db93ed6a4c1c4f7927c4f\nSection: admin\nPriority: optional\nFilename: pool/main/libv/libvirt/libvirt-login-shell_9.0.0-4+deb12u2_amd64.deb\nSize: 98548\nMD5sum: fe152e5f99582c90a68291aa0740bcc5\nSHA256: f685ca8a3c233805656bf08e9593a295e0b113c8c0d02045097d88255222f389"
+}

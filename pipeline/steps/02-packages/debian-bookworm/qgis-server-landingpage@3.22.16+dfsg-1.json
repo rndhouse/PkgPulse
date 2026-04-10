@@ -1,0 +1,8 @@
+{
+  "package_id": "qgis-server-landingpage@3.22.16+dfsg-1",
+  "homepage": "https://qgis.org/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b4c6b9e6764eef033864d859d05cc404f575eea9d557a4c0723450dba6f093ed",
+  "raw_entry": "Package: qgis-server-landingpage\nSource: qgis\nVersion: 3.22.16+dfsg-1\nInstalled-Size: 3066\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: qgis-server (<< 3.16)\nDepends: qgis-server-bin (= 3.22.16+dfsg-1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqgis-core3.22.16 (>= 3.22.4), libqgis-server3.22.16 (>= 3.22.4), libqt5core5a (>= 5.15.1), libqt5webkit5 (>= 5.212.0~alpha3), libqt5xml5 (>= 5.0.2), libstdc++6 (>= 11)\nBreaks: qgis-server (<< 3.16)\nDescription: QGIS server providing various OGC services (landing page)\nHomepage: https://qgis.org/\nDescription-md5: 104f4d0368b86dc15404dd8c82ca9c0a\nTag: uitoolkit::qt\nSection: science\nPriority: optional\nFilename: pool/main/q/qgis/qgis-server-landingpage_3.22.16+dfsg-1_amd64.deb\nSize: 2887892\nMD5sum: ff14636c55add6847e3a27941a8f81e4\nSHA256: b4c6b9e6764eef033864d859d05cc404f575eea9d557a4c0723450dba6f093ed"
+}

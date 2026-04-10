@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-biopython@1.80+dfsg-4+b1",
+  "homepage": "https://biopython.org",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5888356eff82d5fd535ba4baff9f13dcadd7217fde56e9e1f805c253966923d8",
+  "raw_entry": "Package: python3-biopython\nSource: python-biopython (1.80+dfsg-4)\nVersion: 1.80+dfsg-4+b1\nInstalled-Size: 11325\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: python3-numpy (>= 1:1.22.0), python3-numpy-abi9, python3 (<< 3.12), python3 (>= 3.11~), python3:any, libc6 (>= 2.14), python3-renderpm, python3-reportlab, w3c-sgml-lib\nRecommends: python-biopython-doc (= 1.80+dfsg-4), ncbi-blast+ (>= 2.10.1-3)\nSuggests: python3-tk, bwa, clustalo, clustalw, dialign, dssp (>= 4.0.0), emboss, fasttree, mafft, muscle3, phylip, phyml, prank, probcons, python3-mysqldb, python3-matplotlib, python3-mmtf, python3-pil, python3-rdflib, python3-psycopg2, python3-scipy, raxml, samtools, t-coffee, wise\nBreaks: cnvkit (<< 0.9.7-1~), ncbi-acc-download (<< 0.2.7-2~)\nDescription: Python3 library for bioinformatics\nHomepage: https://biopython.org\nDescription-md5: b0edcac4d61d56d664f586a477d26535\nSection: python\nPriority: optional\nFilename: pool/main/p/python-biopython/python3-biopython_1.80+dfsg-4+b1_amd64.deb\nSize: 1593248\nMD5sum: 87c665539ca8b339a1da0729e2afd5cf\nSHA256: 5888356eff82d5fd535ba4baff9f13dcadd7217fde56e9e1f805c253966923d8"
+}

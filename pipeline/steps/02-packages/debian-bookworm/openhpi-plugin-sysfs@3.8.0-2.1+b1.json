@@ -1,0 +1,8 @@
+{
+  "package_id": "openhpi-plugin-sysfs@3.8.0-2.1+b1",
+  "homepage": "http://openhpi.org",
+  "maintainer": "Mohan Devarajulu <mohan.devarajulu@hpe.com>",
+  "original_maintainer": null,
+  "sha256": "48c7778f292b79bdd91e3a0d5cf7541dd6ba0cd2366de6fe2beb3793e5d45ea5",
+  "raw_entry": "Package: openhpi-plugin-sysfs\nSource: openhpi (3.8.0-2.1)\nVersion: 3.8.0-2.1+b1\nInstalled-Size: 61\nMaintainer: Mohan Devarajulu <mohan.devarajulu@hpe.com>\nArchitecture: amd64\nReplaces: libopenhpi, libopenhpi2, libopenhpi3 (<< 3.8.0-2~)\nDepends: libc6 (>= 2.3.4), libglib2.0-0 (>= 2.12.0), libopenhpi3 (= 3.8.0-2.1+b1), libsysfs2 (>= 2.0.0)\nConflicts: libopenhpi, libopenhpi2\nBreaks: libopenhpi3 (<< 3.8.0-2~)\nDescription: OpenHPI plugin module for the sysfs filesystem\nHomepage: http://openhpi.org\nDescription-md5: 2ba6bbad7cf90a7cb7b3f71e9fb02c68\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/openhpi/openhpi-plugin-sysfs_3.8.0-2.1+b1_amd64.deb\nSize: 34688\nMD5sum: f5c75aadc97f2ded983f8934f35a782d\nSHA256: 48c7778f292b79bdd91e3a0d5cf7541dd6ba0cd2366de6fe2beb3793e5d45ea5"
+}

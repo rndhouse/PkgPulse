@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-netlink-sys+async-io-dev@0.8.3-3",
+  "homepage": "https://github.com/little-dude/netlink",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "09c274a86b3832dbcd9afe3eb54c3dde363c90fd045bc926808a4e35dabc13ec",
+  "raw_entry": "Package: librust-netlink-sys+async-io-dev\nSource: rust-netlink-sys\nVersion: 0.8.3-3\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-netlink-sys-0+async-io-dev (= 0.8.3-3), librust-netlink-sys-0.8+async-io-dev (= 0.8.3-3), librust-netlink-sys-0.8.3+async-io-dev (= 0.8.3-3)\nDepends: librust-netlink-sys-dev (= 0.8.3-3), librust-async-io-1+default-dev (>= 1.3-~~)\nDescription: Netlink sockets, with optional integration with tokio - feature \"async-io\"\nMulti-Arch: same\nHomepage: https://github.com/little-dude/netlink\nDescription-md5: 3d426a6ad13251c967a836f1f82c4509\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-netlink-sys/librust-netlink-sys+async-io-dev_0.8.3-3_amd64.deb\nSize: 1232\nMD5sum: 66e8d1776f67914c8f20382e448e4c70\nSHA256: 09c274a86b3832dbcd9afe3eb54c3dde363c90fd045bc926808a4e35dabc13ec"
+}

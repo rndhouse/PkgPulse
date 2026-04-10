@@ -1,0 +1,8 @@
+{
+  "package_id": "mercurial@6.3.2-1+deb12u1",
+  "homepage": "https://www.mercurial-scm.org/",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d2cbdb636a3650d8f8a9326e8a32b2b76e2cafcd69e237ec4ba8e4ea9816fe9e",
+  "raw_entry": "Package: mercurial\nVersion: 6.3.2-1+deb12u1\nInstalled-Size: 1049\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: amd64\nProvides: python3-mercurial\nDepends: mercurial-common (= 6.3.2-1+deb12u1), ucf (>= 2.0020), python3 (<< 3.12), python3 (>= 3.11~), python3:any, libc6 (>= 2.34)\nRecommends: openssh-client\nSuggests: kdiff3 | kdiff3-qt | kompare | meld | tkcvs | mgdiff, qct\nBreaks: hgsubversion (<= 1.9.3+git20190419+6a6ce-3), hgview-common, mercurial-crecord (<< 0.20151121-2~), mercurial-git (<= 0.8.12-1.2), mercurial-keyring (<= 1.3.0-1), mercurial-server, python-sphinx-patchqueue, qct, trac-mercurial\nDescription: easy-to-use, scalable distributed version control system\nHomepage: https://www.mercurial-scm.org/\nDescription-md5: 01f62ef3bd1477c40a17577e8dcc5e14\nTag: devel::rcs, implemented-in::python, interface::commandline,\n interface::web, network::client, network::server, protocol::http,\n protocol::ssh, protocol::tcp, role::program, scope::application,\n use::storing, use::synchronizing, works-with::software:source,\n works-with::vcs\nSection: vcs\nPriority: optional\nFilename: pool/main/m/mercurial/mercurial_6.3.2-1+deb12u1_amd64.deb\nSize: 335176\nMD5sum: 019b76d7c8e8fd5cd6df5d03b44a160a\nSHA256: d2cbdb636a3650d8f8a9326e8a32b2b76e2cafcd69e237ec4ba8e4ea9816fe9e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libaspell15@0.60.8-4+b1",
+  "homepage": "http://aspell.net/",
+  "maintainer": "Agustin Martin Domingo <agmartin@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a7538e5e4c93a1dc18cbe103c3581dfda9dd783a566bd6e0053ea1068ff6e155",
+  "raw_entry": "Package: libaspell15\nSource: aspell (0.60.8-4)\nVersion: 0.60.8-4+b1\nInstalled-Size: 2249\nMaintainer: Agustin Martin Domingo <agmartin@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libstdc++6 (>= 11)\nRecommends: aspell-en | aspell-dictionary | aspell6a-dictionary\nSuggests: aspell\nConflicts: aspell6-dictionary\nBreaks: aspell-bin (<< 0.60.3-2)\nDescription: GNU Aspell spell-checker runtime library\nMulti-Arch: same\nHomepage: http://aspell.net/\nDescription-md5: 6b1b157cf893a6b279b08af6c2efbd71\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/a/aspell/libaspell15_0.60.8-4+b1_amd64.deb\nSize: 344040\nMD5sum: 16b122eae5a168b8d0647aae18e6d8dc\nSHA256: a7538e5e4c93a1dc18cbe103c3581dfda9dd783a566bd6e0053ea1068ff6e155"
+}

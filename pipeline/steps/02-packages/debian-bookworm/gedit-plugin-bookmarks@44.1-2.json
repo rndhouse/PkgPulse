@@ -1,0 +1,8 @@
+{
+  "package_id": "gedit-plugin-bookmarks@44.1-2",
+  "homepage": "https://wiki.gnome.org/Apps/Gedit#Plugins",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d933d99e73be895e0e81c32d4be65f8c3b2d99ac71da4b38cee0b820cc60f42e",
+  "raw_entry": "Package: gedit-plugin-bookmarks\nSource: gedit-plugins\nVersion: 44.1-2\nInstalled-Size: 237\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: gedit-plugins (<< 3.22.0-2~)\nDepends: gedit (>= 44.2), libc6 (>= 2.4), libglib2.0-0 (>= 2.37.3), libgtk-3-0 (>= 3.11.5), libgtksourceview-4-0 (>= 2.91.4), libpeas-1.0-0 (>= 1.14.1), gedit (<< 45~), gedit-plugins-common (>= 44.1-2)\nEnhances: gedit\nBreaks: gedit-plugins (<< 3.22.0-2~)\nDescription: Bookmarks plugin for gedit\nHomepage: https://wiki.gnome.org/Apps/Gedit#Plugins\nDescription-md5: de9a1c4fa304df59eb5e05e4cb1b2e06\nTag: uitoolkit::gtk\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gedit-plugins/gedit-plugin-bookmarks_44.1-2_amd64.deb\nSize: 30456\nMD5sum: 1e25171680e2c81ddf33bf86f04708aa\nSHA256: d933d99e73be895e0e81c32d4be65f8c3b2d99ac71da4b38cee0b820cc60f42e"
+}

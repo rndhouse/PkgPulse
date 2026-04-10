@@ -1,0 +1,8 @@
+{
+  "package_id": "claws-mail-pdf-viewer@4.1.1-2+b1",
+  "homepage": "https://www.claws-mail.org",
+  "maintainer": "Ricardo Mones <mones@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9d077252e355be5fe688f877c3951579561ef3deba128bdb6119f272ba5379fc",
+  "raw_entry": "Package: claws-mail-pdf-viewer\nSource: claws-mail (4.1.1-2)\nVersion: 4.1.1-2+b1\nInstalled-Size: 360\nMaintainer: Ricardo Mones <mones@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.12.0), libgtk-3-0 (>= 3.16.2), libpoppler-glib8 (>= 0.18.0), claws-mail (= 4.1.1-2+b1)\nRecommends: ghostscript\nDescription: PDF and PostScript attachment viewer for Claws Mail\nMulti-Arch: same\nHomepage: https://www.claws-mail.org\nDescription-md5: 0d8443a0c4b9cabce87b62e22cf4d319\nTag: implemented-in::c, interface::graphical, interface::x11, role::plugin,\n role::program, scope::utility, uitoolkit::gtk, use::viewing,\n works-with-format::pdf, works-with-format::postscript,\n works-with::mail, works-with::text, x11::application\nSection: mail\nPriority: optional\nFilename: pool/main/c/claws-mail/claws-mail-pdf-viewer_4.1.1-2+b1_amd64.deb\nSize: 303100\nMD5sum: 5c194353080fecf56b9d476e636a63f3\nSHA256: 9d077252e355be5fe688f877c3951579561ef3deba128bdb6119f272ba5379fc"
+}

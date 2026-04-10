@@ -1,0 +1,8 @@
+{
+  "package_id": "lib64gcc-12-dev-powerpc-cross@12.2.0-13cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c8d29cca134371042199cd98ff9c27eb0efc1d9f446dd18d5e2c9b75d817bb16",
+  "raw_entry": "Package: lib64gcc-12-dev-powerpc-cross\nSource: gcc-12-cross-ports (12)\nVersion: 12.2.0-13cross1\nInstalled-Size: 6640\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nDepends: gcc-12-cross-base-ports (= 12.2.0-13cross1), lib64gcc-s1-powerpc-cross (>= 12.2.0-13cross1), lib64gomp1-powerpc-cross (>= 12.2.0-13cross1), lib64atomic1-powerpc-cross (>= 12.2.0-13cross1), lib64asan8-powerpc-cross (>= 12.2.0-13cross1), lib64ubsan1-powerpc-cross (>= 12.2.0-13cross1)\nRecommends: libc6-dev-powerpc-cross (>= 2.23-1~)\nDescription: GCC support library (64bit development files)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-13)\nDescription-md5: 44d3aaff7c21b9d5950416cabd2035a0\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-ports/lib64gcc-12-dev-powerpc-cross_12.2.0-13cross1_all.deb\nSize: 788768\nMD5sum: 954e6e5073bc3662b89a06e0c76e06e6\nSHA256: c8d29cca134371042199cd98ff9c27eb0efc1d9f446dd18d5e2c9b75d817bb16"
+}

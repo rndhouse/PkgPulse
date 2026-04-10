@@ -1,0 +1,8 @@
+{
+  "package_id": "obexftp@0.24-9",
+  "homepage": "http://triq.net/obex",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ec1265686d013712e49de0fbd036652a81ff09088f1c191762cb67baabb0e20b",
+  "raw_entry": "Package: obexftp\nVersion: 0.24-9\nInstalled-Size: 132\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: obexfs\nProvides: flexmem, obexfs\nDepends: libc6 (>= 2.34), libfuse2 (>= 2.5), libobexftp0 (>= 0.24), libopenobex2 (>= 1.7.2), fuse\nConflicts: libobexftp1, obexfs\nDescription: file transfer utility for devices that use the OBEX protocol\nHomepage: http://triq.net/obex\nDescription-md5: c7a81da8e8fb9a298e5b4d6cf6a8440c\nTag: admin::file-distribution, network::client, role::program\nSection: comm\nPriority: optional\nFilename: pool/main/o/obexftp/obexftp_0.24-9_amd64.deb\nSize: 31360\nMD5sum: 7a2b6f1c709df1c2834b953185480414\nSHA256: ec1265686d013712e49de0fbd036652a81ff09088f1c191762cb67baabb0e20b"
+}

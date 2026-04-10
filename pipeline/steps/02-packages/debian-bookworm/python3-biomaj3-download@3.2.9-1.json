@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-biomaj3-download@3.2.9-1",
+  "homepage": "https://github.com/genouest/biomaj-download",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "566f1d1035592840be5a04490ca40c54ae6db01066afebc7eb9bbc299caa6e89",
+  "raw_entry": "Package: python3-biomaj3-download\nSource: biomaj3-download\nVersion: 3.2.9-1\nInstalled-Size: 249\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nDepends: python3-bcrypt, python3-biomaj3-core (>= 3.0.26), python3-biomaj3-zipkin, python3-consul, python3-flask, python3-ftputil, python3-humanfriendly, python3-irodsclient, python3-pika, python3-prometheus-client, python3-protobuf, python3-pycurl, python3-redis, python3-requests, python3-simpleeval, python3-tenacity, python3-yaml, python3:any\nSuggests: python3-gunicorn, redis-server\nDescription: BioMAJ download management library\nHomepage: https://github.com/genouest/biomaj-download\nDescription-md5: aada8ee47195cf3aed12eb5b704e37df\nSection: python\nPriority: optional\nFilename: pool/main/b/biomaj3-download/python3-biomaj3-download_3.2.9-1_all.deb\nSize: 51032\nMD5sum: 45b8163e5dfbb5b68c824f4f70b80215\nSHA256: 566f1d1035592840be5a04490ca40c54ae6db01066afebc7eb9bbc299caa6e89"
+}

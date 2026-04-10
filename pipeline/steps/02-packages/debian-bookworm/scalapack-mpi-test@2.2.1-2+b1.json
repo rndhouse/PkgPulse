@@ -1,0 +1,8 @@
+{
+  "package_id": "scalapack-mpi-test@2.2.1-2+b1",
+  "homepage": "http://www.netlib.org/scalapack/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "160e1c7d959c104ff14c926c9515f164db53fea4d81907e197f4801e14303f0b",
+  "raw_entry": "Package: scalapack-mpi-test\nSource: scalapack (2.2.1-2)\nVersion: 2.2.1-2+b1\nInstalled-Size: 19509\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: blacs-mpi-test, scalapack-mpich-test\nProvides: blacs-mpi-test, scalapack-mpich-test\nDepends: scalapack-test-common, libblas3 | libblas.so.3, libc6 (>= 2.34), libgcc-s1 (>= 4.0), libgfortran5 (>= 8), liblapack3 | liblapack.so.3, libmpich12 (>= 4.0.2-3+b1), libopenmpi3 (>= 4.1.4), libscalapack-mpich2.2 (>= 2.2.1), libscalapack-openmpi2.2 (>= 2.2.1)\nRecommends: cmake\nSuggests: scalapack-doc\nConflicts: scalapack-mpich-test\nDescription: Scalable Linear Algebra Package - Test files for MPI\nMulti-Arch: same\nHomepage: http://www.netlib.org/scalapack/\nDescription-md5: 7e87e96a634d9634a50130dca294d269\nSection: math\nPriority: optional\nFilename: pool/main/s/scalapack/scalapack-mpi-test_2.2.1-2+b1_amd64.deb\nSize: 2008860\nMD5sum: b364273b272d16f54fd2cc26662a9f2e\nSHA256: 160e1c7d959c104ff14c926c9515f164db53fea4d81907e197f4801e14303f0b"
+}

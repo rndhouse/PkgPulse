@@ -1,0 +1,8 @@
+{
+  "package_id": "bzflag-client@2.4.26-1",
+  "homepage": "https://www.bzflag.org/",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2f9361afe981c37163ca4126f7085372df9b36e3ee4794dfcb0931abb1611067",
+  "raw_entry": "Package: bzflag-client\nSource: bzflag\nVersion: 2.4.26-1\nInstalled-Size: 2772\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: bzflag-data (<< 2.4.0)\nDepends: bzflag-data (>= 2.4.26-1), libc-ares2 (>= 1.7.0), libc6 (>= 2.35), libcurl3-gnutls (>= 7.16.2), libgcc-s1 (>= 3.0), libgl1, libglew2.2 (>= 2.2.0-4+b1), libglu1-mesa | libglu1, libsdl2-2.0-0 (>= 2.0.12), libstdc++6 (>= 11), zlib1g (>= 1:1.2.0)\nSuggests: bzflag-server\nBreaks: bzflag-data (<< 2.4.0)\nDescription: 3D first person tank battle game -- client\nHomepage: https://www.bzflag.org/\nDescription-md5: ec93b0737ea3292c2bf204ecf9335f3f\nTag: game::arcade, game::fps, game::simulation, interface::graphical,\n interface::x11, role::program, uitoolkit::sdl, use::gameplaying,\n x11::application\nSection: games\nPriority: optional\nFilename: pool/main/b/bzflag/bzflag-client_2.4.26-1_amd64.deb\nSize: 987000\nMD5sum: 71e737b82e0e25ab4a78af15a248d324\nSHA256: 2f9361afe981c37163ca4126f7085372df9b36e3ee4794dfcb0931abb1611067"
+}

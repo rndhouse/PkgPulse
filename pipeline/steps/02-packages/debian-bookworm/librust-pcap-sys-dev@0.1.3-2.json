@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-pcap-sys-dev@0.1.3-2",
+  "homepage": "https://github.com/jmmk/rustcap",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "b077e3b20d6b312120b2bedbf6352d364fa8631ececcf348f1a69e10ffacd79d",
+  "raw_entry": "Package: librust-pcap-sys-dev\nSource: rust-pcap-sys\nVersion: 0.1.3-2\nInstalled-Size: 38\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-pcap-sys+default-dev (= 0.1.3-2), librust-pcap-sys-0+default-dev (= 0.1.3-2), librust-pcap-sys-0-dev (= 0.1.3-2), librust-pcap-sys-0.1+default-dev (= 0.1.3-2), librust-pcap-sys-0.1-dev (= 0.1.3-2), librust-pcap-sys-0.1.3+default-dev (= 0.1.3-2), librust-pcap-sys-0.1.3-dev (= 0.1.3-2)\nDepends: librust-libc-0.2+default-dev (>= 0.2.43-~~), librust-pkg-config-0.3+default-dev (>= 0.3.14-~~), librust-winapi-0.3+default-dev (>= 0.3.6-~~), librust-winapi-0.3+winsock2-dev (>= 0.3.6-~~), librust-winapi-0.3+ws2def-dev (>= 0.3.6-~~), libpcap-dev\nDescription: Low-level bindings to libpcap - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/jmmk/rustcap\nDescription-md5: 500ac477ab9dfa180cef9c26dd2cb123\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-pcap-sys/librust-pcap-sys-dev_0.1.3-2_amd64.deb\nSize: 6876\nMD5sum: af6b39bb5dc9115cab286d609b179742\nSHA256: b077e3b20d6b312120b2bedbf6352d364fa8631ececcf348f1a69e10ffacd79d"
+}

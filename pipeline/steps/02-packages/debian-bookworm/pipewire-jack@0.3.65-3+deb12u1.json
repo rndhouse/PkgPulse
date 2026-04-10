@@ -1,0 +1,8 @@
+{
+  "package_id": "pipewire-jack@0.3.65-3+deb12u1",
+  "homepage": "https://pipewire.org/",
+  "maintainer": "Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "c51dc715f4e6660976868f15d528ac3a54244c3e006574fd2fd97c6b5426a322",
+  "raw_entry": "Package: pipewire-jack\nSource: pipewire\nVersion: 0.3.65-3+deb12u1\nInstalled-Size: 539\nMaintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: pipewire-audio-client-libraries (<< 0.3.54-1~)\nDepends: pipewire (= 0.3.65-3+deb12u1), libc6 (>= 2.34), libpipewire-0.3-0 (= 0.3.65-3+deb12u1)\nBreaks: pipewire-audio-client-libraries (<< 0.3.54-1~)\nDescription: PipeWire JACK plugin\nMulti-Arch: same\nHomepage: https://pipewire.org/\nDescription-md5: b1998aaae1b3f9655200ae9d55a0824f\nSection: sound\nPriority: optional\nFilename: pool/main/p/pipewire/pipewire-jack_0.3.65-3+deb12u1_amd64.deb\nSize: 116892\nMD5sum: 77cc13d590f04d24485ae38a4d4acfed\nSHA256: c51dc715f4e6660976868f15d528ac3a54244c3e006574fd2fd97c6b5426a322"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "rsh-server@0.17-24",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "415f47d2063890283ffffaf5084a6e47605373ae5edd6101929e337b4b5a09ed",
+  "raw_entry": "Package: rsh-server\nSource: netkit-rsh\nVersion: 0.17-24\nInstalled-Size: 114\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: netstd\nDepends: openbsd-inetd | inet-superserver, libc6 (>= 2.34), libpam0g (>= 0.99.7.1)\nDescription: server program for remote shell connections\nDescription-md5: 49081719c7c028e0a91cbc1fcb22dd0c\nTag: interface::daemon, network::server, network::service, role::program,\n use::login\nSection: net\nPriority: optional\nFilename: pool/main/n/netkit-rsh/rsh-server_0.17-24_amd64.deb\nSize: 34180\nMD5sum: 7f6c555250d2cd0f7b62bb115b052236\nSHA256: 415f47d2063890283ffffaf5084a6e47605373ae5edd6101929e337b4b5a09ed"
+}

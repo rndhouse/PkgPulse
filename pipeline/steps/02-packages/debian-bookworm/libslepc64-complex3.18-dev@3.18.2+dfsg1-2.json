@@ -1,0 +1,8 @@
+{
+  "package_id": "libslepc64-complex3.18-dev@3.18.2+dfsg1-2",
+  "homepage": "http://slepc.upv.es/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "afb18acf61b2ca87cc2324ba400ac53f40b9ed2138f723fc261bde1b8b7b31a6",
+  "raw_entry": "Package: libslepc64-complex3.18-dev\nSource: slepc\nVersion: 3.18.2+dfsg1-2\nInstalled-Size: 4624\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libslepc64-complex3.18 (= 3.18.2+dfsg1-2), libpetsc64-complex3.18-dev, libarpack2-dev, libparpack2-dev, libhdf5-mpi-dev, gfortran-12 | gfortran-mod-15\nSuggests: libslepc3.18-dev-examples, slepc3.18-doc (= 3.18.2+dfsg1-2)\nConflicts: libslepc2.3.2-dev\nDescription: Scalable Library for Eigenvalue Problem Computations (64-bit)\nHomepage: http://slepc.upv.es/\nDescription-md5: 76598313f0e28d3a47b4694781cc814c\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/slepc/libslepc64-complex3.18-dev_3.18.2+dfsg1-2_amd64.deb\nSize: 4203400\nMD5sum: d437773b6741ca3046825520602697bc\nSHA256: afb18acf61b2ca87cc2324ba400ac53f40b9ed2138f723fc261bde1b8b7b31a6"
+}

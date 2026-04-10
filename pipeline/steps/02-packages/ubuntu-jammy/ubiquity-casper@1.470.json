@@ -1,0 +1,8 @@
+{
+  "package_id": "ubiquity-casper@1.470",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "3909fca0d47fed3c1a128836b5f49bf17975c9d4a6bff781c8759757f94ff981",
+  "raw_entry": "Package: ubiquity-casper\nArchitecture: all\nVersion: 1.470\nPriority: optional\nSection: misc\nSource: casper\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 104\nDepends: laptop-detect, sudo\nBreaks: casper (<< 1.318)\nReplaces: casper (<< 1.318)\nEnhances: ubiquity\nFilename: pool/main/c/casper/ubiquity-casper_1.470_all.deb\nSize: 11200\nMD5sum: 81a97d89b0fb1625b9dd01132f225c98\nSHA1: e10837af81a2c8b4d42144def944d3940d049beb\nSHA256: 3909fca0d47fed3c1a128836b5f49bf17975c9d4a6bff781c8759757f94ff981\nSHA512: a830482ce1fa34e04ed49fea5760069ca0d68cbc940ea47f3a3cdb5bcfa9c32e4ed05134aaa5ff6f46d9f3cac96aad4ccc027270450756ead6d58b624de03946\nDescription: Configuration hooks for live installer\nTag: admin::boot, admin::filesystem, implemented-in::shell, protocol::smb, role::plugin, scope::utility, special::completely-tagged, works-with-format::iso9660\nTask: ubuntu-live, kubuntu-live, xubuntu-live, ubuntukylin-live, ubuntu-mate-live, ubuntu-budgie-live\nDescription-md5: c8d716f3fb782cd7e002d2b9dba298b2"
+}

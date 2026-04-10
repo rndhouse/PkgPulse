@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-pcsc-dev@2.7.0-1+b1",
+  "homepage": "https://github.com/bluetech/pcsc-rust",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "b267ea8aea5abf2ce4874d0940fa12285a255ddd726f86b9af03cb62af95331e",
+  "raw_entry": "Package: librust-pcsc-dev\nSource: rust-pcsc (2.7.0-1)\nVersion: 2.7.0-1+b1\nInstalled-Size: 97\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-pcsc+default-dev (= 2.7.0-1+b1), librust-pcsc-2+default-dev (= 2.7.0-1+b1), librust-pcsc-2-dev (= 2.7.0-1+b1), librust-pcsc-2.7+default-dev (= 2.7.0-1+b1), librust-pcsc-2.7-dev (= 2.7.0-1+b1), librust-pcsc-2.7.0+default-dev (= 2.7.0-1+b1), librust-pcsc-2.7.0-dev (= 2.7.0-1+b1)\nDepends: librust-bitflags-1+default-dev (>= 1.2.1-~~), librust-pcsc-sys-1+default-dev (>= 1.2.0-~~)\nDescription: Bindings to the PC/SC API for smart card communication - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/bluetech/pcsc-rust\nDescription-md5: 3e5af2bff3c92e2f42396d0454c81da0\nTag: devel::lang:TODO, devel::library, implemented-in::TODO, role::devel-lib\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-pcsc/librust-pcsc-dev_2.7.0-1+b1_amd64.deb\nSize: 19396\nMD5sum: cea7379070b7f01b41e6cc5c0cdb228d\nSHA256: b267ea8aea5abf2ce4874d0940fa12285a255ddd726f86b9af03cb62af95331e"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "nordugrid-arc-hed@6.17.0-3",
+  "homepage": "http://www.nordugrid.org",
+  "maintainer": "Mattias Ellert <mattias.ellert@physics.uu.se>",
+  "original_maintainer": null,
+  "sha256": "1fd13f8e65fe72c063e97c02e7cdf7dd53c5b59d4bd139d5ade9e5c1598f167e",
+  "raw_entry": "Package: nordugrid-arc-hed\nSource: nordugrid-arc\nVersion: 6.17.0-3\nInstalled-Size: 182\nMaintainer: Mattias Ellert <mattias.ellert@physics.uu.se>\nArchitecture: amd64\nReplaces: nordugrid-arc-client (<< 1.0.1~rc2~)\nDepends: libarccommon3v5 (= 6.17.0-3), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglibmm-2.4-1v5 (>= 2.66.5), libsigc++-2.0-0v5 (>= 2.2.0), libstdc++6 (>= 5.2), libsystemd0\nPre-Depends: init-system-helpers (>= 1.54~)\nBreaks: nordugrid-arc-client (<< 1.0.1~rc2~)\nDescription: ARC Hosting Environment Daemon\nHomepage: http://www.nordugrid.org\nDescription-md5: 40545887ed24ff3927717d7dccf7eb85\nSection: net\nPriority: optional\nFilename: pool/main/n/nordugrid-arc/nordugrid-arc-hed_6.17.0-3_amd64.deb\nSize: 42652\nMD5sum: d886243a53cd90beebe355c93d03575a\nSHA256: 1fd13f8e65fe72c063e97c02e7cdf7dd53c5b59d4bd139d5ade9e5c1598f167e"
+}

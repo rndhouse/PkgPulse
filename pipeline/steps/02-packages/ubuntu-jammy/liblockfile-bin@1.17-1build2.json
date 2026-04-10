@@ -1,0 +1,8 @@
+{
+  "package_id": "liblockfile-bin@1.17-1build2",
+  "homepage": "https://github.com/miquels/liblockfile",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Miquel van Smoorenburg <miquels@cistron.nl>",
+  "sha256": "2ce458967d6769373eeffce40b7031772078bbb1e0a6dcb5f381f4de089fb1d7",
+  "raw_entry": "Package: liblockfile-bin\nArchitecture: amd64\nVersion: 1.17-1build2\nMulti-Arch: foreign\nPriority: optional\nSection: utils\nSource: liblockfile\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Miquel van Smoorenburg <miquels@cistron.nl>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 47\nDepends: libc6 (>= 2.34)\nBreaks: liblockfile1 (<< 1.09-1)\nReplaces: liblockfile1 (<< 1.09-1)\nFilename: pool/main/libl/liblockfile/liblockfile-bin_1.17-1build2_amd64.deb\nSize: 11710\nMD5sum: f8214d01f33f1e757c4b9377c8fc2164\nSHA1: 8107bcda3779f768794142ceb48860b86e14087d\nSHA256: 2ce458967d6769373eeffce40b7031772078bbb1e0a6dcb5f381f4de089fb1d7\nSHA512: 49e34fb65097e0a07f83cd72d02fb92c8953406424921976a695c53f8218462033df50376dbc331f784d8473c00a91301cafc57d35d7b8561c7d53e7e59eb05c\nHomepage: https://github.com/miquels/liblockfile\nDescription: support binaries for and cli utilities based on liblockfile\nTask: mail-server\nDescription-md5: 5092b0e0777cd0836ff80770762ad2eb"
+}

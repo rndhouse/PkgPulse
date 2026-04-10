@@ -1,0 +1,8 @@
+{
+  "package_id": "hunspell-ko@0.7.92-1",
+  "homepage": "https://spellcheck-ko.github.io/",
+  "maintainer": "Debian Korean L10N <debian-l10n-korean@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d02674324f1b320f069d93336578f01df4ab6cff23d0878867ccdc80eb6307f2",
+  "raw_entry": "Package: hunspell-ko\nSource: hunspell-dict-ko\nVersion: 0.7.92-1\nInstalled-Size: 13719\nMaintainer: Debian Korean L10N <debian-l10n-korean@lists.debian.org>\nArchitecture: all\nProvides: hunspell-dictionary, hunspell-dictionary-ko\nDepends: dictionaries-common (>= 1.0)\nBreaks: libhunspell-1.2-0 (<< 1.2.14)\nDescription: Korean dictionary for hunspell\nHomepage: https://spellcheck-ko.github.io/\nDescription-md5: 01c94e8fc992a0cac0d9d33290ea2643\nTag: culture::korean, made-of::dictionary, role::app-data, use::checking\nSection: text\nPriority: optional\nFilename: pool/main/h/hunspell-dict-ko/hunspell-ko_0.7.92-1_all.deb\nSize: 634492\nMD5sum: a4bcac56f141a3e65594c897e0f5bfe8\nSHA256: d02674324f1b320f069d93336578f01df4ab6cff23d0878867ccdc80eb6307f2"
+}

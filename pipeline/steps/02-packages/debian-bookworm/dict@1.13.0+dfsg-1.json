@@ -1,0 +1,8 @@
+{
+  "package_id": "dict@1.13.0+dfsg-1",
+  "homepage": "https://sourceforge.net/projects/dict/",
+  "maintainer": "Robert Luberda <robert@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e787e493b271f33b2a11de12ae9c52c3183255962ee8455f637edd6c8fad5a85",
+  "raw_entry": "Package: dict\nSource: dictd\nVersion: 1.13.0+dfsg-1\nInstalled-Size: 162\nMaintainer: Robert Luberda <robert@debian.org>\nArchitecture: amd64\nProvides: dict-client\nDepends: netbase, recode, libc6 (>= 2.14), libmaa4 (>= 1.4.2)\nSuggests: dictd | dict-server, gawk, m4\nDescription: dictionary client\nHomepage: https://sourceforge.net/projects/dict/\nDescription-md5: 74d1a239ff1066a180ba971c6b64178b\nTag: interface::commandline, network::client, role::program, use::searching,\n works-with::dictionary\nSection: text\nPriority: optional\nFilename: pool/main/d/dictd/dict_1.13.0+dfsg-1_amd64.deb\nSize: 82544\nMD5sum: 5d3c8d24e435c3fc7bccd30104b01488\nSHA256: e787e493b271f33b2a11de12ae9c52c3183255962ee8455f637edd6c8fad5a85"
+}

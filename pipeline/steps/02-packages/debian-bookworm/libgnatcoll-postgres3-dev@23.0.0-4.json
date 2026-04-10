@@ -1,0 +1,8 @@
+{
+  "package_id": "libgnatcoll-postgres3-dev@23.0.0-4",
+  "homepage": "https://github.com/AdaCore/gnatcoll-db",
+  "maintainer": "Nicolas Boulenguez <nicolas@debian.org>",
+  "original_maintainer": null,
+  "sha256": "bfb7a86f47fdabbea7542ebff7e7c85f01e79ee12cbaeba261d86f883b3a5490",
+  "raw_entry": "Package: libgnatcoll-postgres3-dev\nSource: libgnatcoll-db\nVersion: 23.0.0-4\nInstalled-Size: 1494\nMaintainer: Nicolas Boulenguez <nicolas@debian.org>\nArchitecture: amd64\nReplaces: libgnatcoll-postgres1-dev, libgnatcoll-postgres2-dev\nDepends: gnat (<< 13), gnat (>= 12), libgnatcoll-postgres1 (= 23.0.0-4), libgnatcoll-sql5-dev (= 23.0.0-4), libgnatcoll21-dev, libgnatprj10-dev, libxmlada-dom12-dev, libxmlada-input12-dev, libxmlada-sax12-dev, libxmlada-schema12-dev, libxmlada-unicode12-dev\nSuggests: libgnatcoll-db-bin, libgnatcoll-db-doc\nBreaks: libgnatcoll-postgres1-dev, libgnatcoll-postgres2-dev\nDescription: Ada library accessing PostGreSQL databases\nHomepage: https://github.com/AdaCore/gnatcoll-db\nDescription-md5: 4bf6a80cf3055880ca4773bc8528b070\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libg/libgnatcoll-db/libgnatcoll-postgres3-dev_23.0.0-4_amd64.deb\nSize: 159828\nMD5sum: 28ad936c58bbc0860ebf6ee31afd8cda\nSHA256: bfb7a86f47fdabbea7542ebff7e7c85f01e79ee12cbaeba261d86f883b3a5490"
+}

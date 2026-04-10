@@ -1,0 +1,495 @@
+{
+  "analyzed_input_dir": "pipeline/steps/04-github-homepages",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "output_dir": "pipeline/steps/05-known-responsive-stewards",
+  "registry_version": 1,
+  "applied_assumption_ids": [
+    "known_responsive_steward_owner_not_redirected_to_unknown_owner"
+  ],
+  "responsive_steward_count": 16,
+  "responsive_stewards": [
+    {
+      "responsive_steward_slug": "openinfra-foundation",
+      "display_name": "OpenInfra Foundation",
+      "kind": "foundation",
+      "package_count": 409,
+      "canonical_repo_count": 150,
+      "matched_github_owners": [
+        "openstack"
+      ],
+      "domains": [
+        "openinfra.org",
+        "openstack.org"
+      ],
+      "input_names": [
+        "debian-bookworm",
+        "ubuntu-jammy"
+      ],
+      "canonical_repo_samples": [
+        "openstack/XStatic-Angular-lrdragndrop",
+        "openstack/aodh",
+        "openstack/automaton",
+        "openstack/barbican",
+        "openstack/castellan",
+        "openstack/cinder",
+        "openstack/cloudkitty",
+        "openstack/cloudkitty-dashboard",
+        "openstack/designate",
+        "openstack/dib-utils",
+        "openstack/freezer-web-ui",
+        "openstack/glance",
+        "openstack/glance_store",
+        "openstack/ironic",
+        "openstack/ironic-inspector",
+        "openstack/ironic-lib",
+        "openstack/ironic-ui",
+        "openstack/liberasurecode",
+        "openstack/magnum",
+        "openstack/magnum-ui"
+      ]
+    },
+    {
+      "responsive_steward_slug": "google",
+      "display_name": "Google",
+      "kind": "corporation",
+      "package_count": 198,
+      "canonical_repo_count": 96,
+      "matched_github_owners": [
+        "google"
+      ],
+      "domains": [
+        "google.com"
+      ],
+      "input_names": [
+        "debian-bookworm",
+        "ubuntu-jammy"
+      ],
+      "canonical_repo_samples": [
+        "google/XNNPACK",
+        "google/alertmanager-irc-relay",
+        "google/allocation-instrumenter",
+        "google/auto",
+        "google/autofdo",
+        "google/autoparse",
+        "google/benchmark",
+        "google/blueprint",
+        "google/brotli",
+        "google/btree",
+        "google/butteraugli",
+        "google/capirca",
+        "google/cctz",
+        "google/certificate-transparency",
+        "google/code-prettify",
+        "google/cpu_features",
+        "google/cronutils",
+        "google/double-conversion",
+        "google/draco",
+        "google/error-prone"
+      ]
+    },
+    {
+      "responsive_steward_slug": "intel",
+      "display_name": "Intel",
+      "kind": "corporation",
+      "package_count": 71,
+      "canonical_repo_count": 32,
+      "matched_github_owners": [
+        "01org",
+        "intel"
+      ],
+      "domains": [
+        "intel.com"
+      ],
+      "input_names": [
+        "debian-bookworm",
+        "ubuntu-jammy"
+      ],
+      "canonical_repo_samples": [
+        "01org/cmrt",
+        "01org/intel-cmt-cat",
+        "01org/isa-l",
+        "01org/msr-tools",
+        "01org/opa-psm2",
+        "01org/thunderbolt-software-user-space",
+        "intel/ARM_NEON_2_x86_SSE",
+        "intel/Intel-Linux-Processor-Microcode-Data-Files",
+        "intel/bmap-tools",
+        "intel/compute-runtime",
+        "intel/gmmlib",
+        "intel/goresctrl",
+        "intel/hdcp",
+        "intel/ideep",
+        "intel/idxd-config",
+        "intel/intel-graphics-compiler",
+        "intel/intel-ipsec-mb",
+        "intel/ipmctl",
+        "intel/ledmon",
+        "intel/libipt"
+      ]
+    },
+    {
+      "responsive_steward_slug": "puppet",
+      "display_name": "Puppet",
+      "kind": "corporation",
+      "package_count": 60,
+      "canonical_repo_count": 53,
+      "matched_github_owners": [
+        "puppetlabs"
+      ],
+      "domains": [
+        "puppet.com",
+        "puppetlabs.com"
+      ],
+      "input_names": [
+        "debian-bookworm"
+      ],
+      "canonical_repo_samples": [
+        "puppetlabs/beaker-hostgenerator",
+        "puppetlabs/clj-http-client",
+        "puppetlabs/clj-kitchensink",
+        "puppetlabs/clj-rbac-client",
+        "puppetlabs/clj-shell-utils",
+        "puppetlabs/clj-typesafe-config",
+        "puppetlabs/comidi",
+        "puppetlabs/cpp-hocon",
+        "puppetlabs/dujour-version-check",
+        "puppetlabs/facter",
+        "puppetlabs/forge-ruby",
+        "puppetlabs/gettext-setup-gem",
+        "puppetlabs/hiera",
+        "puppetlabs/i18n",
+        "puppetlabs/in-parallel",
+        "puppetlabs/jruby-utils",
+        "puppetlabs/jvm-ssl-utils",
+        "puppetlabs/leatherman",
+        "puppetlabs/puppet",
+        "puppetlabs/puppet-lint"
+      ]
+    },
+    {
+      "responsive_steward_slug": "rust-project",
+      "display_name": "Rust Project",
+      "kind": "foundation",
+      "package_count": 60,
+      "canonical_repo_count": 14,
+      "matched_github_owners": [
+        "rust-lang"
+      ],
+      "domains": [
+        "rust-lang.org",
+        "rustfoundation.org"
+      ],
+      "input_names": [
+        "debian-bookworm"
+      ],
+      "canonical_repo_samples": [
+        "rust-lang/backtrace-rs",
+        "rust-lang/cargo",
+        "rust-lang/compiler-builtins",
+        "rust-lang/flate2-rs",
+        "rust-lang/futures-rs",
+        "rust-lang/getopts",
+        "rust-lang/glob",
+        "rust-lang/libc",
+        "rust-lang/regex",
+        "rust-lang/rust-bindgen",
+        "rust-lang/rust-mode",
+        "rust-lang/rustc-serialize",
+        "rust-lang/socket2",
+        "rust-lang/stacker"
+      ]
+    },
+    {
+      "responsive_steward_slug": "adacore",
+      "display_name": "AdaCore",
+      "kind": "corporation",
+      "package_count": 57,
+      "canonical_repo_count": 10,
+      "matched_github_owners": [
+        "adacore"
+      ],
+      "domains": [
+        "adacore.com"
+      ],
+      "input_names": [
+        "debian-bookworm"
+      ],
+      "canonical_repo_samples": [
+        "AdaCore/aunit",
+        "AdaCore/florist",
+        "AdaCore/gnatcoll-bindings",
+        "AdaCore/gnatcoll-core",
+        "AdaCore/gnatcoll-db",
+        "AdaCore/gprbuild",
+        "AdaCore/gprconfig_kb",
+        "AdaCore/gtkada",
+        "AdaCore/templates-parser",
+        "AdaCore/xmlada"
+      ]
+    },
+    {
+      "responsive_steward_slug": "hashicorp",
+      "display_name": "HashiCorp",
+      "kind": "corporation",
+      "package_count": 42,
+      "canonical_repo_count": 41,
+      "matched_github_owners": [
+        "hashicorp"
+      ],
+      "domains": [
+        "hashicorp.com"
+      ],
+      "input_names": [
+        "debian-bookworm"
+      ],
+      "canonical_repo_samples": [
+        "hashicorp/atlas-go",
+        "hashicorp/errwrap",
+        "hashicorp/go-azure-helpers",
+        "hashicorp/go-bexpr",
+        "hashicorp/go-checkpoint",
+        "hashicorp/go-cleanhttp",
+        "hashicorp/go-discover",
+        "hashicorp/go-envparse",
+        "hashicorp/go-gcp-common",
+        "hashicorp/go-getter",
+        "hashicorp/go-hclog",
+        "hashicorp/go-immutable-radix",
+        "hashicorp/go-memdb",
+        "hashicorp/go-msgpack",
+        "hashicorp/go-multierror",
+        "hashicorp/go-plugin",
+        "hashicorp/go-raftchunking",
+        "hashicorp/go-reap",
+        "hashicorp/go-retryablehttp",
+        "hashicorp/go-rootcerts"
+      ]
+    },
+    {
+      "responsive_steward_slug": "mozilla",
+      "display_name": "Mozilla",
+      "kind": "foundation",
+      "package_count": 19,
+      "canonical_repo_count": 11,
+      "matched_github_owners": [
+        "mozilla"
+      ],
+      "domains": [
+        "mozilla.org"
+      ],
+      "input_names": [
+        "debian-bookworm"
+      ],
+      "canonical_repo_samples": [
+        "mozilla/bleach",
+        "mozilla/cubeb",
+        "mozilla/django-csp",
+        "mozilla/dryice",
+        "mozilla/grcov",
+        "mozilla/node-client-sessions",
+        "mozilla/nunjucks",
+        "mozilla/pdf.js",
+        "mozilla/rhino",
+        "mozilla/sccache",
+        "mozilla/source-map"
+      ]
+    },
+    {
+      "responsive_steward_slug": "microsoft",
+      "display_name": "Microsoft",
+      "kind": "corporation",
+      "package_count": 17,
+      "canonical_repo_count": 13,
+      "matched_github_owners": [
+        "microsoft"
+      ],
+      "domains": [
+        "dot.net",
+        "microsoft.com"
+      ],
+      "input_names": [
+        "debian-bookworm"
+      ],
+      "canonical_repo_samples": [
+        "Microsoft/GSL",
+        "Microsoft/cpprestsdk",
+        "Microsoft/knack",
+        "Microsoft/vsts-cd-manager",
+        "microsoft/DirectX-Headers",
+        "microsoft/ProcDump-for-Linux",
+        "microsoft/SPTAG",
+        "microsoft/debugpy",
+        "microsoft/jschema-to-python",
+        "microsoft/mimalloc",
+        "microsoft/mssql-django",
+        "microsoft/sarif-python-om",
+        "microsoft/vscode-debugadapter-node"
+      ]
+    },
+    {
+      "responsive_steward_slug": "docker",
+      "display_name": "Docker",
+      "kind": "corporation",
+      "package_count": 14,
+      "canonical_repo_count": 11,
+      "matched_github_owners": [
+        "docker"
+      ],
+      "domains": [
+        "docker.com"
+      ],
+      "input_names": [
+        "debian-bookworm"
+      ],
+      "canonical_repo_samples": [
+        "docker/distribution",
+        "docker/docker-credential-helpers",
+        "docker/docker-py",
+        "docker/go",
+        "docker/go-connections",
+        "docker/go-events",
+        "docker/go-metrics",
+        "docker/go-units",
+        "docker/leadership",
+        "docker/libkv",
+        "docker/libtrust"
+      ]
+    },
+    {
+      "responsive_steward_slug": "cloudflare",
+      "display_name": "Cloudflare",
+      "kind": "corporation",
+      "package_count": 13,
+      "canonical_repo_count": 10,
+      "matched_github_owners": [
+        "cloudflare"
+      ],
+      "domains": [
+        "cloudflare.com"
+      ],
+      "input_names": [
+        "debian-bookworm"
+      ],
+      "canonical_repo_samples": [
+        "cloudflare/cfrpki",
+        "cloudflare/cfssl",
+        "cloudflare/circl",
+        "cloudflare/go-metrics",
+        "cloudflare/gokey",
+        "cloudflare/gortr",
+        "cloudflare/lua-resty-cookie",
+        "cloudflare/python-cloudflare",
+        "cloudflare/redoctober",
+        "cloudflare/tableflip"
+      ]
+    },
+    {
+      "responsive_steward_slug": "kubernetes",
+      "display_name": "Kubernetes",
+      "kind": "foundation",
+      "package_count": 6,
+      "canonical_repo_count": 5,
+      "matched_github_owners": [
+        "kubernetes"
+      ],
+      "domains": [
+        "cncf.io",
+        "kubernetes.io"
+      ],
+      "input_names": [
+        "debian-bookworm"
+      ],
+      "canonical_repo_samples": [
+        "kubernetes/gengo",
+        "kubernetes/klog",
+        "kubernetes/kube-openapi",
+        "kubernetes/system-validators",
+        "kubernetes/utils"
+      ]
+    },
+    {
+      "responsive_steward_slug": "canonical",
+      "display_name": "Canonical",
+      "kind": "corporation",
+      "package_count": 6,
+      "canonical_repo_count": 4,
+      "matched_github_owners": [
+        "canonical"
+      ],
+      "domains": [
+        "canonical.com",
+        "ubuntu.com"
+      ],
+      "input_names": [
+        "debian-bookworm",
+        "ubuntu-jammy"
+      ],
+      "canonical_repo_samples": [
+        "canonical/candid",
+        "canonical/dqlite",
+        "canonical/go-dqlite",
+        "canonical/ubuntu-advantage-desktop-daemon"
+      ]
+    },
+    {
+      "responsive_steward_slug": "apache-software-foundation",
+      "display_name": "Apache Software Foundation",
+      "kind": "foundation",
+      "package_count": 4,
+      "canonical_repo_count": 3,
+      "matched_github_owners": [
+        "apache"
+      ],
+      "domains": [
+        "apache.org"
+      ],
+      "input_names": [
+        "debian-bookworm"
+      ],
+      "canonical_repo_samples": [
+        "apache/commons-text",
+        "apache/felix-dev",
+        "apache/freemarker"
+      ]
+    },
+    {
+      "responsive_steward_slug": "grafana-labs",
+      "display_name": "Grafana Labs",
+      "kind": "corporation",
+      "package_count": 2,
+      "canonical_repo_count": 2,
+      "matched_github_owners": [
+        "grafana"
+      ],
+      "domains": [
+        "grafana.com"
+      ],
+      "input_names": [
+        "debian-bookworm"
+      ],
+      "canonical_repo_samples": [
+        "grafana/grafana-plugin-model",
+        "grafana/regexp"
+      ]
+    },
+    {
+      "responsive_steward_slug": "gitlab",
+      "display_name": "GitLab",
+      "kind": "corporation",
+      "package_count": 1,
+      "canonical_repo_count": 1,
+      "matched_github_owners": [
+        "gitlabhq"
+      ],
+      "domains": [
+        "gitlab.com"
+      ],
+      "input_names": [
+        "debian-bookworm"
+      ],
+      "canonical_repo_samples": [
+        "gitlabhq/grack"
+      ]
+    }
+  ]
+}

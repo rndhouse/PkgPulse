@@ -1,0 +1,8 @@
+{
+  "package_id": "mono-utils@6.8.0.105+dfsg-3.3+deb12u1",
+  "homepage": "http://www.mono-project.com/",
+  "maintainer": "Debian Mono Group <pkg-mono-group@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e6fbe380aa9db8623523246f42e10ddd4c5ed02ea2d5860c13772ef38fcefa4f",
+  "raw_entry": "Package: mono-utils\nSource: mono\nVersion: 6.8.0.105+dfsg-3.3+deb12u1\nInstalled-Size: 18466\nMaintainer: Debian Mono Group <pkg-mono-group@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: mono-mcs (<= 1.1.6-4)\nProvides: cil-disassembler\nDepends: libc6 (>= 2.35), zlib1g (>= 1:1.1.4), libmonoboehm-2.0-1 (= 6.8.0.105+dfsg-3.3+deb12u1), libmono-corlib4.5-cil (= 6.8.0.105+dfsg-3.3+deb12u1)\nDescription: Mono utilities\nHomepage: http://www.mono-project.com/\nDescription-md5: 18083e2952c8dd8c2682acaf34203df1\nTag: devel::ecma-cli, devel::lang:c-sharp, devel::library, devel::packaging,\n implemented-in::c, interface::commandline, role::devel-lib,\n role::program, scope::utility\nSection: cli-mono\nPriority: optional\nFilename: pool/main/m/mono/mono-utils_6.8.0.105+dfsg-3.3+deb12u1_amd64.deb\nSize: 5164636\nMD5sum: 9e52825458dac24c83f21e737ff1a01b\nSHA256: e6fbe380aa9db8623523246f42e10ddd4c5ed02ea2d5860c13772ef38fcefa4f"
+}

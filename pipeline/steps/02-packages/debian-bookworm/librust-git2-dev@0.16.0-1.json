@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-git2-dev@0.16.0-1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "3def9bc8db854be524d4066bc4ba22a4948c6e48917f1ac3f55e7aae1f9c83dc",
+  "raw_entry": "Package: librust-git2-dev\nSource: rust-git2\nVersion: 0.16.0-1\nInstalled-Size: 962\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-git2+unstable-dev (= 0.16.0-1), librust-git2-0+unstable-dev (= 0.16.0-1), librust-git2-0-dev (= 0.16.0-1), librust-git2-0.16+unstable-dev (= 0.16.0-1), librust-git2-0.16-dev (= 0.16.0-1), librust-git2-0.16.0+unstable-dev (= 0.16.0-1), librust-git2-0.16.0-dev (= 0.16.0-1)\nDepends: librust-bitflags-1+default-dev (>= 1.1.0-~~), librust-libc-0.2+default-dev, librust-libgit2-sys-0.14+default-dev (>= 0.14.1-~~), librust-log-0.4+default-dev (>= 0.4.8-~~), librust-url-2+default-dev\nRecommends: librust-git2+default-dev (= 0.16.0-1)\nSuggests: librust-git2+https-dev (= 0.16.0-1), librust-git2+openssl-probe-dev (= 0.16.0-1), librust-git2+openssl-sys-dev (= 0.16.0-1), librust-git2+ssh-dev (= 0.16.0-1), librust-git2+ssh-key-from-memory-dev (= 0.16.0-1)\nDescription: Bindings to libgit2 for interoperating with git repositories - Rust source code\nMulti-Arch: same\nDescription-md5: 8959e8c0eae5c822b037f55c4176b5b7\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-git2/librust-git2-dev_0.16.0-1_amd64.deb\nSize: 156672\nMD5sum: cb505f8948d60f96af0648313e51cbda\nSHA256: 3def9bc8db854be524d4066bc4ba22a4948c6e48917f1ac3f55e7aae1f9c83dc"
+}

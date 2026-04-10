@@ -1,0 +1,8 @@
+{
+  "package_id": "libkrad0@1.20.1-2+deb12u4",
+  "homepage": "https://web.mit.edu/kerberos/",
+  "maintainer": "Sam Hartman <hartmans@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b8339a631a1600911190fafbc24db73afa37ed39c9c6da759062327ebd28f4ef",
+  "raw_entry": "Package: libkrad0\nSource: krb5\nVersion: 1.20.1-2+deb12u4\nInstalled-Size: 118\nMaintainer: Sam Hartman <hartmans@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.25), libk5crypto3 (>= 1.20), libkrb5-3 (>= 1.6.dfsg.2), libverto1 (>= 0.2.4)\nDescription: MIT Kerberos runtime libraries - RADIUS library\nMulti-Arch: same\nHomepage: https://web.mit.edu/kerberos/\nDescription-md5: 2d2f7517dcfd02118262a7f5e45301dd\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/krb5/libkrad0_1.20.1-2+deb12u4_amd64.deb\nSize: 24844\nMD5sum: f8e0035aa34732a1be064d75cc14f318\nSHA256: b8339a631a1600911190fafbc24db73afa37ed39c9c6da759062327ebd28f4ef"
+}

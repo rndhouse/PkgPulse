@@ -1,0 +1,8 @@
+{
+  "package_id": "splint@1:3.1.2+dfsg-5",
+  "homepage": "http://www.splint.org/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3b06d29c8327b55df7c12f590ffdcae2c3d989e83351d453866f770887f39049",
+  "raw_entry": "Package: splint\nVersion: 1:3.1.2+dfsg-5\nInstalled-Size: 2320\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: splint-data (<< 1:3.1.2+dfsg-1)\nDepends: splint-data (= 1:3.1.2+dfsg-5), libc6 (>= 2.14), libfl2 (>= 2.5.33)\nSuggests: splint-doc-html\nBreaks: splint-data (<< 1:3.1.2+dfsg-1)\nDescription: tool for statically checking C programs for bugs\nMulti-Arch: foreign\nHomepage: http://www.splint.org/\nDescription-md5: 8e7e32bbdb6feca91226586802c3b837\nTag: devel::lang:c, devel::library, devel::testing-qa, implemented-in::c,\n interface::commandline, role::devel-lib, role::program, scope::utility,\n security::TODO, use::checking, works-with::software:source\nSection: devel\nPriority: optional\nFilename: pool/main/s/splint/splint_3.1.2+dfsg-5_amd64.deb\nSize: 711796\nMD5sum: 0a4471113f82206ede653f0848e1386f\nSHA256: 3b06d29c8327b55df7c12f590ffdcae2c3d989e83351d453866f770887f39049"
+}

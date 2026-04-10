@@ -1,0 +1,8 @@
+{
+  "package_id": "mozc-utils-gui@2.28.4715.102+dfsg-2.2+deb12u1",
+  "homepage": "https://github.com/google/mozc.git",
+  "maintainer": "Nobuhiro Iwamatsu <iwamatsu@debian.org>",
+  "original_maintainer": null,
+  "sha256": "623aa9a6ff7ccb804be57f4fc06326425a63a33fa097071c035483c39a34b329",
+  "raw_entry": "Package: mozc-utils-gui\nSource: mozc\nVersion: 2.28.4715.102+dfsg-2.2+deb12u1\nInstalled-Size: 2808\nMaintainer: Nobuhiro Iwamatsu <iwamatsu@debian.org>\nArchitecture: amd64\nDepends: libabsl20220623 (>= 0~20220623.0-1), libc6 (>= 2.34), libgcc-s1 (>= 3.4), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5widgets5 (>= 5.15.1), libstdc++6 (>= 11), mozc-data\nRecommends: mozc-server (= 2.28.4715.102+dfsg-2.2+deb12u1)\nSuggests: ibus-qt5\nDescription: GUI utilities of the Mozc input method\nHomepage: https://github.com/google/mozc.git\nDescription-md5: 26ec796df53363feb223226aacb6085e\nTag: uitoolkit::qt\nSection: utils\nPriority: optional\nFilename: pool/main/m/mozc/mozc-utils-gui_2.28.4715.102+dfsg-2.2+deb12u1_amd64.deb\nSize: 812404\nMD5sum: 22bec9501bdfb383441fcf4fbde07594\nSHA256: 623aa9a6ff7ccb804be57f4fc06326425a63a33fa097071c035483c39a34b329"
+}

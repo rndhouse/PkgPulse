@@ -1,0 +1,8 @@
+{
+  "package_id": "debdelta@0.67",
+  "homepage": "http://debdelta.debian.net",
+  "maintainer": "A Mennucc1 <mennucc1@debian.org>",
+  "original_maintainer": null,
+  "sha256": "46c3d0f5f3ffdfe62e3a3bcce9590977b4387b4a0da489c8c66e2dc703d02446",
+  "raw_entry": "Package: debdelta\nVersion: 0.67\nInstalled-Size: 425\nMaintainer: A Mennucc1 <mennucc1@debian.org>\nArchitecture: amd64\nDepends: python3, python3-requests, bzip2, binutils, libbz2-1.0, libc6 (>= 2.4), zlib1g (>= 1:1.1.4)\nRecommends: python3-apt, xdelta3, xdelta, lzma, xz-utils, bsdiff, gnupg2, gnupg-agent, python3-debian\nSuggests: debdelta-doc\nEnhances: cupt\nConflicts: xdelta3 (<< 0y.dfsg-1)\nDescription: diff and patch utilities which work with Debian packages\nHomepage: http://debdelta.debian.net\nDescription-md5: 39db20e76cac04cd6f63ebcbcc0c028d\nTag: implemented-in::python, role::program, works-with::software:package\nSection: devel\nPriority: optional\nFilename: pool/main/d/debdelta/debdelta_0.67_amd64.deb\nSize: 113864\nMD5sum: 36dd1c98813714e8ececb595b0aeecfe\nSHA256: 46c3d0f5f3ffdfe62e3a3bcce9590977b4387b4a0da489c8c66e2dc703d02446"
+}

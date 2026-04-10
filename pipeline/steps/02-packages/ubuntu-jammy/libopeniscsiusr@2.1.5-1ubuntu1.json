@@ -1,0 +1,8 @@
+{
+  "package_id": "libopeniscsiusr@2.1.5-1ubuntu1",
+  "homepage": "https://www.open-iscsi.com/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian iSCSI Maintainers <open-iscsi@packages.debian.org>",
+  "sha256": "a5ae8ddb2467f6db94f02253d2769619f379fafdcfa74785eabf276206f120cc",
+  "raw_entry": "Package: libopeniscsiusr\nArchitecture: amd64\nVersion: 2.1.5-1ubuntu1\nPriority: optional\nSection: net\nSource: open-iscsi\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian iSCSI Maintainers <open-iscsi@packages.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 198\nDepends: libc6 (>= 2.33), libkmod2 (>= 5~)\nBreaks: libopeniscsiusr0.2.0 (<< 2.1.4-0ubuntu1~)\nReplaces: libopeniscsiusr0.2.0 (<< 2.1.4-0ubuntu1~)\nEnhances: open-iscsi\nFilename: pool/main/o/open-iscsi/libopeniscsiusr_2.1.5-1ubuntu1_amd64.deb\nSize: 67386\nMD5sum: 09f85918270d91d03a8cee37d62dbeb1\nSHA1: 74805f28b8ca8a99d866e09a6b8d50b15eb0d797\nSHA256: a5ae8ddb2467f6db94f02253d2769619f379fafdcfa74785eabf276206f120cc\nSHA512: 260646957a5eae6b1827a4406d7c287d5a26b0498a9855589cf6f697de1f55adbc217abe282f7fc73013205819692aa566666d7fc2a2dac31f261141737fb8bf\nHomepage: https://www.open-iscsi.com/\nDescription: iSCSI userspace library\nTask: server-minimal, cloud-image, server, ubuntu-server-raspi\nDescription-md5: 69c33f1ad99621103525019b9ea2cf82"
+}

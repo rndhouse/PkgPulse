@@ -1,0 +1,73 @@
+{
+  "requested_owner": "snoyberg",
+  "package_count": 75,
+  "canonical_repo_count": 14,
+  "sample_repo_slugs": [
+    "snoyberg/basic-prelude",
+    "snoyberg/conduit",
+    "snoyberg/cookie",
+    "snoyberg/file-embed",
+    "snoyberg/githash",
+    "snoyberg/http-client",
+    "snoyberg/markdown",
+    "snoyberg/mime-mail",
+    "snoyberg/monad-logger",
+    "snoyberg/mono-traversable",
+    "snoyberg/tar-conduit",
+    "snoyberg/xml",
+    "snoyberg/yaml",
+    "snoyberg/zlib-bindings"
+  ],
+  "sample_package_ids": [
+    "libghc-basic-prelude-dev@0.7.0-5+b1",
+    "libghc-basic-prelude-doc@0.7.0-5",
+    "libghc-basic-prelude-prof@0.7.0-5+b1",
+    "libghc-cereal-conduit-dev@0.8.0-5+b5",
+    "libghc-cereal-conduit-doc@0.8.0-5",
+    "libghc-cereal-conduit-prof@0.8.0-5+b5",
+    "libghc-chunked-data-dev@0.3.1-5+b1",
+    "libghc-chunked-data-doc@0.3.1-5",
+    "libghc-chunked-data-prof@0.3.1-5+b1",
+    "libghc-conduit-dev@1.3.4.3-1",
+    "libghc-conduit-doc@1.3.4.3-1",
+    "libghc-conduit-extra-dev@1.3.6-1+b4",
+    "libghc-conduit-extra-doc@1.3.6-1",
+    "libghc-conduit-extra-prof@1.3.6-1+b4",
+    "libghc-conduit-prof@1.3.4.3-1",
+    "libghc-cookie-dev@0.4.5-2+b2",
+    "libghc-cookie-doc@0.4.5-2",
+    "libghc-cookie-prof@0.4.5-2+b2",
+    "libghc-file-embed-dev@0.0.15.0-1+b3",
+    "libghc-file-embed-doc@0.0.15.0-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0001-stderr.txt",
+  "batch_elapsed_ms": 283289,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unlikely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "no_registry_change",
+      "responsive_steward_name": "Michael Snoyman",
+      "responsive_steward_kind": "other",
+      "suggested_responsive_steward_slug": "snoyberg",
+      "suggested_primary_github_owner": "snoyberg",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Personal maintainer namespace rather than an institutional steward."
+    }
+  }
+}

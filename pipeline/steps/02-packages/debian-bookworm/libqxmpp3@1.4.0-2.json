@@ -1,0 +1,8 @@
+{
+  "package_id": "libqxmpp3@1.4.0-2",
+  "homepage": "https://github.com/qxmpp-project/qxmpp",
+  "maintainer": "Debian XMPP Maintainers <pkg-xmpp-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "187fab00acc1095c0bd9567314c434e6f9213fb255a0c957b8400dc0b7b7fb54",
+  "raw_entry": "Package: libqxmpp3\nSource: qxmpp\nVersion: 1.4.0-2\nInstalled-Size: 1994\nMaintainer: Debian XMPP Maintainers <pkg-xmpp-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libqxmpp0, libqxmpp1, libqxmpp2\nDepends: gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-ugly, libc6 (>= 2.14), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.12.0), libgstreamer1.0-0 (>= 1.0.0), libqt5core5a (>= 5.15.1), libqt5network5 (>= 5.15.1), libqt5xml5 (>= 5.0.2), libstdc++6 (>= 5)\nBreaks: libqxmpp0, libqxmpp1, libqxmpp2\nDescription: QXmpp library for XMPP client and server applications\nMulti-Arch: same\nHomepage: https://github.com/qxmpp-project/qxmpp\nDescription-md5: 2918ea70a02995fa5b48f49929eff7c1\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/q/qxmpp/libqxmpp3_1.4.0-2_amd64.deb\nSize: 524700\nMD5sum: b194b08f8e2877b7e576901ab59d5507\nSHA256: 187fab00acc1095c0bd9567314c434e6f9213fb255a0c957b8400dc0b7b7fb54"
+}

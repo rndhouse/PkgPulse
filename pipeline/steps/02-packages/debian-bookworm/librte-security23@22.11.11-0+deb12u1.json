@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-security23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/api/rte__security_8h.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "820768c7edf9eda09b74d7e740f1d4a903245b0fde1abddaaa6cc24009af3a85",
+  "raw_entry": "Package: librte-security23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 44\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-cryptodev23 (>= 22.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 22.11), librte-mempool23 (>= 22.11), librte-net23 (>= 22.11~rc2), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 22.11)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-security runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/api/rte__security_8h.html\nDescription-md5: 87380056f9257ba2b8677c01d16d080e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-security23_22.11.11-0+deb12u1_amd64.deb\nSize: 17064\nMD5sum: 922763b351ecfa01622e88548a4af4c6\nSHA256: 820768c7edf9eda09b74d7e740f1d4a903245b0fde1abddaaa6cc24009af3a85"
+}

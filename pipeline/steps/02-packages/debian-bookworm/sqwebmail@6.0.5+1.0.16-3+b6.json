@@ -1,0 +1,8 @@
+{
+  "package_id": "sqwebmail@6.0.5+1.0.16-3+b6",
+  "homepage": "http://www.courier-mta.org/",
+  "maintainer": "Markus Wanner <markus@bluegap.ch>",
+  "original_maintainer": null,
+  "sha256": "196bb4c64fd8fff2424230e4cdbede913b8573444df204863b4a6a7d4d17aa49",
+  "raw_entry": "Package: sqwebmail\nSource: courier (1.0.16-3)\nVersion: 6.0.5+1.0.16-3+b6\nInstalled-Size: 1299\nMaintainer: Markus Wanner <markus@bluegap.ch>\nArchitecture: amd64\nDepends: apache2 | httpd-cgi, courier-base (= 1.0.16-3+b6), cron, debconf (>= 0.5) | debconf-2.0, default-mta | mail-transport-agent, expect, iamerican | ispell-dictionary, ispell, maildrop, sysvinit-utils (>= 2.88dsf-50) | init-d-script, courier-authlib (>= 0.71), libc6 (>= 2.34), libcourier-unicode4 (>= 2.1.2), libgamin0 | libfam0, libgdbm6 (>= 1.16), libidn12 (>= 1.13), libldap-2.5-0 (>= 2.5.4), libpcre3, perl:any\nRecommends: apache2 (>= 2.4.6-4~) | httpd, courier-pcp\nSuggests: courier-doc, gnupg\nDescription: Courier mail server - webmail server\nHomepage: http://www.courier-mta.org/\nDescription-md5: ba58b55a2bbe8efe6abfe55d02dd61cc\nTag: interface::web, role::program, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/c/courier/sqwebmail_6.0.5+1.0.16-3+b6_amd64.deb\nSize: 447792\nMD5sum: 3bbbe7a696027368b45a3a13f983db49\nSHA256: 196bb4c64fd8fff2424230e4cdbede913b8573444df204863b4a6a7d4d17aa49"
+}

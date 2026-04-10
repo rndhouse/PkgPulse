@@ -1,0 +1,8 @@
+{
+  "package_id": "libcharon-extauth-plugins@5.9.5-2ubuntu2",
+  "homepage": "http://www.strongswan.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "strongSwan Maintainers <pkg-swan-devel@lists.alioth.debian.org>",
+  "sha256": "0e15c7ecc185261deeff9ae33aebe200d5007d639e96149a036c99b5d38da730",
+  "raw_entry": "Package: libcharon-extauth-plugins\nArchitecture: amd64\nVersion: 5.9.5-2ubuntu2\nPriority: optional\nSection: net\nSource: strongswan\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: strongSwan Maintainers <pkg-swan-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 235\nDepends: libstrongswan (= 5.9.5-2ubuntu2), libc6 (>= 2.25)\nBreaks: libcharon-extra-plugins (<< 5.8.0-2~)\nReplaces: libcharon-extra-plugins (<< 5.8.0-2~)\nFilename: pool/main/s/strongswan/libcharon-extauth-plugins_5.9.5-2ubuntu2_amd64.deb\nSize: 24458\nMD5sum: 39c1372dfb7e1f9033d38fef0289cd74\nSHA1: 51bba5ee9b900a87b5bd0440511741713932deaa\nSHA256: 0e15c7ecc185261deeff9ae33aebe200d5007d639e96149a036c99b5d38da730\nSHA512: 0b2279d2c591d391d7ce0655b846fc4c96e077a751798b57bf9ff5c3a9d34ea082ede29c961619fcf456f29f8a4a2d542ade0a4bf9f39c11778358c9d8a347f0\nHomepage: http://www.strongswan.org\nDescription: strongSwan charon library (extended authentication plugins)\nDescription-md5: fc3eaf87c658452c4f81b8064e552e6c"
+}

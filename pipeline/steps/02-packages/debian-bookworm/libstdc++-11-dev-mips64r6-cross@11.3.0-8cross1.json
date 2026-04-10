@@ -1,0 +1,8 @@
+{
+  "package_id": "libstdc++-11-dev-mips64r6-cross@11.3.0-8cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1cf853ebebc8889521b97d71a4cfeb457b0b5049c2b0be69739bca9fdd732f3a",
+  "raw_entry": "Package: libstdc++-11-dev-mips64r6-cross\nSource: gcc-11-cross-mipsen (5+c3)\nVersion: 11.3.0-8cross1\nInstalled-Size: 22167\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nProvides: libstdc++-dev-mips64r6-cross, libstdc++-dev-mips64r6-dcv1\nDepends: gcc-11-cross-base-mipsen (= 11.3.0-8cross1), libgcc-11-dev-mips64r6-cross (= 11.3.0-8cross1), libstdc++6-mips64r6-cross (>= 11.3.0-8cross1), libc6-dev-mips64r6-cross (>= 2.23-1~)\nDescription: GNU Standard C++ Library v3 (development files) (mips64r6)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-11 (= 11.3.0-8)\nDescription-md5: 23c9b573fd21936f1b9a980cd440514a\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-11-cross-mipsen/libstdc++-11-dev-mips64r6-cross_11.3.0-8cross1_all.deb\nSize: 2226028\nMD5sum: 3a7d9c9fd9cb85c2ba1a60b54e4d2317\nSHA256: 1cf853ebebc8889521b97d71a4cfeb457b0b5049c2b0be69739bca9fdd732f3a"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "dyssol-gui@1.1.1+ds1-1",
+  "homepage": "https://github.com/FlowsheetSimulation/Dyssol-open",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0c3709f77708c26b08253acfb0829081804abeb18a3d0ac37c0200b8512d5c2c",
+  "raw_entry": "Package: dyssol-gui\nSource: dyssol\nVersion: 1.1.1+ds1-1\nInstalled-Size: 1897\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libdyssol1.0 (= 1.1.1+ds1-1), dyssol-data, libc6 (>= 2.34), libcgraph6, libgcc-s1 (>= 3.0), libgvc6, libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5widgets5 (>= 5.14.1), libstdc++6 (>= 11), libsundials-nvecserial6 (>= 6.4.1+dfsg1)\nDescription: Tool for dynamic flowsheet simulation. GUI\nMulti-Arch: foreign\nHomepage: https://github.com/FlowsheetSimulation/Dyssol-open\nDescription-md5: 945fb2944d31be168945d428be4e463d\nTag: uitoolkit::qt\nSection: science\nPriority: optional\nFilename: pool/main/d/dyssol/dyssol-gui_1.1.1+ds1-1_amd64.deb\nSize: 495236\nMD5sum: 446736445d08563f888dfd428dd5d018\nSHA256: 0c3709f77708c26b08253acfb0829081804abeb18a3d0ac37c0200b8512d5c2c"
+}

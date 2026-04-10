@@ -1,0 +1,8 @@
+{
+  "package_id": "deb-gview@0.3.0",
+  "homepage": null,
+  "maintainer": "Josef Schneider <josef81sch@gmail.com>",
+  "original_maintainer": null,
+  "sha256": "fb91435b25861ade754a95495e7fb3f0ffc0b8f2a8573378f825ccf25c13ea50",
+  "raw_entry": "Package: deb-gview\nVersion: 0.3.0\nInstalled-Size: 222\nMaintainer: Josef Schneider <josef81sch@gmail.com>\nArchitecture: amd64\nDepends: gvfs, gvfs-backends, sensible-utils, libarchive13 (>= 3.0.4), libatk1.0-0 (>= 1.12.4), libc6 (>= 2.34), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.70.0), libgtk-3-0 (>= 3.21.5), zlib1g (>= 1:1.1.4)\nRecommends: x-terminal-emulator\nSuggests: eog, geany | gedit\nDescription: GNOME viewer for .deb package files and contents\nDescription-md5: a52c7bc242af6e9fd23f3c2a0bc80497\nTag: admin::package-management, devel::debian, devel::packaging,\n implemented-in::c, interface::commandline, interface::graphical,\n interface::x11, role::program, scope::utility, suite::debian,\n suite::gnome, uitoolkit::gtk, use::viewing,\n works-with::software:package, x11::application\nSection: utils\nPriority: optional\nFilename: pool/main/d/deb-gview/deb-gview_0.3.0_amd64.deb\nSize: 53172\nMD5sum: 509a716c35e6090e2b0548ca3ad3a38d\nSHA256: fb91435b25861ade754a95495e7fb3f0ffc0b8f2a8573378f825ccf25c13ea50"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-lib389@2.3.1+dfsg1-1+deb12u1",
+  "homepage": "https://directory.fedoraproject.org",
+  "maintainer": "Debian FreeIPA Team <pkg-freeipa-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "c1428eb014c6a02b94e1e294e202a995d7a5a75b429aea5a2c95bd066325cb40",
+  "raw_entry": "Package: python3-lib389\nSource: 389-ds-base\nVersion: 2.3.1+dfsg1-1+deb12u1\nInstalled-Size: 2268\nMaintainer: Debian FreeIPA Team <pkg-freeipa-devel@alioth-lists.debian.net>\nArchitecture: all\nReplaces: 389-ds-base (<< 1.4.0.18-1~), python-lib389 (<< 1.3.7.8)\nDepends: python3-argcomplete, python3-argparse-manpage, python3-dateutil, python3-distro, python3-ldap, python3-pkg-resources, python3-pyasn1, python3-pyasn1-modules, python3:any, libnss3-tools, openssl, python3-packaging, python3-pytest\nConflicts: 389-ds-base (<< 1.4.0.18-1~), python-lib389 (<< 1.3.7.8)\nDescription: Python3 module for accessing and configuring the 389 Directory Server\nHomepage: https://directory.fedoraproject.org\nDescription-md5: 312a10ddcf41c03aed17c8e2759b4410\nSection: net\nPriority: optional\nFilename: pool/main/3/389-ds-base/python3-lib389_2.3.1+dfsg1-1+deb12u1_all.deb\nSize: 386208\nMD5sum: ff9e4ce45e6e7b86e52fff8373f28ebd\nSHA256: c1428eb014c6a02b94e1e294e202a995d7a5a75b429aea5a2c95bd066325cb40"
+}

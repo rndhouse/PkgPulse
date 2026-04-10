@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-oracle@5.15.0.1002.2",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "5b0a1c64c56f6258c6596843ec5166ae1f49a78aab27aeb7747c79bdea47f96c",
+  "raw_entry": "Package: linux-image-oracle\nArchitecture: amd64\nVersion: 5.15.0.1002.2\nPriority: optional\nSection: kernel\nSource: linux-meta-oracle\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 12\nProvides: virtualbox-guest-modules (= 5.15.0-1002), wireguard-modules (= 1.0.0), zfs-modules (= 2.1.2-1ubuntu3)\nDepends: linux-image-5.15.0-1002-oracle, linux-modules-extra-5.15.0-1002-oracle\nFilename: pool/main/l/linux-meta-oracle/linux-image-oracle_5.15.0.1002.2_amd64.deb\nSize: 2460\nMD5sum: 4aa0aaa2e9449f6f68686ed82e2a8ef2\nSHA1: 7cb3a1089799c6f967155f634d60d31fcdd3df15\nSHA256: 5b0a1c64c56f6258c6596843ec5166ae1f49a78aab27aeb7747c79bdea47f96c\nSHA512: 4863e6e74b418d3ba92166587ffa7d8e4b6b650a5e82fb13de21740f797efacad43ccadc5b1ab8388498439116ea1ef540480ee1353ff738c073cd977e2488ab\nDescription: Linux kernel image for Oracle systems.\nDescription-md5: ffee2e09f7d9a09f2bd9b4c72ff6d921"
+}

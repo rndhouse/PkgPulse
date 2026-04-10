@@ -1,0 +1,8 @@
+{
+  "package_id": "education-networked-common@2.12.15",
+  "homepage": "https://blends.debian.org/edu",
+  "maintainer": "Debian Edu Developers <debian-edu@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "52dc1517f044fda06f08530f9a6bb0960274f82a6cd6789a6b907a765f611458",
+  "raw_entry": "Package: education-networked-common\nSource: debian-edu\nVersion: 2.12.15\nInstalled-Size: 29\nMaintainer: Debian Edu Developers <debian-edu@lists.debian.org>\nArchitecture: amd64\nDepends: education-tasks (= 2.12.15)\nRecommends: autofs-ldap, cups-browsed, cups-core-drivers, education-common, killer, krb5-user, ldap-utils, ldapvi, libnss-ldapd, libsasl2-modules-gssapi-mit, munin-node, nfs-common, ng-utils, nslcd, nvram-wakeup, openssh-server, p910nd, shutdown-at-night, sitesummary-client, sudo-ldap\nSuggests: cifs-utils, fail2ban, libnss-sss, libpam-ccreds, libpam-mount, libpam-sss, nscd, ocsinventory-agent\nDescription: Debian Edu common packages for networked systems\nHomepage: https://blends.debian.org/edu\nDescription-md5: 7c2b5788dc04115b0f870c472c5d823c\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-edu/education-networked-common_2.12.15_amd64.deb\nSize: 10896\nMD5sum: 00ce73cec0abd170d6f821c9f26d65d0\nSHA256: 52dc1517f044fda06f08530f9a6bb0960274f82a6cd6789a6b907a765f611458"
+}

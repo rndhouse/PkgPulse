@@ -1,0 +1,8 @@
+{
+  "package_id": "nova-compute-lxc@3:25.0.0-0ubuntu1",
+  "homepage": "https://launchpad.net/nova",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Openstack Maintainers <openstack@lists.launchpad.net>",
+  "sha256": "d23f70b40c63e36f59ee3dc35227f678598396b8f2e16627f41f43188050332a",
+  "raw_entry": "Package: nova-compute-lxc\nArchitecture: all\nVersion: 3:25.0.0-0ubuntu1\nPriority: extra\nSection: net\nSource: nova\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Openstack Maintainers <openstack@lists.launchpad.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 46\nProvides: nova-compute-hypervisor\nDepends: nova-compute-libvirt (= 3:25.0.0-0ubuntu1)\nConflicts: nova-compute-hypervisor\nFilename: pool/main/n/nova/nova-compute-lxc_25.0.0-0ubuntu1_all.deb\nSize: 2706\nMD5sum: 5e6d4ec7b71880c0a5c7fbe2c34e75d6\nSHA1: 9ab4bd250bda81cd3e201e05a845baab1847c707\nSHA256: d23f70b40c63e36f59ee3dc35227f678598396b8f2e16627f41f43188050332a\nSHA512: 9aaafcd31bc2138d536309812b73610abe08685ba11f8a95c0d3466040edb51878c89fa4e8833697991cd773d297b43d6ee0390dd2b954c5690c1d3f9dfc543d\nHomepage: https://launchpad.net/nova\nDescription: OpenStack Compute - compute node (LXC)\nDescription-md5: 8c74b0f3d56b3da8c70cf752f98f7869"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libtrilinos-amesos-dev@13.2.0-4",
+  "homepage": "https://trilinos.github.io/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "187337ae8ed35b9029d9f2c07d90384c87bad5b093cdb4de308574cdafcebe90",
+  "raw_entry": "Package: libtrilinos-amesos-dev\nSource: trilinos\nVersion: 13.2.0-4\nInstalled-Size: 143\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libmumps-dev, libtrilinos-amesos-13.2 (= 13.2.0-4), trilinos-dev, libtrilinos-trilinosss-dev\nSuggests: trilinos-doc\nDescription: direct sparse solver package - development files\nMulti-Arch: same\nHomepage: https://trilinos.github.io/\nDescription-md5: f8f2acf5ce5bff5b09ccf71a1e54b647\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/t/trilinos/libtrilinos-amesos-dev_13.2.0-4_amd64.deb\nSize: 28952\nMD5sum: 7d729f845682dc077b5fac5ca0bf8850\nSHA256: 187337ae8ed35b9029d9f2c07d90384c87bad5b093cdb4de308574cdafcebe90"
+}

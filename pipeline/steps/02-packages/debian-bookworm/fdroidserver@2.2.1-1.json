@@ -1,0 +1,8 @@
+{
+  "package_id": "fdroidserver@2.2.1-1",
+  "homepage": "https://f-droid.org",
+  "maintainer": "Hans-Christoph Steiner <hans@eds.org>",
+  "original_maintainer": null,
+  "sha256": "2d7c29a44f4ab25d285d63f016cc0ca96f7f723b4babe584cba5607a98d3b5b6",
+  "raw_entry": "Package: fdroidserver\nVersion: 2.2.1-1\nInstalled-Size: 1952\nMaintainer: Hans-Christoph Steiner <hans@eds.org>\nArchitecture: all\nDepends: androguard (>= 3.1.0~rc2), python3, python3-clint, python3-defusedxml, python3-git, python3-libcloud, python3-paramiko, python3-pil, python3-pyasn1 (<< 0.5.0), python3-pyasn1 (>= 0.4.1), python3-pyasn1-modules, python3-qrcode, python3-requests, python3-ruamel.yaml, python3-yaml, python3:any, yamllint, apksigner (>= 31), default-jdk-headless | java-compiler, rsync\nRecommends: android-sdk, dexdump, git, gnupg, opensc, openssh-client, s3cmd, wget\nSuggests: gradle, ipfs-cid, vagrant, vagrant-cachier, vagrant-libvirt, qemu-kvm\nDescription: F-Droid build server and repository tools for Android\nHomepage: https://f-droid.org\nDescription-md5: 1cfe8671ed59e0b2cce72f3d8f629ded\nSection: devel\nPriority: optional\nFilename: pool/main/f/fdroidserver/fdroidserver_2.2.1-1_all.deb\nSize: 339492\nMD5sum: ee2f7474bff1dcf8dc2431cda03f8d74\nSHA256: 2d7c29a44f4ab25d285d63f016cc0ca96f7f723b4babe584cba5607a98d3b5b6"
+}

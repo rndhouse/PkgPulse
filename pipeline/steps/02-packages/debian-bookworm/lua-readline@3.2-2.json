@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-readline@3.2-2",
+  "homepage": "https://pjb.com.au/comp/lua/readline.html",
+  "maintainer": "Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ddaac09693cdd90971e7380aae8a08877bf12307706e04816b263788b526afcf",
+  "raw_entry": "Package: lua-readline\nVersion: 3.2-2\nInstalled-Size: 131\nMaintainer: Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: lua5.1-readline, lua5.2-readline, lua5.3-readline, lua5.4-readline\nDepends: lua-posix, libc6 (>= 2.4), libreadline8 (>= 7.0~beta)\nDescription: readline library for the Lua language\nMulti-Arch: same\nHomepage: https://pjb.com.au/comp/lua/readline.html\nDescription-md5: 666c6adf2843bdd93cd9de8cf15abc65\nLua-Versions: 5.1 5.2 5.3 5.4\nSection: interpreters\nPriority: optional\nFilename: pool/main/l/lua-readline/lua-readline_3.2-2_amd64.deb\nSize: 14760\nMD5sum: 5052bd415c6df6842d94ae07402c820d\nSHA256: ddaac09693cdd90971e7380aae8a08877bf12307706e04816b263788b526afcf"
+}

@@ -1,0 +1,60 @@
+{
+  "requested_owner": "khibino",
+  "package_count": 18,
+  "canonical_repo_count": 3,
+  "sample_repo_slugs": [
+    "khibino/haskell-relational-record",
+    "khibino/haskell-th-reify-compat",
+    "khibino/haskell-time-locale-compat"
+  ],
+  "sample_package_ids": [
+    "libghc-hdbc-session-dev@0.1.2.0-4+b1",
+    "libghc-hdbc-session-doc@0.1.2.0-4",
+    "libghc-hdbc-session-prof@0.1.2.0-4+b1",
+    "libghc-names-th-dev@0.3.0.1-2+b2",
+    "libghc-names-th-doc@0.3.0.1-2",
+    "libghc-names-th-prof@0.3.0.1-2+b2",
+    "libghc-sql-words-dev@0.1.6.4-2+b2",
+    "libghc-sql-words-doc@0.1.6.4-2",
+    "libghc-sql-words-prof@0.1.6.4-2+b2",
+    "libghc-text-postgresql-dev@0.0.3.1-4+b2",
+    "libghc-text-postgresql-doc@0.0.3.1-4",
+    "libghc-text-postgresql-prof@0.0.3.1-4+b2",
+    "libghc-th-reify-compat-dev@0.0.1.5-3+b2",
+    "libghc-th-reify-compat-doc@0.0.1.5-3",
+    "libghc-th-reify-compat-prof@0.0.1.5-3+b2",
+    "libghc-time-locale-compat-dev@0.1.1.5-3+b2",
+    "libghc-time-locale-compat-doc@0.1.1.5-3",
+    "libghc-time-locale-compat-prof@0.1.1.5-3+b2"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0003",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0003-stderr.txt",
+  "batch_elapsed_ms": 249940,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unlikely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "no_registry_change",
+      "responsive_steward_name": "khibino",
+      "responsive_steward_kind": "other",
+      "suggested_responsive_steward_slug": "khibino",
+      "suggested_primary_github_owner": "khibino",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": "Personal GitHub handle without evidence of an institutional steward."
+    }
+  }
+}

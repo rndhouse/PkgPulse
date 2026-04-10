@@ -1,0 +1,8 @@
+{
+  "package_id": "texlive-fonts-recommended@2022.20230122-3",
+  "homepage": "http://www.tug.org/texlive/",
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e027a5e7f36023800d2b422c41ca0d4431d23cc68a571b152132b0ee961702dc",
+  "raw_entry": "Package: texlive-fonts-recommended\nSource: texlive-base\nVersion: 2022.20230122-3\nInstalled-Size: 15014\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: all\nDepends: tex-common (>= 6.13), texlive-base (>= 2022.20220405)\nRecommends: tex-gyre, tipa (>= 2:1.2-2.1)\nSuggests: texlive-fonts-recommended-doc\nBreaks: texlive-base (<< 2022.20220405)\nDescription: TeX Live: Recommended fonts\nMulti-Arch: foreign\nHomepage: http://www.tug.org/texlive/\nDescription-md5: 4119b02a658c1a782d7038afd9bbb0a8\nTag: made-of::font, made-of::tex, role::app-data, use::typesetting,\n works-with-format::tex, works-with::font, works-with::text\nSection: fonts\nPriority: optional\nFilename: pool/main/t/texlive-base/texlive-fonts-recommended_2022.20230122-3_all.deb\nSize: 4988460\nMD5sum: f99137c8c7976d12712d16badccc5c7b\nSHA256: e027a5e7f36023800d2b422c41ca0d4431d23cc68a571b152132b0ee961702dc"
+}

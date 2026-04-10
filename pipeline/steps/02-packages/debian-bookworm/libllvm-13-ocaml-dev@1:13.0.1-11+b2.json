@@ -1,0 +1,8 @@
+{
+  "package_id": "libllvm-13-ocaml-dev@1:13.0.1-11+b2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "719abf58c6f1c281a8a65d130e7137abd89530dbf476fb664c29589aa2b0dd01",
+  "raw_entry": "Package: libllvm-13-ocaml-dev\nSource: llvm-toolchain-13 (1:13.0.1-11)\nVersion: 1:13.0.1-11+b2\nInstalled-Size: 2685\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libllvm-x.y-ocaml-dev\nProvides: libllvm-13-ocaml-dev-ex4x1, libllvm-x.y-ocaml-dev\nDepends: libbigarray-compat-ocaml-dev-5tnk4, libctypes-ocaml-dev-lxwb2, libintegers-ocaml-dev-ane88, ocaml-4.13.1, llvm-13-dev (= 1:13.0.1-11+b2)\nSuggests: llvm-13-doc\nConflicts: libllvm-x.y-ocaml-dev\nDescription: Modular compiler and toolchain technologies, OCaml bindings\nHomepage: https://www.llvm.org/\nDescription-md5: 7727e410aa3baa784cb47a4afb95f4e8\nSection: ocaml\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-13/libllvm-13-ocaml-dev_13.0.1-11+b2_amd64.deb\nSize: 233396\nMD5sum: 9ec3a1538456efc1f84c2804277ad957\nSHA256: 719abf58c6f1c281a8a65d130e7137abd89530dbf476fb664c29589aa2b0dd01"
+}

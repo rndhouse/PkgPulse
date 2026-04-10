@@ -1,0 +1,8 @@
+{
+  "package_id": "taktuk@3.7.7-3",
+  "homepage": "https://taktuk.gitlabpages.inria.fr/",
+  "maintainer": "Vincent Danjean <vdanjean@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4915392f148a988c1dbdf8d7a43cbf7f498d116e15dda2c2d40ed84ffc018fd3",
+  "raw_entry": "Package: taktuk\nVersion: 3.7.7-3\nInstalled-Size: 262\nMaintainer: Vincent Danjean <vdanjean@debian.org>\nArchitecture: all\nDepends: perl:any, openssh-client | rsh-client\nRecommends: libterm-readline-gnu-perl\nSuggests: kanif, libtaktuk3 (>= 3.7.7-3), libtaktuk-1-dev (>= 3.7.7-3)\nBreaks: kanif (<< 1.2)\nDescription: efficient, large scale, parallel remote execution of commands\nMulti-Arch: foreign\nHomepage: https://taktuk.gitlabpages.inria.fr/\nDescription-md5: 8dbf2780a020eb1016663b208d22f0e3\nTag: role::program, works-with::software:running\nSection: net\nPriority: optional\nFilename: pool/main/t/taktuk/taktuk_3.7.7-3_all.deb\nSize: 74128\nMD5sum: b9d9d7ff3177ebeb4ff498c3d9d7834f\nSHA256: 4915392f148a988c1dbdf8d7a43cbf7f498d116e15dda2c2d40ed84ffc018fd3"
+}

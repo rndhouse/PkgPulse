@@ -1,0 +1,8 @@
+{
+  "package_id": "libgsasl-dev@2.2.0-1",
+  "homepage": "https://www.gnu.org/software/gsasl/",
+  "maintainer": "Debian XMPP Maintainers <pkg-xmpp-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "839525c611a129717aa10308cde04bfff97319948766dda9dea5006a1ad6d9de",
+  "raw_entry": "Package: libgsasl-dev\nSource: gsasl\nVersion: 2.2.0-1\nInstalled-Size: 593\nMaintainer: Debian XMPP Maintainers <pkg-xmpp-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libgsasl1-dev, libgsasl7-dev (<< 1.10.0-2)\nProvides: libgsasl7-dev\nDepends: libgsasl18 (= 2.2.0-1), libgssglue-dev, libidn11-dev, libntlm0-dev, pkg-config\nBreaks: libgsasl7-dev (<< 1.10.0-2)\nDescription: Development files for the GNU SASL library\nMulti-Arch: same\nHomepage: https://www.gnu.org/software/gsasl/\nDescription-md5: 3b78e80685ed99fab49e7571c4a89f15\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gsasl/libgsasl-dev_2.2.0-1_amd64.deb\nSize: 251544\nMD5sum: 81b8654fa04d8f9535792ed29d0ac7b5\nSHA256: 839525c611a129717aa10308cde04bfff97319948766dda9dea5006a1ad6d9de"
+}

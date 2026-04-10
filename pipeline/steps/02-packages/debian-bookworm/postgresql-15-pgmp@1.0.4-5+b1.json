@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-pgmp@1.0.4-5+b1",
+  "homepage": "https://github.com/dvarrazzo/pgmp",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ecdef130a06630c8d49fed868f1f6dbda8ca66bf522860acbd82e7a1068d7cbf",
+  "raw_entry": "Package: postgresql-15-pgmp\nSource: postgresql-pgmp (1.0.4-5)\nVersion: 1.0.4-5+b1\nInstalled-Size: 377\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nDepends: postgresql-15, postgresql-15-jit-llvm (>= 14), libc6 (>= 2.14), libgmp10 (>= 2:6.2.1+dfsg1)\nDescription: arbitrary precision integers and rationals for PostgreSQL 15\nHomepage: https://github.com/dvarrazzo/pgmp\nDescription-md5: 54d4d5b02af0787bd70900d5d90704fa\nSection: database\nPriority: optional\nFilename: pool/main/p/postgresql-pgmp/postgresql-15-pgmp_1.0.4-5+b1_amd64.deb\nSize: 110400\nMD5sum: b1da05c686b0ed6e25b49f53e2f66ffc\nSHA256: ecdef130a06630c8d49fed868f1f6dbda8ca66bf522860acbd82e7a1068d7cbf"
+}

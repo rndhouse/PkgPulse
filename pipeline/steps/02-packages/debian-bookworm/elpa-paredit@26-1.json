@@ -1,0 +1,8 @@
+{
+  "package_id": "elpa-paredit@26-1",
+  "homepage": "https://paredit.org/",
+  "maintainer": "Debian Emacsen team <debian-emacsen@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ce06bdf1f094bde5f24cd542d0a1c4857ec6e5858316801713f2f50f37d3e51f",
+  "raw_entry": "Package: elpa-paredit\nSource: paredit-el\nVersion: 26-1\nInstalled-Size: 189\nMaintainer: Debian Emacsen team <debian-emacsen@lists.debian.org>\nArchitecture: all\nReplaces: paredit-el (<< 20-2)\nProvides: paredit-el\nDepends: dh-elpa-helper, emacsen-common (>= 2.0.8)\nRecommends: emacs (>= 46.0)\nSuggests: elpa-paredit-everywhere\nEnhances: emacs\nBreaks: paredit-el (<< 20-2)\nDescription: Emacs minor mode for structurally editing Lisp code\nHomepage: https://paredit.org/\nDescription-md5: dbc43b3cbe1edec20b9e313d831b227e\nSection: lisp\nPriority: optional\nFilename: pool/main/p/paredit-el/elpa-paredit_26-1_all.deb\nSize: 43228\nMD5sum: f1f1c6d35a26145d8f13a431f4fc5970\nSHA256: ce06bdf1f094bde5f24cd542d0a1c4857ec6e5858316801713f2f50f37d3e51f"
+}

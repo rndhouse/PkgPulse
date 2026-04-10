@@ -1,0 +1,8 @@
+{
+  "package_id": "clang-format-19@1:19.1.7-3~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "294be761c32accb59d1fb8a27b4929d0f219a898b47fd52a8f5e2c841ab8d089",
+  "raw_entry": "Package: clang-format-19\nSource: llvm-toolchain-19\nVersion: 1:19.1.7-3~deb12u1\nInstalled-Size: 240\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libclang-cpp19 (>= 1:19.1.7), libgcc-s1 (>= 3.0), libllvm19 (= 1:19.1.7-3~deb12u1), libstdc++6 (>= 11), python3\nDescription: Tool to format C/C++/Obj-C code\nHomepage: https://www.llvm.org/\nDescription-md5: 5fdb7838fa336de9de2703cb644c12e4\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-19/clang-format-19_19.1.7-3~deb12u1_amd64.deb\nSize: 92976\nMD5sum: c5e427e122f38146f0009c02af571c68\nSHA256: 294be761c32accb59d1fb8a27b4929d0f219a898b47fd52a8f5e2c841ab8d089"
+}

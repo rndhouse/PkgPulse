@@ -1,0 +1,8 @@
+{
+  "package_id": "sudo@1.9.13p3-1+deb12u3",
+  "homepage": "https://www.sudo.ws/",
+  "maintainer": "Sudo Maintainers <sudo@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a388446755c351aef32bc5130da6bdef45d1921ac43701b42373704adc45d84a",
+  "raw_entry": "Package: sudo\nVersion: 1.9.13p3-1+deb12u3\nInstalled-Size: 6054\nMaintainer: Sudo Maintainers <sudo@packages.debian.org>\nArchitecture: amd64\nReplaces: sudo-ldap\nDepends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), zlib1g (>= 1:1.2.0.2), libpam-modules\nPre-Depends: init-system-helpers (>= 1.54~)\nConflicts: sudo-ldap\nDescription: Provide limited super user privileges to specific users\nHomepage: https://www.sudo.ws/\nDescription-md5: acd82d558698567df941afe9b1ac35df\nTag: admin::login, admin::user-management, implemented-in::c,\n interface::commandline, role::program, scope::utility,\n security::authentication, use::login\nSection: admin\nPriority: optional\nFilename: pool/main/s/sudo/sudo_1.9.13p3-1+deb12u3_amd64.deb\nSize: 1890464\nMD5sum: b78491afd0687982e03a56284c7f4f2b\nSHA256: a388446755c351aef32bc5130da6bdef45d1921ac43701b42373704adc45d84a"
+}

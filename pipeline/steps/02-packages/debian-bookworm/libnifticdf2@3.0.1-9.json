@@ -1,0 +1,8 @@
+{
+  "package_id": "libnifticdf2@3.0.1-9",
+  "homepage": "https://github.com/NIFTI-Imaging/nifti_clib",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cbad855e049bc96c27da4d3a9c67acab90daa63ca5f2ced5c06c9cbcdca8a5fa",
+  "raw_entry": "Package: libnifticdf2\nSource: nifticlib\nVersion: 3.0.1-9\nInstalled-Size: 139\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libnifti2 (<= 3.0)\nDepends: libc6 (>= 2.29)\nBreaks: libnifti2 (<= 3.0)\nDescription: NIfTI functions to compute cumulative distributions\nMulti-Arch: same\nHomepage: https://github.com/NIFTI-Imaging/nifti_clib\nDescription-md5: 539c92acd7729092661ca348610742cb\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/n/nifticlib/libnifticdf2_3.0.1-9_amd64.deb\nSize: 57096\nMD5sum: 36c16bd88884ce0f4c06f0c4e4976b7b\nSHA256: cbad855e049bc96c27da4d3a9c67acab90daa63ca5f2ced5c06c9cbcdca8a5fa"
+}

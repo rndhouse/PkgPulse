@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-riscv64-cross@2.36-8cross1",
+  "homepage": null,
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "93f10d4bb0f279812121194e7dbdb61b14a70065d9cd6f25de4b08899a878195",
+  "raw_entry": "Package: libc6-riscv64-cross\nSource: cross-toolchain-base-ports (62)\nVersion: 2.36-8cross1\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: all\nProvides: libc6-riscv64-dcv1\nDescription: GNU C Library: Shared libraries (for cross-compiling)\nMulti-Arch: foreign\nBuilt-Using: binutils (= 2.40-2), linux (= 6.1.4-1), gcc-12 (= 12.2.0-14), glibc (= 2.36-8)\nDescription-md5: b266351f0a5ff19b39a85a1e2ab438d7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/cross-toolchain-base-ports/libc6-riscv64-cross_2.36-8cross1_all.deb\nSize: 1004648\nMD5sum: 137ad5e0db11e1f4dffe1be91bb683f2\nSHA256: 93f10d4bb0f279812121194e7dbdb61b14a70065d9cd6f25de4b08899a878195"
+}

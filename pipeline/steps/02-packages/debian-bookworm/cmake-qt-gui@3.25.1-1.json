@@ -1,0 +1,8 @@
+{
+  "package_id": "cmake-qt-gui@3.25.1-1",
+  "homepage": "https://cmake.org/",
+  "maintainer": "Debian CMake Team <pkg-cmake-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "366d74f2cbcc53b6504f95f770a4baeade39cef6575d611e2409cc9e7a679360",
+  "raw_entry": "Package: cmake-qt-gui\nSource: cmake\nVersion: 3.25.1-1\nInstalled-Size: 9192\nMaintainer: Debian CMake Team <pkg-cmake-team@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: cmake-gui\nDepends: libarchive13 (>= 3.3.3), libc6 (>= 2.34), libcurl4 (>= 7.16.2), libgcc-s1 (>= 3.0), libjsoncpp25 (>= 1.9.5), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5widgets5 (>= 5.11.0~rc1), librhash0 (>= 1.2.6), libstdc++6 (>= 11), libuv1 (>= 1.38.0), zlib1g (>= 1:1.1.4), cmake (= 3.25.1-1)\nDescription: Qt based user interface for CMake (cmake-gui)\nHomepage: https://cmake.org/\nDescription-md5: 1385c1223e89dd992bad5dcde2206383\nTag: devel::buildtools, implemented-in::c++, interface::commandline,\n interface::graphical, interface::x11, role::program, scope::utility,\n uitoolkit::qt, works-with::software:source, x11::application\nSection: devel\nPriority: optional\nFilename: pool/main/c/cmake/cmake-qt-gui_3.25.1-1_amd64.deb\nSize: 2832796\nMD5sum: 1da7b58ad8d68d31125bcffa4be9db1a\nSHA256: 366d74f2cbcc53b6504f95f770a4baeade39cef6575d611e2409cc9e7a679360"
+}

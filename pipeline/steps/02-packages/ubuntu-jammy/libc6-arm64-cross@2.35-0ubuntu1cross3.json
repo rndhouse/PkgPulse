@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-arm64-cross@2.35-0ubuntu1cross3",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "32b6264502998dd170d21eff60b6686be8c682012df18e6cc9fdffcf42c5faae",
+  "raw_entry": "Package: libc6-arm64-cross\nArchitecture: all\nVersion: 2.35-0ubuntu1cross3\nBuilt-Using: binutils (= 2.38-2ubuntu1), linux (= 5.15.0-22.22), gcc-11 (= 11.2.0-16ubuntu1), glibc (= 2.35-0ubuntu1)\nMulti-Arch: foreign\nPriority: extra\nSection: libs\nSource: cross-toolchain-base (59ubuntu3)\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nProvides: libc6-lse-arm64-cross, libc6-arm64-dcv1\nReplaces: libc6-lse-arm64-cross\nFilename: pool/main/c/cross-toolchain-base/libc6-arm64-cross_2.35-0ubuntu1cross3_all.deb\nSize: 1146646\nMD5sum: 824eab89c0dae7f2a184493588765daa\nSHA1: 951fbdc0e7d11b94733c6a0178a3b133a0c2ae89\nSHA256: 32b6264502998dd170d21eff60b6686be8c682012df18e6cc9fdffcf42c5faae\nSHA512: 15b4fe28e7ab6e89b33c1b8d11334ff716e517000b00f201333a0c86e753c6d8f75fc8fab75667d609d12d6cb8cc453d4c15113996ff1ce569d0d609851a12e2\nDescription: GNU C Library: Shared libraries (for cross-compiling)\nDescription-md5: b266351f0a5ff19b39a85a1e2ab438d7"
+}

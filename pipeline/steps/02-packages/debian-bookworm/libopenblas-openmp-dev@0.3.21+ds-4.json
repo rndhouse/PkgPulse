@@ -1,0 +1,8 @@
+{
+  "package_id": "libopenblas-openmp-dev@0.3.21+ds-4",
+  "homepage": "https://www.openblas.net/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "68805cddc52b44e2d214cc4b403c0e01f708de3af524ce98baffbf4621da0113",
+  "raw_entry": "Package: libopenblas-openmp-dev\nSource: openblas\nVersion: 0.3.21+ds-4\nInstalled-Size: 57184\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: libblas.so, liblapack.so\nDepends: libopenblas0-openmp (= 0.3.21+ds-4)\nBreaks: libatlas-base-dev (<< 3.10.3-4~), libblas-dev (<< 3.7.1-2~), liblapack-dev (<< 3.7.1-2~)\nDescription: Optimized BLAS (linear algebra) library (dev, openmp)\nMulti-Arch: same\nHomepage: https://www.openblas.net/\nDescription-md5: b88b197641d5222c7d61ed0c657964e2\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/o/openblas/libopenblas-openmp-dev_0.3.21+ds-4_amd64.deb\nSize: 4970364\nMD5sum: de53a9e1715bfd0cba45886b4b67611e\nSHA256: 68805cddc52b44e2d214cc4b403c0e01f708de3af524ce98baffbf4621da0113"
+}

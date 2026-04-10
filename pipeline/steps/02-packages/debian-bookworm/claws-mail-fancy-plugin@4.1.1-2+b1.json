@@ -1,0 +1,8 @@
+{
+  "package_id": "claws-mail-fancy-plugin@4.1.1-2+b1",
+  "homepage": "https://www.claws-mail.org",
+  "maintainer": "Ricardo Mones <mones@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7a517d83f348a9e29e202f06b4ed285bc6e3110bd0d6b21f2af90fffcdee57d5",
+  "raw_entry": "Package: claws-mail-fancy-plugin\nSource: claws-mail (4.1.1-2)\nVersion: 4.1.1-2+b1\nInstalled-Size: 369\nMaintainer: Ricardo Mones <mones@debian.org>\nArchitecture: amd64\nReplaces: claws-mail-fancy-plugin (<< 3.15.0-2)\nDepends: libc6 (>= 2.34), libcurl3-gnutls (>= 7.16.2), libglib2.0-0 (>= 2.65.1), libgtk-3-0 (>= 3.21.5), libwebkit2gtk-4.0-37 (>= 2.27.2), claws-mail (= 4.1.1-2+b1)\nSuggests: html2ps\nDescription: HTML mail viewer using GTK WebKit\nMulti-Arch: same\nHomepage: https://www.claws-mail.org\nDescription-md5: bd83c0fd6a566d58dcf9f8aa023b6fa1\nTag: implemented-in::c, interface::graphical, interface::x11, protocol::http,\n role::plugin, role::program, scope::utility, uitoolkit::gtk,\n use::browsing, web::browser, works-with-format::html, works-with::mail,\n works-with::text, x11::application\nSection: mail\nPriority: optional\nFilename: pool/main/c/claws-mail/claws-mail-fancy-plugin_4.1.1-2+b1_amd64.deb\nSize: 301388\nMD5sum: ac02374bfd60400d60ddc063ad11b3d3\nSHA256: 7a517d83f348a9e29e202f06b4ed285bc6e3110bd0d6b21f2af90fffcdee57d5"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "xfslibs-dev@6.1.0-1",
+  "homepage": "https://xfs.wiki.kernel.org/",
+  "maintainer": "XFS Development Team <linux-xfs@vger.kernel.org>",
+  "original_maintainer": null,
+  "sha256": "db8d946e50f662e64fdfaf4b63ad74b487f3c9c30385535f2760153eff921f86",
+  "raw_entry": "Package: xfslibs-dev\nSource: xfsprogs\nVersion: 6.1.0-1\nInstalled-Size: 297\nMaintainer: XFS Development Team <linux-xfs@vger.kernel.org>\nArchitecture: amd64\nDepends: libc6-dev | libc-dev, uuid-dev, xfsprogs (>= 3.0.0)\nBreaks: xfsprogs (<< 3.0.0)\nDescription: XFS filesystem-specific static libraries and headers\nHomepage: https://xfs.wiki.kernel.org/\nDescription-md5: 8fd1710c9afb5a76b6200c23b3b170cf\nTag: devel::library, role::devel-lib, works-with::font\nSection: libdevel\nPriority: optional\nFilename: pool/main/x/xfsprogs/xfslibs-dev_6.1.0-1_amd64.deb\nSize: 112584\nMD5sum: 16795738b5523ec1487c9bb474ca250a\nSHA256: db8d946e50f662e64fdfaf4b63ad74b487f3c9c30385535f2760153eff921f86"
+}

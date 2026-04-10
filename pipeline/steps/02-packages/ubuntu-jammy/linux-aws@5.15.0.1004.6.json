@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-aws@5.15.0.1004.6",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "4c40efac92c726fcb0003eb82057eeb4b8f6a333d2e0458dace962ddf68b1bf7",
+  "raw_entry": "Package: linux-aws\nArchitecture: amd64\nVersion: 5.15.0.1004.6\nPriority: optional\nSection: kernel\nSource: linux-meta-aws\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 12\nProvides: kernel-testing--linux-aws--full--aws, kernel-testing--linux-aws--full--preferred\nDepends: linux-image-aws (= 5.15.0.1004.6), linux-headers-aws (= 5.15.0.1004.6)\nFilename: pool/main/l/linux-meta-aws/linux-aws_5.15.0.1004.6_amd64.deb\nSize: 1714\nMD5sum: c6f27b8ceacd6ec9cd2bd8564d33c56c\nSHA1: 2b2c266fb101a15302b4a18d8a6a079ac6b18e0c\nSHA256: 4c40efac92c726fcb0003eb82057eeb4b8f6a333d2e0458dace962ddf68b1bf7\nSHA512: dbfe40ac392b7716895193406ac370b53f5be862152d57d7c883c8f3396c7a9cfc747465aa68bea24efd336debd31f5c270df8fefe2b458c3164d86e293e7d81\nDescription: Complete Linux kernel for Amazon Web Services (AWS) systems.\nDescription-md5: 7e69860171c6c8a0efda6ea26320ac20"
+}

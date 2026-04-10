@@ -1,0 +1,8 @@
+{
+  "package_id": "redmine-pgsql@5.0.4-5+deb12u1",
+  "homepage": "https://www.redmine.org",
+  "maintainer": "Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "92b8d6c27b714929e1d38b26a293970488ede7fe296b5c8bb0701967ce38fbdc",
+  "raw_entry": "Package: redmine-pgsql\nSource: redmine\nVersion: 5.0.4-5+deb12u1\nInstalled-Size: 121\nMaintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: dbconfig-pgsql | dbconfig-no-thanks, postgresql-client, ruby-pg (>= 1.2~)\nRecommends: redmine (= 5.0.4-5+deb12u1)\nSuggests: postgresql\nDescription: metapackage providing PostgreSQL dependencies for Redmine\nHomepage: https://www.redmine.org\nDescription-md5: f308cd100ee4983a5adb6ff3370520bf\nTag: role::metapackage\nSection: web\nPriority: optional\nFilename: pool/main/r/redmine/redmine-pgsql_5.0.4-5+deb12u1_all.deb\nSize: 115712\nMD5sum: a4b316e241535fb663cce00a407fe874\nSHA256: 92b8d6c27b714929e1d38b26a293970488ede7fe296b5c8bb0701967ce38fbdc"
+}

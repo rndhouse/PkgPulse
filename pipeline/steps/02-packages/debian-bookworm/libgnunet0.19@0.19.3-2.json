@@ -1,0 +1,8 @@
+{
+  "package_id": "libgnunet0.19@0.19.3-2",
+  "homepage": "https://gnunet.org",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "dae9867fc1cc64dde5d9924761f8b90bdfab15dd50e9c8b69819bf0e1abb874e",
+  "raw_entry": "Package: libgnunet0.19\nSource: gnunet\nVersion: 0.19.3-2\nInstalled-Size: 1181\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: amd64\nReplaces: gnunet\nDepends: libc6 (>= 2.34), libcurl3-gnutls (>= 7.16.2), libgcrypt20 (>= 1.10.0), libidn2-0 (>= 2.0.0), libjansson4 (>= 2.14), libltdl7 (>= 2.4.7), libmicrohttpd12 (>= 0.9.50), libsodium23 (>= 1.0.18), libsqlite3-0 (>= 3.8.7), libunistring2 (>= 0.9.7), zlib1g (>= 1:1.1.4)\nConflicts: libgnunet0.14, libgnunet0.15, libgnunet0.17\nBreaks: gnunet (<< 0.19.0), libgnunet0.14, libgnunet0.15, libgnunet0.17\nDescription: GNU's framework for secure peer-to-peer networking (libraries)\nHomepage: https://gnunet.org\nDescription-md5: ce73bfb56071e7da326841d0542537f7\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gnunet/libgnunet0.19_0.19.3-2_amd64.deb\nSize: 336424\nMD5sum: 937d7e8e8952b3e6a95ecb669f7cf139\nSHA256: dae9867fc1cc64dde5d9924761f8b90bdfab15dd50e9c8b69819bf0e1abb874e"
+}

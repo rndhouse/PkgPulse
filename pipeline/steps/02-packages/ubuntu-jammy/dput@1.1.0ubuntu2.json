@@ -1,0 +1,8 @@
+{
+  "package_id": "dput@1.1.0ubuntu2",
+  "homepage": "https://packages.debian.org/source/sid/dput",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Ben Finney <bignose@debian.org>",
+  "sha256": "e594cbec8a7484789a9468220a19cfb104c100e841716aa53856dd7ef05350e1",
+  "raw_entry": "Package: dput\nArchitecture: all\nVersion: 1.1.0ubuntu2\nPriority: optional\nSection: devel\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Ben Finney <bignose@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 216\nDepends: python3-pkg-resources, python3-debian, python3-gpg, python3:any\nSuggests: openssh-client, python3-paramiko, lintian, mini-dinstall, rsync\nBreaks: devscripts (<< 2.17.0)\nReplaces: devscripts (<< 2.17.0)\nFilename: pool/main/d/dput/dput_1.1.0ubuntu2_all.deb\nSize: 44920\nMD5sum: 6d62f4d5ca559c8ee3df8a1eafb873bb\nSHA1: 83d61387d9703c2de5f5a5e890c4bd6bf1c54116\nSHA256: e594cbec8a7484789a9468220a19cfb104c100e841716aa53856dd7ef05350e1\nSHA512: 3e51057296edc338cee458bc9bca114c0525cda2b54257e79a18fc193c0752cb5f4a1e7b040c880db1e88ee9cb9d0b4cea3fd08f91032f907f33e311ca54fdcb\nHomepage: https://packages.debian.org/source/sid/dput\nDescription: Debian package upload tool\nDescription-md5: f0b4509e6ecacad8ad2e5bd0f3a231d0"
+}

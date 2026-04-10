@@ -1,0 +1,8 @@
+{
+  "package_id": "gnupod-tools@0.99.8+dfsg-1",
+  "homepage": "http://www.gnu.org/software/gnupod",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "be7543e232fc893b9a41f06c42e1f4bc6f286264237a316f65dcc6dbd33a02ef",
+  "raw_entry": "Package: gnupod-tools\nVersion: 0.99.8+dfsg-1\nInstalled-Size: 315\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: perl:any, libaudio-flac-header-perl, libmp3-info-perl, libogg-vorbis-header-pureperl-perl, libtimedate-perl, libunicode-string-perl, libxml-parser-perl, libxml-simple-perl, curl\nRecommends: gtkpod\nSuggests: faac, flac, lame, timidity, vorbis-tools\nDescription: command-line tools for the iPod family of portable music players\nHomepage: http://www.gnu.org/software/gnupod\nDescription-md5: a3a28d73621d47073c7890b0610e891d\nTag: hardware::embedded, implemented-in::perl, interface::commandline,\n role::program, scope::utility, suite::gnu\nSection: sound\nPriority: optional\nFilename: pool/main/g/gnupod-tools/gnupod-tools_0.99.8+dfsg-1_all.deb\nSize: 85376\nMD5sum: 02c1ada7d831f0be3dfabb659374a906\nSHA256: be7543e232fc893b9a41f06c42e1f4bc6f286264237a316f65dcc6dbd33a02ef"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "cl-sql-postgresql-socket@6.7.2-1.1",
+  "homepage": "http://clsql.kpe.io/",
+  "maintainer": "Kevin M. Rosenberg <kmr@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ab64ee489f30e6f8672884b0931d937eda08a9282887d03565fae6875bf972a6",
+  "raw_entry": "Package: cl-sql-postgresql-socket\nSource: cl-sql\nVersion: 6.7.2-1.1\nInstalled-Size: 109\nMaintainer: Kevin M. Rosenberg <kmr@debian.org>\nArchitecture: all\nProvides: cl-sql-backend\nDepends: cl-sql (= 6.7.2-1.1), cl-md5, cl-sql-uffi (>= 6.7.2-1.1), libc6-dev\nDescription: CLSQL database backend, PostgreSQL via sockets\nHomepage: http://clsql.kpe.io/\nDescription-md5: 8f6a6feea0fc7315fcfd9948df0a36c1\nTag: devel::lang:lisp, devel::lang:sql, devel::library, implemented-in::lisp,\n role::app-data, works-with::db\nSection: lisp\nPriority: optional\nFilename: pool/main/c/cl-sql/cl-sql-postgresql-socket_6.7.2-1.1_all.deb\nSize: 53220\nMD5sum: 64ecfaf51472b1f32a6b40dcef14334a\nSHA256: ab64ee489f30e6f8672884b0931d937eda08a9282887d03565fae6875bf972a6"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "openuniverse@1.0beta3.1+dfsg-7.1",
+  "homepage": "http://openuniverse.sourceforge.net/",
+  "maintainer": "Javier Fernández-Sanguino Peña <jfs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "dc95f9b7e19fe2953ea6314a59a2efca24a881a82120ef2b8b57b6c953418671",
+  "raw_entry": "Package: openuniverse\nVersion: 1.0beta3.1+dfsg-7.1\nInstalled-Size: 338\nMaintainer: Javier Fernández-Sanguino Peña <jfs@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libgl1, libglu1-mesa | libglu1, libglut3.12 (>= 3.4.0), libjpeg62-turbo (>= 1.3.1), libplib1 (>= 1.8.5), libstdc++6 (>= 5), openuniverse-common\nConflicts: openuniverse-common (<= 1.0beta3.1-3)\nDescription: 3D Universe Simulator\nHomepage: http://openuniverse.sourceforge.net/\nDescription-md5: 393ccb0f77edc9401d3c6305619b9ee7\nTag: field::astronomy, hardware::opengl, interface::3d,\n interface::commandline, interface::graphical, interface::x11,\n role::program, scope::application, uitoolkit::glut, use::viewing,\n x11::application\nSection: science\nPriority: optional\nFilename: pool/main/o/openuniverse/openuniverse_1.0beta3.1+dfsg-7.1_amd64.deb\nSize: 109916\nMD5sum: 8cf90bc6ea22e82a589d75088fd19bb6\nSHA256: dc95f9b7e19fe2953ea6314a59a2efca24a881a82120ef2b8b57b6c953418671"
+}

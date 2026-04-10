@@ -1,0 +1,8 @@
+{
+  "package_id": "ifrename@30~pre9-14",
+  "homepage": "http://www.hpl.hp.com/personal/Jean_Tourrilhes/Linux/Tools.html",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7fe5c63d772edffcac39c968af0e8ca94f03d0b4f800e10e1daf3a86dbcec968",
+  "raw_entry": "Package: ifrename\nSource: wireless-tools\nVersion: 30~pre9-14\nInstalled-Size: 121\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libiw30 (>= 30~pre1)\nConflicts: wireless-tools (<< 27+28pre9)\nDescription: Rename network interfaces based on various static criteria\nMulti-Arch: foreign\nHomepage: http://www.hpl.hp.com/personal/Jean_Tourrilhes/Linux/Tools.html\nDescription-md5: 3423cdd23089045fae0490fa685a3fb1\nTag: implemented-in::c, interface::commandline, network::configuration,\n role::program, scope::utility\nSection: net\nPriority: optional\nFilename: pool/main/w/wireless-tools/ifrename_30~pre9-14_amd64.deb\nSize: 48856\nMD5sum: d9717c5896637a539003bd45ddde30df\nSHA256: 7fe5c63d772edffcac39c968af0e8ca94f03d0b4f800e10e1daf3a86dbcec968"
+}

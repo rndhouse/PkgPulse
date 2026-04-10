@@ -1,0 +1,8 @@
+{
+  "package_id": "tryton-server@6.0.29-2+deb12u4",
+  "homepage": "https://www.tryton.org/",
+  "maintainer": "Debian Tryton Maintainers <team+tryton-team@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1b6afd2a03fd0711214dca623002cabf463a90d4024d36b4a3136f0817f99029",
+  "raw_entry": "Package: tryton-server\nVersion: 6.0.29-2+deb12u4\nInstalled-Size: 5006\nMaintainer: Debian Tryton Maintainers <team+tryton-team@tracker.debian.org>\nArchitecture: all\nProvides: tryton-server-api-6.0\nDepends: adduser, python3-bcrypt, python3-dateutil, python3-defusedxml, python3-genshi, python3-lxml, python3-passlib, python3-pkg-resources, python3-polib, python3-relatorio, python3-sql, python3-werkzeug, python3-wrapt, ucf, python3:any\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: default-mta | mail-transport-agent, libreoffice-calc, libreoffice-writer, postgresql, python3-gevent, python3-html2text, python3-levenshtein, python3-pil, python3-psycopg2, python3-pydot, python3-weasyprint, ssl-cert\nSuggests: postgresql-client, python3-sphinx, tryton-client, tryton-modules-all, tryton-sao, tryton-server-doc\nDescription: Tryton application platform - server\nHomepage: https://www.tryton.org/\nDescription-md5: 6c3c256825d9516b024ea9a12a0ba6f3\nTag: field::finance, implemented-in::python, interface::daemon,\n network::server, role::plugin, role::program, suite::TODO,\n web::appserver\nSection: python\nPriority: optional\nFilename: pool/main/t/tryton-server/tryton-server_6.0.29-2+deb12u4_all.deb\nSize: 513220\nMD5sum: e19904bf230f2fbf55846082612c493b\nSHA256: 1b6afd2a03fd0711214dca623002cabf463a90d4024d36b4a3136f0817f99029"
+}

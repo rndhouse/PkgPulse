@@ -1,0 +1,8 @@
+{
+  "package_id": "glusterfs-server@10.3-5",
+  "homepage": "https://www.gluster.org/",
+  "maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "original_maintainer": null,
+  "sha256": "693af16b79bea44e1583aff49e340e7660accd530df10a61e7d1fdfeb121645e",
+  "raw_entry": "Package: glusterfs-server\nSource: glusterfs\nVersion: 10.3-5\nInstalled-Size: 3164\nMaintainer: Patrick Matthäi <pmatthaei@debian.org>\nArchitecture: amd64\nDepends: lsb-base (>= 3.0-6), glusterfs-cli (>= 10.3-5), glusterfs-common (>= 10.3-5), glusterfs-client (>= 10.3-5)\nRecommends: nfs-common\nDescription: clustered file-system (server package)\nMulti-Arch: foreign\nHomepage: https://www.gluster.org/\nDescription-md5: c794626fba7151e1b7574272e5d6d159\nTag: uitoolkit::ncurses\nSection: admin\nPriority: optional\nFilename: pool/main/g/glusterfs/glusterfs-server_10.3-5_amd64.deb\nSize: 3110008\nMD5sum: f12ab192c7fbbb6e04803cda2b2fb7c5\nSHA256: 693af16b79bea44e1583aff49e340e7660accd530df10a61e7d1fdfeb121645e"
+}

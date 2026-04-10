@@ -1,0 +1,8 @@
+{
+  "package_id": "ccache@4.8+really4.7.5-1",
+  "homepage": "https://ccache.dev",
+  "maintainer": "Joel Rosdahl <joel@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d6562e03b90d4bbe299966117aef44975f57bea8270c233b1d71f1e6ba157e7d",
+  "raw_entry": "Package: ccache\nVersion: 4.8+really4.7.5-1\nInstalled-Size: 1702\nMaintainer: Joel Rosdahl <joel@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.4), libhiredis0.14 (>= 0.14.1), libstdc++6 (>= 12), libzstd1 (>= 1.5.2)\nSuggests: distcc | icecc\nDescription: Compiler cache for fast recompilation of C/C++ code\nHomepage: https://ccache.dev\nDescription-md5: ee6cfd684c9def102ca8cd664767a949\nTag: devel::buildtools, devel::compiler, implemented-in::c,\n interface::commandline, role::program, scope::utility, use::TODO,\n works-with::software:source\nSection: devel\nPriority: optional\nFilename: pool/main/c/ccache/ccache_4.8+really4.7.5-1_amd64.deb\nSize: 643900\nMD5sum: 4a473e10bbe6dd5a53b6ffb7b49fd28b\nSHA256: d6562e03b90d4bbe299966117aef44975f57bea8270c233b1d71f1e6ba157e7d"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "lxqt-core@31",
+  "homepage": "http://www.lxqt.org/",
+  "maintainer": "LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9a40ebde339853d803a1b246ef5070a133931b241be2abd9c592642ed2b9d3f8",
+  "raw_entry": "Package: lxqt-core\nSource: lxqt-metapackages\nVersion: 31\nInstalled-Size: 9\nMaintainer: LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>\nArchitecture: all\nReplaces: lxqt-common (<< 0.12.3)\nDepends: desktop-file-utils, lxqt-themes | lxqt-theme, lxqt-system-theme, lxqt-config, lxqt-notificationd, lxqt-globalkeys, lxqt-panel, lxqt-policykit, lxqt-qtplugin, lxqt-runner, lxqt-session, pcmanfm-qt, qterminal\nRecommends: featherpad, lximage-qt, lxqt-about, lxqt-branding-debian | lxqt-branding, lxqt-powermanagement, lxqt-sudo, pavucontrol-qt | pavucontrol, qlipper | clipit | xfce4-clipman, qps, qttranslations5-l10n, xarchiver | ark | engrampa, xscreensaver\nSuggests: feathernotes, firefox | www-browser, lxqt, lxqt-openssh-askpass, preload\nBreaks: lxqt-common (<< 0.12.3)\nDescription: Metapackage for the LXQt core\nMulti-Arch: foreign\nHomepage: http://www.lxqt.org/\nDescription-md5: e4e772dfed3b10832b49ff62023d69fa\nSection: metapackages\nPriority: optional\nFilename: pool/main/l/lxqt-metapackages/lxqt-core_31_all.deb\nSize: 3112\nMD5sum: 41914309015ac4e52a0fe9ac13aeed3f\nSHA256: 9a40ebde339853d803a1b246ef5070a133931b241be2abd9c592642ed2b9d3f8"
+}

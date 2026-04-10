@@ -1,0 +1,8 @@
+{
+  "package_id": "buildbot-worker@3.7.0-2",
+  "homepage": "https://buildbot.net",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1175f1fa62f6125b8cf93acb564a2ce2abf18f8497ddfc3bab210f5dd39398f3",
+  "raw_entry": "Package: buildbot-worker\nSource: buildbot\nVersion: 3.7.0-2\nInstalled-Size: 323\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nReplaces: buildbot-slave (<< 1.0), python3-buildbot-worker (<< 1.7.0)\nDepends: python3-autobahn (>= 0.16.0), python3-future, python3-msgpack, python3-twisted (>= 17.9.0), python3:any, passwd, lsb-base\nRecommends: bzr | subversion | cvs | mercurial | darcs | git\nBreaks: buildbot-slave (<< 1.0), python3-buildbot-worker (<< 1.7.0)\nDescription: System to automate the compile/test cycle (worker agent)\nHomepage: https://buildbot.net\nDescription-md5: b6738df3137c94f3611025766ef92ec5\nSection: devel\nPriority: optional\nFilename: pool/main/b/buildbot/buildbot-worker_3.7.0-2_all.deb\nSize: 64300\nMD5sum: 3371db5690ce75eb8ac02275cbff3e62\nSHA256: 1175f1fa62f6125b8cf93acb564a2ce2abf18f8497ddfc3bab210f5dd39398f3"
+}

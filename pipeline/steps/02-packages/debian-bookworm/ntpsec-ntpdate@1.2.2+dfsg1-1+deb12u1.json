@@ -1,0 +1,8 @@
+{
+  "package_id": "ntpsec-ntpdate@1.2.2+dfsg1-1+deb12u1",
+  "homepage": "https://www.ntpsec.org",
+  "maintainer": "Richard Laager <rlaager@debian.org>",
+  "original_maintainer": null,
+  "sha256": "456239c00c907452abbef6451ed287ee7cacbed2b8a5e6d59ba66b50bc3e5e4b",
+  "raw_entry": "Package: ntpsec-ntpdate\nSource: ntpsec\nVersion: 1.2.2+dfsg1-1+deb12u1\nInstalled-Size: 91\nMaintainer: Richard Laager <rlaager@debian.org>\nArchitecture: amd64\nReplaces: ntpdate (<< 1:4.2.8p15+dfsg-2~)\nDepends: netbase, ntpsec-ntpdig (= 1.2.2+dfsg1-1+deb12u1)\nBreaks: ntpdate (<< 1:4.2.8p15+dfsg-2~)\nDescription: client for setting system time from NTP servers\nHomepage: https://www.ntpsec.org\nDescription-md5: 71e2f5537b567c32013b184c9137b5ef\nTag: implemented-in::python, interface::commandline, role::program,\n use::timekeeping\nSection: net\nPriority: optional\nFilename: pool/main/n/ntpsec/ntpsec-ntpdate_1.2.2+dfsg1-1+deb12u1_amd64.deb\nSize: 29008\nMD5sum: ffc02a0a4b0e2aeae1d5f34f65cfb0e1\nSHA256: 456239c00c907452abbef6451ed287ee7cacbed2b8a5e6d59ba66b50bc3e5e4b"
+}

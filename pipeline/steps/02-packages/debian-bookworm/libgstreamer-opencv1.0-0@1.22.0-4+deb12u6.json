@@ -1,0 +1,8 @@
+{
+  "package_id": "libgstreamer-opencv1.0-0@1.22.0-4+deb12u6",
+  "homepage": "https://gstreamer.freedesktop.org",
+  "maintainer": "Maintainers of GStreamer packages <gst-plugins-bad1.0@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5eecbcd94ad32cbbf2511cbe2d134089492078dad7a83ec061cb135b428f6480",
+  "raw_entry": "Package: libgstreamer-opencv1.0-0\nSource: gst-plugins-bad1.0\nVersion: 1.22.0-4+deb12u6\nInstalled-Size: 232\nMaintainer: Maintainers of GStreamer packages <gst-plugins-bad1.0@packages.debian.org>\nArchitecture: amd64\nReplaces: libgstreamer-plugins-bad1.0-0 (<< 1.13.1)\nDepends: libc6 (>= 2.4), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.68), libgstreamer-plugins-base1.0-0 (>= 1.22.0), libgstreamer1.0-0 (>= 1.22.0), libopencv-core406 (>= 4.6.0+dfsg), libstdc++6 (>= 4.1.1)\nConflicts: libgstreamer-plugins-bad1.0-0 (<< 1.13.1)\nDescription: GStreamer OpenCV libraries\nMulti-Arch: same\nHomepage: https://gstreamer.freedesktop.org\nDescription-md5: dafe2f24cb1bdb14d6d6b274151c793e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gst-plugins-bad1.0/libgstreamer-opencv1.0-0_1.22.0-4+deb12u6_amd64.deb\nSize: 147592\nMD5sum: d0bb6b71a29f7e99a15d39d28dd8d355\nSHA256: 5eecbcd94ad32cbbf2511cbe2d134089492078dad7a83ec061cb135b428f6480"
+}

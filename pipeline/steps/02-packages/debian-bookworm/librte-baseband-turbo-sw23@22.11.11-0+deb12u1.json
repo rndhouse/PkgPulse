@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-baseband-turbo-sw23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/bbdevs/turbo_sw.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d4aaffb8e844cce1cd21b936fb8f34260498211a6590a9566df08338212d6c44",
+  "raw_entry": "Package: librte-baseband-turbo-sw23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 60\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bbdev23 (>= 22.11), librte-bus-vdev23 (>= 22.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 18.05), librte-ring23 (>= 22.11), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-baseband-turbo-sw runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/bbdevs/turbo_sw.html\nDescription-md5: 5c894473e0b5d0ff0070803f6e8e470b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-baseband-turbo-sw23_22.11.11-0+deb12u1_amd64.deb\nSize: 20560\nMD5sum: 37e4a8de4fe8f76d5d9bc9a5ca9eb2a5\nSHA256: d4aaffb8e844cce1cd21b936fb8f34260498211a6590a9566df08338212d6c44"
+}

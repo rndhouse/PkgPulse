@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-greenlet@1.1.2-3build1",
+  "homepage": "https://pypi.python.org/pypi/greenlet",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Python Team <team+python@tracker.debian.org>,",
+  "sha256": "6489d53e35d3f0248cd38673bba639128deb19c331bff8fee44f41a5214fcdd8",
+  "raw_entry": "Package: python3-greenlet\nArchitecture: amd64\nVersion: 1.1.2-3build1\nPriority: extra\nSection: python\nSource: python-greenlet\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Python Team <team+python@tracker.debian.org>,\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 320\nProvides: python3.10-greenlet\nDepends: python3 (<< 3.11), python3 (>= 3.10~), python3:any, libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 4.1.1)\nSuggests: python-greenlet-dev, python-greenlet-doc\nConflicts: python-codespeak-lib (<< 1.0)\nFilename: pool/main/p/python-greenlet/python3-greenlet_1.1.2-3build1_amd64.deb\nSize: 65040\nMD5sum: 1c8da4f4eb6b31bfa4bd1157483a04d6\nSHA1: cd8f4d9ae3fae58a775d81f852b944a5ea830b2a\nSHA256: 6489d53e35d3f0248cd38673bba639128deb19c331bff8fee44f41a5214fcdd8\nSHA512: c608179ceecac98e181d3e7353577d85f821ddac06b37a0e9c7d948fe3d68fc8d2ab8ec87b58f4ced7ae396a42e748eaa3bf3da1172ff6c6c22303070f0ee9a3\nHomepage: https://pypi.python.org/pypi/greenlet\nDescription: Lightweight in-process concurrent programming (python3)\nTask: ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nPython-Version: 3.10\nDescription-md5: fd0da65355789a7bc7ca48e434caf8ec"
+}

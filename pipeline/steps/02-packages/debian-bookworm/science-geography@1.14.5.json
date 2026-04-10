@@ -1,0 +1,8 @@
+{
+  "package_id": "science-geography@1.14.5",
+  "homepage": "https://wiki.debian.org/DebianScience/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ed0512a1cce5852f8db9680371e5c6086229915e5f336e4fcd98349cb875f4d7",
+  "raw_entry": "Package: science-geography\nSource: debian-science\nVersion: 1.14.5\nInstalled-Size: 31\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: science-config (= 1.14.5), science-tasks (= 1.14.5)\nRecommends: avce00, e00compr, gdal-bin, geoip-bin, gis-workstation, gmt, gpsbabel, gpsd, gpsd-clients, gpsman, gpsmanshp, gpstrans, grace, grass, grass-doc, josm, mapnik-utils, mapserver-bin, ogdi-bin, openscenegraph, osm2pgsql, osmpbf-bin, phppgadmin, postgis, proj-bin, python3-cartopy, python3-mapnik, python3-mapscript, qgis, qgis-plugin-grass, r-cran-fields, r-cran-mapdata, r-cran-mapproj, r-cran-maps, r-cran-maptools, r-cran-raster, r-cran-sp, sac2mseed, viking\nSuggests: earth3d, googleearth-package, gosmore, gpx2shp, hyantesite, hydroffice.bag-tools, libmseed-dev, pgadmin3, python3-pyepsg, python3-spaghetti, sumo\nDescription: Debian Science Geography packages\nHomepage: https://wiki.debian.org/DebianScience/\nDescription-md5: fba06c418ed266efef128294178e8b31\nTag: field::geography, role::metapackage, suite::debian\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-science/science-geography_1.14.5_all.deb\nSize: 10536\nMD5sum: c8058d1715cc7a1316056b5ad82c8b27\nSHA256: ed0512a1cce5852f8db9680371e5c6086229915e5f336e4fcd98349cb875f4d7"
+}

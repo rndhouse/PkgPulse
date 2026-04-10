@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-hyphenation+unicode-normalization-dev@0.7.1-1+b1",
+  "homepage": "https://github.com/tapeinosyne/hyphenation",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "985f28e60bbdeb1f0470f7c47d96d7afff5233541ef4ba5e0bd8ef18f75a601e",
+  "raw_entry": "Package: librust-hyphenation+unicode-normalization-dev\nSource: rust-hyphenation (0.7.1-1)\nVersion: 0.7.1-1+b1\nInstalled-Size: 6\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-hyphenation-0+unicode-normalization-dev (= 0.7.1-1+b1), librust-hyphenation-0.7+unicode-normalization-dev (= 0.7.1-1+b1), librust-hyphenation-0.7.1+unicode-normalization-dev (= 0.7.1-1+b1)\nDepends: librust-hyphenation-dev (= 0.7.1-1+b1), librust-unicode-normalization-0.1+default-dev\nDescription: Knuth-Liang hyphenation for a variety of languages - feature \"unicode-normalization\"\nMulti-Arch: same\nHomepage: https://github.com/tapeinosyne/hyphenation\nDescription-md5: e7b77bc630aea859b3accec61d6d4bcb\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-hyphenation/librust-hyphenation+unicode-normalization-dev_0.7.1-1+b1_amd64.deb\nSize: 1104\nMD5sum: 5d0d701112325d982ff31de9ce221862\nSHA256: 985f28e60bbdeb1f0470f7c47d96d7afff5233541ef4ba5e0bd8ef18f75a601e"
+}

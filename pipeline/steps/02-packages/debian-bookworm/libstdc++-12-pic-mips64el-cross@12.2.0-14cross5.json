@@ -1,0 +1,8 @@
+{
+  "package_id": "libstdc++-12-pic-mips64el-cross@12.2.0-14cross5",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6c16f9cd586ebafaae24080f14c5abb487b2096f701b63ec9ae6d7f0f7e67048",
+  "raw_entry": "Package: libstdc++-12-pic-mips64el-cross\nSource: gcc-12-cross-mipsen (3+c3)\nVersion: 12.2.0-14cross5\nInstalled-Size: 7219\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nProvides: libstdc++-pic-mips64el-dcv1\nDepends: gcc-12-cross-base-mipsen (= 12.2.0-14cross5), libstdc++6-mips64el-cross (>= 12.2.0-14cross5), libstdc++-12-dev-mips64el-cross (= 12.2.0-14cross5)\nDescription: GNU Standard C++ Library v3 (shared library subset kit) (mips64el)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: 473d3048bf773bebd8db3b819238630d\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-mipsen/libstdc++-12-pic-mips64el-cross_12.2.0-14cross5_all.deb\nSize: 756404\nMD5sum: ab2ad725f688042bf49e2483dedc2267\nSHA256: 6c16f9cd586ebafaae24080f14c5abb487b2096f701b63ec9ae6d7f0f7e67048"
+}

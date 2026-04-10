@@ -1,0 +1,8 @@
+{
+  "package_id": "schleuder@4.0.3-7+deb12u1",
+  "homepage": "https://schleuder.org/",
+  "maintainer": "Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dd90651fbfdd0543639631e12f49aa96f3b2f20e1f74cf392446f8d404810cc9",
+  "raw_entry": "Package: schleuder\nVersion: 4.0.3-7+deb12u1\nInstalled-Size: 363\nMaintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: adduser, cron | cron-daemon, default-mta | postfix | mail-transport-agent, dirmngr, lsb-base, rake, ruby, ruby-activerecord, ruby-bcrypt, ruby-charlock-holmes, ruby-gpgme, ruby-mail, ruby-mail-gpg, ruby-sinatra, ruby-sinatra-contrib, ruby-sqlite3, ruby-thor, thin\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: schleuder-cli\nDescription: encrypting mailing list manager with remailing-capabilities\nHomepage: https://schleuder.org/\nDescription-md5: 10c30b3ed1579adac3137dc67104944b\nSection: mail\nPriority: optional\nFilename: pool/main/s/schleuder/schleuder_4.0.3-7+deb12u1_all.deb\nSize: 81868\nMD5sum: 5f9a845671d824cb995f6665ae902e20\nSHA256: dd90651fbfdd0543639631e12f49aa96f3b2f20e1f74cf392446f8d404810cc9"
+}

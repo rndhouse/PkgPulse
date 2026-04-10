@@ -1,0 +1,8 @@
+{
+  "package_id": "tmpreaper@1.6.17",
+  "homepage": null,
+  "maintainer": "Paul Slootman <paul@debian.org>",
+  "original_maintainer": null,
+  "sha256": "82f84f361e2d4c9f3cc47ff5527232c03490b3f661edc81aa4192266c86b0a61",
+  "raw_entry": "Package: tmpreaper\nVersion: 1.6.17\nInstalled-Size: 125\nMaintainer: Paul Slootman <paul@debian.org>\nArchitecture: amd64\nReplaces: tmpwatch\nDepends: libc6 (>= 2.33), libmount1 (>= 2.24.2), debconf (>= 0.5.0) | debconf-2.0\nConflicts: tmpwatch\nDescription: cleans up files in directories based on their age\nDescription-md5: a0e82c31f2d9aee95c0f41d6cc0557b2\nTag: admin::automation, interface::daemon, role::program, scope::utility,\n works-with::file\nSection: admin\nPriority: optional\nFilename: pool/main/t/tmpreaper/tmpreaper_1.6.17_amd64.deb\nSize: 48096\nMD5sum: 6d46f08a5a588b7f522063f77e942035\nSHA256: 82f84f361e2d4c9f3cc47ff5527232c03490b3f661edc81aa4192266c86b0a61"
+}

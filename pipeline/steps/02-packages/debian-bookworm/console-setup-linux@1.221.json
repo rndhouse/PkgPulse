@@ -1,0 +1,8 @@
+{
+  "package_id": "console-setup-linux@1.221",
+  "homepage": null,
+  "maintainer": "Debian Install System Team <debian-boot@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "65fac4777b0d36e48d90c577ba296c9ceeb051210aa1bf405925e2bf6bc6fecd",
+  "raw_entry": "Package: console-setup-linux\nSource: console-setup\nVersion: 1.221\nInstalled-Size: 2192\nMaintainer: Debian Install System Team <debian-boot@lists.debian.org>\nArchitecture: all\nReplaces: console-setup (<< 1.71), console-terminus\nProvides: console-terminus\nDepends: kbd (>= 0.99-12) | console-tools (>= 1:0.2.3-16), keyboard-configuration (= 1.221), init-system-helpers (>= 1.29~) | initscripts\nSuggests: console-setup\nConflicts: console-setup-freebsd\nBreaks: console-cyrillic (<= 0.9-11), console-setup (<< 1.71), console-terminus\nDescription: Linux specific part of console-setup\nMulti-Arch: foreign\nDescription-md5: 344215f6cd3c78235b14195ca3b44ec5\nTag: implemented-in::TODO, role::program\nSection: utils\nPriority: optional\nFilename: pool/main/c/console-setup/console-setup-linux_1.221_all.deb\nSize: 1882036\nMD5sum: a98b4b6035387b67ad6e7e67e1e288de\nSHA256: 65fac4777b0d36e48d90c577ba296c9ceeb051210aa1bf405925e2bf6bc6fecd"
+}

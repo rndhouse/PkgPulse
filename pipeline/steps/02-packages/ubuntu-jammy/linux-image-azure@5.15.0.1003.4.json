@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-image-azure@5.15.0.1003.4",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "5b1bb72f937320a33032e83821f45e5993243a5a3921092a70628520727be83f",
+  "raw_entry": "Package: linux-image-azure\nArchitecture: amd64\nVersion: 5.15.0.1003.4\nPriority: optional\nSection: metapackages\nSource: linux-meta-azure\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 9\nProvides: virtualbox-guest-modules (= 5.15.0-1003), wireguard-modules (= 1.0.0), zfs-modules (= 2.1.2-1ubuntu3)\nDepends: linux-image-5.15.0-1003-azure\nFilename: pool/main/l/linux-meta-azure/linux-image-azure_5.15.0.1003.4_amd64.deb\nSize: 2172\nMD5sum: 20c047c6c1a97a3e612901264f82c904\nSHA1: ff38c34d6e5d827c1c9d230efe61f47caedc0344\nSHA256: 5b1bb72f937320a33032e83821f45e5993243a5a3921092a70628520727be83f\nSHA512: 3fa5ed51696a5b486d4a7c597cb4f6fe734e4bcf5515cc09987da82da62487aa33a7277c2243f7985237fa50a59789cecf490504a4e9188622bf3f1757c977f8\nDescription: Linux kernel image for Azure systems.\nDescription-md5: 59fc023c98c9e1d74aefb185eab773d3"
+}

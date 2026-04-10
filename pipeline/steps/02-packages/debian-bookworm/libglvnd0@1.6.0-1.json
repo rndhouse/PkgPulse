@@ -1,0 +1,8 @@
+{
+  "package_id": "libglvnd0@1.6.0-1",
+  "homepage": "https://gitlab.freedesktop.org/glvnd/libglvnd",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b6da5b153dd62d8b5e5fbe25242db1fc05c068707c365db49abda8c2427c75f8",
+  "raw_entry": "Package: libglvnd0\nSource: libglvnd\nVersion: 1.6.0-1\nInstalled-Size: 728\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nReplaces: libgldispatch0-nvidia\nDepends: libc6 (>= 2.34)\nBreaks: libgldispatch0-nvidia\nDescription: Vendor neutral GL dispatch library\nMulti-Arch: same\nHomepage: https://gitlab.freedesktop.org/glvnd/libglvnd\nDescription-md5: 38a2c26ce3ab527aa045be2d045340da\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libg/libglvnd/libglvnd0_1.6.0-1_amd64.deb\nSize: 51820\nMD5sum: 7468c949b597459420e0d2d0b950a3bb\nSHA256: b6da5b153dd62d8b5e5fbe25242db1fc05c068707c365db49abda8c2427c75f8"
+}

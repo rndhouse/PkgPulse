@@ -1,0 +1,8 @@
+{
+  "package_id": "deluge@2.0.3-4",
+  "homepage": "https://www.deluge-torrent.org/",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "008df0b736460674adc60b69ad8e785b32adac0cd162b8b3466cfd0af0cc98d3",
+  "raw_entry": "Package: deluge\nVersion: 2.0.3-4\nInstalled-Size: 64\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: all\nReplaces: deluge-common (<< 1.2.0~rc1-1)\nDepends: python3:any, python3-libtorrent (>= 1.1.2), deluge-gtk (= 2.0.3-4)\nBreaks: deluge-common (<< 1.2.0~rc1-1)\nDescription: bittorrent client written in Python/PyGTK\nHomepage: https://www.deluge-torrent.org/\nDescription-md5: 1c006fa7b74be6be008fe5ca6d13b9c7\nTag: devel::lang:python, implemented-in::python, interface::graphical,\n interface::x11, network::client, protocol::bittorrent, role::program,\n uitoolkit::gtk, use::downloading, x11::application\nSection: net\nPriority: optional\nFilename: pool/main/d/deluge/deluge_2.0.3-4_all.deb\nSize: 21572\nMD5sum: 458b797e2f3c8b09652da873ec177ce1\nSHA256: 008df0b736460674adc60b69ad8e785b32adac0cd162b8b3466cfd0af0cc98d3"
+}

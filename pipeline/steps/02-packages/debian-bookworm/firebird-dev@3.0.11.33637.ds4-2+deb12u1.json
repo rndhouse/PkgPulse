@@ -1,0 +1,8 @@
+{
+  "package_id": "firebird-dev@3.0.11.33637.ds4-2+deb12u1",
+  "homepage": "https://firebirdsql.org/",
+  "maintainer": "Damyan Ivanov <dmn@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7d90bb8c81be94964a8ba6364ed669737c6f3bf71f3c7ffa4236615ba879cd1c",
+  "raw_entry": "Package: firebird-dev\nSource: firebird3.0\nVersion: 3.0.11.33637.ds4-2+deb12u1\nInstalled-Size: 1461\nMaintainer: Damyan Ivanov <dmn@debian.org>\nArchitecture: amd64\nReplaces: firebird2-dev, firebird2.1-dev, firebird2.5-dev\nDepends: libfbclient2 (>= 3.0.11.33637.ds4-2+deb12u1), libib-util (>= 3.0.11.33637.ds4-2+deb12u1), firebird3.0-common-doc (= 3.0.11.33637.ds4-2+deb12u1)\nSuggests: firebird3.0-examples\nConflicts: firebird2-dev, firebird2.1-dev, firebird2.5-dev\nDescription: Development files for Firebird\nHomepage: https://firebirdsql.org/\nDescription-md5: 9ca2522453b9fb015e98efc093af9d5c\nTag: devel::lang:c, devel::lang:c++, devel::library, implemented-in::c,\n role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/f/firebird3.0/firebird-dev_3.0.11.33637.ds4-2+deb12u1_amd64.deb\nSize: 119652\nMD5sum: 6d0d29ee5b74b171c473a7b64423c7c9\nSHA256: 7d90bb8c81be94964a8ba6364ed669737c6f3bf71f3c7ffa4236615ba879cd1c"
+}

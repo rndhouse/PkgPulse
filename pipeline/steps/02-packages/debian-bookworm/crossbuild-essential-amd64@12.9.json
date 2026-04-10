@@ -1,0 +1,8 @@
+{
+  "package_id": "crossbuild-essential-amd64@12.9",
+  "homepage": null,
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "69b727266d3ca03b6e605758f57d16ba5ab7094909f41acc11bb7a33ef608d4e",
+  "raw_entry": "Package: crossbuild-essential-amd64\nSource: build-essential\nVersion: 12.9\nInstalled-Size: 15\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: all\nDepends: gcc-x86-64-linux-gnu (>= 4:10.2) | gcc:amd64, g++-x86-64-linux-gnu (>= 4:10.2) | g++:amd64, dpkg-cross\nDescription: Informational list of cross-build-essential packages\nDescription-md5: 9b2629bcd07961cfcb27934f1371078a\nSection: devel\nPriority: optional\nFilename: pool/main/b/build-essential/crossbuild-essential-amd64_12.9_all.deb\nSize: 6708\nMD5sum: 090df1817458b9c632f41858f716c24d\nSHA256: 69b727266d3ca03b6e605758f57d16ba5ab7094909f41acc11bb7a33ef608d4e"
+}

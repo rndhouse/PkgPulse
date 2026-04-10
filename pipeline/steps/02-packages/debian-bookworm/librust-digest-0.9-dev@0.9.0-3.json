@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-digest-0.9-dev@0.9.0-3",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "a57f14b31f2b2b6321fc01f0072d22ca5b8916c1ca0ebe0981b52d19dc5debea",
+  "raw_entry": "Package: librust-digest-0.9-dev\nSource: rust-digest-0.9\nVersion: 0.9.0-3\nInstalled-Size: 70\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nReplaces: librust-digest-dev (<< 0.9.1)\nProvides: librust-digest+alloc-dev (= 0.9.0-3), librust-digest+default-dev (= 0.9.0-3), librust-digest+std-dev (= 0.9.0-3), librust-digest-0+alloc-dev (= 0.9.0-3), librust-digest-0+default-dev (= 0.9.0-3), librust-digest-0+std-dev (= 0.9.0-3), librust-digest-0-dev (= 0.9.0-3), librust-digest-0.9+alloc-dev (= 0.9.0-3), librust-digest-0.9+default-dev (= 0.9.0-3), librust-digest-0.9+std-dev (= 0.9.0-3), librust-digest-0.9.0+alloc-dev (= 0.9.0-3), librust-digest-0.9.0+default-dev (= 0.9.0-3), librust-digest-0.9.0+std-dev (= 0.9.0-3), librust-digest-0.9.0-dev (= 0.9.0-3), librust-digest-dev (= 0.9.0-3)\nDepends: librust-generic-array-0.14+default-dev\nBreaks: librust-digest-dev (<< 0.9.1)\nDescription: Traits for cryptographic hash functions - Rust source code\nMulti-Arch: same\nDescription-md5: cac871cd155275d98b2b2a028a0e2f5d\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-digest-0.9/librust-digest-0.9-dev_0.9.0-3_amd64.deb\nSize: 15728\nMD5sum: a551c4bfdb1c1b38a0116625cf52e65c\nSHA256: a57f14b31f2b2b6321fc01f0072d22ca5b8916c1ca0ebe0981b52d19dc5debea"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "dcmtk@3.6.7-9~deb12u3",
+  "homepage": "https://dicom.offis.de/dcmtk",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c761e25c9ca6fce4fb33c7de1f40e5bb17b817a351930a81628040b7e7669897",
+  "raw_entry": "Package: dcmtk\nVersion: 3.6.7-9~deb12u3\nInstalled-Size: 3598\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: adduser, libc6 (>= 2.34), libdcmtk17 (>= 3.6.7), libgcc-s1 (>= 3.0), libstdc++6 (>= 9), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)\nDescription: OFFIS DICOM toolkit command line utilities\nHomepage: https://dicom.offis.de/dcmtk\nDescription-md5: 4e2bb09aacd082ae853c1a73e701f503\nTag: interface::commandline, protocol::ssl, role::program, scope::utility,\n use::converting, use::downloading, works-with::image,\n works-with::image:raster\nSection: science\nPriority: optional\nFilename: pool/main/d/dcmtk/dcmtk_3.6.7-9~deb12u3_amd64.deb\nSize: 886452\nMD5sum: 5aaa94b3040b1ebd5fe58f5a0abedd2a\nSHA256: c761e25c9ca6fce4fb33c7de1f40e5bb17b817a351930a81628040b7e7669897"
+}

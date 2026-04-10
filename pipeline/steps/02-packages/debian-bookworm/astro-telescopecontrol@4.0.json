@@ -1,0 +1,8 @@
+{
+  "package_id": "astro-telescopecontrol@4.0",
+  "homepage": "https://blends.debian.org/astro/",
+  "maintainer": "Debian Astro Team <debian-astro-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "4bc66f89c4595d2024be471665fceb8b53ab986973b5f2ea72dc2ff86837d646",
+  "raw_entry": "Package: astro-telescopecontrol\nSource: debian-astro\nVersion: 4.0\nInstalled-Size: 41\nMaintainer: Debian Astro Team <debian-astro-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: astro-tasks (= 4.0)\nRecommends: aravis-tools, gcx, indi-bin, indi-webcam, kstars, lynkeos.app, wxastrocapture\nSuggests: audela, freeture, linguider, rts2\nDescription: Telescope control and data processing\nHomepage: https://blends.debian.org/astro/\nDescription-md5: c46335ec3518e7caf385a3a2b31cca54\nTag: field::astronomy, implemented-in::c++, interface::graphical,\n interface::x11, role::metapackage, role::program, suite::gnome,\n suite::kde, system::server, uitoolkit::gtk, uitoolkit::qt,\n use::learning, use::viewing, x11::application\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-astro/astro-telescopecontrol_4.0_all.deb\nSize: 11272\nMD5sum: 1c26466b4e7099210364227b0bf52938\nSHA256: 4bc66f89c4595d2024be471665fceb8b53ab986973b5f2ea72dc2ff86837d646"
+}

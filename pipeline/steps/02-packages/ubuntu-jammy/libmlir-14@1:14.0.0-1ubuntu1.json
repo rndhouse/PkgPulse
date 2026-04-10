@@ -1,0 +1,8 @@
+{
+  "package_id": "libmlir-14@1:14.0.0-1ubuntu1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "sha256": "e241ada5c20714ed6d04bbd38fc9fe20ca19a2aa5a88ebc472cb8634163ed3c7",
+  "raw_entry": "Package: libmlir-14\nArchitecture: amd64\nVersion: 1:14.0.0-1ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: llvm-toolchain-14\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 25369\nProvides: libmlir-x.y\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libllvm14, libstdc++6 (>= 12)\nConflicts: libmlir-x.y\nReplaces: libmlir-x.y\nFilename: pool/main/l/llvm-toolchain-14/libmlir-14_14.0.0-1ubuntu1_amd64.deb\nSize: 5030194\nMD5sum: 0e2fd09e872cb4f62ef07ae8f58126ce\nSHA1: 6b8672e1d7fee78a6b3c125af13bb13a31c9de7c\nSHA256: e241ada5c20714ed6d04bbd38fc9fe20ca19a2aa5a88ebc472cb8634163ed3c7\nSHA512: e56439f8ad2fbc2c94dbfc2ecf92a3dafb0f2245d67d7c6f1ba30bdb1f272bda492c0b6cf4a79d34aabc93f001007b0289ad35a6a59298ad3742fa8ae0239ccf\nHomepage: https://www.llvm.org/\nDescription: Multi-Level Intermediate Representation library\nDescription-md5: b2671453793175bc5bd7c93d05c96c40"
+}

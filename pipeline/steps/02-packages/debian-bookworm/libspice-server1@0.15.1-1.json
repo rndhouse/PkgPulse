@@ -1,0 +1,8 @@
+{
+  "package_id": "libspice-server1@0.15.1-1",
+  "homepage": "https://www.spice-space.org",
+  "maintainer": "Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "84ced2626aa55d876c08406492004c6e4e533358e9faf8745993c72340eada60",
+  "raw_entry": "Package: libspice-server1\nSource: spice\nVersion: 0.15.1-1\nInstalled-Size: 1206\nMaintainer: Debian QEMU Team <pkg-qemu-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.35), libglib2.0-0 (>= 2.67.3), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.4.0), libjpeg62-turbo (>= 1.3.1), liblz4-1 (>= 0.0~r130), libopus0 (>= 1.1), liborc-0.4-0 (>= 1:0.4.25), libpixman-1-0 (>= 0.30.0), libsasl2-2 (>= 2.1.28+dfsg), libssl3 (>= 3.0.0), libstdc++6 (>= 4.6), zlib1g (>= 1:1.1.4)\nRecommends: gstreamer1.0-libav, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good\nSuggests: gstreamer1.0-plugins-ugly\nDescription: Implements the server side of the SPICE protocol\nMulti-Arch: same\nHomepage: https://www.spice-space.org\nDescription-md5: 80c6d1860bed6d617aab193890ec9057\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/spice/libspice-server1_0.15.1-1_amd64.deb\nSize: 345984\nMD5sum: ea35f687f71a38b5c77ed15af83c07f8\nSHA256: 84ced2626aa55d876c08406492004c6e4e533358e9faf8745993c72340eada60"
+}

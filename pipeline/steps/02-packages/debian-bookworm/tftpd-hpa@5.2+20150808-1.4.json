@@ -1,0 +1,8 @@
+{
+  "package_id": "tftpd-hpa@5.2+20150808-1.4",
+  "homepage": "http://git.kernel.org/cgit/network/tftp/tftp-hpa.git",
+  "maintainer": "Ron Lee <ron@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e77559e88ad1a50497e42715dc795b1c1199799ee2a14597c3fca1d8e882f63b",
+  "raw_entry": "Package: tftpd-hpa\nSource: tftp-hpa\nVersion: 5.2+20150808-1.4\nInstalled-Size: 114\nMaintainer: Ron Lee <ron@debian.org>\nArchitecture: amd64\nReplaces: atftpd, tftp-server, tftpd\nProvides: tftp-server\nDepends: libc6 (>= 2.34), libwrap0 (>= 7.6-4~), adduser, debconf (>= 0.5) | debconf-2.0\nSuggests: pxelinux\nConflicts: atftpd, tftp-server, tftpd\nDescription: HPA's tftp server\nHomepage: http://git.kernel.org/cgit/network/tftp/tftp-hpa.git\nDescription-md5: d73c6815bace5ace463cb884370cdecd\nTag: admin::boot, admin::file-distribution, interface::daemon,\n network::server, protocol::tftp, role::program, works-with::file\nSection: net\nPriority: optional\nFilename: pool/main/t/tftp-hpa/tftpd-hpa_5.2+20150808-1.4_amd64.deb\nSize: 41872\nMD5sum: aed0988985e0513829b9b26864d3f246\nSHA256: e77559e88ad1a50497e42715dc795b1c1199799ee2a14597c3fca1d8e882f63b"
+}

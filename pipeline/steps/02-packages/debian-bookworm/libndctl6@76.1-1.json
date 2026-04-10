@@ -1,0 +1,8 @@
+{
+  "package_id": "libndctl6@76.1-1",
+  "homepage": "https://github.com/pmem/ndctl",
+  "maintainer": "Adam Borowski <kilobyte@angband.pl>",
+  "original_maintainer": null,
+  "sha256": "3654dd3a0a05fdc28af8bcd307109ec41a9ea92218bf29816ff467a8c5e7d57f",
+  "raw_entry": "Package: libndctl6\nSource: ndctl\nVersion: 76.1-1\nInstalled-Size: 214\nMaintainer: Adam Borowski <kilobyte@angband.pl>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libdaxctl1 (>= 72), libkmod2 (>= 5~), libudev1 (>= 183), libuuid1 (>= 2.16)\nDescription: Utility library for managing the libnvdimm subsystem\nMulti-Arch: same\nHomepage: https://github.com/pmem/ndctl\nDescription-md5: be101c95ae8ae0ae3c6321dc3c812536\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/n/ndctl/libndctl6_76.1-1_amd64.deb\nSize: 61728\nMD5sum: 0e368a7d7a9f5147bec67495ad6d4bcd\nSHA256: 3654dd3a0a05fdc28af8bcd307109ec41a9ea92218bf29816ff467a8c5e7d57f"
+}

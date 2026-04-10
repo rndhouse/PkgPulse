@@ -1,0 +1,8 @@
+{
+  "package_id": "libhugs-openal-bundled@98.200609.21-6+b1",
+  "homepage": "https://www.haskell.org/hugs/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b9883bee3fd29d3f020000778516daa69e90685369f976549d09eb539fe51462",
+  "raw_entry": "Package: libhugs-openal-bundled\nSource: hugs98 (98.200609.21-6)\nVersion: 98.200609.21-6+b1\nInstalled-Size: 426\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nProvides: libhugs-openal\nDepends: libopenal1 (>= 1.14), hugs (= 98.200609.21-6+b1), libhugs-base, libhugs-opengl\nConflicts: libhugs-openal\nDescription: Binding to the OpenAL cross-platform 3D audio API\nHomepage: https://www.haskell.org/hugs/\nDescription-md5: cbc33a649f9d1f92cfae65137c7a56ab\nTag: devel::lang:haskell, devel::library, implemented-in::haskell,\n role::devel-lib, works-with::audio\nSection: haskell\nPriority: optional\nFilename: pool/main/h/hugs98/libhugs-openal-bundled_98.200609.21-6+b1_amd64.deb\nSize: 45704\nMD5sum: 94391af07c48217cabecaf9aadf5e2db\nSHA256: b9883bee3fd29d3f020000778516daa69e90685369f976549d09eb539fe51462"
+}

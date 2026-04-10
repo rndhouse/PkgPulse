@@ -1,0 +1,8 @@
+{
+  "package_id": "notification-daemon@3.20.0-4+b1",
+  "homepage": "https://wiki.gnome.org/Projects/NotificationDaemon",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "06e0106cb7dca2446f14bb2c3735752c359e8710084fb35fdcd53cd7bea872f1",
+  "raw_entry": "Package: notification-daemon\nSource: notification-daemon (3.20.0-4)\nVersion: 3.20.0-4+b1\nInstalled-Size: 390\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libatk1.0-0 (>= 1.12.4), libc6 (>= 2.4), libcairo2 (>= 1.10.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.37.3), libgtk-3-0 (>= 3.19.12), libpango-1.0-0 (>= 1.14.0), libx11-6\nDescription: daemon for displaying passive pop-up notifications\nHomepage: https://wiki.gnome.org/Projects/NotificationDaemon\nDescription-md5: 7b6bf4bfa132950715240823bbaf9ae8\nTag: implemented-in::c, interface::daemon, interface::graphical,\n interface::x11, role::program, uitoolkit::gtk, use::monitor,\n x11::applet, x11::application\nSection: x11\nPriority: optional\nFilename: pool/main/n/notification-daemon/notification-daemon_3.20.0-4+b1_amd64.deb\nSize: 61808\nMD5sum: 0ddf4136d5e6838511f2d63b86d1dff4\nSHA256: 06e0106cb7dca2446f14bb2c3735752c359e8710084fb35fdcd53cd7bea872f1"
+}

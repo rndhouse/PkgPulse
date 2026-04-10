@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-jupyter-server@1.23.3-1",
+  "homepage": "https://github.com/jupyter/jupyter_server",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "51558b4ba56adee03103cba3568162a442951da6bd032832f8b86e014ef5cc15",
+  "raw_entry": "Package: python3-jupyter-server\nSource: jupyter-server\nVersion: 1.23.3-1\nInstalled-Size: 1006\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nDepends: python3-anyio (>= 3.3.1), python3-argon2, python3-jinja2, python3-jupyter-client, python3-jupyter-core, python3-nbconvert, python3-nbformat, python3-packaging, python3-prometheus-client, python3-send2trash, python3-terminado, python3-tornado, python3-traitlets, python3-websocket, python3-zmq, python3:any\nDescription: Jupyter protocol server backend (Python 3)\nHomepage: https://github.com/jupyter/jupyter_server\nDescription-md5: 5ae97244393e6d1707a8341c5f024bb4\nSection: python\nPriority: optional\nFilename: pool/main/j/jupyter-server/python3-jupyter-server_1.23.3-1_all.deb\nSize: 165240\nMD5sum: b88ecdcb6c488b5fdad3b739b2ed8ba0\nSHA256: 51558b4ba56adee03103cba3568162a442951da6bd032832f8b86e014ef5cc15"
+}

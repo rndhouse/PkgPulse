@@ -1,0 +1,8 @@
+{
+  "package_id": "dnsdist@1.7.3-2",
+  "homepage": "https://dnsdist.org",
+  "maintainer": "dnsdist packagers <dnsdist@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "56e698c401e1a456233f06274d4a0aa17ca908a7b1f6f0349c1e2b83cc353b9f",
+  "raw_entry": "Package: dnsdist\nVersion: 1.7.3-2\nInstalled-Size: 8229\nMaintainer: dnsdist packagers <dnsdist@packages.debian.org>\nArchitecture: amd64\nDepends: adduser, libc6 (>= 2.34), libcap2 (>= 1:2.10), libcdb1, libedit2 (>= 2.11-20080614-0), libfstrm0 (>= 0.4.0), libgcc-s1 (>= 3.0), libh2o-evloop0.13 (>= 2.2.5+dfsg2), liblmdb0 (>= 0.9.7), libluajit-5.1-2 (>= 2.0.4+dfsg) | libluajit2-5.1-2 (>= 2.1~), libnghttp2-14 (>= 1.28.0), libre2-9 (>= 20131024+dfsg), libsnmp40 (>= 5.9.3+dfsg), libsodium23 (>= 1.0.12), libssl3 (>= 3.0.0), libstdc++6 (>= 12.2.0-10), libsystemd0\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: DNS loadbalancer\nHomepage: https://dnsdist.org\nDescription-md5: a513b049e15ad7501b5fce6d42694c08\nTag: uitoolkit::ncurses\nSection: net\nPriority: optional\nFilename: pool/main/d/dnsdist/dnsdist_1.7.3-2_amd64.deb\nSize: 2081644\nMD5sum: 3acf55ee0e96c81ef3b4c4deef9c946c\nSHA256: 56e698c401e1a456233f06274d4a0aa17ca908a7b1f6f0349c1e2b83cc353b9f"
+}

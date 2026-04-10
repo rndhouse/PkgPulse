@@ -1,0 +1,8 @@
+{
+  "package_id": "autopkgtest@5.28",
+  "homepage": null,
+  "maintainer": "Debian CI team <team+ci@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0b33422b6dfa03114b55b06473b39075f4f8c188ce5d8f739688891b5fbae05b",
+  "raw_entry": "Package: autopkgtest\nVersion: 5.28\nInstalled-Size: 575\nMaintainer: Debian CI team <team+ci@tracker.debian.org>\nArchitecture: all\nDepends: apt-utils, libdpkg-perl, procps, python3, python3-debian\nRecommends: autodep8, fakeroot\nSuggests: docker.io, fakemachine, lxc (>= 1:4.0.2-1~), lxd, ovmf, ovmf-ia32, python3-distro-info, qemu-efi-aarch64, qemu-efi-arm, qemu-system, qemu-utils, podman, schroot, util-linux (>= 2.38), vmdb2 (>= 0.22-1~), zerofree\nBreaks: debci (<< 1.7~)\nDescription: automatic as-installed testing for Debian packages\nDescription-md5: 31d9217a487d44cfd80f0588068648cd\nTag: devel::debian, devel::testing-qa, implemented-in::python,\n interface::commandline, role::program, scope::utility, suite::debian,\n use::checking, works-with::software:package\nSection: devel\nPriority: optional\nFilename: pool/main/a/autopkgtest/autopkgtest_5.28_all.deb\nSize: 161356\nMD5sum: 631e0747ec79e9a391d4340363a9ae2d\nSHA256: 0b33422b6dfa03114b55b06473b39075f4f8c188ce5d8f739688891b5fbae05b"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "proftpd-mod-pgsql@1.3.8+dfsg-4+deb12u4",
+  "homepage": "http://www.proftpd.org/",
+  "maintainer": "ProFTPD Maintainance Team <pkg-proftpd-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "571890135c1ddb8bb93fc4dd3dd3b5462dcf33d3cf09404f3c137fb1dc9e537e",
+  "raw_entry": "Package: proftpd-mod-pgsql\nSource: proftpd-dfsg\nVersion: 1.3.8+dfsg-4+deb12u4\nInstalled-Size: 485\nMaintainer: ProFTPD Maintainance Team <pkg-proftpd-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: proftpd-core (= 1.3.8+dfsg-4+deb12u4), libc6 (>= 2.4), libpq5 (>= 8.4~)\nEnhances: proftpd-core\nDescription: Versatile, virtual-hosting FTP daemon - PostgreSQL module\nHomepage: http://www.proftpd.org/\nDescription-md5: 47f3bc2584d2984eabc93893f6f938ff\nTag: protocol::ftp, role::plugin, role::program, works-with::db\nSection: net\nPriority: optional\nFilename: pool/main/p/proftpd-dfsg/proftpd-mod-pgsql_1.3.8+dfsg-4+deb12u4_amd64.deb\nSize: 464108\nMD5sum: 6ea5fe41517b00454cc06187a9b28426\nSHA256: 571890135c1ddb8bb93fc4dd3dd3b5462dcf33d3cf09404f3c137fb1dc9e537e"
+}

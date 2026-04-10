@@ -1,0 +1,8 @@
+{
+  "package_id": "emboss-lib@6.6.0+dfsg-12",
+  "homepage": "https://emboss.sourceforge.net",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5fa79886ce4f7621e9a655685f61aa6ce2b623a1d51fca6fc195521a53952e7b",
+  "raw_entry": "Package: emboss-lib\nSource: emboss\nVersion: 6.6.0+dfsg-12\nInstalled-Size: 16875\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libajax6, libajax6-dev, libnucleus6, libnucleus6-dev\nDepends: libc6 (>= 2.33), libexpat1 (>= 2.0.1), libgd3 (>= 2.1.0~alpha~), libhpdf-2.3.0 (>= 2.3.0), libmariadb3 (>= 3.0.0), libpq5, zlib1g (>= 1:1.1.4)\nConflicts: libajax6, libajax6-dev, libnucleus6, libnucleus6-dev\nDescription: EMBOSS Libraries\nHomepage: https://emboss.sourceforge.net\nDescription-md5: 1a4b801fb90e6b942e8beea3b7049542\nTag: devel::lang:c, devel::library, field::biology,\n field::biology:bioinformatics, implemented-in::c,\n interface::commandline, role::devel-lib, role::program,\n role::shared-lib\nSection: science\nPriority: optional\nFilename: pool/main/e/emboss/emboss-lib_6.6.0+dfsg-12_amd64.deb\nSize: 2871312\nMD5sum: 75f880cfcf986cc7085f36477d18650e\nSHA256: 5fa79886ce4f7621e9a655685f61aa6ce2b623a1d51fca6fc195521a53952e7b"
+}

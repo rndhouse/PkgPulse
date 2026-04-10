@@ -1,0 +1,8 @@
+{
+  "package_id": "slurm-wlm-rsmi-plugin-dev@22.05.8-4+deb12u3",
+  "homepage": "http://slurm.schedmd.com",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f4af0af01f6f9ffc96bd4210685ffe82e37437b428e2ec6076493717568c0f41",
+  "raw_entry": "Package: slurm-wlm-rsmi-plugin-dev\nSource: slurm-wlm\nVersion: 22.05.8-4+deb12u3\nInstalled-Size: 108\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nReplaces: slurm-wlm-basic-plugins-dev (<< 22.05.7-1)\nDepends: librocm-smi-dev, slurm-wlm-basic-plugins-dev (= 22.05.8-4+deb12u3), slurm-wlm-rsmi-plugin (= 22.05.8-4+deb12u3)\nBreaks: slurm-wlm-basic-plugins-dev (<< 22.05.7-1)\nDescription: Slurm RSMI plugin development files\nHomepage: http://slurm.schedmd.com\nDescription-md5: e74f98431f26c77ac7272e157fef5b8a\nSection: devel\nPriority: optional\nFilename: pool/main/s/slurm-wlm/slurm-wlm-rsmi-plugin-dev_22.05.8-4+deb12u3_amd64.deb\nSize: 25472\nMD5sum: 34eb461fc902c32baf536c5f7e0610ff\nSHA256: f4af0af01f6f9ffc96bd4210685ffe82e37437b428e2ec6076493717568c0f41"
+}

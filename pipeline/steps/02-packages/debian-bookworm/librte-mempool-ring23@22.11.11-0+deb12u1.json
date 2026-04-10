@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-mempool-ring23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/mempool/ring.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "52becd87d028832cfd76440d8cf635a9ac9ee83049143a935f1133851d9ef830",
+  "raw_entry": "Package: librte-mempool-ring23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 51\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mempool23 (>= 22.11), librte-ring23 (>= 22.11), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-mempool-ring runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/mempool/ring.html\nDescription-md5: af7928170d8b880efc5d1a21770153d6\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-mempool-ring23_22.11.11-0+deb12u1_amd64.deb\nSize: 16452\nMD5sum: 15ecfa940ab71d57d255aea1f49b62a1\nSHA256: 52becd87d028832cfd76440d8cf635a9ac9ee83049143a935f1133851d9ef830"
+}

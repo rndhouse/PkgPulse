@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-dev-arc-cross@2.36-8cross1",
+  "homepage": null,
+  "maintainer": "GNU Libc Maintainers <debian-glibc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1d8905f6d1f32b60067a592b5b4d9b5910c0e17b9cd5857677cf0dd6bd19534e",
+  "raw_entry": "Package: libc6-dev-arc-cross\nSource: cross-toolchain-base-ports (62)\nVersion: 2.36-8cross1\nMaintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>\nArchitecture: all\nReplaces: libc6-arc-cross (<= 2.32-1)\nProvides: libc-dev-arc-cross (= 2.36-8), libc6-dev-arc-dcv1\nDepends: libc6-arc-cross (= 2.36-8cross1), linux-libc-dev-arc-cross\nConflicts: libc0.1-dev-arc-cross, libc0.3-dev-arc-cross, libc6.1-dev-arc-cross\nDescription: GNU C Library: Development Libraries and Header Files (for cross-compiling)\nMulti-Arch: foreign\nBuilt-Using: binutils (= 2.40-2), linux (= 6.1.4-1), gcc-12 (= 12.2.0-14), glibc (= 2.36-8)\nDescription-md5: fc7d1124da33f2f1ca4b4e0833019db4\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/cross-toolchain-base-ports/libc6-dev-arc-cross_2.36-8cross1_all.deb\nSize: 1223840\nMD5sum: a1d1b867636cb2605ecf266a32e8e06f\nSHA256: 1d8905f6d1f32b60067a592b5b4d9b5910c0e17b9cd5857677cf0dd6bd19534e"
+}

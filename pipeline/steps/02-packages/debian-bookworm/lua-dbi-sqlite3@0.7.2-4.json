@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-dbi-sqlite3@0.7.2-4",
+  "homepage": "https://github.com/mwild1/luadbi",
+  "maintainer": "Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "aedd0f70c64a0d308ddba45dc51df4394b20d6ad04a954b3240bb4e9cde536f4",
+  "raw_entry": "Package: lua-dbi-sqlite3\nSource: lua-dbi\nVersion: 0.7.2-4\nInstalled-Size: 122\nMaintainer: Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: lua5.1-dbi-sqlite3, lua5.2-dbi-sqlite3, lua5.3-dbi-sqlite3, lua5.4-dbi-sqlite3\nDepends: lua-dbi-common, libc6 (>= 2.4), libsqlite3-0 (>= 3.5.9)\nDescription: DBI library for the Lua language, sqlite3 backend\nMulti-Arch: same\nHomepage: https://github.com/mwild1/luadbi\nDescription-md5: f52d2bec3476081e5c35e00ccd3bce5d\nLua-Versions: 5.1 5.2 5.3 5.4\nSection: interpreters\nPriority: optional\nFilename: pool/main/l/lua-dbi/lua-dbi-sqlite3_0.7.2-4_amd64.deb\nSize: 11000\nMD5sum: 13025c67a750af020c0fb584da928b40\nSHA256: aedd0f70c64a0d308ddba45dc51df4394b20d6ad04a954b3240bb4e9cde536f4"
+}

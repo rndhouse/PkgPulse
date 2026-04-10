@@ -1,0 +1,8 @@
+{
+  "package_id": "libtrilinos-aztecoo-13.2@13.2.0-4",
+  "homepage": "https://trilinos.github.io/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "664c7bbff0392cc8db6333f31cb29bbac97dc76c458252a6e24c3a0061c03d4f",
+  "raw_entry": "Package: libtrilinos-aztecoo-13.2\nSource: trilinos\nVersion: 13.2.0-4\nInstalled-Size: 586\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libblas3 | libblas.so.3, libc6 (>= 2.29), libgcc-s1 (>= 3.0), liblapack3 | liblapack.so.3, libopenmpi3 (>= 4.1.4), libstdc++6 (>= 5.2), libtrilinos-epetra-13.2 (>= 13.2.0), libtrilinos-teuchos-13.2 (>= 13.2.0)\nDescription: object-oriented interface to the Aztec solver - runtime files\nMulti-Arch: same\nHomepage: https://trilinos.github.io/\nDescription-md5: 62bd827b6fb3f1df93d48d5b802a60fd\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/t/trilinos/libtrilinos-aztecoo-13.2_13.2.0-4_amd64.deb\nSize: 209692\nMD5sum: 579447be24de980f991dc893ec9f5616\nSHA256: 664c7bbff0392cc8db6333f31cb29bbac97dc76c458252a6e24c3a0061c03d4f"
+}

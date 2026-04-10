@@ -1,0 +1,8 @@
+{
+  "package_id": "qtdeclarative5-examples@5.15.8+dfsg-3",
+  "homepage": "https://doc.qt.io/qt-5/qmlapplications.html",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1602b071cdf66fa4711a47e0e341f4a4f70127c3ebfd7bbef1206a24dd488108",
+  "raw_entry": "Package: qtdeclarative5-examples\nSource: qtdeclarative-opensource-src\nVersion: 5.15.8+dfsg-3\nInstalled-Size: 25458\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: qtquickcontrols5-examples (<< 5.7.0-1~)\nDepends: qml-module-qt-labs-qmlmodels, qml-module-qtqml-models2, qml-module-qtquick-layouts, qml-module-qtquick-localstorage, qml-module-qtquick-particles2, qml-module-qtquick-shapes, qml-module-qttest, libc6 (>= 2.34), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5network5 (>= 5.0.2), libqt5qml5 (>= 5.15.1), libqt5quick5 (>= 5.14.1) | libqt5quick5-gles (>= 5.14.1), libqt5quicktest5 (>= 5.0.2), libqt5quickwidgets5 (>= 5.4.0), libqt5test5 (>= 5.5.0), libqt5widgets5 (>= 5.1.0), libstdc++6 (>= 5), qtbase-abi-5-15-8, qtdeclarative-abi-5-15-8\nBreaks: qtquickcontrols5-examples (<< 5.7.0-1~)\nDescription: Qt 5 declarative examples\nMulti-Arch: same\nHomepage: https://doc.qt.io/qt-5/qmlapplications.html\nDescription-md5: 9395b1f087c5d56a350f56068c95f914\nTag: uitoolkit::qt\nSection: x11\nPriority: optional\nFilename: pool/main/q/qtdeclarative-opensource-src/qtdeclarative5-examples_5.15.8+dfsg-3_amd64.deb\nSize: 5153092\nMD5sum: 2d0ded725686eb80c837f76cc5334130\nSHA256: 1602b071cdf66fa4711a47e0e341f4a4f70127c3ebfd7bbef1206a24dd488108"
+}

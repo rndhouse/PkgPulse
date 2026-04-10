@@ -1,0 +1,8 @@
+{
+  "package_id": "uuid@1.6.2-1.5+b11",
+  "homepage": "http://www.ossp.org/pkg/lib/uuid/",
+  "maintainer": "Marco Nenciarini <mnencia@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d4d575d627686198ea3ba84488946893d69bb2d39fde47dab843e91a49db962b",
+  "raw_entry": "Package: uuid\nSource: ossp-uuid (1.6.2-1.5)\nVersion: 1.6.2-1.5+b11\nInstalled-Size: 42\nMaintainer: Marco Nenciarini <mnencia@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libossp-uuid16\nConflicts: libossp-uuid11\nDescription: Universally Unique Identifier Command-Line Tool\nMulti-Arch: foreign\nHomepage: http://www.ossp.org/pkg/lib/uuid/\nDescription-md5: 85e48fcdb4490302812e9eda53cc614f\nTag: devel::lang:perl, devel::library, implemented-in::c,\n implemented-in::perl, interface::commandline, role::devel-lib,\n role::program, scope::utility\nSection: utils\nPriority: optional\nFilename: pool/main/o/ossp-uuid/uuid_1.6.2-1.5+b11_amd64.deb\nSize: 19372\nMD5sum: a99d73c67bb2d02911ed348009e0d044\nSHA256: d4d575d627686198ea3ba84488946893d69bb2d39fde47dab843e91a49db962b"
+}

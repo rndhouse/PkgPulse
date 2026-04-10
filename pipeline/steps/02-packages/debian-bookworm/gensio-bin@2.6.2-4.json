@@ -1,0 +1,8 @@
+{
+  "package_id": "gensio-bin@2.6.2-4",
+  "homepage": "https://github.com/cminyard/gensio",
+  "maintainer": "Marc Haber <mh+debian-packages@zugschlus.de>",
+  "original_maintainer": null,
+  "sha256": "6e0968932797cd5bca0b04778e6bcf886fe0a7c8f38224977252e846a00d4369",
+  "raw_entry": "Package: gensio-bin\nSource: gensio\nVersion: 2.6.2-4\nInstalled-Size: 342\nMaintainer: Marc Haber <mh+debian-packages@zugschlus.de>\nArchitecture: amd64\nReplaces: libgensio-dev (<< 2.6.2-4~), libgensio0 (<< 2.6.2-4~)\nDepends: libc6 (>= 2.34), libgensio4 (>= 2.6.2), libpam0g (>= 0.99.7.1), libssl3 (>= 3.0.0)\nRecommends: python3:any, python3-gensio\nBreaks: libgensio-dev (<< 2.6.2-4~), libgensio0 (<< 2.6.2-4~)\nDescription: abstract stream I/O (command line tool)\nHomepage: https://github.com/cminyard/gensio\nDescription-md5: ca67e831dbbbabdb38423807939b6247\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gensio/gensio-bin_2.6.2-4_amd64.deb\nSize: 118908\nMD5sum: b3a594bf280ae55acb596fbb2ff7d91c\nSHA256: 6e0968932797cd5bca0b04778e6bcf886fe0a7c8f38224977252e846a00d4369"
+}

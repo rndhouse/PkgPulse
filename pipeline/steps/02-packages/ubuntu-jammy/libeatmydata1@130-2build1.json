@@ -1,0 +1,8 @@
+{
+  "package_id": "libeatmydata1@130-2build1",
+  "homepage": "https://www.flamingspork.com/projects/libeatmydata/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Mattia Rizzolo <mattia@debian.org>",
+  "sha256": "a0802a28f12bffbcd975315c06df03b986a9fdc4328addf677b5d2d908e01263",
+  "raw_entry": "Package: libeatmydata1\nArchitecture: amd64\nVersion: 130-2build1\nMulti-Arch: same\nPriority: optional\nSection: utils\nSource: libeatmydata\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Mattia Rizzolo <mattia@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 39\nDepends: libc6 (>= 2.34)\nBreaks: eatmydata (<< 82-1)\nReplaces: eatmydata (<< 82-1)\nFilename: pool/main/libe/libeatmydata/libeatmydata1_130-2build1_amd64.deb\nSize: 7498\nMD5sum: e9db19d5587783fe96528bc3a4fafb93\nSHA1: 8b7cccc05c3e04a37a2994469d883acd8aeed554\nSHA256: a0802a28f12bffbcd975315c06df03b986a9fdc4328addf677b5d2d908e01263\nSHA512: 74d51a682ea0c853b9e20bd8ce4d662abad843cf6b1e236f4b9a709ddb888922ec3c5beae958fc349091cce250e95b5cefdaee48651b2d8a8aeed6f89e923dac\nHomepage: https://www.flamingspork.com/projects/libeatmydata/\nDescription: Library and utilities to disable fsync and friends - shared library\nTask: cloud-image\nDescription-md5: 4f1a5e88dc1da5668b3648e66d311c1d"
+}

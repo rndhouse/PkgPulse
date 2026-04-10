@@ -1,0 +1,8 @@
+{
+  "package_id": "libmircommon-dev@2.12.1-1",
+  "homepage": "https://mir-server.io/",
+  "maintainer": "Debian Mir Team <team+mir@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "510435f192f83ce698b810b5bc4784a7128d3559f60dd4372f2aeef2526d6347",
+  "raw_entry": "Package: libmircommon-dev\nSource: mir\nVersion: 2.12.1-1\nInstalled-Size: 225\nMaintainer: Debian Mir Team <team+mir@tracker.debian.org>\nArchitecture: amd64\nReplaces: mircommon-dev (<< 0.6)\nDepends: libmircommon9 (= 2.12.1-1), libmircore-dev (= 2.12.1-1), libxkbcommon-dev\nBreaks: mircommon-dev (<< 0.6)\nDescription: Mir Display Server - common library - development headers\nMulti-Arch: same\nHomepage: https://mir-server.io/\nDescription-md5: 5326191b9bb37a19e335f3c5e6c9246a\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/m/mir/libmircommon-dev_2.12.1-1_amd64.deb\nSize: 33548\nMD5sum: 8b8bd5196f676c48f6971127341e46b0\nSHA256: 510435f192f83ce698b810b5bc4784a7128d3559f60dd4372f2aeef2526d6347"
+}

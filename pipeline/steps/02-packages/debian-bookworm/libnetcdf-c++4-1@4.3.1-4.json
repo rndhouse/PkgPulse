@@ -1,0 +1,8 @@
+{
+  "package_id": "libnetcdf-c++4-1@4.3.1-4",
+  "homepage": "http://www.unidata.ucar.edu/software/netcdf/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c834ae5a7ba02bd6c1e6b41bf3e308954a2ade5aa3c16885915f8c1e6fdeeb73",
+  "raw_entry": "Package: libnetcdf-c++4-1\nSource: netcdf-cxx\nVersion: 4.3.1-4\nInstalled-Size: 409\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libnetcdfc++4 (<< 4.2.1)\nDepends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libnetcdf19 (>= 1:4.6.0), libstdc++6 (>= 5.2)\nBreaks: libnetcdfc++4 (<< 4.2.1)\nDescription: C++ interface for scientific data access to large binary data\nHomepage: http://www.unidata.ucar.edu/software/netcdf/\nDescription-md5: 8c7bac660c8619174f9e2bab867f280a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/n/netcdf-cxx/libnetcdf-c++4-1_4.3.1-4_amd64.deb\nSize: 77284\nMD5sum: 06929b3854613c5cd254e0cda79cd1cd\nSHA256: c834ae5a7ba02bd6c1e6b41bf3e308954a2ade5aa3c16885915f8c1e6fdeeb73"
+}

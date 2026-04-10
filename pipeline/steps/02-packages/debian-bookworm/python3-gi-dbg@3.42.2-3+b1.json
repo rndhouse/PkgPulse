@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-gi-dbg@3.42.2-3+b1",
+  "homepage": "https://wiki.gnome.org/Projects/PyGObject",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e3ffa6494e8b8dd653260d239474a118fcf8b9a4f1fb26a31daa5c193539cc0e",
+  "raw_entry": "Package: python3-gi-dbg\nSource: pygobject (3.42.2-3)\nVersion: 3.42.2-3+b1\nInstalled-Size: 898\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: python3-gi-cairo-dbg (= 3.42.2-3+b1)\nDepends: python3-gi (= 3.42.2-3+b1), python3-gi-cairo (= 3.42.2-3+b1), python3-dbg (<< 3.12), python3-dbg (>= 3.11~), libc6 (>= 2.14), libcairo-gobject2 (>= 1.12.16), libcairo2 (>= 1.10.0), libffi8 (>= 3.4), libgirepository-1.0-1 (>= 1.62.0-4~), libgirepository-1.0-1-with-libffi8 (>= 1.62.0-4~), libglib2.0-0 (>= 2.67.3)\nDescription: Python 3 bindings for gobject-introspection libraries (debug extension)\nHomepage: https://wiki.gnome.org/Projects/PyGObject\nBuild-Ids: ec512de3fc4e7f6327b7b2c3c3fd5db47d19fc8e a72b3174e9d76778740c4ebf60ba76af59913119\nDescription-md5: cee150898742e87b20dceb8ab5b02a97\nTag: role::debug-symbols\nSection: debug\nPriority: optional\nFilename: pool/main/p/pygobject/python3-gi-dbg_3.42.2-3+b1_amd64.deb\nSize: 556064\nMD5sum: e69041dbefb2a105b7baf061c9e80a6f\nSHA256: e3ffa6494e8b8dd653260d239474a118fcf8b9a4f1fb26a31daa5c193539cc0e"
+}

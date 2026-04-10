@@ -1,0 +1,8 @@
+{
+  "package_id": "libdnnl-dev@2.6.3-1",
+  "homepage": "https://github.com/oneapi-src/oneDNN",
+  "maintainer": "Debian Deep Learning Team <debian-ai@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1ac357ed0464a1c559dd66600ee3e713a2eb3531e743ccebb9f4e9193497bef3",
+  "raw_entry": "Package: libdnnl-dev\nSource: onednn\nVersion: 2.6.3-1\nInstalled-Size: 1004\nMaintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>\nArchitecture: amd64\nReplaces: libmkldnn-dev\nDepends: libdnnl2 (= 2.6.3-1)\nRecommends: ocl-icd-opencl-dev\nBreaks: libmkldnn-dev\nDescription: oneAPI Deep Neural Network Library (oneDNN) (dev)\nMulti-Arch: same\nHomepage: https://github.com/oneapi-src/oneDNN\nDescription-md5: 76fea4cfd2eae41d6bfe9305c6ad6a1b\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/o/onednn/libdnnl-dev_2.6.3-1_amd64.deb\nSize: 90796\nMD5sum: c78b7ba3ab42324797a1fee8c08e1453\nSHA256: 1ac357ed0464a1c559dd66600ee3e713a2eb3531e743ccebb9f4e9193497bef3"
+}

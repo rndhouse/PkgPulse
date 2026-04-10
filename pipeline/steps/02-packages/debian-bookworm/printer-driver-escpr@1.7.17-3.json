@@ -1,0 +1,8 @@
+{
+  "package_id": "printer-driver-escpr@1.7.17-3",
+  "homepage": "http://download.ebz.epson.net/dsc/search/01/search/?OSC=LX&productName=B700",
+  "maintainer": "Debian Printing Team <debian-printing@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d199414e4a5928969c1e3c0777deddf3e544db57c6d73d0e23de30c01a10c2c3",
+  "raw_entry": "Package: printer-driver-escpr\nSource: epson-inkjet-printer-escpr\nVersion: 1.7.17-3\nInstalled-Size: 541\nMaintainer: Debian Printing Team <debian-printing@lists.debian.org>\nArchitecture: amd64\nReplaces: epson-escpr (<< 1.1.0-1~)\nDepends: python3:any, xz-utils, libc6 (>= 2.14), libcups2 (>= 1.4.0), libcupsimage2 (>= 1.4.0)\nRecommends: cups-ppdc\nSuggests: psutils\nBreaks: cups (<< 1.5.0-2~), epson-espcr (<< 1.1.0-1~), libescpr1 (<< 1.2.2)\nDescription: printer driver for Epson Inkjet that use ESC/P-R\nHomepage: http://download.ebz.epson.net/dsc/search/01/search/?OSC=LX&productName=B700\nDescription-md5: 9a3d5c79f3f50b8e09c446517743dece\nTag: hardware::printer, use::driver\nSection: text\nPriority: optional\nFilename: pool/main/e/epson-inkjet-printer-escpr/printer-driver-escpr_1.7.17-3_amd64.deb\nSize: 307312\nMD5sum: a2822477354f768c74fdb8843cdce2aa\nSHA256: d199414e4a5928969c1e3c0777deddf3e544db57c6d73d0e23de30c01a10c2c3"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libcryptsetup12@2:2.4.3-1ubuntu1",
+  "homepage": "https://gitlab.com/cryptsetup/cryptsetup",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>",
+  "sha256": "3cf5d407f0973b3ea0d1d3b10b3f906c080f7f83a99262d74ff2638ce5e9fa48",
+  "raw_entry": "Package: libcryptsetup12\nArchitecture: amd64\nVersion: 2:2.4.3-1ubuntu1\nMulti-Arch: same\nPriority: important\nSection: libs\nSource: cryptsetup\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 576\nDepends: libargon2-1 (>= 0~20171227), libblkid1 (>= 2.17.2), libc6 (>= 2.34), libdevmapper1.02.1 (>= 2:1.02.97), libjson-c5 (>= 0.15), libssl3 (>= 3.0.0~~alpha1), libuuid1 (>= 2.16)\nFilename: pool/main/c/cryptsetup/libcryptsetup12_2.4.3-1ubuntu1_amd64.deb\nSize: 211240\nMD5sum: 08a41501551bacd6214ad54f01cb053c\nSHA1: 7875b74e6dc18e8ff5dda837e4a1876728d77066\nSHA256: 3cf5d407f0973b3ea0d1d3b10b3f906c080f7f83a99262d74ff2638ce5e9fa48\nSHA512: c5a8a11201ab35bd252aefc38384d5ae8658c27abeaa5a365ad60bbbe3e503934eb79ef4c539ba840787151f692a89d7a59cfe7cd9f8b32a8478788d1cd9eb0a\nHomepage: https://gitlab.com/cryptsetup/cryptsetup\nDescription: disk encryption support - shared library\nTask: minimal, server-minimal\nDescription-md5: 4d51c661b0adee027561376db6e58853"
+}

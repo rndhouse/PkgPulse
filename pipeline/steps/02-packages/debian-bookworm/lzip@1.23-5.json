@@ -1,0 +1,8 @@
+{
+  "package_id": "lzip@1.23-5",
+  "homepage": "http://www.nongnu.org/lzip/lzip.html",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "403a87b13b6f8eb7f7627c602272d386340fa94a7101e6ba8798d79cc78aff80",
+  "raw_entry": "Package: lzip\nVersion: 1.23-5\nInstalled-Size: 171\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: amd64\nProvides: lzip-alternative, lzip-compressor, lzip-decompressor\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)\nDescription: lossless data compressor based on the LZMA algorithm\nHomepage: http://www.nongnu.org/lzip/lzip.html\nDescription-md5: 73f117c376d6c36fdafbb3d29d615eec\nTag: implemented-in::c++, interface::commandline, role::program,\n scope::utility, use::compressing, works-with::file\nSection: utils\nPriority: optional\nFilename: pool/main/l/lzip/lzip_1.23-5_amd64.deb\nSize: 85860\nMD5sum: a7c3782c6c7a0a51f67d5ce72eb153ad\nSHA256: 403a87b13b6f8eb7f7627c602272d386340fa94a7101e6ba8798d79cc78aff80"
+}

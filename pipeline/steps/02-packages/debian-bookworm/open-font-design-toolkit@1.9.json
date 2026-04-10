@@ -1,0 +1,8 @@
+{
+  "package_id": "open-font-design-toolkit@1.9",
+  "homepage": "https://wiki.debian.org/Teams/pkg-fonts",
+  "maintainer": "Debian Fonts Task Force <pkg-fonts-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d0657598afa98b730bf7324f21325b3aa1009b57433ab58dd042841e8efba551",
+  "raw_entry": "Package: open-font-design-toolkit\nVersion: 1.9\nInstalled-Size: 9\nMaintainer: Debian Fonts Task Force <pkg-fonts-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: fontforge, fontforge-extras, inkscape, gimp, fonttools, grcompiler, libfont-ttf-perl, gucharmap, lcdf-typetools, gwaterfall, freetype2-demos, ghostscript, poppler-utils, fondu, libotf-bin, xgridfit\nRecommends: git | bzr | svn, python3-fontforge\nDescription: metapackage for open font design\nHomepage: https://wiki.debian.org/Teams/pkg-fonts\nDescription-md5: 1f6825128b350aadf9898b524dba7217\nTag: role::metapackage, works-with::font\nSection: fonts\nPriority: optional\nFilename: pool/main/o/open-font-design-toolkit/open-font-design-toolkit_1.9_all.deb\nSize: 3488\nMD5sum: 71f0dca98569f52ff65bb908382aec35\nSHA256: d0657598afa98b730bf7324f21325b3aa1009b57433ab58dd042841e8efba551"
+}

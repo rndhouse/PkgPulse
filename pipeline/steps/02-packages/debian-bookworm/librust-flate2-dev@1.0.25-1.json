@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-flate2-dev@1.0.25-1",
+  "homepage": "https://github.com/rust-lang/flate2-rs",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "79a7d6a2b2a3476e50de7cba9918decb513e992448f058ec5b5fe88872c363b9",
+  "raw_entry": "Package: librust-flate2-dev\nSource: rust-flate2\nVersion: 1.0.25-1\nInstalled-Size: 324\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-flate2-1-dev (= 1.0.25-1), librust-flate2-1.0-dev (= 1.0.25-1), librust-flate2-1.0.25-dev (= 1.0.25-1)\nDepends: librust-crc32fast-1+default-dev (>= 1.2.0-~~), librust-miniz-oxide-0.6+with-alloc-dev\nRecommends: librust-flate2+miniz-oxide-dev (= 1.0.25-1)\nSuggests: librust-flate2+libz-sys-dev (= 1.0.25-1)\nBreaks: librust-tiff-dev (<= 0.6.1-1)\nDescription: FLATE, Gzip, and Zlib bindings for Rust - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/rust-lang/flate2-rs\nDescription-md5: ce45d4ac8e94dfc76f3ee29ea23c380b\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-flate2/librust-flate2-dev_1.0.25-1_amd64.deb\nSize: 60004\nMD5sum: eedef0dd8ac5bb3183b1c87eb6122df8\nSHA256: 79a7d6a2b2a3476e50de7cba9918decb513e992448f058ec5b5fe88872c363b9"
+}

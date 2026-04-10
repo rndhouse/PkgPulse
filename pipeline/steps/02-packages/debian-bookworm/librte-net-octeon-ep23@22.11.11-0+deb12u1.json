@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-octeon-ep23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/nics/octeon_ep.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d06cb957d2f8eb92e8424c289f7968baed6a2bc2c64f120bc8dd25303cac6bbf",
+  "raw_entry": "Package: librte-net-octeon-ep23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 80\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-bus-vdev23 (>= 22.11~rc2), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11), librte-pci23 (>= 22.11~rc2), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-octeon-ep runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/nics/octeon_ep.html\nDescription-md5: 72e1b8a87b082d6b8488a21dfc9e426d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-octeon-ep23_22.11.11-0+deb12u1_amd64.deb\nSize: 27844\nMD5sum: f7f2c63cd622d22a6fe5eb5ff31b8a54\nSHA256: d06cb957d2f8eb92e8424c289f7968baed6a2bc2c64f120bc8dd25303cac6bbf"
+}

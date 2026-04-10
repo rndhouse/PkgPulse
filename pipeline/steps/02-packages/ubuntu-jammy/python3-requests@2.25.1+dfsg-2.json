@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-requests@2.25.1+dfsg-2",
+  "homepage": "http://python-requests.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "sha256": "80a8a16cdca089c347e64c584dc0a7728da901dc5df6218abab581acc403520b",
+  "raw_entry": "Package: python3-requests\nArchitecture: all\nVersion: 2.25.1+dfsg-2\nPriority: optional\nSection: python\nSource: requests\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Python Team <team+python@tracker.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 230\nDepends: python3-certifi, python3-chardet (>= 3.0.2), python3-idna, python3-urllib3 (>= 1.21.1), python3:any, ca-certificates\nSuggests: python3-cryptography, python3-idna (>= 2.5), python3-openssl, python3-socks, python-requests-doc\nBreaks: awscli (<< 1.11.139)\nFilename: pool/main/r/requests/python3-requests_2.25.1+dfsg-2_all.deb\nSize: 47864\nMD5sum: c77cde1106d529396daa0b7ee6249298\nSHA1: a3ec87d5ff016095fcca14618ca9c834e670eb6a\nSHA256: 80a8a16cdca089c347e64c584dc0a7728da901dc5df6218abab581acc403520b\nSHA512: 4e9c6fb15a4c686bad08955edcb38e747bf91dd06c3ceaf314b91bfff4f30bc72d969eda671b98a8847943b8497aa69799c0b13ac29a507e0473825d8e3a8b8b\nHomepage: http://python-requests.org\nDescription: elegant and simple HTTP library for Python3, built for human beings\nTask: server-minimal, ubuntu-desktop-minimal, samba-server, ubuntu-desktop, cloud-image, ubuntustudio-photography, ubuntustudio-audio, ubuntustudio-publishing, ubuntukylin-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: c784619fd7d31bcb61523fcc12d2d199"
+}

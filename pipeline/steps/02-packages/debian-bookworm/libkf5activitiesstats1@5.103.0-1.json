@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5activitiesstats1@5.103.0-1",
+  "homepage": "https://invent.kde.org/frameworks/kactivities-stats",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1f73aed6e2a318cca8f12c6d895beb288d043a24e1bfa3deb2efe32a2c5eade3",
+  "raw_entry": "Package: libkf5activitiesstats1\nSource: kactivities-stats\nVersion: 5.103.0-1\nInstalled-Size: 283\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nReplaces: libkf5activitiesstats5\nDepends: libc6 (>= 2.32), libkf5activities5 (>= 5.103.0~), libkf5configcore5 (>= 5.103.0~), libqt5core5a (>= 5.15.2~), libqt5dbus5 (>= 5.15.2~), libqt5sql5 (>= 5.15.2~), libstdc++6 (>= 6)\nConflicts: libkf5activitiesstats5\nDescription: usage data collected by the activities system\nMulti-Arch: same\nHomepage: https://invent.kde.org/frameworks/kactivities-stats\nDescription-md5: 50da67565bb2aea00165c9d3799771c4\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/kactivities-stats/libkf5activitiesstats1_5.103.0-1_amd64.deb\nSize: 77600\nMD5sum: 955f30b2d19a50646c6d79039f91b98c\nSHA256: 1f73aed6e2a318cca8f12c6d895beb288d043a24e1bfa3deb2efe32a2c5eade3"
+}

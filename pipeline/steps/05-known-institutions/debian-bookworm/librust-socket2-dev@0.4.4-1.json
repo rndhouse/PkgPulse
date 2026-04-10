@@ -1,0 +1,29 @@
+{
+  "package_id": "librust-socket2-dev@0.4.4-1",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/rust-lang/socket2",
+  "normalized_github_url": "https://github.com/rust-lang/socket2",
+  "canonical_repo_url": "https://github.com/rust-lang/socket2",
+  "canonical_repo_slug": "rust-lang/socket2",
+  "requested_owner": "rust-lang",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_institution_registry"
+  ],
+  "known_institution": {
+    "institution_slug": "rust-project",
+    "display_name": "Rust Project",
+    "kind": "foundation",
+    "primary_github_owner": "rust-lang",
+    "matched_github_owner": "rust-lang",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "rust-lang.org",
+      "rustfoundation.org"
+    ],
+    "assumptions_applied": [
+      "known_institution_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "liblam4@7.1.4-7+b1",
+  "homepage": null,
+  "maintainer": "Camm Maguire <camm@debian.org>",
+  "original_maintainer": null,
+  "sha256": "6d1b07a5173f14b0ab9eac4a76ebaa0b9d689a1d7952af50e39557b72c9655e7",
+  "raw_entry": "Package: liblam4\nSource: lam (7.1.4-7)\nVersion: 7.1.4-7+b1\nInstalled-Size: 1534\nMaintainer: Camm Maguire <camm@debian.org>\nArchitecture: amd64\nReplaces: lam, lam1, lam4, lam4c2\nProvides: mpi\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libltdl7 (>= 2.4.7), libstdc++6 (>= 5)\nRecommends: lam-runtime\nConflicts: lam, lam1, lam4, lam4c2\nBreaks: libmpich-dev (<< 3.3~a3-2), libopenmpi-dev (<< 3.0.1~rc1-2), mpich (<< 3.3~a3-2), openmpi-bin (<< 3.0.1~rc1-2)\nDescription: Shared libraries used by LAM parallel programs\nMulti-Arch: same\nDescription-md5: 58d74167c19333440b1f8ad3df2db572\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/lam/liblam4_7.1.4-7+b1_amd64.deb\nSize: 544660\nMD5sum: a5c5c85ca25d7565ee17aebc02964936\nSHA256: 6d1b07a5173f14b0ab9eac4a76ebaa0b9d689a1d7952af50e39557b72c9655e7"
+}

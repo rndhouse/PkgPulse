@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-openstackclient@6.0.0-4",
+  "homepage": "http://wiki.openstack.org/OpenStackClient",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "267489ef2bc327126665c80731e706faa7857ffb3ba59ce150efb9d55a13ab76",
+  "raw_entry": "Package: python3-openstackclient\nSource: python-openstackclient\nVersion: 6.0.0-4\nInstalled-Size: 5429\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: python3-cinderclient, python3-cliff (>= 3.5.0), python3-glanceclient, python3-iso8601, python3-keyring, python3-keystoneclient, python3-neutronclient, python3-novaclient, python3-openstacksdk (>= 0.61.0), python3-osc-lib (>= 2.3.0), python3-oslo.i18n, python3-oslo.serialization, python3-oslo.utils, python3-pbr, python3-stevedore, python3:any\nRecommends: python-openstackclient-doc\nDescription: OpenStack Command-line Client - Python 3.x\nHomepage: http://wiki.openstack.org/OpenStackClient\nDescription-md5: 030c3c6e2e45523d8ca9de1b9030ba8f\nTag: admin::virtualization, implemented-in::python, interface::shell,\n role::program, role::shared-lib, suite::openstack, system::cloud,\n system::virtual\nSection: python\nPriority: optional\nFilename: pool/main/p/python-openstackclient/python3-openstackclient_6.0.0-4_all.deb\nSize: 455092\nMD5sum: b27f6054cf4354c7ba19d96f8a38aa34\nSHA256: 267489ef2bc327126665c80731e706faa7857ffb3ba59ce150efb9d55a13ab76"
+}

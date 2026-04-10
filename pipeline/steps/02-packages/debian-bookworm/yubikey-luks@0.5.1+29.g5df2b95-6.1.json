@@ -1,0 +1,8 @@
+{
+  "package_id": "yubikey-luks@0.5.1+29.g5df2b95-6.1",
+  "homepage": "https://github.com/cornelinux/yubikey-luks",
+  "maintainer": "Debian Authentication Maintainers <team+auth@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f1a8ff692b026e8e99e23376fc3d97c8a3147c1d7d4c88eb4e57369d9d1f9481",
+  "raw_entry": "Package: yubikey-luks\nVersion: 0.5.1+29.g5df2b95-6.1\nInstalled-Size: 54\nMaintainer: Debian Authentication Maintainers <team+auth@tracker.debian.org>\nArchitecture: all\nDepends: cryptsetup-run, initramfs-tools, yubikey-personalization (>= 1.5)\nRecommends: cryptsetup-initramfs, expect\nDescription: YubiKey two factor authentication for LUKS disks\nHomepage: https://github.com/cornelinux/yubikey-luks\nDescription-md5: d9a5e3ef4c28468a1d064c095ec6ffed\nSection: admin\nPriority: optional\nFilename: pool/main/y/yubikey-luks/yubikey-luks_0.5.1+29.g5df2b95-6.1_all.deb\nSize: 12164\nMD5sum: 4259115b35603f25525e768aca4b98af\nSHA256: f1a8ff692b026e8e99e23376fc3d97c8a3147c1d7d4c88eb4e57369d9d1f9481"
+}

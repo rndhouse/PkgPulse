@@ -1,0 +1,74 @@
+{
+  "requested_repo_slug": "0intro/drawterm",
+  "requested_repo_url": "https://github.com/0intro/drawterm",
+  "package_count": 1,
+  "package_refs": [
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "drawterm@20170818-1",
+      "homepage": "https://github.com/0intro/drawterm",
+      "normalized_github_url": "https://github.com/0intro/drawterm",
+      "url_kind": "repo"
+    }
+  ],
+  "maintenance_assessment": {
+    "status": "dormant",
+    "reasons": [
+      "no_recent_activity_signals"
+    ]
+  },
+  "repo_metadata": {
+    "resolved_repo_slug": "9fans/drawterm",
+    "resolved_repo_url": "https://github.com/9fans/drawterm",
+    "is_archived": false,
+    "is_fork": false,
+    "is_private": false,
+    "created_at": "2015-06-14T15:48:05Z",
+    "updated_at": "2026-04-07T19:45:15Z",
+    "pushed_at": "2024-08-21T20:18:48Z",
+    "default_branch": "main",
+    "stargazer_count": 149,
+    "fork_count": 32
+  },
+  "recent_activity": {
+    "recent_default_branch_commit_count_90d": 0,
+    "recent_commit_author_logins_90d": [],
+    "recent_merged_pull_request_count_180d": 0,
+    "recent_merge_logins_180d": [],
+    "recent_pull_request_author_logins_180d": [],
+    "recent_release_count_365d": 0,
+    "recent_release_author_logins_365d": [],
+    "latest_merged_pull_request_at": "2024-08-21T20:18:48Z"
+  },
+  "responsiveness_signals": {
+    "open_pull_request_count": 9,
+    "oldest_open_pull_request_created_at": "2019-07-03T10:17:03Z",
+    "open_issue_count": 2,
+    "oldest_open_issue_created_at": "2017-03-23T02:13:43Z",
+    "sampled_merged_pull_requests_180d": 0,
+    "sampled_open_issues": 2,
+    "issues_with_non_author_response_sampled": 2,
+    "median_time_to_first_non_author_response_hours_open_issues_sampled": 8730,
+    "issues_with_maintainer_response_sampled": 0
+  },
+  "maintainer_signals": {
+    "explicit_maintainer_handles": [],
+    "explicit_maintainer_files": [],
+    "maintainer_candidates": []
+  },
+  "maintainer_concentration_signals": {
+    "authority_actor_count": 0,
+    "authority_actors": [],
+    "activity_actor_count": 0,
+    "activity_actors": [],
+    "effective_maintainer_actor_count": 0,
+    "effective_maintainer_actors": [],
+    "actor_roles": [],
+    "single_active_maintainer_risk": false
+  },
+  "security_signals": {
+    "security_policy_files": [],
+    "security_contact_handles": [],
+    "security_contact_emails": []
+  }
+}

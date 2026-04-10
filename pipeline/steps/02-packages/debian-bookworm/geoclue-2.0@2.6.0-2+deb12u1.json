@@ -1,0 +1,8 @@
+{
+  "package_id": "geoclue-2.0@2.6.0-2+deb12u1",
+  "homepage": "https://gitlab.freedesktop.org/geoclue/geoclue/wikis/home",
+  "maintainer": "Laurent Bigonville <bigon@debian.org>",
+  "original_maintainer": null,
+  "sha256": "93054a996c7f9c4e36fe58dc8612597c3074638f7e71db3db82100c5ee0034ac",
+  "raw_entry": "Package: geoclue-2.0\nVersion: 2.6.0-2+deb12u1\nInstalled-Size: 457\nMaintainer: Laurent Bigonville <bigon@debian.org>\nArchitecture: amd64\nReplaces: geoclue (>= 2.0), geoclue-2-demo (<< 2.4.12-2~)\nDepends: adduser, libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libavahi-glib1 (>= 0.6.16), libc6 (>= 2.34), libglib2.0-0 (>= 2.65.1), libjson-glib-1.0-0 (>= 1.5.2), libmm-glib0 (>= 1.18.2), libnotify4 (>= 0.7.0), libsoup-3.0-0 (>= 3.0.3)\nRecommends: avahi-daemon, iio-sensor-proxy, modemmanager, wpasupplicant\nBreaks: geoclue (>= 2.0), geoclue-2-demo (<< 2.4.12-2~)\nDescription: geoinformation service\nHomepage: https://gitlab.freedesktop.org/geoclue/geoclue/wikis/home\nDescription-md5: d1ae4bf8b170451d2f477d754f775562\nTag: hardware::gps, implemented-in::c, privacy::non-free-service,\n role::plugin\nSection: utils\nPriority: optional\nFilename: pool/main/g/geoclue-2.0/geoclue-2.0_2.6.0-2+deb12u1_amd64.deb\nSize: 113056\nMD5sum: a50a61a5eeca19d9306bcc24e4cfa39e\nSHA256: 93054a996c7f9c4e36fe58dc8612597c3074638f7e71db3db82100c5ee0034ac"
+}

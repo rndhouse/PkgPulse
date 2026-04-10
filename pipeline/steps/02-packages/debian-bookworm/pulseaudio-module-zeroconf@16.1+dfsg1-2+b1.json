@@ -1,0 +1,8 @@
+{
+  "package_id": "pulseaudio-module-zeroconf@16.1+dfsg1-2+b1",
+  "homepage": "https://www.pulseaudio.org",
+  "maintainer": "Pulseaudio maintenance team <pkg-pulseaudio-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "40b3790eabec13d0a69630bb5f7a12bbf23d37acc5e783965d79db48ff477195",
+  "raw_entry": "Package: pulseaudio-module-zeroconf\nSource: pulseaudio (16.1+dfsg1-2)\nVersion: 16.1+dfsg1-2+b1\nInstalled-Size: 122\nMaintainer: Pulseaudio maintenance team <pkg-pulseaudio-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.4), libdbus-1-3 (>= 1.9.14), libpulse0 (= 16.1+dfsg1-2+b1), pulseaudio (= 16.1+dfsg1-2+b1), avahi-daemon\nDescription: Zeroconf module for PulseAudio sound server\nHomepage: https://www.pulseaudio.org\nDescription-md5: bccd0c2eacb18c71f7d829db12f93aae\nTag: protocol::zeroconf, role::shared-lib\nSection: sound\nPriority: optional\nFilename: pool/main/p/pulseaudio/pulseaudio-module-zeroconf_16.1+dfsg1-2+b1_amd64.deb\nSize: 37460\nMD5sum: 39ac3ed8e7dc25d1ebb99b079bf7a039\nSHA256: 40b3790eabec13d0a69630bb5f7a12bbf23d37acc5e783965d79db48ff477195"
+}

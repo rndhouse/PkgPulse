@@ -1,0 +1,8 @@
+{
+  "package_id": "git-svn@1:2.39.5-0+deb12u3",
+  "homepage": "https://git-scm.com/",
+  "maintainer": "Jonathan Nieder <jrnieder@gmail.com>",
+  "original_maintainer": null,
+  "sha256": "bc7a51ef47821bc657d2a370ba24bedcc941bca8160df0a465c7adb4df429e7a",
+  "raw_entry": "Package: git-svn\nSource: git\nVersion: 1:2.39.5-0+deb12u3\nInstalled-Size: 1226\nMaintainer: Jonathan Nieder <jrnieder@gmail.com>\nArchitecture: all\nReplaces: git (<< 1:1.8.3~rc1-1.)\nDepends: git (>> 1:2.39.5), git (<< 1:2.39.5-.), libsvn-perl, libyaml-perl, libterm-readkey-perl\nSuggests: git-doc, subversion\nBreaks: git (<< 1:1.8.3~rc1-1.)\nDescription: fast, scalable, distributed revision control system (svn interoperability)\nMulti-Arch: foreign\nHomepage: https://git-scm.com/\nDescription-md5: fe9279673cf6573640700aabf410ef25\nTag: implemented-in::perl, interface::commandline, network::client,\n protocol::TODO, role::program, scope::utility,\n works-with::software:source, works-with::vcs\nSection: vcs\nPriority: optional\nFilename: pool/main/g/git/git-svn_2.39.5-0+deb12u3_all.deb\nSize: 1056908\nMD5sum: b6df3f3f8667a9a42c30f00ba809ede8\nSHA256: bc7a51ef47821bc657d2a370ba24bedcc941bca8160df0a465c7adb4df429e7a"
+}

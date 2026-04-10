@@ -1,0 +1,28 @@
+{
+  "package_id": "golang-github-grafana-regexp-dev@0.0~git20221122.6b5c0a4-2",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/grafana/regexp",
+  "normalized_github_url": "https://github.com/grafana/regexp",
+  "canonical_repo_url": "https://github.com/grafana/regexp",
+  "canonical_repo_slug": "grafana/regexp",
+  "requested_owner": "grafana",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_responsive_steward_registry"
+  ],
+  "known_responsive_steward": {
+    "responsive_steward_slug": "grafana-labs",
+    "display_name": "Grafana Labs",
+    "kind": "corporation",
+    "primary_github_owner": "grafana",
+    "matched_github_owner": "grafana",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "grafana.com"
+    ],
+    "assumptions_applied": [
+      "known_responsive_steward_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

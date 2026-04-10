@@ -1,0 +1,8 @@
+{
+  "package_id": "check-pgbackrest@2.3-1",
+  "homepage": "https://github.com/pgstef/check_pgbackrest",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7a09a21cc8f01d51f05b0a1e121e6faf0b08bdc2f5f4915967464b944d10cc0a",
+  "raw_entry": "Package: check-pgbackrest\nVersion: 2.3-1\nInstalled-Size: 67\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: all\nDepends: libdata-dump-perl, libjson-perl, perl\nEnhances: pgbackrest\nBreaks: pgbackrest (<< 2.28)\nDescription: pgBackRest backup check plugin for Nagios\nHomepage: https://github.com/pgstef/check_pgbackrest\nDescription-md5: 1236f5d62196200ff665fee37d8152b5\nSection: database\nPriority: optional\nFilename: pool/main/c/check-pgbackrest/check-pgbackrest_2.3-1_all.deb\nSize: 19660\nMD5sum: 72996723e466b575d4ef67a595248e4c\nSHA256: 7a09a21cc8f01d51f05b0a1e121e6faf0b08bdc2f5f4915967464b944d10cc0a"
+}

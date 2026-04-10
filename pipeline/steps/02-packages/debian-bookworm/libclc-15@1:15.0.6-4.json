@@ -1,0 +1,8 @@
+{
+  "package_id": "libclc-15@1:15.0.6-4",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "eec852790a4187105ebbfc15da99585dab232b2ed542ab8eb31321325b39f388",
+  "raw_entry": "Package: libclc-15\nSource: llvm-toolchain-15\nVersion: 1:15.0.6-4\nInstalled-Size: 77554\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libclc-amdgcn, libclc-ptx, libclc-r600, libclc-x.y\nProvides: libclc-x.y\nDepends: libclc-15-dev (= 1:15.0.6-4), libclang-common-15-dev\nConflicts: libclc-x.y\nBreaks: libclc-amdgcn, libclc-ptx, libclc-r600\nDescription: OpenCL C language implementation - platform support\nMulti-Arch: foreign\nHomepage: https://www.llvm.org/\nDescription-md5: 73bf1c1e61845108c59b363de4fd901a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-15/libclc-15_15.0.6-4_all.deb\nSize: 10140344\nMD5sum: 3142435cd3964d8a2081466888136c83\nSHA256: eec852790a4187105ebbfc15da99585dab232b2ed542ab8eb31321325b39f388"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "crossbuild-essential-mipsr6el@12.9",
+  "homepage": null,
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c26999369dedb5d3dc26969d29b38e5637431fd130b0baaef6071a76f52ebe97",
+  "raw_entry": "Package: crossbuild-essential-mipsr6el\nSource: build-essential-mipsen\nVersion: 12.9\nInstalled-Size: 15\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: all\nDepends: gcc-mipsisa32r6el-linux-gnu (>= 4:10.2) | gcc:mipsr6el, g++-mipsisa32r6el-linux-gnu (>= 4:10.2) | g++:mipsr6el, dpkg-cross\nDescription: Informational list of cross-build-essential packages\nDescription-md5: 9b2629bcd07961cfcb27934f1371078a\nSection: devel\nPriority: optional\nFilename: pool/main/b/build-essential-mipsen/crossbuild-essential-mipsr6el_12.9_all.deb\nSize: 6740\nMD5sum: 22fc53787c76e4ae593377ce18b5b28f\nSHA256: c26999369dedb5d3dc26969d29b38e5637431fd130b0baaef6071a76f52ebe97"
+}

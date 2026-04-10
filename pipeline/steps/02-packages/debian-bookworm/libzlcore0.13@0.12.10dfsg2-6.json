@@ -1,0 +1,8 @@
+{
+  "package_id": "libzlcore0.13@0.12.10dfsg2-6",
+  "homepage": "http://www.fbreader.org/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ec41bc1ce719ce5fb1bb568b3ca81bfcf5dbc32ac4611d3a25781809b9a5b7f4",
+  "raw_entry": "Package: libzlcore0.13\nSource: fbreader\nVersion: 0.12.10dfsg2-6\nInstalled-Size: 803\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nReplaces: libzlcore0.12\nDepends: libbz2-1.0, libc6 (>= 2.33), libcurl3-gnutls (>= 7.17), libexpat1 (>= 2.0.1), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4), libzlcore-data (>= 0.12.10dfsg2-6)\nConflicts: fbreader-gtk, fbreader-qt, fbreader-qt4\nBreaks: libzlcore0.12\nDescription: ZLibrary cross-platform development library (shared library)\nHomepage: http://www.fbreader.org/\nDescription-md5: 38960130641d439aeea834f06247be6e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/f/fbreader/libzlcore0.13_0.12.10dfsg2-6_amd64.deb\nSize: 214576\nMD5sum: f313f00cf9f60a63661d34ef0eb13fc6\nSHA256: ec41bc1ce719ce5fb1bb568b3ca81bfcf5dbc32ac4611d3a25781809b9a5b7f4"
+}

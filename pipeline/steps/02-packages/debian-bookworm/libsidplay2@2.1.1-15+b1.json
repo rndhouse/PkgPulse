@@ -1,0 +1,8 @@
+{
+  "package_id": "libsidplay2@2.1.1-15+b1",
+  "homepage": null,
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ae89063705803837823e72c247d5395411b0ef2b7bb2fa785d56c0f51123ec94",
+  "raw_entry": "Package: libsidplay2\nSource: sidplay-libs (2.1.1-15)\nVersion: 2.1.1-15+b1\nInstalled-Size: 284\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nReplaces: libsidplay2-1, libsidplay2-1c102 (<= 2.1.1-2)\nDepends: libc6 (>= 2.14), libgcc1 (>= 1:3.0), libstdc++6 (>= 5.2)\nConflicts: libsidplay2-1, libsidplay2-1c102 (<= 2.1.1-2)\nDescription: SID (MOS 6581) emulation library\nDescription-md5: 049a05d30a21aa22aaaa7b4433e83609\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/sidplay-libs/libsidplay2_2.1.1-15+b1_amd64.deb\nSize: 97048\nMD5sum: 6f9c268baac08c7b5161d7d55b7061e1\nSHA256: ae89063705803837823e72c247d5395411b0ef2b7bb2fa785d56c0f51123ec94"
+}

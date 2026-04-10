@@ -1,0 +1,8 @@
+{
+  "package_id": "libgmp10@2:6.2.1+dfsg1-1.1",
+  "homepage": "https://gmplib.org/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "187aedef2ed763f425c1e523753b9719677633c7eede660401739e9c893482bd",
+  "raw_entry": "Package: libgmp10\nSource: gmp\nVersion: 2:6.2.1+dfsg1-1.1\nInstalled-Size: 855\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14)\nBreaks: libmath-gmp-perl (<< 2.20-1), libmath-prime-util-gmp-perl (<< 0.51-2), postgresql-pgmp (<< 1.0.3-1)\nDescription: Multiprecision arithmetic library\nMulti-Arch: same\nHomepage: https://gmplib.org/\nDescription-md5: cf6b3a218331a8f680398794acac47a0\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gmp/libgmp10_6.2.1+dfsg1-1.1_amd64.deb\nSize: 562588\nMD5sum: 2209aba19c24b8f42a1d7a154ba47cd1\nSHA256: 187aedef2ed763f425c1e523753b9719677633c7eede660401739e9c893482bd"
+}

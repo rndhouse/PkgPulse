@@ -1,0 +1,8 @@
+{
+  "package_id": "librtmidi-dev@5.0.0-3",
+  "homepage": "https://www.music.mcgill.ca/~gary/rtmidi/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "188ba8e8a4f7849ac8ad7f849e0d9bcba8ca5b994f5778491d77a505c100230e",
+  "raw_entry": "Package: librtmidi-dev\nSource: rtmidi\nVersion: 5.0.0-3\nInstalled-Size: 216\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nDepends: libasound2-dev, libjack-dev | libjack-jackd2-dev, librtaudio-dev, librtmidi6 (= 5.0.0-3)\nSuggests: librtmidi-doc\nDescription: C++ library for realtime MIDI input/ouput (development files)\nMulti-Arch: same\nHomepage: https://www.music.mcgill.ca/~gary/rtmidi/\nDescription-md5: 54fd0b82fc9ca8bd591d66ee5342b772\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/r/rtmidi/librtmidi-dev_5.0.0-3_amd64.deb\nSize: 44964\nMD5sum: b1f40dae907e61e65297a1d181e4ffeb\nSHA256: 188ba8e8a4f7849ac8ad7f849e0d9bcba8ca5b994f5778491d77a505c100230e"
+}

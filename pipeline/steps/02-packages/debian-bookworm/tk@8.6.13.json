@@ -1,0 +1,8 @@
+{
+  "package_id": "tk@8.6.13",
+  "homepage": null,
+  "maintainer": "Debian Tcl/Tk Packagers <pkg-tcltk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8c3a35069e9023b8b814173da669ca05754b1712d1aa981cfb316d2934689b1c",
+  "raw_entry": "Package: tk\nSource: tcltk-defaults\nVersion: 8.6.13\nInstalled-Size: 20\nMaintainer: Debian Tcl/Tk Packagers <pkg-tcltk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: wish\nDepends: tk8.6 (>= 8.6.13-1~), tcl\nBreaks: tk8.3 (<< 8.3.5-16), tk8.4 (<< 8.4.20-2), tk8.5 (<< 8.5.14-3), tk8.6 (<< 8.6.0-2)\nDescription: Toolkit for Tcl and X11 (default version) - windowing shell\nMulti-Arch: foreign\nDescription-md5: c18f13af983cc9102503e0f44f8d4b2e\nTag: devel::lang:tcl, role::metapackage, uitoolkit::tk\nSection: interpreters\nPriority: optional\nFilename: pool/main/t/tcltk-defaults/tk_8.6.13_amd64.deb\nSize: 4052\nMD5sum: e71e1f234651aa44a0ac9b5e6cb5f0f4\nSHA256: 8c3a35069e9023b8b814173da669ca05754b1712d1aa981cfb316d2934689b1c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "bcron@0.11-19",
+  "homepage": "https://untroubled.org/bcron",
+  "maintainer": "Georges Khaznadar <georgesk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "3b9efad8a84f7b591ad41ae78a9c4edfb9fbb395cc103efb024b7641f58d4cde",
+  "raw_entry": "Package: bcron\nVersion: 0.11-19\nInstalled-Size: 261\nMaintainer: Georges Khaznadar <georgesk@debian.org>\nArchitecture: amd64\nReplaces: bcron, bcron-run, cron, cronie, systemd-cron\nProvides: bcron-run, cron-daemon\nDepends: ucspi-unix, runit-helper (>= 2.14.0~), sysuser-helper (<< 2.0), libbg2 (>= 2.03), libc6 (>= 2.34), daemon\nPre-Depends: init-system-helpers (>= 1.54~), cron-daemon-common, acl\nRecommends: default-mta | mail-transport-agent, runit\nSuggests: anacron, runit-init\nConflicts: bcron (<< 0.11-10), bcron-run (<< 0.11-3~), cron, cronie, runit (<< 2.1.2-46~), systemd-cron\nDescription: Bruce cron system\nHomepage: https://untroubled.org/bcron\nDescription-md5: 2bb678838c137c5e549837603fced6d7\nTag: admin::automation, implemented-in::c, interface::daemon, role::program\nSection: admin\nPriority: optional\nFilename: pool/main/b/bcron/bcron_0.11-19_amd64.deb\nSize: 59892\nMD5sum: ea43dc8fbb04caefd2f334e171872f58\nSHA256: 3b9efad8a84f7b591ad41ae78a9c4edfb9fbb395cc103efb024b7641f58d4cde"
+}

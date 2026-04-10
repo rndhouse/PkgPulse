@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-pledge-dev@0.3.1-1+b1",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "373b44ff4e0ca3859c938f2fa8482691ba64374a2dfd6a67796f42bd42747bd3",
+  "raw_entry": "Package: librust-pledge-dev\nSource: rust-pledge (0.3.1-1)\nVersion: 0.3.1-1+b1\nInstalled-Size: 28\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-pledge+default-dev (= 0.3.1-1+b1), librust-pledge-0+default-dev (= 0.3.1-1+b1), librust-pledge-0-dev (= 0.3.1-1+b1), librust-pledge-0.3+default-dev (= 0.3.1-1+b1), librust-pledge-0.3-dev (= 0.3.1-1+b1), librust-pledge-0.3.1+default-dev (= 0.3.1-1+b1), librust-pledge-0.3.1-dev (= 0.3.1-1+b1)\nDepends: librust-libc-0.2+default-dev\nDescription: Rust binding to OpenBSD's pledge(2) interface - Rust source code\nMulti-Arch: same\nDescription-md5: 819000d590558104ff5fb67300229d48\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-pledge/librust-pledge-dev_0.3.1-1+b1_amd64.deb\nSize: 5488\nMD5sum: 6a5df6d190d9d287d962ee68ff56f16c\nSHA256: 373b44ff4e0ca3859c938f2fa8482691ba64374a2dfd6a67796f42bd42747bd3"
+}

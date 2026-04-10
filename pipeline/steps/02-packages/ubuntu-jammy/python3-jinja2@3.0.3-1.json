@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-jinja2@3.0.3-1",
+  "homepage": "http://jinja.pocoo.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Piotr Ożarowski <piotr@debian.org>",
+  "sha256": "a0afcafe24ccf8e4cfa72920a99999cf08ccfe4b1211bd1da2a373dab86e9c02",
+  "raw_entry": "Package: python3-jinja2\nArchitecture: all\nVersion: 3.0.3-1\nPriority: optional\nSection: python\nSource: jinja2\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Piotr Ożarowski <piotr@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 544\nDepends: python3-babel, python3-markupsafe (>= 2.0), python3:any\nRecommends: python3-pkg-resources\nSuggests: python-jinja2-doc\nBreaks: python-jinja2 (<< 2.11.1-1)\nReplaces: python-jinja2 (<< 2.11.1-1)\nFilename: pool/main/j/jinja2/python3-jinja2_3.0.3-1_all.deb\nSize: 107880\nMD5sum: 3095893c8431a7cdf4234613bc304daa\nSHA1: c0aa59341335b7a85cd1280c90e2fa73002d3ec3\nSHA256: a0afcafe24ccf8e4cfa72920a99999cf08ccfe4b1211bd1da2a373dab86e9c02\nSHA512: 0ba98b84adc61af09f218eeef7b3250af9fad182fec53382f36be837f076a0e22d84eab23ea492f3e0dbfb19c621ffa1123887188edae2c53606cb8825ea4051\nHomepage: http://jinja.pocoo.org/\nDescription: small but fast and easy to use stand-alone template engine\nTask: server-minimal, cloud-image\nDescription-md5: 946c5e58f8736a9521b16a6d4c1157e7"
+}

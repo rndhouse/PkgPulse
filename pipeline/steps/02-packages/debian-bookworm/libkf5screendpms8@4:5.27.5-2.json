@@ -1,0 +1,8 @@
+{
+  "package_id": "libkf5screendpms8@4:5.27.5-2",
+  "homepage": "https://invent.kde.org/plasma/libkscreen",
+  "maintainer": "Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8e4a2807343334db6ee0db1a11f23670597937e0c8aa78b6da526d1b9316194f",
+  "raw_entry": "Package: libkf5screendpms8\nSource: libkscreen\nVersion: 4:5.27.5-2\nInstalled-Size: 78\nMaintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>\nArchitecture: amd64\nDepends: libkf5screen-data (= 4:5.27.5-2), libc6 (>= 2.14), libqt5core5a (>= 5.15.2~), libqt5gui5 (>= 5.15.2~) | libqt5gui5-gles (>= 5.15.2~), libqt5waylandclient5 (>= 5.15.4), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5), libwayland-client0 (>= 1.20.0), libxcb-dpms0, libxcb1\nDescription: library for screen management - dpms support library\nMulti-Arch: same\nHomepage: https://invent.kde.org/plasma/libkscreen\nDescription-md5: a521003c5532bb33d21dbe059ac61547\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libk/libkscreen/libkf5screendpms8_5.27.5-2_amd64.deb\nSize: 21564\nMD5sum: d253b620bfb68837521b2df0f53b94ad\nSHA256: 8e4a2807343334db6ee0db1a11f23670597937e0c8aa78b6da526d1b9316194f"
+}

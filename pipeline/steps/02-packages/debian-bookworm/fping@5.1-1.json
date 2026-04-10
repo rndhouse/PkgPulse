@@ -1,0 +1,8 @@
+{
+  "package_id": "fping@5.1-1",
+  "homepage": "https://www.fping.org/",
+  "maintainer": "Axel Beckert <abe@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2d28c4fd22aa078d13382b6b0dcb0b21701349043c9c7204ea82fc4b50589556",
+  "raw_entry": "Package: fping\nVersion: 5.1-1\nInstalled-Size: 93\nMaintainer: Axel Beckert <abe@debian.org>\nArchitecture: amd64\nDepends: libcap2-bin, netbase, libc6 (>= 2.17)\nEnhances: netdata (>= 1.5)\nDescription: sends ICMP ECHO_REQUEST packets to network hosts\nHomepage: https://www.fping.org/\nDescription-md5: 39b9ab73fb3b3bedff57b40efd2819fd\nTag: admin::monitoring, implemented-in::c, interface::commandline,\n network::scanner, protocol::ip, role::program, scope::utility,\n use::checking, use::scanning\nSection: net\nPriority: optional\nFilename: pool/main/f/fping/fping_5.1-1_amd64.deb\nSize: 40656\nMD5sum: d8aa20c8db447395722bc9a8e8de4d88\nSHA256: 2d28c4fd22aa078d13382b6b0dcb0b21701349043c9c7204ea82fc4b50589556"
+}

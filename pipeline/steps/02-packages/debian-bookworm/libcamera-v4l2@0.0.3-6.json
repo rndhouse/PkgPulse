@@ -1,0 +1,8 @@
+{
+  "package_id": "libcamera-v4l2@0.0.3-6",
+  "homepage": "https://libcamera.org/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "93df0444f525c7bbad5885fc886b1ca08993c758a32950e4dff275fda6979f8c",
+  "raw_entry": "Package: libcamera-v4l2\nSource: libcamera\nVersion: 0.0.3-6\nInstalled-Size: 160\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nReplaces: libcamera0 (<< 0.0.3-1~)\nDepends: libc6 (>= 2.34), libcamera0.0.3 (>= 0.0.3), libgcc-s1 (>= 3.0), libstdc++6 (>= 12)\nBreaks: libcamera0 (<< 0.0.3-1~)\nDescription: complex camera support library (V4L2 module)\nMulti-Arch: same\nHomepage: https://libcamera.org/\nDescription-md5: 589aec948becdf65f485779e3046c667\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libc/libcamera/libcamera-v4l2_0.0.3-6_amd64.deb\nSize: 44364\nMD5sum: bd9891ff724c3c8124d640dbe79d1cc0\nSHA256: 93df0444f525c7bbad5885fc886b1ca08993c758a32950e4dff275fda6979f8c"
+}

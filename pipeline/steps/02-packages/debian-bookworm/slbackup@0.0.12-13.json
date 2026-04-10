@@ -1,0 +1,8 @@
+{
+  "package_id": "slbackup@0.0.12-13",
+  "homepage": null,
+  "maintainer": "Debian Edu Packaging Team <debian-edu-pkg-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e983069f49972244cdcc8eb5344431bc1c18878d69ee0620ee68af501a3d514e",
+  "raw_entry": "Package: slbackup\nVersion: 0.0.12-13\nInstalled-Size: 151\nMaintainer: Debian Edu Packaging Team <debian-edu-pkg-team@lists.alioth.debian.org>\nArchitecture: all\nDepends: perl:any, debconf (>= 0.5) | debconf-2.0, rdiff-backup, logrotate, libconfig-general-perl, libnet-dns-perl\nRecommends: ssh\nDescription: Skolelinux Backup system\nDescription-md5: 54c93146034426d7c9aa5bf87e6d8da2\nTag: admin::backup, implemented-in::perl, interface::daemon, network::server,\n role::program\nSection: utils\nPriority: optional\nFilename: pool/main/s/slbackup/slbackup_0.0.12-13_all.deb\nSize: 37288\nMD5sum: f5a6129b7ef9d81bbe0f1e95674d0d4e\nSHA256: e983069f49972244cdcc8eb5344431bc1c18878d69ee0620ee68af501a3d514e"
+}

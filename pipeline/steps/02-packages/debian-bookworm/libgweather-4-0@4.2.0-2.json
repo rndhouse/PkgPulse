@@ -1,0 +1,8 @@
+{
+  "package_id": "libgweather-4-0@4.2.0-2",
+  "homepage": "https://wiki.gnome.org/Projects/LibGWeather",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9c88b683d775b56904dbfcbda2fd394092fe6921147a5a577addcb7aa393faa1",
+  "raw_entry": "Package: libgweather-4-0\nSource: libgweather4\nVersion: 4.2.0-2\nInstalled-Size: 841\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.29), libgeocode-glib-2-0 (>= 3.26.3), libglib2.0-0 (>= 2.68.0), libjson-glib-1.0-0 (>= 1.5.2), libsoup-3.0-0 (>= 3.0.3), libxml2 (>= 2.7.4), libgweather-4-common (>= 3.5.0)\nBreaks: evolution-data-server (<< 3.45), gnome-applets (<< 3.40.0-1ubuntu1~), gnome-calendar (<< 43~), gnome-panel (<< 3.40.0-3~), gnome-shell (<< 42.4-2~), gnome-weather (<< 40.0~), wmforecast (<< 1.5~)\nDescription: GWeather shared library\nMulti-Arch: same\nHomepage: https://wiki.gnome.org/Projects/LibGWeather\nDescription-md5: cb984482338858ae6dd68ad8bf4a2452\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libg/libgweather4/libgweather-4-0_4.2.0-2_amd64.deb\nSize: 309328\nMD5sum: 3544283a628bf22cda3bebae18f89f31\nSHA256: 9c88b683d775b56904dbfcbda2fd394092fe6921147a5a577addcb7aa393faa1"
+}

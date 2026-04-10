@@ -1,0 +1,8 @@
+{
+  "package_id": "schroot@1.6.10-12ubuntu3",
+  "homepage": "https://gitlab.com/codelibre/schroot",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "sha256": "fc3c81d649af734f110e35fff99dba52bf1e846db9a46251879b2a9e3d409f73",
+  "raw_entry": "Package: schroot\nArchitecture: amd64\nVersion: 1.6.10-12ubuntu3\nPriority: optional\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian QA Group <packages@qa.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2112\nDepends: lsb-base, libboost-filesystem1.74.0 (>= 1.74.0), libboost-iostreams1.74.0 (>= 1.74.0), libboost-program-options1.74.0 (>= 1.74.0), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libpam0g (>= 0.99.7.1), libstdc++6 (>= 11), libuuid1 (>= 2.16), schroot-common (= 1.6.10-12ubuntu3)\nSuggests: debootstrap, lvm2, btrfs-progs, zfsutils-linux, aufs-tools | unionfs-fuse, qemu-user-static\nBreaks: binfmt-support (<< 2.0.1), sbuild (<< 0.62.6)\nReplaces: buildd (<< 0.62.3-1), sbuild (<< 0.62.3-1)\nEnhances: sbuild\nFilename: pool/main/s/schroot/schroot_1.6.10-12ubuntu3_amd64.deb\nSize: 585554\nMD5sum: 100dd8e41e0a7ff9d235147923ce9862\nSHA1: ddb5921b0f5b1a56457419839ec6f7f750ef91ca\nSHA256: fc3c81d649af734f110e35fff99dba52bf1e846db9a46251879b2a9e3d409f73\nSHA512: 92e882ab1fb67c5d2f4f2ff94373fd56daa753513840a26fa588cee383122ccbec409824863755f7be46f26adc015aeaa2c1a369e53037c6d1d1635f8ec5449d\nHomepage: https://gitlab.com/codelibre/schroot\nDescription: Execute commands in a chroot environment\nDescription-md5: 05ddeddba4df3515093084851a978b95"
+}

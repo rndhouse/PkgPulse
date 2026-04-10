@@ -1,0 +1,8 @@
+{
+  "package_id": "theli@3.1.4-1+b2",
+  "homepage": "https://github.com/schirmermischa/THELI",
+  "maintainer": "Debian Astro Team <debian-astro-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3ddc1d5866ed19797c1937ec6471b805680160ce1cafdde17221b72c9d96009a",
+  "raw_entry": "Package: theli\nSource: theli (3.1.4-1)\nVersion: 3.1.4-1+b2\nInstalled-Size: 6175\nMaintainer: Debian Astro Team <debian-astro-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcfitsio10 (>= 4.2.0~), libgcc-s1 (>= 3.0), libgomp1 (>= 4.9), libgsl27 (>= 2.7.1), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.8.0) | libqt5gui5-gles (>= 5.8.0), libqt5printsupport5 (>= 5.0.2), libqt5widgets5 (>= 5.2.0), libraw20 (>= 0.16.0), libstdc++6 (>= 5.2), libtiff6 (>= 4.0.3), libwcs7 (>= 4.8.2)\nRecommends: scamp (>= 2.0.4), source-extractor, swarp, python3-requests, python3-astropy, astrometry.net, plplot-driver-cairo\nConflicts: suckless-tools\nDescription: Astronomical image data reduction pipeline\nMulti-Arch: foreign\nHomepage: https://github.com/schirmermischa/THELI\nDescription-md5: 98f26275dc840451fb763f61f5d8912d\nTag: uitoolkit::qt\nSection: science\nPriority: optional\nFilename: pool/main/t/theli/theli_3.1.4-1+b2_amd64.deb\nSize: 1731808\nMD5sum: 254249f74b2d26c7a4bf9e7c2917e0bc\nSHA256: 3ddc1d5866ed19797c1937ec6471b805680160ce1cafdde17221b72c9d96009a"
+}

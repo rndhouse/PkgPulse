@@ -1,0 +1,8 @@
+{
+  "package_id": "llvm-15-runtime@1:15.0.6-4+b1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a64d8232a8e192bf34082c5df7654c8e1c3ddaeaa90f104202ae53d0e48e2038",
+  "raw_entry": "Package: llvm-15-runtime\nSource: llvm-toolchain-15 (1:15.0.6-4)\nVersion: 1:15.0.6-4+b1\nInstalled-Size: 1495\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.36), libgcc-s1 (>= 3.3), libllvm15, libstdc++6 (>= 12), libtinfo6 (>= 6), libz3-4 (>= 4.8.12), zlib1g (>= 1:1.1.4)\nRecommends: binfmt-support | systemd\nDescription: Modular compiler and toolchain technologies, IR interpreter\nHomepage: https://www.llvm.org/\nDescription-md5: a2e425ebfc2fcd56b539f44a28559b4a\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-15/llvm-15-runtime_15.0.6-4+b1_amd64.deb\nSize: 495240\nMD5sum: 8acce6060a32658d540405a3a234285b\nSHA256: a64d8232a8e192bf34082c5df7654c8e1c3ddaeaa90f104202ae53d0e48e2038"
+}

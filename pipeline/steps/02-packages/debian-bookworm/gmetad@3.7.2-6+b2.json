@@ -1,0 +1,8 @@
+{
+  "package_id": "gmetad@3.7.2-6+b2",
+  "homepage": "http://ganglia.info/",
+  "maintainer": "Marcos Fouces <marcos@debian.org>",
+  "original_maintainer": null,
+  "sha256": "09d42de67e429ac5a0f007da627f05a64ced0d1f9b4cc672b40470399e683042",
+  "raw_entry": "Package: gmetad\nSource: ganglia (3.7.2-6)\nVersion: 3.7.2-6+b2\nInstalled-Size: 147\nMaintainer: Marcos Fouces <marcos@debian.org>\nArchitecture: amd64\nDepends: libapr1 (>= 1.2.7), libc6 (>= 2.34), libexpat1 (>= 2.0.1), libganglia1 (= 3.7.2-6+b2), librrd8 (>= 1.3.0), zlib1g (>= 1:1.1.4), adduser\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: ganglia-monitor, ganglia-webfrontend\nDescription: cluster monitoring toolkit - Ganglia Meta-Daemon\nHomepage: http://ganglia.info/\nDescription-md5: 5e5209d08a482599749da28322511fed\nTag: admin::monitoring, interface::daemon, network::server, network::service,\n role::program, use::monitor, works-with-format::xml, works-with::db\nSection: net\nPriority: optional\nFilename: pool/main/g/ganglia/gmetad_3.7.2-6+b2_amd64.deb\nSize: 44228\nMD5sum: 0d745004a185e83f94dae6535ab2f21b\nSHA256: 09d42de67e429ac5a0f007da627f05a64ced0d1f9b4cc672b40470399e683042"
+}

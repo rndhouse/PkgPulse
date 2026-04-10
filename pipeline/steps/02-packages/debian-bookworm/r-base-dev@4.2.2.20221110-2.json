@@ -1,0 +1,8 @@
+{
+  "package_id": "r-base-dev@4.2.2.20221110-2",
+  "homepage": "http://www.r-project.org/",
+  "maintainer": "Dirk Eddelbuettel <edd@debian.org>",
+  "original_maintainer": null,
+  "sha256": "0888d55ca72be274ee37e2b8a23ae3b4cdcaa884f3c9f29ae1a3419832525e8a",
+  "raw_entry": "Package: r-base-dev\nSource: r-base\nVersion: 4.2.2.20221110-2\nInstalled-Size: 15\nMaintainer: Dirk Eddelbuettel <edd@debian.org>\nArchitecture: all\nDepends: r-base-core (>= 4.2.2.20221110-2), build-essential, gcc, g++, gfortran, libblas-dev | libatlas-base-dev, liblapack-dev | libatlas-base-dev, libncurses5-dev, libreadline-dev, libjpeg-dev, libpcre2-dev, libpcre3-dev, libpng-dev, zlib1g-dev, libbz2-dev, liblzma-dev, libicu-dev, xauth, pkg-config\nSuggests: texlive-base, texlive-latex-base, texlive-plain-generic, texlive-fonts-recommended, texlive-fonts-extra, texlive-extra-utils, texlive-latex-recommended, texlive-latex-extra, texinfo\nDescription: GNU R installation of auxiliary GNU R packages\nHomepage: http://www.r-project.org/\nDescription-md5: 1a1267651faee382ef4781870ce94812\nTag: devel::lang:r, devel::library, field::statistics, implemented-in::r,\n role::app-data, role::devel-lib, role::program, suite::gnu,\n uitoolkit::ncurses\nSection: gnu-r\nPriority: optional\nFilename: pool/main/r/r-base/r-base-dev_4.2.2.20221110-2_all.deb\nSize: 4492\nMD5sum: 810517a5d54753ada8f4a1382006b109\nSHA256: 0888d55ca72be274ee37e2b8a23ae3b4cdcaa884f3c9f29ae1a3419832525e8a"
+}

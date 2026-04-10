@@ -1,0 +1,8 @@
+{
+  "package_id": "kamailio-mysql-modules@5.6.3-2",
+  "homepage": "http://www.kamailio.org/",
+  "maintainer": "Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a2f7ecd19828685663f5c641ba81a4fc5232c06d55fa4d2305ae814f04866f05",
+  "raw_entry": "Package: kamailio-mysql-modules\nSource: kamailio\nVersion: 5.6.3-2\nInstalled-Size: 422\nMaintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: default-mysql-client | virtual-mysql-client, kamailio (= 5.6.3-2), libc6 (>= 2.4), libmariadb3 (>= 3.0.0)\nDescription: MySQL database connectivity module for Kamailio\nMulti-Arch: same\nHomepage: http://www.kamailio.org/\nDescription-md5: e5dd14628ca6789f21ca41a164f8564a\nSection: net\nPriority: optional\nFilename: pool/main/k/kamailio/kamailio-mysql-modules_5.6.3-2_amd64.deb\nSize: 213812\nMD5sum: 747883b7764016f6414b8ec343bc5205\nSHA256: a2f7ecd19828685663f5c641ba81a4fc5232c06d55fa4d2305ae814f04866f05"
+}

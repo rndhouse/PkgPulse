@@ -1,0 +1,8 @@
+{
+  "package_id": "keyboard-configuration@1.221",
+  "homepage": null,
+  "maintainer": "Debian Install System Team <debian-boot@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d410789d702346e3fee560d1a32ecc850dcbba343ac3983ed713feb0873a8d4a",
+  "raw_entry": "Package: keyboard-configuration\nSource: console-setup\nVersion: 1.221\nInstalled-Size: 2798\nMaintainer: Debian Install System Team <debian-boot@lists.debian.org>\nArchitecture: all\nReplaces: console-setup (<< 1.47), console-setup-mini (<< 1.47)\nDepends: debconf (>= 0.5) | debconf-2.0, liblocale-gettext-perl, xkb-data (>= 2.35.1~), xkb-data (<< 2.35.1A)\nPre-Depends: debconf | debconf-2.0\nBreaks: console-setup (<< 1.71), console-setup-mini (<< 1.47)\nDescription: system-wide keyboard preferences\nMulti-Arch: foreign\nDescription-md5: 85ee5b58c8d635ba9041b52f81058494\nTag: admin::configuring, hardware::input:keyboard, implemented-in::c,\n implemented-in::shell, role::program, use::configuring\nSection: utils\nPriority: optional\nFilename: pool/main/c/console-setup/keyboard-configuration_1.221_all.deb\nSize: 416016\nMD5sum: 28c21629d2eb7b288289abcbe2cba9b4\nSHA256: d410789d702346e3fee560d1a32ecc850dcbba343ac3983ed713feb0873a8d4a"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libglfw3-dev@3.3.8-1",
+  "homepage": "https://www.glfw.org/",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2e29d9f0e3247354bf2aa09d5565d430eab46c1e15496886a7eb1bfa7892cb0e",
+  "raw_entry": "Package: libglfw3-dev\nSource: glfw3\nVersion: 3.3.8-1\nInstalled-Size: 268\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libgl1-mesa-dev | libgl-dev, libglfw3 (= 3.3.8-1) | libglfw3-wayland (= 3.3.8-1)\nRecommends: libegl1-mesa-dev, libvulkan-dev, libwayland-dev, libx11-dev, libxrandr-dev\nSuggests: libglfw3-doc\nConflicts: libglfw-dev\nDescription: portable library for OpenGL, window and input (development files)\nMulti-Arch: same\nHomepage: https://www.glfw.org/\nDescription-md5: d32f1f76941ab1185f332cadd1f7fa2b\nTag: devel::lang:c, devel::library, hardware::opengl, implemented-in::c,\n interface::graphical, interface::x11, role::devel-lib, role::program,\n x11::application\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/glfw3/libglfw3-dev_3.3.8-1_amd64.deb\nSize: 42760\nMD5sum: 92752a6be99f69658accadad2bb32b00\nSHA256: 2e29d9f0e3247354bf2aa09d5565d430eab46c1e15496886a7eb1bfa7892cb0e"
+}

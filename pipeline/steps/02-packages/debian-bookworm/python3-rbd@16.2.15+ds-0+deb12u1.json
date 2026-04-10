@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-rbd@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ca2a3ba774834814e86b661663d40cf8dc36bf3f6e8cd69040f515b10b7bc59a",
+  "raw_entry": "Package: python3-rbd\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 1101\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: librbd1 (>= 16.2.15+ds-0+deb12u1), python3 (<< 3.12), python3 (>= 3.11~), libc6 (>= 2.14)\nDescription: Python 3 libraries for the Ceph librbd library\nHomepage: http://ceph.com/\nDescription-md5: 22b3b790dd68095502c20dea19a0f940\nSection: python\nPriority: optional\nFilename: pool/main/c/ceph/python3-rbd_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 299828\nMD5sum: 29cd935a257a536a1e557749fab159a5\nSHA256: ca2a3ba774834814e86b661663d40cf8dc36bf3f6e8cd69040f515b10b7bc59a"
+}

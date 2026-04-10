@@ -1,0 +1,8 @@
+{
+  "package_id": "init-system-helpers@1.62",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "sha256": "810bc27b9b3cecab056d80d726de535ca68f00fcd955683bf46674d779f4e710",
+  "raw_entry": "Package: init-system-helpers\nArchitecture: all\nVersion: 1.62\nMulti-Arch: foreign\nPriority: required\nEssential: yes\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 133\nDepends: perl-base (>= 5.20.1-3)\nConflicts: file-rc (<< 0.8.17~)\nFilename: pool/main/i/init-system-helpers/init-system-helpers_1.62_all.deb\nSize: 38498\nMD5sum: 9d78714dc834a0b4c267c980d6e92e73\nSHA1: 269fe7398efd7d781cc107443487d285ae380ae7\nSHA256: 810bc27b9b3cecab056d80d726de535ca68f00fcd955683bf46674d779f4e710\nSHA512: 562fc2535a4321003e25e705c1f58ca212a36ce71f2de6a953a6a06549d05f90bcb80f83d6a6fd1cb794839cc9ba94de27102eec62e280dfc2f8e8673369e7d2\nDescription: helper tools for all init systems\nTask: minimal, server-minimal\nDescription-md5: facafbf6c4b9fd95c34e95938629ecef"
+}

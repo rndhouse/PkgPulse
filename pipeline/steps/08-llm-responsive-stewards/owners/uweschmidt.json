@@ -1,0 +1,60 @@
+{
+  "requested_owner": "uweschmidt",
+  "package_count": 21,
+  "canonical_repo_count": 1,
+  "sample_repo_slugs": [
+    "UweSchmidt/hxt"
+  ],
+  "sample_package_ids": [
+    "libghc-hxt-charproperties-dev@9.5.0.0-1+b3",
+    "libghc-hxt-charproperties-doc@9.5.0.0-1",
+    "libghc-hxt-charproperties-prof@9.5.0.0-1+b3",
+    "libghc-hxt-curl-dev@9.1.1.1-11+b2",
+    "libghc-hxt-curl-doc@9.1.1.1-11",
+    "libghc-hxt-curl-prof@9.1.1.1-11+b2",
+    "libghc-hxt-dev@9.3.1.22-1+b2",
+    "libghc-hxt-doc@9.3.1.22-1",
+    "libghc-hxt-http-dev@9.1.5.2-12+b2",
+    "libghc-hxt-http-doc@9.1.5.2-12",
+    "libghc-hxt-http-prof@9.1.5.2-12+b2",
+    "libghc-hxt-prof@9.3.1.22-1+b2",
+    "libghc-hxt-relaxng-dev@9.1.5.5-13+b2",
+    "libghc-hxt-relaxng-doc@9.1.5.5-13",
+    "libghc-hxt-relaxng-prof@9.1.5.5-13+b2",
+    "libghc-hxt-tagsoup-dev@9.1.4-7+b2",
+    "libghc-hxt-tagsoup-doc@9.1.4-7",
+    "libghc-hxt-tagsoup-prof@9.1.4-7+b2",
+    "libghc-hxt-unicode-dev@9.0.2.4-10+b2",
+    "libghc-hxt-unicode-doc@9.0.2.4-10"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0002",
+  "evidence_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-prompt.txt",
+  "completion_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-complete.json",
+  "registry_path": "pipeline/responsive-stewards.json",
+  "result_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-result.json",
+  "stdout_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stdout.txt",
+  "stderr_path": "pipeline/steps/08-llm-responsive-stewards/batches/batch-0002-stderr.txt",
+  "batch_elapsed_ms": 211855,
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4-mini",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "responsiveness_assessment": "unlikely_responsive",
+      "confidence": "high",
+      "recommended_registry_action": "no_registry_change",
+      "responsive_steward_name": "uweschmidt",
+      "responsive_steward_kind": "other",
+      "suggested_responsive_steward_slug": "uweschmidt",
+      "suggested_primary_github_owner": "uweschmidt",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_responsive_steward_slug": "",
+      "rationale": ""
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libcephfs-dev@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9786e9e4b283c152cace47b420d03d7d9d35203c9fdd55d0c4dc85d720d8a09f",
+  "raw_entry": "Package: libcephfs-dev\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 165\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nReplaces: libceph-dev, libceph1-dev, libcephfs2-dev\nDepends: libcephfs2 (= 16.2.15+ds-0+deb12u1)\nConflicts: libceph-dev, libceph1-dev, libcephfs2-dev\nDescription: Ceph distributed file system client library (development files)\nHomepage: http://ceph.com/\nDescription-md5: 199cb94b0f0e5b28605c8e915275ab44\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/ceph/libcephfs-dev_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 41464\nMD5sum: 7b939d0a96592529e2d6397db16dc39f\nSHA256: 9786e9e4b283c152cace47b420d03d7d9d35203c9fdd55d0c4dc85d720d8a09f"
+}

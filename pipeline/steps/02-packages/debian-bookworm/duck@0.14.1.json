@@ -1,0 +1,8 @@
+{
+  "package_id": "duck@0.14.1",
+  "homepage": "https://salsa.debian.org/debian/duck",
+  "maintainer": "Baptiste Beauplat <lyknode@debian.org>",
+  "original_maintainer": null,
+  "sha256": "9156f733e7effc41c6bc5ff57d569c817add9db9f33d8d9a33d27c0528839b92",
+  "raw_entry": "Package: duck\nVersion: 0.14.1\nInstalled-Size: 112\nMaintainer: Baptiste Beauplat <lyknode@debian.org>\nArchitecture: all\nDepends: devscripts, dpkg-dev, libconfig-inifiles-perl, libconfig-simple-perl, libdomain-publicsuffix-perl, libfile-which-perl, libmailtools-perl, libnet-dns-perl, libparallel-forkmanager-perl, libparse-debcontrol-perl, libpath-class-perl, libregexp-common-email-address-perl, libregexp-common-perl, libstring-similarity-perl, libwww-curl-perl, libxml-xpath-perl, libyaml-libyaml-perl, lynx, publicsuffix, perl:any\nSuggests: bzr, git, mercurial, subversion\nDescription: checks URLs in debian/control and debian/upstream files\nHomepage: https://salsa.debian.org/debian/duck\nDescription-md5: acc3095ebf6763c0fb2b1f525dda4b00\nTag: devel::debian, devel::packaging, devel::testing-qa,\n implemented-in::perl, interface::commandline, role::program,\n scope::utility, suite::debian, use::checking,\n works-with::software:source\nSection: devel\nPriority: optional\nFilename: pool/main/d/duck/duck_0.14.1_all.deb\nSize: 23484\nMD5sum: a11359080faab8129df2b4c41512f05d\nSHA256: 9156f733e7effc41c6bc5ff57d569c817add9db9f33d8d9a33d27c0528839b92"
+}

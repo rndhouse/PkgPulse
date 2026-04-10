@@ -1,0 +1,8 @@
+{
+  "package_id": "libgl1-mesa-dri@22.3.6-1+deb12u1",
+  "homepage": "https://mesa3d.org/",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2c3fbfb89a8eadf6a82836b2443bc4d9578cb83847daf37cf6ab6074daf4fcda",
+  "raw_entry": "Package: libgl1-mesa-dri\nSource: mesa\nVersion: 22.3.6-1+deb12u1\nInstalled-Size: 25250\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libdrm-amdgpu1 (>= 2.4.110), libdrm-intel1 (>= 2.4.38), libdrm-nouveau2 (>= 2.4.66), libdrm-radeon1 (>= 2.4.31), libdrm2 (>= 2.4.75), libelf1 (>= 0.142), libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.4), libglapi-mesa (= 22.3.6-1+deb12u1), libllvm15, libsensors5 (>= 1:3.5.0), libstdc++6 (>= 11), libxcb-dri3-0 (>= 1.13), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.1.4)\nDescription: free implementation of the OpenGL API -- DRI modules\nMulti-Arch: same\nHomepage: https://mesa3d.org/\nDescription-md5: 4ce0833dab51e157223384b77395619a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/mesa/libgl1-mesa-dri_22.3.6-1+deb12u1_amd64.deb\nSize: 7238788\nMD5sum: b5a473c71f867037cb86e61023b44faf\nSHA256: 2c3fbfb89a8eadf6a82836b2443bc4d9578cb83847daf37cf6ab6074daf4fcda"
+}

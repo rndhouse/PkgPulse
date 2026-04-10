@@ -1,0 +1,8 @@
+{
+  "package_id": "pluma-plugin-wordcompletion@1.27.0-3",
+  "homepage": "http://www.mate-desktop.org/",
+  "maintainer": "Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b7237fc439e9be15163cf0c81d882f064d5ae4a93cdc78472845f37e635b8536",
+  "raw_entry": "Package: pluma-plugin-wordcompletion\nSource: pluma-plugins\nVersion: 1.27.0-3\nInstalled-Size: 637\nMaintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>\nArchitecture: amd64\nReplaces: pluma-plugins (<< 1.26.0)\nDepends: libc6 (>= 2.4), libglib2.0-0 (>= 2.37.3), libgtk-3-0 (>= 3.9.10), libgtksourceview-4-0 (>= 2.91.4), libpeas-1.0-0 (>= 1.14.1), dconf-gsettings-backend | gsettings-backend, pluma, pluma-plugins-common\nEnhances: pluma\nBreaks: pluma-plugins (<< 1.26.0)\nDescription: Word Completion plugin for pluma\nHomepage: http://www.mate-desktop.org/\nDescription-md5: 397190a04b7370cb9af8f58068a0a989\nTag: uitoolkit::gtk\nSection: x11\nPriority: optional\nFilename: pool/main/p/pluma-plugins/pluma-plugin-wordcompletion_1.27.0-3_amd64.deb\nSize: 32324\nMD5sum: bd1a8e3d7365eae7f51a062010ac63a5\nSHA256: b7237fc439e9be15163cf0c81d882f064d5ae4a93cdc78472845f37e635b8536"
+}

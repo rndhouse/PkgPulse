@@ -1,0 +1,8 @@
+{
+  "package_id": "dracut@059-4",
+  "homepage": "https://github.com/dracutdevs/dracut/wiki/",
+  "maintainer": "Thomas Lange <lange@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4c2710af5db03a849ec9335ed1bd9fb6ca955fd93c4f16c747d21ac51e529c1c",
+  "raw_entry": "Package: dracut\nVersion: 059-4\nInstalled-Size: 23\nMaintainer: Thomas Lange <lange@debian.org>\nArchitecture: all\nProvides: linux-initramfs-tool\nDepends: dracut-core (>= 059-4), dracut-core (<< 059-4+b+~)\nSuggests: dracut-network\nConflicts: initramfs-tools, live-tools\nDescription: Initramfs generator using udev\nMulti-Arch: foreign\nHomepage: https://github.com/dracutdevs/dracut/wiki/\nDescription-md5: ff5d73107edf988d1308accca8de03f4\nTag: implemented-in::c\nSection: utils\nPriority: optional\nFilename: pool/main/d/dracut/dracut_059-4_all.deb\nSize: 6540\nMD5sum: faf93bd5ad4acbaa4c14e3931e2d33b3\nSHA256: 4c2710af5db03a849ec9335ed1bd9fb6ca955fd93c4f16c747d21ac51e529c1c"
+}

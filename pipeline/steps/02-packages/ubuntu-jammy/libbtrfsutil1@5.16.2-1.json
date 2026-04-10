@@ -1,0 +1,8 @@
+{
+  "package_id": "libbtrfsutil1@5.16.2-1",
+  "homepage": "http://btrfs.wiki.kernel.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Adam Borowski <kilobyte@angband.pl>",
+  "sha256": "d6555dc357281c90ec6c9263bd4c8936a0d8f2f9909554328f752e8f818351c6",
+  "raw_entry": "Package: libbtrfsutil1\nArchitecture: amd64\nVersion: 5.16.2-1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: btrfs-progs\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Adam Borowski <kilobyte@angband.pl>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 58\nDepends: libc6 (>= 2.33)\nBreaks: python3-btrfsutil (<< 5.5)\nFilename: pool/main/b/btrfs-progs/libbtrfsutil1_5.16.2-1_amd64.deb\nSize: 13226\nMD5sum: 4a198b076626df1080f907ec59bc5f6e\nSHA1: 9034da1cd864f9ce93c33fc2398b9bf8ba2c5b39\nSHA256: d6555dc357281c90ec6c9263bd4c8936a0d8f2f9909554328f752e8f818351c6\nSHA512: e7c8ccd7103293f07691f1fee5714450bbccde9ca294297e901a7fd7008d247b22b8871973b56966e79d079e6f4331366b6d0b7bfb61e21a9256aabd4ba2cd06\nHomepage: http://btrfs.wiki.kernel.org/\nDescription: Checksumming Copy on Write Filesystem utilities (runtime util library)\nDescription-md5: 67310d0977d15e5c6794978decdfe500"
+}

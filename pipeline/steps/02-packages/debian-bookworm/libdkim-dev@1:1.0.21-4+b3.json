@@ -1,0 +1,8 @@
+{
+  "package_id": "libdkim-dev@1:1.0.21-4+b3",
+  "homepage": "http://libdkim.sourceforge.net",
+  "maintainer": "Magnus Holmgren <holmgren@debian.org>",
+  "original_maintainer": null,
+  "sha256": "58772a00954f4fc99768c4239cc21d5642414bb3f894937b3e012943e444d38a",
+  "raw_entry": "Package: libdkim-dev\nSource: libdkim (1:1.0.21-4)\nVersion: 1:1.0.21-4+b3\nInstalled-Size: 165\nMaintainer: Magnus Holmgren <holmgren@debian.org>\nArchitecture: amd64\nDepends: libdkim1d (= 1:1.0.21-4+b3), libssl-dev, libc6 (>= 2.34)\nDescription: cryptographically identify the sender of email\nHomepage: http://libdkim.sourceforge.net\nDescription-md5: 98155e971b2ed24ac4b205a9d61e838b\nTag: devel::lang:c, devel::library, implemented-in::c, implemented-in::c++,\n role::devel-lib, role::program, security::authentication,\n works-with::mail\nSection: libdevel\nPriority: optional\nFilename: pool/main/libd/libdkim/libdkim-dev_1.0.21-4+b3_amd64.deb\nSize: 43968\nMD5sum: 2ce5fb79ef58af9183f3ed8544c65492\nSHA256: 58772a00954f4fc99768c4239cc21d5642414bb3f894937b3e012943e444d38a"
+}

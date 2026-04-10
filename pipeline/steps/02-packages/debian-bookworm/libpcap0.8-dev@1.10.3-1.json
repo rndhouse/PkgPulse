@@ -1,0 +1,8 @@
+{
+  "package_id": "libpcap0.8-dev@1.10.3-1",
+  "homepage": "https://www.tcpdump.org/",
+  "maintainer": "Romain Francoise <rfrancoise@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5f66e87262e42cc42a77d6acdb41098e4ff3e6db3bdba1b73189dea5a3afb88c",
+  "raw_entry": "Package: libpcap0.8-dev\nSource: libpcap\nVersion: 1.10.3-1\nInstalled-Size: 858\nMaintainer: Romain Francoise <rfrancoise@debian.org>\nArchitecture: amd64\nDepends: libc6-dev, libdbus-1-dev, libpcap0.8 (= 1.10.3-1)\nConflicts: libpcap0.7-dev\nDescription: development library and header files for libpcap0.8\nMulti-Arch: same\nHomepage: https://www.tcpdump.org/\nDescription-md5: 847ec6013e502e2a10ed73e3627d72b8\nTag: devel::library, implemented-in::c, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libp/libpcap/libpcap0.8-dev_1.10.3-1_amd64.deb\nSize: 281104\nMD5sum: 2e690cdb0fbfaebe0210fd6e72a6c99f\nSHA256: 5f66e87262e42cc42a77d6acdb41098e4ff3e6db3bdba1b73189dea5a3afb88c"
+}

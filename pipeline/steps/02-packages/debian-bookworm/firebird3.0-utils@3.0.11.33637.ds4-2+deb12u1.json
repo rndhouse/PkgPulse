@@ -1,0 +1,8 @@
+{
+  "package_id": "firebird3.0-utils@3.0.11.33637.ds4-2+deb12u1",
+  "homepage": "https://firebirdsql.org/",
+  "maintainer": "Damyan Ivanov <dmn@debian.org>",
+  "original_maintainer": null,
+  "sha256": "40145999492fb323d3cd57d97a3e01383afd6b1f5821f29c359f8a8bc90d8cad",
+  "raw_entry": "Package: firebird3.0-utils\nSource: firebird3.0\nVersion: 3.0.11.33637.ds4-2+deb12u1\nInstalled-Size: 3503\nMaintainer: Damyan Ivanov <dmn@debian.org>\nArchitecture: amd64\nProvides: firebird-utils\nDepends: libc6 (>= 2.34), libedit2 (>= 2.11-20080614-0), libfbclient2 (>= 3.0.0~svn20110219r52404.ds3), libgcc-s1 (>= 3.0), libstdc++6 (>= 4.1.1), firebird3.0-common (= 3.0.11.33637.ds4-2+deb12u1), firebird3.0-common-doc (= 3.0.11.33637.ds4-2+deb12u1)\nRecommends: firebird3.0-server-core\nSuggests: firebird3.0-doc, firebird3.0-server\nConflicts: firebird-utils, firebird2.1-classic, firebird2.1-common, firebird2.1-super, firebird2.5-classic-common, firebird2.5-common, firebird2.5-server-common, firebird2.5-super\nDescription: Firebird command line utilities\nHomepage: https://firebirdsql.org/\nDescription-md5: abf897f55faee3358d9fb9b9a2d2b7b9\nTag: uitoolkit::ncurses\nSection: database\nPriority: optional\nFilename: pool/main/f/firebird3.0/firebird3.0-utils_3.0.11.33637.ds4-2+deb12u1_amd64.deb\nSize: 918476\nMD5sum: df9798b25d720097ec1da573abf4be00\nSHA256: 40145999492fb323d3cd57d97a3e01383afd6b1f5821f29c359f8a8bc90d8cad"
+}

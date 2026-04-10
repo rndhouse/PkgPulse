@@ -1,0 +1,8 @@
+{
+  "package_id": "pixelmed-apps@20220618+dfsg-1",
+  "homepage": "http://www.pixelmed.com",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "29bf4961cf10b1a9b138dcc5d88cb688159ee923ec0425141bbf060f475da68e",
+  "raw_entry": "Package: pixelmed-apps\nSource: pixelmed\nVersion: 20220618+dfsg-1\nInstalled-Size: 53\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nReplaces: pixelmed-java\nDepends: default-jre-headless (>= 2:1.7) | java7-runtime-headless, java-wrappers, libpixelmed-java (= 20220618+dfsg-1)\nConflicts: pixelmed-java\nDescription: DICOM implementation containing Image Viewer and a ECG Viewer - cli\nHomepage: http://www.pixelmed.com\nDescription-md5: 947dc7a62e621e67e8bc373b7d6b9ba1\nSection: utils\nPriority: optional\nFilename: pool/main/p/pixelmed/pixelmed-apps_20220618+dfsg-1_all.deb\nSize: 16604\nMD5sum: 29de24ce0afab5b2425bb7e808603c7e\nSHA256: 29bf4961cf10b1a9b138dcc5d88cb688159ee923ec0425141bbf060f475da68e"
+}

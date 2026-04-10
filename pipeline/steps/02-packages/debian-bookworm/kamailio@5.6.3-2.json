@@ -1,0 +1,8 @@
+{
+  "package_id": "kamailio@5.6.3-2",
+  "homepage": "http://www.kamailio.org/",
+  "maintainer": "Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1fb43079b3d7e5f575e3ca7b3252239bb4df335a410464fdd39a9d1dfdf28a33",
+  "raw_entry": "Package: kamailio\nVersion: 5.6.3-2\nInstalled-Size: 26873\nMaintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: kamailio-carrierroute-modules\nProvides: sip-router\nDepends: adduser, lsb-base, python3, libc6 (>= 2.34), libpcre3, libreadline8 (>= 6.0), libstdc++6 (>= 5)\nPre-Depends: init-system-helpers (>= 1.54~)\nSuggests: kamailio-berkeley-modules, kamailio-cpl-modules, kamailio-ldap-modules, kamailio-lua-modules, kamailio-mono-modules, kamailio-mysql-modules, kamailio-perl-modules, kamailio-postgres-modules, kamailio-presence-modules, kamailio-python3-modules, kamailio-radius-modules, kamailio-redis-modules, kamailio-snmpstats-modules, kamailio-tls-modules, kamailio-unixodbc-modules, kamailio-xml-modules, kamailio-xmpp-modules, stun-server | turn-server\nDescription: very fast, dynamic and configurable SIP server\nMulti-Arch: foreign\nHomepage: http://www.kamailio.org/\nDescription-md5: df3e15f422439e08c305782f5650a98c\nTag: implemented-in::c, protocol::voip, role::program, uitoolkit::ncurses\nSection: net\nPriority: optional\nFilename: pool/main/k/kamailio/kamailio_5.6.3-2_amd64.deb\nSize: 9155240\nMD5sum: 07b283e6aad5ed0cbbd6e4433db0e3f3\nSHA256: 1fb43079b3d7e5f575e3ca7b3252239bb4df335a410464fdd39a9d1dfdf28a33"
+}

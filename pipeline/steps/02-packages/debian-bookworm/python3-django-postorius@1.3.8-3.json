@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-django-postorius@1.3.8-3",
+  "homepage": "https://gitlab.com/mailman/postorius",
+  "maintainer": "Debian Mailman Team <pkg-mailman-hackers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b210196c7a70f9257b23758e5793071aa8d668a0b738f96acc55542bba014bc7",
+  "raw_entry": "Package: python3-django-postorius\nSource: postorius\nVersion: 1.3.8-3\nInstalled-Size: 13677\nMaintainer: Debian Mailman Team <pkg-mailman-hackers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: python-django-postorius\nDepends: libjs-jquery, libjs-bootstrap4, fonts-font-awesome, fonts-glyphicons-halflings, node-html5shiv, python3-cmarkgfm, python3-django, python3-django-mailman3 (>= 1.3.5), python3-mailmanclient (>= 3.3.2), python3-readme-renderer, python3:any, libjs-sphinxdoc (>= 5.2), sphinx-rtd-theme-common (>= 1.2.0~rc1+dfsg)\nRecommends: mailman3-web\nConflicts: python-django-postorius\nDescription: Web user interface to access GNU Mailman3\nHomepage: https://gitlab.com/mailman/postorius\nDescription-md5: 016171c4fe953e390f5bf45b1ec10ef6\nSection: python\nPriority: optional\nFilename: pool/main/p/postorius/python3-django-postorius_1.3.8-3_all.deb\nSize: 801956\nMD5sum: a9bff62b51b4494a65a3154321bdd172\nSHA256: b210196c7a70f9257b23758e5793071aa8d668a0b738f96acc55542bba014bc7"
+}

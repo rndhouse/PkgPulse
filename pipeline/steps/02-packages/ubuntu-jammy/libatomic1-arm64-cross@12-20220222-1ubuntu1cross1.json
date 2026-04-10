@@ -1,0 +1,8 @@
+{
+  "package_id": "libatomic1-arm64-cross@12-20220222-1ubuntu1cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "sha256": "a9e73320ce1073e08cce31d2f76867ad046ca4ef00c0b5b7a5bcb753f8b95684",
+  "raw_entry": "Package: libatomic1-arm64-cross\nArchitecture: all\nVersion: 12-20220222-1ubuntu1cross1\nBuilt-Using: gcc-12 (= 12-20220222-1ubuntu1)\nPriority: extra\nSection: devel\nSource: gcc-12-cross (5ubuntu2)\nOrigin: Ubuntu\nMaintainer: Ubuntu Core developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 44\nDepends: gcc-12-cross-base (>= 12-20220222-1ubuntu1), libc6-arm64-cross (>= 2.35)\nFilename: pool/main/g/gcc-12-cross/libatomic1-arm64-cross_12-20220222-1ubuntu1cross1_all.deb\nSize: 10580\nMD5sum: 135cfc74f8547fd0bb84b8d830ad911e\nSHA1: 98c14912965f4eda3828a943ae26a6b6588b6b81\nSHA256: a9e73320ce1073e08cce31d2f76867ad046ca4ef00c0b5b7a5bcb753f8b95684\nSHA512: d10d1645bf27819f7fdc1f56128c450cb01393118cd20de0f0f51928d7275f2d965062b1d42cbfdae62a70140a21bc0bca17fef774a9c54b5f38cbc3aa3cdd70\nHomepage: http://gcc.gnu.org/\nDescription: support library providing __atomic built-in functions\nDescription-md5: 16938852526fc26bdbcb46c18435ed08"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "snapd-glib-tests@1.63-5",
+  "homepage": "https://github.com/snapcore/snapd-glib",
+  "maintainer": "Ayatana Packagers <pkg-ayatana-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "a22fae0eb87ed35c69245fc4ed96d4c67616e52f206cf603e5f0a8292b451e5c",
+  "raw_entry": "Package: snapd-glib-tests\nSource: snapd-glib\nVersion: 1.63-5\nInstalled-Size: 1464\nMaintainer: Ayatana Packagers <pkg-ayatana-devel@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.65.1), libjson-glib-1.0-0 (>= 1.5.2), libqt5core5a (>= 5.15.1), libsnapd-glib-2-1 (>= 1.60), libsnapd-qt-2-1 (>= 1.63), libsoup-3.0-0 (>= 3.0.3), libstdc++6 (>= 5.2)\nDescription: GLib snapd library (installed tests)\nMulti-Arch: foreign\nHomepage: https://github.com/snapcore/snapd-glib\nDescription-md5: 3b2979681f8b91d8fb8b7986cce653d1\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/s/snapd-glib/snapd-glib-tests_1.63-5_amd64.deb\nSize: 353400\nMD5sum: 3b86833e6704c9712ba6e93348b49e73\nSHA256: a22fae0eb87ed35c69245fc4ed96d4c67616e52f206cf603e5f0a8292b451e5c"
+}

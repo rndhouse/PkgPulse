@@ -1,0 +1,8 @@
+{
+  "package_id": "percona-toolkit@3.2.1-1",
+  "homepage": "https://www.percona.com/software/database-tools/percona-toolkit",
+  "maintainer": "Dario Minnucci <midget@debian.org>",
+  "original_maintainer": null,
+  "sha256": "23931702493ebd9cb95433087eff7db694a67d05843ea81407cb4531a1212f6a",
+  "raw_entry": "Package: percona-toolkit\nVersion: 3.2.1-1\nInstalled-Size: 7631\nMaintainer: Dario Minnucci <midget@debian.org>\nArchitecture: all\nReplaces: maatkit\nDepends: perl:any, libdbi-perl, libdbd-mysql-perl, libterm-readkey-perl, gdb, fdisk | util-linux (<< 2.29.2-3~)\nConflicts: maatkit\nDescription: Command-line tools for MySQL and system tasks\nHomepage: https://www.percona.com/software/database-tools/percona-toolkit\nDescription-md5: fce380dfcf83d3da9c5380e7d11cf899\nTag: devel::lang:sql, implemented-in::perl, interface::commandline,\n role::program, scope::utility, works-with::db\nSection: utils\nPriority: optional\nFilename: pool/main/p/percona-toolkit/percona-toolkit_3.2.1-1_all.deb\nSize: 914992\nMD5sum: f1f84268082a2759eeb108a03637a872\nSHA256: 23931702493ebd9cb95433087eff7db694a67d05843ea81407cb4531a1212f6a"
+}

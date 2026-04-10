@@ -1,0 +1,8 @@
+{
+  "package_id": "libtevent-dev@0.14.1-1",
+  "homepage": "https://tevent.samba.org/",
+  "maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "02ad7a3bf4607cf833e11295dfd2ba34a40d7401d572e3c1b2fbc6573537ec24",
+  "raw_entry": "Package: libtevent-dev\nSource: tevent\nVersion: 0.14.1-1\nInstalled-Size: 256\nMaintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6-dev, libtalloc-dev, libtevent0 (= 0.14.1-1)\nDescription: talloc-based event loop library - development files\nMulti-Arch: same\nHomepage: https://tevent.samba.org/\nDescription-md5: f6d45fd59d78e80f8d7aebde68faf048\nTag: devel::lang:c, devel::library, implemented-in::c, role::devel-lib,\n suite::samba\nSection: libdevel\nPriority: optional\nFilename: pool/main/t/tevent/libtevent-dev_0.14.1-1_amd64.deb\nSize: 55048\nMD5sum: b271f6e194edb9cf91fd84566f801fca\nSHA256: 02ad7a3bf4607cf833e11295dfd2ba34a40d7401d572e3c1b2fbc6573537ec24"
+}

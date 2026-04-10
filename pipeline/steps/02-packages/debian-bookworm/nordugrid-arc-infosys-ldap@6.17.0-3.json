@@ -1,0 +1,8 @@
+{
+  "package_id": "nordugrid-arc-infosys-ldap@6.17.0-3",
+  "homepage": "http://www.nordugrid.org",
+  "maintainer": "Mattias Ellert <mattias.ellert@physics.uu.se>",
+  "original_maintainer": null,
+  "sha256": "f2f10f762ade175d9187e7098debb6cb8e443df23268b498939bb34041adad5e",
+  "raw_entry": "Package: nordugrid-arc-infosys-ldap\nSource: nordugrid-arc\nVersion: 6.17.0-3\nInstalled-Size: 157\nMaintainer: Mattias Ellert <mattias.ellert@physics.uu.se>\nArchitecture: all\nReplaces: nordugrid-arc-aris (<< 6.0.0~), nordugrid-arc-ldap-egiis (<< 6.0.0~), nordugrid-arc-ldap-infosys (<< 6.0.0~)\nProvides: nordugrid-arc-aris, nordugrid-arc-ldap-infosys\nDepends: perl:any, slapd, glue-schema (>= 2.0.10), bdii, nordugrid-arc-arcctl-service (= 6.17.0-3)\nPre-Depends: init-system-helpers (>= 1.54~)\nConflicts: nordugrid-arc-aris (<< 6.0.0~), nordugrid-arc-ldap-egiis (<< 6.0.0~), nordugrid-arc-ldap-infosys (<< 6.0.0~)\nDescription: ARC LDAP-based information services\nHomepage: http://www.nordugrid.org\nDescription-md5: 038fcb4cbd40f6ec7ee5c5b89c989c4b\nSection: net\nPriority: optional\nFilename: pool/main/n/nordugrid-arc/nordugrid-arc-infosys-ldap_6.17.0-3_all.deb\nSize: 28652\nMD5sum: d57c873aa6c1220cf0644dcaab41d8f0\nSHA256: f2f10f762ade175d9187e7098debb6cb8e443df23268b498939bb34041adad5e"
+}

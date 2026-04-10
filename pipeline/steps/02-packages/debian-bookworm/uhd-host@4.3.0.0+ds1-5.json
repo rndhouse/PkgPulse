@@ -1,0 +1,8 @@
+{
+  "package_id": "uhd-host@4.3.0.0+ds1-5",
+  "homepage": "https://www.ettus.com/sdr-software/uhd-usrp-hardware-driver/",
+  "maintainer": "A. Maitland Bottoms <bottoms@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4180afc855caa3e7b90d0cc4c76d12cceb26f22579ba21c8e3aa020f879fda7e",
+  "raw_entry": "Package: uhd-host\nSource: uhd\nVersion: 4.3.0.0+ds1-5\nInstalled-Size: 21204\nMaintainer: A. Maitland Bottoms <bottoms@debian.org>\nArchitecture: amd64\nDepends: libuhd4.3.0 (= 4.3.0.0+ds1-5), python3-requests, python3-numpy (>= 1:1.22.0), python3-numpy-abi9, python3:any, libboost-filesystem1.74.0 (>= 1.74.0+ds1), libboost-program-options1.74.0 (>= 1.74.0+ds1), libboost-test1.74.0 (>= 1.74.0+ds1), libboost-thread1.74.0 (>= 1.74.0+ds1), libc6 (>= 2.34), libgcc-s1 (>= 4.0), libncurses6 (>= 6), libstdc++6 (>= 12), libtinfo6 (>= 6)\nRecommends: curl, procps\nSuggests: fdisk, gnuradio\nDescription: universal hardware driver for Ettus Research products - host apps\nHomepage: https://www.ettus.com/sdr-software/uhd-usrp-hardware-driver/\nDescription-md5: b195f823c5d84b2c18b8fd560af425ab\nTag: uitoolkit::ncurses\nSection: science\nPriority: optional\nFilename: pool/main/u/uhd/uhd-host_4.3.0.0+ds1-5_amd64.deb\nSize: 3487572\nMD5sum: e5821e7c641c86e5e21e95d83675e898\nSHA256: 4180afc855caa3e7b90d0cc4c76d12cceb26f22579ba21c8e3aa020f879fda7e"
+}

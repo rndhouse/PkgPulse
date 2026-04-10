@@ -1,0 +1,8 @@
+{
+  "package_id": "screen@4.9.0-4",
+  "homepage": "https://savannah.gnu.org/projects/screen",
+  "maintainer": "Axel Beckert <abe@debian.org>",
+  "original_maintainer": null,
+  "sha256": "c3b97223e12cb913b81f032e74322ea85456fa747b3cd9bc02eb17b2b990dfce",
+  "raw_entry": "Package: screen\nVersion: 4.9.0-4\nInstalled-Size: 997\nMaintainer: Axel Beckert <abe@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libpam0g (>= 0.99.7.1), libtinfo6 (>= 6), libutempter0 (>= 1.1.5), debianutils (>= 5.3-1~)\nSuggests: byobu | screenie | iselect (>= 1.4.0-1), ncurses-term\nDescription: terminal multiplexer with VT100/ANSI terminal emulation\nHomepage: https://savannah.gnu.org/projects/screen\nDescription-md5: 2d86b86ed6058a04c540802e49312f40\nTag: hardware::input:keyboard, implemented-in::c, interface::text-mode,\n role::program, scope::utility, suite::gnu, uitoolkit::ncurses,\n works-with::software:running\nSection: misc\nPriority: optional\nFilename: pool/main/s/screen/screen_4.9.0-4_amd64.deb\nSize: 591316\nMD5sum: 3d782a68259d8bd12477b27a9bf5f255\nSHA256: c3b97223e12cb913b81f032e74322ea85456fa747b3cd9bc02eb17b2b990dfce"
+}

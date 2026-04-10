@@ -1,0 +1,8 @@
+{
+  "package_id": "libextractor3@1:1.11-7",
+  "homepage": "https://www.gnu.org/software/libextractor/",
+  "maintainer": "Daniel Baumann <daniel.baumann@progress-linux.org>",
+  "original_maintainer": null,
+  "sha256": "113799b1cacd34a7f6631d7b519fecbcae0da3c7e72ee6cc8eab626a21416723",
+  "raw_entry": "Package: libextractor3\nSource: libextractor\nVersion: 1:1.11-7\nInstalled-Size: 558\nMaintainer: Daniel Baumann <daniel.baumann@progress-linux.org>\nArchitecture: amd64\nReplaces: libextractor-plugin-av\nDepends: libapparmor1 (>= 2.6~devel), libbz2-1.0, libc6 (>= 2.34), libltdl7 (>= 2.4.7), zlib1g (>= 1:1.1.4)\nRecommends: libextractor-plugins-misc | libextractor-plugins\nSuggests: libextractor-java, libextractor-plugins-all, python3-extractor\nBreaks: libextractor-plugin-av\nDescription: extracts meta-data from files of arbitrary type (library)\nMulti-Arch: same\nHomepage: https://www.gnu.org/software/libextractor/\nDescription-md5: d1d17dbcec68888bc0c385256f22bb15\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libe/libextractor/libextractor3_1.11-7_amd64.deb\nSize: 110924\nMD5sum: e8c51deb8ae2b29361e6904712dc6430\nSHA256: 113799b1cacd34a7f6631d7b519fecbcae0da3c7e72ee6cc8eab626a21416723"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gzip@1.12-1",
+  "homepage": "https://www.gnu.org/software/gzip/",
+  "maintainer": "Milan Kupcevic <milan@debian.org>",
+  "original_maintainer": null,
+  "sha256": "eabec1dde2834f72540d7b93fc5df2625f52611c06d93d61f5cdb12480e0e6a3",
+  "raw_entry": "Package: gzip\nVersion: 1.12-1\nEssential: yes\nInstalled-Size: 252\nMaintainer: Milan Kupcevic <milan@debian.org>\nArchitecture: amd64\nDepends: dpkg (>= 1.15.4) | install-info\nPre-Depends: libc6 (>= 2.33)\nSuggests: less\nDescription: GNU compression utilities\nHomepage: https://www.gnu.org/software/gzip/\nDescription-md5: 100720c9e2c6508f1a1f3731537b38e5\nTag: implemented-in::c, interface::commandline, role::program,\n scope::utility, suite::gnu, use::compressing, works-with::archive,\n works-with::file\nSection: utils\nPriority: required\nFilename: pool/main/g/gzip/gzip_1.12-1_amd64.deb\nSize: 140364\nMD5sum: e788a50043963ca0c8424988c63d0133\nSHA256: eabec1dde2834f72540d7b93fc5df2625f52611c06d93d61f5cdb12480e0e6a3"
+}

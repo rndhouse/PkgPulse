@@ -1,0 +1,8 @@
+{
+  "package_id": "php8.2-apcu@5.1.22+4.0.11-2",
+  "homepage": "https://pecl.php.net/package/APCu",
+  "maintainer": "Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "04114fbfd47259af8e4fe5ab22d804665c583cb25094c6ca59faa3d01f64bdf1",
+  "raw_entry": "Package: php8.2-apcu\nSource: php-apcu\nVersion: 5.1.22+4.0.11-2\nInstalled-Size: 174\nMaintainer: Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>\nArchitecture: amd64\nReplaces: php-apcu (<< 5.1.22+4.0.11-2~)\nProvides: php-apcu\nDepends: php8.2-common, phpapi-20220829, libc6 (>= 2.34)\nPre-Depends: php-common (>= 2:69~)\nSuggests: php-gd\nConflicts: php-xcache, php-yac\nBreaks: php-apcu (<< 5.1.22+4.0.11-2~)\nDescription: APC User Cache for PHP\nHomepage: https://pecl.php.net/package/APCu\nDescription-md5: 0d7462c8f566c71b65f0d4bcf7806445\nSection: php\nPriority: optional\nFilename: pool/main/p/php-apcu/php8.2-apcu_5.1.22+4.0.11-2_amd64.deb\nSize: 42480\nMD5sum: a1ba745e0d1d1e1dc341a92f7379cb53\nSHA256: 04114fbfd47259af8e4fe5ab22d804665c583cb25094c6ca59faa3d01f64bdf1"
+}

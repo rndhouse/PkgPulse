@@ -1,0 +1,8 @@
+{
+  "package_id": "vpnc@0.5.3+git20220927-1",
+  "homepage": "https://github.com/streambinder/vpnc",
+  "maintainer": "Florian Schlichting <fsfs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "837c2fb3f06b9b5cc8d596cc1ba1e32f000f61c4c09f4d334b4480fafe3a73bb",
+  "raw_entry": "Package: vpnc\nVersion: 0.5.3+git20220927-1\nInstalled-Size: 231\nMaintainer: Florian Schlichting <fsfs@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcrypt20 (>= 1.10.0), libgnutls30 (>= 3.7.2), perl:any, vpnc-scripts\nRecommends: iproute2\nSuggests: resolvconf\nDescription: Cisco-compatible VPN client\nHomepage: https://github.com/streambinder/vpnc\nDescription-md5: 058d74051c6bacb97d49087730615395\nTag: implemented-in::c, interface::daemon, network::client, network::vpn,\n role::program, scope::utility, security::authentication,\n security::cryptography\nSection: net\nPriority: optional\nFilename: pool/main/v/vpnc/vpnc_0.5.3+git20220927-1_amd64.deb\nSize: 78000\nMD5sum: 682c15ff5e8e6a783c6ada19c363b950\nSHA256: 837c2fb3f06b9b5cc8d596cc1ba1e32f000f61c4c09f4d334b4480fafe3a73bb"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "ncurses-base@6.4-4",
+  "homepage": "https://invisible-island.net/ncurses/",
+  "maintainer": "Craig Small <csmall@debian.org>",
+  "original_maintainer": null,
+  "sha256": "bfd1d89f833c09a28b062ee916495cf69649ca2bf529532476c7b69d75d24909",
+  "raw_entry": "Package: ncurses-base\nSource: ncurses\nVersion: 6.4-4\nEssential: yes\nInstalled-Size: 379\nMaintainer: Craig Small <csmall@debian.org>\nArchitecture: all\nProvides: ncurses-runtime\nBreaks: bash-static (<< 4.4.18-1.1), libmono-corlib4.5-cil (<< 4.6.2.7+dfsg-2), libslang2 (<< 2.3.1a-3), libtinfo5 (<< 6.1), libunibilium0 (<< 2), libunibilium4 (<< 2.0.0-3), neovim (<< 0.6.0), vim-common (<< 2:9.0.1000-2), zsh-static (<< 5.4.2-4)\nDescription: basic terminal type definitions\nMulti-Arch: foreign\nHomepage: https://invisible-island.net/ncurses/\nDescription-md5: 2cbef17322c0de7f007682de54ca0d4a\nTag: implemented-in::c, role::app-data, uitoolkit::ncurses\nSection: misc\nPriority: required\nFilename: pool/main/n/ncurses/ncurses-base_6.4-4_all.deb\nSize: 261308\nMD5sum: d4772a6d6a48b0d6e9b8e3f7a170a098\nSHA256: bfd1d89f833c09a28b062ee916495cf69649ca2bf529532476c7b69d75d24909"
+}

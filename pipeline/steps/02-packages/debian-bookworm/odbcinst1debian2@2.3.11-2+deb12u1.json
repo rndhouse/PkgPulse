@@ -1,0 +1,8 @@
+{
+  "package_id": "odbcinst1debian2@2.3.11-2+deb12u1",
+  "homepage": "http://www.unixodbc.org/",
+  "maintainer": "Hugh McMaster <hugh.mcmaster@outlook.com>",
+  "original_maintainer": null,
+  "sha256": "d07139645e82276e7259c08992b3fcf510144fdaacd2c0a3a475f81dd97a1ba3",
+  "raw_entry": "Package: odbcinst1debian2\nSource: unixodbc\nVersion: 2.3.11-2+deb12u1\nInstalled-Size: 17\nMaintainer: Hugh McMaster <hugh.mcmaster@outlook.com>\nArchitecture: amd64\nDepends: libodbcinst2 (= 2.3.11-2+deb12u1), odbcinst (= 2.3.11-2+deb12u1)\nBreaks: odbc-postgresql (<< 1:13.02.0000-2)\nDescription: Support library for accessing ODBC configuration files (transitional package)\nMulti-Arch: same\nHomepage: http://www.unixodbc.org/\nDescription-md5: dcf3a7309139645cbfc011d44155389e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/u/unixodbc/odbcinst1debian2_2.3.11-2+deb12u1_amd64.deb\nSize: 5108\nMD5sum: e245ee68ea30e7bd1172406a1d209951\nSHA256: d07139645e82276e7259c08992b3fcf510144fdaacd2c0a3a475f81dd97a1ba3"
+}

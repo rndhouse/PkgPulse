@@ -1,0 +1,8 @@
+{
+  "package_id": "openssl@3.0.18-1~deb12u1",
+  "homepage": "https://www.openssl.org/",
+  "maintainer": "Debian OpenSSL Team <pkg-openssl-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "405385cc86a4dc3ad084fe7f9ec38f0583a4ae75695e7719d244e675687fe728",
+  "raw_entry": "Package: openssl\nVersion: 3.0.18-1~deb12u1\nInstalled-Size: 2304\nMaintainer: Debian OpenSSL Team <pkg-openssl-devel@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libssl3 (>= 3.0.9)\nSuggests: ca-certificates\nDescription: Secure Sockets Layer toolkit - cryptographic utility\nMulti-Arch: foreign\nHomepage: https://www.openssl.org/\nDescription-md5: 9b6de2bb6e1d9016aeb0f00bcf6617bd\nTag: implemented-in::c, interface::commandline, protocol::ssl, role::program,\n scope::utility, security::cryptography, security::integrity,\n use::checking\nSection: utils\nPriority: optional\nFilename: pool/main/o/openssl/openssl_3.0.18-1~deb12u1_amd64.deb\nSize: 1431516\nMD5sum: 9a6239e2ba8d5fdeb16ba1cc43707a9c\nSHA256: 405385cc86a4dc3ad084fe7f9ec38f0583a4ae75695e7719d244e675687fe728"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "dovecot-pgsql@1:2.3.19.1+dfsg1-2.1+deb12u1",
+  "homepage": "https://dovecot.org/",
+  "maintainer": "Dovecot Maintainers <dovecot@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cf52f26b9d8cfa5c29dc4920d8c8191acf6ffb4e42b344ccbb945cc4a1b0179b",
+  "raw_entry": "Package: dovecot-pgsql\nSource: dovecot\nVersion: 1:2.3.19.1+dfsg1-2.1+deb12u1\nInstalled-Size: 1385\nMaintainer: Dovecot Maintainers <dovecot@packages.debian.org>\nArchitecture: amd64\nDepends: dovecot-core (= 1:2.3.19.1+dfsg1-2.1+deb12u1), libc6 (>= 2.4), libpq5\nDescription: secure POP3/IMAP server - PostgreSQL support\nHomepage: https://dovecot.org/\nDescription-md5: e8aa6d8fe1c38481139bebe08f38c035\nTag: role::plugin, role::shared-lib\nSection: mail\nPriority: optional\nFilename: pool/main/d/dovecot/dovecot-pgsql_2.3.19.1+dfsg1-2.1+deb12u1_amd64.deb\nSize: 1368000\nMD5sum: 67912600522e57257aec38f86746b708\nSHA256: cf52f26b9d8cfa5c29dc4920d8c8191acf6ffb4e42b344ccbb945cc4a1b0179b"
+}

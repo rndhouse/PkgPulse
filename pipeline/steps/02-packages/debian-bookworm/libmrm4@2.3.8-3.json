@@ -1,0 +1,8 @@
+{
+  "package_id": "libmrm4@2.3.8-3",
+  "homepage": "https://motif.ics.com/",
+  "maintainer": "Graham Inggs <ginggs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "02c5d1edd05783a056f1b3ca48701ddb7615371f92b915bb6aea86745a637a99",
+  "raw_entry": "Package: libmrm4\nSource: motif\nVersion: 2.3.8-3\nInstalled-Size: 215\nMaintainer: Graham Inggs <ginggs@debian.org>\nArchitecture: amd64\nReplaces: libmotif3 (<< 2.3.3-2), libmotif4 (<< 2.3.4)\nDepends: libc6 (>= 2.14), libx11-6, libxm4 (>= 2.3.4), libxt6\nPre-Depends: x11-common (>= 1:7.0.0)\nBreaks: libmotif3 (<< 2.3.3-2), libmotif4 (<< 2.3.4)\nDescription: Motif - MRM (Motif Resource Manager) shared library\nMulti-Arch: same\nHomepage: https://motif.ics.com/\nDescription-md5: b5e9899babc1f3ae9752ea7de354d238\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/motif/libmrm4_2.3.8-3_amd64.deb\nSize: 88664\nMD5sum: ed38f5640e98ab0096059561f22c35d6\nSHA256: 02c5d1edd05783a056f1b3ca48701ddb7615371f92b915bb6aea86745a637a99"
+}

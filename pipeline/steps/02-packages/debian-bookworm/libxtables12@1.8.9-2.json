@@ -1,0 +1,8 @@
+{
+  "package_id": "libxtables12@1.8.9-2",
+  "homepage": "https://www.netfilter.org/",
+  "maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cb841d66950a43af4a398625313d2f3da9065299c9738538de6c2c3495857040",
+  "raw_entry": "Package: libxtables12\nSource: iptables\nVersion: 1.8.9-2\nInstalled-Size: 101\nMaintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libxtables11 (>= 1.6.0+snapshot20161117-1)\nDepends: libc6 (>= 2.34)\nBreaks: libxtables11 (>= 1.6.0+snapshot20161117-1)\nDescription: netfilter xtables library\nMulti-Arch: same\nHomepage: https://www.netfilter.org/\nDescription-md5: e6f38743b8298f7d8d5062979674cafb\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/i/iptables/libxtables12_1.8.9-2_amd64.deb\nSize: 30752\nMD5sum: 40e4d0ba39c9a3f040955da1e7b19300\nSHA256: cb841d66950a43af4a398625313d2f3da9065299c9738538de6c2c3495857040"
+}

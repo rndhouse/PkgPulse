@@ -1,0 +1,8 @@
+{
+  "package_id": "sssd-idp@2.8.2-4+deb12u1",
+  "homepage": "https://github.com/SSSD/sssd",
+  "maintainer": "Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "6b45eaa0ec53670e04954dd6806a8de8adbe7ba90129449888b4bd443b6d8b0e",
+  "raw_entry": "Package: sssd-idp\nSource: sssd\nVersion: 2.8.2-4+deb12u1\nInstalled-Size: 98\nMaintainer: Debian SSSD Team <pkg-sssd-devel@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: sssd-common (= 2.8.2-4+deb12u1), libc6 (>= 2.34), libcom-err2 (>= 1.43.9), libcurl4 (>= 7.16.2), libjansson4 (>= 2.14), libjose0 (>= 10), libkrad0 (>= 1.12~alpha1+dfsg), libkrb5-3 (>= 1.7dfsg), libpopt0 (>= 1.14), libtalloc2 (>= 2.0.4~git20101213)\nDescription: System Security Services Daemon -- Kerberos plugins for external id providers\nHomepage: https://github.com/SSSD/sssd\nDescription-md5: 85e1e169064e36070dddc5507d091974\nSection: utils\nPriority: optional\nFilename: pool/main/s/sssd/sssd-idp_2.8.2-4+deb12u1_amd64.deb\nSize: 28196\nMD5sum: 468e98edb163883262b4ca6309ceece7\nSHA256: 6b45eaa0ec53670e04954dd6806a8de8adbe7ba90129449888b4bd443b6d8b0e"
+}

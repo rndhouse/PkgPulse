@@ -1,0 +1,8 @@
+{
+  "package_id": "microcode-initrd@2build1",
+  "homepage": "https://launchpad.net/ubuntu/+source/microcode-initrd",
+  "maintainer": "Dimitri John Ledkov <xnox@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "9a8a4e71221024884d08d4e76b1644c1dea5640761670a91f9bed8e90a18bf6d",
+  "raw_entry": "Package: microcode-initrd\nArchitecture: amd64\nVersion: 2build1\nPriority: optional\nSection: utils\nOrigin: Ubuntu\nMaintainer: Dimitri John Ledkov <xnox@ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 15\nDepends: intel-microcode, amd64-microcode\nFilename: pool/main/m/microcode-initrd/microcode-initrd_2build1_amd64.deb\nSize: 2904\nMD5sum: dd0e277b97ec998cde27265010073625\nSHA1: 0cf260a3ea17022dcfdd36d95a4e29bbdf0ed6b3\nSHA256: 9a8a4e71221024884d08d4e76b1644c1dea5640761670a91f9bed8e90a18bf6d\nSHA512: bdd570298f0573ff0891734e705527fc001c0ece5f9d619bd54f069fe3772931fe05f17d56cd969b01003cb3375778c5c21015b5d01ec4f7bdcc4a0c86dcb84a\nHomepage: https://launchpad.net/ubuntu/+source/microcode-initrd\nDescription: early microcode-only initrd suitable for grub\nDescription-md5: 531938e9b0b14d9014b9995acec03668"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libgirepository-1.0-1@1.72.0-1",
+  "homepage": "https://wiki.gnome.org/GObjectIntrospection",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "sha256": "2564342ced21cd09786ab7af1bb66c384fc183c05e1dce1b1bbcf0313f1998c6",
+  "raw_entry": "Package: libgirepository-1.0-1\nArchitecture: amd64\nVersion: 1.72.0-1\nMulti-Arch: same\nPriority: important\nSection: libs\nSource: gobject-introspection\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 175\nProvides: libgirepository-1.0-1-with-libffi8 (= 1.72.0-1)\nDepends: libglib2.0-0 (>= 2.70.0), libc6 (>= 2.29), libffi8 (>= 3.4)\nBreaks: libcjs0 (<< 4.8.2-1+b1), libgjs0g (<< 1.68.4-1+b1), libglib-object-introspection-perl (<< 0.049-1+b2), python-gi (<< 3.42.0-1+b1), python3-gi (<< 3.42.0-1+b1), ruby-gobject-introspection (<< 3.4.3-1+b2)\nFilename: pool/main/g/gobject-introspection/libgirepository-1.0-1_1.72.0-1_amd64.deb\nSize: 55644\nMD5sum: c5d69ec616e8783b57b24e70b5c70250\nSHA1: 36cddb03ce596974c57d8ed5ef78e173692134cc\nSHA256: 2564342ced21cd09786ab7af1bb66c384fc183c05e1dce1b1bbcf0313f1998c6\nSHA512: bd244d8097368c88188dcbf782fb949f2a8c2c58a65c45d127d965e56ead19dd993fe3089b502d8eed766e833df89e03edf1d2e4d36ab1db9ca9287b3d99c166\nHomepage: https://wiki.gnome.org/GObjectIntrospection\nDescription: Library for handling GObject introspection data (runtime library)\nTask: minimal, server-minimal\nDescription-md5: 44b96e4ecd5e1fbee0c83bdf6ed90274"
+}

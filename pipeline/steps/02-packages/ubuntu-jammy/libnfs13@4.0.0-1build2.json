@@ -1,0 +1,8 @@
+{
+  "package_id": "libnfs13@4.0.0-1build2",
+  "homepage": "https://github.com/sahlberg/libnfs",
+  "maintainer": "Balint Reczey <rbalint@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "8cd3a9e7abab56b23cd308ea0239a123d8a703d3a4e275be5c62d957dc2c3ec1",
+  "raw_entry": "Package: libnfs13\nArchitecture: amd64\nVersion: 4.0.0-1build2\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: libnfs\nOrigin: Ubuntu\nMaintainer: Balint Reczey <rbalint@ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 360\nDepends: libc6 (>= 2.17)\nBreaks: libnfs1 (>= 1.9.3-1), libnfs4\nReplaces: libnfs1 (>= 1.9.3-1), libnfs4\nFilename: pool/main/libn/libnfs/libnfs13_4.0.0-1build2_amd64.deb\nSize: 105928\nMD5sum: eaafa05a4fde54f253b31b616b5187d6\nSHA1: fbe59ae688b2a5b503891502fb63a8227aa004a7\nSHA256: 8cd3a9e7abab56b23cd308ea0239a123d8a703d3a4e275be5c62d957dc2c3ec1\nSHA512: 9096ac798fdfa43846519956004c3996bc221ee0599b5016e4efe519deee4db5982c057d12185d558b628433b4238ed183b9f3b572d5720d676a63166ca51c48\nHomepage: https://github.com/sahlberg/libnfs\nDescription: NFS client library (shared library)\nTask: ubuntu-desktop-minimal, ubuntu-desktop, kubuntu-desktop, kubuntu-full, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: e716953afd96e2e8ba69c0f72fc7bb98"
+}

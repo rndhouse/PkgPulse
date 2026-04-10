@@ -1,0 +1,8 @@
+{
+  "package_id": "lynx@2.9.0dev.12-1",
+  "homepage": "https://lynx.invisible-island.net/",
+  "maintainer": "Debian Lynx Packaging Team <pkg-lynx-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b3ddd209d1da5038b7d5619881db4909db94ff5704feefe7faa9f7e7664b80ed",
+  "raw_entry": "Package: lynx\nVersion: 2.9.0dev.12-1\nInstalled-Size: 1935\nMaintainer: Debian Lynx Packaging Team <pkg-lynx-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: lynx-cur (<< 2.8.9dev8-2~), lynx-cur-wrapper (<< 2.8.8dev.8-2)\nProvides: news-reader, www-browser\nDepends: lynx-common, libbsd0 (>= 0.0), libbz2-1.0, libc6 (>= 2.34), libgnutls30 (>= 3.7.5), libidn2-0 (>= 2.0.0), libncursesw6 (>= 6), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4)\nRecommends: mailcap\nConflicts: lynx-ssl\nBreaks: lynx-cur (<< 2.8.9dev8-2~), lynx-cur-wrapper (<< 2.8.8dev.8-2)\nDescription: classic non-graphical (text-mode) web browser\nMulti-Arch: foreign\nHomepage: https://lynx.invisible-island.net/\nDescription-md5: eb50e2d67d641779289fe401260cf921\nTag: implemented-in::c, interface::graphical, interface::text-mode,\n interface::x11, network::client, protocol::gopher, protocol::http,\n protocol::ipv6, protocol::ssl, role::dummy, role::program,\n scope::application, uitoolkit::ncurses, use::browsing, web::browser,\n works-with-format::html, works-with::text, x11::application\nSection: web\nPriority: optional\nFilename: pool/main/l/lynx/lynx_2.9.0dev.12-1_amd64.deb\nSize: 637132\nMD5sum: d202e30c483c6a4d5dc465fd8fc7412d\nSHA256: b3ddd209d1da5038b7d5619881db4909db94ff5704feefe7faa9f7e7664b80ed"
+}

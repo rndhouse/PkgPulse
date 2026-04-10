@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-slony1-2@2.2.11-1",
+  "homepage": "http://slony.info/",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "db173188d6f28f0d19d480d81e59ce587e388ad3d3d747770310616017b8aab0",
+  "raw_entry": "Package: postgresql-15-slony1-2\nSource: slony1-2\nVersion: 2.2.11-1\nInstalled-Size: 60\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nProvides: postgresql-15-slony1\nDepends: postgresql-15, libc6 (>= 2.14)\nSuggests: slony1-2-bin\nConflicts: postgresql-15-slony1\nDescription: replication system for PostgreSQL: PostgreSQL 15 server plug-in\nHomepage: http://slony.info/\nDescription-md5: f48fde335e99a2543e77c1ce1790d377\nSection: database\nPriority: optional\nFilename: pool/main/s/slony1-2/postgresql-15-slony1-2_2.2.11-1_amd64.deb\nSize: 19148\nMD5sum: ac3030430b7ad51e2add14c82d2e2d65\nSHA256: db173188d6f28f0d19d480d81e59ce587e388ad3d3d747770310616017b8aab0"
+}

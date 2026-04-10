@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-tk@3.11.2-3",
+  "homepage": null,
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "33badffb9316204fda015b1a9d331c03bd322dfbb217930de5dd5ca95b6af7d2",
+  "raw_entry": "Package: python3-tk\nSource: python3-stdlib-extensions\nVersion: 3.11.2-3\nInstalled-Size: 457\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: libpython3.6-stdlib (<< 3.6.4~rc1-2), libpython3.7-stdlib (<< 3.7.0~a3-2)\nProvides: python3.11-tk\nDepends: python3 (>= 3.10.8-0~), python3 (<< 3.12), blt (>= 2.4z-9), libc6 (>= 2.4), libtcl8.6 (>= 8.6.0), libtk8.6 (>= 8.6.0), tk8.6-blt2.5 (>= 2.5.3)\nSuggests: tix, python3-tk-dbg\nBreaks: libpython3.6-stdlib (<< 3.6.4~rc1-2), libpython3.7-stdlib (<< 3.7.0~a3-2)\nDescription: Tkinter - Writing Tk applications with Python 3.x\nMulti-Arch: same\nDescription-md5: 23263ef24020072cb878ca2432c298ba\nSection: python\nPriority: optional\nFilename: pool/main/p/python3-stdlib-extensions/python3-tk_3.11.2-3_amd64.deb\nSize: 98304\nMD5sum: 53e17222e0220bb9e9522ffcbe0d23b5\nSHA256: 33badffb9316204fda015b1a9d331c03bd322dfbb217930de5dd5ca95b6af7d2"
+}

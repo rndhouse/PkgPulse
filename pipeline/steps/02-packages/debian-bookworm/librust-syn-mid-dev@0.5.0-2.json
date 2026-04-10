@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-syn-mid-dev@0.5.0-2",
+  "homepage": "https://github.com/taiki-e/syn-mid",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "66af388957d14dd87e312db863e0a7d9e74a560e78f2cd68ca4ecd17458cc1a1",
+  "raw_entry": "Package: librust-syn-mid-dev\nSource: rust-syn-mid\nVersion: 0.5.0-2\nInstalled-Size: 77\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-syn-mid+default-dev (= 0.5.0-2), librust-syn-mid-0+default-dev (= 0.5.0-2), librust-syn-mid-0-dev (= 0.5.0-2), librust-syn-mid-0.5+default-dev (= 0.5.0-2), librust-syn-mid-0.5-dev (= 0.5.0-2), librust-syn-mid-0.5.0+default-dev (= 0.5.0-2), librust-syn-mid-0.5.0-dev (= 0.5.0-2)\nDepends: librust-proc-macro2-1+default-dev, librust-quote-1+default-dev, librust-syn-1+derive-dev (>= 1.0.5-~~), librust-syn-1+parsing-dev (>= 1.0.5-~~), librust-syn-1+printing-dev (>= 1.0.5-~~)\nSuggests: librust-syn-mid+clone-impls-dev (= 0.5.0-2)\nDescription: Providing the features between \"full\" and \"derive\" of syn - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/taiki-e/syn-mid\nDescription-md5: 3241943227022043a13c7f0ca026cff5\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-syn-mid/librust-syn-mid-dev_0.5.0-2_amd64.deb\nSize: 16340\nMD5sum: 5b1e900c320ae76e77de96f3ddf6e7fc\nSHA256: 66af388957d14dd87e312db863e0a7d9e74a560e78f2cd68ca4ecd17458cc1a1"
+}

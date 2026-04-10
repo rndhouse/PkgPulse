@@ -1,0 +1,8 @@
+{
+  "package_id": "libtbb12@2021.8.0-2+deb12u1",
+  "homepage": "https://www.threadingbuildingblocks.org/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5665882b77b1e88154a0709a213500176d7cbb3e8aaeceffaeaf4cd35de18bce",
+  "raw_entry": "Package: libtbb12\nSource: onetbb\nVersion: 2021.8.0-2+deb12u1\nInstalled-Size: 253\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libtbbmalloc2 (= 2021.8.0-2+deb12u1), libtbbbind-2-5 (= 2021.8.0-2+deb12u1), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11)\nBreaks: libtbb2 (<< 2021)\nDescription: parallelism library for C++ - runtime files\nMulti-Arch: same\nHomepage: https://www.threadingbuildingblocks.org/\nDescription-md5: 597d0e658709781286f685402350c986\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/onetbb/libtbb12_2021.8.0-2+deb12u1_amd64.deb\nSize: 79592\nMD5sum: 9e42c3cc3391c75c4572f194ed3cf611\nSHA256: 5665882b77b1e88154a0709a213500176d7cbb3e8aaeceffaeaf4cd35de18bce"
+}

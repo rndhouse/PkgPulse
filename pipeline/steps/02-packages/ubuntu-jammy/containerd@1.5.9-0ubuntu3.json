@@ -1,0 +1,8 @@
+{
+  "package_id": "containerd@1.5.9-0ubuntu3",
+  "homepage": "https://containerd.io",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Go Packaging Team <pkg-go-maintainers@lists.alioth.debian.org>",
+  "sha256": "fd3a6fed99744cdf10b964e4d20d2cc1ceaba9a98194eb274b909dca88ff63c3",
+  "raw_entry": "Package: containerd\nArchitecture: amd64\nVersion: 1.5.9-0ubuntu3\nBuilt-Using: golang-1.18 (= 1.18-1ubuntu1)\nPriority: optional\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Go Packaging Team <pkg-go-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 103699\nDepends: runc (>= 1.0.0~rc2~), libc6 (>= 2.34)\nBreaks: docker.io (<< 19.03.13-0ubuntu4)\nFilename: pool/main/c/containerd/containerd_1.5.9-0ubuntu3_amd64.deb\nSize: 27042918\nMD5sum: 00a2a80be0beaed209613d8f3bf3be6b\nSHA1: 35a2f5b3587fda6b92afef31e74d02689170fa14\nSHA256: fd3a6fed99744cdf10b964e4d20d2cc1ceaba9a98194eb274b909dca88ff63c3\nSHA512: eb4027ac52b719799c60dce94a18129f7be181ab1f732753b23186df04fb18e65f13a8fa17afe96264c773bd9b97bb8005ed564b904a0a5edd465fb8bc96e5a0\nHomepage: https://containerd.io\nDescription: daemon to control runC\nDescription-md5: 6a31c7373bc525a830776e3e75d55eda"
+}

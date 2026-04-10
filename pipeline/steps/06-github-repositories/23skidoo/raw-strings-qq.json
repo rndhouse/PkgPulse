@@ -1,0 +1,85 @@
+{
+  "requested_repo_slug": "23skidoo/raw-strings-qq",
+  "requested_repo_url": "https://github.com/23skidoo/raw-strings-qq",
+  "package_count": 3,
+  "package_refs": [
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "libghc-raw-strings-qq-dev@1.1-4+b2",
+      "homepage": "https://github.com/23Skidoo/raw-strings-qq",
+      "normalized_github_url": "https://github.com/23Skidoo/raw-strings-qq",
+      "url_kind": "repo"
+    },
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "libghc-raw-strings-qq-doc@1.1-4",
+      "homepage": "https://github.com/23Skidoo/raw-strings-qq",
+      "normalized_github_url": "https://github.com/23Skidoo/raw-strings-qq",
+      "url_kind": "repo"
+    },
+    {
+      "input_name": "debian-bookworm",
+      "package_id": "libghc-raw-strings-qq-prof@1.1-4+b2",
+      "homepage": "https://github.com/23Skidoo/raw-strings-qq",
+      "normalized_github_url": "https://github.com/23Skidoo/raw-strings-qq",
+      "url_kind": "repo"
+    }
+  ],
+  "maintenance_assessment": {
+    "status": "dormant",
+    "reasons": [
+      "no_recent_activity_signals"
+    ]
+  },
+  "repo_metadata": {
+    "resolved_repo_slug": "23Skidoo/raw-strings-qq",
+    "resolved_repo_url": "https://github.com/23Skidoo/raw-strings-qq",
+    "is_archived": false,
+    "is_fork": false,
+    "is_private": false,
+    "created_at": "2013-04-04T08:38:31Z",
+    "updated_at": "2024-08-04T17:43:26Z",
+    "pushed_at": "2018-03-19T00:06:21Z",
+    "default_branch": "master",
+    "stargazer_count": 25,
+    "fork_count": 0
+  },
+  "recent_activity": {
+    "recent_default_branch_commit_count_90d": 0,
+    "recent_commit_author_logins_90d": [],
+    "recent_merged_pull_request_count_180d": 0,
+    "recent_merge_logins_180d": [],
+    "recent_pull_request_author_logins_180d": [],
+    "recent_release_count_365d": 0,
+    "recent_release_author_logins_365d": []
+  },
+  "responsiveness_signals": {
+    "open_pull_request_count": 0,
+    "open_issue_count": 1,
+    "oldest_open_issue_created_at": "2024-10-02T15:00:44Z",
+    "sampled_merged_pull_requests_180d": 0,
+    "sampled_open_issues": 1,
+    "issues_with_non_author_response_sampled": 0,
+    "issues_with_maintainer_response_sampled": 0
+  },
+  "maintainer_signals": {
+    "explicit_maintainer_handles": [],
+    "explicit_maintainer_files": [],
+    "maintainer_candidates": []
+  },
+  "maintainer_concentration_signals": {
+    "authority_actor_count": 0,
+    "authority_actors": [],
+    "activity_actor_count": 0,
+    "activity_actors": [],
+    "effective_maintainer_actor_count": 0,
+    "effective_maintainer_actors": [],
+    "actor_roles": [],
+    "single_active_maintainer_risk": false
+  },
+  "security_signals": {
+    "security_policy_files": [],
+    "security_contact_handles": [],
+    "security_contact_emails": []
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libwsutil-dev@4.0.17-0+deb12u1",
+  "homepage": "https://www.wireshark.org/",
+  "maintainer": "Balint Reczey <balint@balintreczey.hu>",
+  "original_maintainer": null,
+  "sha256": "07474121bf1d5de000add535d54563d02583f3633a953701617450f898fa3c49",
+  "raw_entry": "Package: libwsutil-dev\nSource: wireshark\nVersion: 4.0.17-0+deb12u1\nInstalled-Size: 361\nMaintainer: Balint Reczey <balint@balintreczey.hu>\nArchitecture: amd64\nReplaces: libwireshark-dev (<< 3.7.0~)\nDepends: libwsutil14 (= 4.0.17-0+deb12u1)\nBreaks: libwireshark-dev (<< 3.7.0~)\nDescription: network packet dissection utilities library -- development files\nHomepage: https://www.wireshark.org/\nDescription-md5: 85f9a1defcb3dd85de93675639edee98\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/w/wireshark/libwsutil-dev_4.0.17-0+deb12u1_amd64.deb\nSize: 75636\nMD5sum: 436eae83fb173eac8e255654223960b1\nSHA256: 07474121bf1d5de000add535d54563d02583f3633a953701617450f898fa3c49"
+}

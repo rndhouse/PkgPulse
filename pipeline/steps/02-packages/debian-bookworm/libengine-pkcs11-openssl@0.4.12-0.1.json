@@ -1,0 +1,8 @@
+{
+  "package_id": "libengine-pkcs11-openssl@0.4.12-0.1",
+  "homepage": "https://github.com/OpenSC/libp11",
+  "maintainer": "Debian OpenSC Maintainers <pkg-opensc-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6cf82d82cb26158ed1b468b5f0f0df6e0121c313c6c535641f274d915c08122d",
+  "raw_entry": "Package: libengine-pkcs11-openssl\nSource: libp11\nVersion: 0.4.12-0.1\nInstalled-Size: 106\nMaintainer: Debian OpenSC Maintainers <pkg-opensc-maint@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: p11-kit, libc6 (>= 2.34), libssl3 (>= 3.0.0)\nDescription: OpenSSL engine for PKCS#11 modules\nMulti-Arch: same\nHomepage: https://github.com/OpenSC/libp11\nDescription-md5: fde800d6a1b419988579d61d56f3ca4d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libp/libp11/libengine-pkcs11-openssl_0.4.12-0.1_amd64.deb\nSize: 33808\nMD5sum: 34f4144c1f6d3f4665afe7c45e009962\nSHA256: 6cf82d82cb26158ed1b468b5f0f0df6e0121c313c6c535641f274d915c08122d"
+}

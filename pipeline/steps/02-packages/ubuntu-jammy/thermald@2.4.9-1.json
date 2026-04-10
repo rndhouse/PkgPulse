@@ -1,0 +1,8 @@
+{
+  "package_id": "thermald@2.4.9-1",
+  "homepage": "https://01.org/linux-thermal-daemon",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Colin Ian King <colin.i.king@gmail.com>",
+  "sha256": "661e43448f6b80bcca712eb588079550fc3a4962c711430b26d28e727ae4de00",
+  "raw_entry": "Package: thermald\nArchitecture: amd64\nVersion: 2.4.9-1\nPriority: optional\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Colin Ian King <colin.i.king@gmail.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 579\nDepends: libc6 (>= 2.34), libdbus-1-3 (>= 1.9.14), libdbus-glib-1-2 (>= 0.88), libevdev2 (>= 0.9.1), libgcc-s1 (>= 3.3.1), libglib2.0-0 (>= 2.37.3), liblzma5 (>= 5.1.1alpha+20120614), libstdc++6 (>= 11), libupower-glib3 (>= 0.99.0), libxml2 (>= 2.7.4), lsb-base (>= 3.0-6)\nFilename: pool/main/t/thermald/thermald_2.4.9-1_amd64.deb\nSize: 212670\nMD5sum: 33acb852bc2d24ca035fd4208e260fda\nSHA1: dfcfd83b1d220c5ddc2e3086bdad24fd1bf2e376\nSHA256: 661e43448f6b80bcca712eb588079550fc3a4962c711430b26d28e727ae4de00\nSHA512: 7ccebddfaf82470291f4ce2e681e90073917dbabada97bc7c7b79ae5cf5146832ef866e371f13b439e9a79b59f93b68a4759ce3d974cc2d0c2a533f4c66a08df\nHomepage: https://01.org/linux-thermal-daemon\nDescription: Thermal monitoring and controlling daemon\nTask: ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: b3957326598bfd50927c3294bfbabcc9"
+}

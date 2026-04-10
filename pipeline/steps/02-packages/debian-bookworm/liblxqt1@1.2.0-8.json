@@ -1,0 +1,8 @@
+{
+  "package_id": "liblxqt1@1.2.0-8",
+  "homepage": "https://github.com/lxqt/liblxqt",
+  "maintainer": "LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cf9408d06069714690eca1e11a5f6d359494adc985757c2b2b0f62385075ee7d",
+  "raw_entry": "Package: liblxqt1\nSource: liblxqt\nVersion: 1.2.0-8\nInstalled-Size: 319\nMaintainer: LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: liblxqt0 (<< 0.99)\nDepends: desktop-file-utils, shared-mime-info, libc6 (>= 2.14), libkf5windowsystem5 (>= 5.36.0~), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.14.1), libqt5gui5 (>= 5.12.2) | libqt5gui5-gles (>= 5.12.2), libqt5widgets5 (>= 5.11.0~rc1), libqt5x11extras5 (>= 5.6.0), libqt5xdg3 (>= 3.10.0~), libstdc++6 (>= 5.2), libx11-6, libxss1\nRecommends: liblxqt-l10n\nBreaks: liblxqt0 (<< 0.99)\nDescription: Shared libraries for LXQt desktop environment (libs)\nMulti-Arch: same\nHomepage: https://github.com/lxqt/liblxqt\nDescription-md5: bf3e7cd9a378b3284147d4b0e7a1697f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libl/liblxqt/liblxqt1_1.2.0-8_amd64.deb\nSize: 91212\nMD5sum: 49c57b59b492d628f80501698f9f4c6c\nSHA256: cf9408d06069714690eca1e11a5f6d359494adc985757c2b2b0f62385075ee7d"
+}

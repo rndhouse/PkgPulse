@@ -1,0 +1,8 @@
+{
+  "package_id": "quisk@4.2.10-1+b1",
+  "homepage": "https://james.ahlstrom.name/quisk/",
+  "maintainer": "Debian Hamradio Maintainers <debian-hams@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "aa43f8c10238df2bb949493bc147ec3b49b6dfe424bec65abb0b0e1e35046934",
+  "raw_entry": "Package: quisk\nSource: quisk (4.2.10-1)\nVersion: 4.2.10-1+b1\nInstalled-Size: 1982\nMaintainer: Debian Hamradio Maintainers <debian-hams@lists.debian.org>\nArchitecture: amd64\nDepends: python3 (<< 3.12), python3 (>= 3.11~), python3-usb, python3-wxgtk4.0, python3:any, libasound2 (>= 1.0.18), libc6 (>= 2.34), libfftw3-double3 (>= 3.3.10), libportaudio2 (>= 19+svn20101113), libpulse0 (>= 0.99.1), libsoapysdr0.8 (>= 0.8.1), libusb-1.0-0 (>= 2:1.0.16)\nRecommends: alsa-utils, libcodec2-dev, python3-serial, udev\nDescription: Software Defined Radio (SDR)\nHomepage: https://james.ahlstrom.name/quisk/\nDescription-md5: 2265a532c5f2efd616c7723a43d1597d\nSection: hamradio\nPriority: optional\nFilename: pool/main/q/quisk/quisk_4.2.10-1+b1_amd64.deb\nSize: 487656\nMD5sum: 2bf4d9240a3fbb510a3f5ba0bf407d20\nSHA256: aa43f8c10238df2bb949493bc147ec3b49b6dfe424bec65abb0b0e1e35046934"
+}

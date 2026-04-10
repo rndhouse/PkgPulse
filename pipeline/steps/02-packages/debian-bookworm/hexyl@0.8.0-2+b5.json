@@ -1,0 +1,8 @@
+{
+  "package_id": "hexyl@0.8.0-2+b5",
+  "homepage": "https://github.com/sharkdp/hexyl",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "8ff1ddc02789f4d65272a58da57fac0eae20e3e42b56480815e17f5b06f503cb",
+  "raw_entry": "Package: hexyl\nSource: rust-hexyl (0.8.0-2)\nVersion: 0.8.0-2+b5\nInstalled-Size: 811\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)\nDescription: Command-line hex viewer with colored output\nMulti-Arch: allowed\nHomepage: https://github.com/sharkdp/hexyl\nBuilt-Using: rustc (= 1.63.0+dfsg1-2)\nDescription-md5: bc2d1cfc8e4ca83fb3f5254ad7df7215\nX-Cargo-Built-Using: rust-ansi-term (= 0.12.1-1), rust-atty (= 0.2.14-2), rust-bitflags (= 1.3.2-2), rust-clap-2 (= 2.34.0-3), rust-io-lifetimes (= 0.7.2-3), rust-libc (= 0.2.139-1), rust-linux-raw-sys (= 0.0.46-3), rust-rustix (= 0.35.12-1), rust-smawk (= 0.3.1-2), rust-strsim (= 0.10.0-1), rust-term-size (= 0.3.1-2), rust-terminal-size (= 0.2.1-3), rust-textwrap (= 0.16.0-2), rust-unicode-linebreak (= 0.1.4-1), rust-unicode-width (= 0.1.10-1), rust-vec-map (= 0.8.1-2), rustc (= 1.63.0+dfsg1-2)\nSection: utils\nPriority: optional\nFilename: pool/main/r/rust-hexyl/hexyl_0.8.0-2+b5_amd64.deb\nSize: 299668\nMD5sum: 8137c7d2542e5357a9259918c54da161\nSHA256: 8ff1ddc02789f4d65272a58da57fac0eae20e3e42b56480815e17f5b06f503cb"
+}

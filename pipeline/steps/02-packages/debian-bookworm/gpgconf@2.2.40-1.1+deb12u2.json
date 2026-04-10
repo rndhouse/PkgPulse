@@ -1,0 +1,8 @@
+{
+  "package_id": "gpgconf@2.2.40-1.1+deb12u2",
+  "homepage": "https://www.gnupg.org/",
+  "maintainer": "Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ce17a8b76468d3f4d6448efdeb5dab8a2613a9e0eb2c37f0987418a0d3ebd5a0",
+  "raw_entry": "Package: gpgconf\nSource: gnupg2\nVersion: 2.2.40-1.1+deb12u2\nInstalled-Size: 804\nMaintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: gnupg (<< 2.1.21-4), gnupg-agent (<< 2.1.21-4)\nDepends: libassuan0 (>= 2.5.0), libc6 (>= 2.34), libgcrypt20 (>= 1.10.0), libgpg-error0 (>= 1.42), libreadline8 (>= 6.0)\nBreaks: gnupg (<< 2.1.21-4), gnupg-agent (<< 2.1.21-4)\nDescription: GNU privacy guard - core configuration utilities\nMulti-Arch: foreign\nHomepage: https://www.gnupg.org/\nDescription-md5: a54470fd043c15b13d18d29306678637\nTag: implemented-in::c, role::program, security::authentication,\n security::cryptography, security::privacy\nSection: utils\nPriority: optional\nFilename: pool/main/g/gnupg2/gpgconf_2.2.40-1.1+deb12u2_amd64.deb\nSize: 564852\nMD5sum: 3dee750aaba2ef982bf4ebf185671d22\nSHA256: ce17a8b76468d3f4d6448efdeb5dab8a2613a9e0eb2c37f0987418a0d3ebd5a0"
+}

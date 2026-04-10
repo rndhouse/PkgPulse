@@ -1,0 +1,8 @@
+{
+  "package_id": "libpwizlite3@3.0.4-1",
+  "homepage": "https://salsa.debian.org/debichem-team/libpwizlite",
+  "maintainer": "The Debichem Group <debichem-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "967602b1a78055c6229fd0d819534aa8ce98acae0e054abd1eb88d519be9de9d",
+  "raw_entry": "Package: libpwizlite3\nSource: libpwizlite\nVersion: 3.0.4-1\nInstalled-Size: 4547\nMaintainer: The Debichem Group <debichem-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libpwizlite3 (<< 3.0.4-1)\nDepends: libboost-chrono1.74.0 (>= 1.74.0), libboost-filesystem1.74.0 (>= 1.74.0), libboost-iostreams1.74.0 (>= 1.74.0), libboost-thread1.74.0 (>= 1.74.0), libc6 (>= 2.33), libgcc-s1 (>= 3.4), libstdc++6 (>= 11), zlib1g (>= 1:1.2.0)\nDescription: Library to load mzML/mzXML files (runtime files)\nMulti-Arch: same\nHomepage: https://salsa.debian.org/debichem-team/libpwizlite\nDescription-md5: 012b19a8c79ebdb8399f8d01da8f935c\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libp/libpwizlite/libpwizlite3_3.0.4-1_amd64.deb\nSize: 833440\nMD5sum: 4f53ddadd3e94dc57f40150848603421\nSHA256: 967602b1a78055c6229fd0d819534aa8ce98acae0e054abd1eb88d519be9de9d"
+}

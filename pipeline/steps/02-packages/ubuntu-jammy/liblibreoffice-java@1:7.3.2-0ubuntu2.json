@@ -1,0 +1,8 @@
+{
+  "package_id": "liblibreoffice-java@1:7.3.2-0ubuntu2",
+  "homepage": "http://www.libreoffice.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>",
+  "sha256": "7f3a2b03c959e8b31bd8ee92a559fb0fe8004b7e243ea0cd3fff42189af8c6c1",
+  "raw_entry": "Package: liblibreoffice-java\nArchitecture: all\nVersion: 1:7.3.2-0ubuntu2\nPriority: optional\nSection: java\nSource: libreoffice\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2441\nProvides: libjuh-java, libjurt-java, libridl-java, libunoil-java\nDepends: libunoloader-java, ure-java\nBreaks: libjuh-java (<< 1:7.1.0~), libjurt-java (<< 1:7.1.0~), libridl-java (<< 1:7.1.0~), libunoil-java (<< 1:7.1.0~)\nReplaces: libjuh-java (<< 1:7.1.0~), libjurt-java (<< 1:7.1.0~), libridl-java (<< 1:7.1.0~), libunoil-java (<< 1:7.1.0~)\nFilename: pool/main/libr/libreoffice/liblibreoffice-java_7.3.2-0ubuntu2_all.deb\nSize: 1604146\nMD5sum: ba0b5c3bdb2ce77ddfce6b9247d49ced\nSHA1: eb9f3ce9160786c332894ae9bac0e5d5eef633d4\nSHA256: 7f3a2b03c959e8b31bd8ee92a559fb0fe8004b7e243ea0cd3fff42189af8c6c1\nSHA512: 237dc3ab09abbf317f44972058d2306e77b4e665ac0b0a13aa4142b370b0de839bb7a3b3ddf4de9697b53638550756d715e9c3efdf454ed866912a7e74480054\nHomepage: http://www.libreoffice.org\nDescription: LibreOffice UNO runtime environment -- Java library\nDescription-md5: d71a0b67eeb476140ee5b28e32f1171a"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gfmd@2.7.20+dfsg-1+b2",
+  "homepage": "https://sourceforge.net/p/gfarm/wiki/Home/",
+  "maintainer": "Dmitry Smirnov <onlyjob@debian.org>",
+  "original_maintainer": null,
+  "sha256": "53f81b63a6a6bbd7a88333634d5f050983e8b78ab2f2f0d9b83ca3bec2f91eff",
+  "raw_entry": "Package: gfmd\nSource: gfarm (2.7.20+dfsg-1)\nVersion: 2.7.20+dfsg-1+b2\nInstalled-Size: 1307\nMaintainer: Dmitry Smirnov <onlyjob@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgfarm1 (>= 2.7.19), libldap-2.5-0 (>= 2.5.4), libpq5, adduser\nRecommends: gfarm-client, postgresql | slapd, ruby\nSuggests: gfarm-doc\nDescription: Gfarm file system metadata server\nHomepage: https://sourceforge.net/p/gfarm/wiki/Home/\nDescription-md5: 3f0f7dcd15050d2800c055dcb24b3001\nTag: admin::filesystem, interface::daemon, role::program\nSection: net\nPriority: optional\nFilename: pool/main/g/gfarm/gfmd_2.7.20+dfsg-1+b2_amd64.deb\nSize: 453872\nMD5sum: 1b03a1becf19473544870b956a4e77a0\nSHA256: 53f81b63a6a6bbd7a88333634d5f050983e8b78ab2f2f0d9b83ca3bec2f91eff"
+}

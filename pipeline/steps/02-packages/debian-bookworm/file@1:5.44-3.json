@@ -1,0 +1,8 @@
+{
+  "package_id": "file@1:5.44-3",
+  "homepage": "https://www.darwinsys.com/file/",
+  "maintainer": "Christoph Biedl <debian.axhn@manchmal.in-ulm.de>",
+  "original_maintainer": null,
+  "sha256": "2c57221bf8cc0ff5d2295ececb9215cc1b9ff9040dacb152c385bba3087ab1df",
+  "raw_entry": "Package: file\nVersion: 1:5.44-3\nInstalled-Size: 79\nMaintainer: Christoph Biedl <debian.axhn@manchmal.in-ulm.de>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libmagic1 (= 1:5.44-3)\nBreaks: debhelper (<< 12.2~)\nDescription: Recognize the type of data in a file using \"magic\" numbers\nMulti-Arch: foreign\nHomepage: https://www.darwinsys.com/file/\nDescription-md5: 5d23749cc510bff3ff8aca8793a9803e\nTag: admin::forensics, implemented-in::c, interface::commandline,\n role::program, scope::utility, use::analysing, use::scanning,\n works-with::file\nSection: utils\nPriority: standard\nFilename: pool/main/f/file/file_5.44-3_amd64.deb\nSize: 42472\nMD5sum: 329eb8feb264d28bf27d8c47d637fa26\nSHA256: 2c57221bf8cc0ff5d2295ececb9215cc1b9ff9040dacb152c385bba3087ab1df"
+}

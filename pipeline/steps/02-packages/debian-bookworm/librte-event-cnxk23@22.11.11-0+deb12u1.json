@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-event-cnxk23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/eventdevs/cnxk.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c918b9abbde5de166dbf45c30c32c87319fe442fdbf028d7e6126a1dddb70029",
+  "raw_entry": "Package: librte-event-cnxk23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 9674\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-bus-vdev23 (>= 22.11~rc2), librte-common-cnxk23 (>= 22.11), librte-crypto-cnxk23 (>= 22.11), librte-cryptodev23 (>= 18.05), librte-eal23 (>= 22.11), librte-ethdev23 (>= 21.11), librte-eventdev23 (>= 22.11), librte-hash23 (>= 18.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 22.11), librte-mempool-cnxk23 (>= 22.11), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net-cnxk23 (>= 21.11), librte-net23 (>= 22.11~rc2), librte-pci23 (>= 22.11), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-security23 (>= 20.11~rc3), librte-telemetry23 (>= 21.08), librte-timer23 (>= 19.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-event-cnxk runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/eventdevs/cnxk.html\nDescription-md5: 83bc8fd299392ae02409db419a76d5d8\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-event-cnxk23_22.11.11-0+deb12u1_amd64.deb\nSize: 1119396\nMD5sum: d97c54c04f158463f8ff31a01a91db8c\nSHA256: c918b9abbde5de166dbf45c30c32c87319fe442fdbf028d7e6126a1dddb70029"
+}

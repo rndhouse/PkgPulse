@@ -1,0 +1,8 @@
+{
+  "package_id": "guile-3.0-dev@3.0.8-2",
+  "homepage": "http://www.gnu.org/software/guile/",
+  "maintainer": "Rob Browning <rlb@defaultvalue.org>",
+  "original_maintainer": null,
+  "sha256": "344db10f186262e9eb3c7236c4157409062b31890e69728ad92c327a66676dd9",
+  "raw_entry": "Package: guile-3.0-dev\nSource: guile-3.0\nVersion: 3.0.8-2\nInstalled-Size: 904\nMaintainer: Rob Browning <rlb@defaultvalue.org>\nArchitecture: amd64\nProvides: libguile-dev (= 3.0.8-2)\nDepends: guile-3.0:any (= 3.0.8-2), guile-3.0-libs (= 3.0.8-2), libc6-dev, libncurses5-dev, libreadline6-dev, libltdl-dev, libgmp-dev, libgc-dev, pkg-config\nConflicts: guile-1.8, guile-3.0-dev (<< 3.0.1+1-2), libguile-dev (<< 2.2.7+1-4)\nDescription: Development files for Guile 3.0\nHomepage: http://www.gnu.org/software/guile/\nDescription-md5: f43ad0536f6c2feae13503d27d38fbd3\nTag: uitoolkit::ncurses\nSection: lisp\nPriority: optional\nFilename: pool/main/g/guile-3.0/guile-3.0-dev_3.0.8-2_amd64.deb\nSize: 152360\nMD5sum: 21a55cccac960c905ff468ef06303e3f\nSHA256: 344db10f186262e9eb3c7236c4157409062b31890e69728ad92c327a66676dd9"
+}

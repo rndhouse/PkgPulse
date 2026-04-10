@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-ipfs-unixfs-dev@0.2.0-2",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "b3348bb1293666b89c8597ae9bc9e38ef7f35a6b2e2bac62e9a8da58894e6cd6",
+  "raw_entry": "Package: librust-ipfs-unixfs-dev\nSource: rust-ipfs-unixfs\nVersion: 0.2.0-2\nInstalled-Size: 278\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-ipfs-unixfs-0-dev (= 0.2.0-2), librust-ipfs-unixfs-0.2-dev (= 0.2.0-2), librust-ipfs-unixfs-0.2.0-dev (= 0.2.0-2)\nDepends: librust-cid-0.5-dev, librust-either-1-dev (>= 1.5-~~), librust-multihash-0.11-dev, librust-quick-protobuf-0.7+std-dev, librust-sha2-0.9-dev\nRecommends: librust-ipfs-unixfs+filetime-dev (= 0.2.0-2)\nDescription: UnixFs tree support - Rust source code\nMulti-Arch: same\nDescription-md5: f94d08d699be34df23419b4d15fceebf\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-ipfs-unixfs/librust-ipfs-unixfs-dev_0.2.0-2_amd64.deb\nSize: 56292\nMD5sum: d26bd686354f3d6d53778d75b2971623\nSHA256: b3348bb1293666b89c8597ae9bc9e38ef7f35a6b2e2bac62e9a8da58894e6cd6"
+}

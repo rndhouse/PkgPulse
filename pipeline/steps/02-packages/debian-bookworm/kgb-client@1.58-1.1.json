@@ -1,0 +1,8 @@
+{
+  "package_id": "kgb-client@1.58-1.1",
+  "homepage": "https://salsa.debian.org/kgb-team/kgb/wikis/home",
+  "maintainer": "Debian KGB Maintainers <kgb-bot@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "57da9e6e3e07b3e0e6ff427b0e7de3d85b745815d4c00d9d2229587b1ff4622c",
+  "raw_entry": "Package: kgb-client\nSource: kgb-bot\nVersion: 1.58-1.1\nInstalled-Size: 245\nMaintainer: Debian KGB Maintainers <kgb-bot@packages.debian.org>\nArchitecture: all\nDepends: perl:any, libclass-accessor-perl, libjson-rpc-perl, libjson-xs-perl, libsoap-lite-perl, libsvn-perl, libyaml-perl\nRecommends: libdpkg-perl, libfile-touch-perl, libwww-perl, libwww-shorten-perl\nSuggests: kgb-bot\nDescription: client for KGB (IRC collaboration bot)\nHomepage: https://salsa.debian.org/kgb-team/kgb/wikis/home\nDescription-md5: f8ab753b0a187521221029147c3101f8\nTag: implemented-in::perl, role::program\nSection: devel\nPriority: optional\nFilename: pool/main/k/kgb-bot/kgb-client_1.58-1.1_all.deb\nSize: 102216\nMD5sum: ca37179a5399cedc479528a844162c35\nSHA256: 57da9e6e3e07b3e0e6ff427b0e7de3d85b745815d4c00d9d2229587b1ff4622c"
+}

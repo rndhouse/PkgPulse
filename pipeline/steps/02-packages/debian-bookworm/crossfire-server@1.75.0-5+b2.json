@@ -1,0 +1,8 @@
+{
+  "package_id": "crossfire-server@1.75.0-5+b2",
+  "homepage": "http://crossfire.real-time.com/",
+  "maintainer": "Kari Pahula <kaol@debian.org>",
+  "original_maintainer": null,
+  "sha256": "03c5b55819e2868129ba68ca46658006858b18a10b3fb1e7100ba9847ffdbafe",
+  "raw_entry": "Package: crossfire-server\nSource: crossfire (1.75.0-5)\nVersion: 1.75.0-5+b2\nInstalled-Size: 4932\nMaintainer: Kari Pahula <kaol@debian.org>\nArchitecture: amd64\nDepends: bzip2, crossfire-maps, crossfire-common (>= 1.75.0-5), python3, python3-bsddb3, libc6 (>= 2.35), libcrypt1 (>= 1:4.1.0), libcurl3-gnutls (>= 7.16.2), libpython3.11 (>= 3.11.0)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: Server for Crossfire Games\nHomepage: http://crossfire.real-time.com/\nDescription-md5: 678abc0e9b02e09e353dbf80ca96625b\nTag: game::mud, implemented-in::c, implemented-in::python, interface::daemon,\n network::server, network::service, role::program, scope::application,\n use::gameplaying\nSection: games\nPriority: optional\nFilename: pool/main/c/crossfire/crossfire-server_1.75.0-5+b2_amd64.deb\nSize: 1178268\nMD5sum: ff8b53d2555b91b3f6a548b9fcee0426\nSHA256: 03c5b55819e2868129ba68ca46658006858b18a10b3fb1e7100ba9847ffdbafe"
+}

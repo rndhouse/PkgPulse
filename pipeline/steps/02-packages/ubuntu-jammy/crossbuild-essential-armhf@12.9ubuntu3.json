@@ -1,0 +1,8 @@
+{
+  "package_id": "crossbuild-essential-armhf@12.9ubuntu3",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Matthias Klose <doko@debian.org>",
+  "sha256": "f539eb9cf222af9ca41ba5ea6ab74edf2456dbb72980cfd935c95004b897b68f",
+  "raw_entry": "Package: crossbuild-essential-armhf\nArchitecture: all\nVersion: 12.9ubuntu3\nPriority: optional\nSection: devel\nSource: build-essential\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Matthias Klose <doko@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 16\nDepends: gcc-arm-linux-gnueabihf (>= 4:10.2) | gcc:armhf, g++-arm-linux-gnueabihf (>= 4:10.2) | g++:armhf, dpkg-cross\nFilename: pool/main/b/build-essential/crossbuild-essential-armhf_12.9ubuntu3_all.deb\nSize: 3712\nMD5sum: 8e0c2ee788662056bb3f45551778f51c\nSHA1: e4f672303d2a2773b887ea76621d3e716dc200b5\nSHA256: f539eb9cf222af9ca41ba5ea6ab74edf2456dbb72980cfd935c95004b897b68f\nSHA512: ca5b1bb022db75b89e9cfc4adc07ebfb14d68934888704c53c20867853643113f1056f5ea2f0258f28b872d22489127e3a428faec691285777372d8c3530d50e\nDescription: Informational list of cross-build-essential packages\nDescription-md5: 9b2629bcd07961cfcb27934f1371078a"
+}

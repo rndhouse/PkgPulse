@@ -1,0 +1,8 @@
+{
+  "package_id": "libnetfilter-cthelper0@1.0.1-1",
+  "homepage": "https://www.netfilter.org/projects/libnetfilter_cthelper/",
+  "maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d083424653a438138cc88c728a6d7230fbef2a3a2fd56089958f2715247eb54c",
+  "raw_entry": "Package: libnetfilter-cthelper0\nSource: libnetfilter-cthelper\nVersion: 1.0.1-1\nInstalled-Size: 35\nMaintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.4), libmnl0 (>= 1.0.3-4~)\nDescription: userspace-helper for netfilter library\nMulti-Arch: same\nHomepage: https://www.netfilter.org/projects/libnetfilter_cthelper/\nDescription-md5: 57ac6830f86b760cec16d3ca335da79e\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libn/libnetfilter-cthelper/libnetfilter-cthelper0_1.0.1-1_amd64.deb\nSize: 8052\nMD5sum: 58edb50cae606275d73c5e60307d2365\nSHA256: d083424653a438138cc88c728a6d7230fbef2a3a2fd56089958f2715247eb54c"
+}

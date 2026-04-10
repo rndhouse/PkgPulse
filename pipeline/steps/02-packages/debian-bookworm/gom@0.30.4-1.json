@@ -1,0 +1,8 @@
+{
+  "package_id": "gom@0.30.4-1",
+  "homepage": "http://software.installiert.net",
+  "maintainer": "Stephan Sürken <absurd@debian.org>",
+  "original_maintainer": null,
+  "sha256": "de8c252943464b3d53fc68c902442ea1d9591aea858571471fae9164afe262cd",
+  "raw_entry": "Package: gom\nVersion: 0.30.4-1\nInstalled-Size: 185\nMaintainer: Stephan Sürken <absurd@debian.org>\nArchitecture: amd64\nReplaces: gom-x\nDepends: libc6 (>= 2.34), libncurses6 (>= 6), libtinfo6 (>= 6)\nPre-Depends: debconf (>= 1.5.11)\nRecommends: osspd\nConflicts: gom-x\nDescription: Command line and interactive ncurses-based OSS audio mixer\nHomepage: http://software.installiert.net\nDescription-md5: 74d50365b57befd4544fd8350d1b8afa\nTag: interface::text-mode, role::program, scope::application, sound::mixer,\n uitoolkit::ncurses, works-with::audio\nSection: sound\nPriority: optional\nFilename: pool/main/g/gom/gom_0.30.4-1_amd64.deb\nSize: 65140\nMD5sum: efa4d03e0c4cdeacf59d7f5e3adef1c9\nSHA256: de8c252943464b3d53fc68c902442ea1d9591aea858571471fae9164afe262cd"
+}

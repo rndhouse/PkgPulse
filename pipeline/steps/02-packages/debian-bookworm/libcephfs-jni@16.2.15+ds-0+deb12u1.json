@@ -1,0 +1,8 @@
+{
+  "package_id": "libcephfs-jni@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "348b15b443a23b182251408392815de05b88981eea5b044488f67710fa20af10",
+  "raw_entry": "Package: libcephfs-jni\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 237\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: libcephfs2 (= 16.2.15+ds-0+deb12u1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), librados2 (>= 16.2.15+ds), libstdc++6 (>= 5.2)\nDescription: Java Native Interface library for CephFS Java bindings\nHomepage: http://ceph.com/\nDescription-md5: eeccae7ad4653bc059b325a5ec4ddd58\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/ceph/libcephfs-jni_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 70416\nMD5sum: 0a882fd39e4a8620690aba0aec052509\nSHA256: 348b15b443a23b182251408392815de05b88981eea5b044488f67710fa20af10"
+}

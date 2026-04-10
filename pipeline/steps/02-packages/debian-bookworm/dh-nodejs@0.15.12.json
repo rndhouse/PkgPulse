@@ -1,0 +1,8 @@
+{
+  "package_id": "dh-nodejs@0.15.12",
+  "homepage": "https://salsa.debian.org/js-team/pkg-js-tools",
+  "maintainer": "Debian Javascript Maintainers <pkg-javascript-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "c95c44fe8a45d4eeb6881ce37771aa94eef3023ab135629ed2f12325a9b91275",
+  "raw_entry": "Package: dh-nodejs\nSource: pkg-js-tools\nVersion: 0.15.12\nInstalled-Size: 188\nMaintainer: Debian Javascript Maintainers <pkg-javascript-devel@lists.alioth.debian.org>\nArchitecture: all\nReplaces: pkg-js-tools (<< 0.14.0~)\nProvides: dh-sequence-nodejs (= 0.15.12), dh-sequence-nodejs-no-lerna (= 0.15.12)\nDepends: perl:any, debhelper, libdebian-copyright-perl, libdebian-source-perl, libdpkg-perl, libgraph-perl, libipc-run-perl, libjson-perl, libyaml-perl, nodejs:any | nodejs (<< 12.22.5~dfsg-4~)\nSuggests: pkg-js-tools, node-rollup-plugin-commonjs, node-rollup-plugin-node-resolve, rollup\nConflicts: pkg-js-tools (<< 0.14.0~)\nBreaks: nodejs-dev (<< 10.15.0~dfsg-10)\nDescription: debhelper addon to build Node.js modules\nMulti-Arch: foreign\nHomepage: https://salsa.debian.org/js-team/pkg-js-tools\nDescription-md5: 390387a99cb876cbf2c70552a733a985\nSection: devel\nPriority: optional\nFilename: pool/main/p/pkg-js-tools/dh-nodejs_0.15.12_all.deb\nSize: 59140\nMD5sum: d281e7668ec234be299b627351282b2f\nSHA256: c95c44fe8a45d4eeb6881ce37771aa94eef3023ab135629ed2f12325a9b91275"
+}

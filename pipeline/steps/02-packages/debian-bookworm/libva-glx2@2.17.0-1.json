@@ -1,0 +1,8 @@
+{
+  "package_id": "libva-glx2@2.17.0-1",
+  "homepage": "https://01.org/linuxmedia/vaapi",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "881f1ef2343c975d06fd1ca7a99fe46790efe263804bb343a9bf16fed0361e4c",
+  "raw_entry": "Package: libva-glx2\nSource: libva\nVersion: 2.17.0-1\nInstalled-Size: 51\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgl1, libva-x11-2 (>= 1.0.3), libva2 (>= 2.17.0), libva2 (<< 2.17.0.1), libx11-6\nDescription: Video Acceleration (VA) API for Linux -- GLX runtime\nMulti-Arch: same\nHomepage: https://01.org/linuxmedia/vaapi\nDescription-md5: 42dc4ca10bad014e06d32b00b19aa179\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libv/libva/libva-glx2_2.17.0-1_amd64.deb\nSize: 20276\nMD5sum: 28037c3348e609a99047ccfbc538d690\nSHA256: 881f1ef2343c975d06fd1ca7a99fe46790efe263804bb343a9bf16fed0361e4c"
+}

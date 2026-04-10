@@ -1,0 +1,8 @@
+{
+  "package_id": "timidity-interfaces-extra@2.14.0-8.1",
+  "homepage": "http://timidity.sourceforge.net/",
+  "maintainer": "Bastien Roucariès <rouca@debian.org>",
+  "original_maintainer": null,
+  "sha256": "13578cad36961de09f760f463b6689605deab97ba2c115a9ba263f233eef6aee",
+  "raw_entry": "Package: timidity-interfaces-extra\nSource: timidity\nVersion: 2.14.0-8.1\nInstalled-Size: 303\nMaintainer: Bastien Roucariès <rouca@debian.org>\nArchitecture: amd64\nDepends: timidity (= 2.14.0-8.1), wish, libc6 (>= 2.27), libglib2.0-0 (>= 2.12.0), libgtk2.0-0 (>= 2.8.0), libslang2 (>= 2.2.4), libtcl8.6 (>= 8.6.0), libtk8.6 (>= 8.6.0), libx11-6\nDescription: TiMidity++ extra user interfaces\nHomepage: http://timidity.sourceforge.net/\nDescription-md5: c2c23064626a3c862a83b7523d1658df\nTag: implemented-in::c, interface::graphical, interface::x11, role::program,\n role::shared-lib, scope::application, sound::midi, sound::player,\n uitoolkit::gtk, uitoolkit::ncurses, uitoolkit::tk, use::playing,\n works-with::audio, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/t/timidity/timidity-interfaces-extra_2.14.0-8.1_amd64.deb\nSize: 80896\nMD5sum: 2b018cdbdbb4cc5f7061fac237a2d752\nSHA256: 13578cad36961de09f760f463b6689605deab97ba2c115a9ba263f233eef6aee"
+}

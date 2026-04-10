@@ -1,0 +1,8 @@
+{
+  "package_id": "ethtool@1:6.1-1",
+  "homepage": "https://www.kernel.org/pub/software/network/ethtool/",
+  "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "97f0047507194da0fe2519f2f607b606f8796f2ef53a810da39825b542008f47",
+  "raw_entry": "Package: ethtool\nVersion: 1:6.1-1\nInstalled-Size: 668\nMaintainer: Debian Kernel Team <debian-kernel@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libmnl0 (>= 1.0.3-4~)\nDescription: display or change Ethernet device settings\nHomepage: https://www.kernel.org/pub/software/network/ethtool/\nDescription-md5: 23bc6b45146ecc72a42d24b5993d6004\nTag: admin::configuring, admin::hardware, implemented-in::c,\n interface::commandline, network::configuration, protocol::ethernet,\n role::program, scope::utility, use::checking, use::configuring\nSection: net\nPriority: optional\nFilename: pool/main/e/ethtool/ethtool_6.1-1_amd64.deb\nSize: 196612\nMD5sum: 249a5dddd27bc8eda17b01f5912b0b7d\nSHA256: 97f0047507194da0fe2519f2f607b606f8796f2ef53a810da39825b542008f47"
+}

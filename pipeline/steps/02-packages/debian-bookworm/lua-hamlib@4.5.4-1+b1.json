@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-hamlib@4.5.4-1+b1",
+  "homepage": "https://sourceforge.net/projects/hamlib/",
+  "maintainer": "Debian Hamradio Maintainers <debian-hams@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a77775c16fc1a0908b89eb89ee5fd52763176c524b16404e7db35a980fb04650",
+  "raw_entry": "Package: lua-hamlib\nSource: hamlib (4.5.4-1)\nVersion: 4.5.4-1+b1\nInstalled-Size: 2558\nMaintainer: Debian Hamradio Maintainers <debian-hams@lists.debian.org>\nArchitecture: amd64\nReplaces: lua-hamlib2 (<< 4.0)\nProvides: lua-hamlib2, lua5.2-hamlib, lua5.3-hamlib\nDepends: libc6 (>= 2.14), libhamlib4 (>= 4.5.4)\nBreaks: lua-hamlib2 (<< 4.0)\nDescription: Run-time Lua library to control radio transceivers and receivers\nMulti-Arch: same\nHomepage: https://sourceforge.net/projects/hamlib/\nDescription-md5: 40fba0740af5fb55f64a82ca18f8dccb\nSection: interpreters\nPriority: optional\nFilename: pool/main/h/hamlib/lua-hamlib_4.5.4-1+b1_amd64.deb\nSize: 351492\nMD5sum: 2f4d0625aa1e8d4cb191086ae987217e\nSHA256: a77775c16fc1a0908b89eb89ee5fd52763176c524b16404e7db35a980fb04650"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libxalan-c-dev@1.12-7",
+  "homepage": "https://xalan.apache.org/xalan-c/",
+  "maintainer": "William Blough <bblough@debian.org>",
+  "original_maintainer": null,
+  "sha256": "635b2debf3d9a317f46c4e35b6e5dfb19a32edab7bcbbf0c088fd4e2667090a5",
+  "raw_entry": "Package: libxalan-c-dev\nSource: xalan\nVersion: 1.12-7\nInstalled-Size: 3049\nMaintainer: William Blough <bblough@debian.org>\nArchitecture: amd64\nReplaces: libxalan110-dev\nDepends: libc6-dev, libxalan-c112 (= 1.12-7), libxerces-c-dev\nConflicts: libxalan110-dev\nDescription: XSLT processor library for C++ [development]\nMulti-Arch: same\nHomepage: https://xalan.apache.org/xalan-c/\nDescription-md5: 41ecad74f9e695a886d5639fe71a22a1\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/x/xalan/libxalan-c-dev_1.12-7_amd64.deb\nSize: 245012\nMD5sum: 9ae06d2ccac463b3612062217fce55ec\nSHA256: 635b2debf3d9a317f46c4e35b6e5dfb19a32edab7bcbbf0c088fd4e2667090a5"
+}

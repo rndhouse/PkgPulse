@@ -1,0 +1,8 @@
+{
+  "package_id": "linphone-cli@5.1.65-4",
+  "homepage": "https://www.linphone.org/",
+  "maintainer": "Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "479358db49c4f791e4d590a0ea0c5e7276072daceb566499b2dc9e4368df78d6",
+  "raw_entry": "Package: linphone-cli\nSource: linphone\nVersion: 5.1.65-4\nInstalled-Size: 745\nMaintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: linphone-nogtk (<< 4.4.0-2~)\nDepends: host, liblinphone10 (= 5.1.65-4), linphone-common (= 5.1.65-4), libbctoolbox1 (>= 5.1.64), libbctoolbox1 (<< 5.2.0), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libmediastreamer12 (>= 1:5.1.64), libmediastreamer12 (<< 1:5.2.0), libortp16 (>= 1:5.1.64), libortp16 (<< 1:5.2.0), libreadline8 (>= 6.0), libstdc++6 (>= 11)\nBreaks: linphone-nogtk (<< 4.4.0-2~)\nDescription: SIP softphone - console-only client\nHomepage: https://www.linphone.org/\nDescription-md5: 182591eee3e2e23b6f780536fba3050b\nSection: sound\nPriority: optional\nFilename: pool/main/l/linphone/linphone-cli_5.1.65-4_amd64.deb\nSize: 198496\nMD5sum: 38d126907086a77d555fe97b8330b5b1\nSHA256: 479358db49c4f791e4d590a0ea0c5e7276072daceb566499b2dc9e4368df78d6"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librbd-dev@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fde63da636fdd662994361e5ffdc4c88a8da26abc2a13d6ef63f3a13e939f0e6",
+  "raw_entry": "Package: librbd-dev\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 178\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nReplaces: librbd1-dev\nDepends: librados-dev, librbd1 (= 16.2.15+ds-0+deb12u1)\nConflicts: librbd1-dev\nDescription: RADOS block device client library (development files)\nHomepage: http://ceph.com/\nDescription-md5: 5a3f9d05f90eae572a3f0c323daf1cab\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/c/ceph/librbd-dev_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 41784\nMD5sum: 7eac9cfb95bbc1e2f720027795e11b3b\nSHA256: fde63da636fdd662994361e5ffdc4c88a8da26abc2a13d6ef63f3a13e939f0e6"
+}

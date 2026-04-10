@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-github-containers-psgo-dev@1.7.1+ds1-1",
+  "homepage": "https://github.com/containers/psgo",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "33745079a813b397dc36b001372ab60fa20cd87f51080bcfe0abc4350a378572",
+  "raw_entry": "Package: golang-github-containers-psgo-dev\nSource: golang-github-containers-psgo\nVersion: 1.7.1+ds1-1\nInstalled-Size: 128\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: all\nDepends: golang-github-containers-storage-dev (>> 1.37.2), golang-github-opencontainers-runc-dev, golang-github-pkg-errors-dev, golang-github-sirupsen-logrus-dev, golang-github-stretchr-testify-dev, golang-golang-x-sys-dev\nDescription: ps(1) AIX-format compatible Golang library\nHomepage: https://github.com/containers/psgo\nDescription-md5: 7df906bc4f66ec10f8ff3f00abbc0491\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-github-containers-psgo/golang-github-containers-psgo-dev_1.7.1+ds1-1_all.deb\nSize: 24600\nMD5sum: c7d2c142cd3bb2444d48f8167b98eba3\nSHA256: 33745079a813b397dc36b001372ab60fa20cd87f51080bcfe0abc4350a378572"
+}

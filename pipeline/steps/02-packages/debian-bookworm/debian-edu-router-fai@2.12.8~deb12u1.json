@@ -1,0 +1,8 @@
+{
+  "package_id": "debian-edu-router-fai@2.12.8~deb12u1",
+  "homepage": "https://wiki.debian.org/DebianEdu/Router",
+  "maintainer": "Debian Edu Developers <debian-edu@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "91b81ef3cd55978cb1bb4d7c2a622390c1957463f6bb181c8519e233d09aeb54",
+  "raw_entry": "Package: debian-edu-router-fai\nSource: debian-edu-router\nVersion: 2.12.8~deb12u1\nInstalled-Size: 680\nMaintainer: Debian Edu Developers <debian-edu@lists.debian.org>\nArchitecture: all\nReplaces: debian-edu-router\nDepends: fai-server, ucf\nRecommends: binutils, dialog, squashfs-tools, xorriso\nBreaks: debian-edu-router\nDescription: FAI config space (et al.) for the Debian Edu Router system\nMulti-Arch: foreign\nHomepage: https://wiki.debian.org/DebianEdu/Router\nDescription-md5: 8392ad2e249eeafa20e9ed54214390e6\nSection: admin\nPriority: optional\nFilename: pool/main/d/debian-edu-router/debian-edu-router-fai_2.12.8~deb12u1_all.deb\nSize: 52676\nMD5sum: 026d4cbbde3d38b0b8f3b2ad87b548fc\nSHA256: 91b81ef3cd55978cb1bb4d7c2a622390c1957463f6bb181c8519e233d09aeb54"
+}

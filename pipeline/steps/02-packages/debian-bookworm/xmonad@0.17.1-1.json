@@ -1,0 +1,8 @@
+{
+  "package_id": "xmonad@0.17.1-1",
+  "homepage": "https://xmonad.org",
+  "maintainer": "Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f2aedea0cd9cda12af2fadafb650edbe6f5c26653ac14cf6628ca47250404251",
+  "raw_entry": "Package: xmonad\nVersion: 0.17.1-1\nInstalled-Size: 2823\nMaintainer: Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: xmonad-rebuild\nProvides: x-window-manager\nDepends: x11-utils, libc6 (>= 2.34), libffi8 (>= 3.4), libgmp10 (>= 2:6.2.1+dfsg1), libx11-6, libxext6, libxinerama1 (>= 2:1.1.4), libxrandr2 (>= 2:1.5.0), libxss1\nRecommends: libghc-xmonad-dev, libghc-xmonad-doc, xfonts-base\nSuggests: dmenu, gnome-session-flashback (>= 3.34)\nConflicts: xmonad-rebuild\nDescription: Lightweight X11 window manager written in Haskell\nHomepage: https://xmonad.org\nDescription-md5: a827bdbc621fa78a6624eb347265b935\nTag: implemented-in::haskell, interface::graphical, interface::x11,\n role::program, uitoolkit::xlib, x11::window-manager\nSection: x11\nPriority: optional\nFilename: pool/main/x/xmonad/xmonad_0.17.1-1_amd64.deb\nSize: 533352\nMD5sum: cdd67eecf85b0979a8a56429f08bb150\nSHA256: f2aedea0cd9cda12af2fadafb650edbe6f5c26653ac14cf6628ca47250404251"
+}

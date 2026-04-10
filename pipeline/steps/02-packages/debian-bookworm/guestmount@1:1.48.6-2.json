@@ -1,0 +1,8 @@
+{
+  "package_id": "guestmount@1:1.48.6-2",
+  "homepage": "http://libguestfs.org",
+  "maintainer": "Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5fb413431e08c5a47fc81627545fb206c6702fd368eee6dd29c57decc8af072c",
+  "raw_entry": "Package: guestmount\nSource: libguestfs\nVersion: 1:1.48.6-2\nInstalled-Size: 128\nMaintainer: Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libguestfs-tools (<< 1:1.46)\nDepends: libguestfs0 (= 1:1.48.6-2), libc6 (>= 2.34), libconfig9, libfuse2 (>= 2.8), libxml2 (>= 2.7.4)\nBreaks: libguestfs-tools (<< 1:1.46)\nDescription: FUSE-based mount utility for guest filesystems\nHomepage: http://libguestfs.org\nDescription-md5: d9ab2ac05b13c3f34584055d28da2275\nSection: admin\nPriority: optional\nFilename: pool/main/libg/libguestfs/guestmount_1.48.6-2_amd64.deb\nSize: 60692\nMD5sum: 6641a5dd64b34145f175408a4ea06aca\nSHA256: 5fb413431e08c5a47fc81627545fb206c6702fd368eee6dd29c57decc8af072c"
+}

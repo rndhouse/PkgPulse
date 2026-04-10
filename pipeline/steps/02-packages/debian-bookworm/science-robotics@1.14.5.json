@@ -1,0 +1,8 @@
+{
+  "package_id": "science-robotics@1.14.5",
+  "homepage": "https://wiki.debian.org/DebianScience/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3ab8df811c3c5ded4f09a7b3ae35a8b9de8462eeaa3ea006462cb042ec02d504",
+  "raw_entry": "Package: science-robotics\nSource: debian-science\nVersion: 1.14.5\nInstalled-Size: 31\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: science-config (= 1.14.5), science-tasks (= 1.14.5)\nRecommends: aseba, catkin-lint, catkin-tools, collada-urdf-tools, joint-state-publisher, jskeus, liburdfdom-tools, morse-simulator, mrgingham, octomap-tools, octovis, orca, pcl-ros-tools, ros-camera-calibration, ros-desktop, ros-desktop-full, ros-opencv-apps, ros-perception, ros-robot, ros-robot-state-publisher, ros-simulators, rosdiagnostic\nSuggests: arduino-ctags, arduino-mk, choreonoid, d-collide, gazebo9, gnuplot, joint-state-publisher-gui, libcoin-runtime, octave, ompl-demos, openhrp, openrave, openrtm, orocos-ocl, orocos-rtt, roboop, robot-player, rtnet, solid, vtk9, xenomai-runtime\nDescription: Debian Robotics packages\nHomepage: https://wiki.debian.org/DebianScience/\nDescription-md5: d50fef0e45adee17027409096f24dd18\nTag: field::physics, role::metapackage, suite::debian\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-science/science-robotics_1.14.5_all.deb\nSize: 10520\nMD5sum: c227ab85dc1ed7be9d74931925c1d38e\nSHA256: 3ab8df811c3c5ded4f09a7b3ae35a8b9de8462eeaa3ea006462cb042ec02d504"
+}

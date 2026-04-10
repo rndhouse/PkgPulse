@@ -1,0 +1,8 @@
+{
+  "package_id": "rbootd@3.1",
+  "homepage": "https://git.kernel.org/pub/scm/linux/kernel/git/deller/rbootd.git",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e029b96368bf956bf253bd2a20af1f1c7b19164112221c30e11d286033970879",
+  "raw_entry": "Package: rbootd\nVersion: 3.1\nInstalled-Size: 72\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: netbase, lsb-base, libc6 (>= 2.34), libpcap0.8 (>= 0.9.8)\nSuggests: bootparamd, nfs-server\nDescription: Remote Boot Daemon\nHomepage: https://git.kernel.org/pub/scm/linux/kernel/git/deller/rbootd.git\nDescription-md5: a6e4118566eae8c98e37cf847e892eb1\nTag: admin::boot, interface::daemon, network::server, network::service,\n role::program\nSection: net\nPriority: optional\nFilename: pool/main/r/rbootd/rbootd_3.1_amd64.deb\nSize: 21596\nMD5sum: 3b60016412c7bb7fdf33dd7a4e0b6242\nSHA256: e029b96368bf956bf253bd2a20af1f1c7b19164112221c30e11d286033970879"
+}

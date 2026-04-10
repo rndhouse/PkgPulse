@@ -1,0 +1,8 @@
+{
+  "package_id": "ppp@2.4.9-1+1.1+b1",
+  "homepage": "https://ppp.samba.org/",
+  "maintainer": "Chris Boot <bootc@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2497f9a22b5cc6bc198cc7a2878b0e013c59fd6c36490b8650e6434d393f7d82",
+  "raw_entry": "Package: ppp\nSource: ppp (2.4.9-1+1.1)\nVersion: 2.4.9-1+1.1+b1\nInstalled-Size: 1060\nMaintainer: Chris Boot <bootc@debian.org>\nArchitecture: amd64\nDepends: libpam-modules, libpam-runtime, procps, libc6 (>= 2.33), libcrypt1 (>= 1:4.1.0), libpam0g (>= 0.99.7.1), libpcap0.8 (>= 0.9.8), libssl3 (>= 3.0.0), libsystemd0\nBreaks: network-manager (<< 0.9.8.8-7~), network-manager-pptp (<< 0.9.8.4-3~), pppdcapiplugin (<< 1:3.25+dfsg1-3.4~)\nDescription: Point-to-Point Protocol (PPP) - daemon\nHomepage: https://ppp.samba.org/\nDescription-md5: 30c8068bb5c8dc59b8b1cfb452d03c8a\nTag: hardware::modem, implemented-in::c, interface::daemon, network::server,\n protocol::ip, protocol::ipv6, role::program, security::authentication,\n use::dialing, use::login, works-with::network-traffic\nSection: admin\nPriority: optional\nFilename: pool/main/p/ppp/ppp_2.4.9-1+1.1+b1_amd64.deb\nSize: 363880\nMD5sum: 620c778bc227ca7fefb5bbb1ccd393a9\nSHA256: 2497f9a22b5cc6bc198cc7a2878b0e013c59fd6c36490b8650e6434d393f7d82"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "pari-gp@2.15.2-1",
+  "homepage": "http://pari.math.u-bordeaux.fr",
+  "maintainer": "Bill Allombert <ballombe@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a9e75f6781f35af3044e4e3a726e01fde598343d1a380e3124a7466880bf5d27",
+  "raw_entry": "Package: pari-gp\nSource: pari\nVersion: 2.15.2-1\nInstalled-Size: 10275\nMaintainer: Bill Allombert <ballombe@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg1), libreadline8 (>= 6.0), libx11-6\nRecommends: pari-doc, pari-galdata, pari-elldata, pari-seadata\nSuggests: pari-gp2c, pari-galpol, pari-nflistdata\nDescription: PARI/GP Computer Algebra System binaries\nHomepage: http://pari.math.u-bordeaux.fr\nDescription-md5: f3f3e19e97fc49d96307dd88d802d215\nTag: field::mathematics, implemented-in::c, interface::shell,\n privacy::no-known-issues, role::program, science::calculation,\n scope::application, uitoolkit::ncurses, use::calculating,\n works-with-format::tex, works-with::text\nSection: math\nPriority: optional\nFilename: pool/main/p/pari/pari-gp_2.15.2-1_amd64.deb\nSize: 3835932\nMD5sum: bc03c6317716b89d9df4e4817cadcce9\nSHA256: a9e75f6781f35af3044e4e3a726e01fde598343d1a380e3124a7466880bf5d27"
+}

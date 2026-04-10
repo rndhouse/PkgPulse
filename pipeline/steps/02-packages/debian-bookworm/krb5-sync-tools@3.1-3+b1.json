@@ -1,0 +1,8 @@
+{
+  "package_id": "krb5-sync-tools@3.1-3+b1",
+  "homepage": "https://www.eyrie.org/~eagle/software/krb5-sync/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "59986fef7ca139eadb9ebaf73ad4dd61fc569e11379a3c26d1d0891cbe1df3ed",
+  "raw_entry": "Package: krb5-sync-tools\nSource: krb5-sync (3.1-3)\nVersion: 3.1-3+b1\nInstalled-Size: 135\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libipc-run-perl, libnet-remctl-perl, perl:any, libc6 (>= 2.26), libkadm5srv-mit12 (>= 1.18.2), libkrb5-3 (>= 1.10+dfsg~alpha1), libldap-2.5-0 (>= 2.5.4)\nRecommends: krb5-sync-plugin\nDescription: Kerberos Active Directory synchronization tools\nMulti-Arch: foreign\nHomepage: https://www.eyrie.org/~eagle/software/krb5-sync/\nDescription-md5: 321e8bf90afbc65e22865bf016e9bf26\nSection: net\nPriority: optional\nFilename: pool/main/k/krb5-sync/krb5-sync-tools_3.1-3+b1_amd64.deb\nSize: 54820\nMD5sum: 29264742062af8376cf9545a09fb2419\nSHA256: 59986fef7ca139eadb9ebaf73ad4dd61fc569e11379a3c26d1d0891cbe1df3ed"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "pacemaker-remote@2.1.5-1+deb12u1",
+  "homepage": "https://www.clusterlabs.org/",
+  "maintainer": "Debian HA Maintainers <debian-ha-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "ff49c7a594947b302f58d7faf3178e32c497065965410330ba7fb3e45e796e80",
+  "raw_entry": "Package: pacemaker-remote\nSource: pacemaker\nVersion: 2.1.5-1+deb12u1\nInstalled-Size: 211\nMaintainer: Debian HA Maintainers <debian-ha-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: pacemaker-common, pacemaker-resource-agents, libc6 (>= 2.34), libcrmcommon34 (>= 2.1.5), libcrmservice28 (>= 2.1.2), libglib2.0-0 (>= 2.16.0), libgnutls30 (>= 3.7.0), liblrmd28 (>= 2.1.1), libqb100 (>= 2.0.3), libstonithd26 (>= 2.1.4)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: pacemaker-cli-utils\nConflicts: pacemaker\nDescription: cluster resource manager proxy daemon for remote nodes\nHomepage: https://www.clusterlabs.org/\nDescription-md5: 7435d0ad3daf9d3c185461492d734fd0\nSection: admin\nPriority: optional\nFilename: pool/main/p/pacemaker/pacemaker-remote_2.1.5-1+deb12u1_amd64.deb\nSize: 117184\nMD5sum: 3938dfb9c18097916f5b4a333b46addc\nSHA256: ff49c7a594947b302f58d7faf3178e32c497065965410330ba7fb3e45e796e80"
+}

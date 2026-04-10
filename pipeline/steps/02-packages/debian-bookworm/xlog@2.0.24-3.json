@@ -1,0 +1,8 @@
+{
+  "package_id": "xlog@2.0.24-3",
+  "homepage": "https://xlog.nongnu.org/",
+  "maintainer": "Debian Hamradio Maintainers <debian-hams@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d8cd3f9fa4f873334a8be67c2bea32b829fe36cbc20d925ee038abe48fe0f128",
+  "raw_entry": "Package: xlog\nVersion: 2.0.24-3\nInstalled-Size: 490\nMaintainer: Debian Hamradio Maintainers <debian-hams@lists.debian.org>\nArchitecture: amd64\nDepends: xlog-data, libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.35.9), libgtk2.0-0 (>= 2.18.0), libhamlib4, libpango-1.0-0 (>= 1.18.0), libpangocairo-1.0-0 (>= 1.14.0)\nRecommends: shared-mime-info, xdg-utils\nSuggests: cwdaemon, extra-xdg-menus, glabels\nDescription: GTK+ Logging program for Hamradio Operators\nHomepage: https://xlog.nongnu.org/\nDescription-md5: 9c7c6c11b0b754cd8ce93d37f7f3fd6d\nTag: hardware::hamradio, implemented-in::c, interface::graphical,\n interface::x11, role::program, uitoolkit::gtk, x11::application\nSection: hamradio\nPriority: optional\nFilename: pool/main/x/xlog/xlog_2.0.24-3_amd64.deb\nSize: 164984\nMD5sum: 4f5c5572df07fc12982bdde49a436055\nSHA256: d8cd3f9fa4f873334a8be67c2bea32b829fe36cbc20d925ee038abe48fe0f128"
+}

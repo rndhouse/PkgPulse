@@ -1,0 +1,8 @@
+{
+  "package_id": "apf-firewall@9.7+rev1-7",
+  "homepage": "http://www.rfxn.com/projects/advanced-policy-firewall/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0f0eeafa531f481ff44f2dfb1e7f3d56c0ee3d45ce0913b4b9c311b12ed3aeb7",
+  "raw_entry": "Package: apf-firewall\nVersion: 9.7+rev1-7\nInstalled-Size: 269\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: iproute2, iptables, lsb-base, wget\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: easy iptables based firewall system\nHomepage: http://www.rfxn.com/projects/advanced-policy-firewall/\nDescription-md5: 70a27f6569ccb5b877ccae4716aa7104\nTag: admin::configuring, implemented-in::shell, interface::commandline,\n network::firewall, protocol::ip, role::program, scope::utility,\n security::firewall, use::configuring\nSection: net\nPriority: optional\nFilename: pool/main/a/apf-firewall/apf-firewall_9.7+rev1-7_all.deb\nSize: 99100\nMD5sum: d42ebbf62b417af8694071c7f13447ca\nSHA256: 0f0eeafa531f481ff44f2dfb1e7f3d56c0ee3d45ce0913b4b9c311b12ed3aeb7"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "xtables-addons-common@3.23-1",
+  "homepage": "https://inai.de/projects/xtables-addons/",
+  "maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e587e1ff9bbae0a1300021cb6424af757bfb7e09133146b7c4b3ae1b73c4dd15",
+  "raw_entry": "Package: xtables-addons-common\nSource: xtables-addons\nVersion: 3.23-1\nInstalled-Size: 502\nMaintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: xtables-addons-common-3.23\nDepends: perl:any, libc6 (>= 2.34), libxtables12 (>= 1.6.0+snapshot20161117)\nRecommends: libnet-cidr-lite-perl, unzip, wget, xtables-addons-dkms\nSuggests: libtext-csv-xs-perl\nDescription: Additional targets and matches for iptables [tools, libs]\nHomepage: https://inai.de/projects/xtables-addons/\nDescription-md5: 06c7344b8942d99cc487f7386cf00d9d\nSection: admin\nPriority: optional\nFilename: pool/main/x/xtables-addons/xtables-addons-common_3.23-1_amd64.deb\nSize: 62720\nMD5sum: 71ef0e014721cdc324a2012efbdb1cb9\nSHA256: e587e1ff9bbae0a1300021cb6424af757bfb7e09133146b7c4b3ae1b73c4dd15"
+}

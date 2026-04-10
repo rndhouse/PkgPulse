@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-headers-5.15.0-24-lowlatency@5.15.0-24.24",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "31c38f7cb93fb7802614cb5ef5b1c6a7b5bf5b1738f30fdc1d74e5e3f803e788",
+  "raw_entry": "Package: linux-headers-5.15.0-24-lowlatency\nArchitecture: amd64\nVersion: 5.15.0-24.24\nPriority: optional\nSection: devel\nSource: linux-lowlatency\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 23746\nProvides: linux-headers, linux-headers-3.0\nDepends: linux-lowlatency-headers-5.15.0-24, libc6 (>= 2.34), libelf1 (>= 0.142), libssl3 (>= 3.0.0~~alpha1), zlib1g (>= 1:1.2.3.3)\nFilename: pool/main/l/linux-lowlatency/linux-headers-5.15.0-24-lowlatency_5.15.0-24.24_amd64.deb\nSize: 2831906\nMD5sum: 536aa9c3e286494102bcff3c0cdfdfb6\nSHA1: 427cf85b8ad45a9fe9b25a5d2cf0903b7c2a4329\nSHA256: 31c38f7cb93fb7802614cb5ef5b1c6a7b5bf5b1738f30fdc1d74e5e3f803e788\nSHA512: cde1e2b3885339234e6ec151696748e4ef615305b54ae1ebd554d77f96378085700e07cffdeec570f5bcbe7ef8b813dd2273f53d9410c849689c57896e00b25a\nDescription: Linux kernel headers for version 5.15.0 on 64 bit x86 SMP\nDescription-md5: 0f988ac98fd8bc778106b244e72ae938"
+}

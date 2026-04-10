@@ -1,0 +1,8 @@
+{
+  "package_id": "acpi-call-dkms@1.2.2-2.1",
+  "homepage": "https://github.com/nix-community/acpi_call",
+  "maintainer": "Raphaël Halimi <raphael.halimi@gmail.com>",
+  "original_maintainer": null,
+  "sha256": "cc37a02230559935661d16cda513b66de79efe2eec26035382fb40158f06e7bc",
+  "raw_entry": "Package: acpi-call-dkms\nSource: acpi-call\nVersion: 1.2.2-2.1\nInstalled-Size: 50\nMaintainer: Raphaël Halimi <raphael.halimi@gmail.com>\nArchitecture: all\nProvides: acpi-call\nDepends: dkms (>= 3.0.3-4~)\nDescription: Kernel module that enables you to call ACPI methods\nHomepage: https://github.com/nix-community/acpi_call\nDescription-md5: 556ad288ffebae3f7e62898d0c7abd68\nSection: kernel\nPriority: optional\nFilename: pool/main/a/acpi-call/acpi-call-dkms_1.2.2-2.1_all.deb\nSize: 14408\nMD5sum: fcbdb7febe7f9b9a662ad0a95b59dedf\nSHA256: cc37a02230559935661d16cda513b66de79efe2eec26035382fb40158f06e7bc"
+}

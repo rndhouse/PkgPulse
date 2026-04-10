@@ -1,0 +1,8 @@
+{
+  "package_id": "retext@8.0.0-1",
+  "homepage": "https://github.com/retext-project/retext",
+  "maintainer": "Dmitry Shachnev <mitya57@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a19b0e8126013c8dbb85058cde92671ff7e31707406df39706ffe55cb0f5e02e",
+  "raw_entry": "Package: retext\nVersion: 8.0.0-1\nInstalled-Size: 773\nMaintainer: Dmitry Shachnev <mitya57@debian.org>\nArchitecture: all\nDepends: python3-markups (>= 2.0), python3-pyqt6, python3-chardet, python3-docutils, python3-markdown (>= 3.0), python3-pygments, python3:any\nRecommends: docutils-common (>= 0.10-3~), libjs-mathjax, python3-enchant, python3-pyqt6.qtwebengine, qt6-qpa-plugins, shared-mime-info\nSuggests: adwaita-icon-theme, gir1.2-glib-2.0, gsettings-desktop-schemas\nDescription: Simple text editor for Markdown and reStructuredText\nHomepage: https://github.com/retext-project/retext\nDescription-md5: 37b08b8d51524d665413d19af6179942\nTag: implemented-in::python, interface::graphical, interface::x11,\n role::program, uitoolkit::qt, use::editing, use::text-formatting,\n works-with-format::html, works-with-format::odf,\n works-with-format::pdf, works-with::text, x11::application\nSection: editors\nPriority: optional\nFilename: pool/main/r/retext/retext_8.0.0-1_all.deb\nSize: 188600\nMD5sum: a9c10c3c8573e48c6f626d841cf73626\nSHA256: a19b0e8126013c8dbb85058cde92671ff7e31707406df39706ffe55cb0f5e02e"
+}

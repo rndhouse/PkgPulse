@@ -1,0 +1,8 @@
+{
+  "package_id": "liblxqt-globalkeys1@1.2.0-1",
+  "homepage": "https://github.com/lxqt/lxqt-globalkeys",
+  "maintainer": "LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fe01cab7cdbaa795af13e6a9ce6cc8a66d707d0fb4ab31c18681f2ec69536ba9",
+  "raw_entry": "Package: liblxqt-globalkeys1\nSource: lxqt-globalkeys\nVersion: 1.2.0-1\nInstalled-Size: 102\nMaintainer: LXQt Packaging Team <pkg-lxqt-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: liblxqt-globalkeys0 (<< 0.99.0)\nDepends: libc6 (>= 2.14), libqt5core5a (>= 5.15.1), libqt5dbus5 (>= 5.0.2), libstdc++6 (>= 5)\nBreaks: liblxqt-globalkeys0 (<< 0.99.0)\nDescription: daemon used to register global keyboard shortcuts (shared libs)\nMulti-Arch: same\nHomepage: https://github.com/lxqt/lxqt-globalkeys\nDescription-md5: acc94226ed39dda478160762fa143cfd\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/lxqt-globalkeys/liblxqt-globalkeys1_1.2.0-1_amd64.deb\nSize: 30840\nMD5sum: 9d8989e0feaebbe10b7d2ef64627b9bd\nSHA256: fe01cab7cdbaa795af13e6a9ce6cc8a66d707d0fb4ab31c18681f2ec69536ba9"
+}

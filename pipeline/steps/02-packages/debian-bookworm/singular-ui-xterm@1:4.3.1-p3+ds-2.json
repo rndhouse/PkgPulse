@@ -1,0 +1,8 @@
+{
+  "package_id": "singular-ui-xterm@1:4.3.1-p3+ds-2",
+  "homepage": "https://www.singular.uni-kl.de/",
+  "maintainer": "Debian Math Team <team+math@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6d0884a625c441119c3d06f04d200c6ccf784bad86967ce351f73ae6cd0c6e41",
+  "raw_entry": "Package: singular-ui-xterm\nSource: singular\nVersion: 1:4.3.1-p3+ds-2\nInstalled-Size: 50\nMaintainer: Debian Math Team <team+math@tracker.debian.org>\nArchitecture: amd64\nReplaces: singular (<< 4)\nDepends: singular-ui (= 1:4.3.1-p3+ds-2), xterm, libc6 (>= 2.34), libsingular4m3n0 (>= 1:4.3.1-p3+ds)\nBreaks: singular (<< 4)\nDescription: Computer Algebra System for Polynomial Computations -- xterm user interface\nMulti-Arch: foreign\nHomepage: https://www.singular.uni-kl.de/\nDescription-md5: 96bd40910ae628930c7b3a100073ed4e\nTag: uitoolkit::ncurses\nSection: math\nPriority: optional\nFilename: pool/main/s/singular/singular-ui-xterm_4.3.1-p3+ds-2_amd64.deb\nSize: 14340\nMD5sum: 04a3a3ff1d79d95277e97975e6e2f43d\nSHA256: 6d0884a625c441119c3d06f04d200c6ccf784bad86967ce351f73ae6cd0c6e41"
+}

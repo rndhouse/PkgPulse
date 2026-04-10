@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-zaqar-ui@13.0.0-1",
+  "homepage": "https://github.com/openstack/zaqar-ui",
+  "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3ea00d4187740306a9f78efe3ddadeace3fd2a2ebeebb52870b271c1081e0509",
+  "raw_entry": "Package: python3-zaqar-ui\nSource: zaqar-ui\nVersion: 13.0.0-1\nInstalled-Size: 247\nMaintainer: Debian OpenStack <team+openstack@tracker.debian.org>\nArchitecture: all\nDepends: openstack-dashboard (>= 3:20.0.0+git2020.09.21.27036cc0eb), python3-babel, python3-django, python3-django-babel, python3-pbr, python3-zaqarclient, python3-django-horizon, python3:any\nBreaks: python3-django-horizon (<< 3:19.2.0-2~)\nDescription: OpenStack Queueing as a Service - Dashboard plugin\nHomepage: https://github.com/openstack/zaqar-ui\nDescription-md5: a431cd0059a8a988e704053d21b0ba78\nSection: python\nPriority: optional\nFilename: pool/main/z/zaqar-ui/python3-zaqar-ui_13.0.0-1_all.deb\nSize: 29024\nMD5sum: baad1ff511ed71b38b472403aba2f229\nSHA256: 3ea00d4187740306a9f78efe3ddadeace3fd2a2ebeebb52870b271c1081e0509"
+}

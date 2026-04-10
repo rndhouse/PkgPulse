@@ -1,0 +1,8 @@
+{
+  "package_id": "mailagent@1:3.1-106-1",
+  "homepage": null,
+  "maintainer": "Manoj Srivastava <srivasta@debian.org>",
+  "original_maintainer": null,
+  "sha256": "0fceafb3189e4f297238efc0b5b28fbe65a6c2c25beec5220f07869d7548f118",
+  "raw_entry": "Package: mailagent\nVersion: 1:3.1-106-1\nInstalled-Size: 1356\nMaintainer: Manoj Srivastava <srivasta@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), debconf (>= 1.2.0) | debconf-2.0, perl, libperl4-corelibs-perl, exim4 | postfix | sendmail | mail-transport-agent, libfile-fcntllock-perl\nDescription: automatic mail-processing tool and filter\nDescription-md5: 72aa1356b5be0989045069d985606928\nTag: devel::interpreter, implemented-in::perl, interface::commandline,\n mail::filters, role::program, scope::utility, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/m/mailagent/mailagent_3.1-106-1_amd64.deb\nSize: 363796\nMD5sum: fa38c9b0b4d2040e6d5b79a831765323\nSHA256: 0fceafb3189e4f297238efc0b5b28fbe65a6c2c25beec5220f07869d7548f118"
+}

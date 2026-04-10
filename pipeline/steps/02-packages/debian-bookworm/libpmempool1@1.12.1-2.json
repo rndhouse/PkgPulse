@@ -1,0 +1,8 @@
+{
+  "package_id": "libpmempool1@1.12.1-2",
+  "homepage": "https://pmem.io/pmdk/",
+  "maintainer": "Adam Borowski <kilobyte@angband.pl>",
+  "original_maintainer": null,
+  "sha256": "e2ec9490f8d9323248db8fb54c9610aee2007f2f123308b3d0262149d3eb11ea",
+  "raw_entry": "Package: libpmempool1\nSource: pmdk\nVersion: 1.12.1-2\nInstalled-Size: 378\nMaintainer: Adam Borowski <kilobyte@angband.pl>\nArchitecture: amd64\nDepends: libpmem1 (= 1.12.1-2), libc6 (>= 2.34), libdaxctl1 (>= 64), libndctl6 (>= 64)\nDescription: Persistent Memory pool management support library\nMulti-Arch: same\nHomepage: https://pmem.io/pmdk/\nDescription-md5: 75906050b58ab3e64d2442367bfb0470\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/pmdk/libpmempool1_1.12.1-2_amd64.deb\nSize: 129816\nMD5sum: 946b712b189b8af8c98392e08635ef3c\nSHA256: e2ec9490f8d9323248db8fb54c9610aee2007f2f123308b3d0262149d3eb11ea"
+}

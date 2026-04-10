@@ -1,0 +1,8 @@
+{
+  "package_id": "arpalert@2.0.12-6+b1",
+  "homepage": "https://www.arpalert.org/arpalert.html",
+  "maintainer": "Thorsten Alteholz <debian@alteholz.de>",
+  "original_maintainer": null,
+  "sha256": "01fdba837e902fee4e98c2fc3963bc8c57d782997906c52fd01f420880c330af",
+  "raw_entry": "Package: arpalert\nSource: arpalert (2.0.12-6)\nVersion: 2.0.12-6+b1\nInstalled-Size: 137\nMaintainer: Thorsten Alteholz <debian@alteholz.de>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libpcap0.8 (>= 0.9.8), adduser, ieee-data, lsb-base\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: monitor ARP changes in ethernet networks\nHomepage: https://www.arpalert.org/arpalert.html\nDescription-md5: 5d0285aec241d2216aad54760e4a3006\nTag: admin::monitoring, interface::daemon, protocol::ethernet, role::program,\n scope::utility\nSection: net\nPriority: optional\nFilename: pool/main/a/arpalert/arpalert_2.0.12-6+b1_amd64.deb\nSize: 44324\nMD5sum: e23ddf77d7314852859679c853505aff\nSHA256: 01fdba837e902fee4e98c2fc3963bc8c57d782997906c52fd01f420880c330af"
+}

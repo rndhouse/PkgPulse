@@ -1,0 +1,8 @@
+{
+  "package_id": "cairo-dock-gnome-integration-plug-in@3.4.1+git20201022.a0d3415c-1+b1",
+  "homepage": "http://www.glx-dock.org/",
+  "maintainer": "Debian Cairo-dock Maintainers <team+pkg-cairo-dock-devel@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e486d606107831128c71cb76e33b13a680cddf94a30e97445585e6ac6443b756",
+  "raw_entry": "Package: cairo-dock-gnome-integration-plug-in\nSource: cairo-dock-plug-ins (3.4.1+git20201022.a0d3415c-1)\nVersion: 3.4.1+git20201022.a0d3415c-1+b1\nInstalled-Size: 80\nMaintainer: Debian Cairo-dock Maintainers <team+pkg-cairo-dock-devel@tracker.debian.org>\nArchitecture: amd64\nReplaces: cairo-dock-gnome-integration-plugin (<< 2.4.0~2-1)\nDepends: libc6 (>= 2.4), libglib2.0-0 (>= 2.24.0), libgtk-3-0 (>= 3.0.0), sgml-base (>= 1.28), cairo-dock-plug-in-data (= 3.4.1+git20201022.a0d3415c-1)\nBreaks: cairo-dock-gnome-integration-plugin (<< 2.4.0~2-1)\nDescription: GNOME integration plug-in for Cairo-dock\nHomepage: http://www.glx-dock.org/\nDescription-md5: 5d30414c870311ba59ebe62041c770ac\nTag: role::plugin, uitoolkit::gtk\nSection: x11\nPriority: optional\nFilename: pool/main/c/cairo-dock-plug-ins/cairo-dock-gnome-integration-plug-in_3.4.1+git20201022.a0d3415c-1+b1_amd64.deb\nSize: 30352\nMD5sum: fe40a48e7301072f9b8279387b92d49d\nSHA256: e486d606107831128c71cb76e33b13a680cddf94a30e97445585e6ac6443b756"
+}

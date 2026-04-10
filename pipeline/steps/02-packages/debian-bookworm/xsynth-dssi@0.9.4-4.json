@@ -1,0 +1,8 @@
+{
+  "package_id": "xsynth-dssi@0.9.4-4",
+  "homepage": "http://dssi.sourceforge.net/",
+  "maintainer": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6861389649c2936e09d73127b18f569b0b227857465ae00aac59bddcfd353663",
+  "raw_entry": "Package: xsynth-dssi\nVersion: 0.9.4-4\nInstalled-Size: 394\nMaintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>\nArchitecture: amd64\nReplaces: dssi-plugin-xsynth\nProvides: dssi-plugin\nDepends: libc6 (>= 2.15), libcairo2 (>= 1.2.4), libglib2.0-0 (>= 2.37.3), libgtk2.0-0 (>= 2.8.0), liblo7 (>= 0.26~repack)\nConflicts: dssi-plugin-xsynth\nDescription: classic-analog (VCOs-VCF-VCA) style software synthesizer\nHomepage: http://dssi.sourceforge.net/\nDescription-md5: c94fa20e8dbb5ce0264dd5d3f6d0f158\nTag: implemented-in::c, interface::commandline, interface::graphical,\n interface::x11, role::plugin, role::program, sound::midi,\n uitoolkit::gtk, use::playing, works-with::audio, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/x/xsynth-dssi/xsynth-dssi_0.9.4-4_amd64.deb\nSize: 141604\nMD5sum: 1d4714443c8424a9617d3f13d693336d\nSHA256: 6861389649c2936e09d73127b18f569b0b227857465ae00aac59bddcfd353663"
+}

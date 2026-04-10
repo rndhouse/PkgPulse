@@ -1,0 +1,8 @@
+{
+  "package_id": "libgmpxx4ldbl@2:6.2.1+dfsg-3ubuntu1",
+  "homepage": "https://gmplib.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "sha256": "73e8145633a86c8f01466bb42c5b0734665268f7b2656e82365c1659525f7874",
+  "raw_entry": "Package: libgmpxx4ldbl\nArchitecture: amd64\nVersion: 2:6.2.1+dfsg-3ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: gmp\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 62\nDepends: libc6 (>= 2.4), libgcc-s1 (>= 3.3.1), libgmp10 (>= 2:6.2.1+dfsg), libstdc++6 (>= 5.2)\nConflicts: libgmp3, libgmpxx4\nReplaces: libgmp3\nFilename: pool/main/g/gmp/libgmpxx4ldbl_6.2.1+dfsg-3ubuntu1_amd64.deb\nSize: 9580\nMD5sum: 3165ed3513788df0ecfb5001d727e128\nSHA1: efe5e169216b1ef1b8b088aa90176781fc702305\nSHA256: 73e8145633a86c8f01466bb42c5b0734665268f7b2656e82365c1659525f7874\nSHA512: 02f85a6d968cb29f72abf7f8c4c54575b6546c8caa762f30341cad99951383d32adb8c6104be72f832c5a406221b71c9ab7551273639d04cb74f3e185fe2c904\nHomepage: https://gmplib.org/\nDescription: Multiprecision arithmetic library (C++ bindings)\nDescription-md5: 0066a3c29cda07ddd72dc17f19d92017"
+}

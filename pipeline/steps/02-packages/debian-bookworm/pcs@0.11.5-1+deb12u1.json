@@ -1,0 +1,8 @@
+{
+  "package_id": "pcs@0.11.5-1+deb12u1",
+  "homepage": "https://github.com/ClusterLabs/pcs",
+  "maintainer": "Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d6213d48157dc9940a5ad7c0265a87c0ae2bf23f0a027067c3f733ccc76b54e9",
+  "raw_entry": "Package: pcs\nVersion: 0.11.5-1+deb12u1\nInstalled-Size: 3197\nMaintainer: Debian HA Maintainers <debian-ha-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: libnss3-tools, psmisc, puma, python3:any, python3-dacite, python3-dateutil, python3-lxml, python3-openssl, python3-pkg-resources, python3-pycurl, python3-pyparsing, python3-tornado (>= 6.0.4), ruby, ruby-backports, ruby-childprocess, ruby-ethon, ruby-json, ruby-nio4r, ruby-sinatra\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: pacemaker (>= 2.0)\nConflicts: python3-pcs\nBreaks: pacemaker (<< 2.0)\nDescription: Pacemaker Configuration System\nHomepage: https://github.com/ClusterLabs/pcs\nDescription-md5: 9591f3d4966c2a44acf5838689dcc0c6\nSection: admin\nPriority: optional\nFilename: pool/main/p/pcs/pcs_0.11.5-1+deb12u1_all.deb\nSize: 494992\nMD5sum: 1bed1e0cf53f5f32d7aa0ad054286166\nSHA256: d6213d48157dc9940a5ad7c0265a87c0ae2bf23f0a027067c3f733ccc76b54e9"
+}

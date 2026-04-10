@@ -1,0 +1,8 @@
+{
+  "package_id": "qemubuilder@0.89",
+  "homepage": "https://wiki.debian.org/qemubuilder",
+  "maintainer": "Debian pbuilder maintenance team <team+pbuilder@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f68ebc14771ee7b8f039766298f00a3a6161507dc9a8c198307d067b5a4e3335",
+  "raw_entry": "Package: qemubuilder\nSource: cowdancer\nVersion: 0.89\nInstalled-Size: 114\nMaintainer: Debian pbuilder maintenance team <team+pbuilder@tracker.debian.org>\nArchitecture: amd64\nDepends: debootstrap, e2fsprogs, pbuilder, qemu-system | kvm, libc6 (>= 2.15)\nDescription: pbuilder using QEMU as backend\nHomepage: https://wiki.debian.org/qemubuilder\nDescription-md5: 31513dff9e10e1a3f94a0a85286a99bc\nTag: implemented-in::c, role::program, uitoolkit::ncurses\nSection: utils\nPriority: optional\nFilename: pool/main/c/cowdancer/qemubuilder_0.89_amd64.deb\nSize: 40684\nMD5sum: e65293b20d66a7b093f5785296a84cfd\nSHA256: f68ebc14771ee7b8f039766298f00a3a6161507dc9a8c198307d067b5a4e3335"
+}

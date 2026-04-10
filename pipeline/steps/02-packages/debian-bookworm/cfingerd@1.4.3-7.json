@@ -1,0 +1,8 @@
+{
+  "package_id": "cfingerd@1.4.3-7",
+  "homepage": "https://www.infodrom.org/projects/cfingerd/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7700ae845feef9e5093b2bfde8effa54fdc57760694c3699d1967940e6061f30",
+  "raw_entry": "Package: cfingerd\nVersion: 1.4.3-7\nInstalled-Size: 177\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nProvides: finger-server\nDepends: libc6 (>= 2.34), update-inetd, netbase\nConflicts: finger-server\nDescription: configurable finger daemon\nHomepage: https://www.infodrom.org/projects/cfingerd/\nDescription-md5: c59ae5f8fe9f252bf9fbf651bcf214b8\nTag: interface::daemon, network::server, network::service, protocol::finger,\n role::program, use::scanning, works-with::people\nSection: net\nPriority: optional\nFilename: pool/main/c/cfingerd/cfingerd_1.4.3-7_amd64.deb\nSize: 75140\nMD5sum: f29181ab6ee9eee9f1dd9c6c47e2b82c\nSHA256: 7700ae845feef9e5093b2bfde8effa54fdc57760694c3699d1967940e6061f30"
+}

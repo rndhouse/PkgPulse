@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-krb5@4.11-1build1",
+  "homepage": "https://www.eyrie.org/~eagle/software/pam-krb5/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Russ Allbery <rra@debian.org>",
+  "sha256": "f75a64adbea52e9c578016f8d5bfa85c41b4e5aa4f0115ada62c47a4546cbc83",
+  "raw_entry": "Package: libpam-krb5\nArchitecture: amd64\nVersion: 4.11-1build1\nMulti-Arch: same\nPriority: optional\nSection: net\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Russ Allbery <rra@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 168\nDepends: krb5-config, libpam-runtime, libpam0g (>= 0.99.7.1), libc6 (>= 2.33), libkrb5-3 (>= 1.10.2+dfsg)\nConflicts: libpam-heimdal\nFilename: pool/main/libp/libpam-krb5/libpam-krb5_4.11-1build1_amd64.deb\nSize: 83790\nMD5sum: 023dab729e921b28bbf3b68359833a35\nSHA1: 3122e0dce07dc25a79bf804845b94d7b27efa352\nSHA256: f75a64adbea52e9c578016f8d5bfa85c41b4e5aa4f0115ada62c47a4546cbc83\nSHA512: 10cd5af7b0f9ea3c46f5e9f660b46a97f92c5ca2c18fa504e7ad9d8f1646bacb181f12a0055b3e8ed25ab694fc5d149cd956e5ab1022d625a92f9360d9477420\nHomepage: https://www.eyrie.org/~eagle/software/pam-krb5/\nDescription: PAM module for MIT Kerberos\nDescription-md5: 9a55be1ab4c79745fc72cfd7ff8deebb"
+}

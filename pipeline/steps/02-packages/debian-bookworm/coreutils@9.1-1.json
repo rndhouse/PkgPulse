@@ -1,0 +1,8 @@
+{
+  "package_id": "coreutils@9.1-1",
+  "homepage": "http://gnu.org/software/coreutils",
+  "maintainer": "Michael Stone <mstone@debian.org>",
+  "original_maintainer": null,
+  "sha256": "61038f857e346e8500adf53a2a0a20859f4d3a3b51570cc876b153a2d51a3091",
+  "raw_entry": "Package: coreutils\nVersion: 9.1-1\nEssential: yes\nInstalled-Size: 18062\nMaintainer: Michael Stone <mstone@debian.org>\nArchitecture: amd64\nPre-Depends: libacl1 (>= 2.2.23), libattr1 (>= 1:2.4.44), libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg1), libselinux1 (>= 3.1~)\nDescription: GNU core utilities\nMulti-Arch: foreign\nHomepage: http://gnu.org/software/coreutils\nDescription-md5: d0d975dec3625409d24be1238cede238\nTag: admin::configuring, implemented-in::c, interface::commandline,\n role::program, scope::utility, suite::gnu, works-with::file\nSection: utils\nPriority: required\nFilename: pool/main/c/coreutils/coreutils_9.1-1_amd64.deb\nSize: 2896560\nMD5sum: 422d5a39db59ce199e9588ac35167081\nSHA256: 61038f857e346e8500adf53a2a0a20859f4d3a3b51570cc876b153a2d51a3091"
+}

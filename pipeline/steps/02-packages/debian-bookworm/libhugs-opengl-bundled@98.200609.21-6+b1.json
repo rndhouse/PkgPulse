@@ -1,0 +1,8 @@
+{
+  "package_id": "libhugs-opengl-bundled@98.200609.21-6+b1",
+  "homepage": "https://www.haskell.org/hugs/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "2d1774a6e98eed79e74c13489352f501f1eba3c679b681f66bef3d9b14a3e8f6",
+  "raw_entry": "Package: libhugs-opengl-bundled\nSource: hugs98 (98.200609.21-6)\nVersion: 98.200609.21-6+b1\nInstalled-Size: 1459\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nProvides: libhugs-opengl\nDepends: libc6 (>= 2.2.5), libgl1, libglu1-mesa | libglu1, hugs (= 98.200609.21-6+b1), libhugs-base\nConflicts: libhugs-opengl\nDescription: Binding for the OpenGL graphics system\nHomepage: https://www.haskell.org/hugs/\nDescription-md5: 852a4016eab7610d8972248a59a2c6c1\nTag: devel::lang:haskell, devel::library, implemented-in::haskell,\n role::devel-lib, x11::library\nSection: haskell\nPriority: optional\nFilename: pool/main/h/hugs98/libhugs-opengl-bundled_98.200609.21-6+b1_amd64.deb\nSize: 127828\nMD5sum: 0b6b92a6921065f1c9544ad6fc590b55\nSHA256: 2d1774a6e98eed79e74c13489352f501f1eba3c679b681f66bef3d9b14a3e8f6"
+}

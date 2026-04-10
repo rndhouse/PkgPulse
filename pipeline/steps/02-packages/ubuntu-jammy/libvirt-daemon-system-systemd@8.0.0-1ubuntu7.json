@@ -1,0 +1,8 @@
+{
+  "package_id": "libvirt-daemon-system-systemd@8.0.0-1ubuntu7",
+  "homepage": "https://libvirt.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>",
+  "sha256": "af6269cd33aa334c36dbae1d6d92104482112fcc4ee6dffb3abf062cd0d4b332",
+  "raw_entry": "Package: libvirt-daemon-system-systemd\nArchitecture: all\nVersion: 8.0.0-1ubuntu7\nMulti-Arch: foreign\nPriority: optional\nSection: admin\nSource: libvirt\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Libvirt Maintainers <pkg-libvirt-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 194\nDepends: systemd-container, systemd-sysv\nConflicts: libvirt-daemon-system-sysv\nFilename: pool/main/libv/libvirt/libvirt-daemon-system-systemd_8.0.0-1ubuntu7_all.deb\nSize: 71546\nMD5sum: 8d7dcc84282e6365c42a5202b53449e0\nSHA1: 98fbd90c4638e4e49dad858f740e1b523a546ed6\nSHA256: af6269cd33aa334c36dbae1d6d92104482112fcc4ee6dffb3abf062cd0d4b332\nSHA512: d09543f8b3cfe291b506e908c3a175a772330fbf5bf03a1122310aa1f3bb05abdc095e7362cd3d0f9d1e82b9e8921e548ceb3d1f52db3d63d42d665cc096747c\nHomepage: https://libvirt.org/\nDescription: Libvirt daemon configuration files (systemd)\nDescription-md5: 39feb9843e742a2624599f333f4287ae"
+}

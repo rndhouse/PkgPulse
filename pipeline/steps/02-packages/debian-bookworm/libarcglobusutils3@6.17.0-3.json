@@ -1,0 +1,8 @@
+{
+  "package_id": "libarcglobusutils3@6.17.0-3",
+  "homepage": "http://www.nordugrid.org",
+  "maintainer": "Mattias Ellert <mattias.ellert@physics.uu.se>",
+  "original_maintainer": null,
+  "sha256": "5ccecf996943c941d9122b7e7335203f175d6d5e7c74f21018142c13d8423e3e",
+  "raw_entry": "Package: libarcglobusutils3\nSource: nordugrid-arc\nVersion: 6.17.0-3\nInstalled-Size: 61\nMaintainer: Mattias Ellert <mattias.ellert@physics.uu.se>\nArchitecture: amd64\nReplaces: nordugrid-arc-plugins-globus (<< 6.5.0~)\nDepends: libarccommon3v5 (= 6.17.0-3), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libglibmm-2.4-1v5 (>= 2.66.5), libglobus-common0 (>= 17), libglobus-gsi-callback0 (>= 4), libglobus-gssapi-gsi4 (>= 13), libstdc++6 (>= 5.2)\nBreaks: nordugrid-arc-plugins-globus (<< 6.5.0~)\nDescription: ARC Globus plugins common libraries\nHomepage: http://www.nordugrid.org\nDescription-md5: c1af8ec320c56fa6f09d86e8a033ebd2\nSection: net\nPriority: optional\nFilename: pool/main/n/nordugrid-arc/libarcglobusutils3_6.17.0-3_amd64.deb\nSize: 18044\nMD5sum: 2efc21175e4bbce5843fb50179c3e182\nSHA256: 5ccecf996943c941d9122b7e7335203f175d6d5e7c74f21018142c13d8423e3e"
+}

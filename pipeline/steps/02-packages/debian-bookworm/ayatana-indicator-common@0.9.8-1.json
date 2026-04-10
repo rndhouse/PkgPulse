@@ -1,0 +1,8 @@
+{
+  "package_id": "ayatana-indicator-common@0.9.8-1",
+  "homepage": "https://github.com/AyatanaIndicators/libayatana-common",
+  "maintainer": "Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "80270caf74077d18f6d3696aea8064706f863c82d0936e5bd6b1cee67b494a72",
+  "raw_entry": "Package: ayatana-indicator-common\nSource: libayatana-common\nVersion: 0.9.8-1\nInstalled-Size: 425\nMaintainer: Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>\nArchitecture: all\nDepends: dconf-gsettings-backend | gsettings-backend\nBreaks: ayatana-indicator-application (<< 0.8.0), ayatana-indicator-datetime (<< 0.8.0), ayatana-indicator-display (<< 0.8.0), ayatana-indicator-keyboard (<< 0.7.90), ayatana-indicator-messages (<< 0.8.0), ayatana-indicator-notifications (<< 0.8.0), ayatana-indicator-power (<< 2.1.0), ayatana-indicator-printers (<< 0.8.0), ayatana-indicator-session (<< 0.8.0), ayatana-indicator-sound (<< 0.8.0)\nDescription: Ayatana System Indicators' common files\nMulti-Arch: foreign\nHomepage: https://github.com/AyatanaIndicators/libayatana-common\nDescription-md5: c03cc4b2926a80bb3b2b7572fe12b193\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/liba/libayatana-common/ayatana-indicator-common_0.9.8-1_all.deb\nSize: 20184\nMD5sum: 446283f8f86765d2b87c0c49922cbeac\nSHA256: 80270caf74077d18f6d3696aea8064706f863c82d0936e5bd6b1cee67b494a72"
+}

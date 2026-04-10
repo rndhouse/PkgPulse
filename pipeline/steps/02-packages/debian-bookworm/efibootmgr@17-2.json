@@ -1,0 +1,8 @@
+{
+  "package_id": "efibootmgr@17-2",
+  "homepage": null,
+  "maintainer": "Debian UEFI Maintainers <debian-efi@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8eb29bcc1bfd4df25b2817915a056ac81812a418867e7737575b6eecdf58265f",
+  "raw_entry": "Package: efibootmgr\nVersion: 17-2\nInstalled-Size: 87\nMaintainer: Debian UEFI Maintainers <debian-efi@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libefiboot1 (>= 37), libefivar1 (>= 37), libpopt0 (>= 1.14)\nDescription: Interact with the EFI Boot Manager\nMulti-Arch: foreign\nDescription-md5: 369972310544ed380f184ea38af94a83\nTag: admin::boot, interface::commandline, role::program, scope::utility,\n use::configuring\nSection: admin\nPriority: optional\nFilename: pool/main/e/efibootmgr/efibootmgr_17-2_amd64.deb\nSize: 27572\nMD5sum: 3181a5bb6be70765d00fe6c084ac47d3\nSHA256: 8eb29bcc1bfd4df25b2817915a056ac81812a418867e7737575b6eecdf58265f"
+}

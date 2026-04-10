@@ -1,0 +1,8 @@
+{
+  "package_id": "libgsl27@2.7.1+dfsg-5+deb12u1",
+  "homepage": "https://www.gnu.org/software/gsl",
+  "maintainer": "Dirk Eddelbuettel <edd@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7a2ac4431a1bfa2e1776961d4f3d82d6b660fc3fa62e7bfbc4a14aaf013fa422",
+  "raw_entry": "Package: libgsl27\nSource: gsl\nVersion: 2.7.1+dfsg-5+deb12u1\nInstalled-Size: 2937\nMaintainer: Dirk Eddelbuettel <edd@debian.org>\nArchitecture: amd64\nReplaces: gsl, libgsl0 (<= 1.9-4), libgsl0ldbl (<= 1.16+dfsg-4)\nDepends: libc6 (>= 2.35), libgslcblas0 (= 2.7.1+dfsg-5+deb12u1)\nSuggests: gsl-ref-psdoc | gsl-doc-pdf | gsl-doc-info | gsl-ref-html\nConflicts: gsl, libgsl0, libgsl0ldbl\nBreaks: libgsl25\nDescription: GNU Scientific Library (GSL) -- library package\nMulti-Arch: same\nHomepage: https://www.gnu.org/software/gsl\nDescription-md5: 62750ac09428d38c26408b7d740e75a8\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gsl/libgsl27_2.7.1+dfsg-5+deb12u1_amd64.deb\nSize: 940700\nMD5sum: 73e58baee85050a86b838cbf31e966c6\nSHA256: 7a2ac4431a1bfa2e1776961d4f3d82d6b660fc3fa62e7bfbc4a14aaf013fa422"
+}

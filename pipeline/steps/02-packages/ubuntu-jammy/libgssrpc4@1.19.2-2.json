@@ -1,0 +1,8 @@
+{
+  "package_id": "libgssrpc4@1.19.2-2",
+  "homepage": "http://web.mit.edu/kerberos/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Sam Hartman <hartmans@debian.org>",
+  "sha256": "170d6208db2eb21123faa675efdaaaedd9cdb783a2c6dbacf7c3d335f822ffc2",
+  "raw_entry": "Package: libgssrpc4\nArchitecture: amd64\nVersion: 1.19.2-2\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: krb5\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Sam Hartman <hartmans@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 231\nDepends: libc6 (>= 2.15), libgssapi-krb5-2 (>= 1.17)\nSuggests: krb5-doc, krb5-user\nFilename: pool/main/k/krb5/libgssrpc4_1.19.2-2_amd64.deb\nSize: 58434\nMD5sum: fedabc45fe3a7e4384c586c8b7655034\nSHA1: c5d838602aa430fdcaab2f8b281ad8130a02e87e\nSHA256: 170d6208db2eb21123faa675efdaaaedd9cdb783a2c6dbacf7c3d335f822ffc2\nSHA512: 4e74405d2689e863610241731742da40c9819539f60b03baa3c802521b7fc923dd025e39d6be38f135d3c40a3c27de82c472fe047694c01f54b6f6749bd2671b\nHomepage: http://web.mit.edu/kerberos/\nDescription: MIT Kerberos runtime libraries - GSS enabled ONCRPC\nDescription-md5: f18b3ce27893cc2b96de6c617dc25d94"
+}

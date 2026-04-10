@@ -1,0 +1,8 @@
+{
+  "package_id": "rinetd@0.73-1",
+  "homepage": "https://github.com/samhocevar/rinetd",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3ab81e6c9539b6f06c467669d79c93a14fece54caa757ef8c5d95b5324183749",
+  "raw_entry": "Package: rinetd\nVersion: 0.73-1\nInstalled-Size: 92\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), lsb-base, procps\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: Internet TCP/UDP redirection server\nHomepage: https://github.com/samhocevar/rinetd\nDescription-md5: 8dac5ee2b41807fbb019c9a677df0040\nTag: interface::daemon, network::server, network::service, role::program,\n use::proxying\nSection: net\nPriority: optional\nFilename: pool/main/r/rinetd/rinetd_0.73-1_amd64.deb\nSize: 27380\nMD5sum: 659ceaf7f079b6d1c65c10772593e820\nSHA256: 3ab81e6c9539b6f06c467669d79c93a14fece54caa757ef8c5d95b5324183749"
+}

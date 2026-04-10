@@ -1,0 +1,8 @@
+{
+  "package_id": "grml2usb@0.19.2",
+  "homepage": "https://grml.org/grml2usb/",
+  "maintainer": "Grml Team <team@grml.org>",
+  "original_maintainer": null,
+  "sha256": "334bb8b3ccf340aed97dad08d924abb9120d400bb6755b455e12282396ec2a1a",
+  "raw_entry": "Package: grml2usb\nVersion: 0.19.2\nInstalled-Size: 276\nMaintainer: Grml Team <team@grml.org>\nArchitecture: amd64\nDepends: kmod, mtools, python3, python3-parted, rsync, syslinux | grub-pc-bin, syslinux | grub2-common\nRecommends: isolinux (>= 3:6.03+dfsg-5+deb8u1~), syslinux, syslinux-utils, xorriso | genisoimage\nDescription: install Grml system / ISO to usb device\nHomepage: https://grml.org/grml2usb/\nDescription-md5: 6f19a2b4627bb17b0c1aa25658a7bf94\nSection: admin\nPriority: optional\nFilename: pool/main/g/grml2usb/grml2usb_0.19.2_amd64.deb\nSize: 206100\nMD5sum: 1669b2b45a48a8b7bce22bb4885950ce\nSHA256: 334bb8b3ccf340aed97dad08d924abb9120d400bb6755b455e12282396ec2a1a"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "im-config@0.50-2",
+  "homepage": "https://salsa.debian.org/input-method-team/im-config",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Input Method Team <debian-input-method@lists.debian.org>",
+  "sha256": "76fce72de88bef83a9d19fd914d2f80588a8f43a72b64a6d2188ffe3c41022e9",
+  "raw_entry": "Package: im-config\nArchitecture: all\nVersion: 0.50-2\nPriority: optional\nSection: x11\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Input Method Team <debian-input-method@lists.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 364\nProvides: im-switch\nDepends: gettext-base\nRecommends: x11-common, zenity | kdialog | kde-baseapps-bin (<< 4:16.08.3-2~) | whiptail\nConflicts: im-switch\nFilename: pool/main/i/im-config/im-config_0.50-2_all.deb\nSize: 27954\nMD5sum: de2ad94e7c6c022f8ad1eb6ce19f5eab\nSHA1: 00e468d1387a04be994724f1832fbf5836f3eda2\nSHA256: 76fce72de88bef83a9d19fd914d2f80588a8f43a72b64a6d2188ffe3c41022e9\nSHA512: 0736ff64730f3908e98dda6e7caf187e69b5862d881468306b7b10e42aa715982b7d343be7342e0b2b1a8a96b5ff2c86846acb55144565e89ea1e585228ba86c\nHomepage: https://salsa.debian.org/input-method-team/im-config\nDescription: Input method configuration framework\nTask: ubuntu-desktop-minimal, ubuntu-desktop, kubuntu-desktop, kubuntu-full, xubuntu-desktop, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi\nDescription-md5: 9445a1f2f884ad29ea2f4b0692472110"
+}

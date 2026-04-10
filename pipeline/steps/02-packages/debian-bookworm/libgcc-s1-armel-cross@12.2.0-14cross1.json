@@ -1,0 +1,8 @@
+{
+  "package_id": "libgcc-s1-armel-cross@12.2.0-14cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "733084ab5f3b7cbe49a4dd35a817d13cdd8715fcb750c579b776437e05dca8e6",
+  "raw_entry": "Package: libgcc-s1-armel-cross\nSource: gcc-12-cross (15)\nVersion: 12.2.0-14cross1\nInstalled-Size: 171\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nReplaces: libgcc1-armel-cross (<< 1:10)\nProvides: libgcc-s1-armel-dcv1, libgcc1-armel-cross (= 1:12.2.0-14)\nDepends: gcc-12-cross-base (>= 12.2.0-14), libc6-armel-cross (>= 2.36)\nBreaks: libgcc1-armel-cross (<< 1:10)\nDescription: GCC support library (armel)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: 8771c736c3d986a94c65167d73ff74bc\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross/libgcc-s1-armel-cross_12.2.0-14cross1_all.deb\nSize: 38432\nMD5sum: da84b19553177af6a8b7dffb231583b0\nSHA256: 733084ab5f3b7cbe49a4dd35a817d13cdd8715fcb750c579b776437e05dca8e6"
+}

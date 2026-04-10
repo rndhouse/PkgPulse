@@ -1,0 +1,8 @@
+{
+  "package_id": "crossbuild-essential-ppc64el@12.9",
+  "homepage": null,
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5c851eea32df15beeb3417743a58a4d00975390a03eed19f436f57dc4de76bb1",
+  "raw_entry": "Package: crossbuild-essential-ppc64el\nSource: build-essential\nVersion: 12.9\nInstalled-Size: 15\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: all\nDepends: gcc-powerpc64le-linux-gnu (>= 4:10.2) | gcc:ppc64el, g++-powerpc64le-linux-gnu (>= 4:10.2) | g++:ppc64el, dpkg-cross\nDescription: Informational list of cross-build-essential packages\nDescription-md5: 9b2629bcd07961cfcb27934f1371078a\nSection: devel\nPriority: optional\nFilename: pool/main/b/build-essential/crossbuild-essential-ppc64el_12.9_all.deb\nSize: 6716\nMD5sum: 672addcaf516ed56fa5886119c33244d\nSHA256: 5c851eea32df15beeb3417743a58a4d00975390a03eed19f436f57dc4de76bb1"
+}

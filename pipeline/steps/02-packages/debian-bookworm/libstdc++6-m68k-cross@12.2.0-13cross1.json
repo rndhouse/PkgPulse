@@ -1,0 +1,8 @@
+{
+  "package_id": "libstdc++6-m68k-cross@12.2.0-13cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "54ed2e6b6e5c9b69b80bdf18f45071ea801cbb9c10842fda81760546056f2658",
+  "raw_entry": "Package: libstdc++6-m68k-cross\nSource: gcc-12-cross-ports (12)\nVersion: 12.2.0-13cross1\nInstalled-Size: 2054\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nReplaces: libstdc++6-12-dbg-m68k-cross (<< 4.9.0-3)\nProvides: libstdc++6-m68k-dcv1\nDepends: gcc-12-cross-base-ports (= 12.2.0-13cross1), libc6-m68k-cross (>= 2.36), libgcc-s2-m68k-cross\nConflicts: scim (<< 1.4.2-1)\nDescription: GNU Standard C++ Library v3 (m68k)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-13)\nDescription-md5: 86c0319c80b8069fd15ae0b53e3afd64\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-ports/libstdc++6-m68k-cross_12.2.0-13cross1_all.deb\nSize: 570916\nMD5sum: af11ceea6067926a0386c8df182c160c\nSHA256: 54ed2e6b6e5c9b69b80bdf18f45071ea801cbb9c10842fda81760546056f2658"
+}

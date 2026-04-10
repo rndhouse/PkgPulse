@@ -1,0 +1,8 @@
+{
+  "package_id": "libparpack2@3.8.0-3",
+  "homepage": "https://github.com/opencollab/arpack-ng",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ab9d9a693d38cf86412a64e563df0a0a77b15d214402283ff53424602822d168",
+  "raw_entry": "Package: libparpack2\nSource: arpack\nVersion: 3.8.0-3\nInstalled-Size: 308\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libarpack2 (>= 2.1), libblas3 | libblas.so.3, libc6 (>= 2.29), libgfortran5 (>= 8), liblapack3 | liblapack.so.3, libopenmpi3 (>= 4.1.4)\nDescription: Parallel subroutines to solve large scale eigenvalue problems\nMulti-Arch: same\nHomepage: https://github.com/opencollab/arpack-ng\nDescription-md5: bc61facdca0e5843df473acefb3f632d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/a/arpack/libparpack2_3.8.0-3_amd64.deb\nSize: 98076\nMD5sum: 6f61dfb2866e4ac045068004c027afaf\nSHA256: ab9d9a693d38cf86412a64e563df0a0a77b15d214402283ff53424602822d168"
+}

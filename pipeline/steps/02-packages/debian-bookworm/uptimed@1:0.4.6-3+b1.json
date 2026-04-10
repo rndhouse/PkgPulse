@@ -1,0 +1,8 @@
+{
+  "package_id": "uptimed@1:0.4.6-3+b1",
+  "homepage": "https://github.com/rpodgorny/uptimed",
+  "maintainer": "Axel Beckert <abe@debian.org>",
+  "original_maintainer": null,
+  "sha256": "6be96c0d142be9607de1a5e7a6fd4bfae1ee1e75eb622914633db55439e29990",
+  "raw_entry": "Package: uptimed\nSource: uptimed (1:0.4.6-3)\nVersion: 1:0.4.6-3+b1\nInstalled-Size: 201\nMaintainer: Axel Beckert <abe@debian.org>\nArchitecture: amd64\nReplaces: libuptimed-dev, libuptimed0\nProvides: libuptimed-dev, libuptimed0\nDepends: debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34)\nPre-Depends: init-system-helpers (>= 1.54~)\nBreaks: libuptimed-dev, libuptimed0\nDescription: daemon to track uptimes, especially the high ones\nHomepage: https://github.com/rpodgorny/uptimed\nDescription-md5: 71fa1996535cf8984ac1ddc3ccbd8934\nTag: admin::monitoring, admin::power-management, implemented-in::c,\n interface::commandline, interface::daemon, role::program,\n scope::utility, use::timekeeping\nSection: utils\nPriority: optional\nFilename: pool/main/u/uptimed/uptimed_0.4.6-3+b1_amd64.deb\nSize: 48800\nMD5sum: 1fc17f34eb598adddf477bfbfda1d3bb\nSHA256: 6be96c0d142be9607de1a5e7a6fd4bfae1ee1e75eb622914633db55439e29990"
+}

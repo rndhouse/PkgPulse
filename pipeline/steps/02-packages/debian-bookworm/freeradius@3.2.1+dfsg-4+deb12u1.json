@@ -1,0 +1,8 @@
+{
+  "package_id": "freeradius@3.2.1+dfsg-4+deb12u1",
+  "homepage": "http://www.freeradius.org/",
+  "maintainer": "Debian FreeRADIUS Packaging Team <pkg-freeradius-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "be127bbe63df6c9ae878da2a940c300dcc2af1c003ec489dd73e9461108d8565",
+  "raw_entry": "Package: freeradius\nVersion: 3.2.1+dfsg-4+deb12u1\nInstalled-Size: 2393\nMaintainer: Debian FreeRADIUS Packaging Team <pkg-freeradius-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: radius-server\nDepends: freeradius-common, freeradius-config, libfreeradius3 (= 3.2.1+dfsg-4+deb12u1), lsb-base, libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libct4 (>= 0.64), libgdbm6 (>= 1.16), libjson-c5 (>= 0.15), libpam0g (>= 0.99.7.1), libperl5.36 (>= 5.36.0), libreadline8 (>= 6.0), libsqlite3-0 (>= 3.7.15), libssl3 (>= 3.0.0), libsystemd0, libtalloc2 (>= 2.0.4~git20101213), libwbclient0 (>= 2:4.2.1+dfsg)\nRecommends: freeradius-utils\nSuggests: freeradius-krb5, freeradius-ldap, freeradius-mysql, freeradius-postgresql, freeradius-python3, snmp\nDescription: high-performance and highly configurable RADIUS server\nHomepage: http://www.freeradius.org/\nDescription-md5: 8f93db923be1449fe3d8c09996bd75e7\nTag: implemented-in::c, interface::daemon, network::server, protocol::radius,\n role::program, security::authentication, works-with::db\nSection: net\nPriority: optional\nFilename: pool/main/f/freeradius/freeradius_3.2.1+dfsg-4+deb12u1_amd64.deb\nSize: 632344\nMD5sum: 10413de11768d6a2044ddac9a248cf0f\nSHA256: be127bbe63df6c9ae878da2a940c300dcc2af1c003ec489dd73e9461108d8565"
+}

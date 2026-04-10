@@ -1,0 +1,8 @@
+{
+  "package_id": "2to3@3.11.2-1",
+  "homepage": "https://www.python.org/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "2d695b380012d539ec7b40d15baab81ed671523f7a36ea7096a379528e878b75",
+  "raw_entry": "Package: 2to3\nSource: python3-defaults\nVersion: 3.11.2-1\nInstalled-Size: 31\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: all\nReplaces: python (<< 2.7.14-4)\nDepends: python3-lib2to3 (>= 3.11.2-1~), python3 (>= 3.11.2-1)\nBreaks: python (<< 2.7.14-4)\nDescription: 2to3 binary using python3\nMulti-Arch: foreign\nHomepage: https://www.python.org/\nDescription-md5: 1ead01c990da218c602e6afc000e1598\nSection: python\nPriority: optional\nFilename: pool/main/p/python3-defaults/2to3_3.11.2-1_all.deb\nSize: 10000\nMD5sum: 32687ee3cb3bcacedb34a35bb582a78a\nSHA256: 2d695b380012d539ec7b40d15baab81ed671523f7a36ea7096a379528e878b75"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "renderdoccmd@1.24+dfsg-1+deb12u1",
+  "homepage": "https://renderdoc.org/",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dff2a695b8b579d659216d3949d2661cee62e4e6512feace775fcda9baab104d",
+  "raw_entry": "Package: renderdoccmd\nSource: renderdoc\nVersion: 1.24+dfsg-1+deb12u1\nInstalled-Size: 307\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nReplaces: renderdoc (<< 1.11+dfsg-2~)\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11), libx11-6, libx11-xcb1 (>= 2:1.8.4), libxcb1, librenderdoc (= 1.24+dfsg-1+deb12u1)\nBreaks: renderdoc (<< 1.11+dfsg-2~)\nDescription: Stand-alone graphics debugging tool -- command line tool\nHomepage: https://renderdoc.org/\nDescription-md5: ba145bd438302802dfb417a3acf8b57d\nSection: utils\nPriority: optional\nFilename: pool/main/r/renderdoc/renderdoccmd_1.24+dfsg-1+deb12u1_amd64.deb\nSize: 99948\nMD5sum: 64f3f9b0845718d3e0e48346eb4fc380\nSHA256: dff2a695b8b579d659216d3949d2661cee62e4e6512feace775fcda9baab104d"
+}

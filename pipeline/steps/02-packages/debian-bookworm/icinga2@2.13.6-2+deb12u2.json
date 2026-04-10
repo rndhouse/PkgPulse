@@ -1,0 +1,8 @@
+{
+  "package_id": "icinga2@2.13.6-2+deb12u2",
+  "homepage": "https://icinga.com",
+  "maintainer": "Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ca8ef0060cc5df660fd0fe0cafe0f38753dffe2b52bfa1f222059ba95b8895e3",
+  "raw_entry": "Package: icinga2\nVersion: 2.13.6-2+deb12u2\nInstalled-Size: 133\nMaintainer: Debian Nagios Maintainer Group <pkg-nagios-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: icinga2-bin (= 2.13.6-2+deb12u2), icinga2-common (= 2.13.6-2+deb12u2)\nRecommends: icinga2-doc (= 2.13.6-2+deb12u2), monitoring-plugins-basic | nagios-plugins-basic, libreadline8\nSuggests: vim-icinga2\nDescription: host and network monitoring system\nHomepage: https://icinga.com\nDescription-md5: 2437d4eec840a772b3ba09c39cbe2bb3\nTag: admin::monitoring, role::metapackage, role::program\nSection: admin\nPriority: optional\nFilename: pool/main/i/icinga2/icinga2_2.13.6-2+deb12u2_amd64.deb\nSize: 117004\nMD5sum: 34b5c39bd0ded8df52c633710a429200\nSHA256: ca8ef0060cc5df660fd0fe0cafe0f38753dffe2b52bfa1f222059ba95b8895e3"
+}

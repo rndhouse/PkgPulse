@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-github-kr-pretty-dev@0.3.0-1",
+  "homepage": "https://github.com/kr/pretty/",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9d794440fbfbfc800c4aab86cb18cc912808fec1f51f1908f99f44684648be83",
+  "raw_entry": "Package: golang-github-kr-pretty-dev\nSource: golang-pretty\nVersion: 0.3.0-1\nInstalled-Size: 68\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: all\nReplaces: golang-pretty-dev (<< 0.0~git20160325.0.add1dbc-1~)\nProvides: golang-pretty-dev\nDepends: golang-github-kr-text-dev (>= 0.2.0), golang-github-rogpeppe-go-internal-dev (>= 1.6.1)\nBreaks: golang-pretty-dev (<< 0.0~git20160325.0.add1dbc-1~)\nDescription: Pretty printing for Go values\nMulti-Arch: foreign\nHomepage: https://github.com/kr/pretty/\nDescription-md5: b27a3e8df8ac424d2d2a491c46888914\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-pretty/golang-github-kr-pretty-dev_0.3.0-1_all.deb\nSize: 14904\nMD5sum: 001785c534f62d7abb1964d6ce7a26bd\nSHA256: 9d794440fbfbfc800c4aab86cb18cc912808fec1f51f1908f99f44684648be83"
+}

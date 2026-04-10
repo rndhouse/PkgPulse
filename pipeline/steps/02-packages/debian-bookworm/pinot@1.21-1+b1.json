@@ -1,0 +1,8 @@
+{
+  "package_id": "pinot@1.21-1+b1",
+  "homepage": "https://github.com/FabriceColin/pinot",
+  "maintainer": "Olly Betts <olly@survex.com>",
+  "original_maintainer": null,
+  "sha256": "b8fb01ef188b9be8e9b383bbef670f426f883747f124876ac6261fc45db26822",
+  "raw_entry": "Package: pinot\nSource: pinot (1.21-1)\nVersion: 1.21-1+b1\nInstalled-Size: 9103\nMaintainer: Olly Betts <olly@survex.com>\nArchitecture: amd64\nDepends: default-dbus-session-bus | dbus-session-bus, libarchive13 (>= 3.0.4), libatkmm-1.6-1v5 (>= 2.28.2), libc6 (>= 2.33), libchm1 (>= 0.40), libcurl4 (>= 7.16.2), libexiv2-27 (>= 0.27.3), libexttextcat-2.0-0 (>= 2.2), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.41.1), libglibmm-2.4-1v5 (>= 2.66.2), libgmime-3.0-0 (>= 3.0.0), libgtkmm-3.0-1v5 (>= 3.24.5), libsigc++-2.0-0v5 (>= 2.8.0), libsqlite3-0 (>= 3.6.11), libssl3 (>= 3.0.0), libstdc++6 (>= 11), libtag1v5 (>= 1.9.1-2.2~), libxapian30 (>= 1.4.17~), libxml++2.6-2v5 (>= 2.40.0), libxml2 (>= 2.7.4)\nRecommends: antiword, bzip2, catdoc, catdvi, djvulibre-bin, poppler-utils, python3-docutils, unrtf, unzip, upower\nSuggests: apache2 | httpd-cgi, file, rpm, xapian-omega\nDescription: meta-search engine for local files and web queries\nHomepage: https://github.com/FabriceColin/pinot\nDescription-md5: 75ff669517277d2753d84745255659ad\nTag: implemented-in::c++, interface::graphical, interface::x11,\n role::program, uitoolkit::gtk, use::searching, x11::application\nSection: x11\nPriority: optional\nFilename: pool/main/p/pinot/pinot_1.21-1+b1_amd64.deb\nSize: 1274580\nMD5sum: 3bc8fd7725ba320093ab210b8aaf6dd3\nSHA256: b8fb01ef188b9be8e9b383bbef670f426f883747f124876ac6261fc45db26822"
+}

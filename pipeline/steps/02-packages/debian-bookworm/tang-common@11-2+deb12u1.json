@@ -1,0 +1,8 @@
+{
+  "package_id": "tang-common@11-2+deb12u1",
+  "homepage": "https://github.com/latchset/tang",
+  "maintainer": "Christoph Biedl <debian.axhn@manchmal.in-ulm.de>",
+  "original_maintainer": null,
+  "sha256": "fd3a9fc7287c2f0ad47a1112f9cf08b09573a62ae480249497aa6780c2a7f751",
+  "raw_entry": "Package: tang-common\nSource: tang\nVersion: 11-2+deb12u1\nInstalled-Size: 60\nMaintainer: Christoph Biedl <debian.axhn@manchmal.in-ulm.de>\nArchitecture: amd64\nReplaces: tang (<< 10-3~)\nDepends: libc6 (>= 2.34), libhttp-parser2.9 (>= 2.8.0), libjansson4 (>= 2.14), libjose0 (>= 10), adduser, jose\nBreaks: tang (<< 10-3~)\nDescription: network-based cryptographic binding server - common files\nHomepage: https://github.com/latchset/tang\nDescription-md5: a87a8226bf1ad201b2f553ba95d6fa33\nSection: net\nPriority: optional\nFilename: pool/main/t/tang/tang-common_11-2+deb12u1_amd64.deb\nSize: 18916\nMD5sum: 2c817452d0710f252bdbe827b1c30e76\nSHA256: fd3a9fc7287c2f0ad47a1112f9cf08b09573a62ae480249497aa6780c2a7f751"
+}

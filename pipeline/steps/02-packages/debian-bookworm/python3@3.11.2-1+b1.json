@@ -1,0 +1,8 @@
+{
+  "package_id": "python3@3.11.2-1+b1",
+  "homepage": "https://www.python.org/",
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "33f6dafbd1a6902d9063172ec7dbd4b2225e12009e0d7ec5c933a72c2f5f3b74",
+  "raw_entry": "Package: python3\nSource: python3-defaults (3.11.2-1)\nVersion: 3.11.2-1+b1\nInstalled-Size: 81\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nReplaces: python3-minimal (<< 3.1.2-2)\nProvides: python3-profiler, python3-supported-max (= 3.11), python3-supported-min (= 3.11)\nDepends: python3.11 (>= 3.11.2-1~), libpython3-stdlib (= 3.11.2-1+b1)\nPre-Depends: python3-minimal (= 3.11.2-1+b1)\nSuggests: python3-doc (>= 3.11.2-1+b1), python3-tk (>= 3.11.2-1~), python3-venv (>= 3.11.2-1+b1)\nDescription: interactive high-level object-oriented language (default python3 version)\nMulti-Arch: allowed\nHomepage: https://www.python.org/\nDescription-md5: 7e57783fdb3703b27f408a029b7b786f\nTag: devel::interpreter, devel::lang:python, devel::library,\n implemented-in::c, implemented-in::python, role::devel-lib,\n role::program, role::shared-lib\nSection: python\nPriority: optional\nFilename: pool/main/p/python3-defaults/python3_3.11.2-1+b1_amd64.deb\nSize: 26300\nMD5sum: 48ebc2dc2cb4fa44aaa2780f8141bbe1\nSHA256: 33f6dafbd1a6902d9063172ec7dbd4b2225e12009e0d7ec5c933a72c2f5f3b74"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "gir1.2-colordgtk-1.0@0.3.0-1",
+  "homepage": "https://www.freedesktop.org/software/colord/",
+  "maintainer": "Christopher James Halse Rogers <raof@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "8e90f996e1aedf0b20d6d48d4b72f79046780e907c1944b971b8ea6de86e9214",
+  "raw_entry": "Package: gir1.2-colordgtk-1.0\nArchitecture: amd64\nVersion: 0.3.0-1\nMulti-Arch: same\nPriority: optional\nSection: introspection\nSource: colord-gtk\nOrigin: Ubuntu\nMaintainer: Christopher James Halse Rogers <raof@ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 34\nDepends: gir1.2-colord-1.0 (>= 0.1.27), gir1.2-glib-2.0, gir1.2-gtk-3.0, libcolord-gtk1 (>= 0.1.24)\nBreaks: gir1.2-colord-1.0 (<< 0.1.31-1)\nReplaces: gir1.2-colord-1.0 (<< 0.1.31-1)\nFilename: pool/main/c/colord-gtk/gir1.2-colordgtk-1.0_0.3.0-1_amd64.deb\nSize: 8926\nMD5sum: 0a0d39c8e9c28c255410e7c9f61318f9\nSHA1: 2248751bb9312ed9d84c5181155664075a1acc6b\nSHA256: 8e90f996e1aedf0b20d6d48d4b72f79046780e907c1944b971b8ea6de86e9214\nSHA512: 7a5c8b4ee5ce7389fc8ec899239f66d85d8f9e4d3a6cca3968e821d011abbd5ee246d600501541ed15ec2a875be2c33f48284312fee5a0d2a2e6619ab0b218c9\nHomepage: https://www.freedesktop.org/software/colord/\nDescription: GObject introspection data for the colord-gtk library\nDescription-md5: 5af074abe74914b52759747f0a3ac518"
+}

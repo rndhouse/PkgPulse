@@ -1,0 +1,8 @@
+{
+  "package_id": "iputils-arping@3:20221126-1+deb12u1",
+  "homepage": "https://github.com/iputils/iputils/",
+  "maintainer": "Noah Meyerhans <noahm@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e79e243e2b413f6c07ae4a794d8d26aefcdad1ac76f1fa0066f9c8537f59ad35",
+  "raw_entry": "Package: iputils-arping\nSource: iputils\nVersion: 3:20221126-1+deb12u1\nInstalled-Size: 50\nMaintainer: Noah Meyerhans <noahm@debian.org>\nArchitecture: amd64\nDepends: libcap2-bin, libc6 (>= 2.34), libcap2 (>= 1:2.10)\nConflicts: arping\nDescription: Tool to send ICMP echo requests to an ARP address\nMulti-Arch: foreign\nHomepage: https://github.com/iputils/iputils/\nDescription-md5: bb18b14837d8c79e0cf4999c5662365c\nTag: admin::monitoring, implemented-in::c, interface::commandline,\n network::scanner, role::program, scope::utility\nSection: net\nPriority: optional\nFilename: pool/main/i/iputils/iputils-arping_20221126-1+deb12u1_amd64.deb\nSize: 20016\nMD5sum: 4a98a1eaaf1b3c39366b176632f77a4e\nSHA256: e79e243e2b413f6c07ae4a794d8d26aefcdad1ac76f1fa0066f9c8537f59ad35"
+}

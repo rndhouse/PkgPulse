@@ -1,0 +1,8 @@
+{
+  "package_id": "xserver-xorg-video-fbdev@1:0.5.0-2",
+  "homepage": null,
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d0343c6128182014f3149da9a05767a28c54a331338c42d0f6407315ebd88b95",
+  "raw_entry": "Package: xserver-xorg-video-fbdev\nVersion: 1:0.5.0-2\nInstalled-Size: 61\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nProvides: xorg-driver-video\nDepends: libc6 (>= 2.4), xorg-video-abi-25, xserver-xorg-core (>= 2:21.1.1)\nDescription: X.Org X server -- fbdev display driver\nDescription-md5: 64c436c9c202e79fa1c638b0252edf4c\nTag: implemented-in::c, interface::framebuffer, interface::graphical,\n interface::x11, role::program, role::shared-lib, use::driver,\n x11::application, x11::library\nSection: x11\nPriority: optional\nFilename: pool/main/x/xserver-xorg-video-fbdev/xserver-xorg-video-fbdev_0.5.0-2_amd64.deb\nSize: 25396\nMD5sum: e730b4c6a2001a3483b99dfe79c24b96\nSHA256: d0343c6128182014f3149da9a05767a28c54a331338c42d0f6407315ebd88b95"
+}

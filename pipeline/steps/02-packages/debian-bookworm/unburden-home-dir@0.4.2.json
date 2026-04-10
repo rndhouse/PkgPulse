@@ -1,0 +1,8 @@
+{
+  "package_id": "unburden-home-dir@0.4.2",
+  "homepage": "https://github.com/xtaran/unburden-home-dir",
+  "maintainer": "Axel Beckert <abe@debian.org>",
+  "original_maintainer": null,
+  "sha256": "edb2ef4a5b6ccfee26d3fcee591b1dd5e78f7c729493dad89add8f6a80c020e8",
+  "raw_entry": "Package: unburden-home-dir\nVersion: 0.4.2\nInstalled-Size: 65\nMaintainer: Axel Beckert <abe@debian.org>\nArchitecture: all\nDepends: libconfig-file-perl, libfile-basedir-perl, libfile-rsync-perl, libfile-touch-perl, libfile-which-perl, libipc-run-perl, libstring-expand-perl, libtry-tiny-perl, perl:any\nPre-Depends: dpkg (>= 1.15.7.2)\nRecommends: lsof, x11-common\nSuggests: agedu, autotrash, bleachbit, corekeeper, eatmydata, fslint, ncdu | baobab | filelight | xdiskusage | xdu, unburden-home-dir-doc, tmpreaper\nEnhances: x11-common\nDescription: Remove or move cache files automatically from user's home\nHomepage: https://github.com/xtaran/unburden-home-dir\nDescription-md5: ed76db94c9f49864b759700c92e8b446\nTag: admin::automation, admin::filesystem, hardware::laptop,\n hardware::storage, implemented-in::perl, interface::commandline,\n role::program, scope::utility, system::laptop, use::filtering,\n use::organizing, use::storing, use::synchronizing, works-with::file\nSection: x11\nPriority: optional\nFilename: pool/main/u/unburden-home-dir/unburden-home-dir_0.4.2_all.deb\nSize: 21932\nMD5sum: e478df87f7c4fd030a872291940e9e2a\nSHA256: edb2ef4a5b6ccfee26d3fcee591b1dd5e78f7c729493dad89add8f6a80c020e8"
+}

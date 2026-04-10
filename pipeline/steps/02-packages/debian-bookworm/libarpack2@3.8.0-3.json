@@ -1,0 +1,8 @@
+{
+  "package_id": "libarpack2@3.8.0-3",
+  "homepage": "https://github.com/opencollab/arpack-ng",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "949773b357e8f4c74fbc585f2fbee452adb2931c3d36a5baf8eae49f7d45bede",
+  "raw_entry": "Package: libarpack2\nSource: arpack\nVersion: 3.8.0-3\nInstalled-Size: 315\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libblas3 | libblas.so.3, libc6 (>= 2.29), libgfortran5 (>= 8), liblapack3 | liblapack.so.3\nDescription: Fortran77 subroutines to solve large scale eigenvalue problems\nMulti-Arch: same\nHomepage: https://github.com/opencollab/arpack-ng\nDescription-md5: 2930973bf6f522d792538129ee506be1\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/a/arpack/libarpack2_3.8.0-3_amd64.deb\nSize: 102036\nMD5sum: 8a6381bedc3a4e5eae4af899a804c8c5\nSHA256: 949773b357e8f4c74fbc585f2fbee452adb2931c3d36a5baf8eae49f7d45bede"
+}

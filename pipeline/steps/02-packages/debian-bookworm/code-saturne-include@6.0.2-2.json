@@ -1,0 +1,8 @@
+{
+  "package_id": "code-saturne-include@6.0.2-2",
+  "homepage": "http://www.code-saturne.org/",
+  "maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ee291bdf4b24f1b13ebf14296a76a7790fe04a935b50bd4ec93b0e8f69a927c6",
+  "raw_entry": "Package: code-saturne-include\nSource: code-saturne\nVersion: 6.0.2-2\nInstalled-Size: 4328\nMaintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: code-saturne-data (<< 3.3.2-3)\nDepends: python3:any, libcgns-dev, libmedc-dev, libhdf5-dev, zlib1g-dev, mpi-default-dev, libxml2-dev\nBreaks: code-saturne-data (<< 3.3.2-3)\nDescription: General purpose Computational Fluid Dynamics (CFD) software - includes\nHomepage: http://www.code-saturne.org/\nDescription-md5: 2ae3c01e2c637a220de7ed00270e06fb\nSection: science\nPriority: optional\nFilename: pool/main/c/code-saturne/code-saturne-include_6.0.2-2_amd64.deb\nSize: 600144\nMD5sum: ffe1c8e423f3b1b7f4344d70576a0762\nSHA256: ee291bdf4b24f1b13ebf14296a76a7790fe04a935b50bd4ec93b0e8f69a927c6"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libpython3.11-minimal@3.11.2-6+deb12u6",
+  "homepage": null,
+  "maintainer": "Matthias Klose <doko@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b21639516f96bde030d9548220952ad17ed5dd602b6339ce183658c5aa4c1fb4",
+  "raw_entry": "Package: libpython3.11-minimal\nSource: python3.11\nVersion: 3.11.2-6+deb12u6\nInstalled-Size: 5212\nMaintainer: Matthias Klose <doko@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libssl3 (>= 3.0.0)\nRecommends: libpython3.11-stdlib\nConflicts: binfmt-support (<< 1.1.2)\nDescription: Minimal subset of the Python language (version 3.11)\nMulti-Arch: same\nDescription-md5: 5d240c86f46ea535e307b897fc938672\nSection: python\nPriority: optional\nFilename: pool/main/p/python3.11/libpython3.11-minimal_3.11.2-6+deb12u6_amd64.deb\nSize: 816940\nMD5sum: 664a587f2758104abd9e01d7721c3912\nSHA256: b21639516f96bde030d9548220952ad17ed5dd602b6339ce183658c5aa4c1fb4"
+}

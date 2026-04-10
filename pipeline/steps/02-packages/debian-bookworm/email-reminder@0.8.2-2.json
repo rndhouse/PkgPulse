@@ -1,0 +1,8 @@
+{
+  "package_id": "email-reminder@0.8.2-2",
+  "homepage": "https://launchpad.net/email-reminder",
+  "maintainer": "Francois Marier <francois@debian.org>",
+  "original_maintainer": null,
+  "sha256": "0e4f6ad8db67bb274c5c8c24e788cf0f6fb61493704a94876eb1fa2a10044994",
+  "raw_entry": "Package: email-reminder\nVersion: 0.8.2-2\nInstalled-Size: 188\nMaintainer: Francois Marier <francois@debian.org>\nArchitecture: all\nDepends: adduser, cron, debconf, libdate-manip-perl, libemail-valid-perl, libxml-dom-perl, python3-defusedxml, python3-pyside2.qtcore, python3-pyside2.qtgui, python3-pyside2.qtwidgets, debconf (>= 0.5) | debconf-2.0, perl:any, python3:any\nRecommends: anacron, default-mta | mail-transport-agent, libauthen-sasl-perl, libemail-mime-encodings-perl, libnet-smtp-ssl-perl\nDescription: Send event reminders by email\nHomepage: https://launchpad.net/email-reminder\nDescription-md5: 6c7c762521636392c9555f9431302a3a\nTag: implemented-in::perl, interface::graphical, interface::x11, mail::smtp,\n protocol::smtp, role::program, scope::application, uitoolkit::gtk,\n use::timekeeping, works-with::mail, x11::application\nSection: mail\nPriority: optional\nFilename: pool/main/e/email-reminder/email-reminder_0.8.2-2_all.deb\nSize: 43784\nMD5sum: 149d49e72dc47a6e7e6734cb56d74d4b\nSHA256: 0e4f6ad8db67bb274c5c8c24e788cf0f6fb61493704a94876eb1fa2a10044994"
+}

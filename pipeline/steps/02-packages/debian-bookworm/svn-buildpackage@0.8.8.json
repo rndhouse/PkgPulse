@@ -1,0 +1,8 @@
+{
+  "package_id": "svn-buildpackage@0.8.8",
+  "homepage": null,
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d0ca5137156b07eac26259b7ff2c9b892fa3e9e36cce1de9c27a84042cfb7e79",
+  "raw_entry": "Package: svn-buildpackage\nVersion: 0.8.8\nInstalled-Size: 1034\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: all\nDepends: subversion, devscripts (>= 2.10.54), perl:any, libsvn-perl, file, wget, unp, liburi-perl, libcapture-tiny-perl, libfile-libmagic-perl, liblocale-gettext-perl\nRecommends: debhelper\nDescription: helper programs to maintain Debian packages with Subversion\nDescription-md5: ea3f527ae18feaa91da9034388a2ed7f\nTag: devel::debian, devel::packaging, devel::rcs, implemented-in::perl,\n interface::commandline, role::program, scope::utility, suite::debian,\n works-with::software:package\nSection: vcs\nPriority: optional\nFilename: pool/main/s/svn-buildpackage/svn-buildpackage_0.8.8_all.deb\nSize: 219812\nMD5sum: eee73f469fb68d99fd9d8f9c8e744e12\nSHA256: d0ca5137156b07eac26259b7ff2c9b892fa3e9e36cce1de9c27a84042cfb7e79"
+}

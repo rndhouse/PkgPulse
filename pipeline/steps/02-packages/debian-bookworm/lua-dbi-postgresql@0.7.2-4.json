@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-dbi-postgresql@0.7.2-4",
+  "homepage": "https://github.com/mwild1/luadbi",
+  "maintainer": "Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6e51534b4cfcd7a1225aeb127b2d3ded8b20fae12495d69f0c8f9053f6553955",
+  "raw_entry": "Package: lua-dbi-postgresql\nSource: lua-dbi\nVersion: 0.7.2-4\nInstalled-Size: 122\nMaintainer: Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: lua5.1-dbi-postgresql, lua5.2-dbi-postgresql, lua5.3-dbi-postgresql, lua5.4-dbi-postgresql\nDepends: lua-dbi-common, libc6 (>= 2.4), libpq5\nDescription: DBI library for the Lua language, PostgreSQL backend\nMulti-Arch: same\nHomepage: https://github.com/mwild1/luadbi\nDescription-md5: 9fb07bef29054567fce10ef799a3fbe3\nLua-Versions: 5.1 5.2 5.3 5.4\nSection: interpreters\nPriority: optional\nFilename: pool/main/l/lua-dbi/lua-dbi-postgresql_0.7.2-4_amd64.deb\nSize: 10904\nMD5sum: 2d9414146f9b2ee529e8a9b9c19bc887\nSHA256: 6e51534b4cfcd7a1225aeb127b2d3ded8b20fae12495d69f0c8f9053f6553955"
+}

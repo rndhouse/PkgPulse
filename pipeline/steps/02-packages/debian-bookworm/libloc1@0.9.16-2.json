@@ -1,0 +1,8 @@
+{
+  "package_id": "libloc1@0.9.16-2",
+  "homepage": "https://location.ipfire.org/",
+  "maintainer": "libloc maintainers <team+libloc@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "780d775d533f0a93845cf4999d88900cf00a1d0f3c47bea00762de6a9bf985e3",
+  "raw_entry": "Package: libloc1\nSource: libloc\nVersion: 0.9.16-2\nInstalled-Size: 125\nMaintainer: libloc maintainers <team+libloc@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libssl3 (>= 3.0.0)\nRecommends: libloc-database | location\nDescription: IP geolocation query library\nMulti-Arch: same\nHomepage: https://location.ipfire.org/\nDescription-md5: 06ec2c2299e2f4e28ce041c7b403493b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/libl/libloc/libloc1_0.9.16-2_amd64.deb\nSize: 36356\nMD5sum: 47d508f98cb86616c2c2694ad13c4ec0\nSHA256: 780d775d533f0a93845cf4999d88900cf00a1d0f3c47bea00762de6a9bf985e3"
+}

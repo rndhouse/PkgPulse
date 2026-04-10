@@ -1,0 +1,8 @@
+{
+  "package_id": "mkosi@14-2",
+  "homepage": "https://github.com/systemd/mkosi",
+  "maintainer": "Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5edcac14775aca5e68651a744eb7b804bffe65ccf3926ff11ca6de8d0d3560cb",
+  "raw_entry": "Package: mkosi\nVersion: 14-2\nInstalled-Size: 472\nMaintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: btrfs-progs, e2fsprogs, dosfstools, xz-utils, debootstrap, systemd-container (>= 233-1), fdisk | util-linux (<< 2.29.2-3~), python3:any\nRecommends: ovmf, cryptsetup-bin, gnupg, squashfs-tools, debian-archive-keyring, ubuntu-archive-keyring, python3-cryptography\nDescription: create legacy-free OS images\nHomepage: https://github.com/systemd/mkosi\nDescription-md5: 8132e263a8a7e1a9c8c71c977c2ead34\nTag: admin::file-distribution, admin::install, implemented-in::c,\n interface::commandline, role::program\nSection: admin\nPriority: optional\nFilename: pool/main/m/mkosi/mkosi_14-2_all.deb\nSize: 134168\nMD5sum: 791875a41b1a5e09ddca783bde2656a1\nSHA256: 5edcac14775aca5e68651a744eb7b804bffe65ccf3926ff11ca6de8d0d3560cb"
+}

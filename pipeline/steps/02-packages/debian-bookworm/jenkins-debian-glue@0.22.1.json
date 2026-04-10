@@ -1,0 +1,8 @@
+{
+  "package_id": "jenkins-debian-glue@0.22.1",
+  "homepage": "https://github.com/mika/jenkins-debian-glue",
+  "maintainer": "Michael Prokop <mika@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d1b4ac42409f3eda690016bcd52c880f91bd2ed45ffa73f6e58bd421939024b6",
+  "raw_entry": "Package: jenkins-debian-glue\nVersion: 0.22.1\nInstalled-Size: 181\nMaintainer: Michael Prokop <mika@debian.org>\nArchitecture: all\nDepends: sudo | sudo-ldap\nRecommends: jenkins-debian-glue-buildenv\nConflicts: jenkins-debian-glue-buildenv-git, jenkins-debian-glue-buildenv-lintian, jenkins-debian-glue-buildenv-piuparts, jenkins-debian-glue-buildenv-slave, jenkins-debian-glue-buildenv-svn, jenkins-debian-glue-buildenv-taptools\nDescription: Jenkins Debian glue scripts\nHomepage: https://github.com/mika/jenkins-debian-glue\nDescription-md5: 7b51a8e326a1db99808ce80d3c2b6fb0\nSection: admin\nPriority: optional\nFilename: pool/main/j/jenkins-debian-glue/jenkins-debian-glue_0.22.1_all.deb\nSize: 36604\nMD5sum: 7cf69f0a825424f5aff63886cd2aa253\nSHA256: d1b4ac42409f3eda690016bcd52c880f91bd2ed45ffa73f6e58bd421939024b6"
+}

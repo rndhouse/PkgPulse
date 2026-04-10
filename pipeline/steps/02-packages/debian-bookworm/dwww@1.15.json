@@ -1,0 +1,8 @@
+{
+  "package_id": "dwww@1.15",
+  "homepage": null,
+  "maintainer": "Robert Luberda <robert@debian.org>",
+  "original_maintainer": null,
+  "sha256": "451ae66d3a62ab061bb217ee14d9c4a49c3a92e805db6fc600b03f35b72f812c",
+  "raw_entry": "Package: dwww\nVersion: 1.15\nInstalled-Size: 425\nMaintainer: Robert Luberda <robert@debian.org>\nArchitecture: amd64\nDepends: apache2 | httpd-cgi, debianutils (>= 2.5), doc-base (>= 0.8.12), file, libfile-ncopy-perl, libmime-types-perl (>= 1.15), man-db (>> 2.5.2), sensible-utils, ucf (>= 3.12), debconf (>= 0.5) | debconf-2.0, perl:any, libc6 (>= 2.33)\nRecommends: apt, dlocate (>= 0.5-0.1), info2www, swish++, apache2 (>= 2.4.6-4~) | httpd\nSuggests: doc-debian, dpkg-www, links | www-browser\nBreaks: apache2 (<< 2.4.4-6~)\nDescription: Read all on-line documentation with a WWW browser\nDescription-md5: 3803e0ba06877c17a22ae6d69bdc4ad9\nTag: devel::lang:perl, devel::library, implemented-in::c,\n implemented-in::perl, interface::commandline, interface::web,\n role::devel-lib, role::program, scope::utility, suite::debian,\n use::searching, web::cgi, works-with-format::html,\n works-with-format::info, works-with-format::man, works-with::text\nSection: doc\nPriority: optional\nFilename: pool/main/d/dwww/dwww_1.15_amd64.deb\nSize: 126476\nMD5sum: f7e508f266d0a77927fdbed3cc2510f0\nSHA256: 451ae66d3a62ab061bb217ee14d9c4a49c3a92e805db6fc600b03f35b72f812c"
+}

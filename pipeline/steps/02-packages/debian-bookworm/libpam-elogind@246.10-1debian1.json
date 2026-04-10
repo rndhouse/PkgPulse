@@ -1,0 +1,8 @@
+{
+  "package_id": "libpam-elogind@246.10-1debian1",
+  "homepage": "https://github.com/elogind/elogind",
+  "maintainer": "Debian Ecosystem Init Diversity Team <debian-init-diversity@chiark.greenend.org.uk>",
+  "original_maintainer": null,
+  "sha256": "70a4950944a486bb477ab0b8e172ba551404561de000b059de576f7d9a0d7bd0",
+  "raw_entry": "Package: libpam-elogind\nSource: elogind\nVersion: 246.10-1debian1\nInstalled-Size: 545\nMaintainer: Debian Ecosystem Init Diversity Team <debian-init-diversity@chiark.greenend.org.uk>\nArchitecture: amd64\nReplaces: logind\nProvides: logind (= 246.10-1debian1)\nDepends: libc6 (>= 2.34), libcap2 (>= 1:2.10), libpam0g (>= 0.99.7.1), elogind (= 246.10-1debian1), libpam-runtime\nConflicts: libpam-ck-connector, logind\nDescription: elogind PAM module\nMulti-Arch: same\nHomepage: https://github.com/elogind/elogind\nDescription-md5: 3bd0a678b1a45ac49457606a7b77a5ad\nSection: admin\nPriority: optional\nFilename: pool/main/e/elogind/libpam-elogind_246.10-1debian1_amd64.deb\nSize: 205764\nMD5sum: 81ff042435cbd34c35aee4ccdf45871c\nSHA256: 70a4950944a486bb477ab0b8e172ba551404561de000b059de576f7d9a0d7bd0"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libeckit-dev@1.20.2-1",
+  "homepage": "https://github.com/ecmwf/eckit",
+  "maintainer": "Alastair McKinstry <mckinstry@debian.org>",
+  "original_maintainer": null,
+  "sha256": "dfd873c14bedfcb2f4ea071de62b74c13f25ec1b54f23b0ad28a274f399660ea",
+  "raw_entry": "Package: libeckit-dev\nSource: eckit\nVersion: 1.20.2-1\nInstalled-Size: 1923\nMaintainer: Alastair McKinstry <mckinstry@debian.org>\nArchitecture: amd64\nReplaces: libodb-api-dev (<< 0.18.1-8)\nDepends: libeckit0d (= 1.20.2-1), libeckit-utils (= 1.20.2-1), libopenmpi-dev, libaec-dev, libssl-dev, libcurl4-gnutls-dev, libxxhash-dev, libjemalloc-dev, libsnappy-dev, liblz4-dev, libbz2-dev, libeigen3-dev, libopenblas-dev\nBreaks: libodb-api-dev (<< 0.18.1-8)\nDescription: C++ toolkit for ECMWF tools and applications\nMulti-Arch: same\nHomepage: https://github.com/ecmwf/eckit\nDescription-md5: 10e695bcc9686cd92584d7bff379ddbc\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/e/eckit/libeckit-dev_1.20.2-1_amd64.deb\nSize: 221008\nMD5sum: c380ecee050c6bd677f00c1107e79a83\nSHA256: dfd873c14bedfcb2f4ea071de62b74c13f25ec1b54f23b0ad28a274f399660ea"
+}

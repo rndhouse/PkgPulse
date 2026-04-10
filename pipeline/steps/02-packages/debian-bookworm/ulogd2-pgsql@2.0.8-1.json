@@ -1,0 +1,8 @@
+{
+  "package_id": "ulogd2-pgsql@2.0.8-1",
+  "homepage": "https://www.netfilter.org/projects/ulogd/",
+  "maintainer": "Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "805b113db4d5415ada38b52ef0c4c6774da0f24a1e561c4d67083cbcd661a959",
+  "raw_entry": "Package: ulogd2-pgsql\nSource: ulogd2\nVersion: 2.0.8-1\nInstalled-Size: 35\nMaintainer: Debian Netfilter Packaging Team <pkg-netfilter-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: ulogd2 (= 2.0.8-1), libc6 (>= 2.34), libpq5\nDescription: PostgreSQL extension to ulogd\nHomepage: https://www.netfilter.org/projects/ulogd/\nDescription-md5: a26b895d5cb968e7d545ca64e3715be5\nSection: net\nPriority: optional\nFilename: pool/main/u/ulogd2/ulogd2-pgsql_2.0.8-1_amd64.deb\nSize: 8740\nMD5sum: b4a3cd5babd0a4f61ba9938c6318a939\nSHA256: 805b113db4d5415ada38b52ef0c4c6774da0f24a1e561c4d67083cbcd661a959"
+}

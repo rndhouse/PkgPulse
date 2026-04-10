@@ -1,0 +1,8 @@
+{
+  "package_id": "debconf@1.5.82",
+  "homepage": null,
+  "maintainer": "Debconf Developers <debconf-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "74ab14194a3762b2fc717917dcfda42929ab98e3c59295a063344dc551cd7cc8",
+  "raw_entry": "Package: debconf\nVersion: 1.5.82\nInstalled-Size: 491\nMaintainer: Debconf Developers <debconf-devel@lists.alioth.debian.org>\nArchitecture: all\nReplaces: debconf-tiny\nProvides: debconf-2.0\nRecommends: apt-utils, debconf-i18n\nSuggests: debconf-doc, debconf-kde-helper, debconf-utils, libgtk3-perl, libnet-ldap-perl, libterm-readline-gnu-perl, perl, whiptail | dialog\nConflicts: debconf-tiny, whiptail-utf8 (<= 0.50.17-13)\nDescription: Debian configuration management system\nMulti-Arch: foreign\nDescription-md5: 85b82bf406dfc9a635114f44ab7fb66d\nTag: admin::configuring, implemented-in::perl, interface::commandline,\n interface::graphical, interface::text-mode, interface::x11,\n role::program, scope::utility, suite::debian, uitoolkit::TODO,\n uitoolkit::gtk, uitoolkit::ncurses, uitoolkit::qt, use::configuring,\n x11::application\nSection: admin\nPriority: required\nFilename: pool/main/d/debconf/debconf_1.5.82_all.deb\nSize: 121212\nMD5sum: ab40b7d3c7dd743f16d0d24ce3373270\nSHA256: 74ab14194a3762b2fc717917dcfda42929ab98e3c59295a063344dc551cd7cc8"
+}

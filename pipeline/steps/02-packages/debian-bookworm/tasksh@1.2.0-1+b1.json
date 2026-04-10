@@ -1,0 +1,8 @@
+{
+  "package_id": "tasksh@1.2.0-1+b1",
+  "homepage": "https://tasktools.org/projects/tasksh.html",
+  "maintainer": "Debian Tasktools Packaging Team <pkg-tasktools-discuss@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a6d3c6a9648aba1656b35ed39da69f7c031e01a859dfd12818f0787aebe40689",
+  "raw_entry": "Package: tasksh\nSource: tasksh (1.2.0-1)\nVersion: 1.2.0-1+b1\nInstalled-Size: 339\nMaintainer: Debian Tasktools Packaging Team <pkg-tasktools-discuss@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: taskwarrior (<< 2.4.0)\nDepends: libc6 (>= 2.27), libgcc1 (>= 1:3.0), libncurses6 (>= 6), libreadline8 (>= 6.0), libstdc++6 (>= 5.2), libtinfo6 (>= 6), taskwarrior\nBreaks: taskwarrior (<< 2.4.0)\nDescription: shell command that wraps Taskwarrior commands\nHomepage: https://tasktools.org/projects/tasksh.html\nDescription-md5: 5f674ee3203553c6795cb1ec419c37b0\nTag: uitoolkit::ncurses\nSection: utils\nPriority: optional\nFilename: pool/main/t/tasksh/tasksh_1.2.0-1+b1_amd64.deb\nSize: 106856\nMD5sum: 6b49320826d9e17069a406493c053d3c\nSHA256: a6d3c6a9648aba1656b35ed39da69f7c031e01a859dfd12818f0787aebe40689"
+}

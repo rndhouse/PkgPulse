@@ -1,0 +1,8 @@
+{
+  "package_id": "med-config@3.8.1",
+  "homepage": null,
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "db2fe8ab606f563afac383177ce77d80349f82d8244926262c5c0f529ab8720f",
+  "raw_entry": "Package: med-config\nSource: debian-med\nVersion: 3.8.1\nInstalled-Size: 41\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: all\nReplaces: med-common\nProvides: med-common\nDepends: adduser, debconf (>= 0.5) | debconf-2.0, menu, blends-common (>= 0.6.15)\nConflicts: med-common\nDescription: Debian Med general config package\nDescription-md5: 44e4dd81ae506a56bc3c4f354c251dfb\nTag: admin::configuring, role::TODO, role::program, suite::debian\nSection: misc\nPriority: optional\nFilename: pool/main/d/debian-med/med-config_3.8.1_all.deb\nSize: 11124\nMD5sum: 97da4c8ae003bdb240a292c3117f9aa8\nSHA256: db2fe8ab606f563afac383177ce77d80349f82d8244926262c5c0f529ab8720f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "liblapack64-3@3.10.0-2ubuntu1",
+  "homepage": "https://www.netlib.org/lapack/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>",
+  "sha256": "b72e772f0b0bb38120b5fdd3f77fd18d605fba3709072f5eb5e7ee97537ffe58",
+  "raw_entry": "Package: liblapack64-3\nArchitecture: amd64\nVersion: 3.10.0-2ubuntu1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: lapack\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 7494\nProvides: liblapack64.so.3\nDepends: libblas64-3 | libblas64.so.3, libc6 (>= 2.29), libgcc-s1 (>= 4.0), libgfortran5 (>= 8)\nFilename: pool/main/l/lapack/liblapack64-3_3.10.0-2ubuntu1_amd64.deb\nSize: 2374804\nMD5sum: ca5a9cfa9b486b0757314f03af5a3082\nSHA1: 33b79c428913f40aa88160478758eee7391c200a\nSHA256: b72e772f0b0bb38120b5fdd3f77fd18d605fba3709072f5eb5e7ee97537ffe58\nSHA512: 4c7bc4ba3ce1b322ceffafe834927b7e7bf5eeb5e8fb4ca515b9460e85023e737592157e1b580876ac8ffecbe47f438c0b1ff71815687a5e599773373d026fdc\nHomepage: https://www.netlib.org/lapack/\nDescription: Library of linear algebra routines 3 - shared version (64bit-index)\nDescription-md5: 993440214b6e3a05ccc94c23656cb9a7"
+}

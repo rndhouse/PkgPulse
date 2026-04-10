@@ -1,0 +1,8 @@
+{
+  "package_id": "libncursesw6@6.3-2",
+  "homepage": "https://invisible-island.net/ncurses/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Craig Small <csmall@debian.org>",
+  "sha256": "6a14772d23e6068d0deea408aa92a2d97f6829e601737586fe3ec416a8e0ba29",
+  "raw_entry": "Package: libncursesw6\nArchitecture: amd64\nVersion: 6.3-2\nMulti-Arch: same\nPriority: required\nSection: libs\nSource: ncurses\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Craig Small <csmall@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 422\nDepends: libtinfo6 (= 6.3-2), libc6 (>= 2.34)\nRecommends: libgpm2\nFilename: pool/main/n/ncurses/libncursesw6_6.3-2_amd64.deb\nSize: 149304\nMD5sum: 8a4a8b691b950846f2d8bc80eba862be\nSHA1: f4762a334984ced3cbdcf42d06f6049fc1ed01ae\nSHA256: 6a14772d23e6068d0deea408aa92a2d97f6829e601737586fe3ec416a8e0ba29\nSHA512: e906ea1c4f81f7da1a3defaf63e1574abe1d687bbf1091f30115f095e3051447602627e82040dd2babc74f7c4a108b7128316726b0ffb48c8d09586c17f05aa5\nHomepage: https://invisible-island.net/ncurses/\nDescription: shared libraries for terminal handling (wide character support)\nTask: minimal, server-minimal\nDescription-md5: 1a69a793355bf1fff9186f00b71dd14a"
+}

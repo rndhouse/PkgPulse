@@ -1,0 +1,8 @@
+{
+  "package_id": "pure-ftpd-ldap@1.0.50-2.1+b2",
+  "homepage": "https://www.pureftpd.org/project/pure-ftpd/",
+  "maintainer": "Stefan Hornburg (Racke) <racke@linuxia.de>",
+  "original_maintainer": null,
+  "sha256": "07241779fdadf08bae360331a7bf72d763b16020b4a2abad76020a99b4931e2d",
+  "raw_entry": "Package: pure-ftpd-ldap\nSource: pure-ftpd (1.0.50-2.1)\nVersion: 1.0.50-2.1+b2\nInstalled-Size: 683\nMaintainer: Stefan Hornburg (Racke) <racke@linuxia.de>\nArchitecture: amd64\nReplaces: ftp-server, pure-ftpd\nProvides: ftp-server, pure-ftpd\nDepends: lsb-base (>= 3.2-14), pure-ftpd-common (= 1.0.50-2.1), libc6 (>= 2.33), libcap2 (>= 1:2.10), libcrypt1 (>= 1:4.1.0), libldap-2.5-0 (>= 2.5.4), libpam0g (>= 0.99.7.1), libsodium23 (>= 1.0.10), libssl3 (>= 3.0.0), openbsd-inetd | inet-superserver\nConflicts: ftp-server, pure-ftpd\nDescription: Secure and efficient FTP server with LDAP user authentication\nHomepage: https://www.pureftpd.org/project/pure-ftpd/\nDescription-md5: 477968a296072683c2fab03f6540b60e\nTag: interface::daemon, network::server, protocol::ftp, protocol::ldap,\n protocol::ssl, role::program, security::authentication, works-with::db,\n works-with::file\nSection: net\nPriority: optional\nFilename: pool/main/p/pure-ftpd/pure-ftpd-ldap_1.0.50-2.1+b2_amd64.deb\nSize: 177736\nMD5sum: 9340ab931f490e504c3b34f8bea3cc22\nSHA256: 07241779fdadf08bae360331a7bf72d763b16020b4a2abad76020a99b4931e2d"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "xserver-xspice@0.1.5+git20200331-3",
+  "homepage": "https://www.spice-space.org/",
+  "maintainer": "Debian X Strike Force <debian-x@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d83210d54eed62f949af47272b2836a870036176260f999fc4bade00296a1f3c",
+  "raw_entry": "Package: xserver-xspice\nSource: xserver-xorg-video-qxl\nVersion: 0.1.5+git20200331-3\nInstalled-Size: 256\nMaintainer: Debian X Strike Force <debian-x@lists.debian.org>\nArchitecture: amd64\nReplaces: xserver-xorg-video-qxl (<< 0.1.4-2~)\nDepends: libc6 (>= 2.14), libspice-server1 (>= 0.13.2), libxfont2 (>= 1:2.0.1), python3:any, xserver-xorg, xorg-video-abi-25, xserver-xorg-core (>= 2:21.1.1)\nBreaks: xserver-xorg-video-qxl (<< 0.1.4-2~)\nDescription: Xspice X server\nHomepage: https://www.spice-space.org/\nDescription-md5: 67b8ba3a04acd461e301e3ba4a166346\nSection: x11\nPriority: optional\nFilename: pool/main/x/xserver-xorg-video-qxl/xserver-xspice_0.1.5+git20200331-3_amd64.deb\nSize: 96268\nMD5sum: 1664f53529c5429569bc1681c082f1ce\nSHA256: d83210d54eed62f949af47272b2836a870036176260f999fc4bade00296a1f3c"
+}

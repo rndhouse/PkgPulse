@@ -1,0 +1,8 @@
+{
+  "package_id": "linux-headers-5.15.0-1004-intel-iotg@5.15.0-1004.6",
+  "homepage": null,
+  "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "48c427fa3d957d2d04c5d64419422ec80af6580667c6becac9f0d27b561b8bd2",
+  "raw_entry": "Package: linux-headers-5.15.0-1004-intel-iotg\nArchitecture: amd64\nVersion: 5.15.0-1004.6\nPriority: optional\nSection: devel\nSource: linux-intel-iotg\nOrigin: Ubuntu\nMaintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 23742\nProvides: linux-headers, linux-headers-3.0\nDepends: linux-intel-iotg-headers-5.15.0-1004, libc6 (>= 2.34), libelf1 (>= 0.142), libssl3 (>= 3.0.0~~alpha1), zlib1g (>= 1:1.2.3.3)\nFilename: pool/main/l/linux-intel-iotg/linux-headers-5.15.0-1004-intel-iotg_5.15.0-1004.6_amd64.deb\nSize: 2827788\nMD5sum: 88a802781364cce36ecf2b1f2534ea87\nSHA1: f0f512c4769420de15ccd4034ea57580cb8cda6e\nSHA256: 48c427fa3d957d2d04c5d64419422ec80af6580667c6becac9f0d27b561b8bd2\nSHA512: cecdd849b75dc5ff2ec19775e816875bffba5bbedba2bff5e4ed0fb74636d77194962d481592fbfa10a4b1eba3f7d3ed265304cd0e74ae52fc410f2a5ea6e3b4\nDescription: Linux kernel headers for version 5.15.0 on 64 bit x86 SMP\nDescription-md5: 0b905169e10615e6a8faad14c6fcc9fd"
+}

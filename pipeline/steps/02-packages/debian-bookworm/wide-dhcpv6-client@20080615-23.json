@@ -1,0 +1,8 @@
+{
+  "package_id": "wide-dhcpv6-client@20080615-23",
+  "homepage": "http://wide-dhcpv6.sourceforge.net/",
+  "maintainer": "Roger Shimizu <rosh@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a06e3d1c95cb2a59b41bac4fbce994cff74220df02b20186ef2605bbc28923d4",
+  "raw_entry": "Package: wide-dhcpv6-client\nSource: wide-dhcpv6\nVersion: 20080615-23\nInstalled-Size: 256\nMaintainer: Roger Shimizu <rosh@debian.org>\nArchitecture: amd64\nDepends: lsb-base (>= 3.0-6), sharutils, debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.17), libfl2 (>= 2.5.33)\nPre-Depends: init-system-helpers (>= 1.54~)\nDescription: DHCPv6 client for automatic IPv6 hosts configuration\nHomepage: http://wide-dhcpv6.sourceforge.net/\nDescription-md5: ebab3deaa1f1da5d3883339c1d127de0\nTag: implemented-in::c, interface::daemon, network::client,\n network::configuration, protocol::ipv6, role::program, use::configuring\nSection: net\nPriority: optional\nFilename: pool/main/w/wide-dhcpv6/wide-dhcpv6-client_20080615-23_amd64.deb\nSize: 99672\nMD5sum: e5e8f08f4d495b937b798de671a042c3\nSHA256: a06e3d1c95cb2a59b41bac4fbce994cff74220df02b20186ef2605bbc28923d4"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "jabberd2@2.7.0-4+b2",
+  "homepage": "https://jabberd2.org/",
+  "maintainer": "Debian XMPP Maintainers <pkg-xmpp-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "64c971f2791052db00ed5142d9740d45a86c98ec74c8e3ebc5870e5aa2953599",
+  "raw_entry": "Package: jabberd2\nSource: jabberd2 (2.7.0-4)\nVersion: 2.7.0-4+b2\nInstalled-Size: 2132\nMaintainer: Debian XMPP Maintainers <pkg-xmpp-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: jabberd2-bdb, jabberd2-ldap-bdb, jabberd2-ldap-mysql, jabberd2-ldap-pgsql, jabberd2-mysql, jabberd2-pgsql\nDepends: lsb-base (>= 3.0-6), libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libdb5.3, libexpat1 (>= 2.1~beta3), libgsasl18 (>= 1.1), libhttp-parser2.9 (>= 2.1), libidn12 (>= 1.13), libldap-2.5-0 (>= 2.5.4), libmariadb3 (>= 3.0.0), libpam0g (>= 0.99.7.1), libpq5, libsqlite3-0 (>= 3.5.9), libssl3 (>= 3.0.0), libudns0 (>= 0.4), zlib1g (>= 1:1.1.4)\nPre-Depends: adduser, init-system-helpers (>= 1.54~)\nConflicts: jabberd2-bdb, jabberd2-ldap-bdb, jabberd2-ldap-mysql, jabberd2-ldap-pgsql, jabberd2-mysql, jabberd2-pgsql\nDescription: Jabber instant messenger server\nHomepage: https://jabberd2.org/\nDescription-md5: e73b33867c7220d068eac469d8a52925\nTag: network::server, protocol::jabber, role::program\nSection: net\nPriority: optional\nFilename: pool/main/j/jabberd2/jabberd2_2.7.0-4+b2_amd64.deb\nSize: 361336\nMD5sum: 08c62813e4c98fea14096460c9860bf6\nSHA256: 64c971f2791052db00ed5142d9740d45a86c98ec74c8e3ebc5870e5aa2953599"
+}

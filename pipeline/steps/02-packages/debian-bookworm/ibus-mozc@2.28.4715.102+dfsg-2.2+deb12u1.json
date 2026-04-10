@@ -1,0 +1,8 @@
+{
+  "package_id": "ibus-mozc@2.28.4715.102+dfsg-2.2+deb12u1",
+  "homepage": "https://github.com/google/mozc.git",
+  "maintainer": "Nobuhiro Iwamatsu <iwamatsu@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4106880b104f1463ed146a239886b729ea39f4bec5955c6a7aa8b9e6710aa6eb",
+  "raw_entry": "Package: ibus-mozc\nSource: mozc\nVersion: 2.28.4715.102+dfsg-2.2+deb12u1\nInstalled-Size: 935\nMaintainer: Nobuhiro Iwamatsu <iwamatsu@debian.org>\nArchitecture: amd64\nDepends: libabsl20220623 (>= 0~20220623.0-1), libc6 (>= 2.34), libgcc-s1 (>= 3.4), libglib2.0-0 (>= 2.31.8), libibus-1.0-5 (>= 1.5.4), libprotobuf32 (>= 3.21.12), libstdc++6 (>= 9), libxcb-xfixes0, libxcb1, mozc-data, mozc-server (= 2.28.4715.102+dfsg-2.2+deb12u1), ibus (>= 1.2)\nRecommends: mozc-utils-gui (= 2.28.4715.102+dfsg-2.2+deb12u1)\nDescription: Mozc engine for IBus - Client of the Mozc input method\nHomepage: https://github.com/google/mozc.git\nDescription-md5: 88b12aa5cdc5ae186ce940b50e7ee25b\nTag: accessibility::input, culture::japanese, implemented-in::c++,\n role::plugin\nSection: utils\nPriority: optional\nFilename: pool/main/m/mozc/ibus-mozc_2.28.4715.102+dfsg-2.2+deb12u1_amd64.deb\nSize: 229080\nMD5sum: a7dc04ece0cc86f7252a1353749a3605\nSHA256: 4106880b104f1463ed146a239886b729ea39f4bec5955c6a7aa8b9e6710aa6eb"
+}

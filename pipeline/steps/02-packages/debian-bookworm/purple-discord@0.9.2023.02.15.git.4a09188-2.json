@@ -1,0 +1,8 @@
+{
+  "package_id": "purple-discord@0.9.2023.02.15.git.4a09188-2",
+  "homepage": "https://github.com/EionRobb/purple-discord/",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "80aa033e46a585fe9467e254e7454703cc76e97a474e9f8f885e977f38811584",
+  "raw_entry": "Package: purple-discord\nVersion: 0.9.2023.02.15.git.4a09188-2\nInstalled-Size: 291\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.14), libglib2.0-0 (>= 2.67.3), libjson-glib-1.0-0 (>= 1.5.2), libnss3 (>= 2:3.16.2), libpurple0 (>= 2.6.0), libqrencode4 (>= 3.2.0), zlib1g (>= 1:1.1.4)\nSuggests: python3-harmony\nEnhances: finch, pidgin\nDescription: Discord messaging service plugin for libpurple\nMulti-Arch: same\nHomepage: https://github.com/EionRobb/purple-discord/\nDescription-md5: 28cec42164029f8a46d3759c7e971a54\nTag: implemented-in::c, interface::graphical, interface::x11,\n network::client, protocol::TODO, role::plugin, scope::utility,\n system::laptop, system::mobile, uitoolkit::gtk, use::chatting\nSection: net\nPriority: optional\nFilename: pool/main/p/purple-discord/purple-discord_0.9.2023.02.15.git.4a09188-2_amd64.deb\nSize: 99020\nMD5sum: 4c66eeb35d9ab97dd47519bad73f5339\nSHA256: 80aa033e46a585fe9467e254e7454703cc76e97a474e9f8f885e977f38811584"
+}

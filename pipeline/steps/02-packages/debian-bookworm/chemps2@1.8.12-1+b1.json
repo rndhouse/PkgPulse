@@ -1,0 +1,8 @@
+{
+  "package_id": "chemps2@1.8.12-1+b1",
+  "homepage": "http://sebwouters.github.io/CheMPS2/index.html",
+  "maintainer": "Debichem Team <debichem-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "01c3b033a64b9efe6d1d1e26bf352deb0cda7b8f09183f5f47973ededb29d4e1",
+  "raw_entry": "Package: chemps2\nSource: chemps2 (1.8.12-1)\nVersion: 1.8.12-1+b1\nInstalled-Size: 86\nMaintainer: Debichem Team <debichem-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libchemps2-1 (<< 1.7-1~)\nDepends: libc6 (>= 2.34), libchemps2-3 (= 1.8.12-1+b1), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 9)\nSuggests: chemps2-doc\nBreaks: libchemps2-1 (<< 1.7-1~)\nDescription: Executable to call libchemps2-3 from the command line\nHomepage: http://sebwouters.github.io/CheMPS2/index.html\nDescription-md5: d6f0f6452f15513ebee6432ebcb64aea\nSection: science\nPriority: optional\nFilename: pool/main/c/chemps2/chemps2_1.8.12-1+b1_amd64.deb\nSize: 27912\nMD5sum: c926ff06c75aaffe52dd1d3efab15788\nSHA256: 01c3b033a64b9efe6d1d1e26bf352deb0cda7b8f09183f5f47973ededb29d4e1"
+}

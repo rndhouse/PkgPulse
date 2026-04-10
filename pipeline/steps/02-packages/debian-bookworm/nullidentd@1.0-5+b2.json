@@ -1,0 +1,8 @@
+{
+  "package_id": "nullidentd@1.0-5+b2",
+  "homepage": "http://www.tildeslash.org/nullidentd.html",
+  "maintainer": "Jeroen Schot <schot@a-eskwadraat.nl>",
+  "original_maintainer": null,
+  "sha256": "2a419c7ffb77a7a135ed97d98e4f92983e4630902032e64f9ca247666e727397",
+  "raw_entry": "Package: nullidentd\nSource: nullidentd (1.0-5)\nVersion: 1.0-5+b2\nInstalled-Size: 32\nMaintainer: Jeroen Schot <schot@a-eskwadraat.nl>\nArchitecture: amd64\nProvides: ident-server\nDepends: libc6 (>= 2.2.5), netbase, update-inetd, openbsd-inetd | inet-superserver\nDescription: small, fast identd daemon\nHomepage: http://www.tildeslash.org/nullidentd.html\nDescription-md5: 206808abf393bc24cb44069d61d93c92\nTag: implemented-in::c, interface::daemon, network::service, protocol::ident,\n role::program, scope::utility\nSection: net\nPriority: optional\nFilename: pool/main/n/nullidentd/nullidentd_1.0-5+b2_amd64.deb\nSize: 9072\nMD5sum: 1fbfbb7b44a62dae4845f1249e1d6fb9\nSHA256: 2a419c7ffb77a7a135ed97d98e4f92983e4630902032e64f9ca247666e727397"
+}

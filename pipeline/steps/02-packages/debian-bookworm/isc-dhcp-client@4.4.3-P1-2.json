@@ -1,0 +1,8 @@
+{
+  "package_id": "isc-dhcp-client@4.4.3-P1-2",
+  "homepage": "http://www.isc.org",
+  "maintainer": "Debian ISC DHCP Maintainers <isc-dhcp@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "243dd7288443d3edec79558925b839f038637964cecb7202a9a0f95fadbeb6e3",
+  "raw_entry": "Package: isc-dhcp-client\nSource: isc-dhcp\nVersion: 4.4.3-P1-2\nInstalled-Size: 2857\nMaintainer: Debian ISC DHCP Maintainers <isc-dhcp@packages.debian.org>\nArchitecture: amd64\nProvides: dhcp-client\nDepends: libc6 (>= 2.36), debianutils (>= 2.8.2), iproute2\nRecommends: isc-dhcp-common\nSuggests: resolvconf, avahi-autoipd, isc-dhcp-client-ddns\nDescription: DHCP client for automatically obtaining an IP address\nHomepage: http://www.isc.org\nDescription-md5: f420f2f086bd0ea993e6112c376e0d1f\nTag: implemented-in::c, interface::commandline, network::client,\n network::configuration, protocol::dhcp, protocol::ip, role::program,\n use::configuring\nSection: net\nPriority: important\nFilename: pool/main/i/isc-dhcp/isc-dhcp-client_4.4.3-P1-2_amd64.deb\nSize: 1095928\nMD5sum: a2dadf5ff95c5b1966786da410e4d812\nSHA256: 243dd7288443d3edec79558925b839f038637964cecb7202a9a0f95fadbeb6e3"
+}

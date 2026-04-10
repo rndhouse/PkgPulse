@@ -1,0 +1,8 @@
+{
+  "package_id": "libgpgme11@1.18.0-3+b1",
+  "homepage": "https://www.gnupg.org/related_software/gpgme/",
+  "maintainer": "Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dc075584050dc5c8ac27563fc222e8c1ea71128a019a6d129d5823e47ac1e55e",
+  "raw_entry": "Package: libgpgme11\nSource: gpgme1.0 (1.18.0-3)\nVersion: 1.18.0-3+b1\nInstalled-Size: 527\nMaintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: gnupg (>= 2.1.21-4) | gpg, libassuan0 (>= 2.4.2), libc6 (>= 2.34), libgpg-error0 (>= 1.36)\nRecommends: dirmngr, gpg-agent, gpg-wks-client, gpgsm\nDescription: GPGME - GnuPG Made Easy (library)\nMulti-Arch: same\nHomepage: https://www.gnupg.org/related_software/gpgme/\nDescription-md5: 7305da3bebc903cedb7fa94da8ad1fbf\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gpgme1.0/libgpgme11_1.18.0-3+b1_amd64.deb\nSize: 300272\nMD5sum: 6c61a53fd19b44d882d18f0cbe1a55d3\nSHA256: dc075584050dc5c8ac27563fc222e8c1ea71128a019a6d129d5823e47ac1e55e"
+}

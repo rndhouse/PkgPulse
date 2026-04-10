@@ -1,0 +1,8 @@
+{
+  "package_id": "ddskk@17.1+0.20221030-2",
+  "homepage": "https://github.com/skk-dev/ddskk",
+  "maintainer": "Tatsuya Kinoshita <tats@debian.org>",
+  "original_maintainer": null,
+  "sha256": "462cd97623470b2693d4e109913550eea3b170951f265f93a6baf9e2ac2e3b91",
+  "raw_entry": "Package: ddskk\nVersion: 17.1+0.20221030-2\nInstalled-Size: 2508\nMaintainer: Tatsuya Kinoshita <tats@debian.org>\nArchitecture: all\nReplaces: skk\nProvides: skk\nDepends: emacsen-common\nRecommends: emacs-nox | emacs, skkdic-cdb | dbskkd-cdb | skkserv\nSuggests: skkdic, skkdic-extra, skktools, lookup-el, kakasi, w3m-el, eieio, ruby, dictionaries-common\nConflicts: skk\nDescription: efficient and characteristic Japanese input system for Emacs\nHomepage: https://github.com/skk-dev/ddskk\nDescription-md5: 7a982c7cae2a0773afd7bbc9282e23be\nTag: accessibility::input, culture::japanese, implemented-in::lisp,\n role::plugin, suite::emacs\nSection: utils\nPriority: optional\nFilename: pool/main/d/ddskk/ddskk_17.1+0.20221030-2_all.deb\nSize: 815852\nMD5sum: da75aaec46552f58fd27c08863dd7cc4\nSHA256: 462cd97623470b2693d4e109913550eea3b170951f265f93a6baf9e2ac2e3b91"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "myspell-eo@2.1.2000.02.25-61",
+  "homepage": "https://kovro.heliohost.org/",
+  "maintainer": "Agustin Martin Domingo <agmartin@debian.org>",
+  "original_maintainer": null,
+  "sha256": "dfcee1f77aa49695791bf70fd3316daa1758d9e355fc711f7862335d12870fe9",
+  "raw_entry": "Package: myspell-eo\nSource: eo-spell\nVersion: 2.1.2000.02.25-61\nInstalled-Size: 512\nMaintainer: Agustin Martin Domingo <agmartin@debian.org>\nArchitecture: all\nReplaces: openoffice.org-spellcheck-eo\nProvides: hunspell-dictionary, hunspell-dictionary-eo, hunspell-eo, myspell-dictionary, myspell-dictionary-eo, openoffice.org-spellcheck-eo\nDepends: dictionaries-common (>= 1.0)\nSuggests: hunspell, libreoffice-core | openoffice.org-hunspell | openoffice.org-core (>= 2.0.2), iceape-browser | iceweasel | icedove\nConflicts: hunspell-eo, openoffice.org-spellcheck-eo\nBreaks: openoffice.org (<= 1.0.3-2)\nDescription: Esperanto dictionary for myspell\nHomepage: https://kovro.heliohost.org/\nDescription-md5: efb06099d38aa921d0d62eb891445f30\nTag: culture::esperanto, made-of::dictionary, role::app-data, use::checking\nSection: text\nPriority: optional\nFilename: pool/main/e/eo-spell/myspell-eo_2.1.2000.02.25-61_all.deb\nSize: 177216\nMD5sum: 4faad062edd6c18d81d7de3ef3dbc2ea\nSHA256: dfcee1f77aa49695791bf70fd3316daa1758d9e355fc711f7862335d12870fe9"
+}

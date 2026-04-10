@@ -1,0 +1,8 @@
+{
+  "package_id": "libaunit22-dev@23.0.0-3",
+  "homepage": "https://github.com/AdaCore/aunit",
+  "maintainer": "Nicolas Boulenguez <nicolas@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5f5e0de07297cdf5bc4c9f99b3bc4b729f0e0fd76e8feaa1cbce7e4a3eed4054",
+  "raw_entry": "Package: libaunit22-dev\nSource: libaunit\nVersion: 23.0.0-3\nInstalled-Size: 811\nMaintainer: Nicolas Boulenguez <nicolas@debian.org>\nArchitecture: amd64\nReplaces: libaunit18-dev, libaunit19-dev, libaunit20-dev, libaunit21-dev\nDepends: gnat (<< 13), gnat (>= 12), libaunit21 (= 23.0.0-3)\nSuggests: libaunit-doc\nBreaks: libaunit18-dev, libaunit19-dev, libaunit20-dev, libaunit21-dev\nDescription: AUnit, a unit testing framework for Ada: development\nHomepage: https://github.com/AdaCore/aunit\nDescription-md5: dc5bc607a6863c9fa5e71802b4353b64\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/liba/libaunit/libaunit22-dev_23.0.0-3_amd64.deb\nSize: 104284\nMD5sum: 63a3b67333b5b59c404a0dd398ccc549\nSHA256: 5f5e0de07297cdf5bc4c9f99b3bc4b729f0e0fd76e8feaa1cbce7e4a3eed4054"
+}

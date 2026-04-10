@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-prioritize@1.0.4-10+b1",
+  "homepage": "http://pgxn.org/dist/prioritize/",
+  "maintainer": "Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8ccbb1b0b3c8c5f7a0b1a875da3ca2814ae8e0f9bf9b34bef5137a4bb06c818b",
+  "raw_entry": "Package: postgresql-15-prioritize\nSource: postgresql-prioritize (1.0.4-10)\nVersion: 1.0.4-10+b1\nInstalled-Size: 52\nMaintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.2.5), postgresql-15, postgresql-15-jit-llvm (>= 14)\nDescription: Get and set the nice priorities of PostgreSQL backends\nHomepage: http://pgxn.org/dist/prioritize/\nDescription-md5: 68c40bc61c85e2dd2ec3063f8f1aeace\nSection: database\nPriority: optional\nFilename: pool/main/p/postgresql-prioritize/postgresql-15-prioritize_1.0.4-10+b1_amd64.deb\nSize: 12488\nMD5sum: 2dd34814d0d2f67f6b942f68e32ed43b\nSHA256: 8ccbb1b0b3c8c5f7a0b1a875da3ca2814ae8e0f9bf9b34bef5137a4bb06c818b"
+}

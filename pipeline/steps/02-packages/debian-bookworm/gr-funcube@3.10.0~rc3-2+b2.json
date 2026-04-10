@@ -1,0 +1,8 @@
+{
+  "package_id": "gr-funcube@3.10.0~rc3-2+b2",
+  "homepage": "https://github.com/dl1ksv/gr-funcube",
+  "maintainer": "Debian Hamradio Maintainers <debian-hams@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d6f519c8370bdd854ccf43dd681da11101587c2d4fdc53a143e91bd94eb87002",
+  "raw_entry": "Package: gr-funcube\nSource: gr-funcube (3.10.0~rc3-2)\nVersion: 3.10.0~rc3-2+b2\nInstalled-Size: 1443\nMaintainer: Debian Hamradio Maintainers <debian-hams@lists.debian.org>\nArchitecture: amd64\nDepends: python3 (<< 3.12), python3 (>= 3.11~), python3-numpy (>= 1:1.22.0), python3-numpy-abi9, python3:any, libgnuradio-funcube3.10.0 (= 3.10.0~rc3-2+b2), libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libgnuradio-runtime3.10.5 (>= 3.10.5.0), libstdc++6 (>= 11)\nRecommends: gnuradio, gr-osmosdr, udev\nDescription: Funcube Dongle controller for GNU Radio\nHomepage: https://github.com/dl1ksv/gr-funcube\nDescription-md5: 95b4539533d6bcde52cd347ce237f0fc\nSection: hamradio\nPriority: optional\nFilename: pool/main/g/gr-funcube/gr-funcube_3.10.0~rc3-2+b2_amd64.deb\nSize: 198976\nMD5sum: 6c52f753f51a5921d81db6215c000bc2\nSHA256: d6f519c8370bdd854ccf43dd681da11101587c2d4fdc53a143e91bd94eb87002"
+}

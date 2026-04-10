@@ -1,0 +1,8 @@
+{
+  "package_id": "libevas1-engines-fb@1.26.3-1+b1",
+  "homepage": "https://www.enlightenment.org",
+  "maintainer": "Debian Pkg-e Team <pkg-e-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "22e6e7b5b026a03b354a856f08da9985037cf00b2cbaece72a4911e67650512c",
+  "raw_entry": "Package: libevas1-engines-fb\nSource: efl (1.26.3-1)\nVersion: 1.26.3-1+b1\nInstalled-Size: 125\nMaintainer: Debian Pkg-e Team <pkg-e-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libevas-engines-extras, libevas1-engine-fb\nProvides: libevas1-engine\nDepends: libc6 (>= 2.7), libeina1a (>= 1.26.3-0~eo), libevas1 (>= 1.26.3-0~eo)\nBreaks: libeina1a (<< 1.26.3)\nDescription: Evas module providing the Framebuffer engine\nMulti-Arch: same\nHomepage: https://www.enlightenment.org\nDescription-md5: 0573e3525d9d67a2fd4b61c3cdd31aef\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/e/efl/libevas1-engines-fb_1.26.3-1+b1_amd64.deb\nSize: 46264\nMD5sum: 13e074c89305574097fd28f4d68552f0\nSHA256: 22e6e7b5b026a03b354a856f08da9985037cf00b2cbaece72a4911e67650512c"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "openmw-launcher@0.47.0-3+b1",
+  "homepage": "http://openmw.org",
+  "maintainer": "Debian Games Team <pkg-games-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "39fd25983fa8b8fb67ae162e487d1bf4ff974f1f58ae491fef53582cc2f590f4",
+  "raw_entry": "Package: openmw-launcher\nSource: openmw (0.47.0-3)\nVersion: 0.47.0-3+b1\nInstalled-Size: 2683\nMaintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: openmw-data (<< 0.46.0-4~)\nDepends: openmw (>= 0.47.0-3), libboost-filesystem1.74.0 (>= 1.74.0), libboost-program-options1.74.0 (>= 1.74.0), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libopenal1 (>= 1.14), libqt5core5a (>= 5.15.1), libqt5gui5 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5widgets5 (>= 5.11.0~rc1), libsdl2-2.0-0 (>= 2.0.12), libstdc++6 (>= 11), libunshield0 (>= 0.5)\nBreaks: openmw-data (<< 0.46.0-4~)\nDescription: Launcher for OpenMW using the Qt-Gui-Toolkit\nHomepage: http://openmw.org\nDescription-md5: d11c2f0d33c93915d3b98fc24afd78dd\nTag: interface::graphical, interface::x11, role::program, uitoolkit::qt,\n uitoolkit::sdl, x11::application\nSection: games\nPriority: optional\nFilename: pool/main/o/openmw/openmw-launcher_0.47.0-3+b1_amd64.deb\nSize: 1296520\nMD5sum: 74bd0d77577737daeedbf061d4c0791f\nSHA256: 39fd25983fa8b8fb67ae162e487d1bf4ff974f1f58ae491fef53582cc2f590f4"
+}

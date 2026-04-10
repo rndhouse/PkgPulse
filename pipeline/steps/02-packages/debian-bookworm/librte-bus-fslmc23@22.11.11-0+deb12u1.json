@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-bus-fslmc23@22.11.11-0+deb12u1",
+  "homepage": "https://www.dpdk.org",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d5a542c87e9603b37593c8cdcb11366e4ae2653bc48c80b674b58a292b68f263",
+  "raw_entry": "Package: librte-bus-fslmc23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 123\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.34), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-common-dpaax23 (>= 20.08), librte-cryptodev23 (>= 18.05), librte-eal23 (>= 22.11), librte-ethdev23 (>= 17.11), librte-eventdev23 (>= 20.08), librte-hash23 (>= 18.11), librte-kvargs23 (>= 18.08), librte-mbuf23 (>= 22.11), librte-mempool23 (>= 18.05), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-rcu23 (>= 19.11), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08), librte-timer23 (>= 19.08)\nDescription: Data Plane Development Kit (librte-bus-fslmc runtime library)\nMulti-Arch: same\nHomepage: https://www.dpdk.org\nDescription-md5: f70b54492d6679d9d694cc8514b99a3f\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-bus-fslmc23_22.11.11-0+deb12u1_amd64.deb\nSize: 41136\nMD5sum: 22234ec1c3f0f41bb894acc52fc44159\nSHA256: d5a542c87e9603b37593c8cdcb11366e4ae2653bc48c80b674b58a292b68f263"
+}

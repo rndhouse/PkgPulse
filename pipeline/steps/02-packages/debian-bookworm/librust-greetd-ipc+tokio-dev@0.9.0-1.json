@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-greetd-ipc+tokio-dev@0.9.0-1",
+  "homepage": "https://kl.wtf/projects/greetd",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "a28722820614b5eb0c4c828a7a9b39eb9f068e5eb8d8e47958b7e47cf647651d",
+  "raw_entry": "Package: librust-greetd-ipc+tokio-dev\nSource: rust-greetd-ipc\nVersion: 0.9.0-1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-greetd-ipc-0+tokio-dev (= 0.9.0-1), librust-greetd-ipc-0.9+tokio-dev (= 0.9.0-1), librust-greetd-ipc-0.9.0+tokio-dev (= 0.9.0-1)\nDepends: librust-greetd-ipc-dev (= 0.9.0-1), librust-tokio-1+default-dev, librust-tokio-1+io-util-dev\nDescription: The greetd IPC protocol - feature \"tokio\"\nMulti-Arch: same\nHomepage: https://kl.wtf/projects/greetd\nDescription-md5: 4290684bf16b79b37f6bf299a5a8de7e\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-greetd-ipc/librust-greetd-ipc+tokio-dev_0.9.0-1_amd64.deb\nSize: 1208\nMD5sum: 95289226ab0968f3c6726e2d928c2d39\nSHA256: a28722820614b5eb0c4c828a7a9b39eb9f068e5eb8d8e47958b7e47cf647651d"
+}

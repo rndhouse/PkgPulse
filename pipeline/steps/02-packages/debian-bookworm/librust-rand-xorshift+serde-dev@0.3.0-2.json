@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-rand-xorshift+serde-dev@0.3.0-2",
+  "homepage": "https://rust-random.github.io/book",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "f600c373ea0a4b5da5cb80ca1ebf75d526b4f7d76f36849235a8c905fb98b082",
+  "raw_entry": "Package: librust-rand-xorshift+serde-dev\nSource: rust-rand-xorshift\nVersion: 0.3.0-2\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-rand-xorshift+serde1-dev (= 0.3.0-2), librust-rand-xorshift-0+serde-dev (= 0.3.0-2), librust-rand-xorshift-0+serde1-dev (= 0.3.0-2), librust-rand-xorshift-0.3+serde-dev (= 0.3.0-2), librust-rand-xorshift-0.3+serde1-dev (= 0.3.0-2), librust-rand-xorshift-0.3.0+serde-dev (= 0.3.0-2), librust-rand-xorshift-0.3.0+serde1-dev (= 0.3.0-2)\nDepends: librust-rand-xorshift-dev (= 0.3.0-2), librust-serde-1+derive-dev (>= 1.0.118-~~)\nDescription: Xorshift random number generator - feature \"serde\" and 1 more\nMulti-Arch: same\nHomepage: https://rust-random.github.io/book\nDescription-md5: d1257b3bd8f21d6d07dab6581cc6f8ef\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-rand-xorshift/librust-rand-xorshift+serde-dev_0.3.0-2_amd64.deb\nSize: 1272\nMD5sum: c160c00f2b17bf0c6a104585f71426d8\nSHA256: f600c373ea0a4b5da5cb80ca1ebf75d526b4f7d76f36849235a8c905fb98b082"
+}

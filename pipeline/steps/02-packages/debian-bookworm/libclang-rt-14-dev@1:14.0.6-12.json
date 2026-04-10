@@ -1,0 +1,8 @@
+{
+  "package_id": "libclang-rt-14-dev@1:14.0.6-12",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "180c4d27fdc912e2e5de21f383aff07d27e1745c34591a41e4d12ff70be54764",
+  "raw_entry": "Package: libclang-rt-14-dev\nSource: llvm-toolchain-14\nVersion: 1:14.0.6-12\nInstalled-Size: 43007\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libclang-common-14-dev (<< 1:14.0.6-10~exp4)\nDepends: lib32gcc-s1 (>= 3.0), lib32stdc++6 (>= 4.1.1), libc6 (>= 2.34), libc6-i386 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 4.1.1)\nBreaks: libclang-common-14-dev (<< 1:14.0.6-10~exp4)\nDescription: Compiler-rt - development package\nMulti-Arch: same\nHomepage: https://www.llvm.org/\nDescription-md5: 2aaff3e893bfd063ceaf38e310dc3055\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-14/libclang-rt-14-dev_14.0.6-12_amd64.deb\nSize: 3274760\nMD5sum: c864ea076836e7ab61832485a2b0fb97\nSHA256: 180c4d27fdc912e2e5de21f383aff07d27e1745c34591a41e4d12ff70be54764"
+}

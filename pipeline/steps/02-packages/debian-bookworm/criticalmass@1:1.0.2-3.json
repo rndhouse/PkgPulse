@@ -1,0 +1,8 @@
+{
+  "package_id": "criticalmass@1:1.0.2-3",
+  "homepage": "https://sourceforge.net/projects/criticalmass/",
+  "maintainer": "Patrick Matthäi <pmatthaei@debian.org>",
+  "original_maintainer": null,
+  "sha256": "74a9fb5247f785ca9edc1a96893ed8089923bce44ea4afdfcd45b822599ab5bd",
+  "raw_entry": "Package: criticalmass\nVersion: 1:1.0.2-3\nInstalled-Size: 583\nMaintainer: Patrick Matthäi <pmatthaei@debian.org>\nArchitecture: amd64\nReplaces: criticalmass-data (<< 1:1.0.0-6)\nDepends: libc6 (>= 2.34), libcurl3-gnutls (>= 7.16.2), libgl1, libpng16-16 (>= 1.6.2-1), libsdl-image1.2 (>= 1.2.10), libsdl-mixer1.2 (>= 1.2.12), libsdl1.2debian (>= 1.2.15), libstdc++6 (>= 5.2), zlib1g (>= 1:1.1.4), criticalmass-data (= 1:1.0.2-3)\nBreaks: criticalmass-data (<< 1:1.0.0-6)\nDescription: Shoot-em-up a la galaxian\nHomepage: https://sourceforge.net/projects/criticalmass/\nDescription-md5: b91041fdc8d5711348bf2d753f8d38f8\nTag: game::arcade, hardware::opengl, interface::3d, interface::graphical,\n interface::x11, role::program, uitoolkit::sdl, use::gameplaying,\n x11::application\nSection: games\nPriority: optional\nFilename: pool/main/c/criticalmass/criticalmass_1.0.2-3_amd64.deb\nSize: 173212\nMD5sum: ea3dd8a67b1be1bee14990eec538fa37\nSHA256: 74a9fb5247f785ca9edc1a96893ed8089923bce44ea4afdfcd45b822599ab5bd"
+}

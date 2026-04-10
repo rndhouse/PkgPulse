@@ -1,0 +1,8 @@
+{
+  "package_id": "dnscache@1:1.05-15+b2",
+  "homepage": "http://cr.yp.to/djbdns.html",
+  "maintainer": "Peter Pentchev <roam@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ebb1a0b814a7018982f3537c838db63397710c5c98f429d4b12fc8b715755645",
+  "raw_entry": "Package: dnscache\nSource: djbdns (1:1.05-15)\nVersion: 1:1.05-15+b2\nInstalled-Size: 137\nMaintainer: Peter Pentchev <roam@debian.org>\nArchitecture: amd64\nDepends: init-system-helpers (>= 1.51), runit-helper (>= 2.14.0~), sysuser-helper (<< 2.0), libc6 (>= 2.34)\nRecommends: daemon, runit\nBreaks: runit (<< 2.1.2-46~)\nDescription: DNS cache - tool for finding addresses of Internet hosts\nMulti-Arch: foreign\nHomepage: http://cr.yp.to/djbdns.html\nDescription-md5: 30ba9f7ccf3fdc71e9c68bf2cb1c93fe\nSection: net\nPriority: optional\nFilename: pool/main/d/djbdns/dnscache_1.05-15+b2_amd64.deb\nSize: 45280\nMD5sum: 3f8db490fc6730684f8fbbb9b004edd7\nSHA256: ebb1a0b814a7018982f3537c838db63397710c5c98f429d4b12fc8b715755645"
+}

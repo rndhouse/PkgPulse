@@ -1,0 +1,8 @@
+{
+  "package_id": "libclang-cpp14@1:14.0.6-12",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "964b13d74e9aece340cde93fecd2a2f18dd63afcb707a797ce7b39d430a01c46",
+  "raw_entry": "Package: libclang-cpp14\nSource: llvm-toolchain-14\nVersion: 1:14.0.6-12\nInstalled-Size: 57487\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libllvm14 (= 1:14.0.6-12), libstdc++6 (>= 12)\nDescription: C++ interface to the Clang library\nHomepage: https://www.llvm.org/\nDescription-md5: 8acc7c5b41666c14f1ef5e79310225e6\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-14/libclang-cpp14_14.0.6-12_amd64.deb\nSize: 11085548\nMD5sum: 889586eb7384329b4c523b27edd9845c\nSHA256: 964b13d74e9aece340cde93fecd2a2f18dd63afcb707a797ce7b39d430a01c46"
+}

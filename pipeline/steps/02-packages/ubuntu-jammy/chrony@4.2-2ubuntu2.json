@@ -1,0 +1,8 @@
+{
+  "package_id": "chrony@4.2-2ubuntu2",
+  "homepage": "https://chrony.tuxfamily.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Vincent Blut <vincent.debian@free.fr>",
+  "sha256": "8ffc2f479aae1b20a333a706e495daab7cb1542acfa47f702968ffb02d4d294a",
+  "raw_entry": "Package: chrony\nArchitecture: amd64\nVersion: 4.2-2ubuntu2\nPriority: extra\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Vincent Blut <vincent.debian@free.fr>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 621\nProvides: time-daemon\nPre-Depends: init-system-helpers (>= 1.54~)\nDepends: adduser, iproute2, libcap2-bin (>= 1:2.32-1), tzdata, ucf, libc6 (>= 2.34), libcap2 (>= 1:2.10), libedit2 (>= 2.11-20080614-0), libgnutls30 (>= 3.7.2), libnettle8, libseccomp2 (>= 2.4.3-1~)\nSuggests: dnsutils, networkd-dispatcher\nConflicts: time-daemon\nBreaks: network-manager (<< 1.20.0-1~)\nReplaces: time-daemon\nFilename: pool/main/c/chrony/chrony_4.2-2ubuntu2_amd64.deb\nSize: 289642\nMD5sum: d54c139e7c85092735451925cc388486\nSHA1: 4e53cf6e3705d0801a830f974211f34307434d63\nSHA256: 8ffc2f479aae1b20a333a706e495daab7cb1542acfa47f702968ffb02d4d294a\nSHA512: 624f075f6415c71584404418d6cee32cb8498dcd809fe0d441497ce95f23b76c6ecb74e58afc8ccbeaa8c0af20740e103f7398d443e696971f12a4955a05abaf\nHomepage: https://chrony.tuxfamily.org\nDescription: Versatile implementation of the Network Time Protocol\nDescription-md5: f0bbbeab28dbc2e9fe201d3d79df8c96"
+}

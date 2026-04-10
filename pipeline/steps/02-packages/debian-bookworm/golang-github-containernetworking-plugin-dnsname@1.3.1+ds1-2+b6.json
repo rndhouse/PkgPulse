@@ -1,0 +1,8 @@
+{
+  "package_id": "golang-github-containernetworking-plugin-dnsname@1.3.1+ds1-2+b6",
+  "homepage": "https://github.com/containers/dnsname",
+  "maintainer": "Debian Go Packaging Team <team+pkg-go@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bdca209214e3a9cc959f531f10be6e687339e26e0270149a2538101e2e5148f2",
+  "raw_entry": "Package: golang-github-containernetworking-plugin-dnsname\nSource: golang-github-containers-dnsname (1.3.1+ds1-2)\nVersion: 1.3.1+ds1-2+b6\nInstalled-Size: 3088\nMaintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>\nArchitecture: amd64\nDepends: dnsmasq-base, libc6 (>= 2.34)\nEnhances: podman\nDescription: name resolution for containers\nHomepage: https://github.com/containers/dnsname\nBuilt-Using: golang-1.19 (= 1.19.8-2), golang-github-alexflint-go-filemutex (= 1.2.0-1), golang-github-appc-cni (= 1.1.2-1), golang-github-containernetworking-plugins (= 1.1.1+ds1-3), golang-github-coreos-go-iptables (= 0.6.0-1), golang-github-pkg-errors (= 0.9.1-2), golang-golang-x-sys (= 0.3.0-1), golang-logrus (= 1.9.0-1)\nDescription-md5: 905bd1e84c1455dc431d030bd2c1ea9f\nSection: golang\nPriority: optional\nFilename: pool/main/g/golang-github-containers-dnsname/golang-github-containernetworking-plugin-dnsname_1.3.1+ds1-2+b6_amd64.deb\nSize: 1056700\nMD5sum: a4466eddf14ccdd44f4b90772ae1c0cf\nSHA256: bdca209214e3a9cc959f531f10be6e687339e26e0270149a2538101e2e5148f2"
+}

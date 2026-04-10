@@ -1,0 +1,8 @@
+{
+  "package_id": "make@4.3-4.1",
+  "homepage": "https://www.gnu.org/software/make/",
+  "maintainer": "Manoj Srivastava <srivasta@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a1a83af8cbd854af887b72ad196b1f4af58387815e21ced1000253a116a46e2a",
+  "raw_entry": "Package: make\nSource: make-dfsg\nVersion: 4.3-4.1\nInstalled-Size: 1592\nMaintainer: Manoj Srivastava <srivasta@debian.org>\nArchitecture: amd64\nReplaces: make-guile\nDepends: libc6 (>= 2.27)\nSuggests: make-doc\nConflicts: make-guile\nDescription: utility for directing compilation\nMulti-Arch: allowed\nHomepage: https://www.gnu.org/software/make/\nDescription-md5: 3ef13fe0be8e85cb535b13ff062ae8eb\nBuild-Essential: yes\nTag: devel::buildtools, implemented-in::c, interface::commandline,\n role::program, scope::utility, suite::gnu, works-with::software:source\nSection: devel\nPriority: optional\nFilename: pool/main/m/make-dfsg/make_4.3-4.1_amd64.deb\nSize: 395632\nMD5sum: ad23a28085ea694f6677b80baca3ff34\nSHA256: a1a83af8cbd854af887b72ad196b1f4af58387815e21ced1000253a116a46e2a"
+}

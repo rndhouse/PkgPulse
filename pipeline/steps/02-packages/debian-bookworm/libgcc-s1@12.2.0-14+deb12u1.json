@@ -1,0 +1,8 @@
+{
+  "package_id": "libgcc-s1@12.2.0-14+deb12u1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3016e62cb4b7cd8038822870601f5ed131befe942774d0f745622cc77d8a88f7",
+  "raw_entry": "Package: libgcc-s1\nSource: gcc-12\nVersion: 12.2.0-14+deb12u1\nInstalled-Size: 140\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: amd64\nReplaces: libgcc1 (<< 1:10)\nProvides: libgcc1 (= 1:12.2.0-14+deb12u1)\nDepends: gcc-12-base (= 12.2.0-14+deb12u1), libc6 (>= 2.35)\nDescription: GCC support library\nMulti-Arch: same\nHomepage: http://gcc.gnu.org/\nDescription-md5: bbd60d723e97d8e06c04228ee4c76f10\nImportant: yes\nProtected: yes\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gcc-12/libgcc-s1_12.2.0-14+deb12u1_amd64.deb\nSize: 49856\nMD5sum: 9db51e73a4a0547f1e67400bc2c11a86\nSHA256: 3016e62cb4b7cd8038822870601f5ed131befe942774d0f745622cc77d8a88f7"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-mempool-ring22@21.11-1build1",
+  "homepage": "https://doc.dpdk.org/guides/mempool/ring.html",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "sha256": "9a57bda24bcd5756c96e62838e1722c8bda334b4d3b71796bc69ec0e0c622797",
+  "raw_entry": "Package: librte-mempool-ring22\nArchitecture: amd64\nVersion: 21.11-1build1\nMulti-Arch: same\nPriority: optional\nSection: libs\nSource: dpdk\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 67\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.4), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-eal22 (>= 21.11), librte-kvargs22 (>= 18.08), librte-mempool22 (>= 21.11), librte-ring22 (>= 21.11), librte-telemetry22 (>= 21.08)\nConflicts: libdpdk0\nFilename: pool/main/d/dpdk/librte-mempool-ring22_21.11-1build1_amd64.deb\nSize: 8166\nMD5sum: 9d727bf6b802ef72a79ca6971bdbe6ec\nSHA1: f9e59aa882416d9c7d0babfe9d9fb766b6d57c75\nSHA256: 9a57bda24bcd5756c96e62838e1722c8bda334b4d3b71796bc69ec0e0c622797\nSHA512: be4410281bf799682629ac1bc2e570bb266ce368f334864c2960ec346a4cc240b21f746e895470bf501055cee0daa226cc52c759b54d5601cee473a60238dad2\nHomepage: https://doc.dpdk.org/guides/mempool/ring.html\nDescription: Data Plane Development Kit (librte-mempool-ring runtime library)\nDescription-md5: af7928170d8b880efc5d1a21770153d6"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "mercurial-common@6.3.2-1+deb12u1",
+  "homepage": "https://www.mercurial-scm.org/",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f32d8eec41cf9a7e402685dfa48ea368bfe78ca92f673deb9c3a36d56ae1694c",
+  "raw_entry": "Package: mercurial-common\nSource: mercurial\nVersion: 6.3.2-1+deb12u1\nInstalled-Size: 14577\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nReplaces: mercurial (<< 2.6.3)\nDepends: python3:any\nRecommends: ca-certificates, mercurial (>= 6.3.2-1+deb12u1), sensible-utils\nSuggests: python3-mysqldb, python3-openssl, python3-pygments, wish\nBreaks: mercurial (<< 6.3.2-1+deb12u1)\nDescription: easy-to-use, scalable distributed version control system (common files)\nHomepage: https://www.mercurial-scm.org/\nDescription-md5: 715b60ef17ae723625b571846d6d05da\nTag: implemented-in::python, role::app-data\nSection: vcs\nPriority: optional\nFilename: pool/main/m/mercurial/mercurial-common_6.3.2-1+deb12u1_all.deb\nSize: 2768392\nMD5sum: 0ee4363b665a49935b8c9e222b184868\nSHA256: f32d8eec41cf9a7e402685dfa48ea368bfe78ca92f673deb9c3a36d56ae1694c"
+}

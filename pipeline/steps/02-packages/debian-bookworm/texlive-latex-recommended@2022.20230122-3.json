@@ -1,0 +1,8 @@
+{
+  "package_id": "texlive-latex-recommended@2022.20230122-3",
+  "homepage": "http://www.tug.org/texlive/",
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "d2453ef0d3de8d3de1e9541011038c636bce9cd6e788c9006fed1090b5446d04",
+  "raw_entry": "Package: texlive-latex-recommended\nSource: texlive-base\nVersion: 2022.20230122-3\nInstalled-Size: 26452\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: all\nReplaces: texlive-latex-base (<< 2019.20191208), texlive-latex-extra (<< 2019.20191208)\nDepends: tex-common (>= 6.13), texlive-base (>= 2022.20220405), texlive-binaries (>= 2022.20220321), texlive-latex-base (>= 2022.20220405)\nSuggests: texlive-latex-recommended-doc, texlive-luatex, texlive-pstricks\nBreaks: texlive-base (<< 2022.20220405), texlive-latex-base (<< 2022.20230122), texlive-latex-extra (<< 2019.20191208)\nDescription: TeX Live: LaTeX recommended packages\nMulti-Arch: foreign\nHomepage: http://www.tug.org/texlive/\nDescription-md5: fbfaea036cf6fdc2d2449458bf2be9cc\nTag: made-of::font, made-of::tex, role::app-data, role::plugin,\n role::program, use::typesetting, works-with-format::pdf,\n works-with-format::postscript, works-with-format::tex,\n works-with::font, works-with::text\nSection: tex\nPriority: optional\nFilename: pool/main/t/texlive-base/texlive-latex-recommended_2022.20230122-3_all.deb\nSize: 8880208\nMD5sum: 2a6c844964741b38c09a2960093d2dc2\nSHA256: d2453ef0d3de8d3de1e9541011038c636bce9cd6e788c9006fed1090b5446d04"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libgromacs-dev@2022.5-2",
+  "homepage": "https://www.gromacs.org/",
+  "maintainer": "Debichem Team <debichem-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9c903fbc51f2dd00478d998700f7724f88348b17c068b6ef25b4924b1105e346",
+  "raw_entry": "Package: libgromacs-dev\nSource: gromacs\nVersion: 2022.5-2\nInstalled-Size: 1071\nMaintainer: Debichem Team <debichem-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libfftw3-dev, libgromacs7 (= 2022.5-2)\nRecommends: gromacs-data\nSuggests: mpi-default-bin, mpi-default-dev, libx11-dev, zlib1g-dev\nDescription: GROMACS molecular dynamics sim, development kit\nHomepage: https://www.gromacs.org/\nDescription-md5: aab3304779c4ebcd0dbb20ae1eb40866\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gromacs/libgromacs-dev_2022.5-2_amd64.deb\nSize: 167976\nMD5sum: 50905e2a85b1ae9b20e52bb5f4ae8af5\nSHA256: 9c903fbc51f2dd00478d998700f7724f88348b17c068b6ef25b4924b1105e346"
+}

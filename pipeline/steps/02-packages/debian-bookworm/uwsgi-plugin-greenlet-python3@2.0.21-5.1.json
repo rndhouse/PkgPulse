@@ -1,0 +1,8 @@
+{
+  "package_id": "uwsgi-plugin-greenlet-python3@2.0.21-5.1",
+  "homepage": "http://projects.unbit.it/uwsgi/",
+  "maintainer": "uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9c7f31702648d846d1b71ba43d9152ba39c264308da480322270f79c08ea06a8",
+  "raw_entry": "Package: uwsgi-plugin-greenlet-python3\nSource: uwsgi\nVersion: 2.0.21-5.1\nInstalled-Size: 55\nMaintainer: uWSGI packaging team <pkg-uwsgi-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: python3-greenlet, uwsgi-plugin-python3 (= 2.0.21-5.1), libc6 (>= 2.34)\nDescription: greenlet plugin for uWSGI (Python 3)\nHomepage: http://projects.unbit.it/uwsgi/\nDescription-md5: f4f038375f5af611803749d95a2cd9a3\nSection: httpd\nPriority: optional\nFilename: pool/main/u/uwsgi/uwsgi-plugin-greenlet-python3_2.0.21-5.1_amd64.deb\nSize: 23744\nMD5sum: f1070747c0c6b50944986eb3153cbbf7\nSHA256: 9c7f31702648d846d1b71ba43d9152ba39c264308da480322270f79c08ea06a8"
+}

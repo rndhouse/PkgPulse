@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-fst-dev@0.3.5-1+b1",
+  "homepage": "https://github.com/BurntSushi/fst",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "047a0a8fb7642e6badc3b8ed0038d15678022e8e542b624349bff05835c77a14",
+  "raw_entry": "Package: librust-fst-dev\nSource: rust-fst (0.3.5-1)\nVersion: 0.3.5-1+b1\nInstalled-Size: 6712\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-fst-0-dev (= 0.3.5-1+b1), librust-fst-0.3-dev (= 0.3.5-1+b1), librust-fst-0.3.5-dev (= 0.3.5-1+b1)\nDepends: librust-byteorder-1+default-dev\nRecommends: librust-fst+memmap-dev (= 0.3.5-1+b1)\nDescription: Use finite state transducers to compactly represents sets or maps of many strings (> 1 billion is possible) - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/BurntSushi/fst\nDescription-md5: e16dc7127eefdf3476b3865d355d818c\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-fst/librust-fst-dev_0.3.5-1+b1_amd64.deb\nSize: 1204028\nMD5sum: b621a85636ebcf260d08fd9f2c1433ef\nSHA256: 047a0a8fb7642e6badc3b8ed0038d15678022e8e542b624349bff05835c77a14"
+}

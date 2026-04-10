@@ -1,0 +1,8 @@
+{
+  "package_id": "libwagon-file-java@3.5.3-1",
+  "homepage": "http://maven.apache.org/wagon/",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "1a951c8055b7c89a6c158ba16f216696e7ac72c9fe32d62089dabdcae3fe6c05",
+  "raw_entry": "Package: libwagon-file-java\nSource: wagon\nVersion: 3.5.3-1\nInstalled-Size: 32\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libwagon-java (<< 3.0.0-2~)\nDepends: libslf4j-java, libwagon-provider-api-java (>= 3.5.3-1)\nBreaks: libwagon-java (<< 3.0.0-2~)\nDescription: Artifact transport abstraction used in Maven (file provider)\nHomepage: http://maven.apache.org/wagon/\nDescription-md5: 5ba00837566a4c8c4d0b9a9103b888e8\nSection: java\nPriority: optional\nFilename: pool/main/w/wagon/libwagon-file-java_3.5.3-1_all.deb\nSize: 8388\nMD5sum: 8ebb7e0c6499db24f018bc3eca012511\nSHA256: 1a951c8055b7c89a6c158ba16f216696e7ac72c9fe32d62089dabdcae3fe6c05"
+}

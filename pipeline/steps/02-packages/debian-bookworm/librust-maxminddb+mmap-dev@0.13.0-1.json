@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-maxminddb+mmap-dev@0.13.0-1",
+  "homepage": "https://github.com/oschwald/maxminddb-rust",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "e18015ac735ab7253d0efa85eae8247d24037559fa3eef450aee027339cc1651",
+  "raw_entry": "Package: librust-maxminddb+mmap-dev\nSource: rust-maxminddb\nVersion: 0.13.0-1\nInstalled-Size: 6\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-maxminddb-0+mmap-dev (= 0.13.0-1), librust-maxminddb-0.13+mmap-dev (= 0.13.0-1), librust-maxminddb-0.13.0+mmap-dev (= 0.13.0-1)\nDepends: librust-maxminddb-dev (= 0.13.0-1), librust-memmap-0.7+default-dev\nDescription: Reading MaxMind DB format used by GeoIP2 and GeoLite2 - feature \"mmap\"\nMulti-Arch: same\nHomepage: https://github.com/oschwald/maxminddb-rust\nDescription-md5: ce8cf95637193ef41480fb09c30b58f3\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-maxminddb/librust-maxminddb+mmap-dev_0.13.0-1_amd64.deb\nSize: 1076\nMD5sum: bda7ca97c0d129903f5e298005f312d7\nSHA256: e18015ac735ab7253d0efa85eae8247d24037559fa3eef450aee027339cc1651"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-pcsc-sys-dev@1.2.0-1+b1",
+  "homepage": "https://github.com/bluetech/pcsc-rust",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "d53585274e96ef08c36ce41868e642944fc3095fac44b355e439c27f8042a252",
+  "raw_entry": "Package: librust-pcsc-sys-dev\nSource: rust-pcsc-sys (1.2.0-1)\nVersion: 1.2.0-1+b1\nInstalled-Size: 37\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-pcsc-sys+default-dev (= 1.2.0-1+b1), librust-pcsc-sys-1+default-dev (= 1.2.0-1+b1), librust-pcsc-sys-1-dev (= 1.2.0-1+b1), librust-pcsc-sys-1.2+default-dev (= 1.2.0-1+b1), librust-pcsc-sys-1.2-dev (= 1.2.0-1+b1), librust-pcsc-sys-1.2.0+default-dev (= 1.2.0-1+b1), librust-pcsc-sys-1.2.0-dev (= 1.2.0-1+b1)\nDepends: librust-pkg-config-0.3+default-dev (>= 0.3.9-~~), libpcsclite-dev\nDescription: Low-level bindings to the PC/SC C API - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/bluetech/pcsc-rust\nDescription-md5: d0335ec550d90627361a044d6ed50dc0\nTag: devel::lang:TODO, devel::library, implemented-in::TODO, role::devel-lib\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-pcsc-sys/librust-pcsc-sys-dev_1.2.0-1+b1_amd64.deb\nSize: 7356\nMD5sum: 75e038af4e4421b763ee49d68bfc690c\nSHA256: d53585274e96ef08c36ce41868e642944fc3095fac44b355e439c27f8042a252"
+}

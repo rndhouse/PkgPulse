@@ -1,0 +1,8 @@
+{
+  "package_id": "libgcc-s1-mipsr6-cross@12.2.0-14cross5",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "be6d9c43fa2079e0a8f59ef4fa963c8c4ea6d3cab2d9d8945e5c2e85f4c5237b",
+  "raw_entry": "Package: libgcc-s1-mipsr6-cross\nSource: gcc-12-cross-mipsen (3+c3)\nVersion: 12.2.0-14cross5\nInstalled-Size: 279\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nReplaces: libgcc1-mipsr6-cross (<< 1:10)\nProvides: libgcc-s1-mipsr6-dcv1, libgcc1-mipsr6-cross (= 1:12.2.0-14)\nDepends: gcc-12-cross-base-mipsen (= 12.2.0-14cross5), libc6-mipsr6-cross (>= 2.36)\nBreaks: libgcc1-mipsr6-cross (<< 1:10)\nDescription: GCC support library (mipsr6)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: 5bcc5545fe895661dbad76dd39768e32\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-mipsen/libgcc-s1-mipsr6-cross_12.2.0-14cross5_all.deb\nSize: 42644\nMD5sum: 62d6f5703c716d312e980963f441fdf2\nSHA256: be6d9c43fa2079e0a8f59ef4fa963c8c4ea6d3cab2d9d8945e5c2e85f4c5237b"
+}

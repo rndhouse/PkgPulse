@@ -1,0 +1,8 @@
+{
+  "package_id": "base-files@12ubuntu4",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Santiago Vila <sanvila@debian.org>",
+  "sha256": "e692a0bf2e709b8a46c582a37aed657a03549539e015944987201fc0eeed14e0",
+  "raw_entry": "Package: base-files\nArchitecture: amd64\nVersion: 12ubuntu4\nMulti-Arch: foreign\nPriority: required\nEssential: yes\nSection: admin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Santiago Vila <sanvila@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 394\nProvides: base\nPre-Depends: awk\nDepends: libc6 (>= 2.34), libcrypt1 (>= 1:4.4.10-10ubuntu3)\nBreaks: debian-security-support (<< 2019.04.25), initscripts (<< 2.88dsf-13.3), sendfile (<< 2.1b.20080616-5.2~), ubuntu-server (<< 1.453)\nReplaces: base, dpkg (<= 1.15.0), miscutils\nFilename: pool/main/b/base-files/base-files_12ubuntu4_amd64.deb\nSize: 62940\nMD5sum: f43d281a6763174cb310337af95e02cb\nSHA1: a11907e58aea3e251875d3739f2bd91193e13659\nSHA256: e692a0bf2e709b8a46c582a37aed657a03549539e015944987201fc0eeed14e0\nSHA512: dcfde62077e6770ab8b3054b297c5c50d10dc468ba3aa5f1f2dcf8f7ef1a2d781c7ef6bab46611e7bd51e9571933257830edbc47ba90f7180098a1bd28fa9a98\nDescription: Debian base system miscellaneous files\nTask: minimal\nDescription-md5: 6d16337f57b84c4747f56438355b2395"
+}

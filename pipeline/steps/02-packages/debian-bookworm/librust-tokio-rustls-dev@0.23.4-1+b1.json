@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-tokio-rustls-dev@0.23.4-1+b1",
+  "homepage": "https://github.com/tokio-rs/tls",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "7d54c56efc4cf5ef225be2e8c549e0a1618f6385b04acdbd14bd4e09bdf78ea2",
+  "raw_entry": "Package: librust-tokio-rustls-dev\nSource: rust-tokio-rustls (0.23.4-1)\nVersion: 0.23.4-1+b1\nInstalled-Size: 116\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-tokio-rustls+early-data-dev (= 0.23.4-1+b1), librust-tokio-rustls-0+early-data-dev (= 0.23.4-1+b1), librust-tokio-rustls-0-dev (= 0.23.4-1+b1), librust-tokio-rustls-0.23+early-data-dev (= 0.23.4-1+b1), librust-tokio-rustls-0.23-dev (= 0.23.4-1+b1), librust-tokio-rustls-0.23.4+early-data-dev (= 0.23.4-1+b1), librust-tokio-rustls-0.23.4-dev (= 0.23.4-1+b1)\nDepends: librust-rustls-0.20-dev, librust-tokio-1+default-dev, librust-webpki-0.22+default-dev\nRecommends: librust-tokio-rustls+default-dev (= 0.23.4-1+b1)\nSuggests: librust-tokio-rustls+dangerous-configuration-dev (= 0.23.4-1+b1), librust-tokio-rustls+logging-dev (= 0.23.4-1+b1), librust-tokio-rustls+tls12-dev (= 0.23.4-1+b1)\nDescription: Asynchronous TLS/SSL streams for Tokio using Rustls - Rust source code\nMulti-Arch: same\nHomepage: https://github.com/tokio-rs/tls\nDescription-md5: ae87ea70f9d780e5664b5a839470809f\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-tokio-rustls/librust-tokio-rustls-dev_0.23.4-1+b1_amd64.deb\nSize: 26568\nMD5sum: f57efdd1d5e3a8e43fce4d947875ed40\nSHA256: 7d54c56efc4cf5ef225be2e8c549e0a1618f6385b04acdbd14bd4e09bdf78ea2"
+}

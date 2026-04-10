@@ -1,0 +1,8 @@
+{
+  "package_id": "impressive@0.13.1-1",
+  "homepage": "http://impressive.sourceforge.net/",
+  "maintainer": "Yaroslav Halchenko <debian@onerussian.com>",
+  "original_maintainer": null,
+  "sha256": "76229c95a0a7c704087c7d9b96b6dc41afaccde2f7a5b63ecb89780871e80cbf",
+  "raw_entry": "Package: impressive\nVersion: 0.13.1-1\nInstalled-Size: 502\nMaintainer: Yaroslav Halchenko <debian@onerussian.com>\nArchitecture: all\nReplaces: keyjnote (<< 0.10.2r-0)\nProvides: keyjnote\nDepends: python3, python3-pygame, python3-pil, mupdf-tools (>= 1.5) | poppler-utils\nRecommends: mplayer, ffmpeg, perl, xdg-utils\nSuggests: ghostscript, latex-beamer, pdftk\nConflicts: keyjnote (<< 0.10.2r-0)\nDescription: PDF presentation tool with eye candies\nHomepage: http://impressive.sourceforge.net/\nDescription-md5: 0ab8814fe200f24f6f078361b9c83ac1\nTag: implemented-in::python, interface::graphical, interface::x11,\n office::presentation, role::program, uitoolkit::glut, use::viewing,\n works-with-format::pdf, x11::application\nSection: x11\nPriority: optional\nFilename: pool/main/i/impressive/impressive_0.13.1-1_all.deb\nSize: 201756\nMD5sum: a16cf2be59e186f0eeeab149a439e649\nSHA256: 76229c95a0a7c704087c7d9b96b6dc41afaccde2f7a5b63ecb89780871e80cbf"
+}

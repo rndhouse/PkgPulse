@@ -1,0 +1,8 @@
+{
+  "package_id": "grass-dev@8.2.1-1",
+  "homepage": "https://grass.osgeo.org/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b29fdc8fda2f58e2de7535f4665ba795ce1dc8c5472c54768895f61c33dec228",
+  "raw_entry": "Package: grass-dev\nSource: grass\nVersion: 8.2.1-1\nInstalled-Size: 1309\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: grass-core (= 8.2.1-1), fakeroot, libfreetype-dev, libgdal-dev, libpq-dev, libproj-dev, python3:any, libc6 (>= 2.34)\nRecommends: git, subversion\nSuggests: grass-dev-doc, pkg-config\nDescription: GRASS GIS development files\nHomepage: https://grass.osgeo.org/\nDescription-md5: 616bd30de8154cdd565de75c39c27e9e\nTag: devel::lang:c, devel::library, field::geography, implemented-in::c,\n role::devel-lib\nSection: devel\nPriority: optional\nFilename: pool/main/g/grass/grass-dev_8.2.1-1_amd64.deb\nSize: 200680\nMD5sum: d199ebc7ea0b92d3e7d3b6354d3b0ca5\nSHA256: b29fdc8fda2f58e2de7535f4665ba795ce1dc8c5472c54768895f61c33dec228"
+}

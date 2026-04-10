@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-failsafe23@22.11.11-0+deb12u1",
+  "homepage": "https://dpdk.org/doc/guides/nics/fail_safe.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "26951dd95f4309e7a591b56d5459c48d6ffd9806fe18a03b90613915c01f4eaf",
+  "raw_entry": "Package: librte-net-failsafe23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 156\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.34), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 20.11), librte-bus-vdev23 (>= 22.11), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 19.08), librte-mempool23 (>= 18.05), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11), librte-pci23 (>= 22.11~rc2), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-failsafe runtime library)\nMulti-Arch: same\nHomepage: https://dpdk.org/doc/guides/nics/fail_safe.html\nDescription-md5: 1175f8abdcb230eeb3f45177c3bd951a\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-failsafe23_22.11.11-0+deb12u1_amd64.deb\nSize: 47476\nMD5sum: 11accddbcfb93c2306262a3eb38bf15e\nSHA256: 26951dd95f4309e7a591b56d5459c48d6ffd9806fe18a03b90613915c01f4eaf"
+}

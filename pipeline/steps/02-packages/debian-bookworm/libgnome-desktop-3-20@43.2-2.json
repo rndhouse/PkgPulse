@@ -1,0 +1,8 @@
+{
+  "package_id": "libgnome-desktop-3-20@43.2-2",
+  "homepage": null,
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b9c722a7f271756863c63370106bd309951bb779e2ad52850dd28c48769bbbcd",
+  "raw_entry": "Package: libgnome-desktop-3-20\nSource: gnome-desktop\nVersion: 43.2-2\nInstalled-Size: 288\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: bubblewrap, gnome-desktop3-data (>= 43.2-2), gnome-desktop3-data (<< 44~), gsettings-desktop-schemas (>= 3.27.0), iso-codes, libc6 (>= 2.33), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.36.5), libglib2.0-0 (>= 2.70.0), libgtk-3-0 (>= 3.9.10), libseccomp2 (>= 1.0.1), libsystemd0, libudev1 (>= 196), libxkbregistry0 (>= 1.0.0)\nRecommends: locales | locales-all\nDescription: Utility library for the GNOME desktop - GTK 3 version\nMulti-Arch: same\nDescription-md5: e47ebc2af09d6a0a52e6db6ff7c64ec8\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/g/gnome-desktop/libgnome-desktop-3-20_43.2-2_amd64.deb\nSize: 90184\nMD5sum: 888f7a076d47d910ac0e68080401697f\nSHA256: b9c722a7f271756863c63370106bd309951bb779e2ad52850dd28c48769bbbcd"
+}

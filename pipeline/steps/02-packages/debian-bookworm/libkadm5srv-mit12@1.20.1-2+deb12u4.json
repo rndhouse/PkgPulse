@@ -1,0 +1,8 @@
+{
+  "package_id": "libkadm5srv-mit12@1.20.1-2+deb12u4",
+  "homepage": "https://web.mit.edu/kerberos/",
+  "maintainer": "Sam Hartman <hartmans@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f2dc6c98ad0fe5ba7c692ae775f9fc61031dd79c31dff049c0e6e6e7a36d74d1",
+  "raw_entry": "Package: libkadm5srv-mit12\nSource: krb5\nVersion: 1.20.1-2+deb12u4\nInstalled-Size: 200\nMaintainer: Sam Hartman <hartmans@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libcom-err2 (>= 1.43.9), libgssapi-krb5-2 (>= 1.6.dfsg.2), libgssrpc4 (>= 1.6.dfsg.2), libk5crypto3 (>= 1.6.dfsg.2), libkdb5-10 (>= 1.20.1), libkrb5-3 (>= 1.15~beta1), libkrb5support0 (>= 1.17)\nSuggests: krb5-doc, krb5-user\nConflicts: libkdb5-8\nDescription: MIT Kerberos runtime libraries - KDC and Admin Server\nMulti-Arch: same\nHomepage: https://web.mit.edu/kerberos/\nDescription-md5: 34bc9a3bc5f24d8493ce16a753dc317d\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/k/krb5/libkadm5srv-mit12_1.20.1-2+deb12u4_amd64.deb\nSize: 53396\nMD5sum: 7da33d3d95927ffd1edb2ee40d8cd7ca\nSHA256: f2dc6c98ad0fe5ba7c692ae775f9fc61031dd79c31dff049c0e6e6e7a36d74d1"
+}

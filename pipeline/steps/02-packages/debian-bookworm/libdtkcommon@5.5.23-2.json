@@ -1,0 +1,8 @@
+{
+  "package_id": "libdtkcommon@5.5.23-2",
+  "homepage": "https://github.com/linuxdeepin/dtkcommon",
+  "maintainer": "Debian Deepin Packaging Team <pkg-deepin-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "55c0cc1477452fe5399ba8141d9cdaece645d1cdd1d7e97d0956c1fb431b7fd9",
+  "raw_entry": "Package: libdtkcommon\nSource: dtkcommon\nVersion: 5.5.23-2\nInstalled-Size: 12\nMaintainer: Debian Deepin Packaging Team <pkg-deepin-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libdtkcore5 (<< 5.4.10), libdtkgui5 (<< 5.4.10)\nDepends: dconf-gsettings-backend | gsettings-backend\nBreaks: libdtkcore5 (<< 5.4.10), libdtkgui5 (<< 5.4.10)\nDescription: DTK common files\nHomepage: https://github.com/linuxdeepin/dtkcommon\nDescription-md5: a20a1fc0a8425173ed0fab166ff8fc3e\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/d/dtkcommon/libdtkcommon_5.5.23-2_amd64.deb\nSize: 2780\nMD5sum: 038db033f1d913c75bde903fec1bb033\nSHA256: 55c0cc1477452fe5399ba8141d9cdaece645d1cdd1d7e97d0956c1fb431b7fd9"
+}

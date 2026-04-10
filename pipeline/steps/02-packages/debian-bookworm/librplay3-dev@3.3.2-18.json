@@ -1,0 +1,8 @@
+{
+  "package_id": "librplay3-dev@3.3.2-18",
+  "homepage": "http://rplay.doit.org/",
+  "maintainer": "Thorsten Alteholz <debian@alteholz.de>",
+  "original_maintainer": null,
+  "sha256": "95cc654603146ad5aead6ff80341ede509981582821fed3add82224de73474a3",
+  "raw_entry": "Package: librplay3-dev\nSource: rplay\nVersion: 3.3.2-18\nInstalled-Size: 103\nMaintainer: Thorsten Alteholz <debian@alteholz.de>\nArchitecture: amd64\nReplaces: rplay (<< 3.3.2-9)\nDepends: libc6-dev | libc-dev, librplay3 (= 3.3.2-18), dpkg (>= 1.15.4) | install-info\nBreaks: rplay (<< 3.3.2-9)\nDescription: rplay network audio system - development libraries\nHomepage: http://rplay.doit.org/\nDescription-md5: 917bc0a2cbf1ea0bd796dc9e0ad3b65a\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/r/rplay/librplay3-dev_3.3.2-18_amd64.deb\nSize: 46776\nMD5sum: e8edccce904501c4b3afe81606b3baca\nSHA256: 95cc654603146ad5aead6ff80341ede509981582821fed3add82224de73474a3"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "dh-lua@29",
+  "homepage": "https://salsa.debian.org/lua-team/",
+  "maintainer": "Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "77237e08af09c3d4c17ba3777cac15e02fc782b9ee900b80eb82f14fe13e31aa",
+  "raw_entry": "Package: dh-lua\nVersion: 29\nInstalled-Size: 114\nMaintainer: Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>\nArchitecture: all\nProvides: dh-sequence-lua\nDepends: perl:any, debhelper (>= 8.0.0), dctrl-tools, libtool, pkg-config, libfile-find-rule-perl, liblua5.4-dev, lua5.4, liblua5.3-dev, lua5.3, liblua5.2-dev, lua5.2, liblua5.1-0-dev, lua5.1\nRecommends: dpkg-dev\nDescription: helper tools for maintaining Lua-related packages\nHomepage: https://salsa.debian.org/lua-team/\nDescription-md5: 522cf1372f1b783a87017a2a95e03d34\nSection: interpreters\nPriority: optional\nFilename: pool/main/d/dh-lua/dh-lua_29_all.deb\nSize: 30048\nMD5sum: 8d1f27e550bec13cf21bb24d4e49560b\nSHA256: 77237e08af09c3d4c17ba3777cac15e02fc782b9ee900b80eb82f14fe13e31aa"
+}

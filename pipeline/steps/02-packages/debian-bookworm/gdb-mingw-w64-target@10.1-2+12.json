@@ -1,0 +1,8 @@
+{
+  "package_id": "gdb-mingw-w64-target@10.1-2+12",
+  "homepage": "https://www.gnu.org/software/gdb/",
+  "maintainer": "Stephen Kitt <skitt@debian.org>",
+  "original_maintainer": null,
+  "sha256": "5f739e041b15674dd311ad108849b106140b5fee5a94e8896fd5f9fddbf54645",
+  "raw_entry": "Package: gdb-mingw-w64-target\nSource: gdb-mingw-w64 (12)\nVersion: 10.1-2+12\nInstalled-Size: 15607\nMaintainer: Stephen Kitt <skitt@debian.org>\nArchitecture: all\nReplaces: gdb-mingw-w64 (<< 7.3)\nBreaks: gdb-mingw-w64 (<< 7.3)\nDescription: Cross-debugger server for Win32 and Win64 using MinGW-w64\nMulti-Arch: foreign\nHomepage: https://www.gnu.org/software/gdb/\nBuilt-Using: gdb (= 10.1-2)\nDescription-md5: 8d2afcfecd35bd19f1b2f9d53b2857dd\nTag: devel::debugger, role::program\nSection: devel\nPriority: optional\nFilename: pool/main/g/gdb-mingw-w64/gdb-mingw-w64-target_10.1-2+12_all.deb\nSize: 2953776\nMD5sum: ab2cb5a9e368c3183505df3c541f34bc\nSHA256: 5f739e041b15674dd311ad108849b106140b5fee5a94e8896fd5f9fddbf54645"
+}

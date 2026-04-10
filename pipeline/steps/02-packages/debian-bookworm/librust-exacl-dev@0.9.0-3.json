@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-exacl-dev@0.9.0-3",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "3700aaed52598a743aa9902514032ec65726605c2f50ef4d660bea02c6bb97d2",
+  "raw_entry": "Package: librust-exacl-dev\nSource: rust-exacl\nVersion: 0.9.0-3\nInstalled-Size: 385\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-exacl+default-dev (= 0.9.0-3), librust-exacl-0+default-dev (= 0.9.0-3), librust-exacl-0-dev (= 0.9.0-3), librust-exacl-0.9+default-dev (= 0.9.0-3), librust-exacl-0.9-dev (= 0.9.0-3), librust-exacl-0.9.0+default-dev (= 0.9.0-3), librust-exacl-0.9.0-dev (= 0.9.0-3)\nDepends: librust-bitflags-1+default-dev (>= 1.2.1-~~), librust-log-0.4+default-dev (>= 0.4.11-~~), librust-scopeguard-1+default-dev (>= 1.1.0-~~), librust-uuid-1+default-dev (>= 1.1.1-~~), libacl1-dev\nSuggests: librust-exacl+bindgen-dev (= 0.9.0-3), librust-exacl+serde-dev (= 0.9.0-3)\nDescription: Manipulate file system access control lists (ACL) on macOS, Linux, and FreeBSD - Rust source code\nMulti-Arch: same\nDescription-md5: 64fad5e3fe1dd97b6fbf8b7cc625f2a7\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-exacl/librust-exacl-dev_0.9.0-3_amd64.deb\nSize: 49508\nMD5sum: 91122d95bd3b85416705713dc5bb119c\nSHA256: 3700aaed52598a743aa9902514032ec65726605c2f50ef4d660bea02c6bb97d2"
+}

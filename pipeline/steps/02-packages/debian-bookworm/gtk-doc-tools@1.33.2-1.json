@@ -1,0 +1,8 @@
+{
+  "package_id": "gtk-doc-tools@1.33.2-1",
+  "homepage": "https://gitlab.gnome.org/GNOME/gtk-doc/",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0a64c37b6c79dea9efe4d33f1cb5461ed1f9a915e999b1a737d4e7e201b175f3",
+  "raw_entry": "Package: gtk-doc-tools\nSource: gtk-doc\nVersion: 1.33.2-1\nInstalled-Size: 3048\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: python3:any, pkg-config (>= 0.19.0), python3-lxml, python3-pygments, docbook-xml (>= 4.3), docbook-xsl (>= 1.64.1.0), docbook-to-man, xsltproc (>= 1.1.15)\nSuggests: dblatex\nDescription: GTK+ documentation tools\nMulti-Arch: foreign\nHomepage: https://gitlab.gnome.org/GNOME/gtk-doc/\nDescription-md5: d81800b98624f248b7995144c6f0cbf1\nTag: devel::docsystem, interface::commandline, interface::graphical,\n interface::x11, role::program, scope::utility, uitoolkit::gtk,\n works-with-format::sgml, works-with::software:source, works-with::text,\n x11::application\nSection: gnome\nPriority: optional\nFilename: pool/main/g/gtk-doc/gtk-doc-tools_1.33.2-1_all.deb\nSize: 328624\nMD5sum: 0232d26b92ceaab7bf3b604e7d33fa9f\nSHA256: 0a64c37b6c79dea9efe4d33f1cb5461ed1f9a915e999b1a737d4e7e201b175f3"
+}

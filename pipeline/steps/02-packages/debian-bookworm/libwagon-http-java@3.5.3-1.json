@@ -1,0 +1,8 @@
+{
+  "package_id": "libwagon-http-java@3.5.3-1",
+  "homepage": "http://maven.apache.org/wagon/",
+  "maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3a281fd350618c549eff54472e1989aaf3caf66c9a0eb874d8ba505e3b1e3cc6",
+  "raw_entry": "Package: libwagon-http-java\nSource: wagon\nVersion: 3.5.3-1\nInstalled-Size: 104\nMaintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nArchitecture: all\nReplaces: libwagon-java (<< 3.0.0-2~)\nDepends: libcommons-io-java, libhttpcore-java, libhttpclient-java, libjsoup-java, libslf4j-java, libwagon-provider-api-java (>= 3.5.3-1)\nBreaks: libwagon-java (<< 3.0.0-2~)\nDescription: Artifact transport abstraction used in Maven (HTTP providers)\nHomepage: http://maven.apache.org/wagon/\nDescription-md5: 179691db9fd9cfa70061c8089afeafc6\nSection: java\nPriority: optional\nFilename: pool/main/w/wagon/libwagon-http-java_3.5.3-1_all.deb\nSize: 49524\nMD5sum: b5625bc05c4b48ac012d1f6e75f422e3\nSHA256: 3a281fd350618c549eff54472e1989aaf3caf66c9a0eb874d8ba505e3b1e3cc6"
+}

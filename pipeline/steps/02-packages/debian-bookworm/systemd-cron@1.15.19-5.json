@@ -1,0 +1,8 @@
+{
+  "package_id": "systemd-cron@1.15.19-5",
+  "homepage": "https://github.com/systemd-cron/systemd-cron",
+  "maintainer": "Debian Systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b3df1202f2c1cde3be84cb57808843fca736870765a1d5a966eb2b2a32cb6eb0",
+  "raw_entry": "Package: systemd-cron\nVersion: 1.15.19-5\nInstalled-Size: 140\nMaintainer: Debian Systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: anacron, bcron, cron, cronie\nProvides: anacron, cron-daemon\nDepends: systemd-sysv, python3:any, libc6 (>= 2.34), systemd | systemd-standalone-sysusers | systemd-sysusers\nPre-Depends: cron-daemon-common\nSuggests: default-mta | exim4 | mail-transport-agent\nConflicts: anacron, bcron, cron, cronie\nDescription: systemd units to provide cron daemon & anacron functionality\nHomepage: https://github.com/systemd-cron/systemd-cron\nDescription-md5: 36b272e4814f3e0aec170736de5f9b3a\nTag: admin::automation, implemented-in::c, interface::daemon, role::program\nSection: admin\nPriority: optional\nFilename: pool/main/s/systemd-cron/systemd-cron_1.15.19-5_amd64.deb\nSize: 34612\nMD5sum: 5cbf94a028e7cb7109a5ceaf9f45147f\nSHA256: b3df1202f2c1cde3be84cb57808843fca736870765a1d5a966eb2b2a32cb6eb0"
+}

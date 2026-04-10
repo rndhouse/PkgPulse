@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-tdb@1.4.5-2build1",
+  "homepage": "https://tdb.samba.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "sha256": "977a09f80085c29aaeb694cedabc84b9ae278bb290e7e31fd6319314cb972c5c",
+  "raw_entry": "Package: python3-tdb\nArchitecture: amd64\nVersion: 1.4.5-2build1\nPriority: optional\nSection: python\nSource: tdb\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 76\nProvides: python3.10-tdb\nDepends: libtdb1 (= 1.4.5-2build1), python3 (<< 3.11), python3 (>= 3.10~), python3:any, libc6 (>= 2.4)\nFilename: pool/main/t/tdb/python3-tdb_1.4.5-2build1_amd64.deb\nSize: 15510\nMD5sum: c811d3f6712e1b8bf67f9da67e9d49ea\nSHA1: 273e430309849045cb0979d72d78afd1e2ac0450\nSHA256: 977a09f80085c29aaeb694cedabc84b9ae278bb290e7e31fd6319314cb972c5c\nSHA512: e8934f7663dbab80037b3cf668940813798907e7bc6a10ec6f32b81b92058ef0a5857d57412d996a126e01a3da54bab3311958fd235b6690d120925b9355e95e\nHomepage: https://tdb.samba.org/\nDescription: Python3 bindings for TDB\nTask: samba-server, kubuntu-desktop, kubuntu-full, ubuntustudio-desktop, ubuntukylin-desktop, ubuntu-mate-core, ubuntu-mate-desktop\nDescription-md5: a9dcb8b66184a80f72eb8f5ea0006309"
+}

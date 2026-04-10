@@ -1,0 +1,8 @@
+{
+  "package_id": "libapache2-mod-php8.2@8.2.29-1~deb12u1",
+  "homepage": "http://www.php.net/",
+  "maintainer": "Debian PHP Maintainers <team+pkg-php@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f1057f0e0a43911069f8b5eca3e70e6505e007fde61e9d09a34a3569454e147e",
+  "raw_entry": "Package: libapache2-mod-php8.2\nSource: php8.2\nVersion: 8.2.29-1~deb12u1\nInstalled-Size: 5470\nMaintainer: Debian PHP Maintainers <team+pkg-php@tracker.debian.org>\nArchitecture: amd64\nProvides: libapache2-mod-php, php-json, php8.2-json, phpapi-20220829\nDepends: libmagic1, media-types | mime-support, php8.2-cli, php8.2-common (= 8.2.29-1~deb12u1), php8.2-opcache, tzdata, ucf, apache2-api-20120211, apache2-bin (>= 2.4.16), libargon2-1 (>= 0~20171227), libc6 (>= 2.35), libpcre2-8-0 (>= 10.32), libsodium23 (>= 1.0.18), libssl3 (>= 3.0.0), libxml2 (>= 2.8.0), zlib1g (>= 1:1.1.4)\nRecommends: apache2\nSuggests: php-pear\nDescription: server-side, HTML-embedded scripting language (Apache 2 module)\nHomepage: http://www.php.net/\nDescription-md5: 6a338a642132f78b17e5228372062a40\nTag: devel::interpreter, devel::runtime, implemented-in::c, role::plugin,\n role::shared-lib, suite::apache, web::scripting\nSection: httpd\nPriority: optional\nFilename: pool/main/p/php8.2/libapache2-mod-php8.2_8.2.29-1~deb12u1_amd64.deb\nSize: 1678748\nMD5sum: 1b1fe0f47918dab5d4455aaca5219c78\nSHA256: f1057f0e0a43911069f8b5eca3e70e6505e007fde61e9d09a34a3569454e147e"
+}

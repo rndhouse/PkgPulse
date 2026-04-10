@@ -1,0 +1,8 @@
+{
+  "package_id": "slrnpull@1.0.3+dfsg-6+b1",
+  "homepage": "https://slrn.info",
+  "maintainer": "Moritz Muehlenhoff <jmm@debian.org>",
+  "original_maintainer": null,
+  "sha256": "82f99fc80940bb03e39d1e66ae7113321334326a4351e73129b79a0a1a7ab2f3",
+  "raw_entry": "Package: slrnpull\nSource: slrn (1.0.3+dfsg-6)\nVersion: 1.0.3+dfsg-6+b1\nInstalled-Size: 262\nMaintainer: Moritz Muehlenhoff <jmm@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.33), libslang2 (>= 2.2.4), libssl3 (>= 3.0.0)\nPre-Depends: debconf (>= 0.5) | debconf-2.0\nSuggests: slrn | news-reader\nDescription: pulls a small newsfeed from an NNTP server\nHomepage: https://slrn.info\nDescription-md5: 39fc679e5901501d77caa759795b117f\nTag: implemented-in::c, interface::commandline, network::client,\n protocol::nntp, protocol::ssl, role::program\nSection: news\nPriority: optional\nFilename: pool/main/s/slrn/slrnpull_1.0.3+dfsg-6+b1_amd64.deb\nSize: 139704\nMD5sum: 85030af396fd9ec460f77315fbc2c7b9\nSHA256: 82f99fc80940bb03e39d1e66ae7113321334326a4351e73129b79a0a1a7ab2f3"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "zbar-tools@0.23.92-7+deb12u1",
+  "homepage": "https://github.com/mchehab/zbar",
+  "maintainer": "Boyuan Yang <byang@debian.org>",
+  "original_maintainer": null,
+  "sha256": "6bd3fcd8530e1f4acfc7ce80eed14cdfcabeb527a6b8fd59eee52a24645e1159",
+  "raw_entry": "Package: zbar-tools\nSource: zbar\nVersion: 0.23.92-7+deb12u1\nInstalled-Size: 96\nMaintainer: Boyuan Yang <byang@debian.org>\nArchitecture: amd64\nDepends: libzbar0 (= 0.23.92-7+deb12u1), libc6 (>= 2.34), libmagickwand-6.q16-6 (>= 8:6.9.10.2)\nSuggests: zbarcam-gtk, zbarcam-qt\nDescription: QR code / bar code scanner and decoder (utilities)\nHomepage: https://github.com/mchehab/zbar\nDescription-md5: 959b1192a3ec318c05f75aac21a76707\nTag: hardware::camera, hardware::scanner, implemented-in::c,\n interface::commandline, role::program, scope::utility, use::converting,\n use::scanning, works-with::image, works-with::image:raster,\n works-with::text\nSection: graphics\nPriority: optional\nFilename: pool/main/z/zbar/zbar-tools_0.23.92-7+deb12u1_amd64.deb\nSize: 36068\nMD5sum: 4a74a7812e1f5638f51b9cbfa4e8b34a\nSHA256: 6bd3fcd8530e1f4acfc7ce80eed14cdfcabeb527a6b8fd59eee52a24645e1159"
+}

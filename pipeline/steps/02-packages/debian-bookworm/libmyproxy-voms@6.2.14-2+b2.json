@@ -1,0 +1,8 @@
+{
+  "package_id": "libmyproxy-voms@6.2.14-2+b2",
+  "homepage": "http://grid.ncsa.illinois.edu/myproxy/",
+  "maintainer": "Mattias Ellert <mattias.ellert@physics.uu.se>",
+  "original_maintainer": null,
+  "sha256": "1e9b36dfaa49b86cad7175d3b7711d18fb163425bba4640ff4138db60917c66c",
+  "raw_entry": "Package: libmyproxy-voms\nSource: myproxy (6.2.14-2)\nVersion: 6.2.14-2+b2\nInstalled-Size: 46\nMaintainer: Mattias Ellert <mattias.ellert@physics.uu.se>\nArchitecture: amd64\nDepends: libmyproxy6 (= 6.2.14-2+b2), libc6 (>= 2.14), libglobus-gssapi-gsi4 (>= 13), libssl3 (>= 3.0.0), libvomsapi1v5 (>= 2.1.0~rc3), voms-clients | voms-clients-java\nDescription: Credential Management Service VOMS Library\nMulti-Arch: same\nHomepage: http://grid.ncsa.illinois.edu/myproxy/\nDescription-md5: 330df7d5d0f1c60d7c993c1a28a964bb\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/m/myproxy/libmyproxy-voms_6.2.14-2+b2_amd64.deb\nSize: 12164\nMD5sum: 3e614be7a3facfe5f5a75fb8b5c9344f\nSHA256: 1e9b36dfaa49b86cad7175d3b7711d18fb163425bba4640ff4138db60917c66c"
+}

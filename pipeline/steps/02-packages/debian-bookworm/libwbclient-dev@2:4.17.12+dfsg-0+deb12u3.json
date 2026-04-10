@@ -1,0 +1,8 @@
+{
+  "package_id": "libwbclient-dev@2:4.17.12+dfsg-0+deb12u3",
+  "homepage": "https://www.samba.org",
+  "maintainer": "Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e35464c5c8be950918b752a9fa590ca7fcb4c9819bc862fd2558f22247f217a1",
+  "raw_entry": "Package: libwbclient-dev\nSource: samba\nVersion: 2:4.17.12+dfsg-0+deb12u3\nInstalled-Size: 114\nMaintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: samba-dev (<< 2:4.11)\nDepends: libwbclient0 (= 2:4.17.12+dfsg-0+deb12u3)\nBreaks: samba-dev (<< 2:4.11), samba-libs (<< 2:4.11.0+dfsg-1~)\nDescription: Samba winbind client library - development files\nMulti-Arch: same\nHomepage: https://www.samba.org\nDescription-md5: 2fd42f0ef62fe1cc8cfee6fb03d4b884\nTag: devel::lang:c, devel::library, implemented-in::c, protocol::smb,\n role::devel-lib, suite::samba\nSection: libdevel\nPriority: optional\nFilename: pool/main/s/samba/libwbclient-dev_4.17.12+dfsg-0+deb12u3_amd64.deb\nSize: 39404\nMD5sum: 7969edf2ae09cd837f429423ac3d77cb\nSHA256: e35464c5c8be950918b752a9fa590ca7fcb4c9819bc862fd2558f22247f217a1"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "clang-format-15@1:15.0.6-4+b1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7181ca8c3fd5a0911c31b973ca3acb406bb1e5ba77f9764e9c5124687235a0f1",
+  "raw_entry": "Package: clang-format-15\nSource: llvm-toolchain-15 (1:15.0.6-4)\nVersion: 1:15.0.6-4+b1\nInstalled-Size: 217\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libclang-cpp15 (>= 1:15.0.6), libgcc-s1 (>= 3.0), libllvm15 (= 1:15.0.6-4+b1), libstdc++6 (>= 11), python3\nDescription: Tool to format C/C++/Obj-C code\nHomepage: https://www.llvm.org/\nDescription-md5: 5fdb7838fa336de9de2703cb644c12e4\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-15/clang-format-15_15.0.6-4+b1_amd64.deb\nSize: 78268\nMD5sum: 06293c95606e744a93fa6d5d1469f41b\nSHA256: 7181ca8c3fd5a0911c31b973ca3acb406bb1e5ba77f9764e9c5124687235a0f1"
+}

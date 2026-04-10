@@ -1,0 +1,8 @@
+{
+  "package_id": "libreoffice-gnome@4:7.4.7-1+deb12u10",
+  "homepage": "http://www.libreoffice.org",
+  "maintainer": "Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9c05621a6dcf8b224c160cb7534a47e16f801131e2031a6cd294210726e03375",
+  "raw_entry": "Package: libreoffice-gnome\nSource: libreoffice\nVersion: 4:7.4.7-1+deb12u10\nInstalled-Size: 259\nMaintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>\nArchitecture: amd64\nReplaces: libreoffice-gtk (<< 1:5.0.0~rc2-1), libreoffice-gtk3 (<< 1:7.2.0~)\nProvides: libreoffice-gtk-gnome\nDepends: libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core (= 4:7.4.7-1+deb12u10), ucf (>= 0.8), libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libglib2.0-0 (>= 2.38.0), libstdc++6 (>= 5), libuno-cppu3 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3 (>= 4.0.0~alpha), libuno-sal3 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3 (>= 1.4.0), uno-libs-private\nRecommends: libreoffice-style-elementary, libreoffice-gtk3\nSuggests: libreoffice-evolution, seahorse\nEnhances: libreoffice\nConflicts: libreoffice-gtk3 (<< 1:7.2.0~)\nDescription: office productivity suite -- GNOME integration\nHomepage: http://www.libreoffice.org\nDescription-md5: c468d8fd91ddd9ba3bc4401d295be6e1\nTag: interface::graphical, interface::x11, role::plugin, role::program,\n suite::TODO, suite::gnome, uitoolkit::gtk, works-with::mail,\n works-with::pim, x11::application\nSection: gnome\nPriority: optional\nFilename: pool/main/libr/libreoffice/libreoffice-gnome_7.4.7-1+deb12u10_amd64.deb\nSize: 87584\nMD5sum: 7307c44dbdd1b6b24fad8e7384d47bda\nSHA256: 9c05621a6dcf8b224c160cb7534a47e16f801131e2031a6cd294210726e03375"
+}

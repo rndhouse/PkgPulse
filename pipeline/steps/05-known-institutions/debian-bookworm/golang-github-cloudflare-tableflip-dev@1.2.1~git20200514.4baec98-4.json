@@ -1,0 +1,28 @@
+{
+  "package_id": "golang-github-cloudflare-tableflip-dev@1.2.1~git20200514.4baec98-4",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/cloudflare/tableflip",
+  "normalized_github_url": "https://github.com/cloudflare/tableflip",
+  "canonical_repo_url": "https://github.com/cloudflare/tableflip",
+  "canonical_repo_slug": "cloudflare/tableflip",
+  "requested_owner": "cloudflare",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_institution_registry"
+  ],
+  "known_institution": {
+    "institution_slug": "cloudflare",
+    "display_name": "Cloudflare",
+    "kind": "corporation",
+    "primary_github_owner": "cloudflare",
+    "matched_github_owner": "cloudflare",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "cloudflare.com"
+    ],
+    "assumptions_applied": [
+      "known_institution_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

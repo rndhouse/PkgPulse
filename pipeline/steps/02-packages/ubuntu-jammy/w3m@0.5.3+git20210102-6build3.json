@@ -1,0 +1,8 @@
+{
+  "package_id": "w3m@0.5.3+git20210102-6build3",
+  "homepage": "https://tracker.debian.org/pkg/w3m",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Tatsuya Kinoshita <tats@debian.org>",
+  "sha256": "77c6e6b08ae2d2d3aa7ee88b0a4839af0595892710046fcfb566c921aea4b194",
+  "raw_entry": "Package: w3m\nArchitecture: amd64\nVersion: 0.5.3+git20210102-6build3\nMulti-Arch: foreign\nPriority: optional\nSection: text\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Tatsuya Kinoshita <tats@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 2512\nProvides: www-browser\nDepends: libc6 (>= 2.34), libgc1 (>= 1:7.2d), libgpm2 (>= 1.20.7), libssl3 (>= 3.0.0~~alpha1), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4)\nRecommends: ca-certificates, bzip2\nSuggests: cmigemo, dict, dict-wn, dictd, libsixel-bin, man-db, mime-support, sensible-utils, w3m-el, w3m-img, wget | curl, xdg-utils, xsel\nConflicts: w3m-ssl\nReplaces: w3m-ssl, w3mmee\nFilename: pool/main/w/w3m/w3m_0.5.3+git20210102-6build3_amd64.deb\nSize: 1104528\nMD5sum: 949147f3d2f5a6a18583a6ebdf9cbfa0\nSHA1: 02a3865decfa023e468ae004686b490114a2f515\nSHA256: 77c6e6b08ae2d2d3aa7ee88b0a4839af0595892710046fcfb566c921aea4b194\nSHA512: b42296d7bf4128000b5c391e467122e3ced215c530c3d4b985ea1307a0df2874f35e5dfb0561dcc3f6dac3745d9cf846c068dfac1cd87d01f4d18b0d579d11a7\nHomepage: https://tracker.debian.org/pkg/w3m\nDescription: WWW browsable pager with excellent tables/frames support\nTask: lubuntu-desktop, ubuntu-mate-core, ubuntu-mate-desktop\nDescription-md5: 26efbac8f49a7336867e47878e631edd"
+}

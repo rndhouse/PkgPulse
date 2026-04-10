@@ -1,0 +1,8 @@
+{
+  "package_id": "clang-format-13@1:13.0.1-11+b2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "5a3f7aa6103f9a9a9e1dbb559d279f3184841118e067c2e670557e6391338877",
+  "raw_entry": "Package: clang-format-13\nSource: llvm-toolchain-13 (1:13.0.1-11)\nVersion: 1:13.0.1-11+b2\nInstalled-Size: 195\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libclang-cpp13 (>= 1:13.0.1), libgcc-s1 (>= 3.0), libllvm13 (= 1:13.0.1-11+b2), libstdc++6 (>= 5.2), python3\nDescription: Tool to format C/C++/Obj-C code\nHomepage: https://www.llvm.org/\nDescription-md5: 5fdb7838fa336de9de2703cb644c12e4\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-13/clang-format-13_13.0.1-11+b2_amd64.deb\nSize: 69040\nMD5sum: 362834367051bffa29549c1aaccd9a49\nSHA256: 5a3f7aa6103f9a9a9e1dbb559d279f3184841118e067c2e670557e6391338877"
+}

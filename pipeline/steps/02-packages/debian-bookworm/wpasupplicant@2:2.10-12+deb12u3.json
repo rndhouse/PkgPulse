@@ -1,0 +1,8 @@
+{
+  "package_id": "wpasupplicant@2:2.10-12+deb12u3",
+  "homepage": "https://w1.fi/wpa_supplicant/",
+  "maintainer": "Debian wpasupplicant Maintainers <wpa@packages.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0fdc7a194d2daba4bb79cbae0f7638b68c1b51c5e71f54160468595fafd57f22",
+  "raw_entry": "Package: wpasupplicant\nSource: wpa\nVersion: 2:2.10-12+deb12u3\nInstalled-Size: 3856\nMaintainer: Debian wpasupplicant Maintainers <wpa@packages.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libdbus-1-3 (>= 1.9.14), libnl-3-200 (>= 3.2.21), libnl-genl-3-200 (>= 3.2.7), libnl-route-3-200 (>= 3.4.0), libpcsclite1 (>= 1.0.0), libreadline8 (>= 6.0), libssl3 (>= 3.0.0), adduser\nSuggests: wpagui, libengine-pkcs11-openssl\nBreaks: network-manager (<< 1.36.4-2~)\nDescription: client support for WPA and WPA2 (IEEE 802.11i)\nMulti-Arch: foreign\nHomepage: https://w1.fi/wpa_supplicant/\nDescription-md5: 45df452b36e1c438641626b096751680\nTag: admin::configuring, implemented-in::c, interface::commandline,\n interface::daemon, interface::shell, network::client,\n network::configuration, protocol::ssl, role::program,\n security::cryptography, uitoolkit::ncurses, use::configuring\nSection: net\nPriority: optional\nFilename: pool/main/w/wpa/wpasupplicant_2.10-12+deb12u3_amd64.deb\nSize: 1419440\nMD5sum: f6c44df3665be9dfbb55995a843fc4e1\nSHA256: 0fdc7a194d2daba4bb79cbae0f7638b68c1b51c5e71f54160468595fafd57f22"
+}

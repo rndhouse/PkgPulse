@@ -1,0 +1,8 @@
+{
+  "package_id": "libprimecount7@7.6+ds-1",
+  "homepage": "https://github.com/kimwalisch/primecount",
+  "maintainer": "Debian Math Team <team+math@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a720524a4c44b4921cfb70e35c455e39a372604ac3b7cb4a86523c0dd94ec675",
+  "raw_entry": "Package: libprimecount7\nSource: primecount\nVersion: 7.6+ds-1\nInstalled-Size: 362\nMaintainer: Debian Math Team <team+math@tracker.debian.org>\nArchitecture: amd64\nProvides: libprimecount\nDepends: libc6 (>= 2.29), libgcc-s1 (>= 4.2), libgomp1 (>= 6), libprimesieve11 (>= 11.0+ds), libstdc++6 (>= 11)\nRecommends: primecount-bin (= 7.6+ds-1)\nConflicts: libprimecount\nDescription: fast prime number counter C/C++ library -- lib\nMulti-Arch: same\nHomepage: https://github.com/kimwalisch/primecount\nDescription-md5: 5db19285a2ad03659bf7785e53409d4b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/p/primecount/libprimecount7_7.6+ds-1_amd64.deb\nSize: 116212\nMD5sum: 1c6c32af1c262c8b616e1ce89b2a8287\nSHA256: a720524a4c44b4921cfb70e35c455e39a372604ac3b7cb4a86523c0dd94ec675"
+}

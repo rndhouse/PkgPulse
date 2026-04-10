@@ -1,0 +1,8 @@
+{
+  "package_id": "bird@1.6.8-2.1+b1",
+  "homepage": "http://bird.network.cz/",
+  "maintainer": "Ondřej Surý <ondrej@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a7c5c4ac9eae071be75ea05c86ff6ae52c3c4aecdbf0709321a1722ae3269106",
+  "raw_entry": "Package: bird\nSource: bird (1.6.8-2.1)\nVersion: 1.6.8-2.1+b1\nInstalled-Size: 1471\nMaintainer: Ondřej Surý <ondrej@debian.org>\nArchitecture: amd64\nReplaces: bird-bgp (<< 1.5.0-2~)\nProvides: bird-bgp\nDepends: adduser, ucf, libc6 (>= 2.34), libreadline8 (>= 6.0), libtinfo6 (>= 6)\nSuggests: bird-doc\nConflicts: routed, zebra\nBreaks: bird-bgp (<< 1.5.0-2~)\nDescription: Internet Routing Daemon\nHomepage: http://bird.network.cz/\nDescription-md5: abde59d9329fee5542ca525a035ae764\nTag: interface::daemon, network::routing, network::server, protocol::ip,\n role::program, uitoolkit::ncurses, use::routing\nSection: net\nPriority: optional\nFilename: pool/main/b/bird/bird_1.6.8-2.1+b1_amd64.deb\nSize: 602668\nMD5sum: b662e97dad7f9e18ecc92a53f20d9c7c\nSHA256: a7c5c4ac9eae071be75ea05c86ff6ae52c3c4aecdbf0709321a1722ae3269106"
+}

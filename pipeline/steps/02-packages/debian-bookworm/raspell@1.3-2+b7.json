@@ -1,0 +1,8 @@
+{
+  "package_id": "raspell@1.3-2+b7",
+  "homepage": "https://github.com/evan/raspell/",
+  "maintainer": "Debian Ruby Extras Maintainers <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "3f134589876743400380dc47def2ccb8064829a9e34136d6577c435d31ec3806",
+  "raw_entry": "Package: raspell\nSource: raspell (1.3-2)\nVersion: 1.3-2+b7\nInstalled-Size: 58\nMaintainer: Debian Ruby Extras Maintainers <pkg-ruby-extras-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: ruby | ruby-interpreter, libaspell15 (>= 0.60.8), libc6 (>= 2.4), libruby3.1 (>= 3.1.0~preview1), libruby (>= 1:3.1~0), libruby (<< 1:3.2~)\nRecommends: aspell-dictionary\nDescription: interface binding for the Aspell spelling checker\nHomepage: https://github.com/evan/raspell/\nDescription-md5: c30a70e73d27521d8c795eb8f1230930\nSection: ruby\nPriority: optional\nFilename: pool/main/r/raspell/raspell_1.3-2+b7_amd64.deb\nSize: 14232\nMD5sum: 58cc5acdd846f8c24a919a002efdf49e\nSHA256: 3f134589876743400380dc47def2ccb8064829a9e34136d6577c435d31ec3806"
+}

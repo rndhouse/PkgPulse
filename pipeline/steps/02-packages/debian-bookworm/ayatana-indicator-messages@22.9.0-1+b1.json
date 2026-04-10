@@ -1,0 +1,8 @@
+{
+  "package_id": "ayatana-indicator-messages@22.9.0-1+b1",
+  "homepage": "https://github.com/AyatanaIndicators/ayatana-indicator-messages",
+  "maintainer": "Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "fe336712659ee0ea827488e45bdabaec851f6cb86b9b1836c96ab3e6801f6987",
+  "raw_entry": "Package: ayatana-indicator-messages\nSource: ayatana-indicator-messages (22.9.0-1)\nVersion: 22.9.0-1+b1\nInstalled-Size: 735\nMaintainer: Ayatana Packagers <pkg-ayatana-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: indicator-messages\nDepends: ayatana-indicator-common (>= 0.8.0), libaccountsservice0 (>= 0.6.8), libc6 (>= 2.34), libglib2.0-0 (>= 2.37.3), dconf-gsettings-backend | gsettings-backend, init-system-helpers (>= 1.52), libglib2.0-bin\nRecommends: indicator-applet | indicator-renderer | mate-applet-indicator\nBreaks: indicator-messages\nDescription: Ayatana Indicator that collects messages that need a response\nHomepage: https://github.com/AyatanaIndicators/ayatana-indicator-messages\nDescription-md5: 47f4bf42a35559350f8b822c93d04325\nSection: gnome\nPriority: optional\nFilename: pool/main/a/ayatana-indicator-messages/ayatana-indicator-messages_22.9.0-1+b1_amd64.deb\nSize: 95412\nMD5sum: 5b5f0ea64b5ebd0e1ff1aa9cf8df6b67\nSHA256: fe336712659ee0ea827488e45bdabaec851f6cb86b9b1836c96ab3e6801f6987"
+}

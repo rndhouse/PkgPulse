@@ -1,0 +1,8 @@
+{
+  "package_id": "osspd-pulseaudio@1.3.2-13.1",
+  "homepage": "https://sourceforge.net/projects/osspd/",
+  "maintainer": "Ralf Jung <post@ralfj.de>",
+  "original_maintainer": null,
+  "sha256": "890c278e308337f5ff860737c120442d113bf692e40bb96f2544d38ab83c16d2",
+  "raw_entry": "Package: osspd-pulseaudio\nSource: osspd\nVersion: 1.3.2-13.1\nInstalled-Size: 58\nMaintainer: Ralf Jung <post@ralfj.de>\nArchitecture: amd64\nProvides: osspd-backend\nDepends: pulseaudio | pipewire-pulse, libc6 (>= 2.34), libpulse0 (>= 0.99.1)\nRecommends: osspd\nDescription: OSS Proxy Daemon: PulseAudio backend\nHomepage: https://sourceforge.net/projects/osspd/\nDescription-md5: d5e5ec062dd26d73ccb9b9a0e215800f\nSection: sound\nPriority: optional\nFilename: pool/main/o/osspd/osspd-pulseaudio_1.3.2-13.1_amd64.deb\nSize: 18928\nMD5sum: adbd664fee29100f022538e4de8f5dd1\nSHA256: 890c278e308337f5ff860737c120442d113bf692e40bb96f2544d38ab83c16d2"
+}

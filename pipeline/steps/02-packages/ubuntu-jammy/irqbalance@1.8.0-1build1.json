@@ -1,0 +1,8 @@
+{
+  "package_id": "irqbalance@1.8.0-1build1",
+  "homepage": "https://github.com/Irqbalance/irqbalance",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Paride Legovini <paride@debian.org>",
+  "sha256": "7401649675ab9f9947a8829f5304773a6012ba67146f1f049e384b7a47eb6585",
+  "raw_entry": "Package: irqbalance\nArchitecture: amd64\nVersion: 1.8.0-1build1\nPriority: standard\nSection: utils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Paride Legovini <paride@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 148\nPre-Depends: init-system-helpers (>= 1.54~)\nDepends: libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), libglib2.0-0 (>= 2.35.8), libncursesw6 (>= 6), libnuma1 (>= 2.0.11), libsystemd0, libtinfo6 (>= 6)\nFilename: pool/main/i/irqbalance/irqbalance_1.8.0-1build1_amd64.deb\nSize: 47078\nMD5sum: a7ad4009d0350978d3b4b93078778a70\nSHA1: 31b3668c8860913189986c32632f80a2e389a6a7\nSHA256: 7401649675ab9f9947a8829f5304773a6012ba67146f1f049e384b7a47eb6585\nSHA512: 4725cc92c1f47ec9271684106906a4d0d957eb0271bdfe6520c737e3a79f881fc4c0eaf807ba1224c7f79c01d0e298ae2e06ff9299a9526d04462022ef1a5db4\nHomepage: https://github.com/Irqbalance/irqbalance\nDescription: Daemon to balance interrupts for SMP systems\nTask: standard\nDescription-md5: fa005f48c9a59b467ea65c0ddb10ffa9"
+}

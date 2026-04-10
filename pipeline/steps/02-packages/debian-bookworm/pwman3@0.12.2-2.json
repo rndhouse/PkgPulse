@@ -1,0 +1,8 @@
+{
+  "package_id": "pwman3@0.12.2-2",
+  "homepage": "https://github.com/pwman3/pwman3",
+  "maintainer": "Emmanuel Bouthenot <kolter@debian.org>",
+  "original_maintainer": null,
+  "sha256": "e715bbb1ec644a8831246933731751c1ea642482942a0214bd9c233bf24f4396",
+  "raw_entry": "Package: pwman3\nVersion: 0.12.2-2\nInstalled-Size: 169\nMaintainer: Emmanuel Bouthenot <kolter@debian.org>\nArchitecture: all\nDepends: debconf (>= 0.5) | debconf-2.0, python3-colorama (>= 0.2.4), python3-cryptography, python3:any, python3-pkg-resources, python3-pycryptodome\nPre-Depends: debconf\nRecommends: python3-mysqldb, python3-psycopg2\nSuggests: default-mysql-server | postgresql, xsel\nDescription: console password management application\nHomepage: https://github.com/pwman3/pwman3\nDescription-md5: 18254a2c94fb45634b5028f661cb489f\nTag: implemented-in::python, interface::commandline, role::program,\n security::authentication, use::searching, use::storing\nSection: utils\nPriority: optional\nFilename: pool/main/p/pwman3/pwman3_0.12.2-2_all.deb\nSize: 38380\nMD5sum: dc6b1f6b592604d47f9e907e8732bbd7\nSHA256: e715bbb1ec644a8831246933731751c1ea642482942a0214bd9c233bf24f4396"
+}

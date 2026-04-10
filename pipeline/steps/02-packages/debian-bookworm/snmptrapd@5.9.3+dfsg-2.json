@@ -1,0 +1,8 @@
+{
+  "package_id": "snmptrapd@5.9.3+dfsg-2",
+  "homepage": "https://net-snmp.sourceforge.net/",
+  "maintainer": "Craig Small <csmall@debian.org>",
+  "original_maintainer": null,
+  "sha256": "4710eb0d6d78a7693bacc529a9fe059268415316e254552ecb240682874b3a13",
+  "raw_entry": "Package: snmptrapd\nSource: net-snmp\nVersion: 5.9.3+dfsg-2\nInstalled-Size: 91\nMaintainer: Craig Small <csmall@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libnetsnmptrapd40 (>= 5.9.3+dfsg), libsnmp40 (= 5.9.3+dfsg-2), libwrap0 (>= 7.6-4~), init-system-helpers (>= 1.51), snmpd\nRecommends: perl\nDescription: Net-SNMP notification receiver\nHomepage: https://net-snmp.sourceforge.net/\nDescription-md5: 5813c4c7d76971aa4ce271dad1bfb061\nSection: net\nPriority: optional\nFilename: pool/main/n/net-snmp/snmptrapd_5.9.3+dfsg-2_amd64.deb\nSize: 24588\nMD5sum: 9e0933715789d906fbe602c62db93225\nSHA256: 4710eb0d6d78a7693bacc529a9fe059268415316e254552ecb240682874b3a13"
+}

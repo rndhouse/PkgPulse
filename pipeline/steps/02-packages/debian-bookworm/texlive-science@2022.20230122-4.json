@@ -1,0 +1,8 @@
+{
+  "package_id": "texlive-science@2022.20230122-4",
+  "homepage": "http://www.tug.org/texlive/",
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "0e7074814db6f5a671079add9668dbe310ee75ad34c981e799b80249602d5706",
+  "raw_entry": "Package: texlive-science\nSource: texlive-extra\nVersion: 2022.20230122-4\nInstalled-Size: 18683\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: all\nReplaces: texlive-latex-extra (<< 2019.20190507)\nDepends: tex-common (>= 6.13), python3, texlive-base (>= 2022.20220405), texlive-binaries (>= 2022.20220321), texlive-fonts-recommended (>= 2022.20220405), texlive-lang-greek (>= 2022.20220405), texlive-latex-base (>= 2022.20220405), texlive-latex-recommended (>= 2022.20220405)\nSuggests: texlive-science-doc\nBreaks: texlive-base (<< 2022.20220405), texlive-latex-extra (<< 2019.20190507)\nDescription: TeX Live: Mathematics, natural sciences, computer science packages\nMulti-Arch: foreign\nHomepage: http://www.tug.org/texlive/\nDescription-md5: 431fbb0deee29bed888dc1a5493b29cf\nTag: field::TODO, field::biology, field::chemistry, field::electronics,\n field::mathematics, field::physics, made-of::tex, role::app-data,\n science::publishing, use::typesetting, works-with-format::tex,\n works-with::graphs, works-with::text\nSection: tex\nPriority: optional\nFilename: pool/main/t/texlive-extra/texlive-science_2022.20230122-4_all.deb\nSize: 3721852\nMD5sum: c6d0882170b6390542ce654f1cde6f14\nSHA256: 0e7074814db6f5a671079add9668dbe310ee75ad34c981e799b80249602d5706"
+}

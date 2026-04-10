@@ -1,0 +1,8 @@
+{
+  "package_id": "slurm-wlm-basic-plugins@22.05.8-4+deb12u3",
+  "homepage": "http://slurm.schedmd.com",
+  "maintainer": "Debian HPC Team <debian-hpc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7aa42186e5a3ca78d14832514ed6ab3499ca95d5d7617a03a1dac86bda109a8e",
+  "raw_entry": "Package: slurm-wlm-basic-plugins\nSource: slurm-wlm\nVersion: 22.05.8-4+deb12u3\nInstalled-Size: 8095\nMaintainer: Debian HPC Team <debian-hpc@lists.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libdbus-1-3 (>= 1.11.16+really1.11.16), libhwloc15 (>= 2.9.0), libjson-c5 (>= 0.15), liblua5.1-0, libmunge2 (>= 0.5.8), libnuma1 (>= 2.0.11), libyaml-0-2, adduser\nRecommends: slurm-wlm-plugins (= 22.05.8-4+deb12u3)\nDescription: Slurm basic plugins\nHomepage: http://slurm.schedmd.com\nDescription-md5: c72a31e5e1676a1de0cc863aa2004a4f\nSection: admin\nPriority: optional\nFilename: pool/main/s/slurm-wlm/slurm-wlm-basic-plugins_22.05.8-4+deb12u3_amd64.deb\nSize: 1685844\nMD5sum: b61ae8521e6efd4757b62500455b04bd\nSHA256: 7aa42186e5a3ca78d14832514ed6ab3499ca95d5d7617a03a1dac86bda109a8e"
+}

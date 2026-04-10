@@ -1,0 +1,8 @@
+{
+  "package_id": "gmtp@1.3.11-3.1+b1",
+  "homepage": "https://gmtp.sourceforge.io/",
+  "maintainer": "Alessio Treglia <alessio@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b171fcd400f6c68297acacc78f47f86ad68d039485551180033dbaa03a8eaa02",
+  "raw_entry": "Package: gmtp\nSource: gmtp (1.3.11-3.1)\nVersion: 1.3.11-3.1+b1\nInstalled-Size: 433\nMaintainer: Alessio Treglia <alessio@debian.org>\nArchitecture: amd64\nDepends: dconf-gsettings-backend | gsettings-backend, libc6 (>= 2.34), libflac12 (>= 1.3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0 (>= 2.31.8), libgtk-3-0 (>= 3.11.5), libid3tag0 (>= 0.15.1b), libmtp9 (>= 1.1.0), libvorbisfile3 (>= 1.1.2)\nDescription: simple file transfer program for MTP based devices\nHomepage: https://gmtp.sourceforge.io/\nDescription-md5: 88d669b7b00d6b9d0d7ede03f4fa1524\nTag: interface::graphical, interface::x11, role::program, scope::utility,\n uitoolkit::gtk, works-with-format::mp3, works-with-format::oggvorbis,\n works-with::audio, works-with::file, x11::application\nSection: sound\nPriority: optional\nFilename: pool/main/g/gmtp/gmtp_1.3.11-3.1+b1_amd64.deb\nSize: 119744\nMD5sum: c9e892c122c168a6cef6c0d4dc87aae5\nSHA256: b171fcd400f6c68297acacc78f47f86ad68d039485551180033dbaa03a8eaa02"
+}

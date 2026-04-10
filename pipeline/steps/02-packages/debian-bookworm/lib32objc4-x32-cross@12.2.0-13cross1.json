@@ -1,0 +1,8 @@
+{
+  "package_id": "lib32objc4-x32-cross@12.2.0-13cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "dc920ab39723cf83f7d9c5aef82df619942f3847efb0b468ad86ab3eb5c4fb57",
+  "raw_entry": "Package: lib32objc4-x32-cross\nSource: gcc-12-cross-ports (12)\nVersion: 12.2.0-13cross1\nInstalled-Size: 105\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nDepends: gcc-12-cross-base-ports (= 12.2.0-13cross1), lib32gcc-s1-x32-cross (>= 3.0), libc6-i386-x32-cross (>= 2.36)\nConflicts: libc6-i386 (<< 2.9-22)\nDescription: Runtime library for GNU Objective-C applications (32bit)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-13)\nDescription-md5: cdc9d0be22d98fa7275d3376afaddcc0\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross-ports/lib32objc4-x32-cross_12.2.0-13cross1_all.deb\nSize: 36172\nMD5sum: 087499f1bc4ea4fc99c38411eebff767\nSHA256: dc920ab39723cf83f7d9c5aef82df619942f3847efb0b468ad86ab3eb5c4fb57"
+}

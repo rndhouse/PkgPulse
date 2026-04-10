@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-clang-13@1:13.0.1-11+b2",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f50457ec457437a8635f41139074078a8daf7f3ed1a66dded5cab5d64e51e9ad",
+  "raw_entry": "Package: python3-clang-13\nSource: llvm-toolchain-13 (1:13.0.1-11)\nVersion: 1:13.0.1-11+b2\nInstalled-Size: 168\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: python-clang-x.y\nProvides: python-clang-x.y\nDepends: python3, libclang-13-dev\nConflicts: python-clang-x.y\nDescription: Clang Python Bindings\nHomepage: https://www.llvm.org/\nDescription-md5: 2c9b6237594ba364f2afb9b0458f2f14\nSection: python\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-13/python3-clang-13_13.0.1-11+b2_amd64.deb\nSize: 51900\nMD5sum: 1eb9a8ea7d14e23d5282784e753ddc33\nSHA256: f50457ec457437a8635f41139074078a8daf7f3ed1a66dded5cab5d64e51e9ad"
+}

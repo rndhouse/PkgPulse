@@ -1,0 +1,8 @@
+{
+  "package_id": "clang-tidy-16@1:16.0.6-15~deb12u1",
+  "homepage": "https://www.llvm.org/",
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "487c526b3b3d3d570dcf494ea419233e8cd2ac37ada52dd79023c7ce7fe0e70b",
+  "raw_entry": "Package: clang-tidy-16\nSource: llvm-toolchain-16\nVersion: 1:16.0.6-15~deb12u1\nInstalled-Size: 28140\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libclang-cpp16 (>= 1:16.0.6), libgcc-s1 (>= 3.0), libllvm16 (= 1:16.0.6-15~deb12u1), libstdc++6 (>= 11), python3, libclang-common-16-dev, clang-tools-16, python3-yaml\nDescription: clang-based C++ linter tool\nHomepage: https://www.llvm.org/\nDescription-md5: 239d974b460ce0b6a914aa94c05888ad\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-toolchain-16/clang-tidy-16_16.0.6-15~deb12u1_amd64.deb\nSize: 4156232\nMD5sum: cb081e4e3c53187ad618393b8d52689d\nSHA256: 487c526b3b3d3d570dcf494ea419233e8cd2ac37ada52dd79023c7ce7fe0e70b"
+}

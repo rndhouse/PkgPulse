@@ -1,0 +1,8 @@
+{
+  "package_id": "squid-cgi@5.7-2+deb12u5",
+  "homepage": "http://www.squid-cache.org",
+  "maintainer": "Luigi Gangitano <luigi@debian.org>",
+  "original_maintainer": null,
+  "sha256": "b5da237d08a800128d8be6574ac3f4c0481aa22f3810cace0b0c9d43d215be53",
+  "raw_entry": "Package: squid-cgi\nSource: squid\nVersion: 5.7-2+deb12u5\nInstalled-Size: 298\nMaintainer: Luigi Gangitano <luigi@debian.org>\nArchitecture: amd64\nDepends: apache2 | httpd, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libnettle8, libstdc++6 (>= 5.2)\nDescription: Full featured Web Proxy cache (HTTP proxy) - control CGI\nHomepage: http://www.squid-cache.org\nDescription-md5: d0bf1074b507dacb37098691582296d3\nTag: implemented-in::c, role::program, use::proxying, web::cgi,\n works-with-format::html, works-with::text\nSection: web\nPriority: optional\nFilename: pool/main/s/squid/squid-cgi_5.7-2+deb12u5_amd64.deb\nSize: 162940\nMD5sum: e206009b97c4b5bdccfd9fbf172a6efe\nSHA256: b5da237d08a800128d8be6574ac3f4c0481aa22f3810cace0b0c9d43d215be53"
+}

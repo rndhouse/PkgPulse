@@ -1,0 +1,8 @@
+{
+  "package_id": "pan-control-systems-dev@0.4",
+  "homepage": "https://wiki.debian.org/DebianPAN",
+  "maintainer": "Debian Pan Team <debian-pan-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "393a52212622f9bd83c9cf5d17f937ccc0704d068b18bbf1647581cfc7656d59",
+  "raw_entry": "Package: pan-control-systems-dev\nSource: debian-pan\nVersion: 0.4\nInstalled-Size: 25\nMaintainer: Debian Pan Team <debian-pan-maintainers@alioth-lists.debian.net>\nArchitecture: all\nDepends: pan-config (= 0.4), pan-tasks (= 0.4)\nRecommends: libhkl-dev, libtango-dev, python3-sardana, python3-tango, python3-taurus, python3-taurus-pyqtgraph\nSuggests: libuca, lima\nDescription: Debian PAN Control System development packages\nHomepage: https://wiki.debian.org/DebianPAN\nDescription-md5: 0e9de85c8fa612227e15afe8cf5da98d\nSection: metapackages\nPriority: optional\nFilename: pool/main/d/debian-pan/pan-control-systems-dev_0.4_all.deb\nSize: 5500\nMD5sum: 5ed69e9bb84e1a29a7abdf95895b5654\nSHA256: 393a52212622f9bd83c9cf5d17f937ccc0704d068b18bbf1647581cfc7656d59"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libprotozero-dev@1.7.1-1",
+  "homepage": "https://github.com/mapbox/protozero",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "a7091f91d6c35608ee3ce6b36f4656cd7d1266539cf02c253927bd1a978647ac",
+  "raw_entry": "Package: libprotozero-dev\nSource: protozero\nVersion: 1.7.1-1\nInstalled-Size: 185\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libosmium2-dev (<< 2.4.1-2~)\nSuggests: protozero-doc\nBreaks: libosmium2-dev (<< 2.4.1-2~)\nDescription: Minimalistic protocol buffer decoder and encoder in C++\nHomepage: https://github.com/mapbox/protozero\nDescription-md5: 99e828f5a18e6c77a2ef7c148dc684d2\nTag: devel::lang:c++, devel::library, implemented-in::c++, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/p/protozero/libprotozero-dev_1.7.1-1_amd64.deb\nSize: 42392\nMD5sum: c822dd046e8dc68e0fbdbb3ed9375aab\nSHA256: a7091f91d6c35608ee3ce6b36f4656cd7d1266539cf02c253927bd1a978647ac"
+}

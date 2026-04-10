@@ -1,0 +1,8 @@
+{
+  "package_id": "checkpolicy@3.4-1+b2",
+  "homepage": "https://selinuxproject.org",
+  "maintainer": "Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "637513123495d595c779b65f57010164239a64c47e648ee02676cfc117e92536",
+  "raw_entry": "Package: checkpolicy\nSource: checkpolicy (3.4-1)\nVersion: 3.4-1+b2\nInstalled-Size: 954\nMaintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34)\nDescription: SELinux policy compiler\nHomepage: https://selinuxproject.org\nBuilt-Using: libsepol (= 3.4-2.1)\nDescription-md5: 863da67d6724107de7579bcd3c30b3db\nTag: admin::kernel, admin::user-management, devel::compiler, devel::lang:c,\n devel::library, implemented-in::c, interface::commandline,\n role::devel-lib, role::program, scope::utility, security::TODO,\n works-with::software:source\nSection: utils\nPriority: optional\nFilename: pool/main/c/checkpolicy/checkpolicy_3.4-1+b2_amd64.deb\nSize: 238124\nMD5sum: 45c53bdec81acded9f46d741c3b3604a\nSHA256: 637513123495d595c779b65f57010164239a64c47e648ee02676cfc117e92536"
+}

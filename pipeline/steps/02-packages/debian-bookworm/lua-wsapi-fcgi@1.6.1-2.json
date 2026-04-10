@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-wsapi-fcgi@1.6.1-2",
+  "homepage": "http://keplerproject.github.com/wsapi/index.html",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "28a56893fa55aa4c18e69d01f80e9b3f6bc4f4e2f8175c5546f7b043606211f2",
+  "raw_entry": "Package: lua-wsapi-fcgi\nSource: lua-wsapi\nVersion: 1.6.1-2\nInstalled-Size: 72\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nProvides: lua5.1-wsapi-fcgi, lua5.2-wsapi-fcgi\nDepends: libc6 (>= 2.4), libfcgi0ldbl (>= 2.4.2), lua-wsapi, lua-filesystem, lua5.1\nDescription: Web server API fastcgi backend\nMulti-Arch: same\nHomepage: http://keplerproject.github.com/wsapi/index.html\nDescription-md5: ab210bee0d16673c244defe95477ab82\nLua-Versions: 5.1 5.2\nSection: interpreters\nPriority: optional\nFilename: pool/main/l/lua-wsapi/lua-wsapi-fcgi_1.6.1-2_amd64.deb\nSize: 11456\nMD5sum: ae8546d60b84e9ba9bb61e3acf84689b\nSHA256: 28a56893fa55aa4c18e69d01f80e9b3f6bc4f4e2f8175c5546f7b043606211f2"
+}

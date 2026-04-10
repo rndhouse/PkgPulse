@@ -1,0 +1,8 @@
+{
+  "package_id": "tomoyo-tools@2.6.1-20210910-1+b1",
+  "homepage": "https://tomoyo.osdn.jp/",
+  "maintainer": "Hideki Yamane <henrich@debian.org>",
+  "original_maintainer": null,
+  "sha256": "cf33e6a6491622b913a733fca658dd2928ec877c929cd49ee5b7a58c55a7454f",
+  "raw_entry": "Package: tomoyo-tools\nSource: tomoyo-tools (2.6.1-20210910-1)\nVersion: 2.6.1-20210910-1+b1\nInstalled-Size: 617\nMaintainer: Hideki Yamane <henrich@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libncurses6 (>= 6), libtinfo6 (>= 6), libtomoyotools3 (>= 2.5.0)\nPre-Depends: debconf\nDescription: lightweight Linux Mandatory Access Control system\nHomepage: https://tomoyo.osdn.jp/\nDescription-md5: 71f15b078b6fcce393f30c177dc487ce\nTag: uitoolkit::ncurses\nSection: admin\nPriority: optional\nFilename: pool/main/t/tomoyo-tools/tomoyo-tools_2.6.1-20210910-1+b1_amd64.deb\nSize: 149156\nMD5sum: 0ce17a18ff52ccb8e1e864b2bd6e7f98\nSHA256: cf33e6a6491622b913a733fca658dd2928ec877c929cd49ee5b7a58c55a7454f"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "libhwloc-plugins@2.9.0-1",
+  "homepage": "https://www.open-mpi.org/projects/hwloc/",
+  "maintainer": "Samuel Thibault <sthibault@debian.org>",
+  "original_maintainer": null,
+  "sha256": "d8245d4c857b40850305e69991cba309ca699de27cfb131c7a139c3ada2bb0f5",
+  "raw_entry": "Package: libhwloc-plugins\nSource: hwloc\nVersion: 2.9.0-1\nInstalled-Size: 83\nMaintainer: Samuel Thibault <sthibault@debian.org>\nArchitecture: amd64\nReplaces: libhwloc-contrib-plugins (<< 2.1.0+dfsg-3~)\nDepends: libc6 (>= 2.34), libpciaccess0, libx11-6, libxml2 (>= 2.7.4), libxnvctrl0, ocl-icd-libopencl1 | libopencl1, libhwloc15 (>= 2.9.0~), libhwloc15 (<< 2.9.0A)\nBreaks: libhwloc-contrib-plugins (<< 2.1.0+dfsg-3~)\nDescription: Hierarchical view of the machine - plugins\nMulti-Arch: same\nHomepage: https://www.open-mpi.org/projects/hwloc/\nDescription-md5: f9e5608207d0a4ad31da5436aaaacb4b\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/h/hwloc/libhwloc-plugins_2.9.0-1_amd64.deb\nSize: 17488\nMD5sum: b20dad0dfb2977a66b4e76f5b015e4e2\nSHA256: d8245d4c857b40850305e69991cba309ca699de27cfb131c7a139c3ada2bb0f5"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "foomatic-db-compressed-ppds@20230202-1",
+  "homepage": "https://www.openprinting.org/",
+  "maintainer": "Debian Printing Group <debian-printing@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8bb60b53e9008b51d715ed2e2edad803613697e2b63ca38def73436da049c79e",
+  "raw_entry": "Package: foomatic-db-compressed-ppds\nSource: foomatic-db\nVersion: 20230202-1\nInstalled-Size: 649\nMaintainer: Debian Printing Group <debian-printing@lists.debian.org>\nArchitecture: all\nReplaces: foomatic-db, foomatic-db-hpijs\nProvides: foomatic-db\nDepends: python3:any, xz-utils\nRecommends: cups, cups-client, cups-filters | foomatic-filters, ghostscript\nSuggests: cups-filters, hplip, hplip-cups, openprinting-ppds, printer-driver-all\nConflicts: foomatic-db, foomatic-db-hpijs\nBreaks: foomatic-db\nDescription: OpenPrinting printer support - Compressed PPDs derived from the database\nMulti-Arch: foreign\nHomepage: https://www.openprinting.org/\nDescription-md5: fb3b03f43036d62b4dc6ed630144d256\nTag: hardware::printer, role::app-data\nSection: text\nPriority: optional\nFilename: pool/main/f/foomatic-db/foomatic-db-compressed-ppds_20230202-1_all.deb\nSize: 543680\nMD5sum: fef712168a99df3ce2362c5dca473f20\nSHA256: 8bb60b53e9008b51d715ed2e2edad803613697e2b63ca38def73436da049c79e"
+}

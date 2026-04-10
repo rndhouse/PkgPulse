@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-curl+static-curl-dev@0.4.44-1",
+  "homepage": "https://github.com/alexcrichton/curl-rust",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "144bf5e6a006f5e2385944061cff7a64b456521ac8b79c348f520b069a43fd19",
+  "raw_entry": "Package: librust-curl+static-curl-dev\nSource: rust-curl\nVersion: 0.4.44-1\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-curl-0+static-curl-dev (= 0.4.44-1), librust-curl-0.4+static-curl-dev (= 0.4.44-1), librust-curl-0.4.44+static-curl-dev (= 0.4.44-1)\nDepends: librust-curl-dev (= 0.4.44-1), librust-curl-sys-0.4+static-curl-dev (>= 0.4.56-~~)\nDescription: Rust bindings to libcurl for making HTTP requests - feature \"static-curl\"\nMulti-Arch: same\nHomepage: https://github.com/alexcrichton/curl-rust\nDescription-md5: 24e900f1dfacfb670c314cad15e697f4\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-curl/librust-curl+static-curl-dev_0.4.44-1_amd64.deb\nSize: 1228\nMD5sum: 0e0a9ce044276999117f1a3c03d1049d\nSHA256: 144bf5e6a006f5e2385944061cff7a64b456521ac8b79c348f520b069a43fd19"
+}

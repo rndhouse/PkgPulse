@@ -1,0 +1,8 @@
+{
+  "package_id": "sa-compile@3.4.6-1build3",
+  "homepage": "https://spamassassin.apache.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Noah Meyerhans <noahm@debian.org>",
+  "sha256": "de3808db479f4c95ed08905087bd10c895d142c5ab9841a652a933fa418c3e13",
+  "raw_entry": "Package: sa-compile\nArchitecture: all\nVersion: 3.4.6-1build3\nMulti-Arch: foreign\nPriority: optional\nSection: mail\nSource: spamassassin\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Noah Meyerhans <noahm@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 100\nDepends: spamassassin, re2c, gcc, libc6-dev, make\nEnhances: spamassassin\nFilename: pool/main/s/spamassassin/sa-compile_3.4.6-1build3_all.deb\nSize: 14220\nMD5sum: 083e3356bf6cc600fe977c93b77e0da2\nSHA1: e0efc7a5061b8bf1d998463b64948e0c848f8a25\nSHA256: de3808db479f4c95ed08905087bd10c895d142c5ab9841a652a933fa418c3e13\nSHA512: 5e584dec0ddf746971fce035022307f62b8087bc958e7a75f1d39072cf51058ecad37b556ceb1d84a929f0d9cc974c5f89f354025c5e2f5ceb6914d285d0cbd2\nHomepage: https://spamassassin.apache.org/\nDescription: Tools for compiling SpamAssassin rules into C\nDescription-md5: 4b3f9d42fcff1aff87d28f86f9496c4e"
+}

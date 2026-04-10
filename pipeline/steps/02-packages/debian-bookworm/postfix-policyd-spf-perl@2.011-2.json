@@ -1,0 +1,8 @@
+{
+  "package_id": "postfix-policyd-spf-perl@2.011-2",
+  "homepage": "https://launchpad.net/postfix-policyd-spf-perl/",
+  "maintainer": "Scott Kitterman <scott@kitterman.com>",
+  "original_maintainer": null,
+  "sha256": "a391d31bc9d0f9607e7ce2372fac198b2c9e5863ec7ed321c197f1093f4bdfa4",
+  "raw_entry": "Package: postfix-policyd-spf-perl\nVersion: 2.011-2\nInstalled-Size: 35\nMaintainer: Scott Kitterman <scott@kitterman.com>\nArchitecture: all\nDepends: perl:any, postfix, libversion-perl, libnetaddr-ip-perl (>= 4), libmail-spf-perl (>= 2.006), adduser, libsys-hostname-long-perl\nDescription: Simple Postfix policy server for RFC 4408/7208 SPF checking\nHomepage: https://launchpad.net/postfix-policyd-spf-perl/\nDescription-md5: 0e0ddcf8410b2a1899a913503e9c0da5\nTag: implemented-in::perl, role::program\nSection: mail\nPriority: optional\nFilename: pool/main/p/postfix-policyd-spf-perl/postfix-policyd-spf-perl_2.011-2_all.deb\nSize: 13328\nMD5sum: a21b58b7e5b6a6ccbcef07943b723c01\nSHA256: a391d31bc9d0f9607e7ce2372fac198b2c9e5863ec7ed321c197f1093f4bdfa4"
+}

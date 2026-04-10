@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-tokio-native-tls-dev@0.3.0-1+b1",
+  "homepage": "https://tokio.rs",
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "a5f9fab405b38736955ef37769f27c6c7330d8d9b7f45821b86e7cedd2512da6",
+  "raw_entry": "Package: librust-tokio-native-tls-dev\nSource: rust-tokio-native-tls (0.3.0-1)\nVersion: 0.3.0-1+b1\nInstalled-Size: 72\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-tokio-native-tls+default-dev (= 0.3.0-1+b1), librust-tokio-native-tls-0+default-dev (= 0.3.0-1+b1), librust-tokio-native-tls-0-dev (= 0.3.0-1+b1), librust-tokio-native-tls-0.3+default-dev (= 0.3.0-1+b1), librust-tokio-native-tls-0.3-dev (= 0.3.0-1+b1), librust-tokio-native-tls-0.3.0+default-dev (= 0.3.0-1+b1), librust-tokio-native-tls-0.3.0-dev (= 0.3.0-1+b1)\nDepends: librust-native-tls-0.2+default-dev, librust-tokio-1+default-dev\nDescription: TLS/SSL streams for Tokio using native-tls giving an implementation of TLS for nonblocking I/O streams - Rust source code\nMulti-Arch: same\nHomepage: https://tokio.rs\nDescription-md5: 3673f043721c31ac909bfa9661cc63bf\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-tokio-native-tls/librust-tokio-native-tls-dev_0.3.0-1+b1_amd64.deb\nSize: 17228\nMD5sum: 4b128bb732a54b114bbe8d4cbc457513\nSHA256: a5f9fab405b38736955ef37769f27c6c7330d8d9b7f45821b86e7cedd2512da6"
+}

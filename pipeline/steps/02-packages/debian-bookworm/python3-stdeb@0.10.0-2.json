@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-stdeb@0.10.0-2",
+  "homepage": "https://github.com/astraw/stdeb",
+  "maintainer": "Debian Python Team <team+python@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "6b482807be3bc3f098b60f6e8692c33c50b97ffb8069c88d1d0e01ef1b3804e9",
+  "raw_entry": "Package: python3-stdeb\nSource: stdeb\nVersion: 0.10.0-2\nInstalled-Size: 196\nMaintainer: Debian Python Team <team+python@tracker.debian.org>\nArchitecture: all\nReplaces: python-stdeb (<< 0.8.5-2)\nDepends: python3:any, debhelper-compat (= 9), python3-setuptools, python3-requests\nRecommends: apt-file, dpkg-dev, python3-all, unzip\nSuggests: python3-all-dev\nBreaks: python-stdeb (<< 0.8.5-2)\nDescription: Python to Debian source package conversion plugins for distutils\nHomepage: https://github.com/astraw/stdeb\nDescription-md5: f6ad0ce8a27f14a64918072f135e36c0\nSection: python\nPriority: optional\nFilename: pool/main/s/stdeb/python3-stdeb_0.10.0-2_all.deb\nSize: 54780\nMD5sum: 63a5a17e36bd04456ceb78bb93694c6c\nSHA256: 6b482807be3bc3f098b60f6e8692c33c50b97ffb8069c88d1d0e01ef1b3804e9"
+}

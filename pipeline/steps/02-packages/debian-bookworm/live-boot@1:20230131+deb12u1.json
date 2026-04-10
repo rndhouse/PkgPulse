@@ -1,0 +1,8 @@
+{
+  "package_id": "live-boot@1:20230131+deb12u1",
+  "homepage": "https://wiki.debian.org/DebianLive",
+  "maintainer": "Debian Live Maintainers <debian-live@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "f4bca17a3bab942b160afc89aeac6174ee522aa49bea3d94ef04ea5f4ab37bc4",
+  "raw_entry": "Package: live-boot\nVersion: 1:20230131+deb12u1\nInstalled-Size: 118\nMaintainer: Debian Live Maintainers <debian-live@lists.debian.org>\nArchitecture: all\nDepends: live-boot-initramfs-tools | live-boot-backend\nRecommends: live-boot-doc, live-tools, rsync, uuid-runtime\nSuggests: cryptsetup, curlftpfs, httpfs2, wget\nDescription: Live System Boot Components\nHomepage: https://wiki.debian.org/DebianLive\nDescription-md5: b3b567be42493a34c45fc7ef0b6e074a\nTag: admin::boot, suite::debian\nSection: misc\nPriority: optional\nFilename: pool/main/l/live-boot/live-boot_20230131+deb12u1_all.deb\nSize: 28956\nMD5sum: 3c5a618670017c46612a93cf6579ef77\nSHA256: f4bca17a3bab942b160afc89aeac6174ee522aa49bea3d94ef04ea5f4ab37bc4"
+}

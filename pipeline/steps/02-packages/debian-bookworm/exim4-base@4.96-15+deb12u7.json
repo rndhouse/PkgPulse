@@ -1,0 +1,8 @@
+{
+  "package_id": "exim4-base@4.96-15+deb12u7",
+  "homepage": "https://www.exim.org/",
+  "maintainer": "Exim4 Maintainers <pkg-exim4-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "75bee72ff70d4fa921ba8a02f0e10dc6e3a0e0a5a1fc02519688473c159f3d58",
+  "raw_entry": "Package: exim4-base\nSource: exim4\nVersion: 4.96-15+deb12u7\nInstalled-Size: 1669\nMaintainer: Exim4 Maintainers <pkg-exim4-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: exim, exim-tls, exim4-daemon-custom, exim4-daemon-heavy, exim4-daemon-light\nDepends: adduser, cron | cron-daemon | anacron | systemd-sysv, exim4-config (>= 4.94) | exim4-config-2, netbase, debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34), libdb5.3\nRecommends: bsd-mailx | mailx, psmisc\nSuggests: exim4-doc-html | exim4-doc-info, eximon4, file, gnutls-bin | openssl, mail-reader, spf-tools-perl, swaks\nConflicts: exim, exim-tls\nBreaks: exim4-daemon-custom (<< 4.96), exim4-daemon-heavy (<< 4.96), exim4-daemon-light (<< 4.96)\nDescription: support files for all Exim MTA (v4) packages\nHomepage: https://www.exim.org/\nDescription-md5: ab23a802a5e7dee33641329abf2b6565\nTag: implemented-in::c, interface::daemon, mail::delivery-agent, mail::smtp,\n mail::transport-agent, network::server, network::service,\n protocol::ipv6, protocol::smtp, protocol::ssl, role::program,\n works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/e/exim4/exim4-base_4.96-15+deb12u7_amd64.deb\nSize: 1117628\nMD5sum: bc1a4897b06407bfd206e0bf35a9d42a\nSHA256: 75bee72ff70d4fa921ba8a02f0e10dc6e3a0e0a5a1fc02519688473c159f3d58"
+}

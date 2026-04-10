@@ -1,0 +1,8 @@
+{
+  "package_id": "gmt@6.4.0+dfsg-2",
+  "homepage": "http://gmt.soest.hawaii.edu/",
+  "maintainer": "Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "16ee107d9d1155ba6d71489db8c3a2d90c382a4d5566f832dabb2ef3864110d1",
+  "raw_entry": "Package: gmt\nVersion: 6.4.0+dfsg-2\nInstalled-Size: 1648\nMaintainer: Debian GIS Project <pkg-grass-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libgenome-perl (<< 0.06-3~), libgmt-dev (<< 5.3.2+dfsg-1~exp2)\nDepends: gmt-common (= 6.4.0+dfsg-2), libc6 (>= 2.35), libgmt6 (>= 6.4.0), libnetcdf19 (>= 3.6.1)\nRecommends: gmt-gshhg-data | gmt-gshhg-low, gmt-dcw\nBreaks: libgenome-perl (<< 0.06-3~), libgmt-dev (<< 5.3.2+dfsg-1~exp2)\nDescription: Generic Mapping Tools\nHomepage: http://gmt.soest.hawaii.edu/\nDescription-md5: 8ac67adc3c58bce0682536c089d9c7ce\nTag: field::geography, field::meteorology, implemented-in::c,\n interface::commandline, role::program, scope::utility, use::editing,\n works-with-format::postscript, works-with::image,\n works-with::image:vector, works-with::text\nSection: science\nPriority: optional\nFilename: pool/main/g/gmt/gmt_6.4.0+dfsg-2_amd64.deb\nSize: 615624\nMD5sum: 4846f810bb8267afee80d626b7a03886\nSHA256: 16ee107d9d1155ba6d71489db8c3a2d90c382a4d5566f832dabb2ef3864110d1"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "default-jdk@2:1.11-72build2",
+  "homepage": "https://wiki.debian.org/Java/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>",
+  "sha256": "b34458d724168d9db80992c78ea0e94ff6692cfc27679754e0ad7fcbcc08bcfa",
+  "raw_entry": "Package: default-jdk\nArchitecture: amd64\nVersion: 2:1.11-72build2\nPriority: optional\nSection: devel\nSource: java-common (0.72build2)\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 6\nProvides: java-sdk, java10-sdk, java11-sdk, java2-sdk, java5-sdk, java6-sdk, java7-sdk, java8-sdk, java9-sdk\nDepends: default-jre (= 2:1.11-72build2), default-jdk-headless (= 2:1.11-72build2), openjdk-11-jdk\nFilename: pool/main/j/java-common/default-jdk_1.11-72build2_amd64.deb\nSize: 908\nMD5sum: 8d99797f4b5ed32b2d014b16745dd005\nSHA1: 53b9ccfb79d537e85a40fc6eb04df90199dbd2f1\nSHA256: b34458d724168d9db80992c78ea0e94ff6692cfc27679754e0ad7fcbcc08bcfa\nSHA512: eedc03c505ed7e1105c0ca69386e864fd43d7417db8397e065a5812da5575380e4264c776ac6375f7972c0d9c28d16c5217687dcfea883d830ff4dad43b0daec\nHomepage: https://wiki.debian.org/Java/\nDescription: Standard Java or Java compatible Development Kit\nCnf-Extra-Commands: javac,javadoc,jar\nDescription-md5: c597cf36981d7716553d93e4f6672569"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "syslog-ng-mod-mongodb@3.38.1-5+deb12u1",
+  "homepage": "https://www.syslog-ng.com/",
+  "maintainer": "syslog-ng maintainers <syslog-ng-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "97252255fa6a080ce8609572b5b0c482bdfa415fcca4b25b49d15757f9ab5168",
+  "raw_entry": "Package: syslog-ng-mod-mongodb\nSource: syslog-ng\nVersion: 3.38.1-5+deb12u1\nInstalled-Size: 86\nMaintainer: syslog-ng maintainers <syslog-ng-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: libbson-1.0-0 (>= 1.23.1), libc6 (>= 2.14), libmongoc-1.0-0 (>= 1.23.1), syslog-ng-core (>= 3.38.1-5+deb12u1), syslog-ng-core (<< 3.38.1-5+deb12u1.1~)\nSuggests: mongodb-server\nDescription: Enhanced system logging daemon (MongoDB plugin)\nMulti-Arch: foreign\nHomepage: https://www.syslog-ng.com/\nDescription-md5: de6c1b88ea6811df480727d4384e1207\nTag: admin::logging, role::plugin, works-with::db\nSection: admin\nPriority: optional\nFilename: pool/main/s/syslog-ng/syslog-ng-mod-mongodb_3.38.1-5+deb12u1_amd64.deb\nSize: 23540\nMD5sum: f82c535db44555a402e83aae837f7159\nSHA256: 97252255fa6a080ce8609572b5b0c482bdfa415fcca4b25b49d15757f9ab5168"
+}

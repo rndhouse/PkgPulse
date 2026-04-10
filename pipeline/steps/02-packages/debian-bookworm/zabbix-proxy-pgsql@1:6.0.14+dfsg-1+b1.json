@@ -1,0 +1,8 @@
+{
+  "package_id": "zabbix-proxy-pgsql@1:6.0.14+dfsg-1+b1",
+  "homepage": "http://zabbix.com",
+  "maintainer": "Dmitry Smirnov <onlyjob@debian.org>",
+  "original_maintainer": null,
+  "sha256": "febe0c2658fc64e1c0ed056e0ff9025dff0af8409603b65cdee6a1980a64d150",
+  "raw_entry": "Package: zabbix-proxy-pgsql\nSource: zabbix (1:6.0.14+dfsg-1)\nVersion: 1:6.0.14+dfsg-1+b1\nInstalled-Size: 5157\nMaintainer: Dmitry Smirnov <onlyjob@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcurl3-gnutls (>= 7.28.0), libevent-2.1-7 (>= 2.1.8-stable), libgnutls30 (>= 3.7.5), libldap-2.5-0 (>= 2.5.4), libodbc2 (>= 2.3.1), libopenipmi0 (>= 2.0.33), libpcre2-8-0 (>= 10.22), libpq5 (>= 9.0~), libsnmp40 (>= 5.9.3+dfsg), libssh2-1 (>= 1.0), libxml2 (>= 2.7.4), zlib1g (>= 1:1.2.0), ucf, fping, adduser, lsb-base\nRecommends: postgresql\nSuggests: logrotate\nConflicts: zabbix-proxy-mysql, zabbix-proxy-sqlite3, zabbix-server-mysql, zabbix-server-pgsql\nDescription: network monitoring solution - proxy (using PostgreSQL)\nHomepage: http://zabbix.com\nDescription-md5: 244acb11335213634aa4a92d21024297\nTag: implemented-in::c, role::program\nSection: net\nPriority: optional\nFilename: pool/main/z/zabbix/zabbix-proxy-pgsql_6.0.14+dfsg-1+b1_amd64.deb\nSize: 1538832\nMD5sum: 81049c21e1c97bda1ddd96ad1af947ab\nSHA256: febe0c2658fc64e1c0ed056e0ff9025dff0af8409603b65cdee6a1980a64d150"
+}

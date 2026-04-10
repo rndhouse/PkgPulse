@@ -1,0 +1,8 @@
+{
+  "package_id": "openstack-dashboard@4:22.1.0-0ubuntu2",
+  "homepage": "https://launchpad.net/horizon",
+  "maintainer": "Chuck Short <zulcss@ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "10b7b382bd9dd66e498fbb49a1b4f09a945bebd206f681289215435c5db6280f",
+  "raw_entry": "Package: openstack-dashboard\nArchitecture: all\nVersion: 4:22.1.0-0ubuntu2\nPriority: extra\nSection: net\nSource: horizon\nOrigin: Ubuntu\nMaintainer: Chuck Short <zulcss@ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 34\nDepends: adduser, apache2 | httpd, libapache2-mod-wsgi-py3 (>= 2.3), python3-django-horizon (= 4:22.1.0-0ubuntu2)\nFilename: pool/main/h/horizon/openstack-dashboard_22.1.0-0ubuntu2_all.deb\nSize: 3062\nMD5sum: 6c9171fc8df5cea337b3dcfa478479c1\nSHA1: 30487070c0a6572f616cefe5f431c92c8cf75e94\nSHA256: 10b7b382bd9dd66e498fbb49a1b4f09a945bebd206f681289215435c5db6280f\nSHA512: 2e0f3d17bf8b2bf278a625aedb86738c30be20934beadd16c30cdedc074613a400343be971ec86d5390c392a7609c40fa1219e2e6abefd573a57406ed5a7d807\nHomepage: https://launchpad.net/horizon\nDescription: Django web interface for OpenStack\nDescription-md5: a54f5b92f84ab1d5b6c3fa553f99ef77"
+}

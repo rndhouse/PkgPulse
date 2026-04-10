@@ -1,0 +1,8 @@
+{
+  "package_id": "llvm-dev@1:14.0-55.7~deb12u1",
+  "homepage": null,
+  "maintainer": "LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "256c22b1379b8ac0abefa490267d977b0b6319216e3a66a0eed2dc6c7c252bd5",
+  "raw_entry": "Package: llvm-dev\nSource: llvm-defaults (0.55.7~deb12u1)\nVersion: 1:14.0-55.7~deb12u1\nInstalled-Size: 26\nMaintainer: LLVM Packaging Team <pkg-llvm-team@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: llvm-runtime (= 1:14.0-55.7~deb12u1), llvm-14-dev (>= 14~), llvm\nDescription: Low-Level Virtual Machine (LLVM), libraries and headers\nDescription-md5: 839c8452aa522f4ab279ec24b671361f\nTag: devel::library, role::devel-lib\nSection: devel\nPriority: optional\nFilename: pool/main/l/llvm-defaults/llvm-dev_14.0-55.7~deb12u1_amd64.deb\nSize: 5064\nMD5sum: 304c8eab2d61381269be0b0c8c6b08b5\nSHA256: 256c22b1379b8ac0abefa490267d977b0b6319216e3a66a0eed2dc6c7c252bd5"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "grep@3.7-1build1",
+  "homepage": "https://www.gnu.org/software/grep/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Anibal Monsalve Salazar <anibal@debian.org>",
+  "sha256": "26d08b9c96962528c73c13b5c11f245b91e49edab15f73bf8705bad1472a0113",
+  "raw_entry": "Package: grep\nArchitecture: amd64\nVersion: 3.7-1build1\nMulti-Arch: foreign\nPriority: required\nEssential: yes\nSection: utils\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Anibal Monsalve Salazar <anibal@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 496\nProvides: rgrep\nPre-Depends: libc6 (>= 2.34), libpcre3\nDepends: dpkg (>= 1.15.4) | install-info\nSuggests: libpcre3 (>= 7.7)\nConflicts: rgrep\nFilename: pool/main/g/grep/grep_3.7-1build1_amd64.deb\nSize: 155818\nMD5sum: 72fcbe6aa2c18b540f59a1512ac62f14\nSHA1: 83fa447af0f1f2c461731d62c1a3aa41ddec47cf\nSHA256: 26d08b9c96962528c73c13b5c11f245b91e49edab15f73bf8705bad1472a0113\nSHA512: e138549ab9643bc9af988c8ce3063e442e3d15e3f64460e6d4ac6ee8907166a96a0c166338ade30203ad78df4b99597d43cffe3510acd68e31ab044b21b6ef1b\nHomepage: https://www.gnu.org/software/grep/\nDescription: GNU grep, egrep and fgrep\nTask: minimal\nDescription-md5: f9188c5583d41955f3b3fe60b9d445f1"
+}

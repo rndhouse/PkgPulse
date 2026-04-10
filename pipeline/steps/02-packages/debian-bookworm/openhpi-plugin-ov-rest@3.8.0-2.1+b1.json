@@ -1,0 +1,8 @@
+{
+  "package_id": "openhpi-plugin-ov-rest@3.8.0-2.1+b1",
+  "homepage": "http://openhpi.org",
+  "maintainer": "Mohan Devarajulu <mohan.devarajulu@hpe.com>",
+  "original_maintainer": null,
+  "sha256": "844bc472c67ac6f9db52fd4231e955710656effc99f5861db309bf63b75bef7e",
+  "raw_entry": "Package: openhpi-plugin-ov-rest\nSource: openhpi (3.8.0-2.1)\nVersion: 3.8.0-2.1+b1\nInstalled-Size: 920\nMaintainer: Mohan Devarajulu <mohan.devarajulu@hpe.com>\nArchitecture: amd64\nReplaces: libopenhpi, libopenhpi2, libopenhpi3 (<< 3.8.0-2~)\nDepends: libc6 (>= 2.33), libcurl4 (>= 7.16.2), libglib2.0-0 (>= 2.31.8), libjson-c5 (>= 0.15), libopenhpi3 (= 3.8.0-2.1+b1), librabbitmq4 (>= 0.6.0)\nConflicts: libopenhpi, libopenhpi2\nBreaks: libopenhpi3 (<< 3.8.0-2~)\nDescription: OpenHPI plugin module for HPE's Synergy enclosures\nHomepage: http://openhpi.org\nDescription-md5: 5c64b38cb883bef71665fb58a7e5c476\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/o/openhpi/openhpi-plugin-ov-rest_3.8.0-2.1+b1_amd64.deb\nSize: 684416\nMD5sum: fd1292afaf880d4e837349660140f273\nSHA256: 844bc472c67ac6f9db52fd4231e955710656effc99f5861db309bf63b75bef7e"
+}

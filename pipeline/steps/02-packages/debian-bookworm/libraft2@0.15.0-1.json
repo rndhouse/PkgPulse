@@ -1,0 +1,8 @@
+{
+  "package_id": "libraft2@0.15.0-1",
+  "homepage": "https://raft.readthedocs.io/en/latest/",
+  "maintainer": "Laszlo Boszormenyi (GCS) <gcs@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ec9e18c6fba3b79d9c0a223433b769e8235dfcdfd42543eb35f4da00ee440c5f",
+  "raw_entry": "Package: libraft2\nSource: raft\nVersion: 0.15.0-1\nInstalled-Size: 199\nMaintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.25), liblz4-1 (>= 0.0~r127), libuv1 (>= 1.4.2)\nDescription: Raft Consensus protocol implementation - shared library\nMulti-Arch: same\nHomepage: https://raft.readthedocs.io/en/latest/\nDescription-md5: 349b6ffd4b764d541d60dd97010a93f2\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/r/raft/libraft2_0.15.0-1_amd64.deb\nSize: 74860\nMD5sum: 0ad8eb9ff6fe237612478b7e711d2140\nSHA256: ec9e18c6fba3b79d9c0a223433b769e8235dfcdfd42543eb35f4da00ee440c5f"
+}

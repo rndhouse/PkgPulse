@@ -1,0 +1,8 @@
+{
+  "package_id": "arpwatch@2.1a15-8+b1",
+  "homepage": "http://ee.lbl.gov/",
+  "maintainer": "Debian Security Tools <team+pkg-security@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "9ca8d4d4b06e9681be0de9bc322529569adee8a3f9a871d98f710e81a79fdfc5",
+  "raw_entry": "Package: arpwatch\nSource: arpwatch (2.1a15-8)\nVersion: 2.1a15-8+b1\nInstalled-Size: 152\nMaintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>\nArchitecture: amd64\nDepends: adduser, gawk, lsb-base, libc6 (>= 2.34), libpcap0.8 (>= 0.9.8)\nPre-Depends: init-system-helpers (>= 1.54~)\nRecommends: ieee-data (>= 20160613.1)\nDescription: Ethernet/FDDI station activity monitor\nHomepage: http://ee.lbl.gov/\nDescription-md5: 753ca5b7573526eab8dbf15e803ec534\nTag: admin::monitoring, implemented-in::c, interface::daemon, mail::smtp,\n network::scanner, network::server, role::program, use::checking,\n use::monitor, works-with::mail, works-with::network-traffic\nSection: admin\nPriority: optional\nFilename: pool/main/a/arpwatch/arpwatch_2.1a15-8+b1_amd64.deb\nSize: 42980\nMD5sum: 8a13bb8b53d61a628926d06b43a41013\nSHA256: 9ca8d4d4b06e9681be0de9bc322529569adee8a3f9a871d98f710e81a79fdfc5"
+}

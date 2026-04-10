@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-sympy@1.11.1-1",
+  "homepage": "http://sympy.org/",
+  "maintainer": "Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "b437232be31819aafd267ddf2132c16293ef75e02fd58b4ad31eee3ef1d5b49e",
+  "raw_entry": "Package: python3-sympy\nSource: sympy\nVersion: 1.11.1-1\nInstalled-Size: 31802\nMaintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: python3:any, python3-mpmath\nRecommends: python3-pil, python3-numpy, isympy-common\nSuggests: texlive-fonts-extra, dvipng, python-sympy-doc\nEnhances: ipython3, isympy3\nBreaks: octave-symbolic (<< 2.7.0~git.2018.07.13-1~)\nDescription: Computer Algebra System (CAS) in Python (Python 3)\nHomepage: http://sympy.org/\nDescription-md5: 574779e384c8c12f9251d460c19ec72b\nTag: devel::lang:python, devel::library, implemented-in::python,\n role::devel-lib, role::program, science::calculation,\n science::modelling, science::plotting\nSection: python\nPriority: optional\nFilename: pool/main/s/sympy/python3-sympy_1.11.1-1_all.deb\nSize: 4358432\nMD5sum: 500da9216146081f98d5c7dd1d1ad047\nSHA256: b437232be31819aafd267ddf2132c16293ef75e02fd58b4ad31eee3ef1d5b49e"
+}

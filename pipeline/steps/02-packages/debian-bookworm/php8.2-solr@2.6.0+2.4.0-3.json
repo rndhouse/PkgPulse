@@ -1,0 +1,8 @@
+{
+  "package_id": "php8.2-solr@2.6.0+2.4.0-3",
+  "homepage": "http://pecl.php.net/package/solr",
+  "maintainer": "Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "07915fe7eb4038995470d21eda0f632b7da73b67f01a75636f481c05e83c63e2",
+  "raw_entry": "Package: php8.2-solr\nSource: php-solr\nVersion: 2.6.0+2.4.0-3\nInstalled-Size: 346\nMaintainer: Debian PHP PECL Maintainers <team+php-pecl@tracker.debian.org>\nArchitecture: amd64\nReplaces: php-solr (<< 2.6.0+2.4.0-3~)\nProvides: php-solr\nDepends: php8.2-common, php8.2-xml, php8.2-curl, phpapi-20220829, libc6 (>= 2.14), libcurl4 (>= 7.16.2), libxml2 (>= 2.7.4)\nPre-Depends: php-common (>= 2:69~)\nBreaks: php-solr (<< 2.6.0+2.4.0-3~)\nDescription: PHP extension for communicating with Apache Solr server\nHomepage: http://pecl.php.net/package/solr\nDescription-md5: d404cb885f81e4bef1b57c8bb1c01e9b\nSection: php\nPriority: optional\nFilename: pool/main/p/php-solr/php8.2-solr_2.6.0+2.4.0-3_amd64.deb\nSize: 84020\nMD5sum: 21a5a77e7aef6e77fa31998a49155a6d\nSHA256: 07915fe7eb4038995470d21eda0f632b7da73b67f01a75636f481c05e83c63e2"
+}

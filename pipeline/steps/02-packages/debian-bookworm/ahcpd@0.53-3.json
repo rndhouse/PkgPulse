@@ -1,0 +1,8 @@
+{
+  "package_id": "ahcpd@0.53-3",
+  "homepage": "https://www.irif.fr/~jch/software/ahcp/",
+  "maintainer": "Stéphane Glondu <glondu@debian.org>",
+  "original_maintainer": null,
+  "sha256": "fc0e9377ffb3c8bfd05f1e6279fa555dbc96e6749e9b0bfed18ffb34b03b882b",
+  "raw_entry": "Package: ahcpd\nVersion: 0.53-3\nInstalled-Size: 84\nMaintainer: Stéphane Glondu <glondu@debian.org>\nArchitecture: amd64\nDepends: lsb-base, libc6 (>= 2.15)\nPre-Depends: init-system-helpers (>= 1.54~)\nEnhances: babeld\nDescription: Ad-Hoc Configuration Protocol\nHomepage: https://www.irif.fr/~jch/software/ahcp/\nDescription-md5: f1c1a025e99acd7afd0c2b29e5c5fdef\nTag: implemented-in::c, network::configuration, protocol::ip, protocol::ipv6,\n role::program\nSection: net\nPriority: optional\nFilename: pool/main/a/ahcpd/ahcpd_0.53-3_amd64.deb\nSize: 29084\nMD5sum: 1eb30668df368a172567d8e741e1c4e2\nSHA256: fc0e9377ffb3c8bfd05f1e6279fa555dbc96e6749e9b0bfed18ffb34b03b882b"
+}

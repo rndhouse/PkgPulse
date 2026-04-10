@@ -1,0 +1,8 @@
+{
+  "package_id": "openprinting-ppds@20230202-1",
+  "homepage": "https://www.openprinting.org/",
+  "maintainer": "Debian Printing Group <debian-printing@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "ccf52c048883e132b9e2d3213cdaddef7e11154f8f0ff638ca78b552a2e39239",
+  "raw_entry": "Package: openprinting-ppds\nSource: foomatic-db\nVersion: 20230202-1\nInstalled-Size: 7407\nMaintainer: Debian Printing Group <debian-printing@lists.debian.org>\nArchitecture: all\nDepends: python3:any, xz-utils\nRecommends: cups, cups-client, cups-filters | foomatic-filters\nSuggests: hpijs-ppds\nDescription: OpenPrinting printer support - PostScript PPD files\nMulti-Arch: foreign\nHomepage: https://www.openprinting.org/\nDescription-md5: 5f4d24bd02d698551c18a407d5e83c3a\nTag: hardware::printer, role::app-data, use::driver\nSection: text\nPriority: optional\nFilename: pool/main/f/foomatic-db/openprinting-ppds_20230202-1_all.deb\nSize: 5735992\nMD5sum: 1b4173b43b5dedc190bf92b5119f8144\nSHA256: ccf52c048883e132b9e2d3213cdaddef7e11154f8f0ff638ca78b552a2e39239"
+}

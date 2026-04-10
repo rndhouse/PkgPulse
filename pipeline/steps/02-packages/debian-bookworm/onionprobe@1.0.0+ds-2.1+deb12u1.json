@@ -1,0 +1,8 @@
+{
+  "package_id": "onionprobe@1.0.0+ds-2.1+deb12u1",
+  "homepage": "https://gitlab.torproject.org/tpo/onion-services/onionprobe",
+  "maintainer": "Debian Privacy Tools Maintainers <pkg-privacy-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "68303e102d79c9fc893875ac97c8f52c2a1ef6b792881aa3ee886f041caa1db5",
+  "raw_entry": "Package: onionprobe\nVersion: 1.0.0+ds-2.1+deb12u1\nInstalled-Size: 264\nMaintainer: Debian Privacy Tools Maintainers <pkg-privacy-maintainers@lists.alioth.debian.org>\nArchitecture: all\nDepends: adduser, python3-cryptography, python3-prometheus-client, python3-requests, python3-socks, python3-stem, python3-yaml, tor, init-system-helpers (>= 1.51), python3:any\nSuggests: prometheus\nDescription: test/monitor tool for Tor Onion Services sites\nHomepage: https://gitlab.torproject.org/tpo/onion-services/onionprobe\nDescription-md5: 4ff0af7c6903fbf0c23db345b5fe6994\nSection: net\nPriority: optional\nFilename: pool/main/o/onionprobe/onionprobe_1.0.0+ds-2.1+deb12u1_all.deb\nSize: 51388\nMD5sum: d673a623cce25322921fca2de21d787b\nSHA256: 68303e102d79c9fc893875ac97c8f52c2a1ef6b792881aa3ee886f041caa1db5"
+}

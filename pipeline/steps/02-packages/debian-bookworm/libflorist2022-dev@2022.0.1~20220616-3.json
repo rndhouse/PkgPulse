@@ -1,0 +1,8 @@
+{
+  "package_id": "libflorist2022-dev@2022.0.1~20220616-3",
+  "homepage": "https://github.com/AdaCore/florist",
+  "maintainer": "Ludovic Brenta <lbrenta@debian.org>",
+  "original_maintainer": null,
+  "sha256": "76f4f9dd4d39763bcb5a9cd5ccf1090dc0a168df7ddfb0dc44e9f30f62b5766d",
+  "raw_entry": "Package: libflorist2022-dev\nSource: libflorist\nVersion: 2022.0.1~20220616-3\nInstalled-Size: 2256\nMaintainer: Ludovic Brenta <lbrenta@debian.org>\nArchitecture: amd64\nReplaces: libflorist2018-dev, libflorist2019-dev, libflorist2020-dev, libflorist2021-dev\nDepends: gnat (<< 13), gnat (>= 12), libflorist2021 (= 2022.0.1~20220616-3)\nBreaks: libflorist2018-dev, libflorist2019-dev, libflorist2020-dev, libflorist2021-dev\nDescription: POSIX.5 Ada interface to operating system services: development\nHomepage: https://github.com/AdaCore/florist\nDescription-md5: c0c3aa6c16195827380cd62d6bf92615\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libf/libflorist/libflorist2022-dev_2022.0.1~20220616-3_amd64.deb\nSize: 279044\nMD5sum: e1d5c11e9f71d43f0076cbfc49aa4333\nSHA256: 76f4f9dd4d39763bcb5a9cd5ccf1090dc0a168df7ddfb0dc44e9f30f62b5766d"
+}

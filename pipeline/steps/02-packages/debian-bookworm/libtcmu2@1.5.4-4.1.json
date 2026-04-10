@@ -1,0 +1,8 @@
+{
+  "package_id": "libtcmu2@1.5.4-4.1",
+  "homepage": "https://github.com/open-iscsi/tcmu-runner",
+  "maintainer": "Debian QA Group <packages@qa.debian.org>",
+  "original_maintainer": null,
+  "sha256": "18643743ac095a6a05e8261e143dce4c41fc06aafb725cacfa5098f0f6e87f3d",
+  "raw_entry": "Package: libtcmu2\nSource: tcmu\nVersion: 1.5.4-4.1\nInstalled-Size: 137\nMaintainer: Debian QA Group <packages@qa.debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libglib2.0-0 (>= 2.37.3), libnl-3-200 (>= 3.2.27), libnl-genl-3-200 (>= 3.2.21)\nDescription: Library that handles the userspace side of the LIO TCM-User backstore\nHomepage: https://github.com/open-iscsi/tcmu-runner\nDescription-md5: 4412c81ce6b855cdb9e1ccd39b88a1c5\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/t/tcmu/libtcmu2_1.5.4-4.1_amd64.deb\nSize: 39252\nMD5sum: 63932c4696bf6e6e4efb96043595e48b\nSHA256: 18643743ac095a6a05e8261e143dce4c41fc06aafb725cacfa5098f0f6e87f3d"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "sa-exim@4.2.1-20+b1",
+  "homepage": "http://marc.merlins.org/linux/exim/sa.html",
+  "maintainer": "Magnus Holmgren <holmgren@debian.org>",
+  "original_maintainer": null,
+  "sha256": "74bd7c36645316bb46361be8f98956d70fa5b26bd394f73df17351b4761330cd",
+  "raw_entry": "Package: sa-exim\nSource: sa-exim (4.2.1-20)\nVersion: 4.2.1-20+b1\nInstalled-Size: 204\nMaintainer: Magnus Holmgren <holmgren@debian.org>\nArchitecture: amd64\nDepends: exim4-localscanapi-6.0, spamc, libc6 (>= 2.33), debconf (>= 1.2.0) | debconf-2.0, libnetaddr-ip-perl\nRecommends: perl:any\nSuggests: spamassassin\nDescription: SpamAssassin filter for Exim\nHomepage: http://marc.merlins.org/linux/exim/sa.html\nDescription-md5: d5d03f13cf30db0236c2402f3465de01\nTag: devel::lang:perl, devel::library, implemented-in::c,\n implemented-in::perl, mail::filters, mail::smtp, protocol::smtp,\n role::devel-lib, role::plugin, role::program, use::filtering,\n use::scanning, works-with::mail\nSection: mail\nPriority: optional\nFilename: pool/main/s/sa-exim/sa-exim_4.2.1-20+b1_amd64.deb\nSize: 72104\nMD5sum: 0132664b1eb8e8815490f9961db0af14\nSHA256: 74bd7c36645316bb46361be8f98956d70fa5b26bd394f73df17351b4761330cd"
+}

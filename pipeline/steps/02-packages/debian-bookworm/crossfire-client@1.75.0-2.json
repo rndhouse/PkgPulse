@@ -1,0 +1,8 @@
+{
+  "package_id": "crossfire-client@1.75.0-2",
+  "homepage": "http://crossfire.real-time.com/",
+  "maintainer": "Kari Pahula <kaol@debian.org>",
+  "original_maintainer": null,
+  "sha256": "199da358c2ab3cf263febb8772b6fbafb98c1eaa30cedca09139a09a243fe466",
+  "raw_entry": "Package: crossfire-client\nVersion: 1.75.0-2\nInstalled-Size: 3863\nMaintainer: Kari Pahula <kaol@debian.org>\nArchitecture: amd64\nReplaces: crossfire-client-gtk2, crossfire-client-sounds\nDepends: libc6 (>= 2.15), libcairo2 (>= 1.2.4), libcurl3-gnutls (>= 7.16.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libgl1, libglib2.0-0 (>= 2.31.18), libgtk2.0-0 (>= 2.24.0), libpango-1.0-0 (>= 1.14.0), libpng16-16 (>= 1.6.2-1), libsdl-mixer1.2, libsdl1.2debian (>= 1.2.11), libx11-6\nRecommends: crossfire-client-images\nSuggests: crossfire-server, crossfire-doc\nBreaks: crossfire-client-gtk2 (<< 1.50.0), crossfire-client-sounds (<< 1.73.0)\nDescription: Client for the multiplayer roguelike Crossfire\nHomepage: http://crossfire.real-time.com/\nDescription-md5: 0ce383bb1e92d8b3c1094f833079d01a\nTag: game::mud, game::rpg, implemented-in::c, interface::graphical,\n interface::x11, network::client, role::program, scope::application,\n uitoolkit::gtk, uitoolkit::sdl, use::gameplaying, x11::application\nSection: games\nPriority: optional\nFilename: pool/main/c/crossfire-client/crossfire-client_1.75.0-2_amd64.deb\nSize: 766232\nMD5sum: 3fa790dcbebee5cc20d20496de10b1b3\nSHA256: 199da358c2ab3cf263febb8772b6fbafb98c1eaa30cedca09139a09a243fe466"
+}

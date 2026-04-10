@@ -1,0 +1,8 @@
+{
+  "package_id": "librte-net-idpf23@22.11.11-0+deb12u1",
+  "homepage": "https://doc.dpdk.org/guides/nics/idpf.html",
+  "maintainer": "Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "e8efa590058f96c883ab216b5f45162aa12ad759725fa3019da1196cea697917",
+  "raw_entry": "Package: librte-net-idpf23\nSource: dpdk\nVersion: 22.11.11-0+deb12u1\nInstalled-Size: 144\nMaintainer: Debian DPDK Maintainers <pkg-dpdk-devel@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: libbsd0 (>= 0.0), libc6 (>= 2.14), libfdt1 (>= 1.6.1), libnuma1 (>= 2.0.11), librte-bus-pci23 (>= 22.11), librte-bus-vdev23 (>= 22.11~rc2), librte-common-idpf23 (>= 22.11), librte-eal23 (>= 22.11), librte-ethdev23 (>= 22.11), librte-kvargs23 (>= 22.11), librte-mbuf23 (>= 22.11), librte-mempool23 (>= 22.11), librte-meter23 (>= 22.11~rc2), librte-net23 (>= 22.11~rc2), librte-pci23 (>= 22.11~rc2), librte-ring23 (>= 22.11~rc2), librte-telemetry23 (>= 21.08)\nConflicts: libdpdk0\nDescription: Data Plane Development Kit (librte-net-idpf runtime library)\nMulti-Arch: same\nHomepage: https://doc.dpdk.org/guides/nics/idpf.html\nDescription-md5: f89dff0a47ad25e177da4efda3d7dd62\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/d/dpdk/librte-net-idpf23_22.11.11-0+deb12u1_amd64.deb\nSize: 51084\nMD5sum: e8a0b87920e216480627559c1860f972\nSHA256: e8efa590058f96c883ab216b5f45162aa12ad759725fa3019da1196cea697917"
+}

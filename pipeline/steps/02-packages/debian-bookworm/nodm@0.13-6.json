@@ -1,0 +1,8 @@
+{
+  "package_id": "nodm@0.13-6",
+  "homepage": "https://github.com/spanezz/nodm/",
+  "maintainer": "Mike Gabriel <sunweaver@debian.org>",
+  "original_maintainer": null,
+  "sha256": "ba03113071959dafd99d279a961c7597bb1333bd54442186f9fdd25323dc8362",
+  "raw_entry": "Package: nodm\nVersion: 0.13-6\nInstalled-Size: 130\nMaintainer: Mike Gabriel <sunweaver@debian.org>\nArchitecture: amd64\nProvides: x-display-manager\nDepends: lsb-base, x11-common, xserver-xorg-core, debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.11), libpam0g (>= 0.99.7.1), libx11-6\nPre-Depends: init-system-helpers (>= 1.54~)\nConflicts: zhone-session\nDescription: automatic display manager\nHomepage: https://github.com/spanezz/nodm/\nDescription-md5: d7ccc859e60a6f9000df9fcbcf5931c2\nTag: implemented-in::c, interface::daemon, role::program, scope::application,\n scope::utility, use::login, x11::display-manager\nSection: misc\nPriority: optional\nFilename: pool/main/n/nodm/nodm_0.13-6_amd64.deb\nSize: 49692\nMD5sum: d8546b4d91ea032c4d2abf1a47150235\nSHA256: ba03113071959dafd99d279a961c7597bb1333bd54442186f9fdd25323dc8362"
+}

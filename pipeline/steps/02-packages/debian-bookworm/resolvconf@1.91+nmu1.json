@@ -1,0 +1,8 @@
+{
+  "package_id": "resolvconf@1.91+nmu1",
+  "homepage": "https://salsa.debian.org/debian/resolvconf",
+  "maintainer": "resolvconf team <team+resolvconf@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cad36ecf87013fc45cb1c70214863f23c753ae31102d4c552b7e3c7a17b13387",
+  "raw_entry": "Package: resolvconf\nVersion: 1.91+nmu1\nInstalled-Size: 180\nMaintainer: resolvconf team <team+resolvconf@tracker.debian.org>\nArchitecture: all\nDepends: lsb-base, debconf (>= 0.5) | debconf-2.0\nEnhances: dhcpcd, dnsmasq, ifupdown, isc-dhcp-client, libc6, network-manager, nscd, pdnsd, ppp, pump, udhcpc\nBreaks: dhcp3-client (<< 4.1.1-P1-15+squeeze1), dnscache-run\nDescription: name server information handler\nHomepage: https://salsa.debian.org/debian/resolvconf\nDescription-md5: e009e7114cd0b15ac6dbe0d813ec9472\nTag: admin::configuring, interface::commandline, network::configuration,\n protocol::dns, role::program, use::configuring\nSection: net\nPriority: optional\nFilename: pool/main/r/resolvconf/resolvconf_1.91+nmu1_all.deb\nSize: 55596\nMD5sum: 6f69956a8d42672a98a359926d6ccd38\nSHA256: cad36ecf87013fc45cb1c70214863f23c753ae31102d4c552b7e3c7a17b13387"
+}

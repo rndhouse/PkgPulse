@@ -1,0 +1,8 @@
+{
+  "package_id": "isc-dhcp-client@4.4.1-2.3ubuntu2",
+  "homepage": "http://www.isc.org",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian ISC DHCP Maintainers <isc-dhcp@packages.debian.org>",
+  "sha256": "9647843d5dbf6ec4a673ac74b47cc0a6a7d8909a73a3c03fd5429a134776ffa6",
+  "raw_entry": "Package: isc-dhcp-client\nArchitecture: amd64\nVersion: 4.4.1-2.3ubuntu2\nPriority: important\nSection: net\nSource: isc-dhcp\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian ISC DHCP Maintainers <isc-dhcp@packages.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 671\nProvides: dhcp-client\nDepends: libc6 (>= 2.34), libdns-export1110, libisc-export1105, debianutils (>= 2.8.2), iproute2\nRecommends: isc-dhcp-common\nSuggests: resolvconf, avahi-autoipd, isc-dhcp-client-ddns\nFilename: pool/main/i/isc-dhcp/isc-dhcp-client_4.4.1-2.3ubuntu2_amd64.deb\nSize: 233532\nMD5sum: b10d0d6a9ea5ab7a7bff01ff5c529c36\nSHA1: f878cbe786e0d5f1a1c03da35fb5fadc38d99e89\nSHA256: 9647843d5dbf6ec4a673ac74b47cc0a6a7d8909a73a3c03fd5429a134776ffa6\nSHA512: eb027acbadd264d21e2c034819dc460ff87ceded20c60b821194e7b11756a859adf25c682f25ce9e3e4a8f278f9917b064e63603171b4dac30003f34fef0c486\nHomepage: http://www.isc.org\nDescription: DHCP client for automatically obtaining an IP address\nTask: minimal, server-minimal\nDescription-md5: 849016b34f878b96cbdf66cb6a0cc650"
+}

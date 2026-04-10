@@ -1,0 +1,8 @@
+{
+  "package_id": "libnvpair3linux@2.1.2-1ubuntu3",
+  "homepage": "https://zfsonlinux.org/",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian ZFS on Linux maintainers <pkg-zfsonlinux-devel@alioth-lists.debian.net>",
+  "sha256": "80f2bc61abdbd00e3b18a6c5c0e559740f25bc1778018d7599e7701f5ea16d1f",
+  "raw_entry": "Package: libnvpair3linux\nArchitecture: amd64\nVersion: 2.1.2-1ubuntu3\nPriority: optional\nSection: libs\nSource: zfs-linux\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian ZFS on Linux maintainers <pkg-zfsonlinux-devel@alioth-lists.debian.net>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 189\nDepends: libc6 (>= 2.7), libtirpc3 (>= 1.0.2)\nBreaks: libnvpair1, libnvpair3\nReplaces: libnvpair1, libnvpair3\nFilename: pool/main/z/zfs-linux/libnvpair3linux_2.1.2-1ubuntu3_amd64.deb\nSize: 54334\nMD5sum: 6533454daed0c8f1231ac3c42f443208\nSHA1: 00c60cbec90a94396ff7dd15db65657975b507cf\nSHA256: 80f2bc61abdbd00e3b18a6c5c0e559740f25bc1778018d7599e7701f5ea16d1f\nSHA512: f7f4ff77e48b730fd0930c96b2269bbcca196b2c0348d61264ac28a4bab330607b05684fe224fda6309c8e7bf8a1b201fefa94ab03c08fa55194eb16c2a2f2eb\nHomepage: https://zfsonlinux.org/\nDescription: Solaris name-value library for Linux\nTask: ubuntu-live, xubuntu-live, ubuntukylin-live, ubuntu-mate-live, ubuntu-budgie-live\nDescription-md5: dff01db1623b4ac78db22bcc089d9e49"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "netcat-openbsd@1.218-4ubuntu1",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Guilhem Moulin <guilhem@debian.org>",
+  "sha256": "135685b9a101ccb18753b7d79b5843290859d63a026d2368fa0161fbc4c5eaf9",
+  "raw_entry": "Package: netcat-openbsd\nArchitecture: amd64\nVersion: 1.218-4ubuntu1\nPriority: important\nSection: net\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Guilhem Moulin <guilhem@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 106\nProvides: netcat\nDepends: libbsd0 (>= 0.2.0), libc6 (>= 2.34)\nBreaks: netcat (<< 1.10-35)\nReplaces: netcat (<< 1.10-35)\nFilename: pool/main/n/netcat-openbsd/netcat-openbsd_1.218-4ubuntu1_amd64.deb\nSize: 39388\nMD5sum: c53815f2151718cbc7d1a22943f6a324\nSHA1: 1fe04a34968736257d08462be9eb99b76a9b6a2b\nSHA256: 135685b9a101ccb18753b7d79b5843290859d63a026d2368fa0161fbc4c5eaf9\nSHA512: 5e06e06069fc4e5ead917c8d444916182e96b444ecb27cf37cbcf57af78eabcf3b96271414486eb572c09080428cc07cde1d031f03df2c6a10db89c5018a0c3a\nDescription: TCP/IP swiss army knife\nTask: minimal\nDescription-md5: d6f7da83d4c946b2cb127e466fba1e0e"
+}

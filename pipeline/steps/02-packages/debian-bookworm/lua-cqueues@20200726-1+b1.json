@@ -1,0 +1,8 @@
+{
+  "package_id": "lua-cqueues@20200726-1+b1",
+  "homepage": "http://www.25thandclement.com/~william/projects/cqueues.html",
+  "maintainer": "Ondřej Surý <ondrej@debian.org>",
+  "original_maintainer": null,
+  "sha256": "f7043d2b5e7cd6e9af388c285dc35326996c78fc93e57f8c9b308653f14feba4",
+  "raw_entry": "Package: lua-cqueues\nSource: lua-cqueues (20200726-1)\nVersion: 20200726-1+b1\nInstalled-Size: 1454\nMaintainer: Ondřej Surý <ondrej@debian.org>\nArchitecture: amd64\nProvides: lua5.1-cqueues, lua5.2-cqueues, lua5.3-cqueues, lua5.4-cqueues\nDepends: libc6 (>= 2.33), libssl3 (>= 3.0.0)\nDescription: event loop for Lua\nMulti-Arch: same\nHomepage: http://www.25thandclement.com/~william/projects/cqueues.html\nDescription-md5: 40258b528b8a0bd5aef71a8dcf48f56a\nLua-Versions: 5.1 5.2 5.3 5.4\nSection: interpreters\nPriority: optional\nFilename: pool/main/l/lua-cqueues/lua-cqueues_20200726-1+b1_amd64.deb\nSize: 222096\nMD5sum: 091092907bce53f66bfc9120af5146ec\nSHA256: f7043d2b5e7cd6e9af388c285dc35326996c78fc93e57f8c9b308653f14feba4"
+}

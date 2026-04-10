@@ -1,0 +1,8 @@
+{
+  "package_id": "libucommon8@7.0.1-0.1",
+  "homepage": "http://www.gnu.org/software/commoncpp/",
+  "maintainer": "Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "02b4dcbd4b8ef3096d6f3c87e1e3cd3e7a5dc7d616a36cb144bbeb5ba409a48d",
+  "raw_entry": "Package: libucommon8\nSource: ucommon\nVersion: 7.0.1-0.1\nInstalled-Size: 1182\nMaintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: libucommon7\nDepends: libc6 (>= 2.33), libgcc-s1 (>= 3.0), libgnutls30 (>= 3.7.2), libstdc++6 (>= 5.2)\nSuggests: ucommon-utils\nConflicts: libucommon7\nDescription: lightweight C++ threading and sockets - shared libraries\nMulti-Arch: same\nHomepage: http://www.gnu.org/software/commoncpp/\nDescription-md5: 64722b65b91a51d0c92f3e4c85215b16\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/u/ucommon/libucommon8_7.0.1-0.1_amd64.deb\nSize: 295724\nMD5sum: 511b9229f3fea4632053265d5c9d9f25\nSHA256: 02b4dcbd4b8ef3096d6f3c87e1e3cd3e7a5dc7d616a36cb144bbeb5ba409a48d"
+}

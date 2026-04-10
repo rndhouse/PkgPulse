@@ -1,0 +1,8 @@
+{
+  "package_id": "texlive-font-utils@2022.20230122-4",
+  "homepage": "http://www.tug.org/texlive/",
+  "maintainer": "Debian TeX Task Force <debian-tex-maint@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "bd179c1c36220d5111bd83482e0d270b04d3b0ed10d82f0666189fcfc0712578",
+  "raw_entry": "Package: texlive-font-utils\nSource: texlive-extra\nVersion: 2022.20230122-4\nInstalled-Size: 6787\nMaintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>\nArchitecture: all\nDepends: tex-common (>= 6.13), texlive-base (>= 2022.20220405), texlive-binaries (>= 2022.20220321)\nRecommends: ghostscript, ps2eps\nSuggests: lcdf-typetools, psutils, t1utils\nBreaks: texlive-base (<< 2022.20220405), texlive-extra-utils (<< 2019.20200131)\nDescription: TeX Live: Graphics and font utilities\nMulti-Arch: foreign\nHomepage: http://www.tug.org/texlive/\nDescription-md5: 5ddfd05eb306279b0ea20210bf33b2d8\nTag: role::program, scope::utility, works-with::font\nSection: tex\nPriority: optional\nFilename: pool/main/t/texlive-extra/texlive-font-utils_2022.20230122-4_all.deb\nSize: 4129400\nMD5sum: 166eb83f0849584c09563b5bf7315abb\nSHA256: bd179c1c36220d5111bd83482e0d270b04d3b0ed10d82f0666189fcfc0712578"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "librust-wayland-client+use-system-lib-dev@0.29.4-2",
+  "homepage": null,
+  "maintainer": "Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "d8c4c927575b78b5f28d27dfa6f14fbdf0598d678937a62fa423454fd99b0c15",
+  "raw_entry": "Package: librust-wayland-client+use-system-lib-dev\nSource: rust-wayland-client\nVersion: 0.29.4-2\nInstalled-Size: 9\nMaintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>\nArchitecture: amd64\nProvides: librust-wayland-client-0+use-system-lib-dev (= 0.29.4-2), librust-wayland-client-0.29+use-system-lib-dev (= 0.29.4-2), librust-wayland-client-0.29.4+use-system-lib-dev (= 0.29.4-2)\nDepends: librust-wayland-client-dev (= 0.29.4-2), librust-wayland-client+scoped-tls-dev (= 0.29.4-2), librust-wayland-sys-0.29+client-dev (>= 0.29.4-~~)\nDescription: Bindings to the standard C implementation of the wayland protocol, client side - feature \"use_system_lib\"\nMulti-Arch: same\nDescription-md5: 7dc43ddb8988fd5c11b93f4d1f1f0927\nSection: rust\nPriority: optional\nFilename: pool/main/r/rust-wayland-client/librust-wayland-client+use-system-lib-dev_0.29.4-2_amd64.deb\nSize: 1248\nMD5sum: a85aead51a109a6d32d20db7e63e3072\nSHA256: d8c4c927575b78b5f28d27dfa6f14fbdf0598d678937a62fa423454fd99b0c15"
+}

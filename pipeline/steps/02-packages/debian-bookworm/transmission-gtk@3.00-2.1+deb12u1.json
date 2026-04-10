@@ -1,0 +1,8 @@
+{
+  "package_id": "transmission-gtk@3.00-2.1+deb12u1",
+  "homepage": "https://transmissionbt.com/",
+  "maintainer": "Sandro Tosi <morph@debian.org>",
+  "original_maintainer": null,
+  "sha256": "265d4f8f33db29b4629e27ee336db88f8c21e64f8f76de63cd5d188bbc3e4ec3",
+  "raw_entry": "Package: transmission-gtk\nSource: transmission\nVersion: 3.00-2.1+deb12u1\nInstalled-Size: 3613\nMaintainer: Sandro Tosi <morph@debian.org>\nArchitecture: amd64\nDepends: transmission-common (= 3.00-2.1+deb12u1), libayatana-appindicator3-1 (>= 0.4.90), libc6 (>= 2.34), libcurl4 (>= 7.18.0), libevent-2.1-7 (>= 2.1.8-stable), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0 (>= 2.37.3), libgtk-3-0 (>= 3.21.5), libminiupnpc17 (>= 1.9.20140610), libnatpmp1 (>= 20150609), libpango-1.0-0 (>= 1.14.0), libssl3 (>= 3.0.0), zlib1g (>= 1:1.1.4)\nRecommends: xdg-utils\nDescription: lightweight BitTorrent client (GTK+ interface)\nHomepage: https://transmissionbt.com/\nDescription-md5: 2a49d29e6e551104026a39357f5968bb\nTag: implemented-in::c, interface::graphical, interface::x11,\n network::client, protocol::bittorrent, role::program,\n scope::application, uitoolkit::gtk, use::downloading, x11::application\nSection: net\nPriority: optional\nFilename: pool/main/t/transmission/transmission-gtk_3.00-2.1+deb12u1_amd64.deb\nSize: 745820\nMD5sum: 32975abe82909df1bbf63f972b93c26a\nSHA256: 265d4f8f33db29b4629e27ee336db88f8c21e64f8f76de63cd5d188bbc3e4ec3"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "claws-mail-managesieve@4.1.1-2+b1",
+  "homepage": "https://www.claws-mail.org",
+  "maintainer": "Ricardo Mones <mones@debian.org>",
+  "original_maintainer": null,
+  "sha256": "af4e8296f4a7a5e09c024dd43537b08b77b62c0257c48ebba496d620401f1d8c",
+  "raw_entry": "Package: claws-mail-managesieve\nSource: claws-mail (4.1.1-2)\nVersion: 4.1.1-2+b1\nInstalled-Size: 378\nMaintainer: Ricardo Mones <mones@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.7), libglib2.0-0 (>= 2.28.0), libgtk-3-0 (>= 3.0.0), libpango-1.0-0 (>= 1.14.0), claws-mail (= 4.1.1-2+b1)\nSuggests: cyrus-imapd-2.2 | dovecot-imapd\nDescription: manage Sieve filters with Claws Mail\nMulti-Arch: same\nHomepage: https://www.claws-mail.org\nDescription-md5: 1ea5983ecb3e0c7f5f7259242639d731\nTag: implemented-in::c, interface::graphical, interface::x11, mail::filters,\n role::plugin, role::program, scope::utility, uitoolkit::gtk,\n use::editing, works-with::mail, works-with::text, x11::application\nSection: mail\nPriority: optional\nFilename: pool/main/c/claws-mail/claws-mail-managesieve_4.1.1-2+b1_amd64.deb\nSize: 310368\nMD5sum: 4fe2ddf7f1260b472fd3d08401012fda\nSHA256: af4e8296f4a7a5e09c024dd43537b08b77b62c0257c48ebba496d620401f1d8c"
+}

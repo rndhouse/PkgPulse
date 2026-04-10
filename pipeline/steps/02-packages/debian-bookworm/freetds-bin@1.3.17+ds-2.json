@@ -1,0 +1,8 @@
+{
+  "package_id": "freetds-bin@1.3.17+ds-2",
+  "homepage": "http://www.freetds.org/",
+  "maintainer": "Joseph Nahmias <jello@debian.org>",
+  "original_maintainer": null,
+  "sha256": "7ec1c7f0c64554c6425a84d28219dfd5bf5b5c0c6a83881ebcf7fefb2fac4dec",
+  "raw_entry": "Package: freetds-bin\nSource: freetds\nVersion: 1.3.17+ds-2\nInstalled-Size: 829\nMaintainer: Joseph Nahmias <jello@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libgmp10 (>= 2:6.2.1+dfsg1), libgnutls30 (>= 3.7.5), libgssapi-krb5-2 (>= 1.17), libhogweed6, libnettle8, libodbc2 (>= 2.3.1), libreadline8 (>= 6.0), libsybdb5 (>= 1.00.82), freetds-common\nSuggests: freetds-doc\nDescription: FreeTDS command-line utilities\nHomepage: http://www.freetds.org/\nDescription-md5: ecc81bdba70ea8f8a0ff19107655f93a\nTag: interface::commandline, role::program, uitoolkit::ncurses\nSection: database\nPriority: optional\nFilename: pool/main/f/freetds/freetds-bin_1.3.17+ds-2_amd64.deb\nSize: 218432\nMD5sum: 076c82124483da8e5ec7cf2542823201\nSHA256: 7ec1c7f0c64554c6425a84d28219dfd5bf5b5c0c6a83881ebcf7fefb2fac4dec"
+}

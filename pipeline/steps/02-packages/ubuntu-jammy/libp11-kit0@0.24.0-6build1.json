@@ -1,0 +1,8 @@
+{
+  "package_id": "libp11-kit0@0.24.0-6build1",
+  "homepage": "https://p11-glue.github.io/p11-glue/p11-kit.html",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>",
+  "sha256": "70d9009af3c5cbf70c374b493f3a51f4d722757a8efe0d89af9796da78a51262",
+  "raw_entry": "Package: libp11-kit0\nArchitecture: amd64\nVersion: 0.24.0-6build1\nMulti-Arch: same\nPriority: important\nSection: libs\nSource: p11-kit\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 1292\nDepends: libc6 (>= 2.34), libffi8 (>= 3.4)\nBreaks: opencryptoki (<= 3.6.1+dfsg-1)\nFilename: pool/main/p/p11-kit/libp11-kit0_0.24.0-6build1_amd64.deb\nSize: 251896\nMD5sum: 94feb7f65039675dcb2335a093d5a9e6\nSHA1: bb2e67719bc09d0055f40696313c4ef7e33ee2b4\nSHA256: 70d9009af3c5cbf70c374b493f3a51f4d722757a8efe0d89af9796da78a51262\nSHA512: 1c72ab9e0b06b406384dc2e5db863b3913a32138c4c1241f88f7b2ca2f9a42cb78118d23f88c293fe3f6b11a79a3794be71c72dd40acf4bd2602041d3f38b7be\nHomepage: https://p11-glue.github.io/p11-glue/p11-kit.html\nDescription: library for loading and coordinating access to PKCS#11 modules - runtime\nTask: minimal, server-minimal\nDescription-md5: 35d0359f0f7422b8380df1a478394459\nBuild-Essential: yes"
+}

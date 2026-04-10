@@ -1,0 +1,8 @@
+{
+  "package_id": "zabbix-proxy-sqlite3@1:6.0.14+dfsg-1+b1",
+  "homepage": "http://zabbix.com",
+  "maintainer": "Dmitry Smirnov <onlyjob@debian.org>",
+  "original_maintainer": null,
+  "sha256": "a060d40bde124afc36bde4b14c49524bacd13284f7d4ffefd9f352ed7067083a",
+  "raw_entry": "Package: zabbix-proxy-sqlite3\nSource: zabbix (1:6.0.14+dfsg-1)\nVersion: 1:6.0.14+dfsg-1+b1\nInstalled-Size: 4767\nMaintainer: Dmitry Smirnov <onlyjob@debian.org>\nArchitecture: amd64\nDepends: libc6 (>= 2.34), libcurl3-gnutls (>= 7.28.0), libevent-2.1-7 (>= 2.1.8-stable), libgnutls30 (>= 3.7.5), libldap-2.5-0 (>= 2.5.4), libodbc2 (>= 2.3.1), libopenipmi0 (>= 2.0.33), libpcre2-8-0 (>= 10.22), libsnmp40 (>= 5.9.3+dfsg), libsqlite3-0 (>= 3.5.9), libssh2-1 (>= 1.0), libxml2 (>= 2.7.4), zlib1g (>= 1:1.2.0), ucf, fping, adduser, lsb-base, sqlite3\nSuggests: logrotate\nConflicts: zabbix-proxy-mysql, zabbix-proxy-pgsql, zabbix-server-mysql, zabbix-server-pgsql\nDescription: network monitoring solution - proxy (using SQLite3)\nHomepage: http://zabbix.com\nDescription-md5: 605c0c25b150b79a885b51e44078a990\nTag: role::program\nSection: net\nPriority: optional\nFilename: pool/main/z/zabbix/zabbix-proxy-sqlite3_6.0.14+dfsg-1+b1_amd64.deb\nSize: 1427056\nMD5sum: d17d0c935485bb5a8b5a8f25b58f96ef\nSHA256: a060d40bde124afc36bde4b14c49524bacd13284f7d4ffefd9f352ed7067083a"
+}

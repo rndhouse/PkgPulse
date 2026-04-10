@@ -1,0 +1,8 @@
+{
+  "package_id": "libgssdp-1.6-dev@1.6.2-2",
+  "homepage": "https://wiki.gnome.org/Projects/GUPnP",
+  "maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "8d589b94e92146dd9883001720e83c3de9d702c85a2d2b05b141775964ab7167",
+  "raw_entry": "Package: libgssdp-1.6-dev\nSource: gssdp\nVersion: 1.6.2-2\nInstalled-Size: 134\nMaintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: gir-repository-dev (<= 0.6.5-5), gupnp-vala (<= 0.10.4)\nDepends: libgssdp-1.6-0 (= 1.6.2-2), gir1.2-gssdp-1.6 (= 1.6.2-2), libsoup-3.0-dev\nSuggests: libgssdp-doc\nBreaks: gir-repository-dev (<= 0.6.5-5), gupnp-vala (<= 0.10.4)\nDescription: GObject-based library for SSDP (development files)\nMulti-Arch: same\nHomepage: https://wiki.gnome.org/Projects/GUPnP\nDescription-md5: 24d125dcec038893face07f8c878be98\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/g/gssdp/libgssdp-1.6-dev_1.6.2-2_amd64.deb\nSize: 15580\nMD5sum: d195fd2909526cee99345fe218587f69\nSHA256: 8d589b94e92146dd9883001720e83c3de9d702c85a2d2b05b141775964ab7167"
+}

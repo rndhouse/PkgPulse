@@ -1,0 +1,8 @@
+{
+  "package_id": "lib32go21-s390x-cross@12.2.0-14cross1",
+  "homepage": "http://gcc.gnu.org/",
+  "maintainer": "Debian GCC Maintainers <debian-gcc@lists.debian.org>",
+  "original_maintainer": null,
+  "sha256": "cde6a79282eeff2940c9060e50a9f5b270314448c1ead9e61a37e2ca0e37eae0",
+  "raw_entry": "Package: lib32go21-s390x-cross\nSource: gcc-12-cross (15)\nVersion: 12.2.0-14cross1\nInstalled-Size: 46639\nMaintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>\nArchitecture: all\nDepends: gcc-12-cross-base (>= 12.2.0-14), lib32gcc-s1-s390x-cross (>= 4.2), libc6-s390-s390x-cross (>= 2.36)\nConflicts: libc6-i386 (<< 2.9-22)\nDescription: Runtime library for GNU Go applications (32bit)\nHomepage: http://gcc.gnu.org/\nBuilt-Using: gcc-12 (= 12.2.0-14)\nDescription-md5: 7174520aedfeba49e54b8c36f55b7e95\nSection: devel\nPriority: optional\nFilename: pool/main/g/gcc-12-cross/lib32go21-s390x-cross_12.2.0-14cross1_all.deb\nSize: 12368824\nMD5sum: a97cd848b27e959e13ecf62c9db7b1bb\nSHA256: cde6a79282eeff2940c9060e50a9f5b270314448c1ead9e61a37e2ca0e37eae0"
+}

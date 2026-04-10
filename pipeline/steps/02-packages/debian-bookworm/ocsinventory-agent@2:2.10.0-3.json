@@ -1,0 +1,8 @@
+{
+  "package_id": "ocsinventory-agent@2:2.10.0-3",
+  "homepage": "https://www.ocsinventory-ng.org/",
+  "maintainer": "Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "86db2e57ee9d0f6d2f0defbb7b5b1ae1b2a896db4f43006062232b0b1918c412",
+  "raw_entry": "Package: ocsinventory-agent\nVersion: 2:2.10.0-3\nInstalled-Size: 871\nMaintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>\nArchitecture: amd64\nDepends: debconf (>= 0.5) | debconf-2.0, perl:any, libc6 (>= 2.34), debconf, fdisk, libcrypt-ssleay-perl, libnet-ip-perl, libproc-daemon-perl, libwww-perl, libxml-simple-perl, ucf\nRecommends: dmidecode, hdparm, libio-socket-ssl-perl, liblwp-protocol-https-perl, libnet-cups-perl, libnet-netmask-perl, libnet-snmp-perl, libparse-edid-perl, pciutils\nSuggests: libnmap-parser-perl, nmap, read-edid, smartmontools\nDescription: Hardware and software inventory tool (client)\nHomepage: https://www.ocsinventory-ng.org/\nDescription-md5: 985d7c6a819d5adecbca957131518643\nTag: admin::hardware, interface::commandline, role::program, scope::utility,\n use::organizing\nSection: net\nPriority: optional\nFilename: pool/main/o/ocsinventory-agent/ocsinventory-agent_2.10.0-3_amd64.deb\nSize: 171708\nMD5sum: 0637854471694596ca97070321cbd56b\nSHA256: 86db2e57ee9d0f6d2f0defbb7b5b1ae1b2a896db4f43006062232b0b1918c412"
+}

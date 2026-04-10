@@ -1,0 +1,28 @@
+{
+  "package_id": "golang-github-hashicorp-net-rpc-msgpackrpc-dev@0.0~git20151116.0.a14192a-1.1",
+  "input_name": "debian-bookworm",
+  "homepage": "https://github.com/hashicorp/net-rpc-msgpackrpc",
+  "normalized_github_url": "https://github.com/hashicorp/net-rpc-msgpackrpc",
+  "canonical_repo_url": "https://github.com/hashicorp/net-rpc-msgpackrpc",
+  "canonical_repo_slug": "hashicorp/net-rpc-msgpackrpc",
+  "requested_owner": "hashicorp",
+  "url_kind": "repo",
+  "analysis_lane": "fast_path_skip",
+  "reason_codes": [
+    "requested_repo_owner_matches_known_responsive_steward_registry"
+  ],
+  "known_responsive_steward": {
+    "responsive_steward_slug": "hashicorp",
+    "display_name": "HashiCorp",
+    "kind": "corporation",
+    "primary_github_owner": "hashicorp",
+    "matched_github_owner": "hashicorp",
+    "matched_owner_is_alias": false,
+    "domains": [
+      "hashicorp.com"
+    ],
+    "assumptions_applied": [
+      "known_responsive_steward_owner_not_redirected_to_unknown_owner"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "requested_owner": "indilib",
+  "package_count": 38,
+  "canonical_repo_count": 1,
+  "sample_repo_slugs": [
+    "indilib/indi-3rdparty"
+  ],
+  "sample_package_ids": [
+    "indi-aagcloudwatcher-ng@1.7+20230106180155-1",
+    "indi-aok@2.0+20221222093242-1",
+    "indi-apogee@1.9+20221223184417-1",
+    "indi-armadillo-platypus@1.0+20221226082641-1",
+    "indi-astrolink4@0.1+20221223182627-1",
+    "indi-astromechfoc@0.2+20221223181816-1",
+    "indi-avalon@1.12+20221223132122-1",
+    "indi-beefocus@0.1+20221222010828-1",
+    "indi-bresserexos2@1.0+20221223130124-1",
+    "indi-dreamfocuser@2.1+20221223125100-1",
+    "indi-dsi@0.4+20221223123028-1",
+    "indi-eqmod@1.0+20230126190232-1",
+    "indi-ffmv@0.3+20221223120905-1",
+    "indi-fli@1.5+20221225141318-1",
+    "indi-gige@0.1+20221223115700-1",
+    "indi-gphoto@3.2+20221221172841-1",
+    "indi-gpsd@0.5+20221222000619-1",
+    "indi-gpsnmea@0.2+20221223114018-1",
+    "indi-limesdr@1.4+20221223110308-1",
+    "indi-maxdomeii@1.3+20221223105522-1"
+  ],
+  "sample_input_names": [
+    "debian-bookworm"
+  ],
+  "batch_id": "batch-0001",
+  "evidence_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-evidence.json",
+  "prompt_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-prompt.txt",
+  "registry_path": "pipeline/institutions.json",
+  "result_path": "pipeline/steps/08-llm-institution-candidates/batches/batch-0001-result.json",
+  "analysis": {
+    "status": "completed",
+    "codex_model": "gpt-5.4",
+    "codex_reasoning_effort": "medium",
+    "inference": {
+      "likely_institutional_owner": false,
+      "confidence": "medium",
+      "recommended_registry_action": "no_registry_change",
+      "institution_name": "INDI Library",
+      "institution_kind": "unknown",
+      "suggested_institution_slug": "",
+      "suggested_primary_github_owner": "indilib",
+      "suggested_github_owner_aliases": [],
+      "suggested_domains": [],
+      "existing_registry_institution_slug": "",
+      "rationale": "`indilib` appears to be the project namespace for INDI software and third-party drivers, not a separate institution."
+    }
+  }
+}

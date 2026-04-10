@@ -1,0 +1,8 @@
+{
+  "package_id": "gir1.2-gupnpdlna-2.0@0.12.0-3",
+  "homepage": "https://wiki.gnome.org/Projects/GUPnP",
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>",
+  "sha256": "18f2593610d34a26e9c14da2f5c8b0892013edcc759b78ddedca388fae89bfe5",
+  "raw_entry": "Package: gir1.2-gupnpdlna-2.0\nArchitecture: amd64\nVersion: 0.12.0-3\nPriority: optional\nSection: introspection\nSource: gupnp-dlna\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 24\nProvides: gir1.2-gupnpdlnagst-2.0 (= 0.12.0-3)\nDepends: gir1.2-glib-2.0 (>= 0.9.12), gir1.2-gst-plugins-base-1.0 (>= 1.0), gir1.2-gstreamer-1.0 (>= 1.0), libgupnp-dlna-2.0-4 (>= 0.10.1)\nConflicts: gir1.0-gupnp-1.0, gir1.2-gupnp-dlna-1.0 (<< 0.6.6~)\nReplaces: gir1.0-gupnp-1.0, gir1.2-gupnp-dlna-1.0 (<< 0.6.6~)\nFilename: pool/main/g/gupnp-dlna/gir1.2-gupnpdlna-2.0_0.12.0-3_amd64.deb\nSize: 4976\nMD5sum: 5ce661d99cc4022fb80b41828fcabb6b\nSHA1: d296770f18f8584d974ad92ab5050915e4eaf531\nSHA256: 18f2593610d34a26e9c14da2f5c8b0892013edcc759b78ddedca388fae89bfe5\nSHA512: ee05dc85104c7bdd2d5539f38abcabc8f8989e79dcbf9e1300d00b372006eefc3dd91e0a2867733da280aae901c09e5d60007d87b4add6aa68bd0e15988890a9\nHomepage: https://wiki.gnome.org/Projects/GUPnP\nDescription: GObject introspection data for the DLNA utility library for GUPnP\nDescription-md5: 4f5779f67dfcd266a1145f7d1b79780a"
+}

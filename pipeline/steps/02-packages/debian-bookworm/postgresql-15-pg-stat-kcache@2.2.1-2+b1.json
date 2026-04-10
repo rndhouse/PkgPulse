@@ -1,0 +1,8 @@
+{
+  "package_id": "postgresql-15-pg-stat-kcache@2.2.1-2+b1",
+  "homepage": "https://powa.readthedocs.io/",
+  "maintainer": "Julien Rouhaud <rjuju123@gmail.com>",
+  "original_maintainer": null,
+  "sha256": "7c117d1ab3cf190f5cdc97955e3b87f0222cfc3fc2c0f953df710ed5084bc34c",
+  "raw_entry": "Package: postgresql-15-pg-stat-kcache\nSource: pg-stat-kcache (2.2.1-2)\nVersion: 2.2.1-2+b1\nInstalled-Size: 127\nMaintainer: Julien Rouhaud <rjuju123@gmail.com>\nArchitecture: amd64\nDepends: postgresql-15, postgresql-15-jit-llvm (>= 14), libc6 (>= 2.4), postgresql-contrib-15\nDescription: PostgreSQL extension to gather per-query kernel statistics.\nHomepage: https://powa.readthedocs.io/\nDescription-md5: b382a2f5c1a04f9c33485ae5b8f982bf\nSection: database\nPriority: optional\nFilename: pool/main/p/pg-stat-kcache/postgresql-15-pg-stat-kcache_2.2.1-2+b1_amd64.deb\nSize: 40300\nMD5sum: 31e680a9baabb85491fb6c07395a4c08\nSHA256: 7c117d1ab3cf190f5cdc97955e3b87f0222cfc3fc2c0f953df710ed5084bc34c"
+}

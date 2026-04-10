@@ -1,0 +1,8 @@
+{
+  "package_id": "libc6-armhf-cross@2.35-0ubuntu1cross3",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": null,
+  "sha256": "c1b97d741dfb346cbafad6e6f595aa94b281cd012beb13a7a30299f6b8375cf9",
+  "raw_entry": "Package: libc6-armhf-cross\nArchitecture: all\nVersion: 2.35-0ubuntu1cross3\nBuilt-Using: binutils (= 2.38-2ubuntu1), linux (= 5.15.0-22.22), gcc-11 (= 11.2.0-16ubuntu1), glibc (= 2.35-0ubuntu1)\nMulti-Arch: foreign\nPriority: extra\nSection: libs\nSource: cross-toolchain-base (59ubuntu3)\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nProvides: libc6-armhf-armhf-cross, libc6-armhf-dcv1\nFilename: pool/main/c/cross-toolchain-base/libc6-armhf-cross_2.35-0ubuntu1cross3_all.deb\nSize: 956856\nMD5sum: cc83b7e6e5c4bd918bfdf550ce09d321\nSHA1: bc601318f19bdfc59be343f4452e30f8c3fadcfe\nSHA256: c1b97d741dfb346cbafad6e6f595aa94b281cd012beb13a7a30299f6b8375cf9\nSHA512: 61ccc044b2975a61a75e45d4e6b01253f8c9be7bd330cf916b934ddec24f5cff0fbf323a79fa44609bc1ec05b89a9cdefedd190c1deff04f320f8403f8a65ab2\nDescription: GNU C Library: Shared libraries (for cross-compiling)\nDescription-md5: b266351f0a5ff19b39a85a1e2ab438d7"
+}

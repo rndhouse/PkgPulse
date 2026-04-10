@@ -1,0 +1,8 @@
+{
+  "package_id": "python3-bx@0.9.0-1+b2",
+  "homepage": "https://github.com/bxlab/bx-python",
+  "maintainer": "Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "63c469cebf01d95e369dc35f9ce4b534ac3ecedeb39e634bb888f610739f6779",
+  "raw_entry": "Package: python3-bx\nSource: python-bx (0.9.0-1)\nVersion: 0.9.0-1+b2\nInstalled-Size: 4739\nMaintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: python3-bx-tools\nProvides: python3-bx-tools\nDepends: python3-lzo, libc6 (>= 2.14), zlib1g (>= 1:1.1.4), python3 (<< 3.12), python3 (>= 3.11~), python3-numpy, python3:any\nBreaks: python3-bx-tools\nDescription: library to manage genomic data and its alignment\nHomepage: https://github.com/bxlab/bx-python\nDescription-md5: 67d503eba4b89cb2b658656d4c7560a1\nSection: python\nPriority: optional\nFilename: pool/main/p/python-bx/python3-bx_0.9.0-1+b2_amd64.deb\nSize: 1925660\nMD5sum: ca27777a39f91f81ec954b36c15fb3d8\nSHA256: 63c469cebf01d95e369dc35f9ce4b534ac3ecedeb39e634bb888f610739f6779"
+}

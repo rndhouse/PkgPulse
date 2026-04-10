@@ -1,0 +1,8 @@
+{
+  "package_id": "libidn-dev@1.41-1",
+  "homepage": "https://www.gnu.org/software/libidn/",
+  "maintainer": "Debian Libidn Team <help-libidn@gnu.org>",
+  "original_maintainer": null,
+  "sha256": "57277eddda4e1c0b89c7730aace9bf821199a369fe6ac55f54a710579a31d333",
+  "raw_entry": "Package: libidn-dev\nSource: libidn\nVersion: 1.41-1\nInstalled-Size: 468\nMaintainer: Debian Libidn Team <help-libidn@gnu.org>\nArchitecture: amd64\nReplaces: libidn11-dev (<< 1.38-1~)\nDepends: libidn12 (= 1.41-1), pkg-config\nSuggests: idn\nBreaks: libidn11-dev (<< 1.38-1~)\nDescription: Development files for GNU Libidn, an IDN library\nMulti-Arch: same\nHomepage: https://www.gnu.org/software/libidn/\nDescription-md5: f005342d9bdea9b8e87a08215650fda5\nTag: devel::library, role::devel-lib\nSection: libdevel\nPriority: optional\nFilename: pool/main/libi/libidn/libidn-dev_1.41-1_amd64.deb\nSize: 190472\nMD5sum: 214b6190d8b1938e1a8dace520dd9ded\nSHA256: 57277eddda4e1c0b89c7730aace9bf821199a369fe6ac55f54a710579a31d333"
+}

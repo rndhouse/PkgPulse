@@ -1,0 +1,8 @@
+{
+  "package_id": "librbd1@16.2.15+ds-0+deb12u1",
+  "homepage": "http://ceph.com/",
+  "maintainer": "Ceph Packaging Team <team+ceph@tracker.debian.org>",
+  "original_maintainer": null,
+  "sha256": "189ea2bc5acd6fc4da53ff4e563d45ff807227bd6ab536491484e52754deb807",
+  "raw_entry": "Package: librbd1\nSource: ceph\nVersion: 16.2.15+ds-0+deb12u1\nInstalled-Size: 9135\nMaintainer: Ceph Packaging Team <team+ceph@tracker.debian.org>\nArchitecture: amd64\nDepends: librados2 (= 16.2.15+ds-0+deb12u1), libc6 (>= 2.34), libcryptsetup12 (>= 2:2.4), libfmt9 (>= 9.1.0+ds1), libgcc-s1 (>= 3.0), libssl3 (>= 3.0.0), libstdc++6 (>= 12)\nDescription: RADOS block device client library\nHomepage: http://ceph.com/\nDescription-md5: 3b39955e1c12f7ad8d4c44efcc8ec188\nTag: role::shared-lib\nSection: libs\nPriority: optional\nFilename: pool/main/c/ceph/librbd1_16.2.15+ds-0+deb12u1_amd64.deb\nSize: 2403840\nMD5sum: c384cb39c8688bf0ae590415874efc86\nSHA256: 189ea2bc5acd6fc4da53ff4e563d45ff807227bd6ab536491484e52754deb807"
+}

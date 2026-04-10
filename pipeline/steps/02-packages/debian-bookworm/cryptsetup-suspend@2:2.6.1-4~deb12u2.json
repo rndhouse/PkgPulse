@@ -1,0 +1,8 @@
+{
+  "package_id": "cryptsetup-suspend@2:2.6.1-4~deb12u2",
+  "homepage": "https://gitlab.com/cryptsetup/cryptsetup",
+  "maintainer": "Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>",
+  "original_maintainer": null,
+  "sha256": "aa9deaa78c05132f2067913b07a741dcf92d7f1c2472c0b014472cfd117125fa",
+  "raw_entry": "Package: cryptsetup-suspend\nSource: cryptsetup\nVersion: 2:2.6.1-4~deb12u2\nInstalled-Size: 83\nMaintainer: Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>\nArchitecture: amd64\nDepends: cryptsetup-initramfs (>= 2:2.6.1-4~deb12u2), initramfs-tools-core, kbd, systemd, libc6 (>= 2.34), libcryptsetup12 (>= 2:2.1)\nDescription: disk encryption support - suspend mode integration\nMulti-Arch: foreign\nHomepage: https://gitlab.com/cryptsetup/cryptsetup\nDescription-md5: d9058ae0716be5818faf97597b305348\nSection: admin\nPriority: optional\nFilename: pool/main/c/cryptsetup/cryptsetup-suspend_2.6.1-4~deb12u2_amd64.deb\nSize: 27628\nMD5sum: 6e9cf1dc23dac370f9028b6a8d987b5f\nSHA256: aa9deaa78c05132f2067913b07a741dcf92d7f1c2472c0b014472cfd117125fa"
+}

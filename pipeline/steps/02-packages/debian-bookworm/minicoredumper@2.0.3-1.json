@@ -1,0 +1,8 @@
+{
+  "package_id": "minicoredumper@2.0.3-1",
+  "homepage": "https://www.linutronix.de/minicoredumper",
+  "maintainer": "John Ogness <john.ogness@linutronix.de>",
+  "original_maintainer": null,
+  "sha256": "6e857ad5a0b337bb3566353e0d86284c24275e4e2b331f50df65a6bfe3d4dfa0",
+  "raw_entry": "Package: minicoredumper\nVersion: 2.0.3-1\nInstalled-Size: 125\nMaintainer: John Ogness <john.ogness@linutronix.de>\nArchitecture: amd64\nReplaces: core-dump-handler\nProvides: core-dump-handler\nDepends: libc6 (>= 2.34), libelf1 (>= 0.144), libjson-c5 (>= 0.15), lsb-base (>= 3.2-14), adduser\nPre-Depends: init-system-helpers (>= 1.54~)\nConflicts: core-dump-handler\nDescription: generate minimal and customized core dump files on Linux\nHomepage: https://www.linutronix.de/minicoredumper\nDescription-md5: e7875521c1f5f373988e742b62c585b5\nSection: devel\nPriority: optional\nFilename: pool/main/m/minicoredumper/minicoredumper_2.0.3-1_amd64.deb\nSize: 38276\nMD5sum: 21566e6514ecdd50bd7599f411a8f972\nSHA256: 6e857ad5a0b337bb3566353e0d86284c24275e4e2b331f50df65a6bfe3d4dfa0"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "python3.10-minimal@3.10.4-3",
+  "homepage": null,
+  "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+  "original_maintainer": "Matthias Klose <doko@debian.org>",
+  "sha256": "beb041e53740a7720e4289f0caf3e418469951cd66bb5efbefb298e6b016a187",
+  "raw_entry": "Package: python3.10-minimal\nArchitecture: amd64\nVersion: 3.10.4-3\nMulti-Arch: allowed\nPriority: important\nSection: python\nSource: python3.10\nOrigin: Ubuntu\nMaintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>\nOriginal-Maintainer: Matthias Klose <doko@debian.org>\nBugs: https://bugs.launchpad.net/ubuntu/+filebug\nInstalled-Size: 5891\nPre-Depends: libc6 (>= 2.35)\nDepends: libpython3.10-minimal (= 3.10.4-3), libexpat1 (>= 2.1~beta3), zlib1g (>= 1:1.2.0)\nRecommends: python3.10\nSuggests: binfmt-support\nConflicts: binfmt-support (<< 1.1.2)\nFilename: pool/main/p/python3.10/python3.10-minimal_3.10.4-3_amd64.deb\nSize: 2245950\nMD5sum: aa6aba5b8186766bfd06e883711b80c3\nSHA1: 2d96a59e5922adc82a05340af6402f994d434b51\nSHA256: beb041e53740a7720e4289f0caf3e418469951cd66bb5efbefb298e6b016a187\nSHA512: a7cc9e22f5c1c55e863b8a0f94a2bf738a27efdd592284865e43824bca7cf42fc0357c709cfac888aa6ae8ad1bec7958dda56ce5ab29f9078a0bcf23caf5801f\nDescription: Minimal subset of the Python language (version 3.10)\nTask: minimal, server-minimal\nCnf-Visible-Pkgname: python3.10\nDescription-md5: 6c540c8f6686883efd22ac68c7920f37"
+}

@@ -1,0 +1,8 @@
+{
+  "package_id": "suckless-tools@47-1",
+  "homepage": "https://www.suckless.org",
+  "maintainer": "Ilias Tsitsimpis <iliastsi@debian.org>",
+  "original_maintainer": null,
+  "sha256": "8db483822d4c000bb103444003ef7e1092d9b6438a7bd11eef67a41368ed3d70",
+  "raw_entry": "Package: suckless-tools\nVersion: 47-1\nInstalled-Size: 312\nMaintainer: Ilias Tsitsimpis <iliastsi@debian.org>\nArchitecture: amd64\nProvides: dmenu, lsw, slock, sprop, sselp, ssid, tabbed, wmname, xssstate\nDepends: libc6 (>= 2.34), libfontconfig1 (>= 2.12.6), libpam0g (>= 0.99.7.1), libx11-6, libxft2 (>> 2.1.1), libxinerama1 (>= 2:1.1.4), libxrandr2, libxss1, libcap2-bin\nSuggests: dwm, stterm, surf\nDescription: simple commands for minimalistic window managers\nHomepage: https://www.suckless.org\nDescription-md5: e11fd78969b1085b419db24deb5ec04c\nTag: implemented-in::c, interface::commandline, interface::graphical,\n interface::x11, role::program, scope::application, uitoolkit::xlib,\n x11::TODO, x11::application, x11::screensaver\nSection: x11\nPriority: optional\nFilename: pool/main/s/suckless-tools/suckless-tools_47-1_amd64.deb\nSize: 50064\nMD5sum: 6eb6999de51ea1ddd8f751ed8ceae119\nSHA256: 8db483822d4c000bb103444003ef7e1092d9b6438a7bd11eef67a41368ed3d70"
+}

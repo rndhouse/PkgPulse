@@ -1,0 +1,8 @@
+{
+  "package_id": "fastboot@1:29.0.6-28",
+  "homepage": "https://developer.android.com/studio/releases/platform-tools",
+  "maintainer": "Android Tools Maintainers <android-tools-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "7e8286cdaa18a90440d2ecd67c28c21230b3f7e632cc701e85c5d2f1320db7fc",
+  "raw_entry": "Package: fastboot\nSource: android-platform-tools (29.0.6-28)\nVersion: 1:29.0.6-28\nInstalled-Size: 462\nMaintainer: Android Tools Maintainers <android-tools-devel@lists.alioth.debian.org>\nArchitecture: amd64\nProvides: android-tools-fastboot\nDepends: android-libbase (>= 29.0.6), android-libboringssl (>= 13.0.0+r24), android-libcutils (= 1:29.0.6-28), android-liblog (>= 29.0.6), android-libsparse (= 1:29.0.6-28), android-libziparchive (= 1:29.0.6-28), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11), libusb-1.0-0 (>= 2:1.0.8)\nRecommends: android-sdk-platform-tools-common (>= 28.0.2~)\nSuggests: android-sdk-platform-tools\nDescription: Android fastboot tool\nMulti-Arch: foreign\nHomepage: https://developer.android.com/studio/releases/platform-tools\nDescription-md5: 191f300ce2b717b2e20bb7a62d2818fb\nSection: devel\nPriority: optional\nFilename: pool/main/a/android-platform-tools/fastboot_29.0.6-28_amd64.deb\nSize: 153196\nMD5sum: a51968d2cddcae0eb22e54538683668d\nSHA256: 7e8286cdaa18a90440d2ecd67c28c21230b3f7e632cc701e85c5d2f1320db7fc"
+}

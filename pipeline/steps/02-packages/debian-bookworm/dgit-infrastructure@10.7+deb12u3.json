@@ -1,0 +1,8 @@
+{
+  "package_id": "dgit-infrastructure@10.7+deb12u3",
+  "homepage": null,
+  "maintainer": "Ian Jackson <ijackson@chiark.greenend.org.uk>",
+  "original_maintainer": null,
+  "sha256": "313b8e214f2945259c542ab0eff99cc5c3032e105d62c7ed67341b355c184068",
+  "raw_entry": "Package: dgit-infrastructure\nSource: dgit\nVersion: 10.7+deb12u3\nInstalled-Size: 154\nMaintainer: Ian Jackson <ijackson@chiark.greenend.org.uk>\nArchitecture: all\nDepends: perl, git-core, gpgv, chiark-utils-bin, libjson-perl, libdigest-sha-perl, libdbd-sqlite3-perl, sqlite3, libdpkg-perl, liblocale-gettext-perl\nRecommends: dgit\nDescription: dgit server backend infrastructure\nDescription-md5: 2b3caec6ca4cc54a4c6e213a025b062c\nSection: devel\nPriority: optional\nFilename: pool/main/d/dgit/dgit-infrastructure_10.7+deb12u3_all.deb\nSize: 46772\nMD5sum: adad9c0aec6c334292f67476804d7db0\nSHA256: 313b8e214f2945259c542ab0eff99cc5c3032e105d62c7ed67341b355c184068"
+}

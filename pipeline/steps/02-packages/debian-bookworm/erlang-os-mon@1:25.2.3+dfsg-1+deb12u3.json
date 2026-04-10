@@ -1,0 +1,8 @@
+{
+  "package_id": "erlang-os-mon@1:25.2.3+dfsg-1+deb12u3",
+  "homepage": "http://www.erlang.org/",
+  "maintainer": "Debian Erlang Packagers <pkg-erlang-devel@lists.alioth.debian.org>",
+  "original_maintainer": null,
+  "sha256": "06bfe71e55ddc25426302eef4bb5f92684f96870bbc1cd772683df941bd661dc",
+  "raw_entry": "Package: erlang-os-mon\nSource: erlang\nVersion: 1:25.2.3+dfsg-1+deb12u3\nInstalled-Size: 175\nMaintainer: Debian Erlang Packagers <pkg-erlang-devel@lists.alioth.debian.org>\nArchitecture: amd64\nReplaces: erlang (<< 1:25.2.3+dfsg-1+deb12u3), erlang-base (<< 1:25.2.3+dfsg-1+deb12u3), erlang-base-hipe, erlang-dev (<< 1:25.2.3+dfsg-1+deb12u3), erlang-doc (>> 1:25.2.3+dfsg-999), erlang-doc (<< 1:25.2.3+dfsg), erlang-examples (<< 1:25.2.3+dfsg-1+deb12u3), erlang-manpages (<= 1:11.b.1-2), erlang-mode (<< 1:12.b.1-dfsg-2), erlang-nox (<< 1:25.2.3+dfsg-1+deb12u3), erlang-src (<< 1:25.2.3+dfsg-1+deb12u3), erlang-x11 (<< 1:25.2.3+dfsg-1+deb12u3)\nDepends: erlang-base (= 1:25.2.3+dfsg-1+deb12u3), erlang-mnesia (= 1:25.2.3+dfsg-1+deb12u3), erlang-snmp (= 1:25.2.3+dfsg-1+deb12u3), libc6 (>= 2.34)\nSuggests: erlang, erlang-manpages, erlang-doc\nDescription: Erlang/OTP operating system monitor\nMulti-Arch: allowed\nHomepage: http://www.erlang.org/\nDescription-md5: f8627add1b4145778041a638d379dc3d\nTag: admin::monitoring, role::program, use::monitor\nSection: interpreters\nPriority: optional\nFilename: pool/main/e/erlang/erlang-os-mon_25.2.3+dfsg-1+deb12u3_amd64.deb\nSize: 98168\nMD5sum: 6cc368ffd7e4c86a1c191ede08ef9a06\nSHA256: 06bfe71e55ddc25426302eef4bb5f92684f96870bbc1cd772683df941bd661dc"
+}

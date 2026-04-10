@@ -1,0 +1,8 @@
+{
+  "package_id": "geophar@18.09+dfsg1-1",
+  "homepage": "http://sourceforge.net/projects/geophar/",
+  "maintainer": "Georges Khaznadar <georgesk@debian.org>",
+  "original_maintainer": null,
+  "sha256": "92eeb51206a381ef73697fcc6c4f85c068a4aa8adc32ce8d6412ae4c22a4b248",
+  "raw_entry": "Package: geophar\nVersion: 18.09+dfsg1-1\nInstalled-Size: 8854\nMaintainer: Georges Khaznadar <georgesk@debian.org>\nArchitecture: all\nReplaces: wxgeometrie\nDepends: python3:any (>= 3.8~), python3-numpy, python3-sympy, python3-scipy, python3-matplotlib, python3-pyqt5, python3-pyqt5.qsci, python3-pyqt5.qtsvg, python3-pep8, python3-stemmer, python3-kiwisolver, jsmath\nRecommends: jsmath-fonts, libjs-mathjax\nSuggests: apache2 | httpd\nConflicts: wxgeometrie (<< 1.99)\nDescription: Swiss army knife for the math teacher\nHomepage: http://sourceforge.net/projects/geophar/\nDescription-md5: c3acc8ca9907ae13522455d6c16ff829\nTag: field::mathematics, implemented-in::python, interface::graphical,\n interface::x11, role::program, uitoolkit::qt, x11::application\nSection: math\nPriority: optional\nFilename: pool/main/g/geophar/geophar_18.09+dfsg1-1_all.deb\nSize: 2507888\nMD5sum: 2847caf6d9f0ae01eb3155aaa2bf0933\nSHA256: 92eeb51206a381ef73697fcc6c4f85c068a4aa8adc32ce8d6412ae4c22a4b248"
+}
